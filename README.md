@@ -2,7 +2,7 @@
 
 A directory of official resources for taking over professional fishing and aquaculture businesses in Europe, at sea and in inland waters. Recreational fishing is excluded. Every fact links to a public source and the date it was read.
 
-The first edition covers the EU framework, Spain, Galicia and Andalucía. [Aquatic scope](docs/aquatic-scope.md) explains the activities and the European statistics, and [territorial coverage](docs/territorial-coverage.md) how readers navigate Spain. The site is published by hand, following [deployment](docs/deployment.md).
+The first edition covers the EU framework, Spain and seven of its communities. [Aquatic scope](docs/aquatic-scope.md) explains the activities and the European statistics, and [territorial coverage](docs/territorial-coverage.md) how readers navigate Spain. The site is published by hand, following [deployment](docs/deployment.md).
 
 ## Develop
 

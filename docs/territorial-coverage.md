@@ -6,7 +6,7 @@ La Ley 5/2023 distingue la competencia estatal sobre pesca marítima en aguas ex
 
 Canarias e Illes Balears tienen una página por comunidad. Galicia tiene una página para toda la comunidad: la Consellería do Mar tiene departamentos territoriales y la ficha de formación enlaza centros de varias localidades. Si una futura fuente justifica diferenciar islas o dependencias territoriales, primero se delimitará el ámbito de la ficha.
 
-La edición inicial tiene cobertura local en Galicia y Andalucía. Las páginas de los otros territorios indican la falta de cobertura local y ofrecen los recursos de ámbito nacional y europeo. Se excluyen del índice de buscadores.
+La edición inicial tiene recursos propios en siete comunidades. Las páginas de los otros territorios indican la falta de cobertura local y ofrecen los recursos de ámbito nacional y europeo. Se excluyen del índice de buscadores.
 
 ## Fuentes oficiales
 

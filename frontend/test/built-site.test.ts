@@ -9,7 +9,7 @@ import { goatCounterEndpoint } from "../goatcounter.config.mjs";
 import { reportEndpoint } from "../reporting.config.mjs";
 import { siteUrl } from "../site.config.mjs";
 import { recordSlug, regionSlug, searchPath, SEARCH_SLUGS } from "../public/search-scope.js";
-import { publicJurisdictions } from "./public-corpus.ts";
+import { publicJurisdictions, published } from "./public-corpus.ts";
 import { words } from "../src/lib/words.ts";
 
 /**
@@ -1155,16 +1155,12 @@ test("a territory list sizes each row to its own cards", () => {
 
 test("the edition exposes its admitted fisheries resources without the restricted procedures", () => {
   const records = pages.filter(({ html }) => html.includes("data-pagefind-body")).map(({ file }) => file);
-  assert.deepEqual(records.toSorted(), [
-    "es/recursos/andalucia-puerto-base-pesquero/index.html",
-    "es/recursos/es-licencia-comunitaria-pesca/index.html",
-    "es/recursos/es-registro-flota-pesquera/index.html",
-    "es/recursos/es-secretariado-relevo-pesca/index.html",
-    "es/recursos/es-titulos-profesionales-pesca/index.html",
-    "es/recursos/galicia-formacion-nautico-pesquera/index.html",
-    "es/recursos/galicia-primera-adquisicion-buque/index.html",
-    "resources/eu-emfaf-first-vessel-acquisition/index.html",
-  ]);
+  const admitted = published.flatMap(({ data }) => data.resources.map(({ id }) => id));
+  assert.deepEqual(
+    records.map((file) => path.basename(path.dirname(file))).toSorted(),
+    admitted.toSorted(),
+    "every record of the edition has one page, and no page exists without a record",
+  );
   for (const { file, html } of pages) {
     assert.doesNotMatch(
       decodeHTML(html),
@@ -1185,7 +1181,8 @@ test("Spain lists every community and city and only indexes those with local cov
     const region = pages.find(({ file }) => file === `${route.slice(1)}index.html`);
     assert.ok(region, `Missing page for ${slug}`);
     const noindex = region.html.includes('name="robots" content="noindex');
-    assert.equal(noindex, !["andalucia", "galicia"].includes(slug), route);
+    const own = published.some(({ data }) => data.schemaId === "regional-snapshot" && data.region === slug && data.resources.length > 0);
+    assert.equal(noindex, !own, `${route}: only a territory with records of its own is indexed`);
     if (noindex) assert.match(region.html, /no documenta recursos propios/u, route);
   }
 });
@@ -1211,5 +1208,6 @@ test("funding guidance connects the reader to EU rules where no local grant is d
   assert.match(page("es/regiones/cantabria/index.html"), link);
   assert.match(page("es/regiones/cantabria/index.html"), /Marco de la UE · Sin convocatorias locales documentadas/u);
   assert.doesNotMatch(page("es/regiones/galicia/index.html"), link, "Galicia documents a grant of its own, so the search lists it");
-  assert.equal((page("es/index.html").match(/Sin cobertura local/gu) ?? []).length, 17);
+  const without = published.filter(({ data }) => data.schemaId === "regional-snapshot" && data.resources.length === 0).length;
+  assert.equal((page("es/index.html").match(new RegExp(words("es").noLocalCoverage, "gu")) ?? []).length, without);
 });
