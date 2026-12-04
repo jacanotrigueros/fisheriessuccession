@@ -1,0 +1,872 @@
+---
+/**
+ * One record, with the evidence under it.
+ *
+ * The band at the top is what a reader needs before deciding whether to read on: what kind of thing it is
+ * and whether it is operating, what it is called, where it applies and who runs it, what it offers,
+ * whether anybody can apply today, and the two ways out of the page — the official page that runs it, and
+ * the evidence underneath that says why any of this is here.
+ *
+ * Then the page proper, in two columns: what a reader does with it on the left — the application periods,
+ * how to get it, who it is for, the published figures, what happened to it this year — and the structured
+ * facts beside it, as a panel rather than a section, because they are what the record is rather than
+ * something to read in order. The evidence closes the page, full width, folding from its heading like every
+ * other section; it is open until a reader closes it.
+ *
+ * A record has exactly one page, under the country that recorded it. Every territory that inherits the
+ * record links here rather than carrying a copy of the evidence at an address of its own.
+ */
+import { resourcePlaceParts } from "../../public/resource-place.js";
+import { countryFilters, searchUrl } from "../../public/search-scope.js";
+import { Icon } from "astro-icon/components";
+import { LANGUAGES } from "../lib/language.ts";
+import { territorySearchNames } from "../lib/search-names.ts";
+import ApplyNow from "../components/ApplyNow.astro";
+import { documentedPeriods } from "../../public/apply.js";
+import { catalogueOrderOf } from "../lib/catalogue-order.ts";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import CallWindows from "../components/CallWindows.astro";
+import CountryCards from "../components/CountryCards.astro";
+import Evidence from "../components/Evidence.astro";
+import FactList from "../components/FactList.astro";
+import KindTag from "../components/KindTag.astro";
+import StatusTag from "../components/StatusTag.astro";
+import SourceRef from "../components/SourceRef.astro";
+import Fold from "../components/Fold.astro";
+import PageIndex from "../components/PageIndex.astro";
+import SiteLayout from "../layouts/SiteLayout.astro";
+import {
+  subdivisionsOf,
+  currentEdition,
+  EUROPE_PAGE,
+  href,
+  pageOf,
+  placeOf,
+  languageOf,
+  localeOf,
+  newsAbout,
+  recordHref,
+  records,
+  territories,
+  countryTerritories,
+  view,
+  leafLayers,
+  type RecordedResource,
+  implementationsOf,
+  recordById,
+  type Resource,
+  type Territory,
+} from "../lib/corpus.ts";
+import { goalOf, isAppliedFor, isPdf } from "../lib/goals.ts";
+import { namesPlace, shortTitleTail } from "../lib/place-name.ts";
+import { snippet } from "../lib/snippet.ts";
+import { codesInBrackets, recordSubdivisions, titleWithCodes } from "../lib/subdivision.ts";
+import { flagOf, ICON, PRACTICAL_ICON } from "../lib/icons.ts";
+import { euCardIn } from "../lib/eu-presentation.ts";
+import { countryNameIn, dateIn } from "../lib/language.ts";
+import {
+  assetLabel,
+  channelLabel,
+  costLabel,
+  formatLabel,
+  instrumentLabel,
+  kindLabel,
+  languageName,
+  newsTypeLabel,
+  profileLabel,
+  purposeLabel,
+  quantity,
+  reachLabel,
+  sectorLabel,
+  stateLabel,
+} from "../lib/vocabulary.ts";
+import { counted, editionNamed, words } from "../lib/words.ts";
+
+export function getStaticPaths() {
+  return records().map(({ resource, territory }: RecordedResource) => ({
+    params: { record: recordHref(resource.id, territory).slice(1, -1) },
+    props: { resource, territory },
+  }));
+}
+
+const { resource, territory } = Astro.props;
+const language = languageOf(territory);
+const locale = localeOf(territory);
+const text = words(language);
+const periods = documentedPeriods(resource);
+const accessParts = resource.howToAccess?.split(
+  /([a-z0-9_+-]+(?:\.[a-z0-9_+-]+)*@[a-z0-9](?:[a-z0-9-]*[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]*[a-z0-9])?)*\.[a-z]{2,}\b)/giu,
+);
+
+/** Every claim on this page cites one of the record's own sources, so each can be followed by number. */
+const sourceNumber = new Map(resource.sources.map((source, index) => [source.url, index + 1]));
+
+const news = newsAbout(resource.id);
+/** Published per-beneficiary figures lead; other measures follow. */
+const forYou = (resource.metrics ?? []).filter((metric) => metric.measure.includes("_PER_BENEFICIARY_"));
+const otherFigures = (resource.metrics ?? []).filter((metric) => !metric.measure.includes("_PER_BENEFICIARY_"));
+
+/** How much evidence there is, which is what the way down to it says rather than naming the section. */
+const quotes = resource.sources.reduce((total, source) => total + source.quotes.length, 0);
+const place = placeOf(territory, text.euName, language);
+/**
+ * The codes readers type for the record's place ("safer 29"): after the region for a record of the whole
+ * region, after the area for one of a département. They are written on the page, where search reads them,
+ * and after the title when they fit.
+ */
+const codes = recordSubdivisions(resource.scope, resource.name, subdivisionsOf(territory));
+const codesText = codes.length > 0 ? ` ${codesInBrackets(codes)}` : "";
+const servedPlace = resourcePlaceParts(
+  resource.scope.area ? place : place + codesText,
+  resource.scope.area ? resource.scope.area + codesText : resource.scope.area,
+  text.reachRow,
+  text.labelSeparator,
+);
+
+/**
+ * The title is the line a result shows, and somebody looking for an instrument looks for it where they
+ * live. So a record below its country opens with its territory when its own name does not already say
+ * it; a name that does keeps the title it had, which is
+ * what stops a long territorial name from doubling a title. A name that pairs two forms with " — " opens
+ * the title with the first; the breadcrumb still carries both. The source's name is never shortened. The
+ * site name is not repeated: a result shows it on a line of its own, from `og:site_name` and the home page.
+ */
+const belowCountry = territory.layer.level === "REGION" || territory.layer.level === "HUB";
+const placed = belowCountry && !namesPlace(resource.name, territory.data.officialName);
+const titlePlace = territory.data.officialName.split(" — ")[0] ?? territory.data.officialName;
+const hasNamesake = records().some(({ resource: other }) => other.id !== resource.id && other.name === resource.name);
+const baseTitle = placed
+  ? text.recordPageTitleInPlace.replace("{place}", titlePlace).replace("{name}", resource.name)
+  : resource.name + (hasNamesake ? ` — ${territory.data.officialName}` : "");
+/**
+ * A short name — "Hofübergabe", "Agrar-Bürgschaft" — makes a result that says nothing about where it
+ * applies or who runs it, and gives a search engine almost nothing to match. Under 30 characters the
+ * title takes the country, or the operator when it already names the country.
+ */
+const countryName = view(territory).layers.find(({ layer }) => layer.level === "COUNTRY")?.data.officialName;
+/** A search title written from how people search for the record replaces the one built from its name. */
+const codedTitle = titleWithCodes(baseTitle, codes);
+const pageTitle = resource.metaTitle ?? shortTitleTail(codedTitle, countryName, resource.operator);
+
+/**
+ * The line a result shows, which is the only place this site competes.
+ *
+ * The record's own summary went through unchanged. It is written to be read on the page and runs well
+ * past the roughly 155 characters a result has room for, so the end of it was never seen by anybody
+ * deciding whether to open the page; and the call the record documents — the thing a Spanish or Italian
+ * reader types the year of, `joven agricultor castilla-la mancha 2026` — sat further down the page,
+ * where no result could carry it.
+ *
+ * So the call comes first, named the way its own source names it, and the summary follows in what is
+ * left — and the summary ends inside that room whether or not there is a call in front of it, cut at a
+ * word rather than written past the edge of the result. Nothing is invented: a call name too long to
+ * leave room is reduced to the year it carries. Naming a call is not saying it is open, which is a
+ * statement about a day and stays on the page beside the date its source was read (`decisions/019`).
+ *
+ * The page itself still carries the whole summary. This is the line a result shows, and nowhere else.
+ */
+
+const callYear = (call: { name: string; opens?: string; closes?: string }): string =>
+  (call.closes ?? call.opens ?? /\b20\d{2}\b/u.exec(call.name)?.[0] ?? "").slice(0, 4);
+
+/**
+ * The latest call the record documents: the one a reader searching this year is looking for. A call the
+ * source does not publish has no name or year a reader would type, so it never leads the result.
+ */
+const documentedCall = (resource.calls ?? [])
+  .filter(({ state }) => state !== "NOT_PUBLISHED")
+  .toSorted((a, b) => callYear(a).localeCompare(callYear(b)))
+  .at(-1);
+
+/**
+ * A call is named the way its source names it. The longest name in this edition is 69 characters, which
+ * still leaves a readable sentence after it; a longer one would leave none, and is reduced to the year
+ * it carries rather than cut in the middle of what somebody else wrote.
+ */
+const NAME_ROOM = 70;
+const callNamed = !documentedCall
+  ? ""
+  : documentedCall.name.length <= NAME_ROOM
+    ? documentedCall.name
+    : (/\b20\d{2}\b/u.exec(documentedCall.name)?.[0] ?? callYear(documentedCall));
+
+const pageDescription = resource.metaDescription ?? snippet(resource.whatItOffers, callNamed ? `${callNamed} · ` : "");
+
+/** Corrections start with the page the reader was looking at; they should not have to identify it again. */
+const reportCountry = territory.layer.level === "EU" ? "" : territory.layer.country.toLowerCase();
+const reportPath = reportCountry ? `/${reportCountry}/${text.reportSlug}/` : `/${text.reportSlug}/`;
+const reportQuery = new URLSearchParams({
+  type: "correction",
+  territory: place,
+  record: resource.name,
+  from: recordHref(resource.id, territory),
+}).toString();
+const feedbackQuery = new URLSearchParams({
+  type: "feedback",
+  territory: place,
+  record: resource.name,
+  from: recordHref(resource.id, territory),
+}).toString();
+
+/** Actionable comments use the shared intake; no click pretends to record a vote. */
+
+/** The higher measures this record applies, as its own sources name them. */
+const applies = (resource.implements ?? []).flatMap(({ resourceId }) => recordById(resourceId) ?? []);
+
+/**
+ * The records that apply this one, grouped by the territory a reader would look under: the country for a
+ * European measure — its national record first, then the regions under it, which apply the national
+ * record rather than this one — and the region for a national measure.
+ */
+type Applied = { resource: Resource; territory: Territory };
+const below = implementationsOf(resource.id);
+const appliedGroups: Array<{ key: string; title: string; flag?: string; items: Array<Applied & { under?: Applied[] }> }> = [];
+for (const item of below) {
+  const country = item.territory.layer.level === "EU" ? "" : item.territory.layer.country;
+  const key = territory.layer.level === "EU" ? country : item.territory.data.officialName;
+  let group = appliedGroups.find((candidate) => candidate.key === key);
+  if (!group) {
+    group =
+      territory.layer.level === "EU"
+        ? { key, title: countryNameIn(country, language), flag: flagOf(country), items: [] }
+        : { key, title: item.territory.data.officialName, items: [] };
+    appliedGroups.push(group);
+  }
+  group.items.push({ ...item, under: territory.layer.level === "EU" ? implementationsOf(item.resource.id) : undefined });
+}
+appliedGroups.sort((a, b) => a.title.localeCompare(b.title, locale));
+
+const facts: Array<{ label: string; value: string; icon: string; datetime?: string; href?: string }> = [
+  { label: text.territoryRow, value: place, icon: ICON.territory, href: href(territory.layer) },
+  {
+    label: text.reachRow,
+    icon: ICON.scope,
+    value: resource.scope.area
+      ? `${reachLabel(resource.scope.level, language)} · ${resource.scope.area}`
+      : reachLabel(resource.scope.level, language),
+  },
+  ...(resource.targetProfiles
+    ? [
+        {
+          label: text.forRow,
+          icon: ICON.profile,
+          value: resource.targetProfiles.map((profile) => profileLabel(profile, language)).join(" · "),
+        },
+      ]
+    : []),
+  ...(resource.instrumentType
+    ? [{ label: text.supportTypeRow, value: instrumentLabel(resource.instrumentType, language), icon: PRACTICAL_ICON.instrumentType! }]
+    : []),
+  ...(resource.purposes
+    ? [
+        {
+          label: text.paysForRow,
+          icon: PRACTICAL_ICON.purposes!,
+          value: resource.purposes.map((purpose) => purposeLabel(purpose, language)).join(" · "),
+        },
+      ]
+    : []),
+  ...(resource.assetTypes
+    ? [
+        {
+          label: text.handlesRow,
+          icon: PRACTICAL_ICON.assetTypes!,
+          value: resource.assetTypes.map((asset) => assetLabel(asset, language)).join(" · "),
+        },
+      ]
+    : []),
+  ...(resource.sectors
+    ? [
+        {
+          label: text.coversRow,
+          icon: PRACTICAL_ICON.sectors!,
+          value: resource.sectors.map((sector) => sectorLabel(sector, language)).join(" · "),
+        },
+      ]
+    : []),
+  ...(resource.trainingFormats
+    ? [
+        {
+          label: text.taughtRow,
+          icon: PRACTICAL_ICON.trainingFormats!,
+          value: resource.trainingFormats.map((format) => formatLabel(format, language)).join(" · "),
+        },
+      ]
+    : []),
+  ...(resource.accessCostType
+    ? [{ label: text.costRow, value: costLabel(resource.accessCostType, language), icon: PRACTICAL_ICON.accessCostType! }]
+    : []),
+  ...(resource.languages
+    ? [
+        {
+          label: text.availableInRow,
+          icon: PRACTICAL_ICON.languages!,
+          value: resource.languages.map((code) => languageName(code, language)).join(" · "),
+        },
+      ]
+    : []),
+  // The plan's own code, as its managing authority writes it: what a reader types to find the call.
+  ...(resource.interventionCodes
+    ? [{ label: text.planCodeRow, value: resource.interventionCodes.map(({ code }) => code).join(" · "), icon: ICON.planCode }]
+    : []),
+  ...applies.map(({ resource: measure, territory: where }) => ({
+    label: text.appliesRow,
+    value: (where.layer.level === "EU" ? euCardIn(measure.id, language)?.name : undefined) ?? measure.name,
+    icon: ICON.applies,
+    href: recordHref(measure.id, where),
+  })),
+  /*
+    A question the source was read for and does not answer says so, in the row a reader looks in: "not
+    published by the official source" is an answer they can act on, where a missing row is not.
+  */
+  ...(resource.notPublished ?? []).map(({ question }) => ({
+    label: {
+      WHO_CAN_USE: text.whoTitle,
+      HOW_TO_ACCESS: text.accessTitle,
+      AMOUNT_PER_BENEFICIARY: text.amountRow,
+      CONTACT_CHANNEL: text.contactTitle,
+      ACCESS_COST: text.costRow,
+      TRAINING_FORMAT: text.taughtRow,
+      LAND_HANDLED: text.handlesRow,
+    }[question],
+    value: text.notPublishedValue,
+    icon: {
+      WHO_CAN_USE: ICON.profile,
+      HOW_TO_ACCESS: ICON.chevron,
+      AMOUNT_PER_BENEFICIARY: PRACTICAL_ICON.instrumentType!,
+      CONTACT_CHANNEL: ICON.operator,
+      ACCESS_COST: PRACTICAL_ICON.accessCostType!,
+      TRAINING_FORMAT: PRACTICAL_ICON.trainingFormats!,
+      LAND_HANDLED: PRACTICAL_ICON.assetTypes!,
+    }[question],
+  })),
+  { label: text.runByRow, value: resource.operator, icon: ICON.operator },
+  ...(resource.legalBasis
+    ? [
+        {
+          label: text.legalBasisRow,
+          icon: ICON.law,
+          value: resource.legalBasis
+            .map(({ title, provisions }) => (provisions ? `${title}, ${provisions.join(", ")}` : title))
+            .join(" · "),
+          ...(resource.legalBasis.length === 1 && resource.legalBasis[0]!.actUrl ? { href: resource.legalBasis[0]!.actUrl } : {}),
+        },
+      ]
+    : []),
+  { label: text.stateRow, value: stateLabel(resource.status, language), icon: ICON.status },
+  ...(resource.lastEvidenceDate
+    ? [
+        {
+          label: text.latestPageDateRow,
+          value: dateIn(resource.lastEvidenceDate, locale),
+          datetime: resource.lastEvidenceDate,
+          icon: ICON.date,
+        },
+      ]
+    : []),
+  {
+    label: editionNamed(currentEdition, language),
+    value: `${text.publishedOn} ${dateIn(territory.data.published, locale)}`,
+    datetime: territory.data.published,
+    icon: ICON.date,
+  },
+];
+
+/** The steps of reading a record that come before its facts; many records have none of them. */
+const readingSteps = new Set(["who", "figures", "dates", "contacts", "applied"]);
+const sections = [
+  ...(resource.howToAccess ? [{ id: "access", label: text.accessTitle }] : []),
+  ...(resource.whoCanUseIt ? [{ id: "who", label: text.whoTitle }] : []),
+  ...(forYou.length + otherFigures.length > 0 ? [{ id: "figures", label: text.figuresTitle }] : []),
+  ...(resource.calls && resource.calls.length > 0 ? [{ id: "dates", label: text.navPeriods }] : []),
+  ...(resource.contactPoints ? [{ id: "contacts", label: text.contactTitle }] : []),
+  ...(appliedGroups.length > 0
+    ? [
+        {
+          id: "applied",
+          label: territory.layer.level === "EU" ? text.appliedTitle : text.appliedTitleIn.replace("{where}", territory.data.officialName),
+        },
+      ]
+    : []),
+  { id: "facts", label: text.factsTitle },
+  ...(territory.layer.level === "EU" ? [{ id: "countries", label: text.euCountriesTitle }] : []),
+  { id: "evidence", label: text.evidenceTitle },
+];
+/**
+ * With no step of reading to sit beside, the facts panel is the body of the page: it takes the main
+ * column instead of standing at the right of an empty one, where a reader on a wide screen saw only
+ * white space under the summary and took the record to have no facts.
+ */
+const hasReadingSteps = Boolean(resource.howToAccess && resource.notes) || sections.some(({ id }) => readingSteps.has(id));
+
+/**
+ * The trail is how a reader moves, not how measures are inherited: it starts at the overview of every
+ * country, and Europe's page is a step only on a European record. A national record does not pass
+ * through Europe's page, though Europe's measures apply to it.
+ */
+const isEuropean = territory.layer.level === "EU";
+
+/**
+ * A European record is written in English and applies in every country, so a reader searching in their own
+ * language would find it only by luck. Its kind, who it is for and "European Union" are the site's own
+ * translated vocabulary, never the record's text, and they are given to the search index in all published
+ * languages as an attribute: the search can match them, nothing on the page shows them, and no search
+ * engine reads them as text of the page.
+ */
+const publishedLanguages = new Set(["en", ...countryTerritories().map(languageOf)]);
+const searchLanguages = LANGUAGES.filter((language) => publishedLanguages.has(language));
+const searchTerms = isEuropean
+  ? [
+      ...new Set(
+        searchLanguages.flatMap((other) => [
+          kindLabel(resource.kind, other),
+          ...(resource.targetProfiles ?? []).filter((profile) => profile !== "GENERAL").map((profile) => profileLabel(profile, other)),
+          words(other).euName,
+        ]),
+      ),
+    ].join(" · ")
+  : territorySearchNames(territory.layer, territories).join(" · ");
+const trail = [
+  { label: text.allCountries, href: "/" },
+  ...view(territory)
+    .layers.filter((above) => isEuropean || above.layer.level !== "EU")
+    .map((above) =>
+      above.layer.level === "EU"
+        ? { label: text.euName, href: EUROPE_PAGE }
+        : { label: above.data.officialName, href: pageOf(above.layer) },
+    ),
+];
+
+/** The country the record belongs to, and every region it reaches — the two things a search filters by. */
+const country = territory.layer.level === "EU" ? "" : territory.layer.country;
+const reaches = leafLayers(territory.layer)
+  .map((leaf) => (leaf.level === "REGION" ? `${leaf.country}/${leaf.region}` : ""))
+  .filter(Boolean);
+
+/** A way back into the same territorial catalogue after checking the evidence. */
+const browseHere = searchUrl("/", {
+  country: country || null,
+  selected: belowCountry ? { territory: reaches } : {},
+});
+---
+
+<SiteLayout title={pageTitle} description={pageDescription} language={language} current={pageOf(territory.layer)}>
+  {/*
+   * This page is the unit the search index is built from, and the only one: the territory pages list the
+   * same records, and indexing them too would return a reader the same record several times over, once
+   * per territory that inherits it. `data-pagefind-body` here is what declares that.
+   *
+   * The filters are what keep a search from widening, and every one of them is a code from the schema
+   * rather than a translated word: a shared link has to survive being opened in another language. The
+   * country metadata is the layer the record belongs to; its country filters include every country it reaches.
+   * The territories are every region it reaches, so
+   * choosing a region returns exactly what that region's own page lists — its own records and the ones it
+   * inherits — and never a neighbour's.
+   */}
+  <div data-pagefind-body data-pagefind-meta="territory[data-territory]" data-territory={place}>
+    <span hidden data-pagefind-meta={`country:${country || "EU"}`}></span>
+    <span hidden data-pagefind-meta={`language:${language}`}></span>
+    {countryFilters(country || "EU", reaches).map((code) => (
+      <span hidden data-pagefind-filter={`country:${code}`}></span>
+    ))}
+    {searchTerms && <span hidden data-pagefind-index-attrs="data-terms" data-terms={searchTerms}></span>}
+    {/* The search title is the name readers type ("Niederlassungsprämie"), and the official name often is
+        not. It is given to the index as an attribute, so the site's own search finds the record by it while
+        the page shows only the official name (decisions/042). */}
+    {pageTitle !== resource.name && <span hidden data-pagefind-index-attrs="data-search-title" data-search-title={pageTitle}></span>}
+    {/* Its place in the catalogue, which an empty search is listed by (lib/catalogue-order.ts). */}
+    <span hidden data-pagefind-filter={`documentaryLayer:${territory.layer.level}`}></span>
+    {periods.length > 0 && <span hidden data-pagefind-meta="periods[data-periods]" data-periods={JSON.stringify(periods)}></span>}
+    {periods.some(({ call }) => call.closes) && <span hidden data-pagefind-filter="datedCall:YES"></span>}
+    <span hidden data-pagefind-sort={`order:${catalogueOrderOf(territory, resource.id)}`}></span>
+    <span hidden data-pagefind-filter={`kind:${resource.kind}`} data-pagefind-meta={`kind:${resource.kind}`}></span>
+    <span hidden data-pagefind-filter={`status:${resource.status}`} data-pagefind-meta={`status:${resource.status}`}></span>
+    <span hidden data-pagefind-filter={`scope:${resource.scope.level}`}></span>
+    {(resource.targetProfiles ?? []).map((profile) => (
+      <span hidden data-pagefind-filter={`profile:${profile}`} />
+    ))}
+    {reaches.map((leaf) => (
+      <span hidden data-pagefind-filter={`territory:${leaf}`} />
+    ))}
+
+    <header class="border-b border-line bg-card" data-kind={resource.kind} data-status={resource.status}>
+      <div class="wrap py-10">
+        <Breadcrumbs items={trail} current={resource.name} showCurrent={false} label={text.whereYouAre} />
+        {/* The tags carry this page's own words; the index carries the codes, in the hidden spans above,
+          so a result can be described in the language of whichever page found it. */}
+        {/* Kept out of the indexed text (its filter still counts): a result excerpt that opens on the tags
+          read "resource." before anything the record says. */}
+        <p class="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2" data-pagefind-ignore>
+          <span data-pagefind-filter={`situation:${goalOf(resource.kind)}`}>
+            <KindTag kind={resource.kind} language={language} />
+          </span>
+          <span>
+            <StatusTag status={resource.status} language={language} quiet={(resource.calls?.length ?? 0) > 0} />
+          </span>
+        </p>
+        <h1 class="page-title mt-4 text-3xl sm:text-4xl" data-pagefind-meta="title">
+          {resource.name}
+        </h1>
+        <p class="mt-4 flex flex-wrap items-start gap-x-5 gap-y-2 text-muted">
+          <span class="inline-flex min-w-0 items-start gap-1.5">
+            <Icon name={ICON.territory} aria-hidden="true" class="mt-0.5 size-5 shrink-0" />
+            <span>
+              {servedPlace.label}
+              {servedPlace.area}
+            </span>
+          </span>
+          {/* A real space: without it the extracted text ran the place into the operator. */}{" "}
+          <span class="inline-flex min-w-0 items-start gap-1.5" data-pagefind-meta="operator">
+            <Icon name={ICON.operator} aria-hidden="true" class="mt-0.5 size-5 shrink-0" />
+            <span>{resource.operator}</span>
+          </span>
+        </p>
+        {/* A record one applies to, without a documented call, still needs to explain what the active badge
+            means: under the title, where the availability would otherwise be. */}
+        {resource.status === "ACTIVE" && periods.length === 0 && isAppliedFor(resource) && (
+          <p class="meta mt-4 max-w-3xl" data-pagefind-ignore>
+            {text.statusExplained}
+          </p>
+        )}
+        {/* Whether a reader can apply is the question they arrive with, so it is answered under the title,
+            before what the resource offers (decisions/042). */}
+        <ApplyNow resource={resource} language={language} locale={locale} />
+        <h2 class="eyebrow mt-8" data-pagefind-ignore>
+          {text.offersTitle}
+        </h2>
+        <p class="mt-2 max-w-5xl text-lg" data-pagefind-meta="summary">
+          {resource.whatItOffers}
+        </p>
+        <span hidden data-pagefind-meta={`area:${resource.scope.area ?? ""}`}></span>
+        {/* Without steps of its own the section only repeated the button at the top of the page. */}
+        {accessParts && (
+          <section class="mt-8" aria-labelledby="access">
+            <h2 id="access" class="scroll-mt-6 text-lg font-bold">
+              {text.accessTitle}
+            </h2>
+            <p class="mt-2 max-w-5xl">
+              {accessParts.map((part, index) =>
+                index % 2 === 0 ? (
+                  part
+                ) : (
+                  <a
+                    href={`mailto:${part}`}
+                    class="inline-flex min-h-(--spacing-target) max-w-full items-center underline [overflow-wrap:anywhere]"
+                  >
+                    {part}
+                  </a>
+                ),
+              )}
+            </p>
+          </section>
+        )}
+        {/* The way out to the official site follows the steps that say what to check there first. */}
+        <p class:list={["flex flex-wrap gap-3", accessParts ? "mt-5" : "mt-8"]} data-pagefind-ignore>
+          <a href={resource.accessUrl} rel="noopener" class="btn btn-primary">
+            <Icon name={ICON.external} aria-hidden="true" class="size-5 shrink-0" />
+            {text.officialPage}
+            {isPdf(resource) && " (PDF)"}
+            <span class="sr-only"> ({text.externalSite})</span>
+          </a>
+          <a href="#evidence" class="btn btn-quiet">
+            <Icon name={ICON.evidence} aria-hidden="true" class="size-5 shrink-0" />
+            {counted(resource.sources.length, text.source, locale)} · {counted(quotes, text.quote, locale)}
+          </a>
+        </p>
+      </div>
+    </header>
+
+    <PageIndex sections={sections} language={language} />
+
+    <div class:list={["band-card wrap grid gap-10 py-12", hasReadingSteps && "lg:grid-cols-[minmax(0,1fr)_20rem]"]}>
+      {hasReadingSteps && (
+        <div class="grid content-start gap-10">
+          {resource.whoCanUseIt && (
+            <section aria-labelledby="who">
+              <h2 id="who" class="scroll-mt-6 text-2xl font-bold">
+                {text.whoTitle}
+              </h2>
+              <p class="mt-3 max-w-3xl">{resource.whoCanUseIt}</p>
+            </section>
+          )}
+
+          {resource.notes && (
+            <section class="notice" aria-labelledby="notes">
+              <Icon name={ICON.note} aria-hidden="true" class="mt-1 size-5 shrink-0 text-accent" />
+              <div>
+                <h2 id="notes" class="scroll-mt-6 text-xl font-bold">
+                  {text.notesTitle}
+                </h2>
+                <p class="mt-2">{resource.notes}</p>
+              </div>
+            </section>
+          )}
+
+          {/*
+          Published per-beneficiary figures lead, as cards: they are the amounts a reader came for. A reader
+          who finds "48.000 €" first knows in one second whether to keep reading. A total budget, a
+          number of plots or of hours trained is about the instrument rather than about them, so it
+          follows in a list, quieter. Each figure says the day it was published and which source said so,
+          because a figure without a date is a rumour.
+        */}
+          {forYou.length > 0 && (
+            <section aria-labelledby="figures">
+              <h2 id="figures" class="scroll-mt-6 text-2xl font-bold">
+                {text.howMuchTitle}
+              </h2>
+              <ul class="mt-5 grid gap-4 sm:grid-cols-2">
+                {forYou.map((metric) => {
+                  const cited = sourceNumber.get(metric.sourceUrl);
+                  return (
+                    <li class="rounded-r-lg border-s-4 border-accent bg-accent-tint p-5">
+                      <span class="block text-2xl font-bold text-ink tabular-nums">{quantity(metric.value, metric.unit, locale)}</span>
+                      <span class="mt-1 block">{metric.label}</span>
+                      <span class="meta mt-1 block">
+                        {text.asOf} <time datetime={metric.asOf}>{dateIn(metric.asOf, locale)}</time>{" "}
+                        {cited && <SourceRef number={cited} language={language} />}
+                      </span>
+                    </li>
+                  );
+                })}
+              </ul>
+            </section>
+          )}
+
+          {otherFigures.length > 0 && (
+            <section aria-labelledby={forYou.length > 0 ? "other-figures" : "figures"}>
+              <h2 id={forYou.length > 0 ? "other-figures" : "figures"} class="scroll-mt-6 text-2xl font-bold">
+                {forYou.length > 0 ? text.otherFiguresTitle : text.figuresTitle}
+              </h2>
+              <ul class="mt-4 divide-y divide-line border-y border-line">
+                {otherFigures.map((metric) => {
+                  const cited = sourceNumber.get(metric.sourceUrl);
+                  return (
+                    <li class="flex flex-col gap-1 py-3 sm:flex-row sm:items-baseline sm:gap-4">
+                      <span class="shrink-0 text-lg font-bold text-ink tabular-nums sm:w-44">
+                        {quantity(metric.value, metric.unit, locale)}
+                      </span>
+                      <span>
+                        {metric.label}
+                        <span class="meta block">
+                          {text.asOf} <time datetime={metric.asOf}>{dateIn(metric.asOf, locale)}</time>{" "}
+                          {cited && <SourceRef number={cited} language={language} />}
+                        </span>
+                      </span>
+                    </li>
+                  );
+                })}
+              </ul>
+            </section>
+          )}
+
+          {resource.calls && resource.calls.length > 0 && (
+            <section aria-labelledby="dates">
+              <h2 id="dates" class="scroll-mt-6 text-2xl font-bold">
+                {text.periodsTitle}
+              </h2>
+              <div class="mt-4">
+                <CallWindows calls={resource.calls} sources={resource.sources} language={language} locale={locale} />
+              </div>
+            </section>
+          )}
+
+          {resource.contactPoints && (
+            <section aria-labelledby="contacts">
+              <h2 id="contacts" class="scroll-mt-6 text-2xl font-bold">
+                {text.contactTitle}
+              </h2>
+              <ul class="mt-5 grid gap-4">
+                {resource.contactPoints.map((contact) => (
+                  <li class="card p-5 [overflow-wrap:anywhere]">
+                    <p class="font-bold">{contact.label}</p>
+                    <p class="meta">{channelLabel(contact.channel, language)}</p>
+                    {contact.areas && (
+                      <p class="meta flex items-center gap-1.5">
+                        <Icon name={ICON.area} aria-hidden="true" class="size-4 shrink-0" />
+                        {text.servesArea}: {contact.areas.join(" · ")}
+                      </p>
+                    )}
+                    <p class="flex min-h-(--spacing-target) flex-wrap items-center gap-x-2">
+                      {contact.channel === "EMAIL" && (
+                        <a href={`mailto:${contact.value}`} class="inline-flex min-h-(--spacing-target) items-center">
+                          {contact.value}
+                        </a>
+                      )}
+                      {contact.channel === "PHONE" && (
+                        <a href={`tel:${contact.value.replace(/\s/gu, "")}`} class="inline-flex min-h-(--spacing-target) items-center">
+                          {contact.value}
+                        </a>
+                      )}
+                      {contact.channel === "FORM" && (
+                        <a href={contact.value} rel="noopener" class="inline-flex min-h-(--spacing-target) items-center">
+                          {text.openContactForm}
+                        </a>
+                      )}
+                      {contact.channel === "OFFICE" && <span>{contact.value}</span>}
+                    </p>
+                    <p>
+                      <a href={contact.sourceUrl} rel="noopener" class="inline-flex min-h-(--spacing-target) items-center underline">
+                        {text.sourceShort}
+                      </a>
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+
+          {news.length > 0 && (
+            <section aria-labelledby="news">
+              <h2 id="news" class="scroll-mt-6 text-2xl font-bold">
+                {text.newsTitle}
+              </h2>
+              <ul class="mt-4 space-y-5">
+                {news.map((item) => (
+                  <li>
+                    <p class="meta">
+                      <time datetime={item.date}>{dateIn(item.date, locale)}</time> · {newsTypeLabel(item.type, language)}
+                    </p>
+                    <p class="font-semibold">{item.headline}</p>
+                    <p class="max-w-3xl">{item.summary}</p>
+                    <ul class="mt-1">
+                      {item.sources.map((source) => (
+                        <li class="meta">
+                          <a href={source.url} rel="noopener" class="inline-flex min-h-(--spacing-target) items-center break-words">
+                            {source.title}
+                          </a>
+                          {", "}
+                          {text.recordedOn} <time datetime={source.consultedOn}>{dateIn(source.consultedOn, locale)}</time>
+                        </li>
+                      ))}
+                    </ul>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+
+          {/*
+          A framework record says what it is; the records under it say what a reader can actually ask for
+          where they live. Each link is the lower record's own claim, quoted from its source, so the list
+          says plainly that other applications may not be documented yet.
+        */}
+          {appliedGroups.length > 0 && (
+            <section aria-labelledby="applied">
+              <h2 id="applied" class="scroll-mt-6 text-2xl font-bold">
+                {territory.layer.level === "EU" ? text.appliedTitle : text.appliedTitleIn.replace("{where}", territory.data.officialName)}
+              </h2>
+              <p class="mt-2 max-w-3xl">{text.appliedLead}</p>
+              <div class="mt-5 grid gap-6 sm:grid-cols-2">
+                {appliedGroups.map((group) => (
+                  <div>
+                    <h3 class="flex items-center gap-2 font-bold">
+                      {group.flag && <img src={group.flag} alt="" width="24" height="16" class="h-4 w-6 shrink-0 rounded-xs" />}
+                      {group.title}
+                    </h3>
+                    <ul class="mt-2 grid gap-1">
+                      {group.items.map(({ resource: item, territory: where, under }) => (
+                        <li>
+                          <a
+                            href={recordHref(item.id, where)}
+                            lang={languageOf(where)}
+                            class="inline-flex min-h-(--spacing-target) items-center underline"
+                          >
+                            {territory.layer.level === "EU" && (where.layer.level === "REGION" || where.layer.level === "HUB")
+                              ? `${where.data.officialName}: ${item.name}`
+                              : item.name}
+                          </a>
+                          {under && under.length > 0 && (
+                            <ul class="ms-4 grid gap-1 border-s-2 border-line ps-3">
+                              {under.map(({ resource: leaf, territory: at }) => (
+                                <li>
+                                  <a
+                                    href={recordHref(leaf.id, at)}
+                                    lang={languageOf(at)}
+                                    class="inline-flex min-h-(--spacing-target) items-center underline"
+                                  >
+                                    {`${at.data.officialName}: ${leaf.name}`}
+                                  </a>
+                                </li>
+                              ))}
+                            </ul>
+                          )}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+            </section>
+          )}
+        </div>
+      )}
+
+      {/* The facts are a panel rather than a section: they are what the record is, not a step of reading
+        it, and beside the text they stay available while a reader works down the page. */}
+      <aside id="facts" aria-labelledby="facts-title" class="card self-start p-6">
+        <h2 id="facts-title" class="scroll-mt-6 text-xl font-bold">
+          {text.factsTitle}
+        </h2>
+        <FactList rows={facts} wide={!hasReadingSteps} />
+      </aside>
+    </div>
+
+    {/*
+      A European measure is applied by each country in its own way, so a European
+      record leads on to the countries, where what each one documents is listed — the same cards as Europe's
+      page, so the two can never count differently.
+    */}
+    {isEuropean && (
+      <section class="border-t border-line" aria-labelledby="countries" data-pagefind-ignore>
+        <div class="wrap py-12">
+          <h2 id="countries" class="scroll-mt-6 text-2xl font-bold">
+            {text.euCountriesTitle}
+          </h2>
+          <p class="mt-2">{text.euCountriesLead}</p>
+          <CountryCards language={language} />
+        </div>
+      </section>
+    )}
+
+    <section class="border-t border-line" aria-labelledby="evidence">
+      <div class="wrap py-12">
+        <Fold>
+          <h2 slot="heading" id="evidence" class="flex scroll-mt-6 items-center gap-2 text-2xl font-bold">
+            <Icon name={ICON.evidence} aria-hidden="true" class="size-7 shrink-0 text-brand" />
+            {text.evidenceTitle}
+          </h2>
+          <div class="mt-2">
+            <Evidence sources={resource.sources} language={language} locale={locale} />
+          </div>
+        </Fold>
+      </div>
+    </section>
+
+    <section class="wrap py-8" aria-labelledby="helpful" data-pagefind-ignore>
+      <p class="mb-6">
+        <a href={isEuropean ? `${EUROPE_PAGE}#own` : browseHere} class="btn btn-quiet">
+          {isEuropean ? text.browseEurope : text.browseAll.replace("{where}", territory.data.officialName)}
+        </a>
+      </p>
+      <p id="helpful" class="font-bold">
+        {text.helpfulQuestion}
+      </p>
+      <p class="mt-2 max-w-5xl">{text.helpfulFeedbackLead}</p>
+      <div class="mt-4 flex flex-wrap gap-3">
+        <a class="btn btn-primary" data-record-feedback rel="nofollow" href={`${reportPath}?${feedbackQuery}`}>
+          {text.helpfulFeedbackAction}
+        </a>
+        <a class="btn btn-quiet" rel="nofollow" href={`${reportPath}?${reportQuery}`}>
+          {text.reportChangeForm}
+        </a>
+      </div>
+      <p class="mt-3 max-w-5xl">
+        {text.helpfulWriteIn}{" "}
+        <a class="inline-flex min-h-(--spacing-target) items-center underline" href="mailto:contact@fisheriessuccession.eu">
+          contact@fisheriessuccession.eu
+        </a>
+      </p>
+    </section>
+  </div>
+  <script is:inline type="module" src="/fold.js" defer></script>
+</SiteLayout>

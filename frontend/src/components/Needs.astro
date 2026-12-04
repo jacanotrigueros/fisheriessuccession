@@ -1,0 +1,128 @@
+---
+/** Practical entry points come first; documentary background is secondary. */
+import { Icon } from "astro-icon/components";
+import { recordById, recordHref, type Resource } from "../lib/corpus.ts";
+import { GOALS, goalOf, type GoalId } from "../lib/goals.ts";
+import { ICON, kindIcon } from "../lib/icons.ts";
+import { kindBlurb, kindLabel } from "../lib/vocabulary.ts";
+import { counted, situation, words } from "../lib/words.ts";
+
+type Props = {
+  resources: readonly Resource[];
+  language: string;
+  hrefFor: (goal: GoalId) => string;
+  hrefForKind: (kind: Resource["kind"]) => string;
+  /** The row of record kinds that answer no situation; a territory page leaves it to its search. */
+  kinds?: boolean;
+  compact?: boolean;
+  showLead?: boolean;
+  /** False when the page draws the heading itself, as the fold over the section. */
+  heading?: boolean;
+};
+const { resources, language, hrefFor, hrefForKind, compact = false, showLead = true, kinds = true, heading = true } = Astro.props;
+const text = words(language);
+
+const goals = GOALS.filter((goal) => goal.id !== "context").map((goal) => {
+  const found = resources.filter((resource) => goalOf(resource.kind) === goal.id).length;
+  const framework =
+    goal.id === "money" && found === 0 ? resources.find((resource) => resource.id === "eu-emfaf-first-vessel-acquisition") : undefined;
+  const documented = framework && recordById(framework.id);
+  return {
+    ...situation(goal.id, language),
+    icon: kindIcon(goal.kinds[0]),
+    direct: Boolean(documented),
+    status: found > 0 ? counted(found, text.record, language) : documented ? text.fundingFrameworkOnly : text.noResourcesDocumented,
+    href: found > 0 ? hrefFor(goal.id) : documented ? recordHref(documented.resource.id, documented.territory) : undefined,
+  };
+});
+
+/** Advice is a next step in its own right, not background policy information. */
+const advice = resources.filter((resource) => resource.kind === "ADVICE").length;
+const topics = [
+  ...goals,
+  {
+    title: text.adviceEntry,
+    hint: kindBlurb("ADVICE", language),
+    icon: kindIcon("ADVICE"),
+    direct: false,
+    status: advice > 0 ? counted(advice, text.record, language) : text.noResourcesDocumented,
+    href: advice > 0 ? hrefForKind("ADVICE") : undefined,
+  },
+];
+
+/** Everything that is context rather than an answer, counted by kind and in the order the data gives. */
+const last = (kind: Resource["kind"]) => (kind === "OTHER" ? 1 : 0);
+const others = [
+  ...new Set(
+    resources.filter((resource) => goalOf(resource.kind) === "context" && resource.kind !== "ADVICE").map((resource) => resource.kind),
+  ),
+]
+  .map((kind) => ({ kind, count: resources.filter((resource) => resource.kind === kind).length }))
+  .toSorted((a, b) => last(a.kind) - last(b.kind) || b.count - a.count);
+---
+
+{heading && (
+  <h2 id="needs" class="flex scroll-mt-6 items-center gap-3 text-2xl font-bold">
+    <Icon name={ICON.found} aria-hidden="true" class="size-6 shrink-0 text-brand" />
+    {text.whatDoYouNeed}
+  </h2>
+)}
+{showLead && <p class="mt-2 text-muted">{text.needsLead}</p>}
+
+<ul class="mt-6 grid auto-rows-fr grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3">
+  {topics.map((goal) => (
+    <li class:list={["card relative flex min-h-full items-start gap-3", compact ? "p-4" : "p-5", goal.href && "card-link"]}>
+      <span
+        class:list={[
+          "inline-flex shrink-0 items-center justify-center rounded-xl border border-accent-line bg-brand-tint text-brand",
+          compact ? "size-12" : "size-14",
+        ]}
+      >
+        <Icon name={goal.icon} aria-hidden="true" class:list={[compact ? "size-7" : "size-8"]} />
+      </span>
+      <div class="flex min-w-0 flex-1 flex-col self-stretch">
+        {goal.href ? (
+          <a
+            href={goal.href}
+            data-resource-shortcut={goal.direct ? "" : undefined}
+            class="font-bold text-ink no-underline after:absolute after:inset-0 hover:underline"
+          >
+            {goal.title}
+          </a>
+        ) : (
+          <span class="font-bold text-ink">{goal.title}</span>
+        )}
+        {!compact && <p class="meta mt-1">{goal.hint}</p>}
+        <p class:list={["mt-auto pt-2 text-meta font-bold tabular-nums", goal.href ? "text-brand" : "text-muted"]}>{goal.status}</p>
+      </div>
+      {goal.href && <Icon name={ICON.chevron} aria-hidden="true" class="mt-1 size-5 shrink-0 text-muted" />}
+    </li>
+  ))}
+</ul>
+
+{kinds && others.length > 0 && (
+  <div class:list={[compact ? "mt-6 p-4" : "mt-10 p-5 sm:p-6", "rounded-xl border border-line bg-page"]}>
+    <h3 class="text-lg font-bold text-muted">{text.kindsTitle}</h3>
+    <ul class="mt-3 grid gap-x-6 sm:grid-cols-2 lg:grid-cols-4">
+      {others.map(({ kind, count }) => (
+        <li class="group relative -mx-2 flex items-start gap-2 rounded-md border-t border-line px-2 py-3 hover:bg-card" data-kind={kind}>
+          <Icon name={kindIcon(kind)} aria-hidden="true" class="mt-1 size-5 shrink-0 text-muted" />
+          <div class="min-w-0 flex-1">
+            <p class="flex flex-wrap items-baseline justify-between gap-x-2">
+              <a href={hrefForKind(kind)} class="text-control font-bold text-ink no-underline after:absolute after:inset-0 hover:underline">
+                {kindLabel(kind, language)}
+              </a>
+              <span class="meta tabular-nums">{count}</span>
+            </p>
+            {!compact && <p class="meta mt-1">{kindBlurb(kind, language)}</p>}
+          </div>
+          <Icon
+            name={ICON.chevron}
+            aria-hidden="true"
+            class="mt-1 size-5 shrink-0 text-muted transition-transform group-hover:translate-x-0.5 motion-reduce:transition-none"
+          />
+        </li>
+      ))}
+    </ul>
+  </div>
+)}

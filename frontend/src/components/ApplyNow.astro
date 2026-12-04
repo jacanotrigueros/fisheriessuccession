@@ -1,0 +1,244 @@
+---
+/**
+ * The record's answer to the question a reader actually arrives with: can I apply now?
+ *
+ * The record's status says whether the thing exists and operates. Each named period answers whether
+ * somebody can apply through that period today, so the two never blur into each other — which is the
+ * distinction the whole project is built to hold.
+ *
+ * The answer is derived from the dates the sources published, never from the state of a page a year ago:
+ * past a documented deadline it is no, inside a documented period it is "yes, according to the dates
+ * published", and a call that should have opened but publishes no deadline says it could not be confirmed.
+ * The build answers for the day it runs and `/apply.js` answers again for the reader's day, with the same
+ * rule over the same dates. The date the source was read is printed underneath, because that is what every
+ * one of those answers rests on.
+ *
+ * A record that operates and documents no call gets no block: inventing a yes or a no there would claim
+ * more than the sources show.
+ */
+import type { Resource } from "../lib/corpus.ts";
+import { stateLabel } from "../lib/vocabulary.ts";
+import { dateIn } from "../lib/language.ts";
+import { words } from "../lib/words.ts";
+import { APPLY_TONE, applyKey, documentedPeriods, rankedPeriods } from "../../public/apply.js";
+
+type Props = { resource: Resource; language: string; locale?: string };
+const { resource, language, locale = language } = Astro.props;
+const text = words(language);
+const [checkedBefore, checkedAfter] = text.checkedOn.split("{date}");
+
+const on = (iso?: string): string => (iso ? dateIn(iso, locale) : "");
+const today = new Date().toISOString().slice(0, 10);
+
+/**
+ * Every documented period answers for itself (decisions/029). The periods a reader can apply through come
+ * first, then the upcoming ones, then the closed ones; ties keep the record's order (decisions/042).
+ */
+const periods = rankedPeriods(documentedPeriods(resource), today);
+const entries = (
+  periods.length > 0
+    ? periods
+    : [
+        {
+          call: undefined,
+          key: applyKey(undefined, resource.status, today),
+          checked: resource.sources
+            .map(({ consultedOn }) => consultedOn)
+            .toSorted()
+            .at(-1),
+        },
+      ]
+)
+  .map(({ call, key, checked }) => {
+    /** Every answer for this period, so the browser can refresh it without formatting dates. */
+    const answers = {
+      open: { text: text.applyOpen },
+      openByDates: { text: text.applyOpenByDates.replace("{date}", on(call?.closes)) },
+      upcoming: { text: text.applyUpcoming },
+      closed: { text: text.applyClosed },
+      deadlinePassed: { text: text.applyDeadlinePassed.replace("{date}", on(call?.closes)) },
+      shouldBeOpen: { text: text.applyUnconfirmed, detail: text.applyShouldBeOpen.replace("{date}", on(call?.opens)) },
+      noDates: { text: text.applyNoPeriod, detail: text.applyNoDates },
+      announced: { text: call ? text.applyAnnounced : stateLabel(resource.status, language) },
+      historical: { text: call ? text.applyHistorical : stateLabel(resource.status, language) },
+      unconfirmed: call
+        ? { text: text.applyUnconfirmed, detail: text.applyUnconfirmedDetail }
+        : { text: stateLabel(resource.status, language) },
+    };
+
+    // An affirmative window calculated during the build would age in static HTML.
+    // The dates and the reading remain available before the browser answers for its day.
+    const datedOpening = key === "openByDates";
+    const answer = datedOpening ? { text: `${text.closesLabel} · ${on(call?.closes)}` } : key ? answers[key] : undefined;
+    return { call, key, answer, answers, checked, tone: datedOpening ? "unsure" : key && APPLY_TONE[key] };
+  })
+  .map((entry, index) => ({
+    ...entry,
+    titleId: index === 0 ? "apply-title" : `apply-title-${index + 1}`,
+    nameId: `apply-call-${index + 1}`,
+  }));
+/** Several calls or lots: one heading for all, and each card leads with the name of its call. */
+const many = entries.filter(({ key, answer, call }) => key && answer && call).length > 1;
+---
+
+{entries.some(({ key }) => key) && (
+  <div class="mt-6">
+    {many && (
+      <h2 id="apply-title" class="eyebrow">
+        {text.datesTitle}
+      </h2>
+    )}
+    <div class:list={[many && "mt-2 grid gap-4 md:grid-cols-2"]}>
+      {entries.map(
+        ({ call, key, answer, answers, checked, tone, titleId, nameId }) =>
+          key &&
+          answer && (
+            <section
+              aria-labelledby={many ? `apply-title ${nameId}` : call ? `${titleId} ${nameId}` : titleId}
+              class="apply flex min-w-0 flex-col rounded-lg border border-line-strong bg-page p-5"
+              data-tone={tone}
+              data-apply-call={call ? JSON.stringify(call) : undefined}
+              data-apply-status={resource.status}
+              data-apply-answers={JSON.stringify(answers)}
+              data-pagefind-ignore
+            >
+              {many ? (
+                <p id={nameId} class="font-bold">
+                  {call?.name}
+                </p>
+              ) : (
+                <h2 id={titleId} class="eyebrow">
+                  {call ? text.datesTitle : text.availabilityTitle}
+                </h2>
+              )}
+              <p class="mt-2 flex items-start gap-2 text-xl font-bold text-ink">
+                <svg
+                  viewBox="0 0 24 24"
+                  class="apply-icon mt-0.5 size-6 shrink-0"
+                  data-for="yes"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <circle cx="12" cy="12" r="9"></circle>
+                  <path d="m8 12 3 3 5-6" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+                <svg
+                  viewBox="0 0 24 24"
+                  class="apply-icon mt-0.5 size-6 shrink-0"
+                  data-for="wait"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <circle cx="12" cy="12" r="9"></circle>
+                  <path d="M12 7v5l3 2" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+                <svg
+                  viewBox="0 0 24 24"
+                  class="apply-icon mt-0.5 size-6 shrink-0"
+                  data-for="no"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <circle cx="12" cy="12" r="9"></circle>
+                  <path d="m9 9 6 6m0-6-6 6" stroke-linecap="round"></path>
+                </svg>
+                <svg
+                  viewBox="0 0 24 24"
+                  class="apply-icon mt-0.5 size-6 shrink-0"
+                  data-for="unsure"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <circle cx="12" cy="12" r="9"></circle>
+                  <path d="M9.5 9.5a2.5 2.5 0 1 1 3 2.45V14" stroke-linecap="round" stroke-linejoin="round"></path>
+                  <path d="M12 17.2v.2" stroke-linecap="round"></path>
+                </svg>
+                <span data-apply-text>{answer.text}</span>
+              </p>
+              <p class="mt-2" data-apply-detail hidden={!("detail" in answer)}>
+                {"detail" in answer ? answer.detail : ""}
+              </p>
+              {call && !many && (
+                <p id={nameId} class="meta mt-3">
+                  {call.name}
+                </p>
+              )}
+              {call && (call.opens || call.closes) && (
+                <dl class="mt-2 flex flex-wrap gap-x-8 gap-y-2">
+                  {call.opens && (
+                    <div>
+                      <dt class="meta">{text.opensLabel}</dt>
+                      <dd class="font-bold">
+                        <time datetime={call.opens}>{on(call.opens)}</time>
+                      </dd>
+                    </div>
+                  )}
+                  {call.closes && (
+                    <div>
+                      <dt class="meta">{text.closesLabel}</dt>
+                      <dd class="font-bold">
+                        <time datetime={call.closes}>{on(call.closes)}</time>
+                      </dd>
+                    </div>
+                  )}
+                </dl>
+              )}
+              <p class="meta mt-auto pt-3">
+                {checked && (
+                  <>
+                    {checkedBefore}
+                    <time datetime={checked}>{on(checked)}</time>
+                    {checkedAfter}
+                  </>
+                )}
+                {(resource.calls?.length ?? 0) > 0 && (
+                  <>
+                    {checked && " · "}
+                    <a href="#dates" class="inline-flex min-h-(--spacing-target) items-center underline">
+                      {text.periodsTitle}
+                    </a>
+                  </>
+                )}
+              </p>
+            </section>
+          ),
+      )}
+    </div>
+  </div>
+)}
+
+{entries.some(({ key }) => key) && <script is:inline type="module" src="/apply.js" defer></script>}
+
+<style is:global>
+  /* Global, because which icon shows is decided by the tone on the section, not inside this component. */
+  .apply .apply-icon {
+    display: none;
+  }
+  .apply[data-tone="yes"] .apply-icon[data-for="yes"],
+  .apply[data-tone="wait"] .apply-icon[data-for="wait"],
+  .apply[data-tone="no"] .apply-icon[data-for="no"],
+  .apply[data-tone="unsure"] .apply-icon[data-for="unsure"] {
+    display: block;
+  }
+  .apply[data-tone="yes"] {
+    border-color: var(--color-brand);
+  }
+  .apply[data-tone="yes"] .apply-icon {
+    color: var(--color-brand);
+  }
+  .apply[data-tone="wait"] .apply-icon,
+  .apply[data-tone="unsure"] .apply-icon {
+    color: var(--color-accent);
+  }
+  .apply[data-tone="no"] .apply-icon {
+    color: var(--color-muted);
+  }
+</style>

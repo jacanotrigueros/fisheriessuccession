@@ -1,0 +1,166 @@
+import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
+import { mock, test } from "node:test";
+
+import { applyKey, rankedPeriods } from "../public/apply.js";
+
+const dist = new URL("../dist/", import.meta.url);
+const fetchNetwork = globalThis.fetch;
+mock.method(globalThis, "fetch", async (input: URL | Request | string, init?: RequestInit) => {
+  const url = new URL(input instanceof Request ? input.url : input);
+  if (url.protocol !== "file:") return fetchNetwork(input, init);
+  const type = url.pathname.endsWith(".wasm") ? "application/wasm" : "application/octet-stream";
+  return new Response(await readFile(url), { headers: { "Content-Type": type } });
+});
+
+const moduleUrl = new URL("search-engine.js", dist);
+const { createEngine } = await import(moduleUrl.href);
+const engine = await createEngine({ bundles: new URL("pagefind/", dist).href, languages: ["en", "es"] });
+
+type Fragment = { raw_url: string; meta: Record<string, string>; filters: { documentaryLayer: string[] } };
+type Hit = { data(): Promise<Fragment> };
+
+test("a no-text territory selection puts native and inherited scopes in order of proximity", async () => {
+  const { results } = await engine.query("", { territory: ["ES/galicia"] }, ["territory"]);
+  const fragments = (await Promise.all(results.map((hit: Hit) => hit.data()))) as Fragment[];
+  const layers = [...new Set(fragments.flatMap(({ filters }) => filters.documentaryLayer))];
+  assert.deepEqual(
+    layers,
+    ["REGION", "COUNTRY", "EU"],
+    "a reader who chose an island needs island and grouping records before wider records",
+  );
+  const unscoped = await engine.query("", {}, []);
+  assert.match((await unscoped.results[0].data()).raw_url, /^\/resources\//u, "the European default must still open with the EU layer");
+});
+
+test("an unknown word with matches only on untyped initials has no results or facet counts", async () => {
+  const unknown = await engine.query("zzfarmnoresultzz", {}, []);
+  assert.deepEqual(
+    unknown,
+    { results: [], counts: {} },
+    "an initial that the reader did not type must not create results or invite filtering",
+  );
+  const valid = await engine.query("marinero pescador", { territory: ["ES/galicia"] }, []);
+  assert.match(
+    (await valid.results[0].data()).raw_url,
+    /\/galicia-formacion-nautico-pesquera\/$/u,
+    "valid queries must keep Pagefind's matching and ranking",
+  );
+});
+
+test("filtered results keep the engine's scores and order and count only the remaining matches", async () => {
+  const hit = (id: string, score: number, raw_content: string, country: string) => ({
+    id,
+    score,
+    words: [0],
+    data: async () => ({ raw_content, filters: { country: [country, country] } }),
+  });
+  const initial = hit("untyped", 10, "N.", "IT");
+  const ordinary = hit("word", 5, "Niederlassungsprämie.", "AT");
+  const stem = hit("stem", 5, "Niederlassung", "DE");
+  const mockEngine = await createEngine({
+    bundles: "/pagefind/",
+    languages: ["de"],
+    importModule: async () => ({
+      options() {},
+      init() {},
+      filters() {},
+      search: () => ({ results: [initial, ordinary, stem], filters: { country: { IT: 1, AT: 1, DE: 1 } } }),
+    }),
+  });
+  assert.deepEqual(
+    await mockEngine.query("Niederlassungsprämie", {}, []),
+    { results: [ordinary, stem], counts: { country: { AT: 1, DE: 1 } } },
+    "rejecting an incidental initial must preserve tied scores and omit that hit from the facet totals",
+  );
+  assert.deepEqual(
+    (await mockEngine.query("N. Niederlassungsprämie", {}, [])).results,
+    [initial, ordinary, stem],
+    "an initial explicitly typed as a word must remain eligible",
+  );
+});
+
+test("complete written matches precede partial hits without changing scores or dropping results", async () => {
+  const hit = (id: string, score: number, raw_content: string) => ({
+    id,
+    score,
+    words: [0],
+    data: async () => ({ raw_content, filters: {} }),
+  });
+  const partial = hit("partial", 10, "Bretagne");
+  const complete = hit("complete", 5, "SAFER, Brétagne");
+  const another = hit("another", 5, "Bretagne SAFER");
+  const prefix = hit("prefix", 4, "Bretagne SAFERs");
+  const mockEngine = await createEngine({
+    bundles: "/pagefind/",
+    languages: ["fr"],
+    importModule: async () => ({
+      options() {},
+      init() {},
+      filters() {},
+      search: () => ({ results: [partial, complete, another, prefix], filters: {} }),
+    }),
+  });
+  assert.deepEqual(
+    (await mockEngine.query("safer bretagne", {}, [])).results,
+    [complete, another, partial, prefix],
+    "all written words must come first; keep Pagefind's order, scores and partial hits within their groups",
+  );
+  assert.deepEqual(
+    (await mockEngine.query("bretagne", {}, [])).results,
+    [partial, complete, another, prefix],
+    "a single written word must keep the existing Pagefind order",
+  );
+});
+
+test("the dated open filter uses the record answer and drops an elapsed window without rebuilding the index", async () => {
+  const candidates = [
+    { id: "dated", state: "OPEN", closes: "2026-11-27", country: "ES" },
+    { id: "opening", state: "UPCOMING", opens: "2026-11-27", closes: "2026-11-27", country: "FR" },
+    { id: "withdrawn", state: "CLOSED", closes: "2026-11-27", country: "ES" },
+    { id: "undated", state: "OPEN", country: "ES" },
+    { id: "missing", country: "ES" },
+  ];
+  const calls = new Map(
+    candidates.map(({ id, country, ...call }) => [id, call.state ? [{ call: { name: id, ...call }, checked: "2026-11-26" }] : []]),
+  );
+  const hits = candidates.map(({ id, country }) => ({
+    id,
+    score: 1,
+    words: [0],
+    data: async () => ({
+      raw_content: "grant",
+      meta: { periods: JSON.stringify(calls.get(id)) },
+      filters: { country: [country] },
+    }),
+  }));
+  const mockEngine = await createEngine({
+    bundles: "/pagefind/",
+    languages: ["es"],
+    importModule: async () => ({
+      options() {},
+      init() {},
+      filters() {},
+      search: (_term: string | null, options: { filters: Record<string, { any: string[] }> }) => {
+        assert.deepEqual(options.filters.datedCall?.any, ["YES"]);
+        assert.equal(options.filters.openCalls, undefined);
+        return { results: hits, filters: { country: { ES: 4, FR: 1 } } };
+      },
+    }),
+  });
+  for (const [day, ids, counts] of [
+    ["2026-11-26", ["dated"], { country: { ES: 1 } }],
+    ["2026-11-27", ["dated", "opening"], { country: { ES: 1, FR: 1 } }],
+    ["2026-11-28", [], {}],
+  ] as const) {
+    const found = await mockEngine.query("", { openCalls: ["OPEN"] }, ["openCalls"], day);
+    assert.deepEqual(
+      found.results.map((hit: { id: string }) => hit.id),
+      ids,
+      day,
+    );
+    assert.deepEqual(found.counts, counts);
+  }
+  const text = await mockEngine.query("grant", { openCalls: ["OPEN"] }, ["openCalls"], "2026-11-27");
+  assert.equal(text.results.length, 2, "the date filter composes with the text query");
+});

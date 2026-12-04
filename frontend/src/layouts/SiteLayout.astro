@@ -1,0 +1,152 @@
+---
+/**
+ * Every page of the site. It sets no cookie or browser storage. An optional first-party, minimal GoatCounter script is loaded
+ * only when the publishing build explicitly configures it; other scripts enhance content
+ * already present in the page.
+ *
+ * The page's language is the language its territory's text is written in, which is data rather than a
+ * site-wide setting — the European layer is written in English, Spain's in Spanish.
+ */
+import "../styles/global.css";
+import Footer from "../components/Footer.astro";
+import Header from "../components/Header.astro";
+import { words } from "../lib/words.ts";
+import { goatCounterEndpoint } from "../../goatcounter.config.mjs";
+import { countryTerritories, euTerritory, href, languageOf } from "../lib/corpus.ts";
+
+type Props = {
+  title: string;
+  description: string;
+  language: string;
+  /** The page a reader is on, so the header can say so without a page having to tell it twice. */
+  current?: string;
+  /** Where the header's search leads when the page narrows it further than its country (a territory). */
+  search?: string;
+  /**
+   * A page that is true and useful but that a search engine should not carry a copy of: a region whose
+   * list is its country's list, a search page, which is not a document of its own. It stays reachable and
+   * its links are followed.
+   */
+  noindex?: boolean;
+  /**
+   * The one page with no address of its own. GitHub Pages serves `404.html` for every unknown path, so
+   * the address a reader is at is the one they mistyped and never this file's. A canonical would name
+   * `/404/`, which this build does not produce, so it and `og:url` would both be claims about a page
+   * nobody can open — and a search engine that believed them would offer a reader an apology where it
+   * meant to offer an answer.
+   */
+  canonical?: false;
+  /** Only these documents have language versions; country directories describe different things. */
+  documentKind?: "about" | "report";
+};
+
+const { title, description, language, current, search, noindex = false, canonical: hasAddress = true, documentKind } = Astro.props;
+const here = new URL(Astro.url.pathname, Astro.site).href;
+const socialCard = new URL("/social-card.png", Astro.site).href;
+const europe = documentKind ? euTerritory() : undefined;
+const everyCopy = documentKind
+  ? [...(europe ? [europe] : []), ...countryTerritories()].map((territory) => {
+      const language = languageOf(territory);
+      const slug = words(language)[documentKind === "about" ? "aboutSlug" : "reportSlug"];
+      return { language, url: new URL(`${href(territory.layer)}${slug}/`, Astro.site).href };
+    })
+  : [];
+/**
+ * One document per language. Two countries can write the same language — Austria and Germany both write
+ * German — and each still gets its own copy under its own address, but the copy is the same text, not a
+ * second translation. The first country in the catalogue that writes a language owns its document; a later
+ * one names that document as its canonical original and offers no language versions of its own, so a
+ * search engine sees one German page in the group rather than two competing ones.
+ */
+const versions = everyCopy.filter(({ language }, index) => everyCopy.findIndex((copy) => copy.language === language) === index);
+const original = versions.find((version) => version.language === language);
+const isCopy = original !== undefined && original.url !== here;
+const canonical = hasAddress ? (isCopy ? original.url : here) : undefined;
+const defaultVersion = versions.find(({ language }) => language === "en");
+/**
+ * The site's name, said once where a search engine looks for it: a result prints it on its own line, so
+ * titles do not have to spend their room repeating it. The home page names the site as a WebSite.
+ */
+const siteName = words(language).siteName;
+const website =
+  Astro.url.pathname === "/"
+    ? JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        name: siteName,
+        url: new URL("/", Astro.site).href,
+        inLanguage: language,
+      }).replaceAll("<", "\\u003c")
+    : undefined;
+/**
+ * Every other indexable page says what it is and which language it is written in. A country page is not a
+ * translation of another, so its language is stated here rather than through alternates between countries.
+ */
+const webPage =
+  !website && canonical && !noindex
+    ? JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        name: title,
+        description,
+        url: canonical,
+        inLanguage: language,
+        isPartOf: { "@type": "WebSite", name: siteName, url: new URL("/", Astro.site).href },
+      }).replaceAll("<", "\\u003c")
+    : undefined;
+---
+
+<!doctype html>
+<html lang={language}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {canonical && <link rel="canonical" href={canonical} />}
+    {!isCopy && versions.map(({ language, url }) => <link rel="alternate" hreflang={language} href={url} />)}
+    {!isCopy && defaultVersion && <link rel="alternate" hreflang="x-default" href={defaultVersion.url} />}
+    {noindex && <meta name="robots" content="noindex, follow" />}
+    <meta property="og:site_name" content={siteName} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    {website && <script type="application/ld+json" set:html={website} />}
+    {webPage && <script type="application/ld+json" set:html={webPage} />}
+    <meta property="og:type" content="website" />
+    {canonical && <meta property="og:url" content={canonical} />}
+    {/*
+     * The card a link to this site shows when it is shared. It is first-party and committed like every
+     * other asset here, and it is absolute because the service drawing the card is not reading it from
+     * this page's own address.
+     */}
+    <meta property="og:image" content={socialCard} />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="FisheriesSuccession · fisheriessuccession.eu" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={socialCard} />
+    <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" type="image/x-icon" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="theme-color" content="#f2f7f9" />
+    {goatCounterEndpoint && <script is:inline defer data-goatcounter={goatCounterEndpoint} src="/goatcounter-minimal.js"></script>}
+  </head>
+  <body class="min-h-screen flex flex-col">
+    <a
+      href="#content"
+      class="sr-only focus:not-sr-only focus:absolute focus:z-10 focus:m-3 focus:rounded-sm focus:bg-card focus:px-4 focus:py-3 focus:text-brand-strong"
+    >
+      {words(language).skip}
+    </a>
+    <Header current={current} language={language} search={search} />
+    <main id="content" class="flex-1">
+      <slot />
+    </main>
+    <Footer language={language} current={current} />
+  </body>
+</html>

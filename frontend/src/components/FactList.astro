@@ -1,0 +1,48 @@
+---
+/**
+ * The structured facts of a record: one fact per row, each with the icon of what it is about, its name
+ * in small bold type, and the answer under it.
+ *
+ * The label sits above the value rather than beside it. Several of these names run past fifty characters
+ * once translated — "Date la plus récente affichée sur la page officielle" — and a fixed label column
+ * wraps those into four lines against a value of two words. Stacked, every row is the same shape at any
+ * width, which is what lets the panel sit in a column of its own beside the text.
+ *
+ * The icon is not decoration: a reader scanning for what a thing costs, or where it applies, finds the
+ * row by its mark before reading a word of it. A fact the record does not have is not shown — a label
+ * with "unknown" beside it adds a line without adding an answer, and the record already says what it
+ * does not know in its own words.
+ *
+ * `wide` is for a record with no text sections, where the panel is the whole body of the page: the
+ * rows then flow into two or three columns, because one narrow column left most of a wide screen
+ * empty and made a short record look long.
+ */
+import { Icon } from "astro-icon/components";
+
+type Row = { label: string; value: string; icon: string; datetime?: string; href?: string };
+
+type Props = { rows: readonly Row[]; wide?: boolean };
+const { rows, wide = false } = Astro.props;
+---
+
+<dl class:list={["mt-5", wide ? "grid gap-x-8 sm:grid-cols-2 lg:grid-cols-3" : "divide-y divide-line"]}>
+  {rows.map(({ label, value, icon, datetime, href }) => (
+    <div class:list={[wide ? "border-t border-line py-3" : "py-3 first:pt-0 last:pb-0"]}>
+      <dt class="meta flex items-center gap-1.5 font-bold">
+        <Icon name={icon} aria-hidden="true" class="size-5 shrink-0" />
+        {label}
+      </dt>
+      <dd class="mt-1">
+        {href ? (
+          <a href={href} class="inline-flex min-h-(--spacing-target) items-center">
+            {value}
+          </a>
+        ) : datetime ? (
+          <time datetime={datetime}>{value}</time>
+        ) : (
+          value
+        )}
+      </dd>
+    </div>
+  ))}
+</dl>
