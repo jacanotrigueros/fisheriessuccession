@@ -1,0 +1,10 @@
+# A blank issue is almost always a question, and a question has somewhere better to go than a tracker
+# whose job is to carry evidence.
+blank_issues_enabled: false
+contact_links:
+  - name: A question about the project, or about using the data
+    url: https://fisheriessuccession.eu/about/
+    about: Project scope, methods, licensing, and the status of the public contact channel.
+  - name: Something that should not be reported in public
+    url: https://github.com/jacanotrigueros/fisheriessuccession/security/policy
+    about: A vulnerability, or anything that would expose somebody. SECURITY.md says how.
