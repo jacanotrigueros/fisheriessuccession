@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "ES",
+    "region": "illes-balears"
+  },
+  "language": "es",
+  "updatedOn": "2026-11-30",
+  "context": [
+    "La división territorial de Illes Balears sirve para investigar recursos específicos y no supone que exista una ayuda o un permiso transferible.",
+    "Los permisos de buque, las autorizaciones acuícolas y la propiedad del negocio son cuestiones diferentes: no se presume la transferencia automática de ninguno."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "es-illes-balears-pesca",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Illes Balears pesca marítima profesional transmisión permiso buque pesca cambio de titular 2026"
+    },
+    {
+      "id": "es-illes-balears-acuicultura",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Illes Balears acuicultura piscifactoría concesión cambio titular autorización actividad instalación"
+    },
+    {
+      "id": "es-illes-balears-fempa",
+      "kinds": ["FINANCIAL_SUPPORT", "OFFICIAL_PORTAL"],
+      "query": "Illes Balears ayudas FEMPA 2026 primera adquisición pesca profesional nuevos acuicultores convocatoria"
+    }
+  ],
+  "leads": [
+    {
+      "id": "es-balears-aqua-law",
+      "name": "Ley 6/2013, de pesca marítima, marisqueo y acuicultura en las Illes Balears",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12688",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Artículos 81 a 83 del texto consolidado informativo: regulación autonómica de cultivos marinos, declaración responsable y títulos adicionales para ocupación demanial. No acredita transmisión automática; identificar procedimiento específico y competencias insulares. Cumplir atribución del BOE.",
+      "foundBy": "es-illes-balears-acuicultura",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Preparadas búsquedas por territorio y actividad profesional. No se han admitido nuevas fichas sin lectura oficial, examen del ámbito y derechos de reutilización."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Barrido dirigido de fuente institucional; se conservan los estados anteriores y se documentan las comprobaciones pendientes. No se considera cerrada la investigación territorial ni se incorpora una ficha a la edición."
+    }
+  ]
+}

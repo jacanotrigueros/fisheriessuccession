@@ -1,0 +1,178 @@
+{
+  "schemaId": "country-snapshot",
+  "schemaVersion": "1.0.0",
+  "edition": "2026",
+  "country": "ES",
+  "officialName": "España",
+  "published": "2026-12-04",
+  "summary": "Esta edición recoge la licencia de pesca y el registro de barcos del Estado, los títulos profesionales, el secretariado de relevo generacional y el marco europeo para la primera compra de un barco. Galicia y Andalucía tienen fichas propias.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "Se leyó en un navegador el texto original del Real Decreto 36/2014 en el BOE el 11 de noviembre de 2026; no se comparó con su texto consolidado. No se revisaron las cuotas ni los censos de flota. El 4 de diciembre de 2026 se leyeron en un navegador las páginas del Ministerio sobre licencias, registro de la flota y relevo generacional.",
+    "methods": [
+      {
+        "method": "OFFICIAL_GAZETTE",
+        "detail": "https://www.boe.es/eli/es/rd/2014/01/24/36"
+      },
+      {
+        "method": "WEB_SEARCH",
+        "detail": "Búsqueda del 28 de noviembre de 2026 con dos modelos independientes"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.mapa.gob.es/es/pesca/temas/relevo-generacional"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "es",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "claude-1",
+        "tool": "CLAUDE",
+        "model": "claude-opus-5-5",
+        "processedAt": "2026-11-14",
+        "promptVersion": "1.0.0"
+      },
+      {
+        "id": "claude-2",
+        "tool": "CLAUDE",
+        "model": "claude-opus-5-5",
+        "processedAt": "2026-12-04",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "es-titulos-profesionales-pesca",
+      "generatorId": "claude-1",
+      "name": "Títulos profesionales del sector pesquero (Real Decreto 36/2014)",
+      "kind": "TRAINING",
+      "status": "UNKNOWN",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministerio de Agricultura, Alimentación y Medio Ambiente (departamento que firmó el real decreto en 2014)",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Fija qué títulos profesionales existen para trabajar a bordo de los barcos de pesca españoles: capitán de pesca, patrón de altura, patrón de litoral, patrón costero polivalente, patrón local de pesca, marinero pescador, mecánico mayor naval y mecánico naval.",
+      "whoCanUseIt": "Quien quiera trabajar a bordo de un barco de pesca español como capitán, jefe de máquinas, oficial o marinero necesita un título en vigor. En barcos de más de 24 metros, toda la tripulación necesita además el certificado de formación básica.",
+      "howToAccess": "Consulta el texto del real decreto y comprueba qué título corresponde al puesto y al buque. Esta edición recoge el texto original.",
+      "accessUrl": "https://www.boe.es/eli/es/rd/2014/01/24/36",
+      "sources": [
+        {
+          "url": "https://www.boe.es/eli/es/rd/2014/01/24/36",
+          "title": "Real Decreto 36/2014, de 24 de enero, por el que se regulan los títulos profesionales del sector pesquero",
+          "consultedOn": "2026-11-11",
+          "quotes": [
+            "Para ejercer profesionalmente a bordo de los buques pesqueros españoles como capitán, jefe de máquinas, oficial o marinero se deberá poseer un título en vigor.",
+            "Los títulos profesionales de pesca en España serán los siguientes",
+            "El certificado de Formación básica, regulado en la regla VI/1 del Convenio STCW, será además obligatorio para todos los miembros de la tripulación de los buques pesqueros mayores de 24 metros de eslora."
+          ]
+        }
+      ],
+      "notes": "El estado es desconocido porque se leyó el texto original de 2014, no su versión consolidada, que diría si se ha modificado."
+    },
+    {
+      "id": "es-licencia-comunitaria-pesca",
+      "generatorId": "claude-2",
+      "name": "Licencia comunitaria de pesca de un barco",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministerio de Agricultura, Pesca y Alimentación",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Autoriza a un armador a la pesca marítima con un barco concreto de la lista 3ª. La licencia va unida al barco y no se puede transmitir por separado.",
+      "whoCanUseIt": "Armadores de barcos de la lista 3ª que estén de alta en la Sección 1 del Registro General de la Flota Pesquera.",
+      "howToAccess": "El Ministerio expide la primera licencia al registrar el barco. El nuevo armador tiene que comunicar el cambio al Ministerio.",
+      "accessUrl": "https://www.mapa.gob.es/es/pesca/temas/control-inspeccion-lucha-pesca-ilegal/licencias-autorizaciones-permisos-pesca",
+      "notes": "Esta ficha trata solo de la licencia estatal. Los permisos que dependan de la comunidad autónoma se comprueban aparte.",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://www.mapa.gob.es/es/pesca/temas/control-inspeccion-lucha-pesca-ilegal/licencias-autorizaciones-permisos-pesca",
+          "title": "Licencias, autorizaciones y permisos de pesca",
+          "consultedOn": "2026-12-04",
+          "quotes": [
+            "vinculada a un buque de la lista 3ª, que habilita a un armador al ejercicio de la actividad de pesca marítima",
+            "La licencia es inherente al buque y no es posible su transmisión de forma separada a los mismos.",
+            "En caso de cambio de armador, el nuevo armador deberá comunicarlo al Ministerio de Agricultura, Pesca y Alimentación a efectos del conocimiento de la subrogación en el uso de la licencia.",
+            "Cuando un buque pesquero de la lista 3ª de pabellón español es dado de alta en el Registro General de la Flota Pesquera",
+            "Estar en situación de alta en la Sección 1 del Registro General de la Flota Pesquera"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-registro-flota-pesquera",
+      "generatorId": "claude-2",
+      "name": "Consulta del Registro General de la Flota Pesquera",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministerio de Agricultura, Pesca y Alimentación",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Permite consultar los datos de cada barco de pesca: eslora, arqueo, potencia, censo por modalidad, puerto base y situación registral.",
+      "howToAccess": "La consulta se abre desde la página del Ministerio.",
+      "accessUrl": "https://www.mapa.gob.es/es/pesca/temas/registro-flota",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://www.mapa.gob.es/es/pesca/temas/registro-flota",
+          "title": "Registro general de la flota pesquera",
+          "consultedOn": "2026-12-04",
+          "quotes": [
+            "se puede consultar información de cada buque de pesca y buque auxiliar, respecto a sus dimensiones (eslora total), su capacidad en términos de arqueo GT y potencia en kW, censo por modalidad, puerto base y situación registral.",
+            "Acceso al Registro general de la flota pesquera"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-secretariado-relevo-pesca",
+      "generatorId": "claude-2",
+      "name": "Secretariado de relevo generacional en la pesca y la acuicultura",
+      "kind": "ADVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministerio de Agricultura, Pesca y Alimentación",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Informa sobre el relevo generacional en la pesca y la acuicultura, envía un boletín y recibe peticiones y sugerencias.",
+      "howToAccess": "Se contacta por correo electrónico o postal. La página también tiene un formulario de inscripción.",
+      "accessUrl": "https://www.mapa.gob.es/es/pesca/temas/relevo-generacional",
+      "contactPoints": [
+        {
+          "channel": "EMAIL",
+          "label": "Secretariado de relevo generacional",
+          "value": "bzn-relevopesca@mapa.es",
+          "sourceUrl": "https://www.mapa.gob.es/es/pesca/temas/relevo-generacional"
+        }
+      ],
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://www.mapa.gob.es/es/pesca/temas/relevo-generacional",
+          "title": "Relevo generacional",
+          "consultedOn": "2026-12-04",
+          "quotes": [
+            "Puede contactar con el secretariado de relevo generacional en el sector pesquero y acuícola para suscribirse al flash informativo, recibir información o enviarnos peticiones y sugerencias",
+            "Formulario de inscripción",
+            "bzn-relevopesca@mapa.es"
+          ]
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "limitations": [
+    "Solo Galicia y Andalucía tienen recursos regionales en esta edición; el resto de comunidades siguen pendientes.",
+    "No se han revisado cuotas ni censos de flota."
+  ]
+}

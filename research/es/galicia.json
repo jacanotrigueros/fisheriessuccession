@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "ES",
+    "region": "galicia"
+  },
+  "language": "es",
+  "updatedOn": "2026-12-04",
+  "context": [
+    "El camino de quien compra un barco de pesca que ya trabaja en Galicia pasa por la Consellería do Mar: la transmisión del permiso de explotación junto con el barco (PE401E), el traslado de un permiso a otro barco, que es otro mecanismo (PE401C), la ayuda a la primera adquisición (PE119A) y la formación para los títulos.",
+    "Las fichas de la sede electrónica están en gallego; se citan en gallego.",
+    "El aviso legal de sede.xunta.gal limita los enlaces a su página principal y reserva otros usos a una autorización expresa (config/source-terms.json). Hasta que la Xunta autorice, los recursos que descansan en sus fichas no se publican. La edición completa con el camino en siete pasos quedó en develop@708ada5, data/editions/2026-11-galicia.json, para restaurarla cuando llegue la autorización."
+  ],
+  "portals": [
+    {
+      "name": "Sede electrónica da Xunta de Galicia",
+      "url": "https://sede.xunta.gal/",
+      "what": "Fichas de procedimiento de la Consellería do Mar: transmisión y traslado del permiso de explotación, ayudas a la primera adquisición."
+    },
+    {
+      "name": "Portal da Consellería do Mar — Formación",
+      "url": "https://mar.xunta.gal/es/formacion",
+      "what": "Centros de enseñanza náutico-pesquera, convocatorias de cursos y exámenes."
+    }
+  ],
+  "openData": [],
+  "queries": [
+    {
+      "id": "galicia-traspaso-permiso",
+      "kinds": ["SUCCESSION_SERVICE"],
+      "query": "traspaso permiso explotación barco pesquero Galicia"
+    },
+    {
+      "id": "galicia-primera-adquisicion",
+      "kinds": ["FINANCIAL_SUPPORT"],
+      "query": "primera adquisición buque pesquero ayudas 2026 Galicia"
+    },
+    {
+      "id": "galicia-formacion-mar",
+      "kinds": ["TRAINING"],
+      "query": "Consellería do Mar formación títulos náutico-pesqueros centros"
+    },
+    {
+      "id": "es-galicia-acuicultura-concesiones",
+      "kinds": ["POLICY"],
+      "query": "Galicia ley pesca acuicultura transmisión concesiones mortis causa BOE"
+    }
+  ],
+  "leads": [
+    {
+      "id": "galicia-pe401e",
+      "name": "PE401E — Transmisión do permiso de explotación para embarcacións",
+      "url": "https://sede.xunta.gal/detalle-procedemento?codtram=PE401E",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Real y central para la tarea: la transmisión del permiso se pide junto con la transferencia del barco y tras la conformidad territorial. El aviso legal de sede.xunta.gal no permite enlazar sus fichas y reserva otros usos a autorización; se publicará si la Xunta lo autoriza.",
+      "foundBy": "galicia-traspaso-permiso",
+      "checkedOn": "2026-11-11"
+    },
+    {
+      "id": "galicia-pe401c",
+      "name": "PE401C — Traslado do permiso de explotación para embarcación",
+      "url": "https://sede.xunta.gal/detalle-procedemento?codtram=PE401C",
+      "kind": "OTHER",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Mecanismo distinto de la compra: el titular lleva su permiso a otro barco por pérdida, desplazamiento o sustitución. Mismo motivo de no publicación que PE401E.",
+      "foundBy": "galicia-traspaso-permiso",
+      "checkedOn": "2026-11-11"
+    },
+    {
+      "id": "galicia-pe119a",
+      "name": "PE119A — Axudas destinadas á primeira adquisición dun buque de pesca",
+      "url": "https://sede.xunta.gal/detalle-procedemento?ano=2026&codtram=PE119A&numpub=1",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Convocatoria 2026 del 6 de enero al 5 de febrero de 2026, cerrada al leerla; ayudas concedidas publicadas por resolución de 24 de septiembre de 2026. Mismo motivo de no publicación que PE401E. La misma ayuda se publica desde la orden de fempa.xunta.gal, cuyo aviso legal permite reutilizarla.",
+      "foundBy": "galicia-primera-adquisicion",
+      "checkedOn": "2026-11-11"
+    },
+    {
+      "id": "galicia-formacion-mar",
+      "name": "Formación náutico-pesquera de la Consellería do Mar",
+      "url": "https://mar.xunta.gal/es/formacion/centros-de-ensenanza",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "resourceId": "galicia-formacion-nautico-pesquera",
+      "reason": "Operativa: convocatorias, listas y exámenes de 2026 publicados; el aviso legal del portal permite reutilizar citando la fuente.",
+      "foundBy": "galicia-formacion-mar",
+      "checkedOn": "2026-11-11"
+    },
+    {
+      "id": "es-galicia-aqua-concessions-law",
+      "name": "Ley 11/2008, de pesca de Galicia: transmisión de concesiones acuícolas",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-805",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Texto consolidado informativo: artículo 54 exige autorización previa de la consejería, comprobación de requisitos del adquirente y escritura pública; la ley también prevé transmisiones mortis causa. Verificar modalidad concreta, normativa de desarrollo y atribución del BOE. No reabrir ni sustituir los tres trámites de sede.xunta.gal bloqueados sin permiso.",
+      "foundBy": "es-galicia-acuicultura-concesiones",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "lead-galicia-primera-adquisicion-buque",
+      "name": "Ayuda a la primera compra de un barco de pesca (PE119A)",
+      "url": "https://fempa.xunta.gal/sites/default/files/axudas/AnuncioG0427-111225-0001_es.pdf",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "resourceId": "galicia-primera-adquisicion-buque",
+      "reason": "Página oficial leída entera; su aviso legal permite reutilizar citando la fuente.",
+      "foundBy": "galicia-primera-adquisicion",
+      "checkedOn": "2026-12-04"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-14",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Primera edición de pesca sobre lecturas en navegador del 11 de noviembre de 2026. Tres fichas de la sede quedan NOT_PUBLISHABLE a la espera de autorización de la Xunta; se admite la formación de la Consellería do Mar."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Barrido dirigido de fuente institucional; se conservan los estados anteriores y se documentan las comprobaciones pendientes. No se considera cerrada la investigación territorial ni se incorpora una ficha a la edición."
+    },
+    {
+      "date": "2026-12-04",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Revisión de las respuestas de búsqueda del 28 de noviembre: se leyeron las páginas y se admitieron las fichas con citas y condiciones de uso comprobadas."
+    }
+  ]
+}

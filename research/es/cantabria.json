@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "ES",
+    "region": "cantabria"
+  },
+  "language": "es",
+  "updatedOn": "2026-11-30",
+  "context": [
+    "La división territorial de Cantabria sirve para investigar recursos específicos y no supone que exista una ayuda o un permiso transferible.",
+    "Los permisos de buque, las autorizaciones acuícolas y la propiedad del negocio son cuestiones diferentes: no se presume la transferencia automática de ninguno."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "es-cantabria-pesca",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Cantabria pesca marítima profesional transmisión permiso buque pesca cambio de titular 2026"
+    },
+    {
+      "id": "es-cantabria-acuicultura",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Cantabria acuicultura piscifactoría concesión cambio titular autorización actividad instalación"
+    },
+    {
+      "id": "es-cantabria-fempa",
+      "kinds": ["FINANCIAL_SUPPORT", "OFFICIAL_PORTAL"],
+      "query": "Cantabria ayudas FEMPA 2026 primera adquisición pesca profesional nuevos acuicultores convocatoria"
+    }
+  ],
+  "leads": [
+    {
+      "id": "es-cantabria-aqua-title-change",
+      "name": "Ley 1/2021, de Pesca Marítima, Marisqueo y Acuicultura de Cantabria, artículo 52",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-8105",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Texto consolidado informativo: solicitud de cambio de titularidad ante consejería de acuicultura, unidad indivisible y autorización experimental intransmisible; plazo de resolución de un mes y silencio desestimatorio. Verificar trámite y aplicación vigente, contrato de acuicultura y atribución BOE.",
+      "foundBy": "es-cantabria-acuicultura",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Preparadas búsquedas por territorio y actividad profesional. No se han admitido nuevas fichas sin lectura oficial, examen del ámbito y derechos de reutilización."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Barrido dirigido; se registran los resultados y limitaciones de acceso o reutilización en cada pista. No se considera cerrada la investigación territorial ni se incorpora una ficha a la edición."
+    }
+  ]
+}

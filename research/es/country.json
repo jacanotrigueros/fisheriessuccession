@@ -1,0 +1,199 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "COUNTRY",
+    "country": "ES"
+  },
+  "language": "es",
+  "updatedOn": "2026-12-04",
+  "context": [
+    "Los títulos profesionales para trabajar a bordo los regula el Estado; los trámites sobre el barco y su permiso de explotación y las ayudas a la primera compra son autonómicos.",
+    "La propiedad del barco, el permiso de explotación, el traslado de un permiso a otro barco, los derechos de flota y las ayudas con plazo son cosas distintas: nunca se supone que la transmisión de una arrastre a las demás.",
+    "La pesca marítima profesional, la pesca continental profesional, el marisqueo y la acuicultura exigen comprobaciones de ámbito distintas; la existencia de una comunidad autónoma no acredita una ayuda o una licencia transferible."
+  ],
+  "portals": [
+    {
+      "name": "Agencia Estatal Boletín Oficial del Estado",
+      "url": "https://www.boe.es/",
+      "what": "Legislación estatal sobre títulos profesionales del sector pesquero."
+    },
+    {
+      "name": "MAPA — Fondo Europeo Marítimo, de Pesca y de Acuicultura",
+      "url": "https://www.mapa.gob.es/es/pesca/temas/fondos-europeos/fempa",
+      "what": "Información pública del programa FEMPA y de sus instrumentos, que requieren comprobar cada convocatoria concreta."
+    },
+    {
+      "name": "MAPA — Gestión administrativa de la acuicultura por comunidad autónoma",
+      "url": "https://www.mapa.gob.es/es/pesca/temas/acuicultura/datos-practicos/gestion-administrativa",
+      "what": "Directorio estatal de trámites de autorización acuícola diferenciados por comunidad autónoma y por acuicultura marina o continental."
+    },
+    {
+      "name": "Comisión Europea — Información nacional sobre acuicultura",
+      "url": "https://aquaculture.ec.europa.eu/country-information/spain",
+      "what": "Punto de partida para contrastar autoridades nacionales, legislación y procedimientos acuícolas."
+    }
+  ],
+  "openData": [],
+  "queries": [
+    {
+      "id": "es-titulos-pesca",
+      "kinds": ["TRAINING"],
+      "query": "Real Decreto 36/2014 títulos profesionales sector pesquero"
+    },
+    {
+      "id": "es-fempa-primera-compra-2026",
+      "kinds": ["FINANCIAL_SUPPORT"],
+      "query": "España FEMPA 2026 primera adquisición buque pesca jóvenes pescadores ayudas convocatoria comunidades autónomas"
+    },
+    {
+      "id": "es-acuicultura-traspaso",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "España cesión explotación acuícola transmisión autorización cultivo piscifactoría viveros concesión cambio titular"
+    },
+    {
+      "id": "es-pesca-continental-profesional",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "España pesca continental profesional licencia explotación comercial transmisión derechos ríos embalses"
+    },
+    {
+      "id": "es-region-fempa-acuicultura",
+      "kinds": ["FINANCIAL_SUPPORT", "OFFICIAL_PORTAL"],
+      "query": "{region} convocatoria FEMPA 2026 pesca profesional acuicultura primera instalación transferencia"
+    }
+  ],
+  "leads": [
+    {
+      "id": "es-rd-36-2014",
+      "name": "Real Decreto 36/2014, títulos profesionales del sector pesquero",
+      "url": "https://www.boe.es/eli/es/rd/2014/01/24/36",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "resourceId": "es-titulos-profesionales-pesca",
+      "reason": "Lo cita la convocatoria PE119A de Galicia como norma de la titulación exigida según el barco.",
+      "foundBy": "es-titulos-pesca",
+      "checkedOn": "2026-11-11"
+    },
+    {
+      "id": "es-mapa-fempa",
+      "name": "MAPA — programa FEMPA 2021-2027",
+      "url": "https://www.mapa.gob.es/es/pesca/temas/fondos-europeos/fempa",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "La página identifica el marco del fondo, pero cada convocatoria, plazo, destinatario y facultad de reutilización de contenidos deben verificarse antes de crear otra ficha.",
+      "foundBy": "es-fempa-primera-compra-2026"
+    },
+    {
+      "id": "es-mapa-acuicultura-tramites",
+      "name": "MAPA — trámites de autorización de acuicultura por comunidad",
+      "url": "https://www.mapa.gob.es/es/pesca/temas/acuicultura/datos-practicos/gestion-administrativa",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "El directorio permite buscar autoridades y procedimientos autonómicos, pero no acredita transmisibilidad de permisos ni servicios específicos de relevo sin consultar el trámite original.",
+      "foundBy": "es-acuicultura-traspaso"
+    },
+    {
+      "id": "es-eu-acuicultura",
+      "name": "Comisión Europea — acuicultura en España",
+      "url": "https://aquaculture.ec.europa.eu/country-information/spain",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "Orientación sobre autoridades y normas; comprobar el documento original y los permisos de cita y enlace antes de publicar.",
+      "foundBy": "es-acuicultura-traspaso"
+    },
+    {
+      "id": "es-rd-1017-2026",
+      "name": "Real Decreto 1017/2026, de 18 de noviembre, por el que se regula el acceso y la gestión de los recursos pesqueros",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24307",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Publicado el 20 de noviembre de 2026, en vigor desde el 21. Regula acceso, transmisiones temporales y definitivas de posibilidades de pesca y sustitución de buques en censos específicos. No equivale a una transmisión automática por compra del buque. Revisar artículos 8 a 11, disposiciones transitorias y pesquerías específicas; el aviso legal del BOE permite reutilización con atribución y condiciones específicas. Falta lectura en navegador/monitor y validación.",
+      "foundBy": "es-titulos-pesca",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "es-rd-1044-2022-flota",
+      "name": "Real Decreto 1044/2022, de ordenación de la flota pesquera",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-23044",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Texto consolidado informativo consultado: artículo 20 sobre actualización de datos y armador, modificado por RD 935/2025; artículo 18.4 exige posibilidades mínimas para expedir licencia tras alta. Verificar actos vigentes y trámite concreto, atribución y fecha de actualización exigidas por el BOE.",
+      "foundBy": "es-titulos-pesca",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "es-mapa-licencias-armador",
+      "name": "Licencias, autorizaciones y permisos de pesca",
+      "url": "https://www.mapa.gob.es/es/pesca/temas/control-inspeccion-lucha-pesca-ilegal/licencias-autorizaciones-permisos-pesca",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "El MAPA indica que el nuevo armador debe comunicar el cambio al Ministerio para conocimiento de la subrogación en el uso de la licencia. No acredita transmisión automática de cuotas o permisos especiales. El aviso del mismo portal permite reutilización con cita y excepciones de terceros. Verificar trámite de comunicación y concordancia con RD 1017/2026.",
+      "foundBy": "es-titulos-pesca",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "es-rd-935-2025-titulos",
+      "name": "Real Decreto 935/2025, modificación de la ordenación de la flota y los títulos profesionales",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-22249",
+      "kind": "TRAINING",
+      "status": "TO_CHECK",
+      "reason": "La norma modifica RD 36/2014 y RD 1044/2022. Revisar la ficha nacional admitida es-titulos-profesionales-pesca, basada en texto original, contra texto consolidado vigente; no crear otra ficha de titulaciones duplicada. Cumplir atribución del BOE.",
+      "foundBy": "es-titulos-pesca",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "lead-es-licencia-comunitaria-pesca",
+      "name": "Licencia comunitaria de pesca de un barco",
+      "url": "https://www.mapa.gob.es/es/pesca/temas/control-inspeccion-lucha-pesca-ilegal/licencias-autorizaciones-permisos-pesca",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "resourceId": "es-licencia-comunitaria-pesca",
+      "reason": "Página oficial leída entera; su aviso legal permite reutilizar citando la fuente.",
+      "foundBy": "es-fempa-primera-compra-2026",
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "lead-es-registro-flota-pesquera",
+      "name": "Consulta del Registro General de la Flota Pesquera",
+      "url": "https://www.mapa.gob.es/es/pesca/temas/registro-flota",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "resourceId": "es-registro-flota-pesquera",
+      "reason": "Página oficial leída entera; su aviso legal permite reutilizar citando la fuente.",
+      "foundBy": "es-fempa-primera-compra-2026",
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "lead-es-secretariado-relevo-pesca",
+      "name": "Secretariado de relevo generacional en la pesca y la acuicultura",
+      "url": "https://www.mapa.gob.es/es/pesca/temas/relevo-generacional",
+      "kind": "ADVICE",
+      "status": "ADMITTED",
+      "resourceId": "es-secretariado-relevo-pesca",
+      "reason": "Página oficial leída entera; su aviso legal permite reutilizar citando la fuente.",
+      "foundBy": "es-fempa-primera-compra-2026",
+      "checkedOn": "2026-12-04"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-14",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Primera edición de pesca: texto original del Real Decreto 36/2014 leído en el BOE el 11 de noviembre de 2026; texto consolidado sin comparar."
+    },
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Ampliada la investigación nacional a acuicultura marina y continental, pesca continental profesional y ayudas FEMPA, conservando la ficha admitida de titulaciones y la investigación previa de Galicia."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Barrido dirigido; se registran los resultados y limitaciones de acceso o reutilización en cada pista. No se considera cerrada la investigación territorial ni se incorpora una ficha a la edición."
+    },
+    {
+      "date": "2026-12-04",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Revisión de las respuestas de búsqueda del 28 de noviembre: se leyeron las páginas y se admitieron las fichas con citas y condiciones de uso comprobadas."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "ES",
+    "region": "region-de-murcia"
+  },
+  "language": "es",
+  "updatedOn": "2026-11-30",
+  "context": [
+    "La división territorial de Región de Murcia sirve para investigar recursos específicos y no supone que exista una ayuda o un permiso transferible.",
+    "Los permisos de buque, las autorizaciones acuícolas y la propiedad del negocio son cuestiones diferentes: no se presume la transferencia automática de ninguno."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "es-region-de-murcia-pesca",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Región de Murcia pesca marítima profesional transmisión permiso buque pesca cambio de titular 2026"
+    },
+    {
+      "id": "es-region-de-murcia-acuicultura",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Región de Murcia acuicultura piscifactoría concesión cambio titular autorización actividad instalación"
+    },
+    {
+      "id": "es-region-de-murcia-fempa",
+      "kinds": ["FINANCIAL_SUPPORT", "OFFICIAL_PORTAL"],
+      "query": "Región de Murcia ayudas FEMPA 2026 primera adquisición pesca profesional nuevos acuicultores convocatoria"
+    }
+  ],
+  "leads": [
+    {
+      "id": "es-murcia-aqua-transfer-5742",
+      "name": "Autorización para la transmisión, cesión o gravamen de autorizaciones y concesiones de cultivos marinos",
+      "url": "https://sede.carm.es/web/pagina?IDCONTENIDO=5742&IDTIPO=240&RASTRO=c%24m40288",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Procedimiento 5742, plazo continuo. Requiere autorización previa para transmisiones inter vivos junto con establecimiento; la herencia exige manifestar voluntad de subrogación en tres meses. Existen restricciones temporales y societarias. Verificar artículo 91 vigente de Ley 2/2007 y términos específicos del host.",
+      "foundBy": "es-region-de-murcia-acuicultura",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Preparadas búsquedas por territorio y actividad profesional. No se han admitido nuevas fichas sin lectura oficial, examen del ámbito y derechos de reutilización."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Barrido dirigido de fuente institucional; se conservan los estados anteriores y se documentan las comprobaciones pendientes. No se considera cerrada la investigación territorial ni se incorpora una ficha a la edición."
+    }
+  ]
+}

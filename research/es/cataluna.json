@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "ES",
+    "region": "cataluna"
+  },
+  "language": "es",
+  "updatedOn": "2026-11-30",
+  "context": [
+    "La división territorial de Cataluña sirve para investigar recursos específicos y no supone que exista una ayuda o un permiso transferible.",
+    "Los permisos de buque, las autorizaciones acuícolas y la propiedad del negocio son cuestiones diferentes: no se presume la transferencia automática de ninguno."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "es-cataluna-pesca",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Cataluña pesca marítima profesional transmisión permiso buque pesca cambio de titular 2026"
+    },
+    {
+      "id": "es-cataluna-acuicultura",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Cataluña acuicultura piscifactoría concesión cambio titular autorización actividad instalación"
+    },
+    {
+      "id": "es-cataluna-fempa",
+      "kinds": ["FINANCIAL_SUPPORT", "OFFICIAL_PORTAL"],
+      "query": "Cataluña ayudas FEMPA 2026 primera adquisición pesca profesional nuevos acuicultores convocatoria"
+    }
+  ],
+  "leads": [
+    {
+      "id": "es-cataluna-aqua-titularidad",
+      "name": "Autorizaciones y comunicaciones relacionadas con cultivos acuícolas",
+      "url": "https://tramits.gencat.cat/es/tramits/tramits-temes/23688-comunicacio-produccions-anuals-cultius-aquicoles?category=72d38928-a82c-11e3-a972-000c29052e2c&moda=6",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "La página distingue concesión en dominio público y autorización en otros supuestos; exige autorización previa del cambio de titularidad y enlaza declaraciones de titular actual y nuevo. La modalidad recuperada también contiene comunicación de producción anual: localizar modalidad exacta de transmisión. Aviso legal favorable a reutilización condicionada, salvo licencia específica; verificar fecha y enlace.",
+      "foundBy": "es-cataluna-acuicultura",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Preparadas búsquedas por territorio y actividad profesional. No se han admitido nuevas fichas sin lectura oficial, examen del ámbito y derechos de reutilización."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Barrido dirigido; se registran los resultados y limitaciones de acceso o reutilización en cada pista. No se considera cerrada la investigación territorial ni se incorpora una ficha a la edición."
+    }
+  ]
+}

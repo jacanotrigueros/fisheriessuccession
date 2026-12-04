@@ -1,0 +1,67 @@
+{
+  "schemaId": "eu-snapshot",
+  "schemaVersion": "1.0.0",
+  "edition": "2026",
+  "officialName": "European Union",
+  "published": "2026-11-14",
+  "summary": "The EU sets the common rule that allows public support for a fisher’s first acquisition of a fishing vessel, in the regulation of the European Maritime, Fisheries and Aquaculture Fund. Nobody applies to it at EU level: support is granted through national or regional calls that apply it.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "Article 17 of Regulation (EU) 2021/1139 was read on EUR-Lex in a browser on 11 November 2026. The Commission's 2026 proposal to simplify fisheries funding and its long-term vision for the sector are proposals or intentions, not operating instruments, and were not added.",
+    "methods": [
+      {
+        "method": "OFFICIAL_GAZETTE",
+        "detail": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32021R1139"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "en",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "claude-1",
+        "tool": "CLAUDE",
+        "model": "claude-opus-5-5",
+        "processedAt": "2026-11-14",
+        "promptVersion": "1.0.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "eu-emfaf-first-vessel-acquisition",
+      "generatorId": "claude-1",
+      "name": "EMFAF support for the first acquisition of a fishing vessel",
+      "kind": "POLICY",
+      "status": "UNKNOWN",
+      "scope": {
+        "level": "EU"
+      },
+      "operator": "European Union",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "The rule that allows the European Maritime, Fisheries and Aquaculture Fund to support the first acquisition of a fishing vessel, or of part of one, as an exception to its general ban on supporting the acquisition of vessels.",
+      "whoCanUseIt": "According to the regulation, natural persons of 40 or under on the day they apply, who have worked at least five years as a fisher or have an adequate qualification; also legal entities wholly owned by such persons, and several such persons buying a vessel together. The vessel itself must also meet conditions on fleet segment, length and years in the fleet register.",
+      "howToAccess": "It is not applied for at EU level. Support exists only where a national or regional call applies this article, with its own dates and conditions.",
+      "accessUrl": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32021R1139",
+      "sources": [
+        {
+          "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32021R1139",
+          "title": "EMFAF regulation on EUR-Lex (Spanish text)",
+          "consultedOn": "2026-11-11",
+          "quotes": [
+            "Como excepción a lo dispuesto en el artículo 13, letra c), el FEMPA podrá apoyar la primera adquisición de un buque de pesca o la adquisición de su propiedad parcial.",
+            "no tengan más de 40 años de edad en la fecha de presentación de la solicitud de apoyo, y",
+            "hayan trabajado al menos cinco años como pescador o hayan adquirido una cualificación adecuada."
+          ]
+        }
+      ],
+      "notes": "The status is unknown because the page read is the regulation’s text, not a page showing current operation; whether a call is open is always a national or regional question."
+    }
+  ],
+  "news": [],
+  "limitations": [
+    "The regulation describes what may be supported; eligibility, amounts and application routes are set by each national or regional call.",
+    "The Commission's 2026 proposal to simplify support for ownership transfer is a proposal, not an instrument, and is not listed."
+  ]
+}
