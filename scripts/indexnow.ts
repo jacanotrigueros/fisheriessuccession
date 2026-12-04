@@ -12,7 +12,7 @@
 import { isEntryPoint, runMain } from "../src/paths.ts";
 
 export const INDEXNOW_KEY = "c1f0a9d2b7e44c6f8d35e0a6719b2c84";
-export const SITE = "https://fisheriessuccession.eu";
+export const SITE = "https://www.fisheriessuccession.eu";
 const ENDPOINT = "https://api.indexnow.org/indexnow";
 /** The protocol accepts up to 10,000 URLs in one request. */
 const BATCH = 10_000;

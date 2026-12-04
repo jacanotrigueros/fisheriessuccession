@@ -20,7 +20,7 @@ test("a submission names this site and only its pages", () => {
   const urls = sitemapUrls(xml);
   assert.deepEqual(urls, [`${SITE}/`, `${SITE}/fr/`], "a URL of another host would make the engines refuse the whole request");
   const body = submission(urls);
-  assert.equal(body.host, "fisheriessuccession.eu");
+  assert.equal(body.host, "www.fisheriessuccession.eu");
   assert.equal(body.keyLocation, `${SITE}/${INDEXNOW_KEY}.txt`);
 });
 
