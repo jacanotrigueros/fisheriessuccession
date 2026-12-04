@@ -1,0 +1,290 @@
+{
+  "schemaVersion": "1.0.0",
+  "frozenOn": "2026-11-30",
+  "principle": "EU and country layers follow independently verified fisheries and aquaculture sources. Subnational units are provisional geographic research scaffolding, not proof of coverage, competence or publication. Spain retains its documented fisheries model (17 autonomous communities plus Ceuta and Melilla); archipelagos and fishing grounds are scoped per source. A hub is a navigation/aggregation grouping, not necessarily a competent authority. Only evidenced professional fishing and aquaculture instruments may create published regional content. Recreational fishing is out of scope.",
+  "jurisdictions": {
+    "EU": {
+      "name": "European Union",
+      "lang": "en",
+      "hubLabel": "European Union",
+      "leafLevel": "supranational",
+      "leafLabel": "European Union",
+      "sources": [],
+      "rationale": "The European Union provides the shared fisheries framework. This layer has no subnational units. National and regional calls are documented where the responsible authority publishes them.",
+      "hubs": [],
+      "regions": []
+    },
+    "ES": {
+      "name": "España",
+      "lang": "es",
+      "hubLabel": "Comunidades y ciudades autónomas",
+      "leafLevel": "comunidad o ciudad autónoma",
+      "leafLabel": "Comunidades y ciudades autónomas",
+      "sources": [
+        {
+          "url": "https://www.ine.es/daco/daco42/codmun/cod_ccaa_provincia.htm",
+          "authority": "Instituto Nacional de Estadística",
+          "purpose": "Relación oficial de 17 comunidades y dos ciudades autónomas."
+        },
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-7052",
+          "authority": "Boletín Oficial del Estado",
+          "purpose": "Pesca marítima exterior y reparto de competencias sobre aguas interiores y ordenación del sector."
+        },
+        {
+          "url": "https://www.mapa.gob.es/es/pesca/temas/planes-de-gestion-y-recuperacion-de-especies/pesquerias-nacionales",
+          "authority": "Secretaría General de Pesca",
+          "purpose": "Caladeros de gestión estatal, diferenciados de los ámbitos administrativos del directorio."
+        },
+        {
+          "url": "https://ficheiros-web.xunta.gal/transparencia/organigrama/mar-organigrama-gal.pdf",
+          "authority": "Xunta de Galicia",
+          "purpose": "Departamentos territoriales de la Consellería do Mar dentro de Galicia."
+        },
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12688",
+          "authority": "Boletín Oficial del Estado",
+          "purpose": "Marco de la pesca marítima y la formación pesquera de las Illes Balears."
+        },
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-15138#a131",
+          "authority": "Boletín Oficial del Estado",
+          "purpose": "Estatuto de Canarias, artículo 131: competencias autonómicas en materia de aguas interiores y ordenación del sector pesquero."
+        }
+      ],
+      "rationale": "Se muestran las 17 comunidades y las dos ciudades autónomas. La navegación distingue costa peninsular, archipiélagos, ciudades autónomas y comunidades de interior. Son categorías de navegación geográfica: la competencia se comprueba en la fuente de cada recurso. La Ley 5/2023 distingue la pesca marítima en aguas exteriores de las competencias autonómicas sobre pesca en aguas interiores y ordenación del sector. Los caladeros estatales pueden cruzar límites autonómicos y forman parte del ámbito de cada medida. Cada comunidad insular conserva una sola página. En Galicia la Consellería do Mar tiene departamentos territoriales, pero la formación de esta edición se documenta para toda Galicia. Se añadirá detalle geográfico al recurso si lo exige su fuente.",
+      "hubs": [
+        {
+          "slug": "andalucia",
+          "name": "Andalucía",
+          "members": ["andalucia"]
+        },
+        {
+          "slug": "asturias",
+          "name": "Principado de Asturias",
+          "members": ["asturias"]
+        },
+        {
+          "slug": "cantabria",
+          "name": "Cantabria",
+          "members": ["cantabria"]
+        },
+        {
+          "slug": "cataluna",
+          "name": "Cataluña",
+          "members": ["cataluna"]
+        },
+        {
+          "slug": "comunitat-valenciana",
+          "name": "Comunitat Valenciana",
+          "members": ["comunitat-valenciana"]
+        },
+        {
+          "slug": "galicia",
+          "name": "Galicia",
+          "members": ["galicia"]
+        },
+        {
+          "slug": "pais-vasco",
+          "name": "País Vasco",
+          "members": ["pais-vasco"]
+        },
+        {
+          "slug": "region-de-murcia",
+          "name": "Región de Murcia",
+          "members": ["region-de-murcia"]
+        },
+        {
+          "slug": "canarias",
+          "name": "Canarias",
+          "members": ["canarias"]
+        },
+        {
+          "slug": "illes-balears",
+          "name": "Illes Balears",
+          "members": ["illes-balears"]
+        },
+        {
+          "slug": "ceuta",
+          "name": "Ceuta",
+          "members": ["ceuta"]
+        },
+        {
+          "slug": "melilla",
+          "name": "Melilla",
+          "members": ["melilla"]
+        },
+        {
+          "slug": "aragon",
+          "name": "Aragón",
+          "members": ["aragon"]
+        },
+        {
+          "slug": "castilla-la-mancha",
+          "name": "Castilla-La Mancha",
+          "members": ["castilla-la-mancha"]
+        },
+        {
+          "slug": "castilla-y-leon",
+          "name": "Castilla y León",
+          "members": ["castilla-y-leon"]
+        },
+        {
+          "slug": "comunidad-de-madrid",
+          "name": "Comunidad de Madrid",
+          "members": ["comunidad-de-madrid"]
+        },
+        {
+          "slug": "extremadura",
+          "name": "Extremadura",
+          "members": ["extremadura"]
+        },
+        {
+          "slug": "la-rioja",
+          "name": "La Rioja",
+          "members": ["la-rioja"]
+        },
+        {
+          "slug": "navarra",
+          "name": "Comunidad Foral de Navarra",
+          "members": ["navarra"]
+        }
+      ],
+      "regions": [
+        {
+          "slug": "andalucia",
+          "name": "Andalucía",
+          "inPhrase": "en Andalucía",
+          "parentHub": "andalucia",
+          "kind": "coastal-community"
+        },
+        {
+          "slug": "asturias",
+          "name": "Principado de Asturias",
+          "inPhrase": "en Principado de Asturias",
+          "parentHub": "asturias",
+          "kind": "coastal-community"
+        },
+        {
+          "slug": "cantabria",
+          "name": "Cantabria",
+          "inPhrase": "en Cantabria",
+          "parentHub": "cantabria",
+          "kind": "coastal-community"
+        },
+        {
+          "slug": "cataluna",
+          "name": "Cataluña",
+          "inPhrase": "en Cataluña",
+          "parentHub": "cataluna",
+          "kind": "coastal-community"
+        },
+        {
+          "slug": "comunitat-valenciana",
+          "name": "Comunitat Valenciana",
+          "inPhrase": "en la Comunitat Valenciana",
+          "parentHub": "comunitat-valenciana",
+          "kind": "coastal-community"
+        },
+        {
+          "slug": "galicia",
+          "name": "Galicia",
+          "inPhrase": "en Galicia",
+          "parentHub": "galicia",
+          "kind": "coastal-community"
+        },
+        {
+          "slug": "pais-vasco",
+          "name": "País Vasco",
+          "inPhrase": "en el País Vasco",
+          "parentHub": "pais-vasco",
+          "kind": "coastal-community"
+        },
+        {
+          "slug": "region-de-murcia",
+          "name": "Región de Murcia",
+          "inPhrase": "en la Región de Murcia",
+          "parentHub": "region-de-murcia",
+          "kind": "coastal-community"
+        },
+        {
+          "slug": "canarias",
+          "name": "Canarias",
+          "inPhrase": "en Canarias",
+          "parentHub": "canarias",
+          "kind": "island-community"
+        },
+        {
+          "slug": "illes-balears",
+          "name": "Illes Balears",
+          "inPhrase": "en las Illes Balears",
+          "parentHub": "illes-balears",
+          "kind": "island-community"
+        },
+        {
+          "slug": "ceuta",
+          "name": "Ceuta",
+          "inPhrase": "en Ceuta",
+          "parentHub": "ceuta",
+          "kind": "autonomous-city"
+        },
+        {
+          "slug": "melilla",
+          "name": "Melilla",
+          "inPhrase": "en Melilla",
+          "parentHub": "melilla",
+          "kind": "autonomous-city"
+        },
+        {
+          "slug": "aragon",
+          "name": "Aragón",
+          "inPhrase": "en Aragón",
+          "parentHub": "aragon",
+          "kind": "inland-community"
+        },
+        {
+          "slug": "castilla-la-mancha",
+          "name": "Castilla-La Mancha",
+          "inPhrase": "en Castilla-La Mancha",
+          "parentHub": "castilla-la-mancha",
+          "kind": "inland-community"
+        },
+        {
+          "slug": "castilla-y-leon",
+          "name": "Castilla y León",
+          "inPhrase": "en Castilla y León",
+          "parentHub": "castilla-y-leon",
+          "kind": "inland-community"
+        },
+        {
+          "slug": "comunidad-de-madrid",
+          "name": "Comunidad de Madrid",
+          "inPhrase": "en la Comunidad de Madrid",
+          "parentHub": "comunidad-de-madrid",
+          "kind": "inland-community"
+        },
+        {
+          "slug": "extremadura",
+          "name": "Extremadura",
+          "inPhrase": "en Extremadura",
+          "parentHub": "extremadura",
+          "kind": "inland-community"
+        },
+        {
+          "slug": "la-rioja",
+          "name": "La Rioja",
+          "inPhrase": "en La Rioja",
+          "parentHub": "la-rioja",
+          "kind": "inland-community"
+        },
+        {
+          "slug": "navarra",
+          "name": "Comunidad Foral de Navarra",
+          "inPhrase": "en Comunidad Foral de Navarra",
+          "parentHub": "navarra",
+          "kind": "inland-community"
+        }
+      ]
+    }
+  }
+}
