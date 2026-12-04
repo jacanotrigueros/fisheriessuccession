@@ -1,0 +1,145 @@
+{
+  "purpose": "Readings of source reuse terms. Restricted sources are kept in the research brief until the documented permission allows publication.",
+  "sources": [
+    {
+      "host": "sede.xunta.gal",
+      "ground": "TERMS",
+      "termsUrl": "https://sede.xunta.gal/aviso-legal",
+      "readOn": "2026-11-11",
+      "quote": "A ligazón unicamente vinculará coa páxina principal da sede electrónica pero non poderá reproducila de ningún xeito",
+      "finding": "The notice allows a link only to the sede home page, so this project cannot send a reader to a procedure page. On quoting it contradicts itself: it authorises reproduction when the origin is cited, and elsewhere forbids any use beyond private use without express authorisation, so quoting stays unknown.",
+      "route": "Permission is reserved rather than refused: the founder asks the Xunta for authorisation to quote and link procedure pages. Until it answers, records resting on sede pages stay in the brief as NOT_PUBLISHABLE.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "NOT_PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "ktn.lko.at",
+      "ground": "TERMS",
+      "termsUrl": "https://ktn.lko.at/impressum%2B2400%2B2121838",
+      "readOn": "2026-11-30",
+      "quote": "Ebenso bedarf eine Übernahme von Texten der schriftlichen Zustimmung des Betreibers der Seite",
+      "finding": "The host-specific notice reserves text reuse to written consent. Links are welcome only with a new browser window and without framing; database reuse requires consent. No consent is recorded. Web retrieval, pending real-browser review.",
+      "route": "Obtain written permission for quotations and comply with the link presentation condition before admission.",
+      "uses": {
+        "quote": "NOT_PERMITTED",
+        "link": "UNKNOWN",
+        "extract": "NOT_PERMITTED"
+      }
+    },
+    {
+      "host": "stmk.lko.at",
+      "ground": "TERMS",
+      "termsUrl": "https://stmk.lko.at/impressum%2B2400%2B2121827",
+      "readOn": "2026-11-30",
+      "quote": "Ebenso bedarf eine Übernahme von Texten der schriftlichen Zustimmung des Betreibers der Seite",
+      "finding": "The host-specific notice reserves text reuse to written consent. Links are welcome only with a new browser window and without framing; database reuse requires consent. No consent is recorded. Web retrieval, pending real-browser review.",
+      "route": "Obtain written permission for quotations and comply with the link presentation condition before admission.",
+      "uses": {
+        "quote": "NOT_PERMITTED",
+        "link": "UNKNOWN",
+        "extract": "NOT_PERMITTED"
+      }
+    },
+    {
+      "host": "wien.lko.at",
+      "ground": "TERMS",
+      "termsUrl": "https://wien.lko.at/impressum%2B2400%2B2121834",
+      "readOn": "2026-11-30",
+      "quote": "Ebenso bedarf eine Übernahme von Texten der schriftlichen Zustimmung des Betreibers der Seite",
+      "finding": "The host-specific notice reserves text reuse to written consent. Links are welcome only with a new browser window and without framing; database reuse requires consent. No consent is recorded. Web retrieval, pending real-browser review.",
+      "route": "Obtain written permission for quotations and comply with the link presentation condition before admission.",
+      "uses": {
+        "quote": "NOT_PERMITTED",
+        "link": "UNKNOWN",
+        "extract": "NOT_PERMITTED"
+      }
+    },
+    {
+      "host": "noe.gv.at",
+      "ground": "TERMS",
+      "termsUrl": "https://www.noe.gv.at/noe/Impressum.html",
+      "readOn": "2026-11-30",
+      "quote": "bedarf ausnahmslos der schriftlichen Genehmigung des Medieninhabers",
+      "finding": "The notice reserves external reuse of website content to written consent. No separate permission for links or extraction confirmed. Web retrieval, pending real-browser review.",
+      "route": "Request permission or identify a separately licensed primary legal text.",
+      "uses": {
+        "quote": "NOT_PERMITTED",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "bmluk.gv.at",
+      "ground": "TERMS",
+      "termsUrl": "https://www.bmluk.gv.at/impressum.html",
+      "readOn": "2026-11-30",
+      "quote": "Außer zu kommerziellen Zwecken ist bei Quellenangabe ein Nachdruck vorbehaltlich anderslautender Bestimmungen gestattet.",
+      "finding": "Conditional noncommercial reproduction with attribution; exceptions may apply. Do not infer permission for commercial use, links, data extraction or automated monitoring. Web retrieval, pending real-browser review and decision on applicability to the project.",
+      "route": "Confirm that the intended use and particular document fall under the grant, and confirm link conditions.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "baw.at",
+      "ground": "TERMS",
+      "termsUrl": "https://www.baw.at/impressum.html",
+      "readOn": "2026-11-30",
+      "quote": "Außer zu kommerziellen Zwecken ist bei Quellenangabe ein Nachdruck vorbehaltlich anderslautender Bestimmungen gestattet.",
+      "finding": "Conditional noncommercial reproduction with attribution; exceptions may apply. Do not infer permission for commercial use, links, data extraction or automated monitoring. Web retrieval, pending real-browser review and decision on applicability to the project.",
+      "route": "Confirm that the intended use and particular document fall under the grant, and confirm link conditions.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "bim.ie",
+      "ground": "TERMS",
+      "termsUrl": "https://bim.ie/about/corporate-governance/disclaimer/",
+      "readOn": "2026-11-30",
+      "quote": "for your personal reference",
+      "finding": "BIM terms explicitly identify www.bim.ie as the site and restrict downloads and copying to personal reference, with a separate licence for commercial use. No site-specific permission recorded. Section 17 link conditions require separate confirmation. Web retrieval only.",
+      "route": "Confirm both host variants and obtain written permission for publication quotations and deep links, or locate a separately licensed primary government source.",
+      "uses": {
+        "quote": "NOT_PERMITTED",
+        "link": "UNKNOWN",
+        "extract": "NOT_PERMITTED"
+      }
+    },
+    {
+      "host": "www.bim.ie",
+      "ground": "TERMS",
+      "termsUrl": "https://bim.ie/about/corporate-governance/disclaimer/",
+      "readOn": "2026-11-30",
+      "quote": "for your personal reference",
+      "finding": "BIM terms explicitly identify www.bim.ie as the site and restrict downloads and copying to personal reference, with a separate licence for commercial use. No site-specific permission recorded. Section 17 link conditions require separate confirmation. Web retrieval only.",
+      "route": "Confirm both host variants and obtain written permission for publication quotations and deep links, or locate a separately licensed primary government source.",
+      "uses": {
+        "quote": "NOT_PERMITTED",
+        "link": "UNKNOWN",
+        "extract": "NOT_PERMITTED"
+      }
+    },
+    {
+      "host": "www.neh.gov.ie",
+      "ground": "TERMS",
+      "termsUrl": "https://www.neh.gov.ie/legal/terms-and-conditions",
+      "readOn": "2026-11-30",
+      "quote": "without express written permission from National Enterprise Hub",
+      "finding": "The notice requires written permission to reproduce, modify or republish site material. It requests acknowledgement when material is referred to in media. Deep links and automated extraction remain separate questions. Web retrieval only.",
+      "route": "Obtain written permission or verify an independently licensed primary DAFM source; no permission requested.",
+      "uses": {
+        "quote": "NOT_PERMITTED",
+        "link": "UNKNOWN",
+        "extract": "NOT_PERMITTED"
+      }
+    }
+  ]
+}
