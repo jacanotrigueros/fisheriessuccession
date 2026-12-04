@@ -1,0 +1,20 @@
+node_modules
+*.log
+.DS_Store
+
+# Claude Code personal overrides: launch.json holds machine-specific paths.
+.claude/settings.local.json
+.claude/launch.json
+
+# The live checks write their full result here. That is output, not a record:
+# what was verified lives in the edition files, not in the run that verified it.
+reports/*
+!reports/checks/
+!reports/checks/*.json
+
+# The built site and Astros
+
+# The built site and Astro own working directory. The site is generated from the data, so committing it
+# would commit a second copy of what the gate already judged.
+frontend/dist/
+frontend/.astro/

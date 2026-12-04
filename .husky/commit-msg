@@ -1,0 +1,7 @@
+# Refuses a commit whose message or identity breaks the commit rules in AGENTS.md.
+if ! command -v node >/dev/null 2>&1; then
+  echo "commit-msg: Node.js is not on PATH in this shell, so the commit cannot be checked." >&2
+  exit 1
+fi
+
+node scripts/check-commit.ts "$1"
