@@ -1,0 +1,58 @@
+{
+  "purpose": "Readings of source reuse terms. Restricted sources are kept in the research brief until the documented permission allows publication.",
+  "sources": [
+    {
+      "host": "sede.xunta.gal",
+      "ground": "TERMS",
+      "termsUrl": "https://sede.xunta.gal/aviso-legal",
+      "readOn": "2026-11-11",
+      "quote": "A ligazón unicamente vinculará coa páxina principal da sede electrónica pero non poderá reproducila de ningún xeito",
+      "finding": "The notice allows a link only to the sede home page, so this project cannot send a reader to a procedure page. On quoting it contradicts itself: it authorises reproduction when the origin is cited, and elsewhere forbids any use beyond private use without express authorisation, so quoting stays unknown.",
+      "route": "Permission is reserved rather than refused: the founder asks the Xunta for authorisation to quote and link procedure pages. Until it answers, records resting on sede pages stay in the brief as NOT_PUBLISHABLE.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "NOT_PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "sede.carm.es",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://sede.carm.es/web/pagina?IDCONTENIDO=40291&IDTIPO=100&RASTRO=c%24m",
+      "readOn": "2026-12-04",
+      "finding": "The notice says nothing about quoting or linking its procedure pages. This project does not publish on silence.",
+      "route": "Ask the administration for permission to quote and link.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "sede.gva.es",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://sede.gva.es/es/avis-legal",
+      "readOn": "2026-12-04",
+      "finding": "The notice says nothing about quoting or linking its procedure pages. This project does not publish on silence.",
+      "route": "Ask the administration for permission to quote and link.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "euskadi.eus",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://www.euskadi.eus/informacion/-/informacion-legal/",
+      "readOn": "2026-12-04",
+      "finding": "The notice says nothing about quoting or linking its procedure pages. This project does not publish on silence.",
+      "route": "Ask the administration for permission to quote and link.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    }
+  ]
+}

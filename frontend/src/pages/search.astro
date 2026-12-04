@@ -1,0 +1,46 @@
+---
+/**
+ * Searching the whole catalogue.
+ *
+ * This is the one scope with nothing above it, so it is the one search that may return a record from
+ * anywhere — and every result says which territory it applies in, because a reader at this layer has not
+ * told the site where they farm yet. Inside a country the route fixes the scope instead, and the query
+ * string cannot widen it.
+ *
+ * It is written in the language of the European layer, which is the layer it is about.
+ */
+import SearchView from "../components/SearchView.astro";
+import SiteLayout from "../layouts/SiteLayout.astro";
+import { bundleLanguages, catalogueOrder } from "../lib/catalogue-order.ts";
+import { euTerritory, languageOf } from "../lib/corpus.ts";
+import { facetsFor, type Listed } from "../lib/facets.ts";
+import { words } from "../lib/words.ts";
+
+const europe = euTerritory();
+if (!europe) throw new Error("no European layer: there is nothing to search");
+
+const language = languageOf(europe);
+const text = words(language);
+
+/** Country by country, as the empty search lists them (lib/catalogue-order.ts). */
+const everywhere = catalogueOrder();
+const listed: Listed[] = everywhere.flatMap((from) =>
+  from.data.resources.map((resource) => ({ resource, from, inherited: from !== europe })),
+);
+
+/** The bundles this scope has to load: one per language any of its records is written in. */
+const languages = bundleLanguages(everywhere, languageOf);
+---
+
+<SiteLayout title={`${text.searchEverywhere} — ${text.siteName}`} description={text.browseHint} language={language} current="/" noindex>
+  <SearchView
+    language={language}
+    crumbs={[{ label: text.allCountries, href: "/" }]}
+    title={text.searchEverywhere}
+    place={text.europe}
+    listed={listed}
+    facets={facetsFor(listed, language)}
+    languages={languages}
+    inherits={[]}
+  />
+</SiteLayout>

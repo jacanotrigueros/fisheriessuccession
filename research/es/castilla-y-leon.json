@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "ES",
+    "region": "castilla-y-leon"
+  },
+  "language": "es",
+  "updatedOn": "2026-11-30",
+  "context": [
+    "La división territorial de Castilla y León sirve para investigar recursos específicos y no supone que exista una ayuda o un permiso transferible.",
+    "En una comunidad sin costa, se buscarán piscifactorías y pesca continental comercial documentada; las autorizaciones recreativas no forman parte del catálogo."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "es-castilla-y-leon-pesca",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Castilla y León pesca continental profesional actividad comercial autorización cesión derecho de pesca"
+    },
+    {
+      "id": "es-castilla-y-leon-acuicultura",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Castilla y León acuicultura piscifactoría concesión cambio titular autorización actividad instalación"
+    },
+    {
+      "id": "es-castilla-y-leon-fempa",
+      "kinds": ["FINANCIAL_SUPPORT", "OFFICIAL_PORTAL"],
+      "query": "Castilla y León ayudas FEMPA 2026 primera adquisición pesca profesional nuevos acuicultores convocatoria"
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Preparadas búsquedas por territorio y actividad profesional. No se han admitido nuevas fichas sin lectura oficial, examen del ámbito y derechos de reutilización."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Se buscó autorización de piscifactorías y cambio de titularidad; el directorio del MAPA apunta a acuicultura continental pero no se recuperó una fuente autonómica concreta. No se acredita ausencia de procedimiento."
+    }
+  ]
+}

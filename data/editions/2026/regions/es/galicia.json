@@ -1,0 +1,154 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "regional-snapshot",
+  "edition": "2026",
+  "country": "ES",
+  "region": "galicia",
+  "officialName": "Galicia",
+  "published": "2026-12-04",
+  "summary": "Esta edición recoge la ayuda gallega a la primera compra de un barco de pesca y la formación náutico-pesquera de la Consellería do Mar. El permiso de explotación, su traslado a otro barco y los derechos de flota se deben comprobar por separado.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "Se leyeron las páginas de formación de la Consellería do Mar el 11 de noviembre de 2026 y la orden de la ayuda a la primera compra de un barco el 4 de diciembre de 2026. La edición no cubre trámites de permisos ni derechos de flota.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://mar.xunta.gal/es/formacion"
+      },
+      {
+        "method": "OFFICIAL_GAZETTE",
+        "detail": "https://fempa.xunta.gal/sites/default/files/axudas/AnuncioG0427-111225-0001_es.pdf"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "es",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "claude-1",
+        "tool": "CLAUDE",
+        "model": "claude-opus-5-5",
+        "processedAt": "2026-11-14",
+        "promptVersion": "1.0.0"
+      },
+      {
+        "id": "claude-2",
+        "tool": "CLAUDE",
+        "model": "claude-opus-5-5",
+        "processedAt": "2026-12-04",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "galicia-formacion-nautico-pesquera",
+      "generatorId": "claude-1",
+      "name": "Formación náutico-pesquera de la Consellería do Mar",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Consellería do Mar, Xunta de Galicia",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Cursos y exámenes para los títulos náutico-pesqueros, como marinero pescador, patrón local de pesca, patrón costero polivalente o capitán de pesca, en el Instituto Politécnico Marítimo Pesqueiro do Atlántico de Vigo, el Instituto Galego de Formación en Acuicultura de Illa de Arousa y las escuelas náutico-pesqueras de Ferrol y Ribeira. Hay cursos de marinero pescador en teleformación.",
+      "howToAccess": "Cada curso tiene su convocatoria. Con una convocatoria activa, se pide plaza en la prematrícula del portal de formación; hay que registrarse antes.",
+      "accessUrl": "https://mar.xunta.gal/es/formacion/centros-de-ensenanza",
+      "trainingFormats": ["IN_PERSON", "ONLINE"],
+      "languages": ["gl", "es"],
+      "sources": [
+        {
+          "url": "https://mar.xunta.gal/es/formacion/centros-de-ensenanza",
+          "title": "Formación — Centros de enseñanza (Consellería do Mar)",
+          "consultedOn": "2026-11-11",
+          "quotes": [
+            "Instituto Politécnico Marítimo Pesqueiro do Atlántico de Vigo",
+            "Instituto Galego de Formación en Acuicultura da Illa de Arousa",
+            "Escola oficial Náutico Pesqueira de Ferrol",
+            "Escola oficial Náutico Pesqueira de Ribeira"
+          ]
+        },
+        {
+          "url": "https://mar.xunta.gal/es/formacion/informacion-del-alumnado",
+          "title": "Formación — Información del alumnado (Consellería do Mar)",
+          "consultedOn": "2026-11-11",
+          "quotes": [
+            "Titulacións naútico-pesqueiras",
+            "Patrón/patroa local de pesca (Sección ponte e común)",
+            "Patrón/patroa costeiro/a polivalente (Sección ponte)",
+            "Capitán/á de pesca"
+          ]
+        },
+        {
+          "url": "https://mar.xunta.gal/es/formacion/informacion-del-alumnado/teleformacion",
+          "title": "Formación — Teleformación (Consellería do Mar)",
+          "consultedOn": "2026-11-11",
+          "quotes": [
+            "RESOLUCIÓN do 12 de agosto de 2026 da Dirección Xeral de Desenvolvemento Pesqueiro pola que se convoca un curso de mariñeiro/a pescador/a na modalidade de teleformación na escola oficial náutico pesqueira de Vigo",
+            "permítese solicitar praza (pre-inscrición) en calquera dos cursos cuxas convocatorias se atopen activas",
+            "É imprescindible que o alumno estea rexistrado antes de realizar ningún trámite."
+          ]
+        }
+      ],
+      "notes": "Las páginas de información del alumnado publican listas de personas admitidas y calificaciones; esta edición no enlaza ni reproduce esas listas.",
+      "metaTitle": "Cursos de marinero pescador y patrón en Galicia",
+      "metaDescription": "Cursos y exámenes de marinero pescador, patrón local de pesca, patrón costero polivalente y capitán de pesca en Galicia."
+    },
+    {
+      "id": "galicia-primera-adquisicion-buque",
+      "generatorId": "claude-2",
+      "name": "Ayuda a la primera compra de un barco de pesca (PE119A)",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Consellería do Mar, Xunta de Galicia",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Cubre el 40 % del coste de compra del primer barco de pesca. Se concede en concurrencia competitiva.",
+      "whoCanUseIt": "La convocatoria de 2026 pedía estar inscrito en un barco con puerto base en Galicia, no tener más de 40 años y haber trabajado al menos cinco años en la pesca o tener el título exigido para el barco.",
+      "howToAccess": "El plazo de 2026 está cerrado. La solicitud se presenta por medios electrónicos cuando hay una convocatoria abierta.",
+      "accessUrl": "https://fempa.xunta.gal/sites/default/files/axudas/AnuncioG0427-111225-0001_es.pdf",
+      "instrumentType": "GRANT",
+      "purposes": ["FIRST_ESTABLISHMENT"],
+      "calls": [
+        {
+          "name": "Convocatoria de 2026",
+          "state": "CLOSED",
+          "opens": "2026-01-06",
+          "closes": "2026-02-05",
+          "sourceUrl": "https://fempa.xunta.gal/sites/default/files/axudas/AnuncioG0427-111225-0001_es.pdf"
+        }
+      ],
+      "notes": "La ayuda no transmite el permiso de explotación del barco, que es un trámite aparte.",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://fempa.xunta.gal/sites/default/files/axudas/AnuncioG0427-111225-0001_es.pdf",
+          "title": "Orden de 10 de diciembre de 2025, ayudas para tripulantes de buques pesqueros (DOG núm. 2)",
+          "consultedOn": "2026-12-04",
+          "quotes": [
+            "código de procedimiento PE119A",
+            "Las ayudas tendrán como finalidad la primera adquisición de un buque de pesca",
+            "La ayuda será el 40 % de dicho coste",
+            "en régimen de concurrencia competitiva",
+            "Estar inscrita en un buque con puerto base en Galicia",
+            "No tener más de 40 años de edad en el momento de presentar la solicitud de ayuda",
+            "Haber trabajado, por lo menos, cinco años como pescadora o tener la titulación",
+            "Se entenderá como último día del plazo el correspondiente al mismo ordinal del día de la publicación",
+            "las solicitudes se presentarán obligatoriamente por medios electrónicos"
+          ]
+        }
+      ],
+      "metaTitle": "Ayuda para el primer barco de pesca en Galicia (PE119A)",
+      "metaDescription": "Ayuda de la Xunta de Galicia para comprar el primer barco de pesca. El plazo de 2026 está cerrado."
+    }
+  ],
+  "news": [],
+  "limitations": [
+    "No se sabe qué órgano expide los títulos ni quién emite la hoja de asiento de inscripción marítima.",
+    "No se revisaron el marisqueo a pie, la acuicultura, las cofradías ni las cuotas y censos de flota."
+  ]
+}

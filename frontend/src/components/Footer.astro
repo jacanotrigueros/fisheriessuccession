@@ -1,0 +1,116 @@
+---
+/**
+ * What the site is, how current it is, who the words belong to, and how to be taken out of it.
+ *
+ * A provider must be able to find the correction/removal route and the scope of the
+ * project’s licence. Public accessibility does not itself establish reuse rights.
+ *
+ * Countries and search are not repeated here: the place selector and the search button are in the
+ * header of every page.
+ *
+ * The footer is the same on every page. Links resolve in the page's language and country
+ * rather than disappearing on record, search or region pages.
+ */
+import SourceClaim from "./SourceClaim.astro";
+import { currentEdition, EUROPE_PAGE } from "../lib/corpus.ts";
+import { editionNamed, words } from "../lib/words.ts";
+import archived from "../../archives.json";
+
+type Props = { language: string; current?: string };
+/** Retired editions kept readable under /<edition>/ (decisions/038), newest first. */
+const earlier = archived.archives
+  .map(({ edition }) => edition)
+  .toSorted()
+  .toReversed();
+const { language, current = "/" } = Astro.props;
+const text = words(language);
+/** The licence, and the sentence before it without the licence name, which the badge shows instead. */
+const LICENCE = "CC BY 4.0";
+const licenceOwner = text.licence.replace(/\s*:\s*CC BY 4\.0\.?$/u, "");
+
+// Europe's page belongs to no country: its links are the site's own, like the home page's.
+const country = current === "/" || current.startsWith(EUROPE_PAGE) ? undefined : current.split("/")[1]?.toUpperCase();
+
+/** The pages about the project itself, in this page's own language, which is the one its reader can read. */
+const aboutPath = country ? `/${country.toLowerCase()}/${text.aboutSlug}/` : `/${text.aboutSlug}/`;
+---
+
+{/* No margin above it: every page ends in a band with a rule under it, and a gap between that rule and
+  the footer's own reads as an empty strip of page rather than as space. */}
+<footer class="border-t border-line bg-card">
+  <div class="wrap grid gap-8 py-10 md:grid-cols-[2fr_1fr_1fr]">
+    <div>
+      <a href="/" class="inline-flex min-h-(--spacing-target) items-center gap-2 text-lg font-bold text-brand-strong no-underline">
+        <img src="/logo-mark.svg" alt="" width="32" height="33" class="h-8 w-8 shrink-0" />
+        {text.siteName}
+      </a>
+      <p class="meta mt-2 max-w-3xl">
+        <SourceClaim language={language} />
+      </p>
+      <p class="meta mt-3">
+        {editionNamed(currentEdition, language)}
+        {earlier.length > 0 && (
+          <>
+            {" · "}
+            {/* No colon: French would need a narrow space before it, which the punctuation test enforces. */}
+            {text.earlierEditions}{" "}
+            {earlier.map((edition, index) => (
+              <>
+                {index > 0 && ", "}
+                <a class="inline-flex min-h-(--spacing-target) items-center underline" href={`/${edition}/`}>
+                  {edition}
+                </a>
+              </>
+            ))}
+          </>
+        )}
+      </p>
+      {/* One route out of the inventory: the question and the form that handles it. The address is under
+          "Contact and corrections", so it is not repeated here. */}
+      <p class="meta mt-3">
+        {text.optOut}{" "}
+        <a
+          class="inline-flex min-h-(--spacing-target) items-center underline"
+          rel="nofollow"
+          href={`${country ? `/${country.toLowerCase()}` : ""}/${text.reportSlug}/?type=removal`}
+        >
+          {text.reportRemovalFooter}
+        </a>
+      </p>
+    </div>
+
+    <nav aria-label={text.siteNav} class="grid content-start">
+      {/* Countries and search live in the header of every page, so the footer does not repeat them. */}
+      <a class="inline-flex min-h-(--spacing-target) items-center underline" href={aboutPath}>
+        {text.aboutTitle}
+      </a>
+      <a class="inline-flex min-h-(--spacing-target) items-center underline" href={`${aboutPath}#method`}>
+        {text.methodTitle}
+      </a>
+      <a class="inline-flex min-h-(--spacing-target) items-center underline" href={`${aboutPath}#contact`}>
+        {text.contactTitle2}
+      </a>
+      <a class="inline-flex min-h-(--spacing-target) items-center underline" href={`${aboutPath}#privacy`}>
+        {text.privacyTitle}
+      </a>
+      {/* The header is not fixed, and the place selector and search live there, so a long page offers the way back. */}
+      <a class="inline-flex min-h-(--spacing-target) items-center underline" href="#top">
+        {text.backToTop}
+      </a>
+    </nav>
+
+    {/* What the site is and whose the words are: two sentences a reader can check the whole inventory
+      against, beside the pages rather than folded into one of them. */}
+    <div class="grid content-start">
+      <p class="meta">{text.notAService}</p>
+      {/* Whose the words are, and the licence on a line of its own so a reader can spot it. */}
+      <a
+        class="mt-3 inline-flex min-h-(--spacing-target) flex-col items-start justify-center gap-1 text-muted"
+        href={`${aboutPath}#licence`}
+      >
+        <span class="meta underline">{licenceOwner}</span>
+        <span class="text-control font-bold tracking-wide text-ink">{LICENCE}</span>
+      </a>
+    </div>
+  </div>
+</footer>

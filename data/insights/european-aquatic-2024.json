@@ -1,0 +1,135 @@
+{
+  "year": 2024,
+  "consultedOn": "2026-11-29",
+  "method": "Context indicators only. Aquaculture measures output from farming, not enterprise count. Inland capture measures wild-caught freshwater fish, not aquaculture. Country rankings are output rankings, not rankings of succession opportunities. Sources may revise estimates.",
+  "sources": {
+    "aquaculture": {
+      "label": "Eurostat — aquaculture production, fish_aq2a",
+      "url": "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20260423-3",
+      "year": 2024
+    },
+    "inland": {
+      "label": "FAO EIFAAC — freshwater capture and aquaculture production",
+      "url": "https://www.fao.org/eifaac/data/en",
+      "year": 2024
+    },
+    "fleet": {
+      "label": "Eurostat — fishing fleet, fish_fleet_alt",
+      "url": "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20260216-2",
+      "year": 2024
+    },
+    "enterprises": {
+      "label": "STECF plenary November 2026 — aquaculture enterprises (estimate)",
+      "url": "https://stecf.jrc.ec.europa.eu/documents/d/stecf/stecf_plen_26-03",
+      "year": 2024
+    },
+    "youngFishers": {
+      "label": "European Commission — first annual social report on fisheries, aquaculture and processing",
+      "url": "https://oceans-and-fisheries.ec.europa.eu/news/commission-publishes-first-annual-social-report-fisheries-aquaculture-and-fish-processing-2026-06-22_en",
+      "year": 2023
+    }
+  },
+  "headline": {
+    "aquacultureTonnesApprox": 1000000,
+    "aquacultureValueEurBillionApprox": 4.6,
+    "fishingVessels": 68863,
+    "aquacultureEnterprisesApprox": 13000,
+    "fishersUnder40Percent": 26
+  },
+  "aquacultureTotalTop": [
+    {
+      "country": "ES",
+      "nameEn": "Spain",
+      "nameEs": "España",
+      "tonnes": 246137
+    },
+    {
+      "country": "FR",
+      "nameEn": "France",
+      "nameEs": "Francia",
+      "tonnes": 181434
+    },
+    {
+      "country": "GR",
+      "nameEn": "Greece",
+      "nameEs": "Grecia",
+      "tonnes": 127493
+    },
+    {
+      "country": "IT",
+      "nameEn": "Italy",
+      "nameEs": "Italia",
+      "tonnes": 98051
+    },
+    {
+      "country": "PL",
+      "nameEn": "Poland",
+      "nameEs": "Polonia",
+      "tonnes": 43554
+    }
+  ],
+  "freshwaterAquacultureTop": [
+    {
+      "country": "FR",
+      "nameEn": "France",
+      "nameEs": "Francia",
+      "tonnes": 43767
+    },
+    {
+      "country": "PL",
+      "nameEn": "Poland",
+      "nameEs": "Polonia",
+      "tonnes": 43554
+    },
+    {
+      "country": "IT",
+      "nameEn": "Italy",
+      "nameEs": "Italia",
+      "tonnes": 33426
+    },
+    {
+      "country": "HU",
+      "nameEn": "Hungary",
+      "nameEs": "Hungría",
+      "tonnes": 19435
+    },
+    {
+      "country": "CZ",
+      "nameEn": "Czechia",
+      "nameEs": "Chequia",
+      "tonnes": 18685
+    }
+  ],
+  "freshwaterCaptureTop": [
+    {
+      "country": "FI",
+      "nameEn": "Finland",
+      "nameEs": "Finlandia",
+      "tonnes": 32919
+    },
+    {
+      "country": "DE",
+      "nameEn": "Germany",
+      "nameEs": "Alemania",
+      "tonnes": 15213
+    },
+    {
+      "country": "PL",
+      "nameEn": "Poland",
+      "nameEs": "Polonia",
+      "tonnes": 14638
+    },
+    {
+      "country": "SE",
+      "nameEn": "Sweden",
+      "nameEs": "Suecia",
+      "tonnes": 8432
+    },
+    {
+      "country": "HU",
+      "nameEn": "Hungary",
+      "nameEs": "Hungría",
+      "tonnes": 4744
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "ES",
+    "region": "pais-vasco"
+  },
+  "language": "es",
+  "updatedOn": "2026-11-30",
+  "context": [
+    "La división territorial de País Vasco sirve para investigar recursos específicos y no supone que exista una ayuda o un permiso transferible.",
+    "Los permisos de buque, las autorizaciones acuícolas y la propiedad del negocio son cuestiones diferentes: no se presume la transferencia automática de ninguno."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "es-pais-vasco-pesca",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "País Vasco pesca marítima profesional transmisión permiso buque pesca cambio de titular 2026"
+    },
+    {
+      "id": "es-pais-vasco-acuicultura",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "País Vasco acuicultura piscifactoría concesión cambio titular autorización actividad instalación"
+    },
+    {
+      "id": "es-pais-vasco-fempa",
+      "kinds": ["FINANCIAL_SUPPORT", "OFFICIAL_PORTAL"],
+      "query": "País Vasco ayudas FEMPA 2026 primera adquisición pesca profesional nuevos acuicultores convocatoria"
+    }
+  ],
+  "leads": [
+    {
+      "id": "es-pais-vasco-first-vessel-2026",
+      "name": "Ayuda inicial a jóvenes pescadores y pescadoras 2026",
+      "url": "https://www.euskadi.eus/ayuda_subvencion/fempa-jovenes-pescadores-y-pescadoras-2026/web01-tramite/es/",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Convocatoria de Orden de 26 de mayo de 2026; según BOPV 2602555a, plazo ordinario hasta el 31 de octubre de 2026. Admite primera adquisición total, conjunta y parcial desde 33% según condiciones. Dirección de Pesca y Acuicultura. Aviso general del host leído, sin permiso inequívoco establecido para el catálogo; verificar ampliaciones y autorización.",
+      "foundBy": "es-pais-vasco-fempa",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Preparadas búsquedas por territorio y actividad profesional. No se han admitido nuevas fichas sin lectura oficial, examen del ámbito y derechos de reutilización."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Barrido dirigido de fuente institucional; se conservan los estados anteriores y se documentan las comprobaciones pendientes. No se considera cerrada la investigación territorial ni se incorpora una ficha a la edición."
+    }
+  ]
+}

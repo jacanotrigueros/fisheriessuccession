@@ -1,6 +1,6 @@
 {
   "name": "fisheriessuccession",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Source-linked editions of public resources for people taking over a working fishing vessel.",
   "type": "module",
   "private": true,
@@ -11,12 +11,28 @@
   },
   "scripts": {
     "prepare": "husky",
+    "types": "node scripts/generate-types.ts",
+    "types:check": "node scripts/generate-types.ts --check",
+    "checksums:edition": "node scripts/edition-checksums.ts",
+    "validate": "node src/validate.ts",
+    "check:sources": "node src/check-sources.ts",
+    "check:links": "node src/check-links.ts",
+    "check:territory": "node src/check-territory.ts",
+    "measure": "node scripts/measure.ts",
+    "measure:recency": "node scripts/measure-recency.ts",
+    "measure:discovery": "node scripts/measure-discovery.ts",
+    "report": "node scripts/report.ts",
+    "report:check": "node scripts/report.ts --check",
+    "report:sources": "node scripts/report-sources.ts",
+    "prompt": "node src/prompt.ts",
+    "ingest": "node src/ingest.ts",
+    "diff": "node src/diff.ts",
     "typecheck": "tsc",
     "lint": "oxlint --type-aware --deny-warnings src test scripts",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "test": "node --test \"test/**/*.test.ts\"",
-    "check": "npm run typecheck && npm run lint && npm run format:check && npm test"
+    "check": "npm run typecheck && npm run lint && npm run format:check && npm run types:check && npm test && npm run validate && npm run report:check"
   },
   "lint-staged": {
     "*": "prettier --ignore-unknown --write"

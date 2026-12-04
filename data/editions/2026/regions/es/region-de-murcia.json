@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "regional-snapshot",
+  "edition": "2026",
+  "country": "ES",
+  "region": "region-de-murcia",
+  "officialName": "Región de Murcia",
+  "published": "2026-12-04",
+  "summary": "Esta edición recoge las normas para traspasar un cultivo marino en la Región de Murcia. Los demás recursos autonómicos siguen pendientes.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "Se leyó una página oficial sobre la Región de Murcia el 4 de diciembre de 2026. No se han revisado los demás recursos autonómicos.",
+    "methods": [
+      {
+        "method": "OFFICIAL_GAZETTE",
+        "detail": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-12492"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "es",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "claude-2",
+        "tool": "CLAUDE",
+        "model": "claude-opus-5-5",
+        "processedAt": "2026-12-04",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "region-de-murcia-traspaso-cultivos-marinos",
+      "generatorId": "claude-2",
+      "name": "Traspaso de autorizaciones y concesiones de cultivos marinos",
+      "metaTitle": "Traspaso de cultivos marinos en la Región de Murcia",
+      "metaDescription": "Qué pide la Región de Murcia para traspasar o heredar la concesión o la autorización de un cultivo marino.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Comunidad Autónoma de la Región de Murcia",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Fija cómo se traspasa en vida o por herencia la concesión o la autorización de un cultivo marino.",
+      "whoCanUseIt": "Quien cede el cultivo y quien lo recibe. Se pide acreditar la solvencia técnica y financiera de quien lo recibe.",
+      "howToAccess": "En vida, las dos partes solicitan autorización antes del traspaso, que se hace junto con el establecimiento. En una herencia, hay que comunicar la intención de continuar en el plazo de tres meses.",
+      "accessUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-12492",
+      "notes": "El texto consolidado del BOE es informativo. La solicitud se presenta ante la administración regional.",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-12492",
+          "title": "Ley 2/2007, de 12 de marzo, de Pesca Marítima y Acuicultura de la Región de Murcia",
+          "consultedOn": "2026-12-04",
+          "quotes": [
+            "salvo que se realice conjuntamente con la del establecimiento a que se refiera y siempre previa autorización de la Dirección General competente",
+            "será otorgada previa solicitud formulada por el cedente y cesionario",
+            "previa acreditación de la solvencia técnica y financiera del nuevo concesionario o autorizado",
+            "los causahabientes del titular deberán manifestar a la Administración, en el plazo de tres meses a partir del hecho causante"
+          ]
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "limitations": ["No se han revisado los demás permisos, ayudas y cursos de la Región de Murcia."]
+}

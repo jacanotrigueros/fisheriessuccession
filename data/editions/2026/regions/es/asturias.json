@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "regional-snapshot",
+  "edition": "2026",
+  "country": "ES",
+  "region": "asturias",
+  "officialName": "Principado de Asturias",
+  "published": "2026-12-04",
+  "summary": "Esta edición recoge la ayuda para comprar el primer barco de pesca en Principado de Asturias. Los demás recursos autonómicos siguen pendientes.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "Se leyó una página oficial sobre Principado de Asturias el 4 de diciembre de 2026. No se han revisado los demás recursos autonómicos.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://miprincipado.asturias.es/ast/-/dboid-6269000005535482307573"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "es",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "claude-2",
+        "tool": "CLAUDE",
+        "model": "claude-opus-5-5",
+        "processedAt": "2026-12-04",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "asturias-ayuda-primer-barco-pesca",
+      "generatorId": "claude-2",
+      "name": "Ayuda a jóvenes para comprar el primer barco de pesca",
+      "metaTitle": "Ayuda para el primer barco de pesca en Asturias",
+      "metaDescription": "Ayuda del Principado de Asturias a jóvenes pescadores para comprar su primer barco. El plazo de 2026 está cerrado.",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Principado de Asturias",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Apoya la compra del primer barco de pesca por parte de jóvenes pescadores. Se concede en concurrencia competitiva.",
+      "whoCanUseIt": "La convocatoria de 2026 pedía no tener más de 40 años, estar dado de alta en el régimen del mar y haber trabajado al menos cinco años en la pesca o tener un título de pesca distinto del de marinero pescador.",
+      "howToAccess": "El plazo de 2026 está cerrado. La solicitud se presenta en el Registro Electrónico del Principado de Asturias.",
+      "accessUrl": "https://miprincipado.asturias.es/ast/-/dboid-6269000005535482307573",
+      "instrumentType": "GRANT",
+      "purposes": ["FIRST_ESTABLISHMENT"],
+      "targetProfiles": ["NEW_ENTRANT"],
+      "calls": [
+        {
+          "name": "Convocatoria de 2026",
+          "state": "CLOSED",
+          "opens": "2026-07-13",
+          "closes": "2026-07-31",
+          "sourceUrl": "https://miprincipado.asturias.es/ast/-/dboid-6269000005535482307573"
+        }
+      ],
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://miprincipado.asturias.es/ast/-/dboid-6269000005535482307573",
+          "title": "AYUD0068T01 - Ayuda inicial a jóvenes pescadores",
+          "consultedOn": "2026-12-04",
+          "quotes": [
+            "ayudas para el relevo generacional, mediante el apoyo al acceso a la propiedad del primer buque de pesca por parte de jóvenes pescadores",
+            "en régimen de concurrencia competitiva",
+            "pescadores que no tengan más de 40 años a la fecha de presentación de la solicitud",
+            "Hayan trabajado al menos cinco años como pescador",
+            "excepto la titulación de Marinero Pescador",
+            "Régimen Especial de la Seguridad Social de los Trabajadores del Mar",
+            "Desde 13/07/2026 00:00h",
+            "Hasta 31/07/2026 23:59h",
+            "En el Registro Electrónico del Principado de Asturias"
+          ]
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "limitations": ["No se han revisado los demás permisos, ayudas y cursos de Principado de Asturias."]
+}

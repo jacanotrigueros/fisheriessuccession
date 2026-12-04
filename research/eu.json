@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "EU"
+  },
+  "language": "en",
+  "updatedOn": "2026-11-14",
+  "context": [
+    "The EU layer holds the rule that allows support for a first fishing vessel, not any call: support is granted by national or regional calls that apply Article 17 of the EMFAF regulation.",
+    "Commission proposals and visions for the sector are not instruments; record them only when a page shows a working service or a dated adoption."
+  ],
+  "portals": [
+    {
+      "name": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/",
+      "what": "The texts of EU regulations, including Regulation (EU) 2021/1139 on the European Maritime, Fisheries and Aquaculture Fund."
+    }
+  ],
+  "openData": [],
+  "queries": [
+    {
+      "id": "eu-emfaf-first-vessel",
+      "kinds": ["POLICY"],
+      "query": "EMFAF first acquisition of a fishing vessel Article 17 Regulation 2021/1139"
+    }
+  ],
+  "leads": [
+    {
+      "id": "eu-emfaf-article-17",
+      "name": "EMFAF support for the first acquisition of a fishing vessel (Article 17)",
+      "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32021R1139",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "resourceId": "eu-emfaf-first-vessel-acquisition",
+      "foundBy": "eu-emfaf-first-vessel",
+      "checkedOn": "2026-11-11"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-14",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "First fisheries edition: Article 17 read on EUR-Lex in a browser on 11 November 2026."
+    }
+  ]
+}

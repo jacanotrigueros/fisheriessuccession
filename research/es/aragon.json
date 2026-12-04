@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "ES",
+    "region": "aragon"
+  },
+  "language": "es",
+  "updatedOn": "2026-11-30",
+  "context": [
+    "La división territorial de Aragón sirve para investigar recursos específicos y no supone que exista una ayuda o un permiso transferible.",
+    "En una comunidad sin costa, se buscarán piscifactorías y pesca continental comercial documentada; las autorizaciones recreativas no forman parte del catálogo."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "es-aragon-pesca",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Aragón pesca continental profesional actividad comercial autorización cesión derecho de pesca"
+    },
+    {
+      "id": "es-aragon-acuicultura",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Aragón acuicultura piscifactoría concesión cambio titular autorización actividad instalación"
+    },
+    {
+      "id": "es-aragon-fempa",
+      "kinds": ["FINANCIAL_SUPPORT", "OFFICIAL_PORTAL"],
+      "query": "Aragón ayudas FEMPA 2026 primera adquisición pesca profesional nuevos acuicultores convocatoria"
+    }
+  ],
+  "leads": [
+    {
+      "id": "es-aragon-inaga-38b",
+      "name": "INAGA 38B. Autorización de modificación de centros de acuicultura",
+      "url": "https://www.aragon.es/-/autorizacion-de-modificacion-de-centros-de-acuicultura/",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Pista de búsqueda sobre cambios de titularidad; la apertura directa devolvió HTTP 403. No se confirma el contenido ni los derechos; revisar en navegador.",
+      "foundBy": "es-aragon-acuicultura"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Preparadas búsquedas por territorio y actividad profesional. No se han admitido nuevas fichas sin lectura oficial, examen del ámbito y derechos de reutilización."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Barrido dirigido; se registran los resultados y limitaciones de acceso o reutilización en cada pista. No se considera cerrada la investigación territorial ni se incorpora una ficha a la edición."
+    }
+  ]
+}

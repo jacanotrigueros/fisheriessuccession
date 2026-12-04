@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "ES",
+    "region": "extremadura"
+  },
+  "language": "es",
+  "updatedOn": "2026-11-30",
+  "context": [
+    "La división territorial de Extremadura sirve para investigar recursos específicos y no supone que exista una ayuda o un permiso transferible.",
+    "En una comunidad sin costa, se buscarán piscifactorías y pesca continental comercial documentada; las autorizaciones recreativas no forman parte del catálogo."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "es-extremadura-pesca",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Extremadura pesca continental profesional actividad comercial autorización cesión derecho de pesca"
+    },
+    {
+      "id": "es-extremadura-acuicultura",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Extremadura acuicultura piscifactoría concesión cambio titular autorización actividad instalación"
+    },
+    {
+      "id": "es-extremadura-fempa",
+      "kinds": ["FINANCIAL_SUPPORT", "OFFICIAL_PORTAL"],
+      "query": "Extremadura ayudas FEMPA 2026 primera adquisición pesca profesional nuevos acuicultores convocatoria"
+    }
+  ],
+  "leads": [
+    {
+      "id": "es-extremadura-aqua-2866",
+      "name": "Explotaciones de acuicultura",
+      "url": "https://www.juntaex.es/es/w/2866?inheritRedirect=true",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Procedimiento autonómico para explotaciones de acuicultura con proyecto técnico y resolución de la dirección general competente en tres meses, silencio desestimatorio. Verificar cambio de titular, autorización de aguas y condiciones del host; no se presume transferibilidad.",
+      "foundBy": "es-extremadura-acuicultura",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Preparadas búsquedas por territorio y actividad profesional. No se han admitido nuevas fichas sin lectura oficial, examen del ámbito y derechos de reutilización."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Barrido dirigido de fuente institucional; se conservan los estados anteriores y se documentan las comprobaciones pendientes. No se considera cerrada la investigación territorial ni se incorpora una ficha a la edición."
+    }
+  ]
+}

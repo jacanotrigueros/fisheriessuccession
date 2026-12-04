@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "ES",
+    "region": "asturias"
+  },
+  "language": "es",
+  "updatedOn": "2026-12-04",
+  "context": [
+    "La división territorial de Principado de Asturias sirve para investigar recursos específicos y no supone que exista una ayuda o un permiso transferible.",
+    "Los permisos de buque, las autorizaciones acuícolas y la propiedad del negocio son cuestiones diferentes: no se presume la transferencia automática de ninguno."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "es-asturias-pesca",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Principado de Asturias pesca marítima profesional transmisión permiso buque pesca cambio de titular 2026"
+    },
+    {
+      "id": "es-asturias-acuicultura",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Principado de Asturias acuicultura piscifactoría concesión cambio titular autorización actividad instalación"
+    },
+    {
+      "id": "es-asturias-fempa",
+      "kinds": ["FINANCIAL_SUPPORT", "OFFICIAL_PORTAL"],
+      "query": "Principado de Asturias ayudas FEMPA 2026 primera adquisición pesca profesional nuevos acuicultores convocatoria"
+    }
+  ],
+  "leads": [
+    {
+      "id": "es-asturias-ayud0068t01-2026",
+      "name": "AYUD0068T01 - Ayuda inicial a jóvenes pescadores",
+      "url": "https://miprincipado.asturias.es/ast/-/dboid-6269000005535482307573",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "reason": "Página oficial leída entera; sus condiciones de uso permiten citar y enlazar.",
+      "foundBy": "es-asturias-fempa",
+      "checkedOn": "2026-12-04",
+      "resourceId": "asturias-ayuda-primer-barco-pesca"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Preparadas búsquedas por territorio y actividad profesional. No se han admitido nuevas fichas sin lectura oficial, examen del ámbito y derechos de reutilización."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Barrido dirigido; se registran los resultados y limitaciones de acceso o reutilización en cada pista. No se considera cerrada la investigación territorial ni se incorpora una ficha a la edición."
+    },
+    {
+      "date": "2026-12-04",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Admitida la ficha asturias-ayuda-primer-barco-pesca tras leer la página y las condiciones de uso."
+    }
+  ]
+}

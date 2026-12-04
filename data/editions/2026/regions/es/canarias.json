@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "regional-snapshot",
+  "edition": "2026",
+  "country": "ES",
+  "region": "canarias",
+  "officialName": "Canarias",
+  "published": "2026-11-14",
+  "summary": "Esta edición no documenta recursos propios de pesca profesional en Canarias. Consulta los recursos estatales y europeos que se muestran en esta página.",
+  "coverage": {
+    "status": "NOT_STARTED",
+    "note": "Esta edición no ha investigado recursos de ámbito autonómico en este territorio.",
+    "methods": []
+  },
+  "metadata": {
+    "language": "es",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "catalogue",
+        "tool": "OTHER",
+        "model": "Territorial catalogue",
+        "promptVersion": "1.0.0"
+      }
+    ]
+  },
+  "resources": [],
+  "news": [],
+  "limitations": []
+}
