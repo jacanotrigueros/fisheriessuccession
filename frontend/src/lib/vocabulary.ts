@@ -41,7 +41,7 @@ export const kindBlurb = vocabulary<Resource["kind"]>({
     LAND_BANK: "Registers and inventories.",
     SUCCESSION_SERVICE: "Services that explain fisheries transfer procedures.",
     TRAINING: "Courses and schools for the qualifications many aid schemes require.",
-    ADVICE: "Support to plan a handover, entry into fishing or its management.",
+    ADVICE: "Information and contacts for entering or taking over a fishing business.",
     NETWORK: "Networks and territorial agreements that connect the people involved in succession.",
     POLICY: "Public rules and strategies that frame generational renewal.",
     OFFICIAL_PORTAL: "Official portals that gather information and procedures.",

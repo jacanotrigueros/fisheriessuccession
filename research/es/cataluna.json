@@ -6,7 +6,7 @@
     "region": "cataluna"
   },
   "language": "es",
-  "updatedOn": "2026-11-30",
+  "updatedOn": "2026-12-04",
   "context": [
     "La división territorial de Cataluña sirve para investigar recursos específicos y no supone que exista una ayuda o un permiso transferible.",
     "Los permisos de buque, las autorizaciones acuícolas y la propiedad del negocio son cuestiones diferentes: no se presume la transferencia automática de ninguno."
@@ -34,12 +34,13 @@
     {
       "id": "es-cataluna-aqua-titularidad",
       "name": "Autorizaciones y comunicaciones relacionadas con cultivos acuícolas",
-      "url": "https://tramits.gencat.cat/es/tramits/tramits-temes/23688-comunicacio-produccions-anuals-cultius-aquicoles?category=72d38928-a82c-11e3-a972-000c29052e2c&moda=6",
-      "kind": "POLICY",
-      "status": "TO_CHECK",
-      "reason": "La página distingue concesión en dominio público y autorización en otros supuestos; exige autorización previa del cambio de titularidad y enlaza declaraciones de titular actual y nuevo. La modalidad recuperada también contiene comunicación de producción anual: localizar modalidad exacta de transmisión. Aviso legal favorable a reutilización condicionada, salvo licencia específica; verificar fecha y enlace.",
+      "url": "https://web.gencat.cat/es/seu-electronica/tramitacio/23688-autoritzacions-i-comunicacions-relacionades-amb-cultius-aqueicol/mod/5",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "reason": "Página oficial leída entera; sus condiciones de uso permiten citar y enlazar.",
       "foundBy": "es-cataluna-acuicultura",
-      "checkedOn": "2026-11-30"
+      "checkedOn": "2026-12-04",
+      "resourceId": "cataluna-cambio-titular-cultivos-acuicolas"
     }
   ],
   "log": [
@@ -52,6 +53,11 @@
       "date": "2026-11-30",
       "by": "RESEARCHER",
       "summary": "Barrido dirigido; se registran los resultados y limitaciones de acceso o reutilización en cada pista. No se considera cerrada la investigación territorial ni se incorpora una ficha a la edición."
+    },
+    {
+      "date": "2026-12-04",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Admitida la ficha cataluna-cambio-titular-cultivos-acuicolas tras leer la página y las condiciones de uso."
     }
   ]
 }

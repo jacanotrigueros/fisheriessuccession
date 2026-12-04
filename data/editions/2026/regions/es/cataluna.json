@@ -5,26 +5,65 @@
   "country": "ES",
   "region": "cataluna",
   "officialName": "Cataluña",
-  "published": "2026-11-14",
-  "summary": "Esta edición no documenta recursos propios de pesca profesional en Cataluña. Consulta los recursos estatales y europeos que se muestran en esta página.",
+  "published": "2026-12-04",
+  "summary": "Esta edición recoge el trámite para cambiar el titular de un cultivo acuícola en Cataluña. Los demás recursos autonómicos siguen pendientes.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Esta edición no ha investigado recursos de ámbito autonómico en este territorio.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Se leyó una página oficial sobre Cataluña el 4 de diciembre de 2026. No se han revisado los demás recursos autonómicos.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://web.gencat.cat/es/seu-electronica/tramitacio/23688-autoritzacions-i-comunicacions-relacionades-amb-cultius-aqueicol/mod/5"
+      }
+    ]
   },
   "metadata": {
     "language": "es",
     "sourcePolicy": "PUBLIC_SOURCES_ONLY",
     "generatedBy": [
       {
-        "id": "catalogue",
-        "tool": "OTHER",
-        "model": "Territorial catalogue",
-        "promptVersion": "1.0.0"
+        "id": "claude-2",
+        "tool": "CLAUDE",
+        "model": "claude-opus-5-5",
+        "processedAt": "2026-12-04",
+        "promptVersion": "1.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "id": "cataluna-cambio-titular-cultivos-acuicolas",
+      "generatorId": "claude-2",
+      "name": "Cambio de titular de un cultivo acuícola",
+      "metaTitle": "Cambio de titular de un cultivo acuícola en Cataluña",
+      "metaDescription": "Trámite de la Generalitat para cambiar el titular de una autorización o concesión de acuicultura.",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Generalitat de Catalunya",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Tramita el cambio de titular de una autorización o concesión de acuicultura, que necesita autorización previa.",
+      "whoCanUseIt": "Titulares actuales y nuevos de una autorización o concesión de acuicultura.",
+      "howToAccess": "Se solicita por internet en cualquier momento. La página ofrece una declaración responsable para el titular actual y otra para el nuevo.",
+      "accessUrl": "https://web.gencat.cat/es/seu-electronica/tramitacio/23688-autoritzacions-i-comunicacions-relacionades-amb-cultius-aqueicol/mod/5",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://web.gencat.cat/es/seu-electronica/tramitacio/23688-autoritzacions-i-comunicacions-relacionades-amb-cultius-aqueicol/mod/5",
+          "title": "Autorizaciones y comunicaciones relacionadas con cultivos acuícolas",
+          "consultedOn": "2026-12-04",
+          "quotes": [
+            "El cambio de titularidad de estas autorizaciones y concesiones queda sometida a la autorización previa del Departamento.",
+            "Declaración responsable por cambio de titularidad. Titular actual.",
+            "Declaración responsable por cambio de titularidad. Nuevo titular.",
+            "Este trámite solo se puede hacer por internet."
+          ]
+        }
+      ]
+    }
+  ],
   "news": [],
-  "limitations": []
+  "limitations": ["No se han revisado los demás permisos, ayudas y cursos de Cataluña."]
 }

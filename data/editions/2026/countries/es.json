@@ -5,15 +5,11 @@
   "country": "ES",
   "officialName": "España",
   "published": "2026-12-04",
-  "summary": "Esta edición recoge la licencia de pesca y el registro de barcos del Estado, los títulos profesionales, el secretariado de relevo generacional y el marco europeo para la primera compra de un barco. Galicia y Andalucía tienen fichas propias.",
+  "summary": "Esta edición recoge la licencia de pesca y el registro de barcos del Estado, el traspaso de posibilidades de pesca, los títulos profesionales y el secretariado de relevo generacional. Siete comunidades tienen fichas propias.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Se leyó en un navegador el texto original del Real Decreto 36/2014 en el BOE el 11 de noviembre de 2026; no se comparó con su texto consolidado. No se revisaron las cuotas ni los censos de flota. El 4 de diciembre de 2026 se leyeron en un navegador las páginas del Ministerio sobre licencias, registro de la flota y relevo generacional.",
+    "note": "El 4 de diciembre de 2026 se leyeron las páginas del Ministerio sobre licencias, registro de la flota y relevo generacional, y en el BOE los textos sobre títulos profesionales y posibilidades de pesca. No se revisaron los censos de flota.",
     "methods": [
-      {
-        "method": "OFFICIAL_GAZETTE",
-        "detail": "https://www.boe.es/eli/es/rd/2014/01/24/36"
-      },
       {
         "method": "WEB_SEARCH",
         "detail": "Búsqueda del 28 de noviembre de 2026 con dos modelos independientes"
@@ -21,6 +17,14 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://www.mapa.gob.es/es/pesca/temas/relevo-generacional"
+      },
+      {
+        "method": "OFFICIAL_GAZETTE",
+        "detail": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-1687"
+      },
+      {
+        "method": "OFFICIAL_GAZETTE",
+        "detail": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24307"
       }
     ]
   },
@@ -28,13 +32,6 @@
     "language": "es",
     "sourcePolicy": "PUBLIC_SOURCES_ONLY",
     "generatedBy": [
-      {
-        "id": "claude-1",
-        "tool": "CLAUDE",
-        "model": "claude-opus-5-5",
-        "processedAt": "2026-11-14",
-        "promptVersion": "1.0.0"
-      },
       {
         "id": "claude-2",
         "tool": "CLAUDE",
@@ -47,32 +44,35 @@
   "resources": [
     {
       "id": "es-titulos-profesionales-pesca",
-      "generatorId": "claude-1",
+      "generatorId": "claude-2",
       "name": "Títulos profesionales del sector pesquero (Real Decreto 36/2014)",
       "kind": "TRAINING",
-      "status": "UNKNOWN",
+      "status": "ACTIVE",
       "scope": {
         "level": "NATIONAL"
       },
-      "operator": "Ministerio de Agricultura, Alimentación y Medio Ambiente (departamento que firmó el real decreto en 2014)",
+      "operator": "Ministerio de Agricultura, Pesca y Alimentación",
       "operatorType": "PUBLIC",
       "whatItOffers": "Fija qué títulos profesionales existen para trabajar a bordo de los barcos de pesca españoles: capitán de pesca, patrón de altura, patrón de litoral, patrón costero polivalente, patrón local de pesca, marinero pescador, mecánico mayor naval y mecánico naval.",
       "whoCanUseIt": "Quien quiera trabajar a bordo de un barco de pesca español como capitán, jefe de máquinas, oficial o marinero necesita un título en vigor. En barcos de más de 24 metros, toda la tripulación necesita además el certificado de formación básica.",
-      "howToAccess": "Consulta el texto del real decreto y comprueba qué título corresponde al puesto y al buque. Esta edición recoge el texto original.",
-      "accessUrl": "https://www.boe.es/eli/es/rd/2014/01/24/36",
+      "howToAccess": "Comprueba en el texto vigente qué título corresponde al puesto y al barco.",
+      "accessUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-1687",
       "sources": [
         {
-          "url": "https://www.boe.es/eli/es/rd/2014/01/24/36",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-1687",
           "title": "Real Decreto 36/2014, de 24 de enero, por el que se regulan los títulos profesionales del sector pesquero",
-          "consultedOn": "2026-11-11",
+          "consultedOn": "2026-12-04",
           "quotes": [
             "Para ejercer profesionalmente a bordo de los buques pesqueros españoles como capitán, jefe de máquinas, oficial o marinero se deberá poseer un título en vigor.",
             "Los títulos profesionales de pesca en España serán los siguientes",
-            "El certificado de Formación básica, regulado en la regla VI/1 del Convenio STCW, será además obligatorio para todos los miembros de la tripulación de los buques pesqueros mayores de 24 metros de eslora."
+            "El certificado de Formación básica, regulado en la regla VI/1 del Convenio STCW, será además obligatorio para todos los miembros de la tripulación de los buques pesqueros mayores de 24 metros de eslora.",
+            "Real Decreto 36/2014, de 24 de enero, por el que se regulan los títulos profesionales del sector pesquero"
           ]
         }
       ],
-      "notes": "El estado es desconocido porque se leyó el texto original de 2014, no su versión consolidada, que diría si se ha modificado."
+      "notes": "Se leyó el texto consolidado del BOE, que es informativo.",
+      "metaTitle": "Títulos para trabajar en la pesca profesional en España",
+      "metaDescription": "Qué títulos hacen falta para trabajar en un barco de pesca español: marinero pescador, patrón, capitán de pesca o mecánico."
     },
     {
       "id": "es-licencia-comunitaria-pesca",
@@ -104,7 +104,8 @@
             "Estar en situación de alta en la Sección 1 del Registro General de la Flota Pesquera"
           ]
         }
-      ]
+      ],
+      "metaTitle": "Licencia de pesca profesional de un barco en España"
     },
     {
       "id": "es-registro-flota-pesquera",
@@ -131,7 +132,8 @@
             "Acceso al Registro general de la flota pesquera"
           ]
         }
-      ]
+      ],
+      "metaTitle": "Consultar un barco en el Registro de la Flota Pesquera"
     },
     {
       "id": "es-secretariado-relevo-pesca",
@@ -167,12 +169,48 @@
             "bzn-relevopesca@mapa.es"
           ]
         }
+      ],
+      "metaTitle": "Información sobre relevo en la pesca y la acuicultura"
+    },
+    {
+      "id": "es-traspaso-posibilidades-pesca",
+      "generatorId": "claude-2",
+      "name": "Traspaso definitivo de posibilidades de pesca entre barcos",
+      "metaTitle": "Traspaso de cuotas de pesca entre barcos en España",
+      "metaDescription": "Quién puede traspasar para siempre la cuota de pesca de un barco a otro y qué autorización necesita.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministerio de Agricultura, Pesca y Alimentación",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Fija cómo se traspasan para siempre las posibilidades de pesca de un barco a otro de su mismo censo.",
+      "whoCanUseIt": "Armadores de barcos con posibilidades de pesca asignadas, con el consentimiento del propietario del barco.",
+      "howToAccess": "Se solicita por medios electrónicos a la Dirección General de Pesca Sostenible, que tiene que autorizar el traspaso.",
+      "accessUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24307",
+      "notes": "Algunas pesquerías tienen reglas propias.",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24307",
+          "title": "Real Decreto 1017/2026, de 18 de noviembre, por el que se regula el acceso y la gestión de los recursos pesqueros",
+          "consultedOn": "2026-12-04",
+          "quotes": [
+            "el armador, con el consentimiento expreso de la persona propietaria del buque, podrán transmitir definitivamente las posibilidades de pesca asignadas al buque a otros buques que pertenezcan a su mismo censo por caladero y modalidad",
+            "requerirán autorización de la Dirección General de Pesca Sostenible",
+            "se presentarán en todo caso de forma electrónica",
+            "se regirán por su normativa específica"
+          ]
+        }
       ]
     }
   ],
   "news": [],
   "limitations": [
-    "Solo Galicia y Andalucía tienen recursos regionales en esta edición; el resto de comunidades siguen pendientes.",
-    "No se han revisado cuotas ni censos de flota."
-  ]
+    "Siete comunidades tienen recursos propios en esta edición; el resto siguen pendientes.",
+    "No se han revisado los censos de flota."
+  ],
+  "metaTitle": "Pesca profesional en España: ayudas, permisos y títulos",
+  "metaDescription": "Permisos y registro de barcos, traspaso de cultivos marinos, títulos de pesca y ayudas para comprar el primer barco en España."
 }

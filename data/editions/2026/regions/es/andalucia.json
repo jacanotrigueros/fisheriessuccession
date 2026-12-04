@@ -6,14 +6,18 @@
   "region": "andalucia",
   "officialName": "Andalucía",
   "published": "2026-12-04",
-  "summary": "Esta edición recoge los trámites de puerto base de los barcos de pesca en Andalucía. Las ayudas y los demás permisos autonómicos siguen pendientes.",
+  "summary": "Esta edición recoge el traspaso de cultivos marinos y los trámites de puerto base de los barcos de pesca en Andalucía. Las ayudas y los demás permisos autonómicos siguen pendientes.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Se leyó en un navegador la página de puerto base de la Junta de Andalucía el 4 de diciembre de 2026. No se han revisado las ayudas ni los demás permisos.",
+    "note": "Se leyeron la página de puerto base de la Junta de Andalucía y el decreto de acuicultura marina el 4 de diciembre de 2026. No se han revisado las ayudas ni los demás permisos.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://www.juntadeandalucia.es/organismos/agriculturapescaaguaydesarrollorural/areas/pesca-acuicultura/recursos-pesqueros/paginas/puerto-base.html"
+      },
+      {
+        "method": "OFFICIAL_GAZETTE",
+        "detail": "https://www.juntadeandalucia.es/boja/2017/76/6"
       }
     ]
   },
@@ -56,6 +60,41 @@
             "Permite solicitar la modificación del puerto base asignado a un buque pesquero para establecerlo en otro puerto situado dentro de la Comunidad Autónoma de Andalucía.",
             "Se concede por un periodo máximo de un año y no supone un cambio definitivo del puerto base ni otorga derechos de pesca adicionales.",
             "está disponible en el Catálogo de Procedimientos y Servicios de la Junta de Andalucía"
+          ]
+        }
+      ],
+      "metaTitle": "Cambiar el puerto base de un barco en Andalucía"
+    },
+    {
+      "id": "andalucia-traspaso-cultivos-marinos",
+      "generatorId": "claude-2",
+      "name": "Traspaso de una autorización de cultivos marinos",
+      "metaTitle": "Traspaso de cultivos marinos en Andalucía",
+      "metaDescription": "Qué documentos pide la Junta de Andalucía para traspasar una autorización de cultivos marinos.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Junta de Andalucía",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Fija cómo se traspasa en vida una autorización de cultivos marinos y qué documentos hay que presentar.",
+      "whoCanUseIt": "Quien cede la autorización y quien la recibe.",
+      "howToAccess": "Se presenta la solicitud del anexo I del decreto, con la petición de cambio firmada por las dos partes y la documentación de quien recibe el cultivo.",
+      "accessUrl": "https://www.juntadeandalucia.es/boja/2017/76/6",
+      "notes": "El traspaso solo vale si antes se reconoce que quien recibe el cultivo cumple las condiciones de la concesión.",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://www.juntadeandalucia.es/boja/2017/76/6",
+          "title": "Decreto 58/2017, de 18 de abril, por el que se regula la acuicultura marina en Andalucía",
+          "consultedOn": "2026-12-04",
+          "quotes": [
+            "se tramitará como una modificación sustancial de la autorización de cultivo",
+            "conforme al modelo de solicitud del Anexo I",
+            "Solicitud de cambio de titularidad firmada por las dos partes.",
+            "Documentación acreditativa de la persona física o jurídica adquirente",
+            "reconoce el cumplimiento, por parte de la persona adquiriente, de las condiciones establecidas en la concesión"
           ]
         }
       ]

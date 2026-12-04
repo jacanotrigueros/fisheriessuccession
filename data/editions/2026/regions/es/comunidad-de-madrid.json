@@ -5,26 +5,66 @@
   "country": "ES",
   "region": "comunidad-de-madrid",
   "officialName": "Comunidad de Madrid",
-  "published": "2026-11-14",
-  "summary": "Esta edición no documenta recursos propios de pesca profesional en la Comunidad de Madrid. Consulta los recursos estatales y europeos que se muestran en esta página.",
+  "published": "2026-12-04",
+  "summary": "Esta edición recoge el registro donde se cambia el titular de una explotación de acuicultura en la Comunidad de Madrid. Los demás recursos autonómicos siguen pendientes.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Esta edición no ha investigado recursos de ámbito autonómico en este territorio.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Se leyó una página oficial sobre la Comunidad de Madrid el 4 de diciembre de 2026. No se han revisado los demás recursos autonómicos.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://sede.comunidad.madrid/inscripciones-registro/registro-explotaciones-ganaderas"
+      }
+    ]
   },
   "metadata": {
     "language": "es",
     "sourcePolicy": "PUBLIC_SOURCES_ONLY",
     "generatedBy": [
       {
-        "id": "catalogue",
-        "tool": "OTHER",
-        "model": "Territorial catalogue",
-        "promptVersion": "1.0.0"
+        "id": "claude-2",
+        "tool": "CLAUDE",
+        "model": "claude-opus-5-5",
+        "processedAt": "2026-12-04",
+        "promptVersion": "1.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "id": "comunidad-de-madrid-cambio-titular-acuicultura",
+      "generatorId": "claude-2",
+      "name": "Cambio de titular de una explotación de acuicultura en el registro",
+      "metaTitle": "Cambio de titular de acuicultura en Madrid",
+      "metaDescription": "Cómo cambiar el titular de una explotación de acuicultura en el Registro de Explotaciones Ganaderas de Madrid.",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Comunidad de Madrid",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Permite cambiar el titular de una explotación en el Registro de Explotaciones Ganaderas, que incluye la acuicultura.",
+      "whoCanUseIt": "Titulares de explotaciones inscritas en el registro.",
+      "howToAccess": "Se elige la modificación por cambio de titularidad y se aporta una copia del documento que la justifica.",
+      "accessUrl": "https://sede.comunidad.madrid/inscripciones-registro/registro-explotaciones-ganaderas",
+      "notes": "El cambio en el registro no traspasa otras autorizaciones.",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://sede.comunidad.madrid/inscripciones-registro/registro-explotaciones-ganaderas",
+          "title": "Registro de Explotaciones Ganaderas",
+          "consultedOn": "2026-12-04",
+          "quotes": [
+            "Especies animales de acuicultura",
+            "Modificación por cambio de titularidad",
+            "Copia simple de documento público o privado que justifique el cambio de titularidad.",
+            "titulares de explotaciones inscritas"
+          ]
+        }
+      ]
+    }
+  ],
   "news": [],
-  "limitations": []
+  "limitations": ["No se han revisado los demás permisos, ayudas y cursos de la Comunidad de Madrid."]
 }

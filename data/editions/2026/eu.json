@@ -4,7 +4,7 @@
   "edition": "2026",
   "officialName": "European Union",
   "published": "2026-11-14",
-  "summary": "The EU sets the common rule that allows public support for a fisher’s first acquisition of a fishing vessel, in the regulation of the European Maritime, Fisheries and Aquaculture Fund. Nobody applies to it at EU level: support is granted through national or regional calls that apply it.",
+  "summary": "The EU sets the common rule that allows public support for a fisher’s first acquisition of a fishing vessel, in the regulation of the European Maritime, Fisheries and Aquaculture Fund. Applications are not made to the EU: support is granted through national or regional calls that apply it.",
   "coverage": {
     "status": "PARTIAL",
     "note": "Article 17 of Regulation (EU) 2021/1139 was read on EUR-Lex in a browser on 11 November 2026. The Commission's 2026 proposal to simplify fisheries funding and its long-term vision for the sector are proposals or intentions, not operating instruments, and were not added.",
@@ -56,7 +56,9 @@
           ]
         }
       ],
-      "notes": "The status is unknown because the page read is the regulation’s text, not a page showing current operation; whether a call is open is always a national or regional question."
+      "notes": "The status is unknown because the page read is the regulation’s text, not a page showing current operation; whether a call is open is always a national or regional question.",
+      "metaTitle": "EU rules on funding your first fishing vessel",
+      "metaDescription": "The EU rule that allows public support to buy a first fishing vessel. Applications go through national or regional calls."
     }
   ],
   "news": [],
