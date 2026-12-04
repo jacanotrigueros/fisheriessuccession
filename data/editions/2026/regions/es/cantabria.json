@@ -5,26 +5,66 @@
   "country": "ES",
   "region": "cantabria",
   "officialName": "Cantabria",
-  "published": "2026-11-14",
-  "summary": "Esta edición no documenta recursos propios de pesca profesional en Cantabria. Consulta los recursos estatales y europeos que se muestran en esta página.",
+  "published": "2026-12-04",
+  "summary": "Esta edición recoge las normas para cambiar el titular de un establecimiento de acuicultura en Cantabria. Los demás recursos autonómicos siguen pendientes.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Esta edición no ha investigado recursos de ámbito autonómico en este territorio.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Se leyó una página oficial sobre Cantabria el 4 de diciembre de 2026. No se han revisado los demás recursos autonómicos.",
+    "methods": [
+      {
+        "method": "OFFICIAL_GAZETTE",
+        "detail": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-8105"
+      }
+    ]
   },
   "metadata": {
     "language": "es",
     "sourcePolicy": "PUBLIC_SOURCES_ONLY",
     "generatedBy": [
       {
-        "id": "catalogue",
-        "tool": "OTHER",
-        "model": "Territorial catalogue",
-        "promptVersion": "1.0.0"
+        "id": "claude-2",
+        "tool": "CLAUDE",
+        "model": "claude-opus-5-5",
+        "processedAt": "2026-12-04",
+        "promptVersion": "1.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "id": "cantabria-cambio-titular-acuicultura",
+      "generatorId": "claude-2",
+      "name": "Cambio de titular de un establecimiento de acuicultura",
+      "metaTitle": "Cambio de titular de acuicultura en Cantabria",
+      "metaDescription": "Cómo se pide en Cantabria el cambio de titular de un establecimiento de acuicultura y cuánto tarda la respuesta.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Gobierno de Cantabria",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Fija cómo cambia de titular un establecimiento de acuicultura, que no se puede dividir.",
+      "whoCanUseIt": "Quien traspasa y quien recibe un establecimiento de acuicultura.",
+      "howToAccess": "Se solicita a la consejería competente en acuicultura, que responde en el plazo de un mes. Si no responde, la solicitud se entiende desestimada.",
+      "accessUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-8105",
+      "notes": "Las autorizaciones experimentales no se pueden traspasar. El texto consolidado del BOE es informativo.",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-8105",
+          "title": "Ley 1/2021, de 4 de marzo, de Pesca Marítima, Marisqueo y Acuicultura de Cantabria",
+          "consultedOn": "2026-12-04",
+          "quotes": [
+            "Los establecimientos de acuicultura son en todo caso indivisibles",
+            "solicitar a la Consejería competente en materia de acuicultura el cambio de titularidad del título habilitante",
+            "será de un mes, debiendo entenderse desestimada la solicitud una vez transcurrido el citado plazo",
+            "a excepción de las autorizaciones experimentales que serán intransmisibles"
+          ]
+        }
+      ]
+    }
+  ],
   "news": [],
-  "limitations": []
+  "limitations": ["No se han revisado los demás permisos, ayudas y cursos de Cantabria."]
 }

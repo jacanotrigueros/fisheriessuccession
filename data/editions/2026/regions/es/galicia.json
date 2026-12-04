@@ -92,7 +92,9 @@
           ]
         }
       ],
-      "notes": "Las páginas de información del alumnado publican listas de personas admitidas y calificaciones; esta edición no enlaza ni reproduce esas listas."
+      "notes": "Las páginas de información del alumnado publican listas de personas admitidas y calificaciones; esta edición no enlaza ni reproduce esas listas.",
+      "metaTitle": "Cursos de marinero pescador y patrón en Galicia",
+      "metaDescription": "Cursos y exámenes de marinero pescador, patrón local de pesca, patrón costero polivalente y capitán de pesca en Galicia."
     },
     {
       "id": "galicia-primera-adquisicion-buque",
@@ -107,7 +109,7 @@
       "operatorType": "PUBLIC",
       "whatItOffers": "Cubre el 40 % del coste de compra del primer barco de pesca. Se concede en concurrencia competitiva.",
       "whoCanUseIt": "La convocatoria de 2026 pedía estar inscrito en un barco con puerto base en Galicia, no tener más de 40 años y haber trabajado al menos cinco años en la pesca o tener el título exigido para el barco.",
-      "howToAccess": "La solicitud se presenta por medios electrónicos cuando hay una convocatoria abierta.",
+      "howToAccess": "El plazo de 2026 está cerrado. La solicitud se presenta por medios electrónicos cuando hay una convocatoria abierta.",
       "accessUrl": "https://fempa.xunta.gal/sites/default/files/axudas/AnuncioG0427-111225-0001_es.pdf",
       "instrumentType": "GRANT",
       "purposes": ["FIRST_ESTABLISHMENT"],
@@ -139,7 +141,9 @@
             "las solicitudes se presentarán obligatoriamente por medios electrónicos"
           ]
         }
-      ]
+      ],
+      "metaTitle": "Ayuda para el primer barco de pesca en Galicia (PE119A)",
+      "metaDescription": "Ayuda de la Xunta de Galicia para comprar el primer barco de pesca. El plazo de 2026 está cerrado."
     }
   ],
   "news": [],
