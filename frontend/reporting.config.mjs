@@ -4,7 +4,7 @@
  * The Formspree project only accepts reports sent from fisheriessuccession.eu, so a local build cannot
  * prove delivery.
  */
-export const reportEndpoint = "https://formspree.io/f/xzegpore";
+export const reportEndpoint = "https://formspree.io/f/maejwzdo";
 
 if (reportEndpoint && !/^https:\/\/formspree\.io\/f\/[a-zA-Z0-9]+$/u.test(reportEndpoint)) {
   throw new Error("reportEndpoint must be empty or an HTTPS Formspree /f/ endpoint");
