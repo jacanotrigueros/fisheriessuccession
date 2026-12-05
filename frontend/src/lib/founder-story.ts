@@ -19,7 +19,7 @@ export const founderStory = {
     personalTitle: "The person behind the project",
     freeTitle: "Why access is free",
     personal: [
-      "I am José Antonio Cano Trigueros, a software developer. My professional work is in technology, including an environment that connects farmers’ products with consumers. FisheriesSuccession is a personal project, independent of my employer.",
+      "I am José Antonio Cano Trigueros, a software developer. My professional work is in technology, including an environment that connects farmers’ products with consumers. FisheriesSuccession is a personal project.",
     ],
     free: [
       "Building and maintaining the directory also has professional value for me. It is a real public portfolio where I can apply and demonstrate software skills, experiment, learn and show initiative. In my own career, I have found that a willingness to learn and take initiative is valued. This project gives that effort a practical purpose.",
@@ -31,7 +31,7 @@ export const founderStory = {
     personalTitle: "Quién está detrás",
     freeTitle: "Por qué el acceso es gratuito",
     personal: [
-      "Soy José Antonio Cano Trigueros, informático y desarrollador de software. Trabajo profesionalmente en tecnología, también en un entorno que conecta los productos de los agricultores con los consumidores. FisheriesSuccession es un proyecto personal, independiente de mi empleador.",
+      "Soy José Antonio Cano Trigueros, informático y desarrollador de software. Trabajo profesionalmente en tecnología, también en un entorno que conecta los productos de los agricultores con los consumidores. FisheriesSuccession es un proyecto personal.",
     ],
     free: [
       "Crear y mantener el directorio también tiene valor profesional para mí. Es un portfolio público y real donde puedo aplicar y demostrar conocimientos de software, experimentar, aprender y mostrar iniciativa. A lo largo de mi carrera he comprobado personalmente que las ganas de aprender y la iniciativa se valoran. Este proyecto da una utilidad concreta a ese esfuerzo.",
@@ -43,7 +43,7 @@ export const founderStory = {
     personalTitle: "Quem está por detrás do projeto",
     freeTitle: "Porque o acesso é gratuito",
     personal: [
-      "Sou José Antonio Cano Trigueros, programador de software. Trabalho profissionalmente em tecnologia, também num contexto que aproxima os produtos dos agricultores dos consumidores. O FisheriesSuccession é um projeto pessoal, independente da minha entidade empregadora.",
+      "Sou José Antonio Cano Trigueros, programador de software. Trabalho profissionalmente em tecnologia, também num contexto que aproxima os produtos dos agricultores dos consumidores. O FisheriesSuccession é um projeto pessoal.",
     ],
     free: [
       "Criar e manter o diretório também tem valor profissional para mim. É um portefólio público e real onde posso aplicar e demonstrar conhecimentos de software, experimentar, aprender e mostrar iniciativa. Ao longo da minha carreira constatei pessoalmente que a vontade de aprender e a iniciativa são valorizadas. Este projeto dá uma utilidade concreta a esse esforço.",
@@ -55,7 +55,7 @@ export const founderStory = {
     personalTitle: "Chi c’è dietro al progetto",
     freeTitle: "Perché l’accesso è gratuito",
     personal: [
-      "Sono José Antonio Cano Trigueros, sviluppatore software. Lavoro professionalmente nella tecnologia, anche in un contesto che avvicina i prodotti degli agricoltori ai consumatori. FisheriesSuccession è un progetto personale, indipendente dal mio datore di lavoro.",
+      "Sono José Antonio Cano Trigueros, sviluppatore software. Lavoro professionalmente nella tecnologia, anche in un contesto che avvicina i prodotti degli agricoltori ai consumatori. FisheriesSuccession è un progetto personale.",
     ],
     free: [
       "Creare e mantenere il repertorio ha anche un valore professionale per me. È un portfolio pubblico e concreto in cui posso applicare e dimostrare competenze software, sperimentare, imparare e mostrare iniziativa. Nella mia carriera ho constatato personalmente che la voglia di imparare e l’iniziativa sono apprezzate. Questo progetto dà uno scopo pratico a quell’impegno.",
@@ -67,7 +67,7 @@ export const founderStory = {
     personalTitle: "Wie achter het project staat",
     freeTitle: "Waarom de toegang gratis is",
     personal: [
-      "Ik ben José Antonio Cano Trigueros, softwareontwikkelaar. Ik werk beroepsmatig in de technologie, ook in een omgeving die landbouwproducten dichter bij consumenten brengt. FisheriesSuccession is een persoonlijk project, onafhankelijk van mijn werkgever.",
+      "Ik ben José Antonio Cano Trigueros, softwareontwikkelaar. Ik werk beroepsmatig in de technologie, ook in een omgeving die landbouwproducten dichter bij consumenten brengt. FisheriesSuccession is een persoonlijk project.",
     ],
     free: [
       "De gids bouwen en onderhouden heeft voor mij ook professionele waarde. Het is een echt, openbaar portfolio waarin ik softwarekennis kan toepassen en laten zien, kan experimenteren, leren en initiatief tonen. In mijn loopbaan heb ik zelf ervaren dat leergierigheid en initiatief worden gewaardeerd. Dit project geeft die inspanning een praktisch doel.",
@@ -79,7 +79,7 @@ export const founderStory = {
     personalTitle: "Wer hinter dem Projekt steht",
     freeTitle: "Warum der Zugang kostenlos ist",
     personal: [
-      "Ich bin José Antonio Cano Trigueros und arbeite als Softwareentwickler. Beruflich bin ich in der Technologie tätig, auch in einem Umfeld, das landwirtschaftliche Erzeugnisse mit Verbrauchern zusammenbringt. FisheriesSuccession ist mein persönliches Projekt, unabhängig von meinem Arbeitgeber.",
+      "Ich bin José Antonio Cano Trigueros und arbeite als Softwareentwickler. Beruflich bin ich in der Technologie tätig, auch in einem Umfeld, das landwirtschaftliche Erzeugnisse mit Verbrauchern zusammenbringt. FisheriesSuccession ist mein persönliches Projekt.",
     ],
     free: [
       "Das Verzeichnis aufzubauen und zu pflegen hat für mich auch beruflichen Wert. Es ist ein reales, öffentliches Portfolio, an dem ich Softwarekenntnisse anwenden und zeigen, Neues ausprobieren, lernen und Eigeninitiative beweisen kann. In meinem Berufsleben habe ich persönlich erlebt, dass Lernbereitschaft und Initiative geschätzt werden. Dieses Projekt gibt dem Aufwand einen praktischen Nutzen.",
@@ -91,7 +91,7 @@ export const founderStory = {
     personalTitle: "Qui porte ce projet",
     freeTitle: "Pourquoi l’accès est gratuit",
     personal: [
-      "Je m’appelle José Antonio Cano Trigueros et je suis développeur logiciel. Je travaille dans la technologie, notamment dans un environnement qui rapproche les produits des agriculteurs des consommateurs. FisheriesSuccession est un projet personnel, indépendant de mon employeur.",
+      "Je m’appelle José Antonio Cano Trigueros et je suis développeur logiciel. Je travaille dans la technologie, notamment dans un environnement qui rapproche les produits des agriculteurs des consommateurs. FisheriesSuccession est un projet personnel.",
     ],
     free: [
       "Créer et maintenir cet annuaire a aussi une valeur professionnelle pour moi. C’est un portfolio public et concret où je peux appliquer et montrer mes compétences en développement, expérimenter, apprendre et faire preuve d’initiative. Dans mon parcours, j’ai personnellement constaté que l’envie d’apprendre et l’initiative étaient appréciées. Ce projet donne une utilité concrète à cet effort.",
@@ -103,7 +103,7 @@ export const founderStory = {
     personalTitle: "Kto stoi za projektem",
     freeTitle: "Dlaczego dostęp jest bezpłatny",
     personal: [
-      "Nazywam się José Antonio Cano Trigueros i pracuję jako programista. W ramach pracy w branży technologicznej mam do czynienia z rozwiązaniami, dzięki którym produkty rolników trafiają do konsumentów. FisheriesSuccession to mój osobisty projekt, niezależny od mojego pracodawcy.",
+      "Nazywam się José Antonio Cano Trigueros i pracuję jako programista. W ramach pracy w branży technologicznej mam do czynienia z rozwiązaniami, dzięki którym produkty rolników trafiają do konsumentów. FisheriesSuccession to mój osobisty projekt.",
     ],
     free: [
       "Tworzenie i prowadzenie katalogu ma dla mnie również wartość zawodową. To publiczne portfolio, w którym mogę wykorzystywać i pokazywać swoje umiejętności programistyczne, eksperymentować, uczyć się i wychodzić z inicjatywą. Doświadczenie zawodowe pokazało mi, że chęć do nauki i inicjatywa są cenione.",

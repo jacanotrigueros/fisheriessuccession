@@ -131,7 +131,7 @@ const EN = {
   aboutTitle: "About this project",
   stewardshipTitle: "Who maintains it",
   stewardshipLead:
-    "José Antonio Cano Trigueros maintains FisheriesSuccession as a personal project, independent of his employer. It does not represent an administration, consortium or any organisation listed in the directory.",
+    "José Antonio Cano Trigueros maintains FisheriesSuccession as a personal project. It does not represent an administration, consortium or any organisation listed in the directory.",
   aboutIntro:
     "An independent source-linked directory for professional marine and inland fishing and for aquaculture succession. Recreational fishing is excluded.",
   overviewTitle: "What this project is",
@@ -505,7 +505,7 @@ const ES = {
   aboutTitle: "Sobre el proyecto",
   stewardshipTitle: "Quién lo mantiene",
   stewardshipLead:
-    "José Antonio Cano Trigueros mantiene FisheriesSuccession como proyecto personal, independiente de su empleador. No representa a una administración, un consorcio ni a las organizaciones del directorio.",
+    "José Antonio Cano Trigueros mantiene FisheriesSuccession como proyecto personal. No representa a una administración, un consorcio ni a las organizaciones del directorio.",
   aboutIntro:
     "Directorio independiente de recursos públicos para el relevo en la pesca marítima y continental y en la acuicultura. Excluye la pesca recreativa.",
   overviewTitle: "Qué es este proyecto",
@@ -879,7 +879,7 @@ const PT = {
   aboutTitle: "Sobre o projeto",
   stewardshipTitle: "Quem mantém o diretório",
   stewardshipLead:
-    "José Antonio Cano Trigueros mantém o FisheriesSuccession como projeto pessoal, independente da sua entidade empregadora. O projeto não representa as administrações, consórcios ou organizações do diretório.",
+    "José Antonio Cano Trigueros mantém o FisheriesSuccession como projeto pessoal. O projeto não representa as administrações, consórcios ou organizações do diretório.",
   aboutIntro:
     "Diretório independente com fontes sobre a sucessão na pesca profissional marítima e em águas interiores e na aquicultura. A pesca recreativa fica de fora.",
   overviewTitle: "O que é o projeto",
@@ -1257,7 +1257,7 @@ const IT = {
   aboutTitle: "Il progetto",
   stewardshipTitle: "Chi lo gestisce",
   stewardshipLead:
-    "José Antonio Cano Trigueros cura FisheriesSuccession come progetto personale, indipendente dal suo datore di lavoro. Il progetto non rappresenta le amministrazioni, i consorzi o gli enti presenti nell’elenco.",
+    "José Antonio Cano Trigueros cura FisheriesSuccession come progetto personale. Il progetto non rappresenta le amministrazioni, i consorzi o gli enti presenti nell’elenco.",
   aboutIntro:
     "Un elenco indipendente di fonti sul subentro nella pesca professionale, in mare e nelle acque interne, e nell’acquacoltura. La pesca ricreativa è esclusa.",
   overviewTitle: "Che cos’è questo progetto",
@@ -1639,7 +1639,7 @@ const NL = {
   aboutTitle: "Over dit project",
   stewardshipTitle: "Wie het onderhoudt",
   stewardshipLead:
-    "José Antonio Cano Trigueros beheert FisheriesSuccession als persoonlijk project, onafhankelijk van zijn werkgever. Hij vertegenwoordigt geen overheid, consortium of organisatie die in de gids staat.",
+    "José Antonio Cano Trigueros beheert FisheriesSuccession als persoonlijk project. Hij vertegenwoordigt geen overheid, consortium of organisatie die in de gids staat.",
   aboutIntro:
     "Een onafhankelijke gids met bronnen over bedrijfsovername in de beroepsvisserij op zee en binnenwateren en in de aquacultuur. Recreatievisserij valt buiten de gids.",
   overviewTitle: "Wat dit project is",
@@ -2019,7 +2019,7 @@ const DE = {
   aboutTitle: "Über das Projekt",
   stewardshipTitle: "Wer es betreibt",
   stewardshipLead:
-    "José Antonio Cano Trigueros betreut FisheriesSuccession als persönliches Projekt unabhängig von seinem Arbeitgeber. Das Projekt vertritt keine Behörde, keinen Zusammenschluss und keine im Verzeichnis aufgeführte Organisation.",
+    "José Antonio Cano Trigueros betreut FisheriesSuccession als persönliches Projekt. Das Projekt vertritt keine Behörde, keinen Zusammenschluss und keine im Verzeichnis aufgeführte Organisation.",
   aboutIntro:
     "Ein unabhängiges Verzeichnis mit Quellen zur Betriebsnachfolge in der gewerblichen Meeres- und Binnenfischerei sowie in der Aquakultur. Freizeitfischerei ist ausgenommen.",
   overviewTitle: "Was dieses Projekt ist",
@@ -2395,7 +2395,7 @@ const FR = {
   aboutTitle: "À propos du projet",
   stewardshipTitle: "Qui tient cet annuaire à jour ?",
   stewardshipLead:
-    "José Antonio Cano Trigueros tient FisheriesSuccession à jour à titre personnel, indépendamment de son employeur. Le projet ne représente aucune administration, aucun groupement, ni aucun des organismes cités.",
+    "José Antonio Cano Trigueros tient FisheriesSuccession à jour à titre personnel. Le projet ne représente aucune administration, aucun groupement, ni aucun des organismes cités.",
   aboutIntro:
     "Un annuaire indépendant de sources sur la reprise et la transmission d’activités de pêche professionnelle en mer ou en eau douce et d’activités aquacoles. La pêche de loisir est exclue.",
   overviewTitle: "À quoi sert cet annuaire ?",
@@ -2790,7 +2790,7 @@ const PL = {
   aboutTitle: "O projekcie",
   stewardshipTitle: "Kto prowadzi katalog",
   stewardshipLead:
-    "José Antonio Cano Trigueros prowadzi FisheriesSuccession jako osobisty projekt, niezależny od swojego pracodawcy. Projekt nie reprezentuje żadnego urzędu, konsorcjum ani organizacji wymienionej w katalogu.",
+    "José Antonio Cano Trigueros prowadzi FisheriesSuccession jako osobisty projekt. Projekt nie reprezentuje żadnego urzędu, konsorcjum ani organizacji wymienionej w katalogu.",
   aboutIntro:
     "Niezależny katalog z odsyłaczami do źródeł dotyczących rybołówstwa zawodowego na morzu i wodach śródlądowych oraz przejmowania działalności w akwakulturze. Katalog nie obejmuje połowów rekreacyjnych.",
   overviewTitle: "Czym jest ten projekt",
