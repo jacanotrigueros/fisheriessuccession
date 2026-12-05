@@ -446,7 +446,7 @@ test("the sitemap lists every page the build produced, except the ones that ask 
   const canonicalOf = (html: string) => /<link\s+rel="canonical"\s+href="([^"]+)"/u.exec(html)?.[1];
   const aCopy = (page: { file: string; html: string }) => {
     const canonical = canonicalOf(page.html);
-    return canonical !== undefined && canonical !== `https://www.fisheriessuccession.eu${address(page)}`;
+    return canonical !== undefined && canonical !== `https://fisheriessuccession.eu${address(page)}`;
   };
 
   const offered = built.filter((page) => !asked(page.html) && !aCopy(page)).map(address);
@@ -565,7 +565,7 @@ test("every page names the site where a result reads it, and the home page names
   );
   assert.ok(
     data.some(
-      (item) => item["@type"] === "WebSite" && item.name === "FisheriesSuccession" && item.url === "https://www.fisheriessuccession.eu/",
+      (item) => item["@type"] === "WebSite" && item.name === "FisheriesSuccession" && item.url === "https://fisheriessuccession.eu/",
     ),
     "the home page does not name the site as a WebSite, so a result has to guess the name from a title",
   );
@@ -632,7 +632,7 @@ test("a country page states its own language and is reached from the overview of
     const trail = data.find((item) => item["@type"] === "BreadcrumbList");
     assert.equal(
       trail?.itemListElement?.[0]?.item,
-      "https://www.fisheriessuccession.eu/",
+      "https://fisheriessuccession.eu/",
       `${file} starts its trail somewhere other than the overview of every country`,
     );
     assert.ok(!html.includes('hreflang="'), `${file} declares language alternates, but a country page translates no other page`);
@@ -660,7 +660,7 @@ test("a European record leads to every country, and only a European record's tra
     }
     assert.deepEqual(
       trailOf(html).slice(0, 2),
-      ["https://www.fisheriessuccession.eu/", "https://www.fisheriessuccession.eu/eu/"],
+      ["https://fisheriessuccession.eu/", "https://fisheriessuccession.eu/eu/"],
       `${file}: a European record's trail must pass through Europe's page`,
     );
   }
@@ -670,7 +670,7 @@ test("a European record leads to every country, and only a European record's tra
   assert.ok(national.length > 0, "no national record page was checked");
   for (const { file, html } of national) {
     assert.ok(
-      !trailOf(html).includes("https://www.fisheriessuccession.eu/eu/"),
+      !trailOf(html).includes("https://fisheriessuccession.eu/eu/"),
       `${file}: a national record's trail passes through Europe's page, which a reader did not take`,
     );
   }
