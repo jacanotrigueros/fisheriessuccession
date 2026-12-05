@@ -2429,7 +2429,7 @@ const FR = {
   reportSlug: "contact",
   reportTitle: "Contacter FisheriesSuccession",
   reportIntro:
-    "Vous pouvez proposer une ressource publique, signaler une correction, indiquer ce que vous n’avez pas trouvé ou demander un retrait. Aucun compte n’est nécessaire.",
+    "Proposez une ressource publique, signalez une correction ou dites-nous ce que vous n’avez pas trouvé. Vous pouvez aussi demander un retrait, sans compte.",
   reportMissingTitle: "Une ressource manque",
   reportMissingLead:
     "Indiquez l’adresse de la page publique et expliquez en une phrase en quoi elle a sa place ici. Nous la vérifierons avant tout ajout.",
