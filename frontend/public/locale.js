@@ -11,6 +11,7 @@ const LOCALES = {
   ro: "ro-RO",
   el: "el-GR",
   pl: "pl-PL",
+  fi: "fi-FI",
   hu: "hu-HU",
   hr: "hr-HR",
 };

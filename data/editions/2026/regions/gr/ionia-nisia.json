@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "regional-snapshot",
+  "edition": "2026",
+  "country": "GR",
+  "region": "ionia-nisia",
+  "officialName": "Ιόνια Νησιά",
+  "published": "2026-12-05",
+  "summary": "Για την επαγγελματική αλιεία και την υδατοκαλλιέργεια στα Ιόνια Νησιά ισχύουν οι εθνικές καταχωρίσεις και οι καταχωρίσεις της ΕΕ που εμφανίζονται εδώ. Δεν έχουν ακόμη τεκμηριωθεί καταχωρίσεις της ίδιας της περιφέρειας.",
+  "coverage": {
+    "status": "NOT_STARTED",
+    "note": "Ο έλεγχος των πηγών της περιφέρειας για αυτή την έκδοση δεν έχει ακόμη ολοκληρωθεί.",
+    "methods": []
+  },
+  "metadata": {
+    "language": "el",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "catalogue",
+        "tool": "OTHER",
+        "model": "Territorial catalogue",
+        "promptVersion": "1.0.0"
+      }
+    ]
+  },
+  "resources": [],
+  "news": [],
+  "limitations": []
+}

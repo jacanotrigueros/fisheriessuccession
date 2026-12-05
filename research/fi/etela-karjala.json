@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "FI",
+    "region": "etela-karjala"
+  },
+  "language": "fi",
+  "updatedOn": "2026-12-05",
+  "context": ["Alue on maantieteellinen hakuyksikkö. Viranomaisen toimivalta ja ammatillinen käyttö on tarkistettava lähteistä."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "fi-etela-karjala-vessel",
+      "query": "Etelä-Karjala kaupallinen kalastus kalastusaluksen osto omistajanvaihdos rekisteröinti kalastuslisenssi",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "fi-etela-karjala-aquaculture",
+      "query": "Etelä-Karjala vesiviljely kalankasvatus yrityksen sukupolvenvaihdos ympäristölupa vesilupa siirto",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "fi-etela-karjala-support",
+      "query": "Etelä-Karjala EMKVR nuori kalastaja ensimmäinen alus investointituki Kalaleader",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "fi-etela-karjala-inland",
+      "query": "Etelä-Karjala kaupallinen sisävesikalastus kalastusoikeus lupa koulutus neuvonta",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "fi-etela-karjala-local-network",
+      "name": "Itä-Suomen Kalaleader",
+      "url": "https://kalanvuoksi.fi/tietoa-ryhmasta/saannot/",
+      "kind": "ADVICE",
+      "status": "TO_CHECK",
+      "reason": "Säännöt nimeävät Etelä-Karjalan; tarkista konkreettinen palvelu ja hakuehdot.",
+      "foundBy": "fi-etela-karjala-support",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Maantieteellinen tutkimusrakenne ja hakukysymykset valmisteltu. Ei hyväksyttyjä resursseja eikä vahvistettua alueellista kattavuutta."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Paikallinen tai jaettu kalatalousryhmän lähde löydetty; ei vahvistettua kattavuutta, hakua tai käyttöoikeutta eikä hyväksyttyä resurssia."
+    }
+  ]
+}

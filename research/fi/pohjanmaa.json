@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "FI",
+    "region": "pohjanmaa"
+  },
+  "language": "fi",
+  "updatedOn": "2026-12-05",
+  "context": ["Alue on maantieteellinen hakuyksikkö. Viranomaisen toimivalta ja ammatillinen käyttö on tarkistettava lähteistä."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "fi-pohjanmaa-vessel",
+      "query": "Pohjanmaa kaupallinen kalastus kalastusaluksen osto omistajanvaihdos rekisteröinti kalastuslisenssi",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "fi-pohjanmaa-aquaculture",
+      "query": "Pohjanmaa vesiviljely kalankasvatus yrityksen sukupolvenvaihdos ympäristölupa vesilupa siirto",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "fi-pohjanmaa-support",
+      "query": "Pohjanmaa EMKVR nuori kalastaja ensimmäinen alus investointituki Kalaleader",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "fi-pohjanmaa-inland",
+      "query": "Pohjanmaa kaupallinen sisävesikalastus kalastusoikeus lupa koulutus neuvonta",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "fi-pohjanmaa-followup",
+      "name": "Pohjanmaan Kalaleader",
+      "url": "https://aktion.fi/fi/tietoameista/yhdistyksemme/",
+      "kind": "ADVICE",
+      "status": "TO_CHECK",
+      "reason": "Sivu avattu: rannikko Kristiinankaupungista Kokkolaan; yleishyödyllinen kehitys ja investoinnit kalastukseen ja vesiviljelyyn. Ei koko maakunnan kattavuutta eikä yritysoston tukea vahvistettu. Käyttöehdot ja oikea selainlukeminen avoinna.",
+      "foundBy": "fi-pohjanmaa-support",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Maantieteellinen tutkimusrakenne ja hakukysymykset valmisteltu. Ei hyväksyttyjä resursseja eikä vahvistettua alueellista kattavuutta."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Täydentävä aluehaku ja paikallisen kalaleader-sivun avaus; ei hyväksyttyä resurssia tai täydellistä instrumenttikattavuutta."
+    }
+  ]
+}

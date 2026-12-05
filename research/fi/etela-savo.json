@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "FI",
+    "region": "etela-savo"
+  },
+  "language": "fi",
+  "updatedOn": "2026-12-05",
+  "context": ["Alue on maantieteellinen hakuyksikkö. Viranomaisen toimivalta ja ammatillinen käyttö on tarkistettava lähteistä."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "fi-etela-savo-vessel",
+      "query": "Etelä-Savo kaupallinen kalastus kalastusaluksen osto omistajanvaihdos rekisteröinti kalastuslisenssi",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "fi-etela-savo-aquaculture",
+      "query": "Etelä-Savo vesiviljely kalankasvatus yrityksen sukupolvenvaihdos ympäristölupa vesilupa siirto",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "fi-etela-savo-support",
+      "query": "Etelä-Savo EMKVR nuori kalastaja ensimmäinen alus investointituki Kalaleader",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "fi-etela-savo-inland",
+      "query": "Etelä-Savo kaupallinen sisävesikalastus kalastusoikeus lupa koulutus neuvonta",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "fi-etela-savo-local-network",
+      "name": "Itä-Suomen Kalaleader",
+      "url": "https://kalanvuoksi.fi/tietoa-ryhmasta/saannot/",
+      "kind": "ADVICE",
+      "status": "TO_CHECK",
+      "reason": "Säännöt nimeävät Etelä-Savon; tarkista konkreettinen palvelu ja hakuehdot.",
+      "foundBy": "fi-etela-savo-support",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Maantieteellinen tutkimusrakenne ja hakukysymykset valmisteltu. Ei hyväksyttyjä resursseja eikä vahvistettua alueellista kattavuutta."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Paikallinen tai jaettu kalatalousryhmän lähde löydetty; ei vahvistettua kattavuutta, hakua tai käyttöoikeutta eikä hyväksyttyä resurssia."
+    }
+  ]
+}

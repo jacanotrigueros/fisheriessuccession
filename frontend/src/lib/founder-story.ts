@@ -111,4 +111,28 @@ export const founderStory = {
       "Osobista i zawodowa wartość projektu pozwala mi udostępniać katalog bezpłatnie. Jego dalsze utrzymanie zależy od dostępnych środków.",
     ],
   },
+  fi: {
+    personalTitle: "Hankkeen takana oleva ihminen",
+    freeTitle: "Miksi käyttö on maksutonta",
+    personal: [
+      "Olen José Antonio Cano Trigueros, ohjelmistokehittäjä. Työskentelen teknologian parissa, muun muassa ympäristössä, joka yhdistää viljelijöiden tuotteet kuluttajiin. FisheriesSuccession on henkilökohtainen hankkeeni.",
+    ],
+    free: [
+      "Hakemiston rakentamisella ja ylläpidolla on minulle myös ammatillista arvoa. Se on todellinen julkinen portfolio, jossa voin soveltaa ja osoittaa ohjelmistotaitojani, kokeilla, oppia ja näyttää aloitteellisuutta. Omalla urallani olen huomannut, että halua oppia ja tarttua toimeen arvostetaan. Tämä hanke antaa tälle työlle käytännön tarkoituksen.",
+      "Maksuton käyttö ei tarkoita, ettei kustannuksia olisi. Sivuston julkaiseminen vaatii infrastruktuuria, joka on eri asia kuin sen kehittämiseen ja lähteiden tutkimiseen käytetyt työkalut ja palkaton vapaa-aikani. Käytän joitakin maksullisia työkaluja, myös tekoälyä, hyödyntääkseni vapaa-aikani paremmin. Osa tilauksista on valinnaisia tai jaettuja muiden hankkeiden kanssa; en aio pitää niitä kaikkia loputtomiin. Julkaistu staattinen sivusto voi toimia ilman näitä kehitystilauksia. Käytän ohjelmistoja ja tekoälytyökaluja tutkimuksen ja ylläpidon apuna. Niiden tuotos ei itsessään ole näyttöä eikä korvaa alkuperäisiä lähteitä, ihmisen tekemää tarkistusta tai asiantuntijan arviota.",
+      "Toistaiseksi hankkeesta saamani henkilökohtainen ja ammatillinen arvo antaa minun tarjota hakemiston maksutta. Se selittää nykyisen valinnan; se ei ole lupaus ikuisesta maksuttomuudesta eikä takuu tulevasta ylläpidosta.",
+    ],
+  },
+  el: {
+    personalTitle: "Ποιος είναι πίσω από το έργο",
+    freeTitle: "Γιατί η πρόσβαση είναι δωρεάν",
+    personal: [
+      "Είμαι ο José Antonio Cano Trigueros και εργάζομαι ως προγραμματιστής λογισμικού. Στο πλαίσιο της δουλειάς μου στην τεχνολογία, εργάζομαι και σε ένα περιβάλλον που συνδέει τα προϊόντα των αγροτών με τους καταναλωτές. Το FisheriesSuccession είναι προσωπικό μου έργο.",
+    ],
+    free: [
+      "Η δημιουργία και η συντήρηση του καταλόγου έχουν και επαγγελματική αξία για μένα. Είναι ένα δημόσιο δείγμα της δουλειάς μου, όπου μπορώ να εφαρμόζω και να δείχνω τις δεξιότητές μου στην ανάπτυξη λογισμικού, να πειραματίζομαι, να μαθαίνω και να παίρνω πρωτοβουλίες. Η επαγγελματική μου εμπειρία μού έχει δείξει ότι η διάθεση για μάθηση και η πρωτοβουλία εκτιμώνται.",
+      "Η πρόσβαση είναι δωρεάν. Η δημοσίευση έχει έξοδα υποδομής και εργαλείων ανάπτυξης και έρευνας και απαιτεί προσωπικό χρόνο για τον οποίο δεν αμείβομαι. Χρησιμοποιώ και εργαλεία επί πληρωμή, ανάμεσά τους εργαλεία τεχνητής νοημοσύνης. Κάποιες συνδρομές είναι προαιρετικές ή χρησιμοποιούνται σε περισσότερα έργα. Ο στατικός ιστότοπος, όπως έχει δημοσιευτεί, μπορεί να λειτουργεί χωρίς αυτές. Τα αποτελέσματα των εργαλείων δεν αποτελούν από μόνα τους τεκμήρια και δεν υποκαθιστούν τις πηγές, τον έλεγχο από άνθρωπο ή τη γνώμη ενός ειδικού.",
+      "Η προσωπική και επαγγελματική αξία που έχει για μένα το έργο μού επιτρέπει να προσφέρω δωρεάν πρόσβαση στον κατάλογο. Η συντήρησή του εξαρτάται από τους διαθέσιμους πόρους.",
+    ],
+  },
 } as const satisfies Record<Language, FounderStory>;

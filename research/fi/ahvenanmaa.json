@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "FI",
+    "region": "ahvenanmaa"
+  },
+  "language": "fi",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Alue on maantieteellinen hakuyksikkö. Viranomaisen toimivalta ja ammatillinen käyttö on tarkistettava lähteistä.",
+    "Ahvenanmaan menettelyt selvitetään ruotsiksi; Manner-Suomen lupia ei oleteta sovellettaviksi."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "fi-ahvenanmaa-vessel",
+      "query": "Ahvenanmaa kaupallinen kalastus kalastusaluksen osto omistajanvaihdos rekisteröinti kalastuslisenssi",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "fi-ahvenanmaa-aquaculture",
+      "query": "Ahvenanmaa vesiviljely kalankasvatus yrityksen sukupolvenvaihdos ympäristölupa vesilupa siirto",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "fi-ahvenanmaa-support",
+      "query": "Ahvenanmaa EMKVR nuori kalastaja ensimmäinen alus investointituki Kalaleader",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "fi-ahvenanmaa-inland",
+      "query": "Ahvenanmaa kaupallinen sisävesikalastus kalastusoikeus lupa koulutus neuvonta",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    },
+    {
+      "id": "fi-ahvenanmaa-swedish",
+      "query": "Åland yrkesfiske fiskarregister fiskelicens vattenbruk tillstånd ägarbyte EMFAF landskapsregeringen",
+      "kinds": ["POLICY", "FINANCIAL_SUPPORT"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "fi-ahvenanmaa-local-network",
+      "name": "Ålands landskapsregering – principer för genomförande 2021–2027",
+      "url": "https://www.stod.ax/sites/default/files/attachments/page/Principer%20f%C3%B6r%20genomf%C3%B6rande%202021%20-%202027%20version%201%201.pdf",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Ruotsinkielinen PDF-hakutulos kuvaa yrkesfiskarregistret, fiskefartygsregistret ja nyetableringin kehityssuunnitelman. PDF:n sisältöä ei ole visuaalisesti tarkistettu; nykyinen haku, oikeudet ja Ahvenanmaan erillinen toimivalta varmistettava.",
+      "foundBy": "fi-ahvenanmaa-swedish",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "fi-ahvenanmaa-fiskeleader",
+      "name": "Fiskeleader på Åland",
+      "url": "https://leader.ax/fiskeleader/",
+      "kind": "ADVICE",
+      "status": "TO_CHECK",
+      "reason": "Ruotsinkielinen sivu avattu: neuvonta, koulutus ja oppisopimushankkeet mainittu, ryhmä priorisoi hakemuksen ja maakuntahallitus tarkistaa laillisuuden. Kyse yhteisöhankkeista, ei vahvistettu yritysoston tuki. Vuoden 2026 hakemukset voi erillisen sivun mukaan jättää ympäri vuoden; seuraava käsittely ja sivun käyttöehdot varmistettava.",
+      "foundBy": "fi-ahvenanmaa-swedish",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Maantieteellinen tutkimusrakenne ja hakukysymykset valmisteltu. Ei hyväksyttyjä resursseja eikä vahvistettua alueellista kattavuutta."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Paikallinen tai jaettu kalatalousryhmän lähde löydetty; ei vahvistettua kattavuutta, hakua tai käyttöoikeutta eikä hyväksyttyä resurssia."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Avattu ruotsinkieliset Fiskeleaderin hakuohjeet. Ei hyväksyntää: sivun kaikki oikeudet pidätetty, yksilöllinen käyttöoikeus ja selaintarkistus avoinna."
+    }
+  ]
+}

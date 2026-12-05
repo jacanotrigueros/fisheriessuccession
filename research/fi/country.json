@@ -1,0 +1,251 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "COUNTRY",
+    "country": "FI"
+  },
+  "language": "fi",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Kaupallinen meri- ja sisävesikalastus sekä vesiviljely; aluksen omistus, rekisteröinti, lisenssi, kalastusoikeudet ja luvat tutkitaan erikseen.",
+    "Maakunnat ja suuralueet ovat maantieteellisiä hakuyksiköitä, eivät kalastusviranomaisten toimialueita. Ahvenanmaan itsehallinnon ja ruotsinkielisten lähteiden menettelyt tarkistetaan erikseen."
+  ],
+  "portals": [
+    {
+      "name": "Kaupalliseksi kalastajaksi rekisteröityminen",
+      "url": "https://www.suomi.fi/palvelut/kaupalliseksi-kalastajaksi-rekisteroityminen-elinvoimakeskus/7aaf2193-3d42-44fb-8cd8-8ed0bf2d5849",
+      "what": "Hakutulos tai virallinen lähtösivu; tarkista alkuperäinen menettely, ajantasaisuus, toimivalta ja käyttöehdot ennen hyväksymistä."
+    },
+    {
+      "name": "Kaupalliseen kalastukseen käytettävän aluksen rekisteröinti",
+      "url": "https://www.suomi.fi/palvelut/kaupalliseen-kalastukseen-kaytettavan-aluksen-rekisterointi-elinvoimakeskus/1b1bae14-579e-4131-a0c3-040d5f62a44c",
+      "what": "Hakutulos tai virallinen lähtösivu; tarkista alkuperäinen menettely, ajantasaisuus, toimivalta ja käyttöehdot ennen hyväksymistä."
+    },
+    {
+      "name": "Mihin voin saada tukea?",
+      "url": "https://merijakalatalous.fi/emkvr/tuen-hakeminen/mihin-voin-saada-tukea/",
+      "what": "Hakutulos tai virallinen lähtösivu; tarkista alkuperäinen menettely, ajantasaisuus, toimivalta ja käyttöehdot ennen hyväksymistä."
+    }
+  ],
+  "openData": [],
+  "queries": [
+    {
+      "id": "fi-national-vessel",
+      "query": "kaupallinen kalastus kalastusaluksen osto omistajanvaihdos rekisteröinti kalastuslisenssi",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "fi-national-aquaculture",
+      "query": "vesiviljely kalankasvatus yrityksen sukupolvenvaihdos ympäristölupa vesilupa siirto",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "fi-national-support",
+      "query": "EMKVR nuori kalastaja ensimmäinen alus investointituki Kalaleader",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "fi-national-inland",
+      "query": "kaupallinen sisävesikalastus kalastusoikeus lupa koulutus neuvonta",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "fi-register-fisher",
+      "name": "Kaupalliseksi kalastajaksi rekisteröityminen",
+      "url": "https://www.suomi.fi/palvelut/kaupalliseksi-kalastajaksi-rekisteroityminen-elinvoimakeskus/7aaf2193-3d42-44fb-8cd8-8ed0bf2d5849",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Suomi.fi-palvelukuvaus tarkistettu: rekisteröitävät, rekisterin pitäjä, hakutapa ja alue. Palvelukuvaukset ovat CC0-lisenssillä.",
+      "foundBy": "fi-national-inland",
+      "checkedOn": "2026-12-05",
+      "resourceId": "fi-kaupallisen-kalastajan-rekisterointi"
+    },
+    {
+      "id": "fi-register-vessel",
+      "name": "Kaupalliseen kalastukseen käytettävän aluksen rekisteröinti",
+      "url": "https://www.suomi.fi/palvelut/kaupalliseen-kalastukseen-kaytettavan-aluksen-rekisterointi-elinvoimakeskus/1b1bae14-579e-4131-a0c3-040d5f62a44c",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Suomi.fi-palvelukuvaus tarkistettu: rekisteröintivelvollisuus, alusluokat, lomake ja rekisteristä poistaminen. Palvelukuvaukset ovat CC0-lisenssillä.",
+      "foundBy": "fi-national-vessel",
+      "checkedOn": "2026-12-05",
+      "resourceId": "fi-kalastusaluksen-rekisterointi"
+    },
+    {
+      "id": "fi-emkvr",
+      "name": "Mihin voin saada tukea?",
+      "url": "https://merijakalatalous.fi/emkvr/tuen-hakeminen/mihin-voin-saada-tukea/",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "EMKVR:n rahoitushakujen yleissivu; ohjelmakausi ei osoita yksittäisen haun avoimuutta. Valintakriteerien ajantasainen versio ja käyttöoikeudet tarkistettava.",
+      "foundBy": "fi-national-support",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "fi-entry",
+      "name": "Haluatko ammattikalastajaksi?",
+      "url": "https://merijakalatalous.fi/kalatalous-suomessa/haluatko-ammattikalastajaksi/",
+      "kind": "ADVICE",
+      "status": "TO_CHECK",
+      "reason": "Aloittavan kalastajan polussa erillinen kokeiluseteli (vuokra-alus, välineet tai osaaminen) ja käynnistysseteli. Hyrrä-hakemus elinvoimakeskukselle; rekisteröinti viimeistään toiminnan alkaessa. Tarkista voimassa olevat setelikohtaiset hakuohjeet, määrät, määräajat ja sivuston käyttöehdot.",
+      "foundBy": "fi-national-inland",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "fi-inland-permit",
+      "name": "Alueellinen lupa kaupallisen kalastuksen harjoittamiseen",
+      "url": "https://www.suomi.fi/palvelut/alueellinen-lupa-kaupallisen-kalastuksen-harjoittamiseen-elinvoimakeskus/5d69a9bd-ddd4-4c8f-8f83-000deb172b6b",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Suomi.fi-palvelukuvaus tarkistettu: luvan enimmäiskesto, myöntämisen edellytys ja hakutapa. Palvelukuvaukset ovat CC0-lisenssillä.",
+      "foundBy": "fi-national-inland",
+      "checkedOn": "2026-12-05",
+      "resourceId": "fi-alueellinen-kaupallisen-kalastuksen-lupa"
+    },
+    {
+      "id": "fi-first-vessel",
+      "name": "Kaupallinen kalastus – EMKVR",
+      "url": "https://merijakalatalous.fi/emkvr/tuen-hakeminen/mihin-voin-saada-tukea/kaupallinen-kalastus/",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Sivu avattu: ensialuksen hankinta EU 2021/1139 art. 17 mukaan pienimuotoiseen rannikko- ja sisävesikalastukseen; enintään 40 % hyväksyttävistä kustannuksista. Hakuohje ja nykyinen hakuaika, käyttöehdot sekä selainlukeminen varmistettava.",
+      "foundBy": "fi-national-support",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "fi-grant-instructions",
+      "name": "Ohjeita tuen hakemiseen",
+      "url": "https://merijakalatalous.fi/emkvr/tuen-hakeminen/ohjeita-tuen-hakemiseen/",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "Hakutulos sisältää kokeilu- ja käynnistyssetelien sekä vesiviljelyn investointien hakuohjeita. Avaa nykyiset ohjeet ja tarkista tukimäärät, haku ja käyttöehdot.",
+      "foundBy": "fi-national-support",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "fi-aquaculture-investment",
+      "name": "Kestävä vesiviljely",
+      "url": "https://merijakalatalous.fi/emkvr/tuen-hakeminen/mihin-voin-saada-tukea/kestava-vesiviljely/",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Vesiviljelyyritysten investointituki löytyi hakutuloksesta. Ei näyttöä yrityksen siirron tukemisesta; tarkista avoin haku, ehdot ja oikeudet.",
+      "foundBy": "fi-national-aquaculture",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "fi-environment-operator",
+      "name": "Ympäristönsuojelulaki 527/2014, 170 §",
+      "url": "https://www.finlex.fi/fi/lainsaadanto/2014/527",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Ajantasaisen lain hakutulos osoittaa toiminnanharjoittajan vaihtumisesta ilmoittamisen säännöksen. Ei osoita vesiluvan tai muiden lupien automaattista siirtymistä; soveltamisala, 2026 viranomainen ja oikeudet tarkistettava.",
+      "foundBy": "fi-national-aquaculture",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "fi-fisheries-act",
+      "name": "Kalastuslaki 379/2015, 13–14 §",
+      "url": "https://www.finlex.fi/fi/lainsaadanto/2015/379",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Alueellinen kaupallisen kalastuksen lupa ja korvaus oikeudenhaltijoille ovat erillinen menettely. Tarkista ajantasainen teksti, enintään viiden vuoden ehdot ja HE 280/2026:n myöhempi tila; älä käsittele esitystä lakina.",
+      "foundBy": "fi-national-inland",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "fi-quota-2027",
+      "name": "Vuoden 2027 toimijakohtaisten kalastuskiintiöiden ja ei-siirrettävien käyttöoikeuksien haku",
+      "url": "https://merijakalatalous.fi/ajankohtaista/vuoden-2027-toimijakohtaisten-kalastuskiintioiden-haku-ja-ei-siirrettavien-kayttooikeuksien-haku-elinvoimakeskuksesta-alkaa-2-11-2026/",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Hakutulos ilmoittaa 2.11.–11.12.2026 klo 16.15; alkuperäissivun avaus epäonnistui. Ei vahvistettua hakutilaa. Tarkista oikeuksien siirrettävyys ja hakulomakkeet.",
+      "foundBy": "fi-national-vessel",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "fi-kalaleader",
+      "name": "Kalaleader-ryhmät",
+      "url": "https://merijakalatalous.fi/kalaleader/kalaleader-ryhmat/",
+      "kind": "NETWORK",
+      "status": "TO_CHECK",
+      "reason": "Kalaleader-ryhmien kansallinen hakemisto löytyi. Toiminta-alueet koostuvat kunnista, eivät maakunnista. Paikalliset strategiat, neuvonta ja käyttöehdot tarkistettava.",
+      "foundBy": "fi-national-support",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "fi-flag-network",
+      "name": "Fisheries LAGs in Finland",
+      "url": "https://maaseutuverkosto.fi/en/national-fisheries-network/flags-in-finland/",
+      "kind": "ADVICE",
+      "status": "TO_CHECK",
+      "reason": "Avattu verkoston sivu: 10 ryhmää Manner-Suomessa ja yksi Ahvenanmaalla. Ryhmät auttavat aloittavia elinkeinokalastajia ja hankehakemuksissa; tarkista paikalliset rajat ja käyttöehdot.",
+      "foundBy": "fi-national-support",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "fi-new-law-proposal",
+      "name": "HE 280/2026 – kalastuslain muuttaminen",
+      "url": "https://data.finlex.fi/fi/hallituksen-esitykset/2026/280",
+      "kind": "NEWS",
+      "status": "REJECTED",
+      "reason": "Hallituksen esitys, ei itsessään voimassa oleva laki eikä lupamenettely. Seurataan lain tilaa erillään.",
+      "foundBy": "fi-national-inland",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "fi-fi-vesiviljelyrekisteriin-ilmoittautuminen",
+      "name": "Ilmoittautuminen vesiviljelyrekisteriin",
+      "url": "https://www.suomi.fi/palvelut/ilmoittautuminen-vesiviljelyrekisteriin-elinvoimakeskus/2eab49bc-cc0e-43a6-9a81-74ddfd30ad4f",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Suomi.fi-palvelukuvaus tarkistettu: ilmoittautumisvelvollisuus, toimivaltainen elinvoimakeskus ja Ruokaviraston lomake. Palvelukuvaukset ovat CC0-lisenssillä.",
+      "checkedOn": "2026-12-05",
+      "resourceId": "fi-vesiviljelyrekisteriin-ilmoittautuminen"
+    }
+  ],
+  "expectedInstruments": [
+    {
+      "id": "fi-expected-1",
+      "name": "Kalastusaluksen tai kalastusyrityksen luovutus",
+      "lookFor": "Omistus, rekisteri, lisenssi ja oikeudet erikseen.",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "fi-expected-2",
+      "name": "Vesiviljelylaitoksen siirto",
+      "lookFor": "Ympäristö- ja vesiluvat sekä toimivaltainen viranomainen.",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "fi-expected-3",
+      "name": "Uusien yrittäjien rahoitus",
+      "lookFor": "Avoimet haut, päivämäärät, ehdot ja hakukanava.",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "fi-expected-4",
+      "name": "Kaupallinen sisävesikalastus ja koulutus",
+      "lookFor": "Ammattikalastuksen oikeudet ja neuvonta, ei vapaa-ajankalastusta.",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Maantieteellinen tutkimusrakenne ja hakukysymykset valmisteltu. Ei hyväksyttyjä resursseja eikä vahvistettua alueellista kattavuutta."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Kohdennettu valtakunnallinen verkkohaku: rekisterit, aloitussetelit, ensialus, kalastusoikeudet, vesiviljely ja kalaleader. Alkuperäissivuja avattu sekä hakutuloksia kirjattu erikseen. Ei kelpuuttavaa selain- tai monitorilukemista, täydellisiä käyttöoikeuksia eikä hyväksyttyjä resursseja."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "RESEARCHER",
+      "summary": "Neljä valtakunnallista palvelua lisätty: kaupallisen kalastajan ja kalastusaluksen rekisteröinti, kaupallisen kalastuksen lupa yksityiselle vesialueelle ja vesiviljelyrekisteri."
+    }
+  ]
+}
