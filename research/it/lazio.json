@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "IT",
+    "region": "lazio"
+  },
+  "language": "it",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "La ricerca su Lazio non stabilisce ancora quali uffici abbiano competenza nella pesca professionale e nell'acquacoltura.",
+    "Il territorio è un riferimento geografico; i diritti di pesca e le concessioni vanno verificati nella fonte originale."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "it-lazio-vessel",
+      "kinds": ["FINANCIAL_SUPPORT", "POLICY", "SUCCESSION_SERVICE"],
+      "query": "Lazio FEAMPA primo acquisto peschereccio pesca professionale licenze subentro"
+    },
+    {
+      "id": "it-lazio-aqua",
+      "kinds": ["POLICY", "FINANCIAL_SUPPORT", "ADVICE"],
+      "query": "Lazio acquacoltura voltura autorizzazione concessione impianto finanziamento"
+    },
+    {
+      "id": "it-lazio-training",
+      "kinds": ["TRAINING", "ADVICE"],
+      "query": "Lazio pesca professionale acquacoltura formazione giovani operatori consulenza"
+    }
+  ],
+  "leads": [
+    {
+      "id": "it-lazio-professional-license-a",
+      "name": "Pesca professionale — rilascio e rinnovo della licenza",
+      "url": "https://regione.lazio.it/cittadini/agricoltura/pesca-acquacoltura/pesca-professionale",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "La Regione indica domanda all'Area Decentrata Agricoltura competente, licenza A di sei anni rinnovabile e documentazione dell'impresa. Verificare normativa e note legali dello stesso host; nessuna trasferibilità automatica.",
+      "foundBy": "it-lazio-vessel",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Preparata la ricerca territoriale con quesiti verificabili. Non sono ancora state ammesse risorse regionali né valutati i permessi di riutilizzo."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Letta la procedura regionale aggiornata il 4 luglio 2025; non completata la verifica delle condizioni di riutilizzo."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "Nessuna risorsa di questo territorio ammessa nella ricerca del 5 dicembre."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "IT",
+    "region": "provincia-autonoma-bolzano-alto-adige"
+  },
+  "language": "it",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "La ricerca su Provincia autonoma di Bolzano/Bozen — Alto Adige/Südtirol non stabilisce ancora quali uffici abbiano competenza nella pesca professionale e nell'acquacoltura.",
+    "Il territorio è un riferimento geografico; i diritti di pesca e le concessioni vanno verificati nella fonte originale."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "it-provincia-autonoma-bolzano-alto-adige-vessel",
+      "kinds": ["FINANCIAL_SUPPORT", "POLICY", "SUCCESSION_SERVICE"],
+      "query": "Provincia autonoma di Bolzano/Bozen — Alto Adige/Südtirol FEAMPA primo acquisto peschereccio pesca professionale licenze subentro"
+    },
+    {
+      "id": "it-provincia-autonoma-bolzano-alto-adige-aqua",
+      "kinds": ["POLICY", "FINANCIAL_SUPPORT", "ADVICE"],
+      "query": "Provincia autonoma di Bolzano/Bozen — Alto Adige/Südtirol acquacoltura voltura autorizzazione concessione impianto finanziamento"
+    },
+    {
+      "id": "it-provincia-autonoma-bolzano-alto-adige-training",
+      "kinds": ["TRAINING", "ADVICE"],
+      "query": "Provincia autonoma di Bolzano/Bozen — Alto Adige/Südtirol pesca professionale acquacoltura formazione giovani operatori consulenza"
+    }
+  ],
+  "leads": [
+    {
+      "id": "it-bolzano-fishery-legislation",
+      "name": "Riferimenti legislativi sulla pesca e gli habitat acquatici",
+      "url": "https://servizio-forestale.provincia.bz.it/it/gestione-fauna-selvatica/riferimenti-legislativi",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "La pagina distingue la competenza legislativa provinciale e rinvia alla LP 3/2023 e al regolamento 26 del 21 settembre 2026. Non prova un'attività professionale o concessioni trasferibili; verificare testo vigente, applicabilità professionale e diritti del sottodominio.",
+      "foundBy": "it-provincia-autonoma-bolzano-alto-adige-aqua",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Preparata la ricerca territoriale con quesiti verificabili. Non sono ancora state ammesse risorse regionali né valutati i permessi di riutilizzo."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Prima lettura mirata di una fonte istituzionale; non è una ricognizione esaustiva. Nessuna ammissione."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "Nessuna risorsa di questo territorio ammessa nella ricerca del 5 dicembre."
+    }
+  ]
+}

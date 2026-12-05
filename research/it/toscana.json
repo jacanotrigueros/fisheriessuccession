@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "IT",
+    "region": "toscana"
+  },
+  "language": "it",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "La ricerca su Toscana non stabilisce ancora quali uffici abbiano competenza nella pesca professionale e nell'acquacoltura.",
+    "Il territorio è un riferimento geografico; i diritti di pesca e le concessioni vanno verificati nella fonte originale."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "it-toscana-vessel",
+      "kinds": ["FINANCIAL_SUPPORT", "POLICY", "SUCCESSION_SERVICE"],
+      "query": "Toscana FEAMPA primo acquisto peschereccio pesca professionale licenze subentro"
+    },
+    {
+      "id": "it-toscana-aqua",
+      "kinds": ["POLICY", "FINANCIAL_SUPPORT", "ADVICE"],
+      "query": "Toscana acquacoltura voltura autorizzazione concessione impianto finanziamento"
+    },
+    {
+      "id": "it-toscana-training",
+      "kinds": ["TRAINING", "ADVICE"],
+      "query": "Toscana pesca professionale acquacoltura formazione giovani operatori consulenza"
+    }
+  ],
+  "leads": [
+    {
+      "id": "it-toscana-professional-license-forms",
+      "name": "Modulistica per la pesca professionale nelle acque interne",
+      "url": "https://www.regione.toscana.it/-/modulistica-per-attivita-venatoria-e-pesca",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "La pagina elenca RT-P01 per rilascio licenza professionale e RT-P02 per rinnovo annuale. Le note legali del sito richiedono autorizzazione alla riproduzione e riservano l'uso personale; non pubblicare citazioni senza permesso. Verificare la normativa vigente.",
+      "foundBy": "it-toscana-vessel",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Preparata la ricerca territoriale con quesiti verificabili. Non sono ancora state ammesse risorse regionali né valutati i permessi di riutilizzo."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Prima lettura mirata di una fonte istituzionale; non è una ricognizione esaustiva. Nessuna ammissione."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "Nessuna risorsa di questo territorio ammessa nella ricerca del 5 dicembre."
+    }
+  ]
+}

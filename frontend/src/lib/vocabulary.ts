@@ -69,6 +69,17 @@ export const kindBlurb = vocabulary<Resource["kind"]>({
     OFFICIAL_PORTAL: "Portais oficiais com informação e procedimentos.",
     OTHER: "Outros recursos sobre a sucessão na pesca.",
   },
+  it: {
+    FINANCIAL_SUPPORT: "Contributi, premi e prestiti per finanziare l’attività di pesca.",
+    LAND_BANK: "Registri e inventari.",
+    SUCCESSION_SERVICE: "Servizi che spiegano le procedure di subentro nel settore della pesca.",
+    TRAINING: "Corsi e scuole per ottenere i titoli richiesti da molti programmi di sostegno.",
+    ADVICE: "Informazioni e contatti per avviare o rilevare un’attività di pesca.",
+    NETWORK: "Reti e accordi territoriali che mettono in contatto le persone coinvolte nel subentro.",
+    POLICY: "Norme e strategie pubbliche per il ricambio generazionale.",
+    OFFICIAL_PORTAL: "Portali ufficiali che raccolgono informazioni e procedure.",
+    OTHER: "Altre risorse per il subentro nella pesca professionale.",
+  },
   pl: {
     FINANCIAL_SUPPORT: "Dotacje, premie i pożyczki na działalność rybacką.",
     LAND_BANK: "Rejestry i wykazy.",
@@ -116,6 +127,17 @@ export const kindLabel = vocabulary<Resource["kind"]>({
     NETWORK: "Rede",
     OTHER: "Outro",
   },
+  it: {
+    LAND_BANK: "Registro o inventario",
+    SUCCESSION_SERVICE: "Servizio per il subentro",
+    FINANCIAL_SUPPORT: "Sostegno finanziario",
+    TRAINING: "Formazione",
+    ADVICE: "Consulenza",
+    OFFICIAL_PORTAL: "Portale ufficiale",
+    POLICY: "Quadro normativo",
+    NETWORK: "Rete",
+    OTHER: "Altro",
+  },
   pl: {
     LAND_BANK: "Rejestr lub wykaz",
     SUCCESSION_SERVICE: "Procedura przejęcia",
@@ -155,6 +177,13 @@ export const stateLabel = vocabulary<Resource["status"]>({
     DISCONTINUED: "Recurso descontinuado",
     UNKNOWN: "Estado por confirmar",
   },
+  it: {
+    ACTIVE: "Risorsa attiva",
+    ANNOUNCED_NOT_OPERATING: "Risorsa annunciata, in attesa di avvio",
+    HISTORICAL: "Risorsa storica",
+    DISCONTINUED: "Risorsa cessata",
+    UNKNOWN: "Stato da confermare",
+  },
   pl: {
     ACTIVE: "Aktywny zasób",
     ANNOUNCED_NOT_OPERATING: "Zapowiedziany",
@@ -187,6 +216,13 @@ export const reachLabel = vocabulary<Scope["level"]>({
     SUBREGIONAL: "Sub-regional",
     LOCAL: "Local",
   },
+  it: {
+    EU: "Unione europea",
+    NATIONAL: "Nazionale",
+    REGIONAL: "Regionale",
+    SUBREGIONAL: "Subregionale",
+    LOCAL: "Locale",
+  },
   pl: {
     EU: "Unia Europejska",
     NATIONAL: "Krajowy",
@@ -212,6 +248,11 @@ export const coverageLabel = vocabulary<EditionSnapshot["coverage"]["status"]>({
     NOT_STARTED: "Ainda por investigar",
     PARTIAL: "Ainda há fontes por verificar",
     SEARCHED: "Pesquisa documentada concluída",
+  },
+  it: {
+    NOT_STARTED: "Ricerca da avviare",
+    PARTIAL: "Verifica delle fonti parziale",
+    SEARCHED: "Ricerca documentata completata",
   },
   pl: {
     NOT_STARTED: "Przegląd źródeł przed nami",
@@ -243,6 +284,13 @@ export const operatorTypeLabel = vocabulary<Resource["operatorType"]>({
     MIXED: "Entidades públicas e privadas",
     UNKNOWN: "As fontes não indicam",
   },
+  it: {
+    PUBLIC: "Ente pubblico",
+    NONPROFIT: "Organizzazione senza scopo di lucro",
+    PRIVATE: "Impresa privata",
+    MIXED: "Pubblico e privato",
+    UNKNOWN: "Informazione assente nelle fonti",
+  },
   pl: {
     PUBLIC: "Instytucja publiczna",
     NONPROFIT: "Organizacja non-profit",
@@ -270,6 +318,12 @@ export const costLabel = vocabulary<NonNullable<Resource["accessCostType"]>>({
     FEE_REQUIRED: "Sujeito a pagamento",
     NOT_APPLICABLE: "Não aplicável",
     UNKNOWN: "Por documentar",
+  },
+  it: {
+    FREE: "Gratuito",
+    FEE_REQUIRED: "A pagamento",
+    NOT_APPLICABLE: "Non pertinente",
+    UNKNOWN: "Non documentato",
   },
   pl: {
     FREE: "Bezpłatne",
@@ -300,6 +354,13 @@ export const instrumentLabel = vocabulary<NonNullable<Resource["instrumentType"]
     GUARANTEE: "Garantia",
     INTEREST_SUBSIDY: "Bonificação de juros",
     OTHER: "Outro",
+  },
+  it: {
+    GRANT: "Contributo",
+    LOAN: "Prestito",
+    GUARANTEE: "Garanzia",
+    INTEREST_SUBSIDY: "Contributo sugli interessi",
+    OTHER: "Altro",
   },
   pl: {
     GRANT: "Dotacja",
@@ -335,6 +396,14 @@ export const purposeLabel = vocabulary<NonNullable<Resource["purposes"]>[number]
     RETIREMENT_SUCCESSION: "Reforma e sucessão",
     OTHER: "Outro",
   },
+  it: {
+    FIRST_ESTABLISHMENT: "Primo insediamento",
+    INVESTMENT: "Investimento",
+    LAND_ACQUISITION: "Acquisto di beni",
+    TRANSFER: "Trasferimento",
+    RETIREMENT_SUCCESSION: "Pensionamento e subentro",
+    OTHER: "Altro",
+  },
   pl: {
     FIRST_ESTABLISHMENT: "Rozpoczęcie działalności",
     INVESTMENT: "Inwestycje",
@@ -358,6 +427,10 @@ export const assetLabel = vocabulary<NonNullable<Resource["assetTypes"]>[number]
     PLOTS: "Parcelas",
     WHOLE_HOLDINGS: "Atividades completas",
   },
+  it: {
+    PLOTS: "Appezzamenti",
+    WHOLE_HOLDINGS: "Intere attività",
+  },
   pl: {
     PLOTS: "Działki",
     WHOLE_HOLDINGS: "Całe przedsiębiorstwa",
@@ -379,6 +452,11 @@ export const sectorLabel = vocabulary<NonNullable<Resource["sectors"]>[number]>(
     AGRICULTURE: "Agricultura",
     LIVESTOCK: "Pecuária",
     FORESTRY: "Atividade florestal",
+  },
+  it: {
+    AGRICULTURE: "Agricoltura",
+    LIVESTOCK: "Allevamento",
+    FORESTRY: "Silvicoltura",
   },
   pl: {
     AGRICULTURE: "Rolnictwo",
@@ -405,6 +483,12 @@ export const formatLabel = vocabulary<NonNullable<Resource["trainingFormats"]>[n
     ONLINE: "Em linha",
     HYBRID: "Mista",
     OTHER: "Outro",
+  },
+  it: {
+    IN_PERSON: "In presenza",
+    ONLINE: "Online",
+    HYBRID: "Mista",
+    OTHER: "Altro",
   },
   pl: {
     IN_PERSON: "Stacjonarnie",
@@ -451,6 +535,15 @@ export const profileLabel = vocabulary<NonNullable<Resource["targetProfiles"]>[n
     LAND_SEEKER: "Quem procura bens",
     GENERAL: "Qualquer pessoa",
   },
+  it: {
+    YOUNG_FARMER: "Giovane professionista",
+    NEW_ENTRANT: "Nuovo o futuro professionista",
+    SUCCESSOR: "Chi subentra",
+    TRANSFEROR: "Chi cede",
+    LANDOWNER: "Proprietario",
+    LAND_SEEKER: "Chi cerca beni",
+    GENERAL: "Chiunque",
+  },
   pl: {
     YOUNG_FARMER: "Młody rybak lub hodowca",
     NEW_ENTRANT: "Osoba rozpoczynająca lub planująca działalność",
@@ -468,6 +561,9 @@ const anyoneElse = vocabulary<"else">({
   es: { else: "cualquier otra persona" },
   pt: {
     else: "qualquer outra pessoa",
+  },
+  it: {
+    else: "altre persone",
   },
   pl: {
     else: "każda inna osoba",
@@ -513,6 +609,12 @@ export const callStateLabel = vocabulary<Call["state"]>({
     CLOSED: "Encerrada",
     NOT_PUBLISHED: "Por publicar",
   },
+  it: {
+    UPCOMING: "In arrivo",
+    OPEN: "Aperto",
+    CLOSED: "Chiuso",
+    NOT_PUBLISHED: "Non pubblicato",
+  },
   pl: {
     UPCOMING: "Nadchodzący",
     OPEN: "Otwarty",
@@ -529,6 +631,12 @@ export const channelLabel = vocabulary<ContactPoint["channel"]>({
     PHONE: "Telefone",
     FORM: "Formulário",
     OFFICE: "Balcão",
+  },
+  it: {
+    EMAIL: "Email",
+    PHONE: "Telefono",
+    FORM: "Modulo",
+    OFFICE: "Ufficio",
   },
   pl: {
     EMAIL: "E-mail",
@@ -573,6 +681,17 @@ export const newsTypeLabel = vocabulary<NewsItem["type"]>({
     FIGURE: "Valor publicado",
     OTHER: "Ocorreu",
   },
+  it: {
+    ANNOUNCEMENT: "Annuncio",
+    LAUNCH: "Avvio",
+    CALL_OPENED: "Apertura del bando",
+    CALL_CLOSED: "Chiusura del bando",
+    LAW_OR_REGULATION: "Pubblicazione di una norma",
+    CHANGE: "Modifica",
+    DISCONTINUATION: "Cessazione",
+    FIGURE: "Pubblicazione di un dato",
+    OTHER: "Altro aggiornamento",
+  },
   pl: {
     ANNOUNCEMENT: "Ogłoszono",
     LAUNCH: "Uruchomiono",
@@ -616,6 +735,16 @@ const UNITS = countedVocabulary<Metric["unit"]>({
     HOLDINGS: ["exploração", "explorações"],
     PEOPLE: ["pessoa", "pessoas"],
     HOURS: ["hora", "horas"],
+  },
+  it: {
+    EUR: ["euro", "euro"],
+    HECTARES: ["ettaro", "ettari"],
+    PARCELS: ["appezzamento", "appezzamenti"],
+    OFFERS: ["offerta", "offerte"],
+    PROPERTIES: ["immobile", "immobili"],
+    HOLDINGS: ["attività", "attività"],
+    PEOPLE: ["persona", "persone"],
+    HOURS: ["ora", "ore"],
   },
   pl: {
     EUR: ["euro", "euro", "euro"],
@@ -689,6 +818,23 @@ const LANGUAGE_NAMES = {
     el: "grego",
     pl: "polaco",
     hr: "croata",
+  },
+  it: {
+    ro: "Rumeno",
+    hu: "Ungherese",
+    ca: "Catalano",
+    de: "Tedesco",
+    en: "Inglese",
+    es: "Spagnolo",
+    eu: "Basco",
+    fr: "Francese",
+    gl: "Galiziano",
+    it: "Italiano",
+    nl: "Neerlandese",
+    pt: "Portoghese",
+    el: "Greco",
+    pl: "Polacco",
+    hr: "Croato",
   },
   pl: {
     ro: "rumuński",
