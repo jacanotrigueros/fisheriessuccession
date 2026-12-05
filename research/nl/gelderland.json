@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "NL",
+    "region": "gelderland"
+  },
+  "language": "nl",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Voor Gelderland is nog niet vastgesteld of er een afzonderlijke regeling voor overdracht van beroepsvisserij of aquacultuur bestaat."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "nl-gelderland-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Gelderland beroepsvisserij vergunning visrechten bedrijfsoverdracht"
+    },
+    {
+      "id": "nl-gelderland-aqua",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Gelderland aquacultuur schelpdierkweek vergunning overname onderneming"
+    },
+    {
+      "id": "nl-gelderland-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Gelderland subsidie jonge vissers bedrijfsovername opleiding"
+    }
+  ],
+  "leads": [
+    {
+      "id": "nl-rivierenland-rights",
+      "name": "Beleidsnota Vissen met Beleid 2019",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR678911",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Waterschap Rivierenland geeft modelhuurcontracten uit aan geregistreerde beroepsvissers die voldoen aan de voorwaarden voor beroepsvistuigen; maximale looptijd zes jaar. Aalvisrecht voor beroepsvisserij. Controleer actuele versie, watergebied (niet provinciebreed), beschikbaarheid en aanvraag.",
+      "foundBy": "nl-gelderland-rights",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Onderzoeksvragen per provincie voorbereid; geen regelingen opgenomen zonder controle van officiële tekst en hergebruiksvoorwaarden."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Gerichte webraadpleging; de gevonden bronnen, grenzen en openstaande controles zijn vastgelegd. Geen geldige browser- of monitorlezing voor toelating; geen nieuwe uitgaverecords."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "RESEARCHER",
+      "summary": "De toegelaten procedures staan in de landelijke editie bij RVO en de NVWA. Voor deze provincie is geen afzonderlijk record toegelaten."
+    }
+  ]
+}

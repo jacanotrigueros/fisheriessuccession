@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "NL",
+    "region": "noord-brabant"
+  },
+  "language": "nl",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Voor Noord-Brabant is nog niet vastgesteld of er een afzonderlijke regeling voor overdracht van beroepsvisserij of aquacultuur bestaat."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "nl-noord-brabant-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Noord-Brabant beroepsvisserij vergunning visrechten bedrijfsoverdracht"
+    },
+    {
+      "id": "nl-noord-brabant-aqua",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Noord-Brabant aquacultuur schelpdierkweek vergunning overname onderneming"
+    },
+    {
+      "id": "nl-noord-brabant-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Noord-Brabant subsidie jonge vissers bedrijfsovername opleiding"
+    }
+  ],
+  "leads": [
+    {
+      "id": "nl-brabant-water-policy",
+      "name": "Brabantbreed Visserijbeleid voor de Brabantse binnenwateren",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR300558",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Beleid van drie Brabantse waterschappen bevat regels voor uitgifte van visrechten aan beroeps- en sportvissers. Controleer actualiteit van de nota uit 2013, professioneel toepassingsbereik, contract en rechten.",
+      "foundBy": "nl-noord-brabant-rights",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "nl-brabant-land-policy-2025",
+      "name": "Beleidsnota Grondbeleid 2025",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR734611/1",
+      "kind": "POLICY",
+      "status": "REJECTED",
+      "reason": "Nota verwijst naar Brabantbreed beleid 2013. Passage over schubvisrecht betreft sportvisserij; geen zelfstandig beroepsinstrument. Controleer huidige beroepsvoorwaarden.",
+      "foundBy": "nl-noord-brabant-rights",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Onderzoeksvragen per provincie voorbereid; geen regelingen opgenomen zonder controle van officiële tekst en hergebruiksvoorwaarden."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Gerichte webraadpleging; bronnen, grenzen en openstaande controles vastgelegd. Geen geldige browser- of monitorlezing voor toelating; geen nieuwe uitgaverecords."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "RESEARCHER",
+      "summary": "De toegelaten procedures staan in de landelijke editie bij RVO en de NVWA. Voor deze provincie is geen afzonderlijk record toegelaten."
+    }
+  ]
+}

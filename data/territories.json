@@ -395,6 +395,157 @@
           "kind": "autonomous-region"
         }
       ]
+    },
+    "NL": {
+      "name": "Nederland",
+      "lang": "nl",
+      "hubLabel": "Provincies",
+      "leafLevel": "provincie",
+      "leafLabel": "Provincies",
+      "sources": [
+        {
+          "url": "https://organisaties.overheid.nl/provincies/",
+          "authority": "Register van Overheidsorganisaties",
+          "purpose": "Lijst van de twaalf provincies"
+        }
+      ],
+      "rationale": "De twaalf provincies vormen een geografisch uitgangspunt voor onderzoek naar beroepsvisserij en aquacultuur. Bevoegdheden voor vergunningen, visrechten en overdracht worden per bron gecontroleerd.",
+      "hubs": [
+        {
+          "slug": "drenthe",
+          "name": "Drenthe",
+          "members": ["drenthe"]
+        },
+        {
+          "slug": "flevoland",
+          "name": "Flevoland",
+          "members": ["flevoland"]
+        },
+        {
+          "slug": "fryslan",
+          "name": "Fryslân",
+          "members": ["fryslan"]
+        },
+        {
+          "slug": "gelderland",
+          "name": "Gelderland",
+          "members": ["gelderland"]
+        },
+        {
+          "slug": "groningen",
+          "name": "Groningen",
+          "members": ["groningen"]
+        },
+        {
+          "slug": "limburg",
+          "name": "Limburg",
+          "members": ["limburg"]
+        },
+        {
+          "slug": "noord-brabant",
+          "name": "Noord-Brabant",
+          "members": ["noord-brabant"]
+        },
+        {
+          "slug": "noord-holland",
+          "name": "Noord-Holland",
+          "members": ["noord-holland"]
+        },
+        {
+          "slug": "overijssel",
+          "name": "Overijssel",
+          "members": ["overijssel"]
+        },
+        {
+          "slug": "utrecht",
+          "name": "Utrecht",
+          "members": ["utrecht"]
+        },
+        {
+          "slug": "zeeland",
+          "name": "Zeeland",
+          "members": ["zeeland"]
+        },
+        {
+          "slug": "zuid-holland",
+          "name": "Zuid-Holland",
+          "members": ["zuid-holland"]
+        }
+      ],
+      "regions": [
+        {
+          "slug": "drenthe",
+          "name": "Drenthe",
+          "inPhrase": "in Drenthe",
+          "parentHub": "drenthe"
+        },
+        {
+          "slug": "flevoland",
+          "name": "Flevoland",
+          "inPhrase": "in Flevoland",
+          "parentHub": "flevoland"
+        },
+        {
+          "slug": "fryslan",
+          "name": "Fryslân",
+          "inPhrase": "in Fryslân",
+          "parentHub": "fryslan"
+        },
+        {
+          "slug": "gelderland",
+          "name": "Gelderland",
+          "inPhrase": "in Gelderland",
+          "parentHub": "gelderland"
+        },
+        {
+          "slug": "groningen",
+          "name": "Groningen",
+          "inPhrase": "in Groningen",
+          "parentHub": "groningen"
+        },
+        {
+          "slug": "limburg",
+          "name": "Limburg",
+          "inPhrase": "in Limburg",
+          "parentHub": "limburg"
+        },
+        {
+          "slug": "noord-brabant",
+          "name": "Noord-Brabant",
+          "inPhrase": "in Noord-Brabant",
+          "parentHub": "noord-brabant"
+        },
+        {
+          "slug": "noord-holland",
+          "name": "Noord-Holland",
+          "inPhrase": "in Noord-Holland",
+          "parentHub": "noord-holland"
+        },
+        {
+          "slug": "overijssel",
+          "name": "Overijssel",
+          "inPhrase": "in Overijssel",
+          "parentHub": "overijssel"
+        },
+        {
+          "slug": "utrecht",
+          "name": "Utrecht",
+          "inPhrase": "in Utrecht",
+          "parentHub": "utrecht"
+        },
+        {
+          "slug": "zeeland",
+          "name": "Zeeland",
+          "inPhrase": "in Zeeland",
+          "parentHub": "zeeland"
+        },
+        {
+          "slug": "zuid-holland",
+          "name": "Zuid-Holland",
+          "inPhrase": "in Zuid-Holland",
+          "parentHub": "zuid-holland"
+        }
+      ]
     }
   }
 }

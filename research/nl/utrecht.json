@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "NL",
+    "region": "utrecht"
+  },
+  "language": "nl",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Voor Utrecht is nog niet vastgesteld of er een afzonderlijke regeling voor overdracht van beroepsvisserij of aquacultuur bestaat."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "nl-utrecht-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Utrecht beroepsvisserij vergunning visrechten bedrijfsoverdracht"
+    },
+    {
+      "id": "nl-utrecht-aqua",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Utrecht aquacultuur schelpdierkweek vergunning overname onderneming"
+    },
+    {
+      "id": "nl-utrecht-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Utrecht subsidie jonge vissers bedrijfsovername opleiding"
+    }
+  ],
+  "leads": [
+    {
+      "id": "nl-utrecht-land-policy",
+      "name": "Nota grondbeleid 2024-2028",
+      "url": "https://zoek.officielebekendmakingen.nl/prb-2024-14496.html",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Paragraaf 6.4 vermeldt dat verhuur aan beroepsbinnenvissers mogelijk is, maar dat provincie Utrecht geen visrechten in provinciale wateren heeft verhuurd. Andere eigenaren kunnen rechten verhuren. Zoek concrete procedure.",
+      "foundBy": "nl-utrecht-rights",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Onderzoeksvragen per provincie voorbereid; geen regelingen opgenomen zonder controle van officiële tekst en hergebruiksvoorwaarden."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Gerichte webraadpleging; bronnen, grenzen en openstaande controles vastgelegd. Geen geldige browser- of monitorlezing voor toelating; geen nieuwe uitgaverecords."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "RESEARCHER",
+      "summary": "De toegelaten procedures staan in de landelijke editie bij RVO en de NVWA. Voor deze provincie is geen afzonderlijk record toegelaten."
+    }
+  ]
+}

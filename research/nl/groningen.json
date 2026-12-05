@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "NL",
+    "region": "groningen"
+  },
+  "language": "nl",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Voor Groningen is nog niet vastgesteld of er een afzonderlijke regeling voor overdracht van beroepsvisserij of aquacultuur bestaat."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "nl-groningen-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Groningen beroepsvisserij vergunning visrechten bedrijfsoverdracht"
+    },
+    {
+      "id": "nl-groningen-aqua",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Groningen aquacultuur schelpdierkweek vergunning overname onderneming"
+    },
+    {
+      "id": "nl-groningen-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Groningen subsidie jonge vissers bedrijfsovername opleiding"
+    }
+  ],
+  "leads": [
+    {
+      "id": "nl-gr-mkb-exclusion",
+      "name": "Innovatief en Duurzaam MKB - 5",
+      "url": "https://www.provinciegroningen.nl/subsidies/werken-en-ondernemen/innovatief-en-duurzaam-mkb-5/",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "REJECTED",
+      "reason": "Regeling tot 31.12.2026 sluit visserij uit. Niet als instrument voor beroepsvisserij opnemen.",
+      "foundBy": "nl-groningen-entry",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "nl-noorderzijlvest-historical",
+      "name": "Nota visbeleid bij waterschap Noorderzijlvest 2015-2025",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR484344/1",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Historische nota over aalvisserij en beheer in Lauwersmeer en Groningen-Drenthe; periode 2015–2025 verstreken. Zoek actuele opvolger en contractbeheer, geen bewijs van beschikbare rechten.",
+      "foundBy": "nl-groningen-rights",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Onderzoeksvragen per provincie voorbereid; geen regelingen opgenomen zonder controle van officiële tekst en hergebruiksvoorwaarden."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Gerichte webraadpleging; de gevonden bronnen, grenzen en openstaande controles zijn vastgelegd. Geen geldige browser- of monitorlezing voor toelating; geen nieuwe uitgaverecords."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "RESEARCHER",
+      "summary": "De toegelaten procedures staan in de landelijke editie bij RVO en de NVWA. Voor deze provincie is geen afzonderlijk record toegelaten."
+    }
+  ]
+}

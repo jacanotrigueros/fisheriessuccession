@@ -81,6 +81,34 @@
         "link": "PERMITTED",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "rvo.nl",
+      "ground": "TERMS",
+      "termsUrl": "https://www.rvo.nl/onderwerpen/open-data",
+      "quote": "De informatie van RVO is namelijk openbaar. U mag deze hergebruiken.",
+      "readOn": "2026-12-05",
+      "finding": "RVO allows reuse of its public information. Attribute the original RVO procedure and retain its consultation date.",
+      "route": "Check for any source-specific reservation before reusing material.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "nvwa.nl",
+      "ground": "TERMS",
+      "termsUrl": "https://www.nvwa.nl/service/copyright",
+      "quote": "Tenzij anders vermeld is op de inhoud van deze website de Creative Commons zero verklaring (CC0) van toepassing.",
+      "readOn": "2026-12-05",
+      "finding": "NVWA applies CC0 to site content unless stated otherwise. Attribute the original NVWA procedure in the edition.",
+      "route": "Check for any source-specific reservation before reusing material.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

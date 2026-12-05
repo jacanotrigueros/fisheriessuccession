@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "NL",
+    "region": "overijssel"
+  },
+  "language": "nl",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Voor Overijssel is nog niet vastgesteld of er een afzonderlijke regeling voor overdracht van beroepsvisserij of aquacultuur bestaat.",
+    "STC vermeldt ook een SW6-opleiding in Zwolle bij voldoende belangstelling; zie nl-stc-sw6 in het Zuid-Hollandse brief."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "nl-overijssel-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Overijssel beroepsvisserij vergunning visrechten bedrijfsoverdracht"
+    },
+    {
+      "id": "nl-overijssel-aqua",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Overijssel aquacultuur schelpdierkweek vergunning overname onderneming"
+    },
+    {
+      "id": "nl-overijssel-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Overijssel subsidie jonge vissers bedrijfsovername opleiding"
+    }
+  ],
+  "leads": [
+    {
+      "id": "nl-vechtstromen-policy",
+      "name": "Nota visbeleid waterschap Vechtstromen",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR675165/1",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Nota beschrijft verhuur van volledig visrecht aan hengelsportfederaties en wettelijke mogelijkheden voor verhuur aan beroepsvissers. Geen beschikbare beroepsrechten aangetoond. Controleer actuele regels en werkgebied.",
+      "foundBy": "nl-overijssel-rights",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Onderzoeksvragen per provincie voorbereid; geen regelingen opgenomen zonder controle van officiële tekst en hergebruiksvoorwaarden."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Gerichte webraadpleging; bronnen, grenzen en openstaande controles vastgelegd. Geen geldige browser- of monitorlezing voor toelating; geen nieuwe uitgaverecords."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "RESEARCHER",
+      "summary": "De toegelaten procedures staan in de landelijke editie bij RVO en de NVWA. Voor deze provincie is geen afzonderlijk record toegelaten."
+    }
+  ]
+}
