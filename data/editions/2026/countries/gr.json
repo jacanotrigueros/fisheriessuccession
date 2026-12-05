@@ -1,0 +1,225 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "country-snapshot",
+  "edition": "2026",
+  "country": "GR",
+  "officialName": "Ελλάδα",
+  "published": "2026-12-05",
+  "summary": "Εδώ θα βρεις πώς εγκρίνεται η μεταβίβαση ενός επαγγελματικού αλιευτικού σκάφους, πώς ζητείται νέα άδεια αλιείας, πώς αντικαθίσταται ένα σκάφος και τι κάνουν οι κληρονόμοι όταν πεθάνει ο πλοιοκτήτης.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "Στις 5 Δεκεμβρίου 2026 διαβάστηκαν τέσσερις διαδικασίες του Μίτος, του Εθνικού Μητρώου Διοικητικών Διαδικασιών, για αλιευτικά σκάφη και άδειες αλιείας. Οι ενισχύσεις, η κατάρτιση και η υδατοκαλλιέργεια δεν έχουν ακόμη τεκμηριωθεί.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://mitos.gov.gr/"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "el",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "claude-gr",
+        "tool": "CLAUDE",
+        "model": "Claude Opus 5.5",
+        "processedAt": "2026-12-05",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "gr-metavivasi-alieftikou-skafous",
+      "generatorId": "claude-gr",
+      "name": "Έγκριση μεταβίβασης επαγγελματικού αλιευτικού σκάφους",
+      "metaTitle": "Μεταβίβαση επαγγελματικού αλιευτικού σκάφους",
+      "metaDescription": "Πώς ζητάς έγκριση για τη μεταβίβαση επαγγελματικού αλιευτικού σκάφους: αρμόδια υπηρεσία, ποιοι υποβάλλουν αίτηση και με ποιον τρόπο.",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Υπηρεσίες Αλιείας των Περιφερειακών Ενοτήτων",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Η διαδικασία για την έγκριση της μεταβίβασης ενός επαγγελματικού αλιευτικού σκάφους.",
+      "whoCanUseIt": "Φυσικά και νομικά πρόσωπα.",
+      "howToAccess": "Υποβάλλεις αίτηση στην αρμόδια Υπηρεσία Αλιείας της Περιφερειακής Ενότητας, μαζί με τα προβλεπόμενα δικαιολογητικά. Η διαδικασία δεν παρέχεται ψηφιακά.",
+      "accessUrl": "https://mitos.gov.gr/index.php/%CE%94%CE%94:%CE%88%CE%B3%CE%BA%CF%81%CE%B9%CF%83%CE%B7_%CE%BC%CE%B5%CF%84%CE%B1%CE%B2%CE%AF%CE%B2%CE%B1%CF%83%CE%B7%CF%82_%CE%B5%CF%80%CE%B1%CE%B3%CE%B3%CE%B5%CE%BB%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CE%BF%CF%8D_%CE%B1%CE%BB%CE%B9%CE%B5%CF%85%CF%84%CE%B9%CE%BA%CE%BF%CF%8D_%CF%83%CE%BA%CE%AC%CF%86%CE%BF%CF%85%CF%82",
+      "languages": ["el"],
+      "calls": [],
+      "sources": [
+        {
+          "url": "https://mitos.gov.gr/index.php/%CE%94%CE%94:%CE%88%CE%B3%CE%BA%CF%81%CE%B9%CF%83%CE%B7_%CE%BC%CE%B5%CF%84%CE%B1%CE%B2%CE%AF%CE%B2%CE%B1%CF%83%CE%B7%CF%82_%CE%B5%CF%80%CE%B1%CE%B3%CE%B3%CE%B5%CE%BB%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CE%BF%CF%8D_%CE%B1%CE%BB%CE%B9%CE%B5%CF%85%CF%84%CE%B9%CE%BA%CE%BF%CF%8D_%CF%83%CE%BA%CE%AC%CF%86%CE%BF%CF%85%CF%82",
+          "title": "Έγκριση μεταβίβασης επαγγελματικού αλιευτικού σκάφους",
+          "consultedOn": "2026-12-05",
+          "quotes": [
+            "Η διαδικασία αφορά την έγκριση μεταβίβασης επαγγελματικού αλιευτικού σκάφους.",
+            "Αρμόδια Υπηρεσία Αλιείας Περιφεριακής Ενότητας",
+            "Νομικά πρόσωπα, Φυσικά πρόσωπα",
+            "Η αίτηση υποβάλλεται στην αρμόδια Υπηρεσία Αλιείας της Περιφερειακής Ενότητας και συνοδεύεται από τα προβλεπόμενα δικαιολογητικά.",
+            "Δεν παρέχεται ψηφιακά"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gr-nees-adeies-alieias",
+      "generatorId": "claude-gr",
+      "name": "Χορήγηση νέας άδειας αλιείας",
+      "metaTitle": "Νέα άδεια επαγγελματικής αλιείας στην Ελλάδα",
+      "metaDescription": "Η διαδικασία για νέα άδεια αλιείας επαγγελματικού αλιευτικού σκάφους: ποιος μπορεί να τη ζητήσει και πώς κατατίθεται η αίτηση.",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Υπουργείο Αγροτικής Ανάπτυξης και Τροφίμων",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Η διαδικασία έκδοσης νέας αλιευτικής άδειας για την εκμετάλλευση των θαλάσσιων υδάτινων πόρων με επαγγελματικό αλιευτικό σκάφος.",
+      "whoCanUseIt": "Φυσικά πρόσωπα που πληρούν μια σειρά από προϋποθέσεις.",
+      "howToAccess": "Καταθέτεις την αίτηση δια ζώσης, ταχυδρομικά ή με email. Η διαδικασία δεν παρέχεται ψηφιακά.",
+      "accessUrl": "https://mitos.gov.gr/index.php/%CE%94%CE%94:%CE%A7%CE%BF%CF%81%CE%AE%CE%B3%CE%B7%CF%83%CE%B7_%CE%BD%CE%AD%CF%89%CE%BD_%CE%B1%CE%B4%CE%B5%CE%B9%CF%8E%CE%BD_%CE%B1%CE%BB%CE%B9%CE%B5%CE%AF%CE%B1%CF%82",
+      "languages": ["el"],
+      "calls": [],
+      "notes": "Τα αλιευτικά σκάφη εγγράφονται στο Μητρώο Αλιευτικών Σκαφών. Η καταχώριση περιγράφει τη διαδικασία και δεν τεκμηριώνει ανοικτή πρόσκληση.",
+      "sources": [
+        {
+          "url": "https://mitos.gov.gr/index.php/%CE%94%CE%94:%CE%A7%CE%BF%CF%81%CE%AE%CE%B3%CE%B7%CF%83%CE%B7_%CE%BD%CE%AD%CF%89%CE%BD_%CE%B1%CE%B4%CE%B5%CE%B9%CF%8E%CE%BD_%CE%B1%CE%BB%CE%B9%CE%B5%CE%AF%CE%B1%CF%82",
+          "title": "Χορήγηση νέων αδειών αλιείας",
+          "consultedOn": "2026-12-05",
+          "quotes": [
+            "Χορήγηση νέας άδειας αλιείας επαγγελματικού αλιευτικού σκάφους",
+            "Κατάθεση από τον αιτούντα (δια ζώσης ή ταχυδρομικά), Κατάθεση από τον αιτούντα (email)",
+            "Φυσικά πρόσωπα",
+            "Η διαδικασία αφορά την έκδοση νέας αλιευτικής άδειας για την εκμετάλλευση των θαλασσίων υδάτινων πόρων.",
+            "Η άδεια χορηγείται σε Φυσικά Πρόσωπα, τα οποία θα πρέπει να πληρούν μια σειρά από προϋποθέσεις.",
+            "Τα αλιευτικά σκάφη εγγράφονται στο Μητρώο Αλιευτικών Σκαφών",
+            "Δεν παρέχεται ψηφιακά"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gr-antikatastasi-alieftikou-skafous",
+      "generatorId": "claude-gr",
+      "name": "Αντικατάσταση επαγγελματικού αλιευτικού σκάφους",
+      "metaTitle": "Αντικατάσταση αλιευτικού σκάφους στην Ελλάδα",
+      "metaDescription": "Πώς αντικαθιστάς ένα επαγγελματικό αλιευτικό σκάφος ή τον κινητήρα του με νέο σκάφος, από αγορά ή ναυπήγηση, και τι προϋποθέτει.",
+      "kind": "OTHER",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Υπουργείο Αγροτικής Ανάπτυξης και Τροφίμων",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Η διαδικασία για την αντικατάσταση επαγγελματικού αλιευτικού σκάφους ή κινητήρα με ένα νέο σκάφος. Το νέο σκάφος μπορεί να προκύψει από αγορά ή από ναυπήγηση.",
+      "whoCanUseIt": "Όσοι αποσύρουν ένα ή περισσότερα σκάφη με επαγγελματική αλιευτική άδεια σε ισχύ.",
+      "howToAccess": "Η διαδικασία προϋποθέτει την απόσυρση ενός ή περισσότερων σκαφών με επαγγελματική αλιευτική άδεια σε ισχύ. Δεν παρέχεται ψηφιακά.",
+      "accessUrl": "https://mitos.gov.gr/index.php/%CE%94%CE%94:%CE%91%CE%BD%CF%84%CE%B9%CE%BA%CE%B1%CF%84%CE%AC%CF%83%CF%84%CE%B1%CF%83%CE%B7_%CE%B5%CF%80%CE%B1%CE%B3%CE%B3%CE%B5%CE%BB%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CE%BF%CF%8D_%CE%B1%CE%BB%CE%B9%CE%B5%CF%85%CF%84%CE%B9%CE%BA%CE%BF%CF%8D_%CF%83%CE%BA%CE%AC%CF%86%CE%BF%CF%85%CF%82",
+      "targetProfiles": ["GENERAL"],
+      "languages": ["el"],
+      "calls": [],
+      "notes": "Διαφέρει από τη μεταβίβαση κυριότητας. Σε κάθε περίπτωση το νέο σκάφος είναι ίδιας κατηγορίας, με τα ίδια αλιευτικά εργαλεία.",
+      "sources": [
+        {
+          "url": "https://mitos.gov.gr/index.php/%CE%94%CE%94:%CE%91%CE%BD%CF%84%CE%B9%CE%BA%CE%B1%CF%84%CE%AC%CF%83%CF%84%CE%B1%CF%83%CE%B7_%CE%B5%CF%80%CE%B1%CE%B3%CE%B3%CE%B5%CE%BB%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CE%BF%CF%8D_%CE%B1%CE%BB%CE%B9%CE%B5%CF%85%CF%84%CE%B9%CE%BA%CE%BF%CF%8D_%CF%83%CE%BA%CE%AC%CF%86%CE%BF%CF%85%CF%82",
+          "title": "Αντικατάσταση επαγγελματικού αλιευτικού σκάφους",
+          "consultedOn": "2026-12-05",
+          "quotes": [
+            "Η διαδικασία αφορά την αντικατάσταση επαγγελματικού αλιευτικού σκάφους ή και κινητήρα σε ένα νέο σκάφος",
+            "Το νέο σκάφος μπορεί να προκύψει είτε από αγορά, είτε μετά από ναυπήγηση.",
+            "Η διαδικασία αυτή προϋποθέτει την απόσυρση ενός ή περισσοτέρων σκαφών με επαγγελματική αλιευτική άδεια σε ισχύ",
+            "Σε κάθε περίπτωση το νέο σκάφος θα είναι ίδιας κατηγορίας (ίδια αλιευτικά εργαλεία)",
+            "Δεν παρέχεται ψηφιακά"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gr-metavivasi-ploiou-thanatos",
+      "generatorId": "claude-gr",
+      "name": "Μεταβίβαση πλοίου λόγω θανάτου",
+      "metaTitle": "Μεταβίβαση αλιευτικού σκάφους σε κληρονόμους",
+      "metaDescription": "Πώς οι κληρονόμοι ζητούν τη μεταβίβαση της κυριότητας ενός επαγγελματικού αλιευτικού πλοίου μετά τον θάνατο του πλοιοκτήτη.",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Υπουργείο Ναυτιλίας και Νησιωτικής Πολιτικής",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Η μεταβίβαση της κυριότητας ενός πλοίου όταν πεθάνει ο πλοιοκτήτης.",
+      "whoCanUseIt": "Οι κληρονόμοι του πλοιοκτήτη.",
+      "howToAccess": "Οι κληρονόμοι υποβάλλουν αίτηση δια ζώσης ή ταχυδρομικά.",
+      "accessUrl": "https://mitos.gov.gr/index.php/%CE%94%CE%94:%CE%9C%CE%B5%CF%84%CE%B1%CE%B2%CE%AF%CE%B2%CE%B1%CF%83%CE%B7_%CF%80%CE%BB%CE%BF%CE%AF%CE%BF%CF%85_%CE%B1%CE%B9%CF%84%CE%AF%CE%B1_%CE%B8%CE%B1%CE%BD%CE%AC%CF%84%CE%BF%CF%85",
+      "targetProfiles": ["SUCCESSOR"],
+      "languages": ["el"],
+      "calls": [],
+      "notes": "Ζητείται όταν το πλοίο που κληρονομείται ήταν επαγγελματικό: αλιευτικό ή επαγγελματικό τουριστικό.",
+      "sources": [
+        {
+          "url": "https://mitos.gov.gr/index.php/%CE%94%CE%94:%CE%9C%CE%B5%CF%84%CE%B1%CE%B2%CE%AF%CE%B2%CE%B1%CF%83%CE%B7_%CF%80%CE%BB%CE%BF%CE%AF%CE%BF%CF%85_%CE%B1%CE%B9%CF%84%CE%AF%CE%B1_%CE%B8%CE%B1%CE%BD%CE%AC%CF%84%CE%BF%CF%85",
+          "title": "Μεταβίβαση πλοίου αιτία θανάτου",
+          "consultedOn": "2026-12-05",
+          "quotes": [
+            "Μεταβίβαση κυριότητας πλοίου, σε περίπτωσης θανάτου του πλοιοκτήτη.",
+            "Αίτηση των κληρονόμων",
+            "Ζητείται εφόσον το κληρονομούμενο πλοίο ήταν επαγγελματικό (Αλιευτικό ή επαγγελματικό τουριστικό)",
+            "Κατάθεση από τον αιτούντα (δια ζώσης ή ταχυδρομικά)"
+          ]
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "limitations": [
+    "Οι ενισχύσεις για αλιείς και υδατοκαλλιεργητές δεν έχουν ακόμη τεκμηριωθεί σε αυτή την έκδοση.",
+    "Οι διαδικασίες δεν παρέχονται ψηφιακά· τα δικαιολογητικά αναφέρονται στη σελίδα κάθε διαδικασίας στο Μίτος."
+  ],
+  "metaTitle": "Ελλάδα: μεταβίβαση αλιευτικού σκάφους και άδειες αλιείας",
+  "metaDescription": "Μεταβίβαση και αντικατάσταση επαγγελματικού αλιευτικού σκάφους, νέα άδεια αλιείας και μεταβίβαση σε κληρονόμους στην Ελλάδα.",
+  "countryContext": {
+    "consultedOn": "2026-12-05",
+    "workforce": {
+      "year": 2023,
+      "employed": 17232,
+      "upTo14": 0,
+      "from15To24": 204,
+      "from25To39": 2462,
+      "from40To64": 12101,
+      "atLeast65": 2465,
+      "unknown": 0,
+      "sourceUrl": "https://stecf.jrc.ec.europa.eu/documents/d/stecf/stecf_25-13_data",
+      "reportUrl": "https://stecf.jrc.ec.europa.eu/documents/d/stecf/stecf_25-13",
+      "europe": {
+        "year": 2023,
+        "employed": 121668,
+        "upTo14": 77,
+        "from15To24": 4376,
+        "from25To39": 27158,
+        "from40To64": 75385,
+        "atLeast65": 10183,
+        "unknown": 4489,
+        "sourceUrl": "https://stecf.jrc.ec.europa.eu/documents/d/stecf/stecf_25-13_data"
+      }
+    },
+    "fleet": {
+      "year": 2025,
+      "vessels": 11452,
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_fleet_alt?lang=en&time=2025&unit=NR&tonnage=TOTAL&length=TOTAL&age=TOTAL&geo=EL"
+    },
+    "aquaculture": {
+      "year": 2024,
+      "tonnes": 127493,
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_aq2a?lang=en&time=2024&unit=TLW&fishreg=0&species=F00&aquaenv=TOTAL&aquameth=TOTAL&geo=EL",
+      "europe": {
+        "year": 2024,
+        "tonnes": 1009334,
+        "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_aq2a?lang=en&time=2024&unit=TLW&fishreg=0&species=F00&aquaenv=TOTAL&aquameth=TOTAL&geo=EU27_2020",
+        "flag": "IMPUTED"
+      }
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "FI",
+    "region": "pohjois-karjala"
+  },
+  "language": "fi",
+  "updatedOn": "2026-12-05",
+  "context": ["Alue on maantieteellinen hakuyksikkö. Viranomaisen toimivalta ja ammatillinen käyttö on tarkistettava lähteistä."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "fi-pohjois-karjala-vessel",
+      "query": "Pohjois-Karjala kaupallinen kalastus kalastusaluksen osto omistajanvaihdos rekisteröinti kalastuslisenssi",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "fi-pohjois-karjala-aquaculture",
+      "query": "Pohjois-Karjala vesiviljely kalankasvatus yrityksen sukupolvenvaihdos ympäristölupa vesilupa siirto",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "fi-pohjois-karjala-support",
+      "query": "Pohjois-Karjala EMKVR nuori kalastaja ensimmäinen alus investointituki Kalaleader",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "fi-pohjois-karjala-inland",
+      "query": "Pohjois-Karjala kaupallinen sisävesikalastus kalastusoikeus lupa koulutus neuvonta",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "fi-pohjois-karjala-local-network",
+      "name": "Itä-Suomen Kalaleader",
+      "url": "https://kalanvuoksi.fi/tietoa-ryhmasta/saannot/",
+      "kind": "ADVICE",
+      "status": "TO_CHECK",
+      "reason": "Säännöt nimeävät Pohjois-Karjalan pois lukien Lieksan. Tarkista nykyinen toiminta-alue, haku ja käyttöehdot.",
+      "foundBy": "fi-pohjois-karjala-support",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Maantieteellinen tutkimusrakenne ja hakukysymykset valmisteltu. Ei hyväksyttyjä resursseja eikä vahvistettua alueellista kattavuutta."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Paikallinen tai jaettu kalatalousryhmän lähde löydetty; ei vahvistettua kattavuutta, hakua tai käyttöoikeutta eikä hyväksyttyä resurssia."
+    }
+  ]
+}

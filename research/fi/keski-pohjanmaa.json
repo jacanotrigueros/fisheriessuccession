@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "FI",
+    "region": "keski-pohjanmaa"
+  },
+  "language": "fi",
+  "updatedOn": "2026-12-05",
+  "context": ["Alue on maantieteellinen hakuyksikkö. Viranomaisen toimivalta ja ammatillinen käyttö on tarkistettava lähteistä."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "fi-keski-pohjanmaa-vessel",
+      "query": "Keski-Pohjanmaa kaupallinen kalastus kalastusaluksen osto omistajanvaihdos rekisteröinti kalastuslisenssi",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "fi-keski-pohjanmaa-aquaculture",
+      "query": "Keski-Pohjanmaa vesiviljely kalankasvatus yrityksen sukupolvenvaihdos ympäristölupa vesilupa siirto",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "fi-keski-pohjanmaa-support",
+      "query": "Keski-Pohjanmaa EMKVR nuori kalastaja ensimmäinen alus investointituki Kalaleader",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "fi-keski-pohjanmaa-inland",
+      "query": "Keski-Pohjanmaa kaupallinen sisävesikalastus kalastusoikeus lupa koulutus neuvonta",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "fi-keski-pohjanmaa-local-network",
+      "name": "Coastal Bothnian Bay FLAG",
+      "url": "https://maaseutuverkosto.fi/en/national-fisheries-network/flags-in-finland/",
+      "kind": "ADVICE",
+      "status": "TO_CHECK",
+      "reason": "Sivu kuvaa rannikkoalueen Torniosta Kokkolaan. Kokkolan osalta paikallinen lähtökohta, ei maakunnan kattavuus.",
+      "foundBy": "fi-keski-pohjanmaa-support",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Maantieteellinen tutkimusrakenne ja hakukysymykset valmisteltu. Ei hyväksyttyjä resursseja eikä vahvistettua alueellista kattavuutta."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Paikallinen tai jaettu kalatalousryhmän lähde löydetty; ei vahvistettua kattavuutta, hakua tai käyttöoikeutta eikä hyväksyttyä resurssia."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "FI",
+    "region": "uusimaa"
+  },
+  "language": "fi",
+  "updatedOn": "2026-12-05",
+  "context": ["Alue on maantieteellinen hakuyksikkö. Viranomaisen toimivalta ja ammatillinen käyttö on tarkistettava lähteistä."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "fi-uusimaa-vessel",
+      "query": "Uusimaa kaupallinen kalastus kalastusaluksen osto omistajanvaihdos rekisteröinti kalastuslisenssi",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "fi-uusimaa-aquaculture",
+      "query": "Uusimaa vesiviljely kalankasvatus yrityksen sukupolvenvaihdos ympäristölupa vesilupa siirto",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "fi-uusimaa-support",
+      "query": "Uusimaa EMKVR nuori kalastaja ensimmäinen alus investointituki Kalaleader",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "fi-uusimaa-inland",
+      "query": "Uusimaa kaupallinen sisävesikalastus kalastusoikeus lupa koulutus neuvonta",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "fi-uusimaa-followup",
+      "name": "Etelärannikon Kalaleader",
+      "url": "https://sepra.fi/sepra-kalaleader/etelarannikon-kalaleader",
+      "kind": "ADVICE",
+      "status": "TO_CHECK",
+      "reason": "Paikallinen sivu avattu: hankkeiden käsittely 1.12.2026, hakemus viimeistään viikkoa ennen (tämän kierroksen jättöaika ohitettu); yleishyödylliset hankkeet, ei näyttöä yritysoston tuesta. Uusimaan paikalliset rajat tarkistettava. Käyttöehdot ja oikea selainlukeminen avoinna.",
+      "foundBy": "fi-uusimaa-support",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Maantieteellinen tutkimusrakenne ja hakukysymykset valmisteltu. Ei hyväksyttyjä resursseja eikä vahvistettua alueellista kattavuutta."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Täydentävä aluehaku ja paikallisen kalaleader-sivun avaus; ei hyväksyttyä resurssia tai täydellistä instrumenttikattavuutta."
+    }
+  ]
+}
