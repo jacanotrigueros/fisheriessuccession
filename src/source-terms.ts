@@ -85,16 +85,26 @@ export function hostOf(url: string): string | null {
  * subdomain says nothing about the parent, which is why only the suffix direction is walked.
  */
 export function refuses(register: SourceTerms, url: string): Reading | null {
-  const host = hostOf(url);
-  if (host === null) return null;
-  // The most specific reading wins. A subdomain somebody read for itself is not governed by what the
-  // parent published, because the parent's notice was not written about it; with nothing read for the
-  // subdomain, the parent's reading is the only one there is.
-  const reading = register.sources
-    .filter((entry) => host === entry.host || host.endsWith(`.${entry.host}`))
-    .toSorted((a, b) => b.host.length - a.host.length)[0];
-  if (reading === undefined) return null;
+  const reading = readingFor(register, url);
+  if (reading === null) return null;
   // A record quotes the page and sends the reader to it; either one refused is a record that cannot
   // stand. Extracting a listing is read here and never blocks a record, because a record never does it.
   return reading.uses.quote === "PERMITTED" && reading.uses.link === "PERMITTED" ? null : reading;
+}
+
+/**
+ * The reading that governs an address, or null when nobody has read the host's terms.
+ *
+ * The most specific reading wins. A subdomain somebody read for itself is not governed by what the
+ * parent published, because the parent's notice was not written about it; with nothing read for the
+ * subdomain, the parent's reading is the only one there is.
+ */
+export function readingFor(register: SourceTerms, url: string): Reading | null {
+  const host = hostOf(url);
+  if (host === null) return null;
+  return (
+    register.sources
+      .filter((entry) => host === entry.host || host.endsWith(`.${entry.host}`))
+      .toSorted((a, b) => b.host.length - a.host.length)[0] ?? null
+  );
 }
