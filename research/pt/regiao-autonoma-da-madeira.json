@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "PT",
+    "region": "regiao-autonoma-da-madeira"
+  },
+  "language": "pt",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "A pesquisa relativa a Região Autónoma da Madeira ainda não comprova a existência de apoio ou procedimento regional de sucessão."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "pt-regiao-autonoma-da-madeira-capture",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Região Autónoma da Madeira MAR2030 primeira aquisição embarcação pesca profissional"
+    },
+    {
+      "id": "pt-regiao-autonoma-da-madeira-aqua",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Região Autónoma da Madeira aquicultura transmissão título atividade instalação"
+    },
+    {
+      "id": "pt-regiao-autonoma-da-madeira-entry",
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
+      "query": "Região Autónoma da Madeira apoio entrada jovem pescador formação aquicultura"
+    }
+  ],
+  "leads": [
+    {
+      "id": "pt-madeira-mar2030-2026-27",
+      "name": "Apoio ao arranque da atividade de jovens pescadores — MAR2030-2026-27",
+      "url": "https://mar2030.madeira.gov.pt/images/docs/avisos/MAR2030_2026-27_Arranque_aos_Jovens_pescadores.pdf",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Aviso regional publicado em 18/09/2026; prazo original até 18/11/2026 às 18h. Dotação FEAMPA 320.000 euros; apoio público até 40% das despesas elegíveis, distinto da taxa de cofinanciamento. Jovens até 40 anos, primeira aquisição total ou parcial a partir de 33%, embarcação registada em porto regional. Páginas 1 e 3 inspecionadas visualmente. A listagem ainda aparece em Avisos Abertos; não concluir abertura sem confirmação de prorrogação. Direitos do subdomínio por verificar.",
+      "foundBy": "pt-regiao-autonoma-da-madeira-entry",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "pt-madeira-mar2030-2026-28",
+      "name": "MAR2030-2026-28 — compensação do aumento dos custos de produção",
+      "url": "https://mar2030.madeira.gov.pt/index.php/candidaturas/avisos-abertos",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "REJECTED",
+      "reason": "A listagem oficial distingue esta compensação de custos da medida para jovens pescadores. Não documenta apoio de primeira instalação ou transmissão; rejeitada por falta de pertinência.",
+      "foundBy": "pt-regiao-autonoma-da-madeira-entry",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Pesquisa territorial preparada; os avisos, prazos e condições de reutilização das fontes carecem de verificação antes de publicar."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Pesquisa dirigida de fontes oficiais; âmbito, direitos e condições pendentes descritos nas pistas. Não equivale a uma revisão integral dos instrumentos. Nenhum recurso admitido."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "As pistas do levantamento regional ficam por confirmar; nenhuma ficha própria foi admitida."
+    }
+  ]
+}

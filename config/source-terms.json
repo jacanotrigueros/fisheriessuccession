@@ -53,6 +53,34 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "gov.pt",
+      "ground": "TERMS",
+      "termsUrl": "https://www.gov.pt/termos-e-condicoes",
+      "readOn": "2026-12-05",
+      "quote": "Desde que refira o portal gov.pt como fonte, o utilizador pode copiar ou utilizar gratuitamente conteúdos existentes no portal para uso pessoal ou público, desde que não tenha finalidades lucrativas ou ofensivas.",
+      "finding": "The published terms allow copying and public use for non-commercial, non-offensive purposes with source attribution.",
+      "route": "Attribute the source and use the material within the conditions of the notice.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "dgrm.pt",
+      "ground": "TERMS",
+      "termsUrl": "https://dgrm.pt/pt/web/guest/avisos-legais",
+      "readOn": "2026-12-05",
+      "quote": "O utilizador pode copiar, importar ou utilizar gratuitamente informações ou símbolos nacionais existentes neste portal para uso pessoal ou público desde que não tenha finalidades lucrativas ou ofensivas. O utilizador deve, contudo, referir a fonte de informação.",
+      "finding": "The published terms allow copying and public use for non-commercial, non-offensive purposes with source attribution.",
+      "route": "Attribute the source and use the material within the conditions of the notice.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

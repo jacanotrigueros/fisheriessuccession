@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "PT",
+    "region": "norte"
+  },
+  "language": "pt",
+  "updatedOn": "2026-12-05",
+  "context": ["A pesquisa relativa a Norte ainda não comprova a existência de apoio ou procedimento regional de sucessão."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "pt-norte-capture",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Norte MAR2030 primeira aquisição embarcação pesca profissional"
+    },
+    {
+      "id": "pt-norte-aqua",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Norte aquicultura transmissão título atividade instalação"
+    },
+    {
+      "id": "pt-norte-entry",
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
+      "query": "Norte apoio entrada jovem pescador formação aquicultura"
+    }
+  ],
+  "leads": [
+    {
+      "id": "pt-minho-2026-2027",
+      "name": "Edital n.º 1103/2026 — pesca no Troço Internacional do Rio Minho",
+      "url": "https://diariodarepublica.pt/dr/detalhe/edital/1103-2026-1165823289",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Edital da Capitania de Caminha para a temporada 2026/2027 no troço internacional, com regras de pesca profissional distintas da pesca lúdica. Verificar emissão de licenças, critérios de entrada e direitos. Âmbito fluvial, não competência NUTS.",
+      "foundBy": "pt-norte-capture",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Pesquisa territorial preparada; os avisos, prazos e condições de reutilização das fontes carecem de verificação antes de publicar."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Pesquisa dirigida de fontes oficiais; âmbito, direitos e condições pendentes descritos nas pistas. Não equivale a uma revisão integral dos instrumentos. Nenhum recurso admitido."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "As pistas do levantamento regional ficam por confirmar; nenhuma ficha própria foi admitida."
+    }
+  ]
+}

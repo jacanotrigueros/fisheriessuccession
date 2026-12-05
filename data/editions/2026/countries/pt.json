@@ -1,0 +1,299 @@
+{
+  "schemaId": "country-snapshot",
+  "schemaVersion": "1.0.0",
+  "edition": "2026",
+  "country": "PT",
+  "officialName": "Portugal",
+  "published": "2026-12-05",
+  "summary": "Consulte como transmitir um título de aquicultura, adquirir uma embarcação de pesca, pedir uma primeira licença ou comunicar a transferência de quotas de pescada. O Alentejo tem ainda uma ficha sobre a pesca à linha apeada no Sudoeste Alentejano e Costa Vicentina.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "Em 5 de dezembro de 2026 foram consultadas as páginas do gov.pt e da DGRM sobre os procedimentos publicados. Ficaram por verificar os regimes próprios das regiões autónomas, as regras de pesca profissional em águas interiores e os avisos de apoio do Mar 2030.",
+    "methods": [
+      {
+        "method": "WEB_SEARCH",
+        "detail": "Pesquisa de 5 de dezembro de 2026 com dois modelos independentes"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.gov.pt/"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.dgrm.pt/"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "pt",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "chatgpt-pt",
+        "tool": "CHATGPT",
+        "model": "GPT-6",
+        "processedAt": "2026-12-05",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "pt-transmissao-taa-aguas-marinhas",
+      "name": "Transmitir um título de aquicultura em águas marinhas",
+      "metaTitle": "Transmitir um título de aquicultura marinha",
+      "metaDescription": "Como comunicar à DGRM a transmissão de um título de aquicultura em águas marinhas, incluindo em caso de morte do titular.",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "O serviço da DGRM permite passar o Título de Atividade Aquícola (TAA) para outro titular, incluindo o título de estabelecimentos ligados à exploração. A transmissão exige que se mantenham os requisitos do título.",
+      "whoCanUseIt": "Empresas e particulares que queiram transmitir o título de um estabelecimento em águas marinhas ou de um estabelecimento conexo.",
+      "howToAccess": "Autentique-se no Balcão Eletrónico do Mar (BMar). Em «Títulos de Atividade Aquícola», escolha a transmissão de titularidade, junte os documentos e envie o formulário. A DGRM indica 30 dias em relação à data prevista. Em caso de morte, o cabeça de casal comunica a transmissão até 90 dias após a habilitação de herdeiros.",
+      "accessUrl": "https://www.gov.pt/servicos/aquicultura-transmissao-do-titulo-de-atividade-aquicola-aguas-marinhas",
+      "targetProfiles": ["SUCCESSOR", "TRANSFEROR"],
+      "languages": ["pt"],
+      "notes": "O gov.pt identifica a DGRM como responsável pelo serviço; a DGRM publica os passos no BMar.",
+      "sources": [
+        {
+          "url": "https://www.gov.pt/servicos/aquicultura-transmissao-do-titulo-de-atividade-aquicola-aguas-marinhas",
+          "title": "Aquicultura - Transmissão do Título de Atividade Aquícola em águas marinhas",
+          "consultedOn": "2026-12-05",
+          "quotes": [
+            "Permite pedir a transmissão de titularidade do Título de Atividade Aquícola (TAA) em águas marinhas e estabelecimentos conexos.",
+            "Empresas ou privados que queiram transmitir o Título de Atividade Aquícola (TAA) dos estabelecimentos de culturas em águas marinhas e/ou dos estabelecimentos conexos.",
+            "Artigo 19.º do Decreto-Lei n.º 40/2017, de 4 de abril",
+            "Para esclarecer dúvidas ou obter informações, exclusivamente no âmbito dos títulos de atividade aquícola:",
+            "E-mail: ajuda.bmar@dgrm.mm.gov.pt",
+            "O serviço \"Aquicultura - Transmissão do Título de Atividade Aquícola em águas marinhas\" é da responsabilidade da entidade Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos."
+          ]
+        },
+        {
+          "url": "https://www.dgrm.pt/transmiss",
+          "title": "Transmissão de Titularidade do Título de Atividade Aquícola - DGRM",
+          "consultedOn": "2026-12-05",
+          "quotes": [
+            "Desde que se cumpram os requisitos que deram origem ao TAA, é este título transmissível mediante comunicação à entidade coordenadora competente",
+            "Em caso de morte do titular, o TAA transmite-se nos termos gerais de direito",
+            "Desde que se cumpram os requisitos que deram origem ao TAA, é este título transmissível mediante comunicação à entidade coordenadora competente, através do BMar no prazo de 30 dias em relação à data prevista para transmissão",
+            "Em caso de morte do titular, o TAA transmite-se nos termos gerais de direito, devendo o cabeça de casal comunicar a transmissão à entidade coordenadora competente, no prazo de 90 dias a contar da habilitação de herdeiros.",
+            "Empresas ou privados que queiram transmitir o Título de Atividade Aquícola (TAA) dos estabelecimentos de culturas em águas marinhas e/ou dos estabelecimentos conexos.",
+            "Registe-se e autentique-se;",
+            "Aceda ao menu Novo Pedido, selecione a Categoria de Pedido \"Títulos de Atividade Aquícola\" e o Tipo de Pedido \"Transmissão de Titularidade do Título de Atividade Aquícola\";",
+            "Preencha o formulário, faça o upload dos anexos, verifique a informação e submeta o seu pedido."
+          ]
+        }
+      ],
+      "generatorId": "chatgpt-pt"
+    },
+    {
+      "id": "pt-transmissao-taa-aguas-interiores",
+      "name": "Transmitir um título de aquicultura em águas interiores",
+      "metaTitle": "Transmitir um título de aquicultura em águas interiores",
+      "metaDescription": "Como comunicar ao ICNF a mudança de titular, quais os prazos e quando o novo titular tem de prestar caução.",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Instituto da Conservação da Natureza e das Florestas",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "O serviço permite comunicar ao ICNF a mudança de titular do Título de Atividade Aquícola (TAA). Se o ICNF não se opuser, a mudança fica registada no título.",
+      "whoCanUseIt": "Quem transmite ou adquire um estabelecimento em águas interiores, desde que se mantenham os requisitos do título. O novo titular precisa de poder usar as instalações e reunir as condições para exercer a atividade.",
+      "howToAccess": "Comunique a transmissão pelo Balcão do Empreendedor (BdE) com 30 dias de antecedência. Em caso de morte, o cabeça de casal tem 90 dias a contar da habilitação de herdeiros. O novo titular presta caução antes de começar a atividade.",
+      "accessUrl": "https://www.gov.pt/servicos/aquicultura-transmissao-do-titulo-de-atividade-aquicola-aguas-interiores",
+      "targetProfiles": ["SUCCESSOR", "TRANSFEROR"],
+      "languages": ["pt"],
+      "notes": "Se deixarem de se verificar os requisitos do título, o adquirente tem de iniciar um novo pedido de TAA. Fonte: gov.pt.",
+      "sources": [
+        {
+          "url": "https://www.gov.pt/servicos/aquicultura-transmissao-do-titulo-de-atividade-aquicola-aguas-interiores",
+          "title": "Aquicultura - transmissão do título de atividade aquícola - águas interiores",
+          "consultedOn": "2026-12-05",
+          "quotes": [
+            "Transmissão do título de atividade aquícola em águas interiores.",
+            "O ICNF poderá pronunciar-se desfavoravelmente caso:",
+            "Não sejam apresentados os documentos e a informação necessária",
+            "O novo titular não tenha permissão para utilizar as instalações onde se desenvolve a atividade",
+            "O novo titular não apresente as condições necessárias para desenvolver a atividade",
+            "Desde que se cumpram os requisitos que deram origem ao TAA, é este título transmissível mediante comunicação prévia com prazo à entidade coordenadora competente, através do BdE, no prazo de 30 dias",
+            "Caso a entidade coordenadora não se pronuncie desfavoravelmente, a transmissão é averbada ao TAA.",
+            "Caso não se verifiquem os requisitos que deram origem ao TAA, o adquirente do estabelecimento deve iniciar novo procedimento de atribuição de TAA.",
+            "Em caso de morte do titular, o TAA transmite-se nos termos gerais de direito",
+            "no prazo de 90 dias a contar da habilitação de herdeiros.",
+            "A prestação de caução pelo novo titular é devida antes do início da sua atividade no empreendimento.",
+            "O serviço \"Aquicultura - transmissão do título de atividade aquícola - águas interiores\" é da responsabilidade da entidade Instituto da Conservação da Natureza e das Florestas.",
+            "Desde que se cumpram os requisitos que deram origem ao TAA, é este título transmissível mediante comunicação prévia com prazo à entidade coordenadora competente, através do BdE, no prazo de 30 dias em relação à data prevista para transmissão do estabelecimento",
+            "Em caso de morte do titular, o TAA transmite-se nos termos gerais de direito,devendo o cabeça de casal comunicar a transmissão à entidade coordenadora competente, no prazo de 90 dias a contar da habilitação de herdeiros."
+          ]
+        }
+      ],
+      "generatorId": "chatgpt-pt"
+    },
+    {
+      "id": "pt-transferencia-quotas-pescada",
+      "name": "Comunicar a transferência de quotas de pescada",
+      "metaTitle": "Transferência de quotas de pescada",
+      "metaDescription": "Como comunicar uma transferência de quotas de pescada entre embarcações licenciadas abrangidas pelo plano de recuperação.",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "O serviço permite comunicar previamente a transferência de quotas de pescada entre embarcações licenciadas abrangidas pelo plano de recuperação da pescada-branca-do-sul e do lagostim.",
+      "whoCanUseIt": "Quem opera uma embarcação licenciada incluída nesse plano de recuperação.",
+      "howToAccess": "Abra o serviço de comunicação prévia no gov.pt. A página indica um prazo aproximado de 10 dias.",
+      "accessUrl": "https://www.gov.pt/servicos/pesca-profissional-com-embarcacao-comunicacao-previa-de-transferencia-de-quotas-de-pescada",
+      "targetProfiles": ["GENERAL"],
+      "languages": ["pt"],
+      "notes": "A comunicação diz respeito a quotas de pescada. Fonte: gov.pt.",
+      "sources": [
+        {
+          "url": "https://www.gov.pt/servicos/pesca-profissional-com-embarcacao-comunicacao-previa-de-transferencia-de-quotas-de-pescada",
+          "title": "Pesca profissional com embarcação - comunicação prévia de transferência de quotas de pescada",
+          "consultedOn": "2026-12-05",
+          "quotes": [
+            "Permite efetuar a comunicação prévia de transferência de quotas de pescada entre embarcações licenciadas no âmbito do Plano de Recuperação da Pescada Branca do Sul e do Lagostim.",
+            "Aplicável a embarcações incluídas no Plano de Recuperação da Pescada e Lagostim.",
+            "Cerca de 10 dias.",
+            "Portaria n.º 186/2013, de 21 de maio"
+          ]
+        }
+      ],
+      "generatorId": "chatgpt-pt"
+    },
+    {
+      "id": "pt-licenca-inicial-pesca-embarcacao",
+      "name": "Pedir a primeira licença de pesca com embarcação",
+      "metaTitle": "Primeira licença de pesca profissional com embarcação",
+      "metaDescription": "Como proprietários e armadores pedem à DGRM a primeira licença de pesca profissional com embarcação.",
+      "kind": "OTHER",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "A DGRM emite a primeira licença para exercer pesca profissional com embarcação.",
+      "whoCanUseIt": "Proprietários de embarcações e armadores.",
+      "howToAccess": "Envie à Divisão da Frota os documentos pedidos no ofício de autorização. A DGRM indica que a primeira licença se pede no BMar, em «Pesca Profissional», escolhendo «Embarcações - Primeira emissão de licença de pesca profissional».",
+      "accessUrl": "https://www.gov.pt/servicos/pesca-profissional-com-embarcacao-licenca-inicial-",
+      "targetProfiles": ["NEW_ENTRANT"],
+      "languages": ["pt"],
+      "notes": "O ofício da Divisão da Frota antecede o pedido de licença. Fontes: gov.pt e DGRM.",
+      "sources": [
+        {
+          "url": "https://www.gov.pt/servicos/pesca-profissional-com-embarcacao-licenca-inicial-",
+          "title": "Pesca profissional com embarcação - pedir licença inicial",
+          "consultedOn": "2026-12-05",
+          "quotes": [
+            "Permite pedir a licença inicial para exercer a pesca profissional com embarcação.",
+            "A licença é emitida pela Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos (DGRM).",
+            "Proprietários e armadores.",
+            "Após enviar a documentação solicitada no ofício de autorização da Divisão da Frota para o endereço eletrónico: df@dgrm.pt.",
+            "Decreto-Lei n.º 73/2020, de 23 de setembro",
+            "O serviço \"Pesca profissional com embarcação - pedir licença inicial\" é da responsabilidade da entidade Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos."
+          ]
+        },
+        {
+          "url": "https://www.dgrm.pt/licenciamento-da-pesca?articleId=375047",
+          "title": "Licenças da Pesca — Embarcações - Primeira emissão de licença de pesca profissional",
+          "consultedOn": "2026-12-05",
+          "quotes": [
+            "Embarcações - Primeira emissão de licença de pesca profissional",
+            "Após enviar a documentação solicitada no ofício de autorização da Divisão da Frota",
+            "Proprietários e armadores.",
+            "A submissão do pedido é feita online através do Balcão Eletrónico do Mar (BMar):",
+            "Aceda a Novo Pedido, selecione a Categoria de Pedido \"Pesca Profissional\" e o Tipo de Pedido \"Embarcações - Primeira emissão de licença de pesca profissional\"",
+            "Variável (características da embarcação e artes)"
+          ]
+        }
+      ],
+      "generatorId": "chatgpt-pt"
+    },
+    {
+      "id": "pt-licenca-inicial-majoeira",
+      "name": "Pedir a primeira licença de pesca apeada com majoeira",
+      "metaTitle": "Primeira licença de pesca apeada com majoeira",
+      "metaDescription": "Quem pode pedir a primeira licença de pesca apeada com majoeira e quais são as capitanias abrangidas.",
+      "kind": "OTHER",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "O serviço da DGRM permite pedir a primeira licença para exercer pesca profissional apeada com majoeira.",
+      "whoCanUseIt": "Apanhadores de animais marinhos, pescadores apeados e tripulantes de arte de envolvente arrastante, com domicílio fiscal na área das capitanias do Douro, Aveiro, Figueira da Foz ou Nazaré.",
+      "howToAccess": "Abra o serviço de primeira licença para majoeira no gov.pt. A página indica o contacto do Balcão Eletrónico do Mar.",
+      "accessUrl": "https://www.gov.pt/servicos/pescador-apeado-para-majoeira-licenca-inicial-de-exercicio-da-atividade",
+      "targetProfiles": ["NEW_ENTRANT"],
+      "languages": ["pt"],
+      "notes": "A ficha está na página do país porque o serviço abrange várias capitanias. A condição de domicílio fiscal aplica-se apenas às áreas referidas. Fonte: gov.pt.",
+      "sources": [
+        {
+          "url": "https://www.gov.pt/servicos/pescador-apeado-para-majoeira-licenca-inicial-de-exercicio-da-atividade",
+          "title": "Pescador apeado para majoeira - pedir licença inicial de exercício da atividade",
+          "consultedOn": "2026-12-05",
+          "quotes": [
+            "Permite obter a licença inicial para o exercício da pesca profissional como pescador apeado para majoeira.",
+            "Apanhadores de animais marinhos e pescadores apeados e tripulantes de arte de envolvente arrastante, com domicílio fiscal nas áreas de jurisdição das Capitanias dos Portos do Douro, Aveiro, Figueira da Foz e Nazaré.",
+            "Portaria n.º 227/2023, de 21 de julho",
+            "Portaria n.º 229/2023, de 24 de julho",
+            "E-mail: ajuda@bmar.pt",
+            "O serviço \"Pescador apeado para majoeira - pedir licença inicial de exercício da atividade\" é da responsabilidade da entidade Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos."
+          ]
+        }
+      ],
+      "generatorId": "chatgpt-pt"
+    },
+    {
+      "id": "pt-aquisicao-embarcacoes-pesca",
+      "name": "Comunicar ou pedir autorização para adquirir uma embarcação de pesca",
+      "metaTitle": "Adquirir uma embarcação de pesca",
+      "metaDescription": "Procedimentos da DGRM para aquisição por compra, doação ou sucessão, registo em nome do adquirente e substituição da licença.",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "A DGRM descreve o pedido para compra ou doação e a comunicação para aquisições por sucessão, insolvência ou decisão de uma entidade competente.",
+      "whoCanUseIt": "Quem pretende comprar ou receber a embarcação por doação, juntamente com o proprietário. O serviço também abrange quem a adquire por sucessão ou insolvência.",
+      "howToAccess": "Consulte a secção do seu caso na página da DGRM. Após a autorização, tem 12 meses para registar a embarcação em seu nome. Se a embarcação tiver licença de pesca, peça a sua substituição.",
+      "accessUrl": "https://dgrm.pt/pt/web/guest/aquisicao",
+      "targetProfiles": ["SUCCESSOR", "TRANSFEROR"],
+      "languages": ["pt"],
+      "notes": "A DGRM trata a entrada na frota do Continente de embarcações das frotas autónomas como entrada de uma nova unidade. Fonte: DGRM.",
+      "sources": [
+        {
+          "url": "https://dgrm.pt/pt/web/guest/aquisicao",
+          "title": "Aquisição de Embarcações",
+          "consultedOn": "2026-12-05",
+          "quotes": [
+            "Compra e Venda ou Doação",
+            "O pedido inicia-se com a apresentação de requerimento pelas partes interessadas (promitente comprador/donatário e proprietário da embarcação)",
+            "A comunicação da aquisição da embarcação por sucessão, insolvência ou por determinação de entidades competentes para o efeito",
+            "Após a autorização da aquisição, o adquirente dispõe de um prazo de 12 meses para efetuar o registo da embarcação em seu nome",
+            "Para as embarcações que se encontram licenciadas deverá ser solicitada a substituição da respetiva licença de pesca.",
+            "configurando deste modo pedido de entrada de uma nova unidade na frota de pesca do Continente"
+          ]
+        }
+      ],
+      "generatorId": "chatgpt-pt"
+    }
+  ],
+  "news": [],
+  "limitations": [
+    "Os procedimentos de licença, aquisição de embarcação e transferência de quotas têm condições próprias.",
+    "A edição não reúne os procedimentos regionais de pesca profissional ou aquicultura dos Açores e da Madeira."
+  ],
+  "metaTitle": "Pesca profissional e aquicultura em Portugal",
+  "metaDescription": "Consulte procedimentos para transmitir títulos de aquicultura, adquirir embarcações, pedir licenças de pesca ou comunicar transferências de quotas."
+}

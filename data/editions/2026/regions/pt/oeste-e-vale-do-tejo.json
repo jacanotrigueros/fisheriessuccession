@@ -1,0 +1,30 @@
+{
+  "schemaId": "regional-snapshot",
+  "schemaVersion": "1.0.0",
+  "edition": "2026",
+  "country": "PT",
+  "region": "oeste-e-vale-do-tejo",
+  "officialName": "Oeste e Vale do Tejo",
+  "published": "2026-12-05",
+  "summary": "Esta edição não documenta recursos próprios de pesca profissional ou aquicultura no Oeste e Vale do Tejo. Consulte os recursos nacionais e europeus nesta página.",
+  "coverage": {
+    "status": "NOT_STARTED",
+    "note": "Esta edição não concluiu a investigação de recursos próprios da região.",
+    "methods": []
+  },
+  "metadata": {
+    "language": "pt",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "catalogue",
+        "tool": "OTHER",
+        "model": "Territorial catalogue",
+        "promptVersion": "1.0.0"
+      }
+    ]
+  },
+  "resources": [],
+  "news": [],
+  "limitations": []
+}

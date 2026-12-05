@@ -1,0 +1,277 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "COUNTRY",
+    "country": "PT"
+  },
+  "language": "pt",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "As regiões NUTS servem apenas para organizar a pesquisa; as competências da pesca e da aquicultura devem ser comprovadas em cada fonte."
+  ],
+  "portals": [
+    {
+      "name": "Programa MAR 2030",
+      "url": "https://mar2030.pt/",
+      "what": "Portal oficial com avisos e informação sobre medidas para a pesca e a aquicultura."
+    },
+    {
+      "name": "EU Aquaculture",
+      "url": "https://aquaculture.ec.europa.eu/country-information/portugal",
+      "what": "Fonte europeia de orientação para localizar autoridades e procedimentos de aquicultura."
+    }
+  ],
+  "openData": [],
+  "queries": [
+    {
+      "id": "pt-national-1",
+      "kinds": ["FINANCIAL_SUPPORT", "POLICY"],
+      "query": "Portugal MAR2030 primeira aquisição embarcação pescador jovem 2026"
+    },
+    {
+      "id": "pt-national-2",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Portugal aquicultura transmissão licença estabelecimento concessão cedência"
+    },
+    {
+      "id": "pt-national-3",
+      "kinds": ["FINANCIAL_SUPPORT", "ADVICE"],
+      "query": "{region} MAR2030 apoio pesca aquicultura sucessão"
+    },
+    {
+      "id": "pt-national-4",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "{region} licença pesca profissional transmissão titular"
+    }
+  ],
+  "leads": [
+    {
+      "id": "pt-national-portal",
+      "name": "Programa MAR 2030",
+      "url": "https://mar2030.pt/",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "O portal identifica possíveis avisos e entidades, mas nenhum foi aceite como recurso de sucessão sem verificação do texto, do prazo e dos termos de utilização.",
+      "foundBy": "pt-national-1"
+    },
+    {
+      "id": "pt-eu-aquaculture",
+      "name": "EU Aquaculture",
+      "url": "https://aquaculture.ec.europa.eu/country-information/portugal",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "O portal identifica possíveis avisos e entidades, mas nenhum foi aceite como recurso de sucessão sem verificação do texto, do prazo e dos termos de utilização.",
+      "foundBy": "pt-national-2"
+    },
+    {
+      "id": "pt-mar2030-2023-13",
+      "name": "Apoio ao arranque da atividade de jovens pescadores — MAR2030-2023-13",
+      "url": "https://portugal2030.pt/wp-content/uploads/sites/3/2025/01/Aviso-MAR2030_2023_13-1.pdf",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Aviso para Portugal continental, de 31/10/2023 a 31/12/2027, dotação indicativa FEAMPA de 2.980.000 euros; apoio público até 40% das despesas elegíveis, distinto da taxa de cofinanciamento. Primeira aquisição total ou parcial (mínimo 33%), jovens até 40 anos, embarcação de porto continental. Páginas 1 e 2 inspecionadas visualmente; confirmar retificações, fases, saldo e termos de reutilização do aviso. Os termos do Portugal 2030 reservam a cópia e distribuição, ressalvando citações legais.",
+      "foundBy": "pt-national-1",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "pt-dgrm-aquisicao",
+      "name": "Aquisição de Embarcações",
+      "url": "https://dgrm.pt/pt/web/guest/aquisicao",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Página consultada e condições de reutilização verificadas. A ficha mantém a atribuição à fonte.",
+      "foundBy": "pt-national-1",
+      "checkedOn": "2026-12-05",
+      "resourceId": "pt-aquisicao-embarcacoes-pesca"
+    },
+    {
+      "id": "pt-dgrm-transmissao-taa",
+      "name": "Transmissão de Titularidade do Título de Atividade Aquícola",
+      "url": "https://www.dgrm.pt/transmiss",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Página consultada e condições de reutilização verificadas. A ficha mantém a atribuição à fonte.",
+      "foundBy": "pt-national-2",
+      "checkedOn": "2026-12-05",
+      "resourceId": "pt-transmissao-taa-aguas-marinhas"
+    },
+    {
+      "id": "pt-dl-40-2017-taa",
+      "name": "Decreto-Lei n.º 40/2017 — transmissão de Título de Atividade Aquícola",
+      "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2017-106824982",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Artigo 19.º prevê transmissão do TAA condicionada aos requisitos e comunicação, incluindo sucessão por morte. Texto original em vigor, alterado em 2023 e 2026. Confirmar versão consolidada e autoridade coordenadora de cada tipo de estabelecimento, bem como regime de reutilização dos atos oficiais. Não duplicar o procedimento da DGRM.",
+      "foundBy": "pt-national-2",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "pt-dl-156-2026-aquicultura",
+      "name": "Decreto-Lei n.º 156/2026, de 3 de agosto",
+      "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/156-2026-1153918005",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Segunda alteração do DL 40/2017, em vigor, com revisão dos artigos 16.º e 29.º. Usar para atualizar o enquadramento do TAA, não como recurso autónomo de sucessão sem avaliação. Confirmar texto consolidado e direitos.",
+      "foundBy": "pt-national-2",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "pt-dl-73-2020-pesca",
+      "name": "Decreto-Lei n.º 73/2020 — pesca comercial marítima",
+      "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Regime de autorização, registo e licenciamento de embarcações de pesca comercial. Verificar versão consolidada e relação com aquisição e licenças específicas, sem presumir transmissão de direitos. Confirmar condições de reutilização.",
+      "foundBy": "pt-national-1",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "pt-dl-112-2017-profissional",
+      "name": "Decreto-Lei n.º 112/2017 — licenças de pesca profissional em águas interiores",
+      "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2017-114119281",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Artigos 49.º a 52.º e 54.º a 56.º: licença profissional geral anual de âmbito nacional emitida pelo ICNF, com registo de atividade e regularização fiscal; licenças especiais para zonas profissionais ou pesqueiras fixas. Verificar âmbito territorial e planos de gestão; não duplicar por NUTS. Confirmar direitos de reutilização.",
+      "foundBy": "pt-national-1",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "pt-icnf-aqua-install",
+      "name": "Instalar novo estabelecimento aquícola",
+      "url": "https://www.icnf.pt/pesca/aquiculturacomercial/instalarnovoestabelecimentoaquicola",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "A pesquisa apontou para o serviço de TAA em águas interiores. A abertura direta devolveu apenas a estrutura do portal; falta leitura substantiva, condições e direitos.",
+      "foundBy": "pt-national-2"
+    },
+    {
+      "id": "pt-dgrm-formacao",
+      "name": "Formação — inscrição marítima e qualificação",
+      "url": "https://www.dgrm.pt/formacao",
+      "kind": "TRAINING",
+      "status": "TO_CHECK",
+      "reason": "A DGRM distingue cursos de acesso, promoção e certificação e indica FOR-MAR e escolas das regiões autónomas. A página contém aviso histórico de 2021; verificar cursos profissionais atuais diretamente nos operadores e respetivos direitos.",
+      "foundBy": "pt-national-1",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "pt-mar2030-portaria-186",
+      "name": "Regulamento Específico das Medidas de Apoio do Programa Mar 2030",
+      "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2023-223573627",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "A versão consolidada distingue apoio ao arranque de jovens pescadores, investimentos aquícolas e serviços de gestão e aconselhamento. Não é aviso aberto; procurar medidas operacionais e verificar direitos.",
+      "foundBy": "pt-national-1",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "lead-pt-transmissao-taa-aguas-marinhas",
+      "name": "Aquicultura - Transmissão do Título de Atividade Aquícola em águas marinhas",
+      "url": "https://www.gov.pt/servicos/aquicultura-transmissao-do-titulo-de-atividade-aquicola-aguas-marinhas",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "reason": "Página consultada e condições de reutilização verificadas. A ficha mantém a atribuição à fonte.",
+      "resourceId": "pt-transmissao-taa-aguas-marinhas",
+      "checkedOn": "2026-12-05",
+      "foundBy": "pt-national-1"
+    },
+    {
+      "id": "lead-pt-transmissao-taa-aguas-interiores",
+      "name": "Aquicultura - transmissão do título de atividade aquícola - águas interiores",
+      "url": "https://www.gov.pt/servicos/aquicultura-transmissao-do-titulo-de-atividade-aquicola-aguas-interiores",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "reason": "Página consultada e condições de reutilização verificadas. A ficha mantém a atribuição à fonte.",
+      "resourceId": "pt-transmissao-taa-aguas-interiores",
+      "checkedOn": "2026-12-05",
+      "foundBy": "pt-national-1"
+    },
+    {
+      "id": "lead-pt-transferencia-quotas-pescada",
+      "name": "Pesca profissional com embarcação - comunicação prévia de transferência de quotas de pescada",
+      "url": "https://www.gov.pt/servicos/pesca-profissional-com-embarcacao-comunicacao-previa-de-transferencia-de-quotas-de-pescada",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "reason": "Página consultada e condições de reutilização verificadas. A ficha mantém a atribuição à fonte.",
+      "resourceId": "pt-transferencia-quotas-pescada",
+      "checkedOn": "2026-12-05",
+      "foundBy": "pt-national-1"
+    },
+    {
+      "id": "lead-pt-licenca-inicial-pesca-embarcacao",
+      "name": "Pesca profissional com embarcação - pedir licença inicial",
+      "url": "https://www.gov.pt/servicos/pesca-profissional-com-embarcacao-licenca-inicial-",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Página consultada e condições de reutilização verificadas. A ficha mantém a atribuição à fonte.",
+      "resourceId": "pt-licenca-inicial-pesca-embarcacao",
+      "checkedOn": "2026-12-05",
+      "foundBy": "pt-national-1"
+    },
+    {
+      "id": "lead-pt-licenca-inicial-pesca-embarcacao-dgrm",
+      "name": "Licenças da Pesca — Embarcações - Primeira emissão de licença de pesca profissional",
+      "url": "https://www.dgrm.pt/licenciamento-da-pesca?articleId=375047",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Página consultada e condições de reutilização verificadas. A ficha mantém a atribuição à fonte.",
+      "resourceId": "pt-licenca-inicial-pesca-embarcacao",
+      "checkedOn": "2026-12-05",
+      "foundBy": "pt-national-1"
+    },
+    {
+      "id": "lead-pt-licenca-inicial-majoeira",
+      "name": "Pescador apeado para majoeira - pedir licença inicial de exercício da atividade",
+      "url": "https://www.gov.pt/servicos/pescador-apeado-para-majoeira-licenca-inicial-de-exercicio-da-atividade",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Página consultada e condições de reutilização verificadas. A ficha mantém a atribuição à fonte.",
+      "resourceId": "pt-licenca-inicial-majoeira",
+      "checkedOn": "2026-12-05",
+      "foundBy": "pt-national-1"
+    }
+  ],
+  "expectedInstruments": [
+    {
+      "id": "pt-instrument-1",
+      "name": "Primeira aquisição de embarcação de pesca profissional",
+      "kinds": ["FINANCIAL_SUPPORT"],
+      "lookFor": "O portal identifica possíveis avisos e entidades, mas nenhum foi aceite como recurso de sucessão sem verificação do texto, do prazo e dos termos de utilização."
+    },
+    {
+      "id": "pt-instrument-2",
+      "name": "Transmissão de licença e direitos de pesca",
+      "kinds": ["POLICY", "ADVICE"],
+      "lookFor": "O portal identifica possíveis avisos e entidades, mas nenhum foi aceite como recurso de sucessão sem verificação do texto, do prazo e dos termos de utilização."
+    },
+    {
+      "id": "pt-instrument-3",
+      "name": "Transmissão de estabelecimento e licença aquícola",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "lookFor": "O portal identifica possíveis avisos e entidades, mas nenhum foi aceite como recurso de sucessão sem verificação do texto, do prazo e dos termos de utilização."
+    },
+    {
+      "id": "pt-instrument-4",
+      "name": "Formação e acompanhamento de novos profissionais",
+      "kinds": ["TRAINING", "ADVICE"],
+      "lookFor": "O portal identifica possíveis avisos e entidades, mas nenhum foi aceite como recurso de sucessão sem verificação do texto, do prazo e dos termos de utilização."
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Pesquisa territorial preparada; os avisos, prazos e condições de reutilização das fontes carecem de verificação antes de publicar."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Pesquisa dirigida de fontes oficiais; âmbito, direitos e condições pendentes descritos nas pistas. Não equivale a uma revisão integral dos instrumentos. Nenhum recurso admitido."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "Integração de seis fichas verificadas na edição de 2026."
+    }
+  ]
+}
