@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "FR",
+    "region": "ile-de-france"
+  },
+  "language": "fr",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "La recherche dans la région Île-de-France ne prouve pas encore l'existence d'un service régional de transmission d'activité."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "fr-ile-de-france-capture",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Île-de-France FEAMPA première installation pêche professionnelle navire"
+    },
+    {
+      "id": "fr-ile-de-france-aqua",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Île-de-France aquaculture conchyliculture cession autorisation installation"
+    },
+    {
+      "id": "fr-ile-de-france-entry",
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
+      "query": "Île-de-France aide formation transmission entreprise pêche"
+    }
+  ],
+  "leads": [
+    {
+      "id": "fr-idf-peche-eau-douce",
+      "name": "Encadrement réglementaire de la pêche en eau douce",
+      "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/encadrement-reglementaire-de-la-peche-en-eau-douce-a13172.html",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Ouverture directe refusée (403). Piste de recherche sur les règles de pêche; vérifier s'il existe une procédure spécifiquement professionnelle et exclure les droits de loisir.",
+      "foundBy": "fr-ile-de-france-capture"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Préparation de la recherche par région; aucun nouveau dispositif n'est admis avant la vérification des droits de réutilisation et des critères."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Recherche ciblée; échec d'ouverture des sources primaires. Territoire non vérifié; aucune absence de dispositif n'est établie."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "Aucun des dossiers vérifiés pour cette édition n’a donné lieu à une fiche propre à cette région."
+    }
+  ]
+}

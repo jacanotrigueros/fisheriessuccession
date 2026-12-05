@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "PL",
+    "region": "dolnoslaskie"
+  },
+  "language": "pl",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Województwo Dolnośląskie jest jednostką badawczą, a istnienie regionalnego instrumentu sukcesji w rybactwie wymaga weryfikacji."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "pl-dolnoslaskie-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Dolnośląskie rybołówstwo zawodowe przeniesienie zezwolenia statku"
+    },
+    {
+      "id": "pl-dolnoslaskie-farm",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Dolnośląskie hodowla ryb akwakultura przekazanie gospodarstwa zezwolenie"
+    },
+    {
+      "id": "pl-dolnoslaskie-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Dolnośląskie Fundusze Europejskie dla Rybactwa młody rybak szkolenie"
+    }
+  ],
+  "leads": [
+    {
+      "id": "pl-wroclaw-rzgw",
+      "name": "Obwody rybackie – RZGW we Wrocławiu",
+      "url": "https://www.gov.pl/web/wody-polskie-wroclaw/obwody-rybackie-rzgw",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "Wykaz i dział konkursów; podstrona konkursów bez treści ogłoszeń w odczycie. Zasięg wodny nie pokrywa się z województwem. Sprawdzić konkretne konkursy i prawa.",
+      "foundBy": "pl-dolnoslaskie-rights",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Przygotowano zapytania dla województw; oferty i przepisy pozostają kandydatami do sprawdzenia, bez dodawania opublikowanych zasobów."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Przeszukanie i odczyt źródeł urzędowych; ograniczenia, prawa i dalsze kroki opisano przy kandydatach. Nie zakończono pełnej weryfikacji instrumentów."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "RESEARCHER",
+      "summary": "W tym wydaniu nie uwzględniono osobnej instrukcji ani naboru o zasięgu wojewódzkim. Trzy potwierdzone sprawy opisano na stronie krajowej."
+    }
+  ]
+}

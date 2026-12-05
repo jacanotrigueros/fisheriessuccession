@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "IT",
+    "region": "sardegna"
+  },
+  "language": "it",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "La ricerca su Sardegna non stabilisce ancora quali uffici abbiano competenza nella pesca professionale e nell'acquacoltura.",
+    "Il territorio è un riferimento geografico; i diritti di pesca e le concessioni vanno verificati nella fonte originale."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "it-sardegna-vessel",
+      "kinds": ["FINANCIAL_SUPPORT", "POLICY", "SUCCESSION_SERVICE"],
+      "query": "Sardegna FEAMPA primo acquisto peschereccio pesca professionale licenze subentro"
+    },
+    {
+      "id": "it-sardegna-aqua",
+      "kinds": ["POLICY", "FINANCIAL_SUPPORT", "ADVICE"],
+      "query": "Sardegna acquacoltura voltura autorizzazione concessione impianto finanziamento"
+    },
+    {
+      "id": "it-sardegna-training",
+      "kinds": ["TRAINING", "ADVICE"],
+      "query": "Sardegna pesca professionale acquacoltura formazione giovani operatori consulenza"
+    }
+  ],
+  "leads": [
+    {
+      "id": "it-sardegna-aqua-2026",
+      "name": "Avviso pubblico Azione 4 — Competitività e sicurezza dell'attività di acquacoltura",
+      "url": "https://www.regione.sardegna.it/atti-bandi-archivi/atti-amministrativi/bandi/177814446431538",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Scheda pubblicata il 7 maggio 2026; scadenza rettificata al 10 novembre 2026 alle 10:00. Verificare allegati, pertinenza per ingresso o subentro, eventuali ulteriori proroghe e diritti del portale.",
+      "foundBy": "it-sardegna-aqua",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Preparata la ricerca territoriale con quesiti verificabili. Non sono ancora state ammesse risorse regionali né valutati i permessi di riutilizzo."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Prima lettura mirata della pagina istituzionale indicata nei lead. Non è una ricognizione esaustiva; procedure, permessi e altri strumenti regionali restano da verificare."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "Nessuna risorsa di questo territorio ammessa nella ricerca del 5 dicembre."
+    }
+  ]
+}

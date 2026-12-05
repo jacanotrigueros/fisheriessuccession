@@ -1,0 +1,180 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "COUNTRY",
+    "country": "FR"
+  },
+  "language": "fr",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Les régions servent de repères géographiques pour la recherche; les compétences sur les licences, les concessions et les aides doivent être vérifiées pour chaque dispositif."
+  ],
+  "portals": [
+    {
+      "name": "FranceAgriMer — FEAMPA",
+      "url": "https://www.franceagrimer.fr/index.php/aides/par-fili%C3%A8re/peche-et-aquaculture/feampa",
+      "what": "Portail officiel des soutiens à la pêche et à l'aquaculture à examiner mesure par mesure."
+    },
+    {
+      "name": "EU Aquaculture",
+      "url": "https://aquaculture.ec.europa.eu/country-information/france",
+      "what": "Répertoire européen des autorités et des procédures d'aquaculture à vérifier auprès des services compétents."
+    }
+  ],
+  "openData": [],
+  "queries": [
+    {
+      "id": "fr-national-1",
+      "kinds": ["FINANCIAL_SUPPORT", "POLICY"],
+      "query": "France FEAMPA première acquisition navire jeunes pêcheurs relève 2026"
+    },
+    {
+      "id": "fr-national-2",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "France aquaculture reprise exploitation cession autorisation concession conchyliculture"
+    },
+    {
+      "id": "fr-national-3",
+      "kinds": ["FINANCIAL_SUPPORT", "ADVICE"],
+      "query": "{region} FEAMPA aides installation pêche aquaculture"
+    },
+    {
+      "id": "fr-national-4",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "{region} permis de mise en exploitation transfert licence pêche"
+    }
+  ],
+  "leads": [
+    {
+      "id": "fr-national-portal",
+      "name": "FranceAgriMer — FEAMPA",
+      "url": "https://www.franceagrimer.fr/index.php/aides/par-fili%C3%A8re/peche-et-aquaculture/feampa",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "Page FranceAgriMer consultée : les aides de modernisation aquacole OS2.1 TA1 des régions continentales sont indiquées sans appel ouvert. Les autres mesures ne sont pas assimilables à l'installation. Vérifier les droits et les dispositifs régionaux séparément.",
+      "foundBy": "fr-national-1",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "fr-eu-aquaculture",
+      "name": "EU Aquaculture",
+      "url": "https://aquaculture.ec.europa.eu/country-information/france",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "Les pages institutionnelles orientent vers des dispositifs à examiner sans prouver leur pertinence pour la transmission. Vérifier les sources et leurs conditions de réutilisation.",
+      "foundBy": "fr-national-2"
+    },
+    {
+      "id": "fr-pme-demande",
+      "name": "Je demande un permis de mise en exploitation",
+      "url": "https://mes-services.mer.gouv.fr/je-demande-un-permis-de-mise-en-exploitation-a23.html",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Piste de recherche; ouverture directe refusée (403). Vérifier les situations de changement de propriétaire, le PME et la licence de pêche séparément, ainsi que les droits du sous-domaine.",
+      "foundBy": "fr-national-1"
+    },
+    {
+      "id": "fr-cultures-marines-substitution",
+      "name": "Concessions pour l'exploitation de cultures marines (articles R923-9 à R923-50)",
+      "url": "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000029979256",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Texte consulté : conditions de capacité professionnelle, substitution et transferts familiaux. Vérifier R923-32 à R923-44, procédure préfectorale et versions applicables ; aucune automaticité. La page Open data et API de Légifrance établit la gratuité de la réutilisation des données juridiques et la Licence Ouverte 2.0 pour les données API ; confirmer attribution, lien et lecture conforme au contrat.",
+      "foundBy": "fr-national-2",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "fr-licences-eau-douce",
+      "name": "Conditions générales d'exploitation du droit de pêche de l'État (R435-2 à R435-15)",
+      "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074220/LEGISCTA000006188890/2026-02-15",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "R435-8: licences nominatives de cinq ans délivrées par le préfet après avis de la commission de bassin; demande avec programme d'exploitation et capacité de gestion. Vérifier version à la date actuelle, droits et procédures des lots; exclure la pêche amateur.",
+      "foundBy": "fr-national-2",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "fr-allocations-anteriorites",
+      "name": "Arrêté du 4 décembre 2024 relatif à la mise en œuvre de l'article R. 921-48",
+      "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000050767463",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Le texte prévoit un mécanisme d'allocation d'antériorités depuis la réserve nationale, notamment pour favoriser l'installation des jeunes pêcheurs. Vérifier conditions, calendrier et version en vigueur, sans assimiler les antériorités à la propriété du navire. Droits de réutilisation à confirmer.",
+      "foundBy": "fr-national-1",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "fr-feampa-gestion-territoriale",
+      "name": "Fonds européen pour les affaires maritimes, la pêche et l'aquaculture",
+      "url": "https://www.europe-en-france.gouv.fr/fr/fonds-europeens-2021-2027/fonds-europeen-pour-les-affaires-maritimes-la-peche-et-laquaculture-FEAMPA",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "Le portail national identifie la DGAMPA et les treize régions côtières bénéficiaires, dont cinq régions ultrapériphériques. Il ne constitue pas un appel à projets autonome; vérifier chaque mesure et les mentions légales.",
+      "foundBy": "fr-national-1",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "fr-demande-permis-mise-en-exploitation",
+      "name": "Permis de mise en exploitation d’un navire de pêche",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/R46003",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "resourceId": "fr-demande-permis-mise-en-exploitation",
+      "reason": "Fiche du portail Service Public Entreprendre lue dans un navigateur. Les contenus du portail sont sous licence Etalab 2.0.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "id": "fr-reservation-capacite-permis-exploitation",
+      "name": "Réserver une capacité de pêche maritime en métropole",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/R45885",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "resourceId": "fr-reservation-capacite-permis-exploitation",
+      "reason": "Fiche du portail Service Public Entreprendre lue dans un navigateur. Les contenus du portail sont sous licence Etalab 2.0.",
+      "checkedOn": "2026-12-05"
+    }
+  ],
+  "expectedInstruments": [
+    {
+      "id": "fr-instrument-1",
+      "name": "Première acquisition d'un navire de pêche professionnelle",
+      "kinds": ["FINANCIAL_SUPPORT"],
+      "lookFor": "Les pages institutionnelles orientent vers des dispositifs à examiner sans prouver leur pertinence pour la transmission. Vérifier les sources et leurs conditions de réutilisation."
+    },
+    {
+      "id": "fr-instrument-2",
+      "name": "Transmission de licences et droits de pêche",
+      "kinds": ["POLICY", "ADVICE"],
+      "lookFor": "Les pages institutionnelles orientent vers des dispositifs à examiner sans prouver leur pertinence pour la transmission. Vérifier les sources et leurs conditions de réutilisation."
+    },
+    {
+      "id": "fr-instrument-3",
+      "name": "Autorisation et reprise d'une exploitation aquacole",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "lookFor": "Les pages institutionnelles orientent vers des dispositifs à examiner sans prouver leur pertinence pour la transmission. Vérifier les sources et leurs conditions de réutilisation."
+    },
+    {
+      "id": "fr-instrument-4",
+      "name": "Accompagnement et formation à l'installation",
+      "kinds": ["TRAINING", "ADVICE"],
+      "lookFor": "Les pages institutionnelles orientent vers des dispositifs à examiner sans prouver leur pertinence pour la transmission. Vérifier les sources et leurs conditions de réutilisation."
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Préparation de la recherche par région; aucun nouveau dispositif n'est admis avant la vérification des droits de réutilisation et des critères."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Recherche ciblée et récupération de pages officielles; les limites de lecture, de droits et de couverture sont indiquées par piste. Aucun dispositif admis dans l'édition."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "Deux formulaires nationaux de pêche maritime ont été vérifiés et admis."
+    }
+  ]
+}

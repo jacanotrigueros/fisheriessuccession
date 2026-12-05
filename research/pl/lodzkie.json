@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "PL",
+    "region": "lodzkie"
+  },
+  "language": "pl",
+  "updatedOn": "2026-12-05",
+  "context": ["Województwo Łódzkie jest jednostką badawczą, a istnienie regionalnego instrumentu sukcesji w rybactwie wymaga weryfikacji."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "pl-lodzkie-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Łódzkie rybołówstwo zawodowe przeniesienie zezwolenia statku"
+    },
+    {
+      "id": "pl-lodzkie-farm",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Łódzkie hodowla ryb akwakultura przekazanie gospodarstwa zezwolenie"
+    },
+    {
+      "id": "pl-lodzkie-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Łódzkie Fundusze Europejskie dla Rybactwa młody rybak szkolenie"
+    }
+  ],
+  "leads": [
+    {
+      "id": "pl-z-ikra-lsr",
+      "name": "Rybacka Lokalna Grupa Działania Z Ikrą",
+      "url": "https://rybactwo.gov.pl/rybackie-lokalne-grupy-dzialania-wizytowki-rlgd-rybacka-lokalna-grupa-dzialania-z-ikra/",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "Strategia obejmuje przedsiębiorczość i zrównoważoną lub innowacyjną produkcję rybacką; planowane nabory i przykłady historyczne nie są otwartymi naborami. Sprawdzić aktualne ogłoszenia operatora, gminy LSR i prawa.",
+      "foundBy": "pl-lodzkie-entry",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Przygotowano zapytania dla województw; oferty i przepisy pozostają kandydatami do sprawdzenia, bez dodawania opublikowanych zasobów."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Przeszukanie i odczyt źródeł urzędowych; ograniczenia, prawa i dalsze kroki opisano przy kandydatach. Nie zakończono pełnej weryfikacji instrumentów."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "RESEARCHER",
+      "summary": "W tym wydaniu nie uwzględniono osobnej instrukcji ani naboru o zasięgu wojewódzkim. Trzy potwierdzone sprawy opisano na stronie krajowej."
+    }
+  ]
+}

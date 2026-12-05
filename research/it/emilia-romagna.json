@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "IT",
+    "region": "emilia-romagna"
+  },
+  "language": "it",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "La ricerca su Emilia-Romagna non stabilisce ancora quali uffici abbiano competenza nella pesca professionale e nell'acquacoltura.",
+    "Il territorio è un riferimento geografico; i diritti di pesca e le concessioni vanno verificati nella fonte originale."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "it-emilia-romagna-vessel",
+      "kinds": ["FINANCIAL_SUPPORT", "POLICY", "SUCCESSION_SERVICE"],
+      "query": "Emilia-Romagna FEAMPA primo acquisto peschereccio pesca professionale licenze subentro"
+    },
+    {
+      "id": "it-emilia-romagna-aqua",
+      "kinds": ["POLICY", "FINANCIAL_SUPPORT", "ADVICE"],
+      "query": "Emilia-Romagna acquacoltura voltura autorizzazione concessione impianto finanziamento"
+    },
+    {
+      "id": "it-emilia-romagna-training",
+      "kinds": ["TRAINING", "ADVICE"],
+      "query": "Emilia-Romagna pesca professionale acquacoltura formazione giovani operatori consulenza"
+    }
+  ],
+  "leads": [
+    {
+      "id": "it-emilia-romagna-first-vessel-2025",
+      "name": "FEAMPA Giovani Pescatori — primo acquisto di un peschereccio",
+      "url": "https://agricoltura.regione.emilia-romagna.it/feampa-2021-2027/bandi/2025/feampa-giovani-pescatori",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Avviso regionale chiuso il 30 giugno 2025 alle 23:55, pubblicato il 21 maggio 2025. Prevede acquisto di un peschereccio usato o quota minima del 33%, per giovani tra 18 e 40 anni, con domanda via PEC. Verificare allegato integrale e diritti del sottodominio: la pagina note-legali tentata restituisce 404.",
+      "foundBy": "it-emilia-romagna-vessel",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "it-emilia-romagna-young-premium-2025",
+      "name": "FEAMPA Giovani Pescatori — premio giovani",
+      "url": "https://agricoltura.regione.emilia-romagna.it/feampa-2021-2027/bandi/2025/feampa-giovani-pescatori",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Operazione alternativa al primo acquisto, per avvio di imprese da parte di giovani di 18-40 anni. Scadenza 30 giugno 2025; verificare allegati e diritti del portale prima di ammettere.",
+      "foundBy": "it-emilia-romagna-vessel",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Preparata la ricerca territoriale con quesiti verificabili. Non sono ancora state ammesse risorse regionali né valutati i permessi di riutilizzo."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Letta la scheda del bando regionale 2025, con due operazioni alternative e scadenza passata; non verificati gli allegati e i diritti del sottodominio."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "Nessuna risorsa di questo territorio ammessa nella ricerca del 5 dicembre."
+    }
+  ]
+}

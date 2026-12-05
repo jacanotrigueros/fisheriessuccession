@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "FR",
+    "region": "centre-val-de-loire"
+  },
+  "language": "fr",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "La recherche dans la région Centre-Val de Loire ne prouve pas encore l'existence d'un service régional de transmission d'activité."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "fr-centre-val-de-loire-capture",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Centre-Val de Loire FEAMPA première installation pêche professionnelle navire"
+    },
+    {
+      "id": "fr-centre-val-de-loire-aqua",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Centre-Val de Loire aquaculture conchyliculture cession autorisation installation"
+    },
+    {
+      "id": "fr-centre-val-de-loire-entry",
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
+      "query": "Centre-Val de Loire aide formation transmission entreprise pêche"
+    }
+  ],
+  "leads": [
+    {
+      "id": "fr-centre-pisciculture",
+      "name": "Pisciculture",
+      "url": "https://www.centre-valdeloire.fr/le-guide-des-aides-de-la-region-centre-val-de-loire/pisciculture",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Piste de recherche sur le contrat de filière piscicole; ouverture directe échouée par boucle de redirection (400). Vérifier le programme actuel et son lien avec l'installation.",
+      "foundBy": "fr-centre-val-de-loire-aqua"
+    },
+    {
+      "id": "fr-indre-loire-fluviale-2026",
+      "name": "Réglementation de la pêche fluviale en Indre-et-Loire pour 2026",
+      "url": "https://www.indre-et-loire.gouv.fr/Actions-de-l-Etat/Environnement/Peche/Reglementation-de-la-peche-fluviale-en-Indre-et-Loire-pour-2026",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Ouverture directe échouée (502). Vérifier la réglementation professionnelle, les lots et les demandes, distinctement de la pêche de loisir.",
+      "foundBy": "fr-centre-val-de-loire-capture"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Préparation de la recherche par région; aucun nouveau dispositif n'est admis avant la vérification des droits de réutilisation et des critères."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Recherche ciblée; échec d'ouverture des sources primaires. Territoire non vérifié; aucune absence de dispositif n'est établie."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "Aucun des dossiers vérifiés pour cette édition n’a donné lieu à une fiche propre à cette région."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaId": "regional-snapshot",
+  "schemaVersion": "1.0.0",
+  "edition": "2026",
+  "country": "PT",
+  "region": "alentejo",
+  "officialName": "Alentejo",
+  "published": "2026-12-05",
+  "summary": "Consulte a primeira licença de pesca profissional à linha apeada no Parque Natural do Sudoeste Alentejano e Costa Vicentina.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "Foi consultado o serviço do gov.pt para a licença no parque natural. Os procedimentos específicos de aquicultura e pesca em águas interiores da região ficaram por verificar.",
+    "methods": [
+      {
+        "method": "WEB_SEARCH",
+        "detail": "Pesquisa de 5 de dezembro de 2026 com dois modelos independentes"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.gov.pt/"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "pt",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "chatgpt-pt",
+        "tool": "CHATGPT",
+        "model": "GPT-6",
+        "processedAt": "2026-12-05",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "alentejo-licenca-inicial-pesca-linha-apeada",
+      "name": "Pedir a primeira licença de pesca à linha apeada na Costa Vicentina",
+      "metaTitle": "Licença de pesca à linha apeada na Costa Vicentina",
+      "metaDescription": "Requisitos de residência e prazo para pedir a primeira licença de pesca profissional à linha apeada no Sudoeste Alentejano e Costa Vicentina.",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "LOCAL",
+        "area": "Parque Natural do Sudoeste Alentejano e Costa Vicentina"
+      },
+      "operator": "Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "O serviço permite pedir à DGRM a primeira licença para pescar profissionalmente à linha, a partir de terra, no Parque Natural do Sudoeste Alentejano e Costa Vicentina.",
+      "whoCanUseIt": "Residentes em Sines, Odemira, Aljezur e Vila do Bispo.",
+      "howToAccess": "Consulte o serviço no gov.pt. O período indicado para apresentar o pedido vai de 1 a 31 de agosto. Na data da consulta, em dezembro de 2026, esse período já tinha terminado.",
+      "accessUrl": "https://www.gov.pt/servicos/pesca-profissional-a-linha-apeada-licenca-inicial-de-exercicio-da-atividade",
+      "targetProfiles": ["NEW_ENTRANT"],
+      "languages": ["pt"],
+      "notes": "A ficha está no Alentejo porque o parque abrange Sines e Odemira. O serviço também abrange Aljezur e Vila do Bispo, no Algarve. A localização do serviço no gov.pt não alarga a licença ao resto do país.",
+      "sources": [
+        {
+          "url": "https://www.gov.pt/servicos/pesca-profissional-a-linha-apeada-licenca-inicial-de-exercicio-da-atividade",
+          "title": "Pesca profissional à linha apeada - pedir licença inicial de exercício da atividade",
+          "consultedOn": "2026-12-05",
+          "quotes": [
+            "Permite pedir a licença inicial para o exercício da pesca profissional à linha apeada no Parque Natural do Sudoeste Alentejano e Costa Vicentina.",
+            "Residentes dos concelhos de Sines, Odemira, Aljezur e Vila do Bispo.",
+            "Pedidos entre 1 e 31 de agosto.",
+            "Portaria n.º 115-B/2011, de 23 de março",
+            "O serviço \"Pesca profissional à linha apeada - pedir licença inicial de exercício da atividade\" é da responsabilidade da entidade Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos."
+          ]
+        }
+      ],
+      "generatorId": "chatgpt-pt"
+    }
+  ],
+  "news": [],
+  "limitations": []
+}

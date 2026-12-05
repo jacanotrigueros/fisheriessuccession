@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "IT",
+    "region": "veneto"
+  },
+  "language": "it",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "La ricerca su Veneto non stabilisce ancora quali uffici abbiano competenza nella pesca professionale e nell'acquacoltura.",
+    "Il territorio è un riferimento geografico; i diritti di pesca e le concessioni vanno verificati nella fonte originale.",
+    "La Regione del Veneto ha approvato nel 2025 un bando per il primo acquisto di un peschereccio e un premio per giovani imprenditori acquicoli; la scheda ufficiale segnala la scadenza del 29 gennaio 2026. Il programma non è attualmente indicato come aperto."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "it-veneto-vessel",
+      "kinds": ["FINANCIAL_SUPPORT", "POLICY", "SUCCESSION_SERVICE"],
+      "query": "Veneto FEAMPA primo acquisto peschereccio pesca professionale licenze subentro"
+    },
+    {
+      "id": "it-veneto-aqua",
+      "kinds": ["POLICY", "FINANCIAL_SUPPORT", "ADVICE"],
+      "query": "Veneto acquacoltura voltura autorizzazione concessione impianto finanziamento"
+    },
+    {
+      "id": "it-veneto-training",
+      "kinds": ["TRAINING", "ADVICE"],
+      "query": "Veneto pesca professionale acquacoltura formazione giovani operatori consulenza"
+    }
+  ],
+  "leads": [
+    {
+      "id": "it-veneto-first-vessel-2025",
+      "name": "Sostegno ai giovani pescatori per il primo acquisto di un peschereccio — bando 2025",
+      "url": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=12523",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Bando regionale approvato con DGR 1272 del 14 ottobre 2025 e pubblicato il 31 ottobre 2025, scaduto il 29 gennaio 2026. La dotazione per il primo acquisto era di 150.000 euro, distinta dal premio acquicolo. La fonte è stata letta, ma le condizioni di riutilizzo del portale richiedono verifica e l'avviso non è più aperto: non ammettere una scheda finché non sono chiariti diritti di citazione, procedura applicabile e testi integrali.",
+      "foundBy": "it-veneto-vessel",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "it-veneto-young-aquaculture-2025",
+      "name": "Premio per giovani imprenditori acquicoli — bando 2025",
+      "url": "https://feampa.regione.veneto.it/bandi-chiusi",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Il bando per giovani imprenditori acquicoli, distinto dalla prima acquisizione del peschereccio, è indicato come scaduto il 29 gennaio 2026 e con una dotazione di 300.000 euro. Le note legali del portale FEAMPA pongono limiti al riutilizzo e la fonte non è stata ammessa come citazione pubblica. Verificare l'allegato del bando, le eventuali riaperture e i termini prima di ogni pubblicazione.",
+      "foundBy": "it-veneto-aqua",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Preparata la ricerca territoriale con quesiti verificabili. Non sono ancora state ammesse risorse regionali né valutati i permessi di riutilizzo."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Esaminate le pagine ufficiali della Regione del Veneto per la DGR 1272/2025: individuati un bando di primo acquisto del peschereccio e un premio per giovani acquicoltori, entrambi scaduti il 29 gennaio 2026. Le condizioni dei portali BUR e FEAMPA limitano il riutilizzo; nessuna scheda nuova è stata ammessa. Verificare le condizioni specifiche del dominio bandi e il successivo aggiornamento dei bandi."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "Nessuna risorsa di questo territorio ammessa nella ricerca del 5 dicembre."
+    }
+  ]
+}

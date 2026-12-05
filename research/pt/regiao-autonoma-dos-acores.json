@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "PT",
+    "region": "regiao-autonoma-dos-acores"
+  },
+  "language": "pt",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "A pesquisa relativa a Região Autónoma dos Açores ainda não comprova a existência de apoio ou procedimento regional de sucessão."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "pt-regiao-autonoma-dos-acores-capture",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Região Autónoma dos Açores MAR2030 primeira aquisição embarcação pesca profissional"
+    },
+    {
+      "id": "pt-regiao-autonoma-dos-acores-aqua",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Região Autónoma dos Açores aquicultura transmissão título atividade instalação"
+    },
+    {
+      "id": "pt-regiao-autonoma-dos-acores-entry",
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
+      "query": "Região Autónoma dos Açores apoio entrada jovem pescador formação aquicultura"
+    }
+  ],
+  "leads": [
+    {
+      "id": "pt-acores-aquisicao-form",
+      "name": "Requerimento de Aquisição de Embarcação de Pesca",
+      "url": "https://portal.azores.gov.pt/documents/37086/0/Requerimento%2Bde%2BAquisi%C3%A7%C3%A3o%2Bde%2BEmbarca%C3%A7%C3%A3o%2Bde%2BPesca.pdf/4277c66e-f548-39e4-320d-045c3b4a5b3b?t=1620315560427",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Texto do formulário regional recuperado: pedido de autorização ao abrigo do artigo 38.º do DLR 29/2010/A e alterações indicadas; distingue compra, doação e quota-parte. A abertura da página de formulários e as imagens PDF devolveram 403. Confirmar versão, procedimento atual, direitos e leitura visual; não aplicar o regime continental.",
+      "foundBy": "pt-regiao-autonoma-dos-acores-capture"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Pesquisa territorial preparada; os avisos, prazos e condições de reutilização das fontes carecem de verificação antes de publicar."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Pesquisa dirigida: texto de formulário recuperado, mas a página e a inspeção visual do PDF falharam com 403. Nenhum recurso admitido."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "As pistas do levantamento regional ficam por confirmar; nenhuma ficha própria foi admitida."
+    }
+  ]
+}

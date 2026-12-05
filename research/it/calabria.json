@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "IT",
+    "region": "calabria"
+  },
+  "language": "it",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "La ricerca su Calabria non stabilisce ancora quali uffici abbiano competenza nella pesca professionale e nell'acquacoltura.",
+    "Il territorio è un riferimento geografico; i diritti di pesca e le concessioni vanno verificati nella fonte originale."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "it-calabria-vessel",
+      "kinds": ["FINANCIAL_SUPPORT", "POLICY", "SUCCESSION_SERVICE"],
+      "query": "Calabria FEAMPA primo acquisto peschereccio pesca professionale licenze subentro"
+    },
+    {
+      "id": "it-calabria-aqua",
+      "kinds": ["POLICY", "FINANCIAL_SUPPORT", "ADVICE"],
+      "query": "Calabria acquacoltura voltura autorizzazione concessione impianto finanziamento"
+    },
+    {
+      "id": "it-calabria-training",
+      "kinds": ["TRAINING", "ADVICE"],
+      "query": "Calabria pesca professionale acquacoltura formazione giovani operatori consulenza"
+    }
+  ],
+  "leads": [
+    {
+      "id": "it-calabria-young-fishers-2026",
+      "name": "Sostegno ai giovani pescatori per favorire il ricambio generazionale — annualità 2026",
+      "url": "https://www.regione.calabria.it/pn-feampa-2021-2027-bando-di-attuazione-obiettivo-specifico-1-1-azione-7-azioni-di-sostegno-ai-giovani-pescatori-di-eta-compresa-tra-i-18-ed-i-40-anni-per-favorire-il-ricambio/",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Decreto 12455 del 15 luglio 2026; finestra indicata dal 27 luglio al 28 settembre 2026, domanda tramite piattaforma regionale. Destinato a giovani pescatori di 18-40 anni. Le note legali limitano l'uso e ammettono citazioni per cronaca o recensione: applicabilità al repertorio non stabilita. Verificare decreto, proroghe e autorizzazione.",
+      "foundBy": "it-calabria-vessel",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Preparata la ricerca territoriale con quesiti verificabili. Non sono ancora state ammesse risorse regionali né valutati i permessi di riutilizzo."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Letti avviso del bando e note legali regionali. Termine originario trascorso; non verificati eventuali aggiornamenti e allegati."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "Nessuna risorsa di questo territorio ammessa nella ricerca del 5 dicembre."
+    }
+  ]
+}

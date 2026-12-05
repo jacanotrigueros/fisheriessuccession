@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "NL",
+    "region": "noord-holland"
+  },
+  "language": "nl",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Voor Noord-Holland is nog niet vastgesteld of er een afzonderlijke regeling voor overdracht van beroepsvisserij of aquacultuur bestaat.",
+    "Het convenant Hollandse Haringkust betreft ook Noord-Holland; zie nl-haringkust-convenant in het Zuid-Hollandse brief."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "nl-noord-holland-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Noord-Holland beroepsvisserij vergunning visrechten bedrijfsoverdracht"
+    },
+    {
+      "id": "nl-noord-holland-aqua",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Noord-Holland aquacultuur schelpdierkweek vergunning overname onderneming"
+    },
+    {
+      "id": "nl-noord-holland-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Noord-Holland subsidie jonge vissers bedrijfsovername opleiding"
+    }
+  ],
+  "leads": [
+    {
+      "id": "nl-hhnk-rights",
+      "name": "Uitvoeringsregels Beleid Onroerende zaken",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR716761",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Hoogheemraadschap Hollands Noorderkwartier geeft visrechten uit op eigen wateren aan onder meer beroepsvissers; onderscheid tussen aal-, schubvis-, schaal- en schelpdier- en volledig visrecht. Controleer actuele Kadernota Vis, contracten en bevoegd gebied.",
+      "foundBy": "nl-noord-holland-rights",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "nl-nh-fisheries",
+      "name": "Visserij",
+      "url": "https://www.noord-holland.nl/Onderwerpen/Land_en_tuinbouw_visserij/Visserij",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "REJECTED",
+      "reason": "Provinciale informatie over Europees visserijbeleid; geen concrete afzonderlijke opvolgingsregeling aangetoond. Niet dupliceren als nationale steun.",
+      "foundBy": "nl-noord-holland-entry",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Onderzoeksvragen per provincie voorbereid; geen regelingen opgenomen zonder controle van officiële tekst en hergebruiksvoorwaarden."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Gerichte webraadpleging; bronnen, grenzen en openstaande controles vastgelegd. Geen geldige browser- of monitorlezing voor toelating; geen nieuwe uitgaverecords."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "RESEARCHER",
+      "summary": "De toegelaten procedures staan in de landelijke editie bij RVO en de NVWA. Voor deze provincie is geen afzonderlijk record toegelaten."
+    }
+  ]
+}

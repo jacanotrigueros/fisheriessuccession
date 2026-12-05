@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { test } from "node:test";
+import { LANGUAGES } from "../src/lib/language.ts";
 
 import { decodeHTML } from "entities";
 
@@ -421,7 +422,7 @@ test("the 404 gives clear recovery actions and localized country links", () => {
  * never been indexed at all. The links stay exactly as they are, and they stop asking to be followed.
  */
 test("a link to the correction form does not ask a crawler to follow it", () => {
-  const slugs = [...new Set(["en", "es"].map((language) => words(language).reportSlug))];
+  const slugs = [...new Set(LANGUAGES.map((language) => words(language).reportSlug))];
   const toTheForm = new RegExp(`<a\\b[^>]*href="(/(?:[a-z]{2}/)?(?:${slugs.join("|")})/[^"]*)"[^>]*>`, "gu");
   let checked = 0;
   for (const { file, html } of pages) {
@@ -439,14 +440,14 @@ test("a link to the correction form does not ask a crawler to follow it", () => 
 
 test("the sitemap lists every page the build produced, except the ones that ask not to be listed", () => {
   const xml = readFileSync(path.join(DIST, "sitemap.xml"), "utf8");
-  const listed = new Set([...xml.matchAll(/<loc>https:\/\/www\.fisheriessuccession\.eu([^<]*)<\/loc>/gu)].map(([, url]) => url ?? ""));
+  const listed = new Set([...xml.matchAll(/<loc>https:\/\/fisheriessuccession\.eu([^<]*)<\/loc>/gu)].map(([, url]) => url ?? ""));
   const built = pages.filter(({ file }) => file.endsWith("index.html"));
   const asked = (html: string) => /<meta\s+name="robots"\s+content="noindex/u.test(html);
   const address = ({ file }: { file: string }) => `/${file.replace(/index\.html$/u, "")}`;
   const canonicalOf = (html: string) => /<link\s+rel="canonical"\s+href="([^"]+)"/u.exec(html)?.[1];
   const aCopy = (page: { file: string; html: string }) => {
     const canonical = canonicalOf(page.html);
-    return canonical !== undefined && canonical !== `https://www.fisheriessuccession.eu${address(page)}`;
+    return canonical !== undefined && canonical !== `https://fisheriessuccession.eu${address(page)}`;
   };
 
   const offered = built.filter((page) => !asked(page.html) && !aCopy(page)).map(address);
@@ -526,7 +527,7 @@ test("every date in the sitemap is a date the data gives", () => {
  */
 test("robots.txt sends a crawler to the sitemap and keeps nothing from it but the search index", () => {
   const robots = readFileSync(path.join(DIST, "robots.txt"), "utf8");
-  assert.match(robots, /Sitemap: https:\/\/www\.fisheriessuccession\.eu\/sitemap\.xml/u, "robots.txt does not say where the sitemap is");
+  assert.match(robots, /Sitemap: https:\/\/fisheriessuccession\.eu\/sitemap\.xml/u, "robots.txt does not say where the sitemap is");
   const withheld = [...robots.matchAll(/^Disallow:\s*(\S*)\s*$/gmu)].map(([, rule]) => rule ?? "");
   assert.deepEqual(
     withheld,
@@ -535,7 +536,7 @@ test("robots.txt sends a crawler to the sitemap and keeps nothing from it but th
   );
 
   const xml = readFileSync(path.join(DIST, "sitemap.xml"), "utf8");
-  const listed = [...xml.matchAll(/<loc>https:\/\/www\.fisheriessuccession\.eu([^<]*)<\/loc>/gu)].map(([, url]) => url ?? "");
+  const listed = [...xml.matchAll(/<loc>https:\/\/fisheriessuccession\.eu([^<]*)<\/loc>/gu)].map(([, url]) => url ?? "");
   for (const url of listed) {
     assert.ok(!withheld.some((rule) => url.startsWith(rule)), `the sitemap offers ${url}, which robots.txt tells a crawler not to fetch`);
   }
@@ -565,7 +566,7 @@ test("every page names the site where a result reads it, and the home page names
   );
   assert.ok(
     data.some(
-      (item) => item["@type"] === "WebSite" && item.name === "FisheriesSuccession" && item.url === "https://www.fisheriessuccession.eu/",
+      (item) => item["@type"] === "WebSite" && item.name === "FisheriesSuccession" && item.url === "https://fisheriessuccession.eu/",
     ),
     "the home page does not name the site as a WebSite, so a result has to guess the name from a title",
   );
@@ -632,7 +633,7 @@ test("a country page states its own language and is reached from the overview of
     const trail = data.find((item) => item["@type"] === "BreadcrumbList");
     assert.equal(
       trail?.itemListElement?.[0]?.item,
-      "https://www.fisheriessuccession.eu/",
+      "https://fisheriessuccession.eu/",
       `${file} starts its trail somewhere other than the overview of every country`,
     );
     assert.ok(!html.includes('hreflang="'), `${file} declares language alternates, but a country page translates no other page`);
@@ -660,7 +661,7 @@ test("a European record leads to every country, and only a European record's tra
     }
     assert.deepEqual(
       trailOf(html).slice(0, 2),
-      ["https://www.fisheriessuccession.eu/", "https://www.fisheriessuccession.eu/eu/"],
+      ["https://fisheriessuccession.eu/", "https://fisheriessuccession.eu/eu/"],
       `${file}: a European record's trail must pass through Europe's page`,
     );
   }
@@ -670,7 +671,7 @@ test("a European record leads to every country, and only a European record's tra
   assert.ok(national.length > 0, "no national record page was checked");
   for (const { file, html } of national) {
     assert.ok(
-      !trailOf(html).includes("https://www.fisheriessuccession.eu/eu/"),
+      !trailOf(html).includes("https://fisheriessuccession.eu/eu/"),
       `${file}: a national record's trail passes through Europe's page, which a reader did not take`,
     );
   }
@@ -687,7 +688,7 @@ test("a European record can be searched for in every language, through the site'
   for (const { file, html } of european) {
     const terms = /data-pagefind-index-attrs="data-terms" data-terms="([^"]*)"/u.exec(html)?.[1];
     assert.ok(terms, `${file} gives the search no words in other languages, so a Spanish or Dutch reader finds it only by luck`);
-    for (const language of ["en", "es"]) {
+    for (const language of LANGUAGES) {
       assert.ok(terms.includes(words(language).euName), `${file}: the search terms leave out ${language}`);
     }
   }
@@ -697,7 +698,7 @@ test("a European record can be searched for in every language, through the site'
     // A national or regional record may carry the territory's other official names (Hargita megye for
     // Harghita), so a reader searching in a minority language finds it; never the European vocabulary.
     const terms = /data-terms="([^"]*)"/u.exec(html)?.[1] ?? "";
-    for (const language of ["en", "es"]) {
+    for (const language of LANGUAGES) {
       assert.ok(!terms.includes(words(language).euName), `${file} is written in its readers' language and needs no translated terms`);
     }
   }
@@ -994,7 +995,7 @@ test("every record prioritises actionable feedback with its context and retains 
     }
   }
   assert.ok(checked >= 3, `only ${checked} records asked the question; every record page should`);
-  assert.equal(byLanguage.size, 2, "the record feedback link must be tested in both languages");
+  assert.deepEqual(new Set(byLanguage), new Set(LANGUAGES));
 });
 
 test("every page links its scoped licence notice and every evidence block warns about third-party rights", () => {
@@ -1187,18 +1188,20 @@ test("Spain lists every community and city and only indexes those with local cov
   }
 });
 
-test("support pages are available in both languages", () => {
-  for (const [english, spanish] of [
-    ["about", "proyecto"],
-    ["report", "avisar"],
-  ]) {
-    const en = pages.find(({ file }) => file === `${english}/index.html`);
-    const es = pages.find(({ file }) => file === `es/${spanish}/index.html`);
-    assert.ok(en && es);
-    assert.match(en.html, /<html lang="en"/u);
-    assert.match(es.html, /<html lang="es"/u);
-    assert.ok(en.html.includes(`hreflang="es" href="${siteUrl}/es/${spanish}/"`));
-    assert.ok(es.html.includes(`hreflang="en" href="${siteUrl}/${english}/"`));
+test("support pages link to every language version", () => {
+  for (const kind of ["aboutSlug", "reportSlug"] as const) {
+    const paths = Object.fromEntries(publicJurisdictions.map(([iso, { lang }]) => [lang, `${iso.toLowerCase()}/${words(lang)[kind]}/`]));
+    paths.en = `${words("en")[kind]}/`;
+    for (const language of LANGUAGES) {
+      const current = pages.find(({ file }) => file === `${paths[language]}index.html`);
+      assert.ok(current, `missing ${kind} in ${language}`);
+      assert.ok(current.html.includes(`<html lang="${language}"`));
+      for (const other of LANGUAGES) {
+        if (other !== language) {
+          assert.ok(current.html.includes(`hreflang="${other}" href="${siteUrl}/${paths[other]}"`));
+        }
+      }
+    }
   }
 });
 
@@ -1208,6 +1211,8 @@ test("funding guidance connects the reader to EU rules where no local grant is d
   assert.match(page("es/regiones/cantabria/index.html"), link);
   assert.match(page("es/regiones/cantabria/index.html"), /Marco de la UE · Sin convocatorias locales documentadas/u);
   assert.doesNotMatch(page("es/regiones/galicia/index.html"), link, "Galicia documents a grant of its own, so the search lists it");
-  const without = published.filter(({ data }) => data.schemaId === "regional-snapshot" && data.resources.length === 0).length;
+  const without = published.filter(
+    ({ data }) => data.schemaId === "regional-snapshot" && data.country === "ES" && data.resources.length === 0,
+  ).length;
   assert.equal((page("es/index.html").match(new RegExp(words("es").noLocalCoverage, "gu")) ?? []).length, without);
 });

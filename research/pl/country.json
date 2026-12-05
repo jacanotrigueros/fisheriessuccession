@@ -1,0 +1,222 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "COUNTRY",
+    "country": "PL"
+  },
+  "language": "pl",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Województwa służą do organizacji badań nad rybołówstwem zawodowym i akwakulturą. Każda kompetencja oraz możliwość przekazania gospodarstwa rybackiego wymaga odrębnego potwierdzenia."
+  ],
+  "portals": [
+    {
+      "name": "Fundusze Europejskie dla Rybactwa",
+      "url": "https://rybactwo.gov.pl/",
+      "what": "Oficjalny program pomocy dla rybactwa morskiego, śródlądowego i akwakultury."
+    },
+    {
+      "name": "EU Aquaculture",
+      "url": "https://aquaculture.ec.europa.eu/country-information/poland",
+      "what": "Portal oficjalny wymaga dalszego sprawdzenia celu działania, warunków naboru i praw do przytaczania treści."
+    }
+  ],
+  "openData": [],
+  "queries": [
+    {
+      "id": "pl-national-1",
+      "kinds": ["FINANCIAL_SUPPORT", "POLICY"],
+      "query": "Polska Fundusze Europejskie dla Rybactwa młody rybak pierwsze nabycie statku 2026"
+    },
+    {
+      "id": "pl-national-2",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Polska akwakultura młody rybak przejęcie gospodarstwa pozwolenie"
+    },
+    {
+      "id": "pl-national-3",
+      "kinds": ["FINANCIAL_SUPPORT", "OFFICIAL_PORTAL"],
+      "query": "{region} akwakultura rybactwo śródlądowe inwestycje młodzi"
+    },
+    {
+      "id": "pl-national-4",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "{region} rybołówstwo morskie przeniesienie licencji połowowej"
+    }
+  ],
+  "leads": [
+    {
+      "id": "pl-national-programme",
+      "name": "Fundusze Europejskie dla Rybactwa",
+      "url": "https://rybactwo.gov.pl/",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "Portal oficjalny wymaga dalszego sprawdzenia celu działania, warunków naboru i praw do przytaczania treści.",
+      "foundBy": "pl-national-1"
+    },
+    {
+      "id": "pl-aquaculture-eu",
+      "name": "EU Aquaculture",
+      "url": "https://aquaculture.ec.europa.eu/country-information/poland",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "Portal oficjalny wymaga dalszego sprawdzenia celu działania, warunków naboru i praw do przytaczania treści.",
+      "foundBy": "pl-national-2"
+    },
+    {
+      "id": "pl-inland-succession",
+      "name": "Ustawa z dnia 18 kwietnia 1985 r. o rybactwie śródlądowym – art. 6e",
+      "url": "https://eli.gov.pl/api/acts/DU/1985/91/text/U/D19850091Lj.pdf",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "reason": "Sprawdzono art. 6e w ELI. Oficjalny tekst ustawy opisuje następstwo prawne i wniosek do właściwego dyrektora Wód Polskich.",
+      "foundBy": "pl-national-2",
+      "checkedOn": "2026-12-05",
+      "resourceId": "pl-nastepstwo-prawne-obwodu-rybackiego"
+    },
+    {
+      "id": "pl-water-permit-successor",
+      "name": "FAQ – Wody Polskie, następstwo prawne zakładu",
+      "url": "https://www.gov.pl/web/wody-polskie/faq",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Pytanie 8: wyjaśnienie art. 411 Prawa wodnego odróżnia dziedziczenie lub przejęcie całego przedsiębiorstwa od samego przejęcia nieruchomości. Sprawdzić aktualny przepis i tryb odrębnej decyzji o przeniesieniu, pozostałe zezwolenia oraz warunki ponownego wykorzystania Wód Polskich.",
+      "foundBy": "pl-national-2",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "pl-marine-fisheries-act",
+      "name": "Ustawa o rybołówstwie morskim – tekst jednolity Dz.U. 2024 poz. 243",
+      "url": "https://eli.gov.pl/api/acts/DU/2024/243/text.html",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Art. 33–34 rozróżniają licencję wydawaną na wniosek armatora i zmiany wpisu rejestru. Zdolność połowowa i specjalne zezwolenia podlegają odrębnym przepisom. Sprawdzić późniejsze zmiany i skutki nabycia statku.",
+      "foundBy": "pl-national-4",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "pl-girm-register-change",
+      "name": "Zmiana wpisu do rejestru statków rybackich",
+      "url": "https://www.gov.pl/web/girm/zmiana-wpisu-do-rejestru-statkow-rybackich",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "reason": "Sprawdzono instrukcję inspektoratu dotyczącą zmiany wpisu w krajowym rejestrze. Gov.pl udostępnia własne treści tekstowe na licencji CC BY-SA 4.0.",
+      "foundBy": "pl-national-4",
+      "checkedOn": "2026-12-05",
+      "resourceId": "pl-zmiana-wpisu-statku-rybackiego"
+    },
+    {
+      "id": "pl-girm-fishing-licence",
+      "name": "Licencje połowowe",
+      "url": "https://www.gov.pl/web/girm/licencje-polowowe",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Sprawdzono formularz, miejsce złożenia wniosku i przepis o wydaniu licencji armatorowi. Gov.pl udostępnia własne treści tekstowe na licencji CC BY-SA 4.0.",
+      "foundBy": "pl-national-4",
+      "checkedOn": "2026-12-05",
+      "resourceId": "pl-licencja-polowowa"
+    },
+    {
+      "id": "pl-wody-contests-2026",
+      "name": "Gospodarka rybacka: Wody Polskie za współpracą z branżą i użytkownikami wód",
+      "url": "https://www.gov.pl/web/wody-polskie/gospodarka-rybacka-na-publicznych-srodladowych-wodach-plynacych",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "Wody Polskie informują o przywróceniu konkursów oddawania obwodów w użytkowanie i wytycznych MRiRW z 29.05.2026 r. z jednolitymi wzorami umów. To informacja o procedurze, nie otwarty konkurs. Sprawdzić wytyczne i właściwe RZGW.",
+      "foundBy": "pl-national-2",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "pl-aqua-capacity-221",
+      "name": "Inwestycje w akwakulturze mające na celu zwiększenie zdolności produkcyjnej",
+      "url": "https://www.gov.pl/web/arimr/inwestycje-w-akwakulturze-majace-na-celu-zwiekszenie-zdolnosci-produkcyjnej",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "FAQ ARiMR działania 2.2.1 wskazuje elektroniczny wniosek WOD2021 i zgodę współposiadacza obiektu. Ustalić aktualny nabór, warunki dla nowych podmiotów, zakres inwestycji i warunki ponownego wykorzystania; FAQ nie dowodzi otwartego naboru.",
+      "foundBy": "pl-national-2",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "pl-aqua-2025-003",
+      "name": "Działanie 2.2 – nabór FEDR.02.02-IP.01-003/25",
+      "url": "https://www.gov.pl/web/rolnictwo/dofinansowanie-na-realizacje-operacji-majacych-na-celu-zwiekszenie-konkurencyjnosci-i-rentownosci-przedsiebiorstw-z-sektora-akwakultury--opublikowana-lista-wnioskow",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Nabór 27.10–10.11.2025 zakończony; lista przekazana do oceny 18.12.2025. Inwestycje w zrównoważoną akwakulturę, nie potwierdzona pomoc na pierwsze przejęcie. Odszukać pierwotne ogłoszenie i kryteria; nie oznaczać jako otwarte.",
+      "foundBy": "pl-national-2",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "pl-fer-schedule",
+      "name": "Harmonogram naborów wniosków w programie Fundusze Europejskie dla Rybactwa 2021-2027",
+      "url": "https://funduszeeuropejskie.gov.pl/nabory-wnioskow/harmonogramy-naborow-fe/harmonogram-naborow-wnioskow-o-dofinansowanie-w-programie-fundusze-europejskie-dla-rybactwa-2021-202/",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "Strona harmonogramu wskazuje wersję od 09.09.2026 r.; załącznik nieprzeczytany. Nie potwierdzono naboru na pierwsze nabycie statku w tym przebiegu. Sprawdzić nowsze wersje, konkretne ogłoszenia i prawa.",
+      "foundBy": "pl-national-1",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "pl-rlgd-schedules",
+      "name": "Harmonogramy naborów wniosków RLGD",
+      "url": "https://rybactwo.gov.pl/nabory-strona-zbiorcza/harmonogramy-naborow-wnioskow-rlgd/",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "Lista 24 grup i harmonogramów działania 3.1. Zasięgi LSR nie są tożsame z województwami. Sprawdzić aktualne ogłoszenia, kwalifikację nowych przedsiębiorców, zakres terytorialny i prawa; nie traktować harmonogramu jako naboru.",
+      "foundBy": "pl-national-3",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "pl-inland-training",
+      "name": "Technik rybactwa śródlądowego – Informator o zawodach",
+      "url": "https://infozawodowe.men.gov.pl/zawody/technik-rybactwa-srodladowego",
+      "kind": "TRAINING",
+      "status": "TO_CHECK",
+      "reason": "Wynik wyszukiwania wskazuje kwalifikację RYB.02; bezpośrednie otwarcie zwróciło przerwę techniczną. Sprawdzić aktualne kwalifikacje, szkoły i nabory; brak pełnego odczytu.",
+      "foundBy": "pl-national-1"
+    }
+  ],
+  "expectedInstruments": [
+    {
+      "id": "pl-expected-1",
+      "name": "Pierwszy zakup jednostki połowowej przez młodego rybaka",
+      "kinds": ["FINANCIAL_SUPPORT"],
+      "lookFor": "Portal oficjalny wymaga dalszego sprawdzenia celu działania, warunków naboru i praw do przytaczania treści."
+    },
+    {
+      "id": "pl-expected-2",
+      "name": "Przeniesienie uprawnień rybackich i zezwoleń",
+      "kinds": ["POLICY", "ADVICE"],
+      "lookFor": "Portal oficjalny wymaga dalszego sprawdzenia celu działania, warunków naboru i praw do przytaczania treści."
+    },
+    {
+      "id": "pl-expected-3",
+      "name": "Przejęcie gospodarstwa akwakultury i pozwoleń",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "lookFor": "Portal oficjalny wymaga dalszego sprawdzenia celu działania, warunków naboru i praw do przytaczania treści."
+    },
+    {
+      "id": "pl-expected-4",
+      "name": "Doradztwo oraz szkolenia dla osób rozpoczynających działalność",
+      "kinds": ["TRAINING", "ADVICE"],
+      "lookFor": "Portal oficjalny wymaga dalszego sprawdzenia celu działania, warunków naboru i praw do przytaczania treści."
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Przygotowano zapytania dla województw; oferty i przepisy pozostają kandydatami do sprawdzenia, bez dodawania opublikowanych zasobów."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Przeszukanie i odczyt źródeł urzędowych; ograniczenia, prawa i dalsze kroki opisano przy kandydatach. Nie zakończono pełnej weryfikacji instrumentów."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "RESEARCHER",
+      "summary": "Uwzględniono trzy źródłowo potwierdzone sprawy o zasięgu krajowym: przejęcie umowy użytkowania obwodu rybackiego, zmianę wpisu statku i wniosek o licencję połowową."
+    }
+  ]
+}

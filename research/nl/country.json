@@ -1,0 +1,251 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "COUNTRY",
+    "country": "NL"
+  },
+  "language": "nl",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Provincies vormen een geografisch vertrekpunt; de bevoegdheid voor visvergunningen, schepen en schelpdierteelt moet voor iedere regeling afzonderlijk worden onderzocht."
+  ],
+  "portals": [
+    {
+      "name": "Rijksdienst voor Ondernemend Nederland — visserij en aquacultuur",
+      "url": "https://www.rvo.nl/onderwerpen/subsidies-visserij-aquacultuur",
+      "what": "Officiële informatie over subsidies, vergunningen en bedrijfsontwikkeling in de visserij en aquacultuur."
+    },
+    {
+      "name": "EU Aquaculture",
+      "url": "https://aquaculture.ec.europa.eu/country-information/netherlands",
+      "what": "De officiële informatie biedt een startpunt, maar moet per regeling worden getoetst op opvolging, aanvraagtermijnen en toestemming voor teksthergebruik."
+    }
+  ],
+  "openData": [],
+  "queries": [
+    {
+      "id": "nl-national-1",
+      "kinds": ["FINANCIAL_SUPPORT", "POLICY"],
+      "query": "Nederland opvolging visserijbedrijf vergunning overdracht vissersvaartuig"
+    },
+    {
+      "id": "nl-national-2",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Nederland aquacultuur schelpdierkweek vergunning overdracht bedrijf"
+    },
+    {
+      "id": "nl-national-3",
+      "kinds": ["OFFICIAL_PORTAL", "ADVICE"],
+      "query": "{region} subsidie beroepsvisserij aquacultuur opvolging 2026"
+    },
+    {
+      "id": "nl-national-4",
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
+      "query": "{region} jonge vissers scholing nieuwe ondernemer visserij"
+    }
+  ],
+  "leads": [
+    {
+      "id": "nl-national-source",
+      "name": "Rijksdienst voor Ondernemend Nederland — visserij en aquacultuur",
+      "url": "https://www.rvo.nl/onderwerpen/subsidies-visserij-aquacultuur",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "RVO-overzicht gecontroleerd op 25.11.2026; geen specifieke eerste aankoopregeling bevestigd in dit overzicht. Open keteninnovatie en energiebesparing zijn geen bewijs van opvolgingssteun. Zoek eventuele aparte nationale regeling en controleer rechten.",
+      "foundBy": "nl-national-1",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "nl-eu-aquaculture",
+      "name": "EU Aquaculture",
+      "url": "https://aquaculture.ec.europa.eu/country-information/netherlands",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "De officiële informatie biedt een startpunt, maar moet per regeling worden getoetst op opvolging, aanvraagtermijnen en toestemming voor teksthergebruik.",
+      "foundBy": "nl-national-3"
+    },
+    {
+      "id": "nl-vessel-registration-change",
+      "name": "Een vissersvaartuig registreren of de registratie wijzigen",
+      "url": "https://www.rvo.nl/onderwerpen/vissersvaartuigen/registratie",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Officiële procedure geraadpleegd op 5 december 2026. De geraadpleegde hergebruikvoorwaarden staan citeren met bronvermelding toe.",
+      "foundBy": "nl-national-1",
+      "checkedOn": "2026-12-05",
+      "resourceId": "nl-registratie-vissersvaartuig"
+    },
+    {
+      "id": "nl-sea-authorisations",
+      "name": "Een vismachtiging voor de zeevisserij aanvragen of wijzigen",
+      "url": "https://www.rvo.nl/onderwerpen/vismachtigingen-zeevisserij",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Officiële procedure geraadpleegd op 5 december 2026. De geraadpleegde hergebruikvoorwaarden staan citeren met bronvermelding toe.",
+      "foundBy": "nl-national-1",
+      "checkedOn": "2026-12-05",
+      "resourceId": "nl-vismachtigingen-zeevisserij"
+    },
+    {
+      "id": "nl-contingents",
+      "name": "Een vangstcontingent reserveren, overdragen of overschrijven",
+      "url": "https://www.rvo.nl/onderwerpen/contingenten",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "reason": "Officiële procedure geraadpleegd op 5 december 2026. De geraadpleegde hergebruikvoorwaarden staan citeren met bronvermelding toe.",
+      "foundBy": "nl-national-1",
+      "checkedOn": "2026-12-05",
+      "resourceId": "nl-contingenttransacties"
+    },
+    {
+      "id": "nl-new-inland-fisher",
+      "name": "U voor het eerst registreren als beroepsvisser op binnenwateren",
+      "url": "https://www.rvo.nl/onderwerpen/registratie-beroepsvisser-binnenwateren/nieuw",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Officiële procedure geraadpleegd op 5 december 2026. De geraadpleegde hergebruikvoorwaarden staan citeren met bronvermelding toe.",
+      "foundBy": "nl-national-1",
+      "checkedOn": "2026-12-05",
+      "resourceId": "nl-registratie-nieuwe-beroepsvisser"
+    },
+    {
+      "id": "nl-inland-fishing-right",
+      "name": "Een huurcontract voor visrecht op staatswater aanvragen of overdragen",
+      "url": "https://www.rvo.nl/onderwerpen/visrecht-binnenwateren",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "reason": "Officiële procedure geraadpleegd op 5 december 2026. De geraadpleegde hergebruikvoorwaarden staan citeren met bronvermelding toe.",
+      "foundBy": "nl-national-1",
+      "checkedOn": "2026-12-05",
+      "resourceId": "nl-visrecht-binnenwateren-overdragen"
+    },
+    {
+      "id": "nl-ijsselmeer-transfer",
+      "name": "Een beroepsvisvergunning voor het IJsselmeergebied overdragen",
+      "url": "https://www.rvo.nl/onderwerpen/beroepsvisserij-ijsselmeer",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "reason": "Officiële procedure geraadpleegd op 5 december 2026. De geraadpleegde hergebruikvoorwaarden staan citeren met bronvermelding toe.",
+      "foundBy": "nl-national-1",
+      "checkedOn": "2026-12-05",
+      "resourceId": "nl-ijsselmeer-visvergunning-overdragen"
+    },
+    {
+      "id": "nl-fixed-gear-transfer",
+      "name": "Een vergunning of huurcontract voor vaste vistuigen overdragen",
+      "url": "https://www.rvo.nl/onderwerpen/vaste-vistuigen",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "reason": "Officiële procedure geraadpleegd op 5 december 2026. De geraadpleegde hergebruikvoorwaarden staan citeren met bronvermelding toe.",
+      "foundBy": "nl-national-1",
+      "checkedOn": "2026-12-05",
+      "resourceId": "nl-vaste-vistuigen-overdracht"
+    },
+    {
+      "id": "nl-shellfish-transfer",
+      "name": "Een schelpdiervergunning of huurcontract wijzigen of overdragen",
+      "url": "https://www.rvo.nl/onderwerpen/vissen-op-schelpdieren",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "reason": "Officiële procedure geraadpleegd op 5 december 2026. De geraadpleegde hergebruikvoorwaarden staan citeren met bronvermelding toe.",
+      "foundBy": "nl-national-2",
+      "checkedOn": "2026-12-05",
+      "resourceId": "nl-schelpdierrechten-overdragen"
+    },
+    {
+      "id": "nl-nvwa-aqua",
+      "name": "Erkenning of registratie aanvragen voor een aquacultuurbedrijf",
+      "url": "https://www.nvwa.nl/onderwerpen/dier/aquacultuur/erkenning-of-registratie-aanvragen-voor-uw-aquacultuurinrichting",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Officiële procedure geraadpleegd op 5 december 2026. De geraadpleegde hergebruikvoorwaarden staan citeren met bronvermelding toe.",
+      "foundBy": "nl-national-2",
+      "checkedOn": "2026-12-05",
+      "resourceId": "nl-aquacultuur-erkenning-registratie"
+    },
+    {
+      "id": "nl-nvwa-business-transfer",
+      "name": "NVWA-erkenningen, registraties en vergunningen bij een bedrijfsovername",
+      "url": "https://www.nvwa.nl/onderwerpen/zaken-regelen/erkenningen-registraties-en-vergunningen/een-wijziging-doorgeven",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "reason": "Officiële procedure geraadpleegd op 5 december 2026. De geraadpleegde hergebruikvoorwaarden staan citeren met bronvermelding toe.",
+      "foundBy": "nl-national-2",
+      "checkedOn": "2026-12-05",
+      "resourceId": "nl-nvwa-bedrijfsovername-erkenningen"
+    },
+    {
+      "id": "nl-environment-transfer",
+      "name": "Degene voor wie de regels van het Bal en de omgevingsvergunning milieu gelden",
+      "url": "https://iplo.nl/regelgeving/regels-voor-activiteiten/toelichting-milieubelastende-activiteiten/rijksregels-mba/degene-regels-gelden/",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Bij verkoop moet wijziging exploitant aan bevoegd gezag worden doorgegeven; een persoonsgebonden vergunning kan alleen voor de oorspronkelijke houder gelden. Art. 5.37 Omgevingswet en art. 2.19 Bal. Controleer toepasselijkheid voor specifieke aquacultuuractiviteiten en bevoegde instantie. IPLO verlangt bron en overnamedatum.",
+      "foundBy": "nl-national-2",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "nl-innovative-aqua-2026",
+      "name": "Innovatieve projecten in de aquacultuur",
+      "url": "https://www.rvo.nl/subsidies-financiering/innovatieve-projecten-aquacultuur",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Aanvragen 31.07–29.10.2026, gesloten. Totaal budget EUR 3.300.000, maximaal EUR 500.000 subsidie; 70% EU-cofinanciering is geen individueel steunpercentage. Innovatieprojecten, niet aangetoonde eerste overname. Controleer doelgroep en relevantie.",
+      "foundBy": "nl-national-2",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "lead-nl-garnalenvergunning-wijzigen",
+      "name": "Een garnalenvergunning overnemen of wijzigen",
+      "url": "https://www.rvo.nl/onderwerpen/overzicht-garnalenvissers/documenten",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "resourceId": "nl-garnalenvergunning-wijzigen",
+      "reason": "Officiële RVO-procedure geraadpleegd op 5 december 2026. RVO staat hergebruik van openbare informatie toe.",
+      "checkedOn": "2026-12-05"
+    }
+  ],
+  "expectedInstruments": [
+    {
+      "id": "nl-expected-1",
+      "name": "Overname van een beroepsvissersvaartuig en visrechten",
+      "kinds": ["FINANCIAL_SUPPORT", "POLICY"],
+      "lookFor": "De officiële informatie biedt een startpunt, maar moet per regeling worden getoetst op opvolging, aanvraagtermijnen en toestemming voor teksthergebruik."
+    },
+    {
+      "id": "nl-expected-2",
+      "name": "Overdracht van een beroepsvisvergunning",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "lookFor": "De officiële informatie biedt een startpunt, maar moet per regeling worden getoetst op opvolging, aanvraagtermijnen en toestemming voor teksthergebruik."
+    },
+    {
+      "id": "nl-expected-3",
+      "name": "Overdracht van een aquacultuurbedrijf en vergunningen",
+      "kinds": ["OFFICIAL_PORTAL", "ADVICE"],
+      "lookFor": "De officiële informatie biedt een startpunt, maar moet per regeling worden getoetst op opvolging, aanvraagtermijnen en toestemming voor teksthergebruik."
+    },
+    {
+      "id": "nl-expected-4",
+      "name": "Subsidies en begeleiding voor nieuwe ondernemers",
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
+      "lookFor": "De officiële informatie biedt een startpunt, maar moet per regeling worden getoetst op opvolging, aanvraagtermijnen en toestemming voor teksthergebruik."
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Onderzoeksvragen per provincie voorbereid; geen regelingen opgenomen zonder controle van officiële tekst en hergebruiksvoorwaarden."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Gerichte webraadpleging; de gevonden bronnen, grenzen en openstaande controles zijn vastgelegd. Geen geldige browser- of monitorlezing voor toelating; geen nieuwe uitgaverecords."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "RESEARCHER",
+      "summary": "Elf procedures van RVO en NVWA toegelaten. De RVO-procedures voor onder meer het IJsselmeer en voor schelpdieren blijven landelijk ingedeeld; de werkelijke geografische reikwijdte staat bij de betreffende records."
+    }
+  ]
+}

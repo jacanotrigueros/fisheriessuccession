@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "PT",
+    "region": "alentejo"
+  },
+  "language": "pt",
+  "updatedOn": "2026-12-05",
+  "context": ["A pesquisa relativa a Alentejo ainda não comprova a existência de apoio ou procedimento regional de sucessão."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "pt-alentejo-capture",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Alentejo MAR2030 primeira aquisição embarcação pesca profissional"
+    },
+    {
+      "id": "pt-alentejo-aqua",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Alentejo aquicultura transmissão título atividade instalação"
+    },
+    {
+      "id": "pt-alentejo-entry",
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
+      "query": "Alentejo apoio entrada jovem pescador formação aquicultura"
+    }
+  ],
+  "leads": [
+    {
+      "id": "pt-alqueva-794-2004",
+      "name": "Portaria n.º 794/2004 — pesca profissional na albufeira do Alqueva",
+      "url": "https://diariodarepublica.pt/dr/detalhe/portaria/794-2004-529424",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Ato original permite pesca profissional na albufeira com exclusões espaciais. A Portaria 360/2017 consolidada também refere Alqueva. Confirmar vigência do ato de 2004, licenças ICNF e planos de gestão atuais; não assumir acesso livre.",
+      "foundBy": "pt-alentejo-capture",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "pt-adl-gal-costeiro",
+      "name": "Preparação, Funcionamento e Animação da EDL – GAL Costeiro Litoral Alentejano",
+      "url": "https://litoralalentejano.pt/programas/mar2030/funcionamento-e-animacao-2/",
+      "kind": "ADVICE",
+      "status": "TO_CHECK",
+      "reason": "Projeto do GAL gerido pela ADL, aprovado em 21/04/2026, de 01/01/2026 a 31/01/2028; território delimitado por freguesias. O financiamento é do funcionamento do GAL, não uma ajuda individual ao sucessor. Verificar serviço concreto, avisos e direitos antes de admitir.",
+      "foundBy": "pt-alentejo-entry",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "lead-alentejo-licenca-inicial-pesca-linha-apeada",
+      "name": "Pesca profissional à linha apeada - pedir licença inicial de exercício da atividade",
+      "url": "https://www.gov.pt/servicos/pesca-profissional-a-linha-apeada-licenca-inicial-de-exercicio-da-atividade",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Página consultada e condições de reutilização verificadas. A ficha mantém a atribuição à fonte.",
+      "resourceId": "alentejo-licenca-inicial-pesca-linha-apeada",
+      "checkedOn": "2026-12-05",
+      "foundBy": "pt-alentejo-entry"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Pesquisa territorial preparada; os avisos, prazos e condições de reutilização das fontes carecem de verificação antes de publicar."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Pesquisa dirigida de fontes oficiais; âmbito, direitos e condições pendentes descritos nas pistas. Não equivale a uma revisão integral dos instrumentos. Nenhum recurso admitido."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "Integração de uma ficha verificada na edição de 2026."
+    }
+  ]
+}

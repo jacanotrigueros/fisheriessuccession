@@ -42,7 +42,7 @@ test("no image may be fetched from anywhere, which is what makes the one open ad
 
 test("the site is static, and says so where it cannot drift", () => {
   assert.equal(config.output ?? "static", "static", "a server would make this site a request handler, which it is not");
-  assert.equal(config.site, "https://www.fisheriessuccession.eu", "canonical URLs and the sitemap come from here");
+  assert.equal(config.site, "https://fisheriessuccession.eu", "canonical URLs and the sitemap come from here");
   assert.equal(config.trailingSlash, "always", "one shape of URL, so a link cannot be right on one host and wrong on another");
 });
 

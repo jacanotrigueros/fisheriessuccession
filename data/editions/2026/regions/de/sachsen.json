@@ -1,0 +1,92 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "regional-snapshot",
+  "edition": "2026",
+  "country": "DE",
+  "region": "sachsen",
+  "officialName": "Sachsen",
+  "published": "2026-12-05",
+  "summary": "Die sächsische Förderrichtlinie beschreibt Zuschüsse für Investitionen in bestehende und neu zu gründende Aquakulturunternehmen.",
+  "metaTitle": "Sachsen: Förderung für Aquakulturbetriebe",
+  "metaDescription": "Sächsische Förderregeln für Aquakulturinvestitionen, Voraussetzungen für Neueinsteiger und Antrag bei der Sächsischen Aufbaubank.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "Geprüft wurde die Förderrichtlinie Aquakultur und Fischerei. Zulassungen und der Übergang bestehender Rechte sind hier nicht dokumentiert.",
+    "methods": [
+      {
+        "method": "WEB_SEARCH",
+        "detail": "Recherche vom 5. Dezember 2026 mit zwei Modellen"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.recht.sachsen.de/vorschrift/20036"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "de",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "chatgpt-1",
+        "tool": "CHATGPT",
+        "model": "gpt-6",
+        "processedAt": "2026-12-05",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "sachsen-aquakultur-foerderung-neueinsteiger",
+      "generatorId": "chatgpt-1",
+      "name": "Förderung für Investitionen in Aquakultur in Sachsen",
+      "metaTitle": "Sachsen: Zuschüsse für Investitionen in Aquakultur",
+      "metaDescription": "Förderung für bestehende und neu zu gründende Aquakulturunternehmen in Sachsen. Die Sächsische Aufbaubank stellt die Antragsformulare bereit.",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Freistaat Sachsen",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Die Förderrichtlinie Aquakultur und Fischerei sieht Zuschüsse für Investitionen vor, die Aquakulturbetriebe wirtschaftlich, sozial oder ökologisch nachhaltiger machen.",
+      "whoCanUseIt": "Unter anderem bestehende und neu zu gründende Aquakulturunternehmen in Sachsen. Bei Investitionskosten ab 200 000 Euro verlangt die Richtlinie von Neueinsteigern einen Geschäftsplan.",
+      "howToAccess": "Die Sächsische Aufbaubank (SAB) stellt die Formulare bereit, nimmt Anträge an und entscheidet darüber. Auf ihrer Website steht, ob Anträge eingereicht werden können. Das Vorhaben darf bei Antragstellung noch nicht begonnen haben.",
+      "accessUrl": "https://www.recht.sachsen.de/vorschrift/20036",
+      "instrumentType": "GRANT",
+      "purposes": ["FIRST_ESTABLISHMENT", "INVESTMENT"],
+      "targetProfiles": ["NEW_ENTRANT", "GENERAL"],
+      "languages": ["de"],
+      "calls": [
+        {
+          "name": "FRL AuF/2023 – Antragstellung und mögliche Aufrufe",
+          "state": "NOT_PUBLISHED",
+          "sourceUrl": "https://www.recht.sachsen.de/vorschrift/20036"
+        }
+      ],
+      "notes": "Die Richtlinie nennt Sachsen als Förderort. Die Antragsmöglichkeit veröffentlicht die SAB. Der geprüfte Richtlinientext nennt keine konkrete aktuelle Frist.",
+      "sources": [
+        {
+          "url": "https://www.recht.sachsen.de/vorschrift/20036",
+          "title": "Förderrichtlinie Aquakultur und Fischerei – FRL AuF/2023",
+          "consultedOn": "2026-12-05",
+          "quotes": [
+            "produktive Investitionen in der Aquakultur zur Verbesserung der wirtschaftlichen, sozialen und ökologischen Nachhaltigkeit,",
+            "Vorhandene oder neu zu gründende Aquakulturunternehmen (Neueinsteiger im Aquakultursektor), Zusammenschlüsse von Aquakulturunternehmen sowie Fachverbände der Fischwirtschaft,",
+            "Zuwendungen dürfen nur für solche Maßnahmen bewilligt werden, die vor Antragstellung noch nicht begonnen worden sind.",
+            "Ort der Förderung ist der Freistaat Sachsen.",
+            "Neueinsteiger im Aquakultursektor müssen bei Investitionskosten ab 200 000 Euro einen Geschäftsplan vorlegen.",
+            "Anträge nach dieser Richtlinie werden nur bewilligt, sofern die förderfähigen Ausgaben mindestens 2 000 Euro betragen.",
+            "Der Höchstbetrag der Zuwendung beträgt 500 000 Euro.",
+            "Antrags- und Bewilligungsstelle ist die Sächsische Aufbaubank-Förderbank (SAB).",
+            "Die Beantragung der Zuwendung erfolgt unter Verwendung der durch die Bewilligungsstelle zur Verfügung gestellten Formulare und Informationen zu den Förderkonditionen.",
+            "Durch die SAB wird im Internet unter www.sab.sachsen.de über die Möglichkeit zur Einreichung von Förderanträgen informiert."
+          ]
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "limitations": ["Aus der geprüften Richtlinie geht keine aktuelle Antragsfrist hervor."]
+}

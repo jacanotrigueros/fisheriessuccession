@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { test } from "node:test";
+import { LANGUAGES } from "../src/lib/language.ts";
 
 import { decodeHTML } from "entities";
 
@@ -63,8 +64,8 @@ test("cards name the documented served area without replacing their containing t
   }
 });
 
-test("scope details have a readable separator in English and Spanish", () => {
-  for (const language of ["en", "es"]) assert.equal(words(language).labelSeparator, ": ");
+test("scope details have a readable separator in every site language", () => {
+  for (const language of LANGUAGES) assert.match(words(language).labelSeparator, /^\u00a0?: $/u, language);
 });
 
 test("served-area text keeps the territory and treats source words as plain text", () => {

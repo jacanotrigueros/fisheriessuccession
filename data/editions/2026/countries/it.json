@@ -1,0 +1,85 @@
+{
+  "schemaId": "country-snapshot",
+  "schemaVersion": "1.0.0",
+  "edition": "2026",
+  "country": "IT",
+  "officialName": "Italia",
+  "published": "2026-12-05",
+  "summary": "Consulta la procedura del MASAF per chiedere o rinnovare una licenza di pesca professionale in mare e per chiedere il nulla osta prima di acquistare un peschereccio senza licenza.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "La ricerca del 5 dicembre 2026 ha verificato la pagina ministeriale sulle licenze e le relative condizioni di riutilizzo. Restano da verificare il cambio di titolare di una licenza, la pesca professionale nelle acque interne e il subentro negli impianti di acquacoltura.",
+    "methods": [
+      {
+        "method": "WEB_SEARCH",
+        "detail": "Ricerca del 5 dicembre 2026 con due modelli indipendenti"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/3402"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "it",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "chatgpt-it",
+        "tool": "CHATGPT",
+        "model": "GPT-6",
+        "processedAt": "2026-12-05",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "it-licenze-pesca-professionale",
+      "name": "Chiedere o rinnovare la licenza di pesca professionale in mare",
+      "metaTitle": "Licenza di pesca professionale in mare",
+      "metaDescription": "Come chiedere o rinnovare la licenza di pesca in mare e quando serve il nulla osta del Ministero per acquistare un peschereccio.",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Il Ministero spiega come chiedere o rinnovare la licenza per la pesca professionale in mare. La pagina indica anche quando serve il nulla osta, per esempio prima di acquistare un peschereccio senza licenza.",
+      "whoCanUseIt": "La licenza è rilasciata all’armatore di un’imbarcazione iscritto nei registri delle imprese di pesca.",
+      "howToAccess": "Apri la pagina del Ministero e cerca la sezione sul rilascio o rinnovo della licenza. Se devi comprare una nave senza licenza, consulta la sezione sul nulla osta da chiedere prima al Ministero.",
+      "accessUrl": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/3402",
+      "targetProfiles": ["GENERAL"],
+      "languages": ["it"],
+      "calls": [],
+      "notes": "La scheda è nazionale perché la procedura fa capo al MASAF. La pagina indica che la licenza dura otto anni ed è rinnovabile su richiesta. L’acquisto di una nave già munita di licenza richiede una verifica separata del cambio di titolare.",
+      "sources": [
+        {
+          "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/3402",
+          "title": "Masaf - Licenze di pesca",
+          "consultedOn": "2026-12-05",
+          "quotes": [
+            "La licenza di pesca è il documento autorizzativo all'esercizio dell'attività di pesca professionale",
+            "è attualmente rilasciata all'armatore di una imbarcazione, regolarmente iscritto nei registri delle imprese di pesca",
+            "Tale documento è valido per un periodo di otto anni dal suo rilascio",
+            "ed è rinnovabile su richiesta dell'interessato.",
+            "Tutti i dati relativi all'armatore, al proprietario ed alla nave vengono inseriti nell'archivio elettronico delle licenze di pesca",
+            "Come si chiede il rilascio/rinnovo della licenza di pesca",
+            "Oltre alle licenze di pesca professionali vengono rilasciate specifiche licenze per unità che operano in impianti di acquacoltura",
+            "rilasciata all'armatore di una imbarcazione, regolarmente iscritto nei registri delle imprese di pesca",
+            "Come si chiede un nulla osta",
+            "da acquistare, se non munita di licenza",
+            "in caso di nave da costruire ovvero da acquistare, se non munita di licenza, ovvero da importare, ovvero da adeguare nelle caratteristiche tecniche, bisogna richiedere preventivamente al Ministero il nulla osta.",
+            "Di seguito sono indicate le modalità per la richiesta del nulla osta."
+          ]
+        }
+      ],
+      "generatorId": "chatgpt-it"
+    }
+  ],
+  "news": [],
+  "limitations": ["La pagina del MASAF non documenta la procedura completa per il cambio di titolare di una licenza già rilasciata."],
+  "metaTitle": "Pesca professionale in Italia e licenze in mare",
+  "metaDescription": "Consulta come chiedere o rinnovare una licenza di pesca in mare e quando chiedere il nulla osta per acquistare un peschereccio."
+}

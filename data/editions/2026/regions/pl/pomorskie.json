@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "regional-snapshot",
+  "edition": "2026",
+  "country": "PL",
+  "region": "pomorskie",
+  "officialName": "Pomorskie",
+  "published": "2026-12-05",
+  "summary": "Ta edycja nie zawiera zasobów rybackich ani akwakulturowych właściwych dla tego województwa. Poniżej znajdziesz zasoby krajowe i unijne.",
+  "coverage": {
+    "status": "NOT_STARTED",
+    "note": "Przegląd źródeł dotyczących tego województwa pozostaje do wykonania.",
+    "methods": []
+  },
+  "metadata": {
+    "language": "pl",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "catalogue",
+        "tool": "OTHER",
+        "model": "Territorial catalogue",
+        "promptVersion": "1.0.0"
+      }
+    ]
+  },
+  "resources": [],
+  "news": [],
+  "limitations": []
+}

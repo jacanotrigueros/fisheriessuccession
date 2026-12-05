@@ -15,7 +15,7 @@
 import { localeOf } from "../../public/locale.js";
 export { dateIn, numberIn } from "../../public/locale.js";
 
-export const LANGUAGES = ["en", "es"] as const;
+export const LANGUAGES = ["en", "es", "pt", "it", "nl", "de", "fr", "pl"] as const;
 export type Language = (typeof LANGUAGES)[number];
 
 const isLanguage = (value: string): value is Language => LANGUAGES.some((language) => language === value);

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "PT",
+    "region": "oeste-e-vale-do-tejo"
+  },
+  "language": "pt",
+  "updatedOn": "2026-12-05",
+  "context": ["A pesquisa relativa a Oeste e Vale do Tejo ainda não comprova a existência de apoio ou procedimento regional de sucessão."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "pt-oeste-e-vale-do-tejo-capture",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Oeste e Vale do Tejo MAR2030 primeira aquisição embarcação pesca profissional"
+    },
+    {
+      "id": "pt-oeste-e-vale-do-tejo-aqua",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Oeste e Vale do Tejo aquicultura transmissão título atividade instalação"
+    },
+    {
+      "id": "pt-oeste-e-vale-do-tejo-entry",
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
+      "query": "Oeste e Vale do Tejo apoio entrada jovem pescador formação aquicultura"
+    }
+  ],
+  "leads": [
+    {
+      "id": "pt-obidos-238-2022",
+      "name": "Portaria n.º 238/2022 — pesca comercial na Lagoa de Óbidos",
+      "url": "https://diariodarepublica.pt/dr/detalhe/portaria/238-2022-201089600",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Regime da Capitania de Peniche, incluindo critérios de licenciamento de apanhadores residentes em freguesias limítrofes. Verificar alterações, disponibilidade e direitos. A medida continental de primeira aquisição permanece no nível nacional.",
+      "foundBy": "pt-oeste-e-vale-do-tejo-capture",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Pesquisa territorial preparada; os avisos, prazos e condições de reutilização das fontes carecem de verificação antes de publicar."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Pesquisa dirigida de fontes oficiais; âmbito, direitos e condições pendentes descritos nas pistas. Não equivale a uma revisão integral dos instrumentos. Nenhum recurso admitido."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "As pistas do levantamento regional ficam por confirmar; nenhuma ficha própria foi admitida."
+    }
+  ]
+}

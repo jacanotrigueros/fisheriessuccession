@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "regional-snapshot",
+  "edition": "2026",
+  "country": "NL",
+  "region": "flevoland",
+  "officialName": "Flevoland",
+  "published": "2026-12-05",
+  "summary": "Bekijk de landelijke en Europese bronnen voor beroepsvisserij en aquacultuur in Flevoland. Deze editie bevat geen afzonderlijke provinciale procedures.",
+  "coverage": {
+    "status": "NOT_STARTED",
+    "note": "Voor deze editie is geen afzonderlijke provinciale procedure vastgesteld.",
+    "methods": []
+  },
+  "metadata": {
+    "language": "nl",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "catalogue",
+        "tool": "OTHER",
+        "model": "Territorial catalogue",
+        "promptVersion": "1.0.0"
+      }
+    ]
+  },
+  "resources": [],
+  "news": [],
+  "limitations": []
+}

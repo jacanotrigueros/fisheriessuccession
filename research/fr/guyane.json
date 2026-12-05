@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "FR",
+    "region": "guyane"
+  },
+  "language": "fr",
+  "updatedOn": "2026-12-05",
+  "context": ["La recherche dans la région Guyane ne prouve pas encore l'existence d'un service régional de transmission d'activité."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "fr-guyane-capture",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Guyane FEAMPA première installation pêche professionnelle navire"
+    },
+    {
+      "id": "fr-guyane-aqua",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Guyane aquaculture conchyliculture cession autorisation installation"
+    },
+    {
+      "id": "fr-guyane-entry",
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
+      "query": "Guyane aide formation transmission entreprise pêche"
+    }
+  ],
+  "leads": [
+    {
+      "id": "fr-guyane-aqua-accompagnement",
+      "name": "Soutien à l'aquaculture – une convention signée pour accompagner les professionnels et soutenir les projets innovants",
+      "url": "https://www.ctguyane.fr/soutien-a-laquaculture-une-convention-signee-pour-accompagner-les-professionnels-et-soutenir-les-projets-innovants/",
+      "kind": "ADVICE",
+      "status": "TO_CHECK",
+      "reason": "Annonce de convention du 12 octobre 2024 entre CTG et Syndicat de Développement pour l'Aquaculture des Savanes pour l'installation et la formation. Vérifier service opérationnel, conditions d'accès et droits; une annonce ne démontre pas un guichet actuel.",
+      "foundBy": "fr-guyane-aqua",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Préparation de la recherche par région; aucun nouveau dispositif n'est admis avant la vérification des droits de réutilisation et des critères."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Recherche ciblée; pages officielles récupérées, contrôles de droits et de couverture non achevés. Aucun dispositif admis."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "Aucun des dossiers vérifiés pour cette édition n’a donné lieu à une fiche propre à cette région."
+    }
+  ]
+}

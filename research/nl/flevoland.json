@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "NL",
+    "region": "flevoland"
+  },
+  "language": "nl",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Voor Flevoland is nog niet vastgesteld of er een afzonderlijke regeling voor overdracht van beroepsvisserij of aquacultuur bestaat."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "nl-flevoland-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Flevoland beroepsvisserij vergunning visrechten bedrijfsoverdracht"
+    },
+    {
+      "id": "nl-flevoland-aqua",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Flevoland aquacultuur schelpdierkweek vergunning overname onderneming"
+    },
+    {
+      "id": "nl-flevoland-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Flevoland subsidie jonge vissers bedrijfsovername opleiding"
+    }
+  ],
+  "leads": [
+    {
+      "id": "nl-fl-training-fund",
+      "name": "Scholingsfonds Maritiem Noordelijk Flevoland",
+      "url": "https://flevoland.nl/loket/loketoverview/scholingsfonds-maritiem-noordelijk-flevoland",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Regeling omvatte IJsselmeervissers; aanvragen niet meer mogelijk vanaf 01.01.2024. Historische scholingssteun, opvolger en rechten controleren.",
+      "foundBy": "nl-flevoland-entry",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "nl-fl-reduction",
+      "name": "Subsidie IJsselmeergebied aanvragen",
+      "url": "https://flevoland.nl/loket/loketoverview/subsidie-ijsselmeergebied-aanvragen",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "REJECTED",
+      "reason": "Flankerend beleid bij permanente reductie van visrechten, geen bevestigde steun voor eerste aankoop of opvolging. Niet als opvolgingsinstrument opnemen.",
+      "foundBy": "nl-flevoland-entry",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Onderzoeksvragen per provincie voorbereid; geen regelingen opgenomen zonder controle van officiële tekst en hergebruiksvoorwaarden."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Gerichte webraadpleging; de gevonden bronnen, grenzen en openstaande controles zijn vastgelegd. Geen geldige browser- of monitorlezing voor toelating; geen nieuwe uitgaverecords."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "RESEARCHER",
+      "summary": "De toegelaten procedures staan in de landelijke editie bij RVO en de NVWA. Voor deze provincie is geen afzonderlijk record toegelaten."
+    }
+  ]
+}

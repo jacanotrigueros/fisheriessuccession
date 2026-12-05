@@ -53,6 +53,311 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "gov.pt",
+      "ground": "TERMS",
+      "termsUrl": "https://www.gov.pt/termos-e-condicoes",
+      "readOn": "2026-12-05",
+      "quote": "Desde que refira o portal gov.pt como fonte, o utilizador pode copiar ou utilizar gratuitamente conteúdos existentes no portal para uso pessoal ou público, desde que não tenha finalidades lucrativas ou ofensivas.",
+      "finding": "The published terms allow copying and public use for non-commercial, non-offensive purposes with source attribution.",
+      "route": "Attribute the source and use the material within the conditions of the notice.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "dgrm.pt",
+      "ground": "TERMS",
+      "termsUrl": "https://dgrm.pt/pt/web/guest/avisos-legais",
+      "readOn": "2026-12-05",
+      "quote": "O utilizador pode copiar, importar ou utilizar gratuitamente informações ou símbolos nacionais existentes neste portal para uso pessoal ou público desde que não tenha finalidades lucrativas ou ofensivas. O utilizador deve, contudo, referir a fonte de informação.",
+      "finding": "The published terms allow copying and public use for non-commercial, non-offensive purposes with source attribution.",
+      "route": "Attribute the source and use the material within the conditions of the notice.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "boe.es",
+      "ground": "TERMS",
+      "termsUrl": "https://www.boe.es/informacion/aviso_legal/",
+      "readOn": "2026-12-05",
+      "quote": "Las presentes condiciones permiten la reutilización de los documentos sometidos a ellas para fines comerciales y no comerciales",
+      "finding": "The notice permits reuse of the documents on the site under the standard licence of 27 June 2024, provided the source is cited with a link to boe.es. Records cite and link the page.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "eur-lex.europa.eu",
+      "ground": "TERMS",
+      "termsUrl": "https://eur-lex.europa.eu/content/legal-notice/legal-notice.html",
+      "readOn": "2026-12-05",
+      "quote": "Unless otherwise specified, you can re-use the legal documents published in EUR-Lex",
+      "finding": "Legal documents may be reused under Decision 2011/833/EU unless otherwise specified; editorial content is CC BY 4.0. Records quote and link the act with its source.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "juntadeandalucia.es",
+      "ground": "TERMS",
+      "termsUrl": "https://www.juntadeandalucia.es/informacion/legal.html",
+      "readOn": "2026-12-05",
+      "quote": "La Junta de Andalucía promueve el libre uso y reutilización de los textos disponibles en el presente Portal sobre los que ostenta derechos de propiedad intelectual.",
+      "finding": "Texts are licensed under Creative Commons Attribution 3.0; reuse requires naming the source and not distorting the meaning. Records quote with attribution and a link.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "mapa.gob.es",
+      "ground": "TERMS",
+      "termsUrl": "https://www.mapa.gob.es/es/atencion-al-ciudadano/aviso-legal",
+      "readOn": "2026-12-05",
+      "quote": "La información contenida en el portal puede ser utilizada sin necesidad de autorización expresa, siempre que se cite la fuente de los documentos objeto de reutilización",
+      "finding": "Information on the portal may be used without express authorisation when the source is cited, except third-party protected content. Records cite and link the page.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "xunta.gal",
+      "ground": "TERMS",
+      "termsUrl": "https://www.xunta.gal/aviso-legal-do-portal-da-xunta",
+      "readOn": "2026-12-05",
+      "quote": "A información dispoñible neste Portal, salvo indicación expresa en contrario, é susceptible de reutilización",
+      "finding": "The Xunta portal permits reproduction and distribution for commercial and non-commercial use, citing the source. It does not govern sede.xunta.gal, which has its own, stricter reading.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "mar.xunta.gal",
+      "ground": "TERMS",
+      "termsUrl": "https://mar.xunta.gal/es/aviso-legal",
+      "readOn": "2026-12-05",
+      "quote": "La información disponible en este Portal, salvo indicación expresa en contrario, es susceptible de reutilización",
+      "finding": "The Consellería do Mar portal permits reproduction and distribution for commercial and non-commercial use, citing the source.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "fempa.xunta.gal",
+      "ground": "TERMS",
+      "termsUrl": "https://fempa.xunta.gal/gl/aviso-legal",
+      "readOn": "2026-12-05",
+      "quote": "A información dispoñible neste Portal, salvo indicación expresa en contrario, é susceptible de reutilización",
+      "finding": "The FEMPA Galicia portal permits reproduction and distribution for commercial and non-commercial use, citing the source.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "masaf.gov.it",
+      "ground": "TERMS",
+      "termsUrl": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/6",
+      "readOn": "2026-12-05",
+      "quote": "i testi di questo sito sono liberamente distribuibili e riutilizzabili, a patto che sia sempre citata la fonte",
+      "finding": "Unless otherwise stated, texts are freely distributable and reusable (CC BY) provided the source is always cited. Records cite and link the page.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "miprincipado.asturias.es",
+      "ground": "TERMS",
+      "termsUrl": "https://miprincipado.asturias.es/ast/sobre-miprincipado/licencias-y-terminos-uso",
+      "readOn": "2026-12-05",
+      "quote": "los conteníos y los conxuntos de datos qu'ufierta l'Alministración del Principáu d'Asturies, si nun s'indica lo contrario, publíquense baxo los términos de la llicencia Creative Commons-Reconocencia (CC-by 4.0)",
+      "finding": "Contents are published under CC BY 4.0 unless otherwise stated; reuse requires citing the administration as the source and the date of last update.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "sede.comunidad.madrid",
+      "ground": "TERMS",
+      "termsUrl": "https://sede.comunidad.madrid/aviso-legal",
+      "readOn": "2026-12-05",
+      "quote": "La Comunidad de Madrid permitirá la reutilización de todos los contenidos y datos difundidos por medio de este sitio, siempre que no se indique lo contrario",
+      "finding": "Reuse is permitted without altering the information, citing the source and the date of use, and without implying sponsorship. Records show the source and the day it was consulted.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "web.gencat.cat",
+      "ground": "TERMS",
+      "termsUrl": "https://web.gencat.cat/es/avis-legal",
+      "readOn": "2026-12-05",
+      "quote": "Se permite la reutilización de documentos y datos de acuerdo con la Ley 37/2007, de 16 de noviembre, sobre reutilización de la información del sector público.",
+      "finding": "Reuse, including copying, distribution and extraction, is permitted under the open licence of Catalonia or CC0, citing the source.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "PERMITTED"
+      }
+    },
+    {
+      "host": "rvo.nl",
+      "ground": "TERMS",
+      "termsUrl": "https://www.rvo.nl/onderwerpen/open-data",
+      "quote": "De informatie van RVO is namelijk openbaar. U mag deze hergebruiken.",
+      "readOn": "2026-12-05",
+      "finding": "RVO allows reuse of its public information. Attribute the original RVO procedure and retain its consultation date.",
+      "route": "Check for any source-specific reservation before reusing material.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "nvwa.nl",
+      "ground": "TERMS",
+      "termsUrl": "https://www.nvwa.nl/service/copyright",
+      "quote": "Tenzij anders vermeld is op de inhoud van deze website de Creative Commons zero verklaring (CC0) van toepassing.",
+      "readOn": "2026-12-05",
+      "finding": "NVWA applies CC0 to site content unless stated otherwise. Attribute the original NVWA procedure in the edition.",
+      "route": "Check for any source-specific reservation before reusing material.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "foerderdatenbank.de",
+      "ground": "TERMS",
+      "termsUrl": "https://www.foerderdatenbank.de/FDB/DE/Meta/Impressum/impressum.html",
+      "readOn": "2026-12-05",
+      "quote": "Soweit nicht anders gekennzeichnet, stehen die Texte auf dieser Seite unter einer Creative Commons Namensnennung - Keine Bearbeitung 4.0 Deutschland Lizenz",
+      "finding": "Texts are licensed CC BY-ND 4.0 unless marked otherwise: a literal quote with attribution and a link is permitted; the licence forbids publishing an altered version of the text, which a record never does.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "gesetze-im-internet.de",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "readOn": "2026-12-05",
+      "quote": "Gesetze, Verordnungen, amtliche Erlasse und Bekanntmachungen sowie Entscheidungen und amtlich verfaßte Leitsätze zu Entscheidungen genießen keinen urheberrechtlichen Schutz.",
+      "finding": "The federal law portal publishes statutes, which section 5 of the Copyright Act places outside protection. Its own notes say deep links are expressly allowed (\"Eine Verlinkung auf Inhalte ... ist ausdrücklich erlaubt\").",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "recht.nrw.de",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "readOn": "2026-12-05",
+      "quote": "Gesetze, Verordnungen, amtliche Erlasse und Bekanntmachungen sowie Entscheidungen und amtlich verfaßte Leitsätze zu Entscheidungen genießen keinen urheberrechtlichen Schutz.",
+      "finding": "The North Rhine-Westphalia law portal publishes laws and official directives from the Ministerialblatt; its imprint is silent on reuse, and section 5 of the Copyright Act places these texts outside protection.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "recht.sachsen.de",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "readOn": "2026-12-05",
+      "quote": "Gesetze, Verordnungen, amtliche Erlasse und Bekanntmachungen sowie Entscheidungen und amtlich verfaßte Leitsätze zu Entscheidungen genießen keinen urheberrechtlichen Schutz.",
+      "finding": "The Saxony law portal publishes laws and official directives; its imprint is silent on reuse, and section 5 of the Copyright Act places these texts outside protection.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "entreprendre.service-public.gouv.fr",
+      "ground": "TERMS",
+      "termsUrl": "https://entreprendre.service-public.gouv.fr/vosdroits/R46003",
+      "readOn": "2026-12-05",
+      "quote": "Sauf mention contraire, tous les contenus de ce site sont sous licence etalab-2.0",
+      "finding": "The footer of every page places its content under the Licence Ouverte (Etalab 2.0) unless stated otherwise: reuse, including quoting, is free with attribution of the source and its date.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "PERMITTED"
+      }
+    },
+    {
+      "host": "www.gov.pl",
+      "ground": "TERMS",
+      "termsUrl": "https://www.gov.pl/web/gov/prawa-autorskie",
+      "readOn": "2026-12-05",
+      "quote": "Creative Commons: uznanie autorstwa - na tych samych warunkach 4.0 (CC BY-SA 4.0).",
+      "finding": "The portal licenses its published text under CC BY-SA 4.0, with specific exceptions in the notice and any separate notices.",
+      "route": "Attribute the source and identify its licence. Check for separate notices and preserve the licence conditions when reusing covered text.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "eli.gov.pl",
+      "ground": "TERMS",
+      "termsUrl": "https://eli.gov.pl/api/acts/DU/2022/2509/text.html",
+      "readOn": "2026-12-05",
+      "quote": "Nie stanowią przedmiotu prawa autorskiego:",
+      "finding": "Article 4 of Poland's Copyright and Related Rights Act excludes normative acts and their official drafts from copyright. The two cited ELI sources are statutory texts.",
+      "route": "Cite the title and link to the official legal text. The finding applies to legislation, and separate terms may govern other materials.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "gov.pl",
+      "ground": "TERMS",
+      "termsUrl": "https://www.gov.pl/web/girm/licencje-polowowe",
+      "readOn": "2026-12-05",
+      "quote": "Treści tekstowe publikowane w serwisie (z wyłączeniem treści audiowizualnych), są udostępniane na licencji typu Creative Commons: uznanie autorstwa - na tych samych warunkach 4.0 (CC BY-SA 4.0).",
+      "finding": "The footer of the gov.pl portal licenses its texts CC BY-SA 4.0: a literal quote with attribution and a link is permitted. The register applies it to every gov.pl subdomain too, but those belong to other institutions: read their own notice before citing one, and that reading then takes precedence.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

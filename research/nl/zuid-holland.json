@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "NL",
+    "region": "zuid-holland"
+  },
+  "language": "nl",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Voor Zuid-Holland is nog niet vastgesteld of er een afzonderlijke regeling voor overdracht van beroepsvisserij of aquacultuur bestaat."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "nl-zuid-holland-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Zuid-Holland beroepsvisserij vergunning visrechten bedrijfsoverdracht"
+    },
+    {
+      "id": "nl-zuid-holland-aqua",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Zuid-Holland aquacultuur schelpdierkweek vergunning overname onderneming"
+    },
+    {
+      "id": "nl-zuid-holland-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Zuid-Holland subsidie jonge vissers bedrijfsovername opleiding"
+    }
+  ],
+  "leads": [
+    {
+      "id": "nl-haringkust-convenant",
+      "name": "Ondertekening aangepast convenant Visserij Ontwikkelplan Hollandse Haringkust",
+      "url": "https://www.zuid-holland.nl/politiek-bestuur/gedeputeerde-staten/besluiten/besluit/ondertekening-aangepast-convenant-visserij-ontwikkelplan-hollandse-haringkust",
+      "kind": "ADVICE",
+      "status": "TO_CHECK",
+      "reason": "Zuid-Holland penvoerder voor gezamenlijke regio met Noord-Holland en gemeenten Den Haag, Katwijk en Velsen. Projecten onderwijs, erfgoed en clusterontwikkeling; geen rechtstreeks aanvraagbare overnamehulp aangetoond. Controleer uitvoerder en dienst.",
+      "foundBy": "nl-zuid-holland-entry",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "nl-stc-sw6",
+      "name": "Stuurman-werktuigkundige zeevisvaart SW6 (niveau 2) - bol",
+      "url": "https://stc.nl/mbo/nieuwe-studenten/opleidingen/stuurman-werktuigkundige-zeevisvaart-sw6-niveau-2-bol",
+      "kind": "TRAINING",
+      "status": "TO_CHECK",
+      "reason": "Opleiding voor beroepszeevisvaart met stage, medische keuring en inschrijflinks; start Katwijk 30.08.2027, Zwolle 23.08.2027 bij voldoende belangstelling. Geen dubbele kaart voor Zwolle. Controleer schoolvoorwaarden en citaatrechten.",
+      "foundBy": "nl-zuid-holland-entry",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Onderzoeksvragen per provincie voorbereid; geen regelingen opgenomen zonder controle van officiële tekst en hergebruiksvoorwaarden."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Gerichte webraadpleging; bronnen, grenzen en openstaande controles vastgelegd. Geen geldige browser- of monitorlezing voor toelating; geen nieuwe uitgaverecords."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "RESEARCHER",
+      "summary": "De toegelaten procedures staan in de landelijke editie bij RVO en de NVWA. Voor deze provincie is geen afzonderlijk record toegelaten."
+    }
+  ]
+}

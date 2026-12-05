@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "DE",
+    "region": "bayern"
+  },
+  "language": "de",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Für Bayern ist noch nicht nachgewiesen, welche öffentlichen Stellen eine gewerbliche Fischereiübernahme oder Aquakulturzulassung entscheiden."
+  ],
+  "portals": [
+    {
+      "name": "Bayerisches Staatsministerium — EMFAF",
+      "url": "https://www.stmelf.bayern.de/foerderung/europaeischer-meeres-fischerei-und",
+      "what": "Amtliche Hinweise zu Förderverfahren für Fischerei und Aquakultur in Bayern."
+    }
+  ],
+  "openData": [],
+  "queries": [
+    {
+      "id": "de-bayern-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Bayern Erwerbsfischerei Betriebserwerb Fischereirechte Genehmigung"
+    },
+    {
+      "id": "de-bayern-farm",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Bayern EMFAF Aquakultur Förderung Übernahme Fischzucht"
+    },
+    {
+      "id": "de-bayern-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Bayern berufliche Fischerei Ausbildung Jungfischer Förderung"
+    }
+  ],
+  "leads": [
+    {
+      "id": "de-bayern-emfaf",
+      "name": "Europäischer Meeres-, Fischerei- und Aquakulturfonds in Bayern",
+      "url": "https://www.stmelf.bayern.de/foerderung/europaeischer-meeres-fischerei-und",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Ministeriumsseite, aktualisiert 05.08.2026, enthält iBALIS-Antragsweg für Erwerbsbetriebe und Mustergliederung für Geschäftsplan zur Neugründung eines Aquakulturbetriebes. Förderhinweise, Frist, Bedingungen und Rechte prüfen. Impressum unterscheidet amtliche Werke nach § 5 UrhG und geschützte redaktionelle Inhalte; Veröffentlichung Letzterer nur mit Einwilligung.",
+      "foundBy": "de-bayern-entry",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "de-by-aqua-registration",
+      "name": "Aquakulturbetrieb; Beantragung einer Zulassung oder Registrierung",
+      "url": "https://verwaltung.bund.de/leistungsverzeichnis/DE/leistung/09000000079766/herausgeber/BY-79766/region/09",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Für Bayern veröffentlichte Leistung: vor Tätigkeitsaufnahme Zulassung bzw. Registrierung; AELF-Betriebsnummer mit Betriebstyp Fischhalter. Tiergesundheitsrecht, kein Beleg der Übertragbarkeit aller Titel. Zuständigkeit bei Übernahme, Nutzungsrechte und Originaldienst prüfen.",
+      "foundBy": "de-bayern-farm",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Recherchepläne für die Bundesländer angelegt; keine Quelle ohne Prüfung des geltenden Verfahrens und der Nutzungsbedingungen als Datensatz zugelassen."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Gezielte Recherche; amtliche Seiten ausgewertet, vollständige Instrumenten-, Rechte- und technische Prüfung noch offen. Kein neuer Ressourceneintrag."
+    }
+  ]
+}

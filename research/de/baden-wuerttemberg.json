@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "DE",
+    "region": "baden-wuerttemberg"
+  },
+  "language": "de",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Für Baden-Württemberg ist noch nicht nachgewiesen, welche öffentlichen Stellen eine gewerbliche Fischereiübernahme oder Aquakulturzulassung entscheiden."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "de-baden-wuerttemberg-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Baden-Württemberg Erwerbsfischerei Betriebserwerb Fischereirechte Genehmigung"
+    },
+    {
+      "id": "de-baden-wuerttemberg-farm",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Baden-Württemberg EMFAF Aquakultur Förderung Übernahme Fischzucht"
+    },
+    {
+      "id": "de-baden-wuerttemberg-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Baden-Württemberg berufliche Fischerei Ausbildung Jungfischer Förderung"
+    }
+  ],
+  "leads": [
+    {
+      "id": "de-bw-faf",
+      "name": "Förderung der Aquakultur und der Fischerei (FAF-BW)",
+      "url": "https://foerderung.landwirtschaft-bw.de/,Lde/Startseite/Foerderwegweiser/Foerderung%2Bder%2BAquakultur%2Bund%2Bder%2BFischerei",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Maßnahme 1: förderfähige Mindestinvestition 2.500 EUR, zusätzlicher Zuschuss bei Voraussetzungen für Neueinsteigende möglich. VwV, Definition, Antragsfrist und Rechte prüfen; keine reine Übernahmeförderung belegt.",
+      "foundBy": "de-baden-wuerttemberg-farm",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "de-bw-bodensee-patent",
+      "name": "Fischereiwesen – Berufsfischerpatente Bodensee-Obersee",
+      "url": "https://rp.baden-wuerttemberg.de/themen/landwirtschaft/fischereiwesen/",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Amtliche Seite verweist auf VwV Berufsfischerpatente Obersee und Bodenseefischereiverordnung. Konkrete Vergabe, Nachfolge und grenzüberschreitenden Geltungsbereich prüfen; verlinkte Vorschrift nicht geöffnet.",
+      "foundBy": "de-baden-wuerttemberg-rights",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Recherchepläne für die Bundesländer angelegt; keine Quelle ohne Prüfung des geltenden Verfahrens und der Nutzungsbedingungen als Datensatz zugelassen."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Gezielte Recherche; amtliche Seiten ausgewertet, vollständige Instrumenten-, Rechte- und technische Prüfung noch offen. Kein neuer Ressourceneintrag."
+    }
+  ]
+}

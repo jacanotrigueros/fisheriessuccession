@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "PL",
+    "region": "warminsko-mazurskie"
+  },
+  "language": "pl",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Województwo Warmińsko-mazurskie jest jednostką badawczą, a istnienie regionalnego instrumentu sukcesji w rybactwie wymaga weryfikacji."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "pl-warminsko-mazurskie-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Warmińsko-mazurskie rybołówstwo zawodowe przeniesienie zezwolenia statku"
+    },
+    {
+      "id": "pl-warminsko-mazurskie-farm",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Warmińsko-mazurskie hodowla ryb akwakultura przekazanie gospodarstwa zezwolenie"
+    },
+    {
+      "id": "pl-warminsko-mazurskie-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Warmińsko-mazurskie Fundusze Europejskie dla Rybactwa młody rybak szkolenie"
+    }
+  ],
+  "leads": [
+    {
+      "id": "pl-mazury-consultation",
+      "name": "Zapraszamy na spotkania konsultacyjno-informacyjne – 3 września 2026",
+      "url": "https://lgrmazury.pl/zapraszamy-na-spotkania-konsultacyjno-informacyjne-3-wrzesnia-2026/",
+      "kind": "ADVICE",
+      "status": "TO_CHECK",
+      "reason": "Zakończone spotkania informacyjne dla naborów 3.1, w tym działania promujące zawód. Nie potwierdzono bieżącej usługi sukcesji; sprawdzić nowe terminy, kwalifikowalność i prawa.",
+      "foundBy": "pl-warminsko-mazurskie-entry",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "pl-mazury-schedule",
+      "name": "Harmonogram naborów – Lokalna Grupa Rybacka Mazury",
+      "url": "https://funduszeeuropejskie.gov.pl/nabory-wnioskow/harmonogramy-naborow-fe/harmonogram-naborow-wnioskow-lokalna-grupa-rybacka-mazury/",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "Wersja od 10.08.2026; dokument nieodczytany. Zweryfikować aktualne ogłoszenia i zasięg LSR, nie utożsamiać harmonogramu z otwartym naborem.",
+      "foundBy": "pl-warminsko-mazurskie-entry",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Przygotowano zapytania dla województw; oferty i przepisy pozostają kandydatami do sprawdzenia, bez dodawania opublikowanych zasobów."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Odczytano strony instytucji lub operatorów; zasięg, terminy, prawa i ograniczenia zapisano przy kandydatach. Nie zakończono pełnej weryfikacji instrumentów."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "RESEARCHER",
+      "summary": "W tym wydaniu nie uwzględniono osobnej instrukcji ani naboru o zasięgu wojewódzkim. Trzy potwierdzone sprawy opisano na stronie krajowej."
+    }
+  ]
+}

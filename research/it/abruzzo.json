@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "IT",
+    "region": "abruzzo"
+  },
+  "language": "it",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "La ricerca su Abruzzo non stabilisce ancora quali uffici abbiano competenza nella pesca professionale e nell'acquacoltura.",
+    "Il territorio è un riferimento geografico; i diritti di pesca e le concessioni vanno verificati nella fonte originale."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "it-abruzzo-vessel",
+      "kinds": ["FINANCIAL_SUPPORT", "POLICY", "SUCCESSION_SERVICE"],
+      "query": "Abruzzo FEAMPA primo acquisto peschereccio pesca professionale licenze subentro"
+    },
+    {
+      "id": "it-abruzzo-aqua",
+      "kinds": ["POLICY", "FINANCIAL_SUPPORT", "ADVICE"],
+      "query": "Abruzzo acquacoltura voltura autorizzazione concessione impianto finanziamento"
+    },
+    {
+      "id": "it-abruzzo-training",
+      "kinds": ["TRAINING", "ADVICE"],
+      "query": "Abruzzo pesca professionale acquacoltura formazione giovani operatori consulenza"
+    }
+  ],
+  "leads": [
+    {
+      "id": "it-abruzzo-ppc-2026",
+      "name": "Competitività delle imprese di piccola pesca costiera e delle acque interne",
+      "url": "https://pesca.regione.abruzzo.it/avvisi-pubblici/feampa-21-27/azione-volta-ad-incrementare-la-competitivita-delle-imprese-di-ppc",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "L'elenco ufficiale indica chiusura l'8 giugno 2026. Verificare allegati, condizioni specifiche per nuovi operatori e diritti del sottodominio. Non equivale a un bando di prima acquisizione.",
+      "foundBy": "it-abruzzo-vessel",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "it-abruzzo-aqua-2026",
+      "name": "Promuovere attività di acquacoltura sostenibile",
+      "url": "https://pesca.regione.abruzzo.it/avvisi-pubblici/feampa-21-27/promuovere-attivita-di-acquacoltura-sostenibile-particolare",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "L'elenco regionale indica chiusura il 31 gennaio 2026. Verificare atto, eventuali nuovi bandi, destinatari e diritti.",
+      "foundBy": "it-abruzzo-aqua",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Preparata la ricerca territoriale con quesiti verificabili. Non sono ancora state ammesse risorse regionali né valutati i permessi di riutilizzo."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Prima lettura mirata della pagina istituzionale indicata nei lead. Non è una ricognizione esaustiva; procedure, permessi e altri strumenti regionali restano da verificare."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "Nessuna risorsa di questo territorio ammessa nella ricerca del 5 dicembre."
+    }
+  ]
+}

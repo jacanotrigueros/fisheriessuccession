@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import { test } from "node:test";
+import { LANGUAGES } from "../src/lib/language.ts";
 
 import { decodeHTML } from "entities";
 
@@ -484,7 +485,7 @@ test("a country header offers the same quiet actions in the same order, and the 
 });
 
 test("a sentence that counts records never repeats the noun the count brings", () => {
-  for (const language of ["en", "es"]) {
+  for (const language of LANGUAGES) {
     const text = words(language);
     for (const template of [...text.alsoApplies, ...text.euAppliesIn]) {
       for (const noun of text.record) {
