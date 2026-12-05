@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "IT",
+    "region": "piemonte"
+  },
+  "language": "it",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "La ricerca su Piemonte non stabilisce ancora quali uffici abbiano competenza nella pesca professionale e nell'acquacoltura.",
+    "Il territorio è un riferimento geografico; i diritti di pesca e le concessioni vanno verificati nella fonte originale."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "it-piemonte-vessel",
+      "kinds": ["FINANCIAL_SUPPORT", "POLICY", "SUCCESSION_SERVICE"],
+      "query": "Piemonte FEAMPA primo acquisto peschereccio pesca professionale licenze subentro"
+    },
+    {
+      "id": "it-piemonte-aqua",
+      "kinds": ["POLICY", "FINANCIAL_SUPPORT", "ADVICE"],
+      "query": "Piemonte acquacoltura voltura autorizzazione concessione impianto finanziamento"
+    },
+    {
+      "id": "it-piemonte-training",
+      "kinds": ["TRAINING", "ADVICE"],
+      "query": "Piemonte pesca professionale acquacoltura formazione giovani operatori consulenza"
+    }
+  ],
+  "leads": [
+    {
+      "id": "it-piemonte-professional-license-a",
+      "name": "Licenza di pesca — tipo A",
+      "url": "https://www.regione.piemonte.it/web/temi/agricoltura/tutela-della-fauna-caccia-pesca/licenza-pesca",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Licenza professionale di sei anni, rilasciata dalla Città Metropolitana di Torino o Provincia di residenza, previa costituzione dell'impresa e pagamento delle tasse. Verificare procedimento locale, normativa vigente e termini del portale; il tentativo di apertura delle note legali non è riuscito.",
+      "foundBy": "it-piemonte-vessel",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Preparata la ricerca territoriale con quesiti verificabili. Non sono ancora state ammesse risorse regionali né valutati i permessi di riutilizzo."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Letta la pagina regionale sulla licenza A; verifiche dei diritti e delle procedure provinciali ancora pendenti."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "Nessuna risorsa di questo territorio ammessa nella ricerca del 5 dicembre."
+    }
+  ]
+}

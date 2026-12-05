@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "IT",
+    "region": "marche"
+  },
+  "language": "it",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "La ricerca su Marche non stabilisce ancora quali uffici abbiano competenza nella pesca professionale e nell'acquacoltura.",
+    "Il territorio è un riferimento geografico; i diritti di pesca e le concessioni vanno verificati nella fonte originale."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "it-marche-vessel",
+      "kinds": ["FINANCIAL_SUPPORT", "POLICY", "SUCCESSION_SERVICE"],
+      "query": "Marche FEAMPA primo acquisto peschereccio pesca professionale licenze subentro"
+    },
+    {
+      "id": "it-marche-aqua",
+      "kinds": ["POLICY", "FINANCIAL_SUPPORT", "ADVICE"],
+      "query": "Marche acquacoltura voltura autorizzazione concessione impianto finanziamento"
+    },
+    {
+      "id": "it-marche-training",
+      "kinds": ["TRAINING", "ADVICE"],
+      "query": "Marche pesca professionale acquacoltura formazione giovani operatori consulenza"
+    }
+  ],
+  "leads": [
+    {
+      "id": "it-marche-inland-license-faq",
+      "name": "FAQ sulle licenze di pesca nelle acque interne",
+      "url": "https://www.regione.marche.it/Entra-in-Regione/URP/La-Regione-risponde/Faq/Post/86356/Occorre-una-licenza-per-esercitare-la-pesca-nelle-acque-interne",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Solo pista da ricerca: l'apertura della pagina è fallita. Non si attribuiscono contenuti, competenza o diritti; riprovare la fonte primaria e distinguere la licenza professionale da quella ricreativa.",
+      "foundBy": "it-marche-vessel"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Preparata la ricerca territoriale con quesiti verificabili. Non sono ancora state ammesse risorse regionali né valutati i permessi di riutilizzo."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Ricerca mirata effettuata; il tentativo di apertura della fonte primaria è fallito. Territorio non verificato."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "Nessuna risorsa di questo territorio ammessa nella ricerca del 5 dicembre."
+    }
+  ]
+}

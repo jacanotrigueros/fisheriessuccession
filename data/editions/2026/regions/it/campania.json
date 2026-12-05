@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "regional-snapshot",
+  "edition": "2026",
+  "country": "IT",
+  "region": "campania",
+  "officialName": "Campania",
+  "published": "2026-12-05",
+  "summary": "Per la pesca professionale e l’acquacoltura in Campania, consulta le risorse nazionali ed europee elencate in questa pagina.",
+  "coverage": {
+    "status": "NOT_STARTED",
+    "note": "Questa edizione non documenta risorse specifiche del territorio.",
+    "methods": []
+  },
+  "metadata": {
+    "language": "it",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "catalogue",
+        "tool": "OTHER",
+        "model": "Territorial catalogue",
+        "promptVersion": "1.0.0"
+      }
+    ]
+  },
+  "resources": [],
+  "news": [],
+  "limitations": []
+}
