@@ -345,6 +345,19 @@
         "link": "PERMITTED",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "gov.pl",
+      "ground": "TERMS",
+      "termsUrl": "https://www.gov.pl/web/girm/licencje-polowowe",
+      "readOn": "2026-12-05",
+      "quote": "Treści tekstowe publikowane w serwisie (z wyłączeniem treści audiowizualnych), są udostępniane na licencji typu Creative Commons: uznanie autorstwa - na tych samych warunkach 4.0 (CC BY-SA 4.0).",
+      "finding": "The footer of the gov.pl portal licenses its texts CC BY-SA 4.0: a literal quote with attribution and a link is permitted. The register applies it to every gov.pl subdomain too, but those belong to other institutions: read their own notice before citing one, and that reading then takes precedence.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
