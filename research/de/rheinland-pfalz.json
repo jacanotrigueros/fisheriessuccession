@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "DE",
+    "region": "rheinland-pfalz"
+  },
+  "language": "de",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Für Rheinland-Pfalz ist noch nicht nachgewiesen, welche öffentlichen Stellen eine gewerbliche Fischereiübernahme oder Aquakulturzulassung entscheiden."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "de-rheinland-pfalz-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Rheinland-Pfalz Erwerbsfischerei Betriebserwerb Fischereirechte Genehmigung"
+    },
+    {
+      "id": "de-rheinland-pfalz-farm",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Rheinland-Pfalz EMFAF Aquakultur Förderung Übernahme Fischzucht"
+    },
+    {
+      "id": "de-rheinland-pfalz-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Rheinland-Pfalz berufliche Fischerei Ausbildung Jungfischer Förderung"
+    }
+  ],
+  "leads": [
+    {
+      "id": "de-rp-emfaf-parliament",
+      "name": "Landtagsdrucksache 18/10715 – Fördermöglichkeiten und -stand der Teichwirtschaft",
+      "url": "https://dokumente.landtag.rlp.de/landtag/drucksachen/10715-18.pdf",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Antwort vom 30.10.2024, PDF-Seite mit Antwort auf Frage 1 visuell gelesen: Land nimmt EMFAF 2021–2027 nicht in Anspruch. Historische amtliche Auskunft, kein Beleg, dass im November 2026 keinerlei Förderung besteht. Aktuelle Lage und Rechte des Hosts prüfen.",
+      "foundBy": "de-rheinland-pfalz-farm",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "de-rp-gruendungsstipendium",
+      "name": "Gründungsstipendium Rheinland-Pfalz – FAQ",
+      "url": "https://gruenden.rlp.de/start-in-rlp/faq",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "REJECTED",
+      "reason": "Frage 12 schließt Gründungen in Fischerei und Aquakultur ausdrücklich aus; als sektorales Einstiegsinstrument ungeeignet.",
+      "foundBy": "de-rheinland-pfalz-entry",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Recherchepläne für die Bundesländer angelegt; keine Quelle ohne Prüfung des geltenden Verfahrens und der Nutzungsbedingungen als Datensatz zugelassen."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Gezielte Recherche amtlicher Seiten; vollständige Instrumenten- und Rechteprüfung offen, keine Aufnahme in die Ausgabe."
+    }
+  ]
+}

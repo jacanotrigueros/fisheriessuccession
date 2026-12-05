@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "DE",
+    "region": "brandenburg"
+  },
+  "language": "de",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Für Brandenburg ist noch nicht nachgewiesen, welche öffentlichen Stellen eine gewerbliche Fischereiübernahme oder Aquakulturzulassung entscheiden."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "de-brandenburg-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Brandenburg Erwerbsfischerei Betriebserwerb Fischereirechte Genehmigung"
+    },
+    {
+      "id": "de-brandenburg-farm",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Brandenburg EMFAF Aquakultur Förderung Übernahme Fischzucht"
+    },
+    {
+      "id": "de-brandenburg-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Brandenburg berufliche Fischerei Ausbildung Jungfischer Förderung"
+    }
+  ],
+  "leads": [
+    {
+      "id": "de-bb-be-shared-emfaf",
+      "name": "Förderung der Aquakultur und Binnenfischerei in Brandenburg und Berlin",
+      "url": "https://lelf.brandenburg.de/lelf/de/service/foerderung/aquakultur-und-binnenfischerei/",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Gemeinsame Richtlinie vom 07.05.2024 für beide Länder; keine zwei unabhängigen Maßnahmen. Richtlinie, konkrete Einstiegstatbestände, Fristen und Rechte prüfen; gemeinsame Geltung in Berliner Brief vermerkt.",
+      "foundBy": "de-brandenburg-farm",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "de-bb-training",
+      "name": "Fischwirtin / Fischwirt – Ausbildung",
+      "url": "https://lelf.brandenburg.de/lelf/de/landwirtschaft/berufliche-bildung/berufsausbildung/fischwirtin/",
+      "kind": "TRAINING",
+      "status": "TO_CHECK",
+      "reason": "LELF beschreibt Ausbildungsfachrichtung Aquakultur und Binnenfischerei in Brandenburg; Küstenfischerei in M-V und Schleswig-Holstein. Aktuelle Ausbildungswege und Nutzungsrechte prüfen.",
+      "foundBy": "de-brandenburg-entry",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Recherchepläne für die Bundesländer angelegt; keine Quelle ohne Prüfung des geltenden Verfahrens und der Nutzungsbedingungen als Datensatz zugelassen."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Gezielte Recherche; amtliche Seiten ausgewertet, vollständige Instrumenten-, Rechte- und technische Prüfung noch offen. Kein neuer Ressourceneintrag."
+    }
+  ]
+}

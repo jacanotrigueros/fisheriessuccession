@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "regional-snapshot",
+  "edition": "2026",
+  "country": "DE",
+  "region": "brandenburg",
+  "officialName": "Brandenburg",
+  "published": "2026-12-05",
+  "summary": "Für die gewerbliche Fischerei und Aquakultur in Brandenburg gibt es hier die nachgewiesenen Angebote des Bundes und der EU. Eigene Einträge des Landes liegen noch nicht vor.",
+  "coverage": {
+    "status": "NOT_STARTED",
+    "note": "Die Prüfung landeseigener Quellen für diese Ausgabe steht noch aus.",
+    "methods": []
+  },
+  "metaDescription": "Bundesweite und europäische Informationen für die gewerbliche Fischerei und Aquakultur in Brandenburg, mit Links zu den amtlichen Quellen.",
+  "metadata": {
+    "language": "de",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "catalogue",
+        "tool": "OTHER",
+        "model": "Territorial catalogue",
+        "promptVersion": "1.0.0"
+      }
+    ]
+  },
+  "resources": [],
+  "news": [],
+  "limitations": []
+}

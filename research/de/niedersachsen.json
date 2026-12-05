@@ -1,0 +1,117 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "DE",
+    "region": "niedersachsen"
+  },
+  "language": "de",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Für Niedersachsen ist noch nicht nachgewiesen, welche öffentlichen Stellen eine gewerbliche Fischereiübernahme oder Aquakulturzulassung entscheiden."
+  ],
+  "portals": [
+    {
+      "name": "Niedersachsen — EMFAF",
+      "url": "https://www.ml.niedersachsen.de/startseite/themen/fischerei_eu_forderung_emff/europaischer-meeres-fischerei-und-aquakulturfonds-emfaf-155939.html",
+      "what": "Landesinformationen zu den Förderrichtlinien für Fischerei und Aquakultur."
+    }
+  ],
+  "openData": [],
+  "queries": [
+    {
+      "id": "de-niedersachsen-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Niedersachsen Erwerbsfischerei Betriebserwerb Fischereirechte Genehmigung"
+    },
+    {
+      "id": "de-niedersachsen-farm",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Niedersachsen EMFAF Aquakultur Förderung Übernahme Fischzucht"
+    },
+    {
+      "id": "de-niedersachsen-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Niedersachsen berufliche Fischerei Ausbildung Jungfischer Förderung"
+    }
+  ],
+  "leads": [
+    {
+      "id": "de-niedersachsen-emfaf",
+      "name": "EMFAF-Förderrichtlinien Niedersachsen",
+      "url": "https://www.ml.niedersachsen.de/startseite/themen/fischerei_eu_forderung_emff/europaischer-meeres-fischerei-und-aquakulturfonds-emfaf-155939.html",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Das öffentliche Portal beschreibt Förderstellen; ein für die Betriebsübergabe einschlägiges Verfahren und die Wiederverwendungsrechte sind einzeln zu prüfen.",
+      "foundBy": "de-niedersachsen-entry"
+    },
+    {
+      "id": "de-ni-first-vessel-sea",
+      "name": "Förderung der Küsten- und Hochseefischerei",
+      "url": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Niedersachsen/kuesten-und-hochseefischerei.html",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Bundesförderdatenbank: Sitz und registrierter Hafen in Niedersachsen, Mitgliedschaft Erzeugerorganisation; Ersterwerb als Maßnahme. Aktuelle Landesrichtlinie und Antragsweg direkt prüfen, Rechte des Hosts und Frist unbekannt.",
+      "foundBy": "de-niedersachsen-entry",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "de-ni-inland-first-vessel",
+      "name": "Förderung der Binnenfischerei und Aquakultur",
+      "url": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Niedersachsen/foerderung-der-binnenfischerei-und-aquakultur.html",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "reason": "Eintrag zur Ausbildungsförderung in der Förderdatenbank geprüft. Förderdatenbank: CC BY-ND 4.0, soweit nicht anders gekennzeichnet.",
+      "foundBy": "de-niedersachsen-entry",
+      "checkedOn": "2026-12-05",
+      "resourceId": "niedersachsen-ausbildung-binnenfischerei"
+    },
+    {
+      "id": "de-ni-aqua-registration",
+      "name": "Zulassung oder Registrierung von Aquakulturbetrieben in Niedersachsen",
+      "url": "https://www.laves.niedersachsen.de/startseite/tiere/tiergesundheit/gesundheit_von_fischen_krebstieren_und_weichtieren/informationen_fur_aquakulturbetriebe/genehmigung-und-registrierung-von-aquakulturbetrieben-in-niedersachsen-73868.html",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "LAVES unterscheidet tiergesundheitsrechtliche Zulassung und Registrierung. Entscheidungshilfe und Antrag prüfen; keine automatische Übertragung von Wasser- oder Betriebsrechten, genaue Nutzungsrechte offen.",
+      "foundBy": "de-niedersachsen-farm",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "de-ni-lwk-inland-application",
+      "name": "Binnenfischerei und Aquakultur – Landwirtschaftskammer Niedersachsen",
+      "url": "https://www.agrarfoerderung-niedersachsen.de/agrarfoerderung/news/42563_Binnenfischerei_und_Aquakultur",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Bewilligungsbehörde seit 01.03.2025: LWK. Antragsformulare A-Binnenfischerei für Ersterwerb, B-Ausbildungsförderung, D-Aquakultur; Neubau, Modernisierung und Beratung genannt. Aktuelle Richtlinie und Änderung 2025, Fristen und Rechte prüfen. Mit de-ni-inland-first-vessel zusammenführen, nicht als separate Förderung.",
+      "foundBy": "de-niedersachsen-entry",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "de-ni-lwk-sea-training",
+      "name": "Förderung in der Seefischerei",
+      "url": "https://fischereiamt.niedersachsen.de/startseite/foerderungen/",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "Amt bestätigt LWK-Zuständigkeit für EMFAF Seefischerei, ab 01.01.2026 auch Zuschüsse an Betriebe mit Fischwirt-Ausbildungsplatz. Keine separate Förderfrist nachgewiesen; Richtlinie, Antragsweg und Rechte prüfen.",
+      "foundBy": "de-niedersachsen-entry",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Recherchepläne für die Bundesländer angelegt; keine Quelle ohne Prüfung des geltenden Verfahrens und der Nutzungsbedingungen als Datensatz zugelassen."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Gezielte Recherche; amtliche Seiten ausgewertet, vollständige Instrumenten-, Rechte- und technische Prüfung noch offen. Kein neuer Ressourceneintrag."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "Eintrag zur Ausbildungsförderung in der Förderdatenbank geprüft. Der Eintrag niedersachsen-ausbildung-binnenfischerei wurde mit den am 5. Dezember im Original bestätigten Zitaten in die Ausgabe aufgenommen."
+    }
+  ]
+}

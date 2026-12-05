@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "DE",
+    "region": "saarland"
+  },
+  "language": "de",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Für Saarland ist noch nicht nachgewiesen, welche öffentlichen Stellen eine gewerbliche Fischereiübernahme oder Aquakulturzulassung entscheiden."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "de-saarland-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Saarland Erwerbsfischerei Betriebserwerb Fischereirechte Genehmigung"
+    },
+    {
+      "id": "de-saarland-farm",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Saarland EMFAF Aquakultur Förderung Übernahme Fischzucht"
+    },
+    {
+      "id": "de-saarland-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Saarland berufliche Fischerei Ausbildung Jungfischer Förderung"
+    }
+  ],
+  "leads": [
+    {
+      "id": "de-sl-merzig-pacht",
+      "name": "Fischereiangelegenheiten – Landkreis Merzig-Wadern",
+      "url": "https://www.merzig-wadern.de/Service/Dienstleistungen/Fischereiangelegenheiten.php?FID=697.13.1&ModID=10",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Untere Fischereibehörde prüft Fischereipachtverträge; Quelle nennt ältere Rechtsgrundlagen und weist auf Angelscheine hin. Berufsfischereispezifische Regelung, Aktualität und Rechte offen; kein Berufseinstiegsverfahren belegt.",
+      "foundBy": "de-saarland-rights",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Recherchepläne für die Bundesländer angelegt; keine Quelle ohne Prüfung des geltenden Verfahrens und der Nutzungsbedingungen als Datensatz zugelassen."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Gezielte Recherche amtlicher Seiten; vollständige Instrumenten- und Rechteprüfung offen, keine Aufnahme in die Ausgabe."
+    }
+  ]
+}
