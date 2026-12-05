@@ -1,0 +1,13 @@
+---
+/**
+ * The name beside the mark, in two blues: "Succession" takes the lighter one of the logo's waves. It is
+ * one word to a reader and to a screen reader, so nothing may separate the two parts.
+ */
+const { name } = Astro.props as { name: string };
+const second = "Succession";
+const first = name.endsWith(second) ? name.slice(0, -second.length) : name;
+---
+
+<span class="min-w-0 text-brand-strong [overflow-wrap:anywhere]">
+  {[first, first !== name && <span class="text-brand-light">{second}</span>]}
+</span>

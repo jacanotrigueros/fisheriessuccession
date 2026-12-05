@@ -12,6 +12,7 @@
  * rather than disappearing on record, search or region pages.
  */
 import SourceClaim from "./SourceClaim.astro";
+import Wordmark from "./Wordmark.astro";
 import { currentEdition, EUROPE_PAGE } from "../lib/corpus.ts";
 import { editionNamed, words } from "../lib/words.ts";
 import archived from "../../archives.json";
@@ -42,7 +43,7 @@ const aboutPath = country ? `/${country.toLowerCase()}/${text.aboutSlug}/` : `/$
     <div>
       <a href="/" class="inline-flex min-h-(--spacing-target) items-center gap-2 text-lg font-bold text-brand-strong no-underline">
         <img src="/logo-mark.svg" alt="" width="32" height="33" class="h-8 w-8 shrink-0" />
-        {text.siteName}
+        <Wordmark name={text.siteName} />
       </a>
       <p class="meta mt-2 max-w-3xl">
         <SourceClaim language={language} />
