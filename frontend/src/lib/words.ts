@@ -29,7 +29,7 @@ const EN = {
   territoryInland: "Inland communities",
   siteName: "FisheriesSuccession",
   recordPageTitleInPlace: "{place}: {name}",
-  tagline: "Fishing succession: grants, permits and training",
+  tagline: "Succession in fishing and aquaculture",
   heroTitle: "Take over or hand over a fishing or fish farming business",
   heroLead: "Find verified public resources for taking over fishing activities and aquaculture businesses, at sea and in inland waters.",
   lead: "Find official resources on taking over a fishing vessel or a fish farm in Europe: permits, transfers, training and grants.",
@@ -81,7 +81,7 @@ const EN = {
   chooseScope: "Choose a place",
   euEyebrow: "EU framework",
   euTitle: "Professional fishing in the European Union",
-  euMetaTitle: "EU rules on funding a first fishing vessel",
+  euMetaTitle: "EU aid for a first fishing vessel",
   euMetaDescription:
     "Read the European framework for supporting a fisher’s first acquisition of a fishing vessel and browse national resources.",
   euAppliesIn: ["{count} from the European Union that applies in {where}", "{count} from the European Union that apply in {where}"],
