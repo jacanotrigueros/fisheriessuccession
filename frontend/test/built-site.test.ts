@@ -439,7 +439,7 @@ test("a link to the correction form does not ask a crawler to follow it", () => 
 
 test("the sitemap lists every page the build produced, except the ones that ask not to be listed", () => {
   const xml = readFileSync(path.join(DIST, "sitemap.xml"), "utf8");
-  const listed = new Set([...xml.matchAll(/<loc>https:\/\/www\.fisheriessuccession\.eu([^<]*)<\/loc>/gu)].map(([, url]) => url ?? ""));
+  const listed = new Set([...xml.matchAll(/<loc>https:\/\/fisheriessuccession\.eu([^<]*)<\/loc>/gu)].map(([, url]) => url ?? ""));
   const built = pages.filter(({ file }) => file.endsWith("index.html"));
   const asked = (html: string) => /<meta\s+name="robots"\s+content="noindex/u.test(html);
   const address = ({ file }: { file: string }) => `/${file.replace(/index\.html$/u, "")}`;
@@ -526,7 +526,7 @@ test("every date in the sitemap is a date the data gives", () => {
  */
 test("robots.txt sends a crawler to the sitemap and keeps nothing from it but the search index", () => {
   const robots = readFileSync(path.join(DIST, "robots.txt"), "utf8");
-  assert.match(robots, /Sitemap: https:\/\/www\.fisheriessuccession\.eu\/sitemap\.xml/u, "robots.txt does not say where the sitemap is");
+  assert.match(robots, /Sitemap: https:\/\/fisheriessuccession\.eu\/sitemap\.xml/u, "robots.txt does not say where the sitemap is");
   const withheld = [...robots.matchAll(/^Disallow:\s*(\S*)\s*$/gmu)].map(([, rule]) => rule ?? "");
   assert.deepEqual(
     withheld,
@@ -535,7 +535,7 @@ test("robots.txt sends a crawler to the sitemap and keeps nothing from it but th
   );
 
   const xml = readFileSync(path.join(DIST, "sitemap.xml"), "utf8");
-  const listed = [...xml.matchAll(/<loc>https:\/\/www\.fisheriessuccession\.eu([^<]*)<\/loc>/gu)].map(([, url]) => url ?? "");
+  const listed = [...xml.matchAll(/<loc>https:\/\/fisheriessuccession\.eu([^<]*)<\/loc>/gu)].map(([, url]) => url ?? "");
   for (const url of listed) {
     assert.ok(!withheld.some((rule) => url.startsWith(rule)), `the sitemap offers ${url}, which robots.txt tells a crawler not to fetch`);
   }
