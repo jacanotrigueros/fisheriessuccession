@@ -172,7 +172,7 @@
       "name": "Pedir a primeira licença de pesca com embarcação",
       "metaTitle": "Primeira licença de pesca profissional com embarcação",
       "metaDescription": "Como proprietários e armadores pedem à DGRM a primeira licença de pesca profissional com embarcação.",
-      "kind": "OTHER",
+      "kind": "OFFICIAL_PORTAL",
       "status": "ACTIVE",
       "scope": {
         "level": "NATIONAL"
@@ -221,7 +221,7 @@
       "name": "Pedir a primeira licença de pesca apeada com majoeira",
       "metaTitle": "Primeira licença de pesca apeada com majoeira",
       "metaDescription": "Quem pode pedir a primeira licença de pesca apeada com majoeira e quais são as capitanias abrangidas.",
-      "kind": "OTHER",
+      "kind": "OFFICIAL_PORTAL",
       "status": "ACTIVE",
       "scope": {
         "level": "NATIONAL"
