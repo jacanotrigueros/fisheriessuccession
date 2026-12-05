@@ -1,1 +1,1 @@
-export const siteUrl = "https://www.fisheriessuccession.eu";
+export const siteUrl = "https://fisheriessuccession.eu";
