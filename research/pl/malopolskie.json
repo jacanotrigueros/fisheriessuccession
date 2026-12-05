@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "PL",
+    "region": "malopolskie"
+  },
+  "language": "pl",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Województwo Małopolskie jest jednostką badawczą, a istnienie regionalnego instrumentu sukcesji w rybactwie wymaga weryfikacji."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "pl-malopolskie-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Małopolskie rybołówstwo zawodowe przeniesienie zezwolenia statku"
+    },
+    {
+      "id": "pl-malopolskie-farm",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Małopolskie hodowla ryb akwakultura przekazanie gospodarstwa zezwolenie"
+    },
+    {
+      "id": "pl-malopolskie-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Małopolskie Fundusze Europejskie dla Rybactwa młody rybak szkolenie"
+    }
+  ],
+  "leads": [
+    {
+      "id": "pl-krakow-rzgw",
+      "name": "Obwody rybackie – RZGW w Krakowie",
+      "url": "https://www.gov.pl/web/wody-polskie-krakow/obwowy-rybackie",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Opisuje odpłatne użytkowanie obwodu na co najmniej 10 lat i wymagany pozytywnie zaopiniowany operat; prawo pierwszeństwa przy dalszej umowie. Część strony o starej Opłacie Krajowej może być nieaktualna. Zweryfikować wytyczne 2026 i prawa, zasięg wodny zamiast województwa.",
+      "foundBy": "pl-malopolskie-rights",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Przygotowano zapytania dla województw; oferty i przepisy pozostają kandydatami do sprawdzenia, bez dodawania opublikowanych zasobów."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Przeszukanie i odczyt źródeł urzędowych; ograniczenia, prawa i dalsze kroki opisano przy kandydatach. Nie zakończono pełnej weryfikacji instrumentów."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "RESEARCHER",
+      "summary": "W tym wydaniu nie uwzględniono osobnej instrukcji ani naboru o zasięgu wojewódzkim. Trzy potwierdzone sprawy opisano na stronie krajowej."
+    }
+  ]
+}

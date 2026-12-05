@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "PL",
+    "region": "zachodniopomorskie"
+  },
+  "language": "pl",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Województwo Zachodniopomorskie jest jednostką badawczą, a istnienie regionalnego instrumentu sukcesji w rybactwie wymaga weryfikacji."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "pl-zachodniopomorskie-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Zachodniopomorskie rybołówstwo zawodowe przeniesienie zezwolenia statku"
+    },
+    {
+      "id": "pl-zachodniopomorskie-farm",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Zachodniopomorskie hodowla ryb akwakultura przekazanie gospodarstwa zezwolenie"
+    },
+    {
+      "id": "pl-zachodniopomorskie-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Zachodniopomorskie Fundusze Europejskie dla Rybactwa młody rybak szkolenie"
+    }
+  ],
+  "leads": [
+    {
+      "id": "pl-szczecin-rzgw",
+      "name": "Obwody rybackie – RZGW w Szczecinie",
+      "url": "https://www.gov.pl/web/wody-polskie-szczecin/obwody-rybackie3",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "Wskazuje ogłoszenia konkursów i przepisy dotyczące oddania obwodów w użytkowanie. Sprawdzić konkretne ogłoszenia, daty, zasięg wód i prawa.",
+      "foundBy": "pl-zachodniopomorskie-rights",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "pl-pomorza-zachodniego-schedule",
+      "name": "Harmonogram naborów – Rybacka Lokalna Grupa Działania Pomorza Zachodniego",
+      "url": "https://rybactwo.gov.pl/dokumenty/harmonogram-naborow-wnioskow-rybacka-lokalna-grupa-dzialania-pomorza-zachodniego/",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "Wersja od 18.08.2026; dokument nieodczytany. Odszukać konkretne nabory dotyczące wejścia do sektora, gminy LSR i prawa.",
+      "foundBy": "pl-zachodniopomorskie-entry",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Przygotowano zapytania dla województw; oferty i przepisy pozostają kandydatami do sprawdzenia, bez dodawania opublikowanych zasobów."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Odczytano strony instytucji lub operatorów; zasięg, terminy, prawa i ograniczenia zapisano przy kandydatach. Nie zakończono pełnej weryfikacji instrumentów."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "RESEARCHER",
+      "summary": "W tym wydaniu nie uwzględniono osobnej instrukcji ani naboru o zasięgu wojewódzkim. Trzy potwierdzone sprawy opisano na stronie krajowej."
+    }
+  ]
+}

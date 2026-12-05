@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "PL",
+    "region": "opolskie"
+  },
+  "language": "pl",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Województwo Opolskie jest jednostką badawczą, a istnienie regionalnego instrumentu sukcesji w rybactwie wymaga weryfikacji."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "pl-opolskie-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Opolskie rybołówstwo zawodowe przeniesienie zezwolenia statku"
+    },
+    {
+      "id": "pl-opolskie-farm",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Opolskie hodowla ryb akwakultura przekazanie gospodarstwa zezwolenie"
+    },
+    {
+      "id": "pl-opolskie-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Opolskie Fundusze Europejskie dla Rybactwa młody rybak szkolenie"
+    }
+  ],
+  "leads": [
+    {
+      "id": "pl-opolszczyzna-schedule",
+      "name": "Harmonogram naborów – Grupa Rybacka Opolszczyzna",
+      "url": "https://rybactwo.gov.pl/dokumenty-harmonogram-naborow-wnioskow-grupa-rybacka-opolszczyzna/",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "Wersja harmonogramu od 31.08.2026; brak odczytu załącznika. Odszukać właściwy nabór dla nowych podmiotów rybackich i zakres LSR. Nie jest potwierdzeniem otwartego naboru.",
+      "foundBy": "pl-opolskie-entry",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Przygotowano zapytania dla województw; oferty i przepisy pozostają kandydatami do sprawdzenia, bez dodawania opublikowanych zasobów."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Przeszukanie i odczyt źródeł urzędowych; ograniczenia, prawa i dalsze kroki opisano przy kandydatach. Nie zakończono pełnej weryfikacji instrumentów."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "RESEARCHER",
+      "summary": "W tym wydaniu nie uwzględniono osobnej instrukcji ani naboru o zasięgu wojewódzkim. Trzy potwierdzone sprawy opisano na stronie krajowej."
+    }
+  ]
+}

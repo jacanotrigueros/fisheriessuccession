@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "PL",
+    "region": "swietokrzyskie"
+  },
+  "language": "pl",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Województwo Świętokrzyskie jest jednostką badawczą, a istnienie regionalnego instrumentu sukcesji w rybactwie wymaga weryfikacji."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "pl-swietokrzyskie-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Świętokrzyskie rybołówstwo zawodowe przeniesienie zezwolenia statku"
+    },
+    {
+      "id": "pl-swietokrzyskie-farm",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Świętokrzyskie hodowla ryb akwakultura przekazanie gospodarstwa zezwolenie"
+    },
+    {
+      "id": "pl-swietokrzyskie-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Świętokrzyskie Fundusze Europejskie dla Rybactwa młody rybak szkolenie"
+    }
+  ],
+  "leads": [
+    {
+      "id": "pl-swietokrzyska-002-26",
+      "name": "FEDR.03.01-IW.21-002/26 – Wspieranie aktywności sektora rybackiego w kierunku różnicowania działalności gospodarczej",
+      "url": "https://swietokrzyskalgr.eu/2026/11/03/fedr-03-01-iw-21-002-26/",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Planowany nabór 04.12–21.12.2026. Wnioskodawcy: użytkownicy obwodów rybackich, podmioty prowadzące chów lub hodowlę i rybacy; obejmuje planowanie biznesowe i rozwój produkcji. WOD2021, ocena RLGD i decyzja ARiMR. Nie jest potwierdzoną pomocą pierwszego zakupu; sprawdzić warunki dla następców, budżet, gminy LSR i prawa.",
+      "foundBy": "pl-swietokrzyskie-entry",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Przygotowano zapytania dla województw; oferty i przepisy pozostają kandydatami do sprawdzenia, bez dodawania opublikowanych zasobów."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Odczytano strony instytucji lub operatorów; zasięg, terminy, prawa i ograniczenia zapisano przy kandydatach. Nie zakończono pełnej weryfikacji instrumentów."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "RESEARCHER",
+      "summary": "W tym wydaniu nie uwzględniono osobnej instrukcji ani naboru o zasięgu wojewódzkim. Trzy potwierdzone sprawy opisano na stronie krajowej."
+    }
+  ]
+}

@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 
 import { setResultLanguage } from "../public/result-description.js";
+import { LANGUAGES } from "../src/lib/language.ts";
 
 /** A unit-level attribute sink, not a browser or an assertion about a screen reader's voice. */
 function row() {
@@ -22,7 +23,7 @@ function row() {
   return { nodes, querySelector: (selector: string) => nodes.get(selector) ?? null };
 }
 
-for (const language of ["en", "es", "de", "fr", "it", "pt", "nl"]) {
+for (const language of new Set([...LANGUAGES, "de", "fr", "it", "nl"])) {
   test(`${language}: a live result labels source prose without changing translated interface labels`, () => {
     const result = row();
     setResultLanguage(result, { meta: { language } });

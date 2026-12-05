@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "country-snapshot",
+  "edition": "2026",
+  "country": "PL",
+  "officialName": "Polska",
+  "published": "2026-12-05",
+  "summary": "Sprawdź, jak przejąć umowę użytkowania obwodu rybackiego, zmienić dane statku w rejestrze i wystąpić o licencję połowową.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "5 grudnia 2026 r. sprawdzono przepisy o przejęciu umowy użytkowania obwodu rybackiego oraz strony inspektoratu o zmianie wpisu statku i wydaniu licencji połowowej. Pozostałe zezwolenia, warunki naborów, szkolenia i przejęcia gospodarstw akwakultury wymagają dalszego sprawdzenia.",
+    "methods": [
+      {
+        "method": "OFFICIAL_GAZETTE",
+        "detail": "https://eli.gov.pl/api/acts/DU/1985/91/text/U/D19850091Lj.pdf"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.gov.pl/web/girm/zmiana-wpisu-do-rejestru-statkow-rybackich"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.gov.pl/web/girm/licencje-polowowe"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "pl",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "chatgpt-pl",
+        "tool": "CHATGPT",
+        "model": "GPT-6",
+        "processedAt": "2026-12-05",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "pl-nastepstwo-prawne-obwodu-rybackiego",
+      "generatorId": "chatgpt-pl",
+      "name": "Przejęcie umowy użytkowania obwodu rybackiego",
+      "metaTitle": "Jak przejąć umowę użytkowania obwodu rybackiego",
+      "metaDescription": "Kto może przejąć umowę użytkowania obwodu rybackiego, do kogo złożyć wniosek i od kiedy liczy się dwumiesięczny termin.",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Państwowe Gospodarstwo Wodne Wody Polskie",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Art. 6e ustawy o rybactwie śródlądowym przewiduje, że następca prawny może przejąć prawa i obowiązki z umowy użytkowania obwodu rybackiego.",
+      "whoCanUseIt": "Następca prawny dotychczasowego użytkownika obwodu. Ustawa wymaga kwalifikacji i doświadczenia zawodowego w rybactwie oraz określa pozostałe warunki w art. 6e.",
+      "howToAccess": "Złóż wniosek o zmianę danych uprawnionego w umowie do dyrektora właściwego regionalnego zarządu gospodarki wodnej Wód Polskich. Zrób to niezwłocznie, najpóźniej w ciągu dwóch miesięcy od dnia, w którym dotychczasowy użytkownik przestał prowadzić gospodarkę rybacką.",
+      "accessUrl": "https://eli.gov.pl/api/acts/DU/1985/91/text/U/D19850091Lj.pdf",
+      "targetProfiles": ["SUCCESSOR"],
+      "languages": ["pl"],
+      "calls": [],
+      "notes": "Art. 6e obowiązuje w całej Polsce. Konkretny wniosek rozpatruje właściwy regionalny zarząd Wód Polskich. Przepis dotyczy praw i obowiązków z umowy o użytkowanie obwodu.",
+      "sources": [
+        {
+          "url": "https://eli.gov.pl/api/acts/DU/1985/91/text/U/D19850091Lj.pdf",
+          "title": "Ustawa z dnia 18 kwietnia 1985 r. o rybactwie śródlądowym",
+          "consultedOn": "2026-12-05",
+          "quotes": [
+            "Art. 6e. 1. Następca prawny uprawnionego do rybactwa",
+            "posiadający kwalifikacje i doświadczenie zawodowe w zakresie rybactwa",
+            "w okresie ostatnich 3 lat, przejmuje prawa i obowiązki wynikające z umowy",
+            "nie później jednak niż 2 miesiące po zaprzestaniu prowadzenia",
+            "do dyrektora regionalnego zarządu gospodarki wodnej Państwowego Gospodarstwa Wodnego Wody Polskie",
+            "zmian w zakresie oznaczenia uprawnionego do rybactwa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pl-zmiana-wpisu-statku-rybackiego",
+      "generatorId": "chatgpt-pl",
+      "name": "Zmiana danych statku w rejestrze statków rybackich",
+      "metaTitle": "Zmiana danych w rejestrze statków rybackich",
+      "metaDescription": "Gdzie zgłosić zmianę danych statku rybackiego i jakie dokumenty dołączyć do zgłoszenia.",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministerstwo Rolnictwa i Rozwoju Wsi",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Instrukcja zmiany danych w rejestrze statków rybackich, przydatna przy zmianie danych wpisanych do rejestru po przejęciu statku.",
+      "whoCanUseIt": "Właściciel statku rybackiego, którego dane wpisane do rejestru wymagają aktualizacji.",
+      "howToAccess": "Pobierz formularz wskazany na stronie inspektoratu. Zgłoszenie złóż do ministra właściwego do spraw rybołówstwa i dołącz dokumenty potwierdzające podane dane.",
+      "accessUrl": "https://www.gov.pl/web/girm/zmiana-wpisu-do-rejestru-statkow-rybackich",
+      "languages": ["pl"],
+      "calls": [],
+      "notes": "Inspektorat publikuje instrukcję dla rejestru krajowego. Zmiana wpisu i uzyskanie licencji połowowej to odrębne sprawy. Strona odsyła do starszego tekstu ustawy.",
+      "sources": [
+        {
+          "url": "https://www.gov.pl/web/girm/zmiana-wpisu-do-rejestru-statkow-rybackich",
+          "title": "Zmiana wpisu do rejestru statków rybackich",
+          "consultedOn": "2026-12-05",
+          "quotes": [
+            "Zgłoszenie zmian danych zawartych w Rejestrze Statków Rybackich składa się do minstra właściwego do spraw rybołówstwa",
+            "do zgłoszenia o zmianie danych zawartych w rejestrze statków rybackich dołącza się dokumenty potwierdzające dane zawarte we wniosku"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pl-licencja-polowowa",
+      "generatorId": "chatgpt-pl",
+      "name": "Wniosek o wydanie licencji połowowej",
+      "metaTitle": "Wniosek o licencję połowową w Polsce",
+      "metaDescription": "Kto składa wniosek o wydanie licencji połowowej, gdzie znaleźć formularz i do którego departamentu go skierować.",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministerstwo Rolnictwa i Rozwoju Wsi",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Instrukcja złożenia pierwszego wniosku o licencję połowową na statek rybacki.",
+      "whoCanUseIt": "Armator statku rybackiego, który ubiega się o wydanie licencji.",
+      "howToAccess": "Pobierz formularz ze strony urzędu obsługującego ministra właściwego do spraw rybołówstwa. Inspektorat wskazuje Departament Rybołówstwa Ministerstwa Rolnictwa i Rozwoju Wsi jako miejsce złożenia wniosku.",
+      "accessUrl": "https://www.gov.pl/web/girm/licencje-polowowe",
+      "languages": ["pl"],
+      "calls": [],
+      "notes": "Licencję wydaje minister właściwy do spraw rybołówstwa. Procedura jest krajowa. Strona inspektoratu odsyła do starszego tekstu ustawy.",
+      "sources": [
+        {
+          "url": "https://www.gov.pl/web/girm/licencje-polowowe",
+          "title": "Licencje połowowe",
+          "consultedOn": "2026-12-05",
+          "quotes": [
+            "Wniosek o wydanie licencji połowowej składa się na formularzu udostępnionym na stronie internetowej urzędu obsługującego ministra właściwego do spraw rybołowstwa.",
+            "Ministerstwo Rolnictwa i Rozwoju Wsi",
+            "Departament Rybołówstwa"
+          ]
+        },
+        {
+          "url": "https://eli.gov.pl/api/acts/DU/2024/243/text.html",
+          "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 9 lutego 2024 r. w sprawie ogłoszenia jednolitego tekstu ustawy o rybołówstwie morskim",
+          "consultedOn": "2026-12-05",
+          "quotes": ["Minister właściwy do spraw rybołówstwa na wniosek armatora statku rybackiego wydaje, w drodze decyzji, licencję"]
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "limitations": [
+    "Nie potwierdzono żadnego naboru dotyczącego pierwszego zakupu statku rybackiego.",
+    "Brak opisanych procedur przejęcia gospodarstwa akwakultury lub związanych z nim pozwoleń."
+  ],
+  "metaTitle": "Polska: obwody rybackie, rejestr statków i licencje",
+  "metaDescription": "Jak przejąć umowę użytkowania obwodu rybackiego, zaktualizować wpis w rejestrze statków lub złożyć wniosek o licencję połowową w Polsce."
+}
