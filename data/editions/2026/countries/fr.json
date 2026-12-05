@@ -1,0 +1,119 @@
+{
+  "schemaId": "country-snapshot",
+  "schemaVersion": "1.0.0",
+  "edition": "2026",
+  "country": "FR",
+  "published": "2026-12-05",
+  "officialName": "France",
+  "summary": "Deux formulaires officiels pour demander un permis de mise en exploitation d’un navire de pêche maritime ou réserver une capacité en métropole.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "Les deux fiches du portail Service Public Entreprendre ont été lues le 5 décembre 2026. La page de l’aide aquacole de Nouvelle-Aquitaine n’a pas pu être lue lors de la vérification. La recherche reste incomplète pour la pêche professionnelle en eau douce, l’aquaculture et les autres démarches régionales.",
+    "methods": [
+      {
+        "method": "WEB_SEARCH",
+        "detail": "Recherche du 5 décembre 2026 avec deux modèles indépendants"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://entreprendre.service-public.gouv.fr/vosdroits/R46003"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://entreprendre.service-public.gouv.fr/vosdroits/R45885"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "fr",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "chatgpt-fr-2026",
+        "tool": "CHATGPT",
+        "model": "GPT-6",
+        "processedAt": "2026-12-05",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "fr-demande-permis-mise-en-exploitation",
+      "name": "Permis de mise en exploitation d’un navire de pêche",
+      "metaTitle": "Permis de mise en exploitation d’un navire de pêche",
+      "metaDescription": "Accédez au formulaire officiel Cerfa 15595*01 pour demander un permis de mise en exploitation d’un navire de pêche maritime.",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministère chargé de l'agriculture — Direction de l'information légale et administrative",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Le formulaire Cerfa 15595*01 sert à demander un permis de mise en exploitation pour un navire de pêche maritime.",
+      "whoCanUseIt": "Les personnes qui demandent un permis de mise en exploitation pour un navire de pêche maritime.",
+      "howToAccess": "Ouvrez la fiche officielle et sélectionnez « Remplir le formulaire ».",
+      "accessUrl": "https://entreprendre.service-public.gouv.fr/vosdroits/R46003",
+      "languages": ["fr"],
+      "calls": [],
+      "notes": "Le formulaire est publié sur le portail national. La fiche indique une vérification le 30 novembre 2016 et ne précise pas les conditions applicables à la reprise d’un navire.",
+      "sources": [
+        {
+          "url": "https://entreprendre.service-public.gouv.fr/vosdroits/R46003",
+          "title": "Demande de permis de mise en exploitation (Pêche maritime)",
+          "consultedOn": "2026-12-05",
+          "quotes": [
+            "Demande de permis de mise en exploitation (Pêche maritime)",
+            "Cerfa 15595*01",
+            "Remplir le formulaire",
+            "Émetteur du formulaire administratif : Ministère chargé de l'agriculture",
+            "Vérifié le 30 novembre 2016"
+          ]
+        }
+      ],
+      "generatorId": "chatgpt-fr-2026"
+    },
+    {
+      "id": "fr-reservation-capacite-permis-exploitation",
+      "name": "Réserver une capacité de pêche maritime en métropole",
+      "metaTitle": "Réserver une capacité de pêche maritime en métropole",
+      "metaDescription": "Accédez au formulaire Cerfa 15730*04 et voyez à quel service l’envoyer pour réserver une capacité de pêche maritime en métropole.",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministère chargé de l'agriculture — Direction de l'information légale et administrative",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Le formulaire Cerfa 15730*04 sert à demander une réservation de capacité en vue d’un permis de mise en exploitation pour la pêche maritime en métropole.",
+      "whoCanUseIt": "Les personnes qui souhaitent réserver une capacité pour demander un permis de mise en exploitation en France métropolitaine.",
+      "howToAccess": "Ouvrez la fiche officielle et sélectionnez « Remplir le formulaire ». Transmettez-le à la DDTM, à la DML ou à la DIRM du port d’immatriculation du navire, selon les indications de la fiche.",
+      "accessUrl": "https://entreprendre.service-public.gouv.fr/vosdroits/R45885",
+      "languages": ["fr"],
+      "calls": [],
+      "notes": "Le formulaire est publié sur le portail national et concerne la métropole. Le destinataire dépend du port d’immatriculation. La fiche indique une vérification le 20 mai 2022 et ne précise pas les règles de transfert des droits de pêche.",
+      "sources": [
+        {
+          "url": "https://entreprendre.service-public.gouv.fr/vosdroits/R45885",
+          "title": "Demande de réservation de capacité pour un permis de mise en exploitation (pêche maritime en métropole)",
+          "consultedOn": "2026-12-05",
+          "quotes": [
+            "Demande de réservation de capacité pour un permis de mise en exploitation (pêche maritime en métropole)",
+            "Cerfa 15730*04",
+            "À transmettre à la DDTM ou DML ou DIRM du port d'immatriculation du navire",
+            "Remplir le formulaire",
+            "Vérifié le 20 mai 2022"
+          ]
+        }
+      ],
+      "generatorId": "chatgpt-fr-2026"
+    }
+  ],
+  "news": [],
+  "limitations": [
+    "Les deux fiches portent sur des demandes administratives. Elles ne décrivent pas les règles de transfert des droits de pêche lors de la reprise d’un navire.",
+    "L’édition ne documente pas encore de démarche pour la pêche professionnelle en eau douce ni pour l’aquaculture en France."
+  ],
+  "metaTitle": "Pêche maritime en France : permis et capacité",
+  "metaDescription": "Consultez les formulaires officiels pour demander un permis de mise en exploitation d’un navire de pêche maritime ou réserver une capacité en métropole."
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "FR",
+    "region": "bretagne"
+  },
+  "language": "fr",
+  "updatedOn": "2026-12-05",
+  "context": ["La recherche dans la région Bretagne ne prouve pas encore l'existence d'un service régional de transmission d'activité."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "fr-bretagne-capture",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Bretagne FEAMPA première installation pêche professionnelle navire"
+    },
+    {
+      "id": "fr-bretagne-aqua",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Bretagne aquaculture conchyliculture cession autorisation installation"
+    },
+    {
+      "id": "fr-bretagne-entry",
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
+      "query": "Bretagne aide formation transmission entreprise pêche"
+    }
+  ],
+  "leads": [
+    {
+      "id": "fr-bretagne-installation-jeunes",
+      "name": "Installation des jeunes pêcheurs",
+      "url": "https://www.bretagne.bzh/aides/fiches/installation-des-jeunes-pecheurs/",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "TA 1.1.2.1: première acquisition d'un navire d'occasion, personnes de 40 ans ou moins ou sociétés détenues par ces personnes; date limite affichée 31 décembre 2027. Vérifier dossier et disponibilité, conditions détaillées et droits: mentions légales du même hôte lues sans permission explicite de reproduction.",
+      "foundBy": "fr-bretagne-entry",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Préparation de la recherche par région; aucun nouveau dispositif n'est admis avant la vérification des droits de réutilisation et des critères."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Recherche ciblée et récupération de pages officielles; les limites de lecture, de droits et de couverture sont indiquées par piste. Aucun dispositif admis dans l'édition."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "Aucun des dossiers vérifiés pour cette édition n’a donné lieu à une fiche propre à cette région."
+    }
+  ]
+}
