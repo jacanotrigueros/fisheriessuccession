@@ -24,10 +24,11 @@ import {
   view,
 } from "../lib/corpus.ts";
 import { counted, editionNamed, words } from "../lib/words.ts";
-import { dateIn } from "../lib/language.ts";
+import { asLanguage, dateIn } from "../lib/language.ts";
 import { goatCounterEndpoint } from "../../goatcounter.config.mjs";
 import { reportEndpoint } from "../../reporting.config.mjs";
 import { snippet } from "../lib/snippet.ts";
+import { founderStory } from "../lib/founder-story.ts";
 
 export function getStaticPaths() {
   const europe = euTerritory();
@@ -59,8 +60,12 @@ const evidence = country
 const sourceCount = new Set(evidence.map(({ url }) => url)).size;
 const quoteCount = evidence.reduce((total, { quotes }) => total + quotes.length, 0);
 
+const story = founderStory[asLanguage(language)];
+
 const sections = [
   { id: "overview", label: text.overviewTitle },
+  { id: "behind", label: story.personalTitle },
+  { id: "free-access", label: story.freeTitle },
   { id: "method", label: text.methodTitle },
   { id: "contact", label: text.contactTitle2 },
   { id: "privacy", label: text.privacyTitle },
@@ -98,6 +103,25 @@ const sections = [
           not say who keeps it is asking to be taken for an official one. */}
         <h3 class="mt-7 text-xl font-bold">{text.stewardshipTitle}</h3>
         <p class="mt-3">{text.stewardshipLead}</p>
+      </section>
+
+      {/* The person, then why reading costs nothing: the founder's own words, shared with FarmSuccession. */}
+      <section class="border-t border-line py-8" aria-labelledby="behind">
+        <h2 id="behind" class="scroll-mt-6 text-2xl font-bold">
+          {story.personalTitle}
+        </h2>
+        {story.personal.map((paragraph) => (
+          <p class="mt-3">{paragraph}</p>
+        ))}
+      </section>
+
+      <section class="border-t border-line py-8" aria-labelledby="free-access">
+        <h2 id="free-access" class="scroll-mt-6 text-2xl font-bold">
+          {story.freeTitle}
+        </h2>
+        {story.free.map((paragraph) => (
+          <p class="mt-3">{paragraph}</p>
+        ))}
       </section>
 
       <section class="border-t border-line py-8" aria-labelledby="method">
