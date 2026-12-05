@@ -21,6 +21,7 @@ import PageHeader from "../components/PageHeader.astro";
 import PageIndex from "../components/PageIndex.astro";
 import CountryCards from "../components/CountryCards.astro";
 import AquaticEuropeFigures from "../components/AquaticEuropeFigures.astro";
+import CountryFigures from "../components/CountryFigures.astro";
 import RecordLinks from "../components/RecordLinks.astro";
 import TerritoryCard from "../components/TerritoryCard.astro";
 import TerritoryDisclosure from "../components/TerritoryDisclosure.astro";
@@ -46,7 +47,8 @@ import {
 } from "../lib/corpus.ts";
 import { GOALS, isFirstEstablishmentAid } from "../lib/goals.ts";
 import { flagOf, ICON } from "../lib/icons.ts";
-import { dateIn } from "../lib/language.ts";
+import { asLanguage, dateIn } from "../lib/language.ts";
+import { fishingFigures, olderShare, youngerShare } from "../lib/fishing-figures.ts";
 import { kindLabel } from "../lib/vocabulary.ts";
 import { counted, editionNamed, formIndex, type Forms, words } from "../lib/words.ts";
 import { queryFromState, searchPath, searchUrl } from "../../public/search-scope.js";
@@ -70,6 +72,25 @@ const name = territory.data.officialName;
 const country = territory.layer.level === "EU" ? "" : territory.layer.country;
 /** A country speaks of itself as a country: what it runs is national, not "its own layer". */
 const isCountry = territory.layer.level === "COUNTRY";
+const context = territory.data.schemaId === "country-snapshot" ? territory.data.countryContext : undefined;
+const figuresText = fishingFigures[asLanguage(language)];
+/** Whole percentages read best, but a share under a tenth needs its decimal: 0.7 % is not 1 %. */
+const headlinePercent = {
+  format: (share: number) => new Intl.NumberFormat(locale, { style: "percent", maximumFractionDigits: share < 0.1 ? 1 : 0 }).format(share),
+};
+/** Two figures a reader takes in at once, each beside the EU's, with the chart and its source a link away. */
+const keyFigures = context && {
+  title: figuresText.keyFigures.replace("{country}", name).replace("{year}", String(context.workforce.year)),
+  figures: [
+    { share: olderShare, label: figuresText.olderShare },
+    { share: youngerShare, label: figuresText.youngerShare },
+  ].map(({ share, label }) => ({
+    value: headlinePercent.format(share(context.workforce)),
+    label,
+    europe:
+      context.workforce.europe && figuresText.europeAverage.replace("{value}", headlinePercent.format(share(context.workforce.europe))),
+  })),
+};
 /**
  * The territories under this one. A region's grouping is not written on the region — a region is a
  * country and a slug, and which grouping it belongs to is the catalogue's business — so it is read from
@@ -193,6 +214,7 @@ const sections = [
     ? [{ id: "aquatic-context", label: language === "es" ? "Pesca y acuicultura en cifras" : "Fishing and aquaculture in figures" }]
     : []),
   ...(isEurope ? [{ id: "countries", label: text.euCountriesTitle }] : []),
+  ...(context ? [{ id: "country-context", label: figuresText.title }] : []),
   ...(territory.data.news.some((item) => !item.resourceIds?.length) ? [{ id: "news", label: text.newsTitle }] : []),
 ];
 
@@ -387,6 +409,26 @@ const reportQuery = new URLSearchParams({ type: "missing", territory: name, from
         </p>
       )}
     </div>
+    {keyFigures && (
+      <div class="mt-8 max-w-3xl" data-key-figures>
+        <p class="font-bold">{keyFigures.title}</p>
+        <p class="mt-1">{figuresText.ageOfWorkers}</p>
+        <ul class="mt-2 grid gap-3 sm:grid-cols-2">
+          {keyFigures.figures.map(({ value, label, europe }) => (
+            <li class="card p-4">
+              <strong class="block text-3xl text-brand tabular-nums">{value}</strong>
+              <span class="mt-1 block">{label}</span>
+              {europe && <span class="mt-1 block text-muted">{europe}</span>}
+            </li>
+          ))}
+        </ul>
+        <p class="mt-2">
+          <a class="inline-flex min-h-(--spacing-target) items-center underline" href="#country-context">
+            {figuresText.seeChart}
+          </a>
+        </p>
+      </div>
+    )}
     {!isEurope && !isCountry && !inheritedFirst && (
       <div class="mt-8 rounded-lg bg-page p-5">
         <ul class="grid gap-4 sm:grid-cols-2" aria-label={text.statsLabel}>
@@ -588,6 +630,8 @@ const reportQuery = new URLSearchParams({ type: "missing", territory: name, from
       </section>
     </>
   )}
+
+  {context && <CountryFigures context={context} language={language} locale={locale} name={name} />}
 
   <StandaloneNews items={territory.data.news} language={language} locale={locale} />
 

@@ -115,5 +115,47 @@
     "L’édition ne documente pas encore de démarche pour la pêche professionnelle en eau douce ni pour l’aquaculture en France."
   ],
   "metaTitle": "Pêche maritime en France : permis et capacité",
-  "metaDescription": "Consultez les formulaires officiels pour demander un permis de mise en exploitation d’un navire de pêche maritime ou réserver une capacité en métropole."
+  "metaDescription": "Consultez les formulaires officiels pour demander un permis de mise en exploitation d’un navire de pêche maritime ou réserver une capacité en métropole.",
+  "countryContext": {
+    "consultedOn": "2026-12-05",
+    "workforce": {
+      "year": 2023,
+      "employed": 11625,
+      "upTo14": 0,
+      "from15To24": 1218,
+      "from25To39": 3590,
+      "from40To64": 6183,
+      "atLeast65": 440,
+      "unknown": 194,
+      "sourceUrl": "https://stecf.jrc.ec.europa.eu/documents/d/stecf/stecf_25-13_data",
+      "reportUrl": "https://stecf.jrc.ec.europa.eu/documents/d/stecf/stecf_25-13",
+      "europe": {
+        "year": 2023,
+        "employed": 121668,
+        "upTo14": 77,
+        "from15To24": 4376,
+        "from25To39": 27158,
+        "from40To64": 75385,
+        "atLeast65": 10183,
+        "unknown": 4489,
+        "sourceUrl": "https://stecf.jrc.ec.europa.eu/documents/d/stecf/stecf_25-13_data"
+      }
+    },
+    "fleet": {
+      "year": 2025,
+      "vessels": 5856,
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_fleet_alt?lang=en&time=2025&unit=NR&tonnage=TOTAL&length=TOTAL&age=TOTAL&geo=FR"
+    },
+    "aquaculture": {
+      "year": 2024,
+      "tonnes": 181434,
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_aq2a?lang=en&time=2024&unit=TLW&fishreg=0&species=F00&aquaenv=TOTAL&aquameth=TOTAL&geo=FR",
+      "europe": {
+        "year": 2024,
+        "tonnes": 1009334,
+        "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_aq2a?lang=en&time=2024&unit=TLW&fishreg=0&species=F00&aquaenv=TOTAL&aquameth=TOTAL&geo=EU27_2020",
+        "flag": "IMPUTED"
+      }
+    }
+  }
 }

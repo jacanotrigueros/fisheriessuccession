@@ -212,5 +212,47 @@
     "No se han revisado los censos de flota."
   ],
   "metaTitle": "Pesca profesional en España: ayudas, permisos y títulos",
-  "metaDescription": "Permisos y registro de barcos, traspaso de cultivos marinos, títulos de pesca y ayudas para comprar el primer barco en España."
+  "metaDescription": "Permisos y registro de barcos, traspaso de cultivos marinos, títulos de pesca y ayudas para comprar el primer barco en España.",
+  "countryContext": {
+    "consultedOn": "2026-12-05",
+    "workforce": {
+      "year": 2023,
+      "employed": 29964,
+      "upTo14": 0,
+      "from15To24": 723,
+      "from25To39": 8768,
+      "from40To64": 18387,
+      "atLeast65": 222,
+      "unknown": 1864,
+      "sourceUrl": "https://stecf.jrc.ec.europa.eu/documents/d/stecf/stecf_25-13_data",
+      "reportUrl": "https://stecf.jrc.ec.europa.eu/documents/d/stecf/stecf_25-13",
+      "europe": {
+        "year": 2023,
+        "employed": 121668,
+        "upTo14": 77,
+        "from15To24": 4376,
+        "from25To39": 27158,
+        "from40To64": 75385,
+        "atLeast65": 10183,
+        "unknown": 4489,
+        "sourceUrl": "https://stecf.jrc.ec.europa.eu/documents/d/stecf/stecf_25-13_data"
+      }
+    },
+    "fleet": {
+      "year": 2025,
+      "vessels": 8324,
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_fleet_alt?lang=en&time=2025&unit=NR&tonnage=TOTAL&length=TOTAL&age=TOTAL&geo=ES"
+    },
+    "aquaculture": {
+      "year": 2024,
+      "tonnes": 246137,
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_aq2a?lang=en&time=2024&unit=TLW&fishreg=0&species=F00&aquaenv=TOTAL&aquameth=TOTAL&geo=ES",
+      "europe": {
+        "year": 2024,
+        "tonnes": 1009334,
+        "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_aq2a?lang=en&time=2024&unit=TLW&fishreg=0&species=F00&aquaenv=TOTAL&aquameth=TOTAL&geo=EU27_2020",
+        "flag": "IMPUTED"
+      }
+    }
+  }
 }

@@ -566,143 +566,6 @@ export interface NewsItem {
 }
 export interface EuIdentity {
   schemaId: "eu-snapshot";
-  memberStates?: MemberStates;
-}
-/**
- * Optional legacy comparison table from the shared format. Fisheries editions do not use it.
- */
-export interface MemberStates {
-  /**
-   * Day the Eurostat API was read.
-   */
-  consultedOn: string;
-  /**
-   * One row per documented EU member state.
-   *
-   * @minItems 1
-   */
-  countries: [
-    {
-      /**
-       * ISO 3166-1 alpha-2, uppercase (Greece is GR, not Eurostat's EL).
-       */
-      country: string;
-      succession: Succession;
-      land: Land;
-    },
-    ...{
-      /**
-       * ISO 3166-1 alpha-2, uppercase (Greece is GR, not Eurostat's EL).
-       */
-      country: string;
-      succession: Succession;
-      land: Land;
-    }[]
-  ];
-}
-/**
- * Legacy observations grouped by the age of the person in charge.
- */
-export interface Succession {
-  /**
-   * Reference year of the reported observations.
-   */
-  year: number;
-  /**
-   * Total units covered by the age table, across all ages.
-   */
-  holdings: number;
-  /**
-   * Units with a manager under 25.
-   */
-  under25: number;
-  /**
-   * Units with a manager aged 25 to 34.
-   */
-  from25To34: number;
-  /**
-   * Units with a manager aged 35 to 39.
-   */
-  from35To39: number;
-  /**
-   * Units with a manager aged 65 or over.
-   */
-  atLeast65: number;
-  sourceUrl: HttpsUrl;
-  /**
-   * Eurostat's status flag on the observation, when it has one: an estimate (imputed) or a provisional figure. Absent when the observation is final.
-   */
-  flag?: "IMPUTED" | "PROVISIONAL";
-  /**
-   * The same age table for the EU-27 aggregate and year, so a country's shares can be read against Europe's.
-   */
-  europe?: {
-    /**
-     * Reference year of the reported observations.
-     */
-    year: number;
-    /**
-     * Total units covered by the age table, across all ages.
-     */
-    holdings: number;
-    /**
-     * Units with a manager under 25.
-     */
-    under25: number;
-    /**
-     * Units with a manager aged 25 to 34.
-     */
-    from25To34: number;
-    /**
-     * Units with a manager aged 35 to 39.
-     */
-    from35To39: number;
-    /**
-     * Units with a manager aged 65 or over.
-     */
-    atLeast65: number;
-    sourceUrl: HttpsUrl;
-    /**
-     * Eurostat's status flag on the observation, when it has one: an estimate (imputed) or a provisional figure. Absent when the observation is final.
-     */
-    flag?: "IMPUTED" | "PROVISIONAL";
-  };
-}
-/**
- * Utilised agricultural area from the farm structure survey.
- */
-export interface Land {
-  /**
-   * Reference year of the reported observations.
-   */
-  year: number;
-  /**
-   * Published utilised agricultural area in hectares.
-   */
-  hectares: number;
-  sourceUrl: HttpsUrl;
-  /**
-   * Eurostat's status flag on the observation, when it has one: an estimate (imputed) or a provisional figure. Absent when the observation is final.
-   */
-  flag?: "IMPUTED" | "PROVISIONAL";
-  /**
-   * The EU-27's utilised agricultural area for the same year, so the countries can be read against Europe's total.
-   */
-  europe?: {
-    /**
-     * Reference year of the reported observation.
-     */
-    year: number;
-    /**
-     * Published utilised agricultural area of the EU-27 in hectares.
-     */
-    hectares: number;
-    sourceUrl: HttpsUrl;
-    /**
-     * Eurostat's status flag on the observation, when it has one.
-     */
-    flag?: "IMPUTED" | "PROVISIONAL";
-  };
 }
 export interface CountryIdentity {
   schemaId: "country-snapshot";
@@ -721,35 +584,144 @@ export interface CountryIdentity {
   countryContext?: CountryContext;
 }
 /**
- * Legacy optional observations from the shared format. Fisheries editions do not use this table.
+ * Dated national observations shown as "fishing in figures": who works in the fishing fleet by age, how many vessels it has and how much the country farms. Each keeps the URL of the exact table it was read from.
  */
 export interface CountryContext {
   consultedOn: IsoDate;
-  land: Land;
   /**
-   * Gross value added and gross domestic product from annual national accounts at current prices.
+   * Employment in the fishing fleet by age group, from the Member States submissions to the EU social data call, as published by STECF. It counts everyone working on board, not only owners.
    */
-  economy: {
+  workforce: {
     /**
-     * Reference year of the reported observations.
+     * Reference year of the reported observation.
      */
     year: number;
     /**
-     * Gross value added of crop and animal production (NACE A01), in million euros. Forestry and fishing are left out: fishing is another project's subject.
+     * People employed in the fishing fleet in the reference year, across all ages including those whose age was not reported. The denominator of every share.
      */
-    sectorValueAdded: number;
+    employed: number;
     /**
-     * Gross domestic product at market prices, in million euros.
+     * People aged 14 or under.
      */
-    gdp: number;
-    sectorSourceUrl: HttpsUrl;
-    gdpSourceUrl: HttpsUrl;
+    upTo14: number;
+    /**
+     * People aged 15 to 24.
+     */
+    from15To24: number;
+    /**
+     * People aged 25 to 39.
+     */
+    from25To39: number;
+    /**
+     * People aged 40 to 64.
+     */
+    from40To64: number;
+    /**
+     * People aged 65 or over.
+     */
+    atLeast65: number;
+    /**
+     * People whose age the Member State did not report.
+     */
+    unknown: number;
+    sourceUrl: HttpsUrl;
+    /**
+     * The STECF report that analyses the table.
+     */
+    reportUrl: string;
+    /**
+     * The same table summed over every Member State that reported, so a country can be read against Europe.
+     */
+    europe?: {
+      /**
+       * Reference year of the reported observation.
+       */
+      year: number;
+      /**
+       * People employed in the fishing fleet in the reference year, across all ages including those whose age was not reported. The denominator of every share.
+       */
+      employed: number;
+      /**
+       * People aged 14 or under.
+       */
+      upTo14: number;
+      /**
+       * People aged 15 to 24.
+       */
+      from15To24: number;
+      /**
+       * People aged 25 to 39.
+       */
+      from25To39: number;
+      /**
+       * People aged 40 to 64.
+       */
+      from40To64: number;
+      /**
+       * People aged 65 or over.
+       */
+      atLeast65: number;
+      /**
+       * People whose age the Member State did not report.
+       */
+      unknown: number;
+      sourceUrl: HttpsUrl;
+    };
+  };
+  /**
+   * Vessels in the national fishing fleet register.
+   */
+  fleet: {
+    /**
+     * Reference year of the reported observation.
+     */
+    year: number;
+    /**
+     * Number of vessels in the fleet register at the end of the year.
+     */
+    vessels: number;
+    sourceUrl: HttpsUrl;
     /**
      * Eurostat's status flag on the observation, when it has one: an estimate (imputed) or a provisional figure. Absent when the observation is final.
      */
     flag?: "IMPUTED" | "PROVISIONAL";
   };
-  succession: Succession;
+  /**
+   * Production from aquaculture, excluding hatcheries and nurseries, all species, environments and methods.
+   */
+  aquaculture: {
+    /**
+     * Reference year of the reported observation.
+     */
+    year: number;
+    /**
+     * Tonnes live weight, rounded to the tonne.
+     */
+    tonnes: number;
+    sourceUrl: HttpsUrl;
+    /**
+     * Eurostat's status flag on the observation, when it has one: an estimate (imputed) or a provisional figure. Absent when the observation is final.
+     */
+    flag?: "IMPUTED" | "PROVISIONAL";
+    /**
+     * The EU-27's production for the same year.
+     */
+    europe?: {
+      /**
+       * Reference year of the reported observation.
+       */
+      year: number;
+      /**
+       * Tonnes live weight, rounded to the tonne.
+       */
+      tonnes: number;
+      sourceUrl: HttpsUrl;
+      /**
+       * Eurostat's status flag on the observation, when it has one: an estimate (imputed) or a provisional figure. Absent when the observation is final.
+       */
+      flag?: "IMPUTED" | "PROVISIONAL";
+    };
+  };
 }
 export interface HubIdentity {
   schemaId: "hub-snapshot";

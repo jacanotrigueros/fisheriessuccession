@@ -1,0 +1,143 @@
+---
+/**
+ * "Fishing in figures": the age of the people working in the fishing fleet, drawn beside the EU, then the
+ * fleet register and aquaculture output, each with its year and a link to the table a reader can open.
+ *
+ * The fisheries counterpart of FarmSuccession's CountryContext. The age bars share one scale from zero on
+ * every country page, every value is written out so the bars are never the only way to read it, and the
+ * figures say who worked on board in the reference year; they are not a score of succession.
+ *
+ * The exact API or data-file URL stays on each figure as `data-source` for anybody auditing the number.
+ */
+import Fold from "./Fold.astro";
+import type { CountryContext } from "../../../src/types/edition.ts";
+import { fishingFigures, olderShare, youngerShare } from "../lib/fishing-figures.ts";
+import { asLanguage, dateIn } from "../lib/language.ts";
+import { words } from "../lib/words.ts";
+
+type Props = { context: CountryContext; language: string; locale: string; name: string };
+const { context, language, locale, name } = Astro.props;
+const { workforce, fleet, aquaculture } = context;
+const labels = fishingFigures[asLanguage(language)];
+const text = words(language);
+const percent = new Intl.NumberFormat(locale, { style: "percent", minimumFractionDigits: 1, maximumFractionDigits: 1 });
+const whole = new Intl.NumberFormat(locale, { maximumFractionDigits: 0 });
+
+/** One scale for every country page, so a bar on /pt/ and a bar on /nl/ can be compared by eye. */
+const SCALE = 0.6;
+const width = (share: number) => Math.min(100, (share / SCALE) * 100).toFixed(1);
+
+/** Eurostat's data browser speaks English, French and German; every other page opens the English table. */
+const browserLanguage = ["fr", "de"].includes(language) ? language : "en";
+const tableOf = (apiUrl: string) => {
+  const code = new URL(apiUrl).pathname.split("/").pop();
+  return `https://ec.europa.eu/eurostat/databrowser/view/${code}/default/table?lang=${browserLanguage}`;
+};
+const flagged = (flag?: string) => (flag === "IMPUTED" ? labels.imputed : flag === "PROVISIONAL" ? labels.provisional : undefined);
+
+const europe = workforce.europe;
+const bands = [
+  { label: labels.olderShare, share: olderShare },
+  { label: labels.youngerShare, share: youngerShare },
+].map(({ label, share }) => ({
+  label,
+  rows: [
+    { who: name, value: share(workforce), country: true },
+    ...(europe ? [{ who: labels.europe, value: share(europe), country: false }] : []),
+  ],
+}));
+const tick = new Intl.NumberFormat(locale, { style: "percent", maximumFractionDigits: 0 });
+const ticks = [0, SCALE / 2, SCALE].map((value) => tick.format(value));
+/** Said only where it matters: a few unrecorded ages change no reading, an eighth of the table does. */
+const unknownShare = workforce.unknown / workforce.employed;
+---
+
+<section class="band wrap border-t border-line py-12" aria-labelledby="country-context" data-pagefind-ignore>
+  <Fold>
+    <h2 slot="heading" id="country-context" class="scroll-mt-6 text-2xl font-bold" tabindex="-1">
+      {labels.title}
+    </h2>
+    <dl class="mt-4 grid gap-3 lg:grid-cols-2">
+      <div class="card min-w-0 p-4 lg:col-span-2" data-source={workforce.sourceUrl}>
+        <dt class="font-bold">{labels.ageOfWorkers}</dt>
+        <dd class="mt-3 grid gap-6 sm:grid-cols-2">
+          {bands.map(({ label, rows }) => (
+            <div>
+              <p class="font-bold">{label}</p>
+              <ul class="mt-2 grid gap-3">
+                {rows.map(({ who, value, country }) => (
+                  <li>
+                    <span class="flex items-baseline justify-between gap-3">
+                      <span class="min-w-0">{who}</span>
+                      <strong class="whitespace-nowrap tabular-nums">{percent.format(value)}</strong>
+                    </span>
+                    {/* An SVG sets its width as an attribute: the site's content policy allows no inline style. */}
+                    <svg class="mt-1 block h-4 w-full" viewBox="0 0 100 4" preserveAspectRatio="none" aria-hidden="true">
+                      <rect width="100" height="4" rx="0.5" class="fill-page" />
+                      <rect width={width(value)} height="4" rx="0.5" class:list={[country ? "fill-brand" : "fill-reference"]} />
+                    </svg>
+                  </li>
+                ))}
+              </ul>
+              <p class="mt-1 flex justify-between text-muted tabular-nums" aria-hidden="true">
+                {ticks.map((value) => (
+                  <span>{value}</span>
+                ))}
+              </p>
+            </div>
+          ))}
+        </dd>
+        <dd class="mt-3" data-year={workforce.year}>
+          {workforce.year}
+        </dd>
+        {unknownShare >= 0.05 && <dd class="mt-1">{labels.unknown.replace("{value}", percent.format(unknownShare))}</dd>}
+        <dd class="mt-1 max-w-3xl text-muted">{labels.note}</dd>
+        <dd class="flex flex-wrap gap-x-4">
+          <a class="inline-flex min-h-(--spacing-target) items-center underline" href={workforce.sourceUrl}>
+            {labels.workforceSource}
+          </a>
+          <a class="inline-flex min-h-(--spacing-target) items-center underline" href={workforce.reportUrl}>
+            {labels.report}
+          </a>
+        </dd>
+      </div>
+      <div class="card min-w-0 p-4" data-source={fleet.sourceUrl}>
+        <dt class="font-bold">{labels.fleet}</dt>
+        <dd class="mt-2 text-2xl font-bold text-brand tabular-nums">{labels.vessels.replace("{value}", whole.format(fleet.vessels))}</dd>
+        <dd data-year={fleet.year}>
+          {fleet.year}
+          {flagged(fleet.flag) && ` · ${flagged(fleet.flag)}`}
+        </dd>
+        <dd>
+          <a class="inline-flex min-h-(--spacing-target) items-center underline" href={tableOf(fleet.sourceUrl)}>
+            {labels.fleetSource}
+          </a>
+        </dd>
+      </div>
+      <div class="card min-w-0 p-4" data-source={aquaculture.sourceUrl}>
+        <dt class="font-bold">{labels.aquaculture}</dt>
+        <dd class="mt-2 text-2xl font-bold text-brand tabular-nums">
+          {labels.tonnes.replace("{value}", whole.format(aquaculture.tonnes))}
+        </dd>
+        <dd data-year={aquaculture.year}>
+          {aquaculture.year}
+          {flagged(aquaculture.flag) && ` · ${flagged(aquaculture.flag)}`}
+        </dd>
+        {aquaculture.europe && (
+          <dd class="text-muted">
+            {labels.europe27}: {labels.tonnes.replace("{value}", whole.format(aquaculture.europe.tonnes))}
+            {flagged(aquaculture.europe.flag) && ` · ${flagged(aquaculture.europe.flag)}`}
+          </dd>
+        )}
+        <dd>
+          <a class="inline-flex min-h-(--spacing-target) items-center underline" href={tableOf(aquaculture.sourceUrl)}>
+            {labels.aquacultureSource}
+          </a>
+        </dd>
+      </div>
+    </dl>
+    <p class="mt-2 text-muted">
+      Eurostat · STECF · {text.recordedOn} <time datetime={context.consultedOn}>{dateIn(context.consultedOn, locale)}</time>
+    </p>
+  </Fold>
+</section>
