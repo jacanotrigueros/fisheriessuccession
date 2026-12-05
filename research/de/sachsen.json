@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "DE",
+    "region": "sachsen"
+  },
+  "language": "de",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Für Sachsen ist noch nicht nachgewiesen, welche öffentlichen Stellen eine gewerbliche Fischereiübernahme oder Aquakulturzulassung entscheiden."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "de-sachsen-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Sachsen Erwerbsfischerei Betriebserwerb Fischereirechte Genehmigung"
+    },
+    {
+      "id": "de-sachsen-farm",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Sachsen EMFAF Aquakultur Förderung Übernahme Fischzucht"
+    },
+    {
+      "id": "de-sachsen-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Sachsen berufliche Fischerei Ausbildung Jungfischer Förderung"
+    }
+  ],
+  "leads": [
+    {
+      "id": "de-sn-auf-2023",
+      "name": "Förderrichtlinie Aquakultur und Fischerei – FRL AuF/2023",
+      "url": "https://www.recht.sachsen.de/vorschrift/20036",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "reason": "Sächsische Förderrichtlinie auf dem amtlichen Rechtsportal geprüft. Amtlicher Gesetzes- oder Richtlinientext laut Quellenprüfung.",
+      "foundBy": "de-sachsen-farm",
+      "checkedOn": "2026-12-05",
+      "resourceId": "sachsen-aquakultur-foerderung-neueinsteiger"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Recherchepläne für die Bundesländer angelegt; keine Quelle ohne Prüfung des geltenden Verfahrens und der Nutzungsbedingungen als Datensatz zugelassen."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Gezielte Recherche amtlicher Seiten; vollständige Instrumenten- und Rechteprüfung offen, keine Aufnahme in die Ausgabe."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "Sächsische Förderrichtlinie auf dem amtlichen Rechtsportal geprüft. Der Eintrag sachsen-aquakultur-foerderung-neueinsteiger wurde mit den am 5. Dezember im Original bestätigten Zitaten in die Ausgabe aufgenommen."
+    }
+  ]
+}

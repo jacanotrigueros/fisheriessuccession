@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "DE",
+    "region": "schleswig-holstein"
+  },
+  "language": "de",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Für Schleswig-Holstein ist noch nicht nachgewiesen, welche öffentlichen Stellen eine gewerbliche Fischereiübernahme oder Aquakulturzulassung entscheiden."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "de-schleswig-holstein-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Schleswig-Holstein Erwerbsfischerei Betriebserwerb Fischereirechte Genehmigung"
+    },
+    {
+      "id": "de-schleswig-holstein-farm",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Schleswig-Holstein EMFAF Aquakultur Förderung Übernahme Fischzucht"
+    },
+    {
+      "id": "de-schleswig-holstein-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Schleswig-Holstein berufliche Fischerei Ausbildung Jungfischer Förderung"
+    }
+  ],
+  "leads": [
+    {
+      "id": "de-sh-first-vessel",
+      "name": "Investitionen in der Kutter-, Küsten- und Binnenfischerei",
+      "url": "https://www.schleswig-holstein.de/DE/fachinhalte/F/fischerei/foerderung_fischereibetriebe_1",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "LLnL Dezernat 30; Antragstellung laut Seite bis auf Weiteres ohne festen Stichtag. Verfügbares Budget für Ersterwerb 1.428.571 EUR, kein individueller Betrag. Vor Antrag Abstimmung mit Bewilligungsbehörde. Impressum beschränkt Vervielfältigung auf privaten Gebrauch und verlangt sonst schriftliche Zustimmung; keine Veröffentlichung ohne Klärung. Richtlinie und Mittelverfügbarkeit prüfen.",
+      "foundBy": "de-schleswig-holstein-entry",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Recherchepläne für die Bundesländer angelegt; keine Quelle ohne Prüfung des geltenden Verfahrens und der Nutzungsbedingungen als Datensatz zugelassen."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Gezielte Recherche; amtliche Seiten ausgewertet, vollständige Instrumenten-, Rechte- und technische Prüfung noch offen. Kein neuer Ressourceneintrag."
+    }
+  ]
+}

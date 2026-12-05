@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "country-snapshot",
+  "edition": "2026",
+  "country": "DE",
+  "officialName": "Deutschland",
+  "published": "2026-12-05",
+  "summary": "Hier finden Sie die bundesweite Regelung zum Übergang wasserrechtlicher Erlaubnisse und Bewilligungen. Vier Länder haben eigene Einträge zur Förderung.",
+  "metaTitle": "Deutschland: Wasserrecht, Fischerei und Aquakultur",
+  "metaDescription": "Wann Wasserrechte bei einer Übernahme übergehen und welche Förderangebote es für Fischerei und Aquakultur in vier Bundesländern gibt.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "Am 5. Dezember 2026 wurde § 8 des Wasserhaushaltsgesetzes geprüft. Zulassungen für Aquakulturbetriebe, Fischereilizenzen und Flottenrechte sind hier nicht dokumentiert.",
+    "methods": [
+      {
+        "method": "WEB_SEARCH",
+        "detail": "Recherche vom 5. Dezember 2026 mit zwei Modellen"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.gesetze-im-internet.de/whg_2009/__8.html"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "de",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "chatgpt-1",
+        "tool": "CHATGPT",
+        "model": "gpt-6",
+        "processedAt": "2026-12-05",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "de-wasserrechtliche-rechtsnachfolge",
+      "generatorId": "chatgpt-1",
+      "name": "Wasserrechtliche Erlaubnis oder Bewilligung bei der Übernahme",
+      "metaTitle": "Wasserrecht bei der Betriebsübernahme in Deutschland",
+      "metaDescription": "§ 8 WHG erklärt, wann eine wasserrechtliche Erlaubnis oder Bewilligung mit einer Anlage oder einem Grundstück auf den Rechtsnachfolger übergeht.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Bundesrepublik Deutschland",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Nach § 8 Absatz 4 Wasserhaushaltsgesetz gehen eine wasserrechtliche Erlaubnis oder Bewilligung mit der Anlage zur Gewässernutzung auf den Rechtsnachfolger über. Wurde sie für ein Grundstück erteilt, geht sie mit dem Grundstück über. Das gilt, sofern bei der Erteilung keine andere Regelung getroffen wurde.",
+      "whoCanUseIt": "Wer die Anlage übernimmt oder als Rechtsnachfolger das Grundstück übernimmt, für das die Erlaubnis oder Bewilligung erteilt wurde.",
+      "howToAccess": "Der Link führt zu § 8 des Wasserhaushaltsgesetzes. Ob bei der Erteilung etwas anderes bestimmt wurde, steht in der Erlaubnis oder Bewilligung.",
+      "accessUrl": "https://www.gesetze-im-internet.de/whg_2009/__8.html",
+      "targetProfiles": ["SUCCESSOR"],
+      "languages": ["de"],
+      "calls": [],
+      "notes": "§ 8 Absatz 4 ist Bundesrecht und steht deshalb auf der Deutschland-Seite. Die Vorschrift regelt weder die Übertragung von Fischereirechten noch die Zulassung eines Aquakulturbetriebs. Der amtliche Hinweis zu Rheinland-Pfalz betrifft Absatz 1.",
+      "sources": [
+        {
+          "url": "https://www.gesetze-im-internet.de/whg_2009/__8.html",
+          "title": "§ 8 WHG - Einzelnorm",
+          "consultedOn": "2026-12-05",
+          "quotes": [
+            "(1) Die Benutzung eines Gewässers bedarf der Erlaubnis oder der Bewilligung, soweit nicht durch dieses Gesetz oder auf Grund dieses Gesetzes erlassener Vorschriften etwas anderes bestimmt ist.",
+            "(4) Ist bei der Erteilung der Erlaubnis oder der Bewilligung nichts anderes bestimmt worden, geht die Erlaubnis oder die Bewilligung mit der Wasserbenutzungsanlage oder, wenn sie für ein Grundstück erteilt worden ist, mit diesem auf den Rechtsnachfolger über.",
+            "§ 8 Abs. 1 idF d. G v. 31.7.2009 I 2585: Rheinland-Pfalz - Abweichung durch § 14 Abs. 1 Landeswassergesetz Rheinland-Pfalz (LWG)"
+          ]
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "limitations": [
+    "Welche Behörde im Einzelfall über Erlaubnisse oder Zulassungen entscheidet, geht aus der geprüften Vorschrift nicht hervor."
+  ]
+}

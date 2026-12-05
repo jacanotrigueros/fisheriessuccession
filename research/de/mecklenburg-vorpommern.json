@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "DE",
+    "region": "mecklenburg-vorpommern"
+  },
+  "language": "de",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Für Mecklenburg-Vorpommern ist noch nicht nachgewiesen, welche öffentlichen Stellen eine gewerbliche Fischereiübernahme oder Aquakulturzulassung entscheiden."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "de-mecklenburg-vorpommern-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Mecklenburg-Vorpommern Erwerbsfischerei Betriebserwerb Fischereirechte Genehmigung"
+    },
+    {
+      "id": "de-mecklenburg-vorpommern-farm",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Mecklenburg-Vorpommern EMFAF Aquakultur Förderung Übernahme Fischzucht"
+    },
+    {
+      "id": "de-mecklenburg-vorpommern-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Mecklenburg-Vorpommern berufliche Fischerei Ausbildung Jungfischer Förderung"
+    }
+  ],
+  "leads": [
+    {
+      "id": "de-mv-first-vessel-inland",
+      "name": "FischFöRL EMFAF M-V – Ersterwerb eines Binnenfischereifahrzeugs",
+      "url": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Mecklenburg-Vorpommern/fischerei-aquakultur-fischwirtschaft-in-mv.html",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "reason": "Eintrag zum Landesprogramm in der Förderdatenbank geprüft. Förderdatenbank: CC BY-ND 4.0, soweit nicht anders gekennzeichnet.",
+      "foundBy": "de-mecklenburg-vorpommern-entry",
+      "checkedOn": "2026-12-05",
+      "resourceId": "mecklenburg-vorpommern-ersterwerb-binnenfischereifahrzeug"
+    },
+    {
+      "id": "de-mv-vessel-registration",
+      "name": "Fahrzeugregistrierung – LALLF M-V",
+      "url": "https://www.lallf.de/fischerei/kuestenfischerei-erwerbsfischerei/fahrzeugregistrierung/",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Örtliche Fischereiaufsichtsstation registriert und veranlasst Erteilung oder Änderung der EU-Fanglizenz bei BLE; Kapazitätslizenz gesondert. Aktualität der Rechtsverweise und Verfahren bei Eigentümerwechsel prüfen. Nutzungsrechte offen.",
+      "foundBy": "de-mecklenburg-vorpommern-rights",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Recherchepläne für die Bundesländer angelegt; keine Quelle ohne Prüfung des geltenden Verfahrens und der Nutzungsbedingungen als Datensatz zugelassen."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Gezielte Recherche; amtliche Seiten ausgewertet, vollständige Instrumenten-, Rechte- und technische Prüfung noch offen. Kein neuer Ressourceneintrag."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "Eintrag zum Landesprogramm in der Förderdatenbank geprüft. Der Eintrag mecklenburg-vorpommern-ersterwerb-binnenfischereifahrzeug wurde mit den am 5. Dezember im Original bestätigten Zitaten in die Ausgabe aufgenommen."
+    }
+  ]
+}

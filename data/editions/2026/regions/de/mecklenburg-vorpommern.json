@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "regional-snapshot",
+  "edition": "2026",
+  "country": "DE",
+  "region": "mecklenburg-vorpommern",
+  "officialName": "Mecklenburg-Vorpommern",
+  "published": "2026-12-05",
+  "summary": "Die Förderdatenbank beschreibt einen Zuschuss für den ersten Kauf eines Binnenfischereifahrzeugs in Mecklenburg-Vorpommern.",
+  "metaTitle": "Mecklenburg-Vorpommern: Erstes Binnenfischereifahrzeug",
+  "metaDescription": "Förderung für den ersten Kauf eines Binnenfischereifahrzeugs in Mecklenburg-Vorpommern. Voraussetzungen und zuständiges Landesministerium.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "Geprüft wurde der Eintrag des Landesprogramms in der Förderdatenbank. Fahrzeugregistrierung und Fischereirechte sind hier nicht dokumentiert.",
+    "methods": [
+      {
+        "method": "WEB_SEARCH",
+        "detail": "Recherche vom 5. Dezember 2026 mit zwei Modellen"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Mecklenburg-Vorpommern/fischerei-aquakultur-fischwirtschaft-in-mv.html"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "de",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "chatgpt-1",
+        "tool": "CHATGPT",
+        "model": "gpt-6",
+        "processedAt": "2026-12-05",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "mecklenburg-vorpommern-ersterwerb-binnenfischereifahrzeug",
+      "generatorId": "chatgpt-1",
+      "name": "Zuschuss für das erste Binnenfischereifahrzeug",
+      "metaTitle": "Erstes Binnenfischereifahrzeug in Mecklenburg-Vorpommern",
+      "metaDescription": "Zuschuss zum ersten Kauf eines Binnenfischereifahrzeugs in Mecklenburg-Vorpommern für beruflich qualifizierte Fischer unter 40 Jahren.",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "UNKNOWN",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Ministerium für Klimaschutz, Landwirtschaft, ländliche Räume und Umwelt Mecklenburg-Vorpommern",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Die Förderdatenbank führt einen Zuschuss für den ersten Kauf eines Binnenfischereifahrzeugs auf.",
+      "whoCanUseIt": "Die Quelle nennt Fischerinnen und Fischer, die bei Antragstellung unter 40 Jahre alt sind und eine Berufsqualifikation haben.",
+      "howToAccess": "Die Förderdatenbank nennt das Ministerium für Klimaschutz, Landwirtschaft, ländliche Räume und Umwelt Mecklenburg-Vorpommern als Anlaufstelle. Ein aktueller Antragszeitraum geht aus der geprüften Seite nicht hervor.",
+      "accessUrl": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Mecklenburg-Vorpommern/fischerei-aquakultur-fischwirtschaft-in-mv.html",
+      "instrumentType": "GRANT",
+      "purposes": ["FIRST_ESTABLISHMENT", "INVESTMENT"],
+      "targetProfiles": ["NEW_ENTRANT"],
+      "languages": ["de"],
+      "calls": [
+        {
+          "name": "Antragszeitraum für den Ersterwerb",
+          "state": "NOT_PUBLISHED",
+          "sourceUrl": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Mecklenburg-Vorpommern/fischerei-aquakultur-fischwirtschaft-in-mv.html"
+        }
+      ],
+      "notes": "Die Bundesförderdatenbank beschreibt ein Programm Mecklenburg-Vorpommerns. Deshalb steht dieses Angebot auf der Seite des Landes. Quelle der Zitate: Förderdatenbank des Bundes, CC BY-ND, soweit dort nicht anders gekennzeichnet.",
+      "sources": [
+        {
+          "url": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Mecklenburg-Vorpommern/fischerei-aquakultur-fischwirtschaft-in-mv.html",
+          "title": "Fischerei, Aquakultur und Fischwirtschaft in Mecklenburg-Vorpommern",
+          "consultedOn": "2026-12-05",
+          "quotes": [
+            "Förderart: Zuschuss",
+            "Ansprechpunkt: Ministerium für Klimaschutz, Landwirtschaft, ländliche Räume und Umwelt Mecklenburg-Vorpommern",
+            "Zuwendung für den Ersterwerb eines Binnenfischereifahrzeugs",
+            "zum Zeitpunkt der Antragstellung jünger als 40 Jahre alt sind",
+            "über eine Berufsqualifikation"
+          ]
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "limitations": ["Die aktuelle Verfügbarkeit der Förderung ist nicht bestätigt."]
+}

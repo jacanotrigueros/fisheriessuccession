@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "DE",
+    "region": "berlin"
+  },
+  "language": "de",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Für Berlin ist noch nicht nachgewiesen, welche öffentlichen Stellen eine gewerbliche Fischereiübernahme oder Aquakulturzulassung entscheiden.",
+    "Die LELF-Seite und die Richtlinie vom 07.05.2024 betreffen Brandenburg und Berlin gemeinsam. Siehe de-bb-be-shared-emfaf im Brandenburger Brief; keine doppelte Förderkarte. Berliner Behördenweg, Richtlinie und Rechte separat prüfen."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "de-berlin-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Berlin Erwerbsfischerei Betriebserwerb Fischereirechte Genehmigung"
+    },
+    {
+      "id": "de-berlin-farm",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Berlin EMFAF Aquakultur Förderung Übernahme Fischzucht"
+    },
+    {
+      "id": "de-berlin-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Berlin berufliche Fischerei Ausbildung Jungfischer Förderung"
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Recherchepläne für die Bundesländer angelegt; keine Quelle ohne Prüfung des geltenden Verfahrens und der Nutzungsbedingungen als Datensatz zugelassen."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Gezielte Recherche; amtliche Seiten ausgewertet, vollständige Instrumenten-, Rechte- und technische Prüfung noch offen. Kein neuer Ressourceneintrag."
+    }
+  ]
+}

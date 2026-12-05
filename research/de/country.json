@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "COUNTRY",
+    "country": "DE"
+  },
+  "language": "de",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Die Bundesländer dienen als geografische Rechercheeinheiten. Zuständigkeiten für Fischereirechte, Flottenförderung und Fischzucht müssen für jedes Instrument gesondert geprüft werden."
+  ],
+  "portals": [
+    {
+      "name": "Portal-Fischerei — Hinweise für Antragsteller",
+      "url": "https://www.portal-fischerei.de/bund/fischereipolitische-schwerpunkte/europaeischer-meeres-fischerei-und-aquakulturfond-2021-bis-2027-emfaf/hinweise-fuer-antragsteller",
+      "what": "Bundes- und Landesbehörden und Hinweise zur Beantragung von Fischereiförderung."
+    },
+    {
+      "name": "EU Aquaculture",
+      "url": "https://aquaculture.ec.europa.eu/country-information/germany",
+      "what": "Das öffentliche Portal beschreibt Förderstellen; ein für die Betriebsübergabe einschlägiges Verfahren und die Wiederverwendungsrechte sind einzeln zu prüfen."
+    }
+  ],
+  "openData": [],
+  "queries": [
+    {
+      "id": "de-national-1",
+      "kinds": ["FINANCIAL_SUPPORT", "POLICY"],
+      "query": "Deutschland EMFAF Betriebsnachfolge Berufsfischerei Fischzucht 2026"
+    },
+    {
+      "id": "de-national-2",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Deutschland Fischereirecht Fischereischein Erwerbsfischerei Betriebsübergabe"
+    },
+    {
+      "id": "de-national-3",
+      "kinds": ["FINANCIAL_SUPPORT", "OFFICIAL_PORTAL"],
+      "query": "{region} EMFAF Förderung Fischerei Aquakultur Unternehmensnachfolge"
+    },
+    {
+      "id": "de-national-4",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "{region} Erwerbsfischerei Fischzucht Genehmigung Übergang"
+    }
+  ],
+  "leads": [
+    {
+      "id": "de-national-programme",
+      "name": "Portal-Fischerei — Hinweise für Antragsteller",
+      "url": "https://www.portal-fischerei.de/bund/fischereipolitische-schwerpunkte/europaeischer-meeres-fischerei-und-aquakulturfond-2021-bis-2027-emfaf/hinweise-fuer-antragsteller",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "Das öffentliche Portal beschreibt Förderstellen; ein für die Betriebsübergabe einschlägiges Verfahren und die Wiederverwendungsrechte sind einzeln zu prüfen.",
+      "foundBy": "de-national-1"
+    },
+    {
+      "id": "de-aquaculture-eu",
+      "name": "EU Aquaculture",
+      "url": "https://aquaculture.ec.europa.eu/country-information/germany",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "Das öffentliche Portal beschreibt Förderstellen; ein für die Betriebsübergabe einschlägiges Verfahren und die Wiederverwendungsrechte sind einzeln zu prüfen.",
+      "foundBy": "de-national-2"
+    },
+    {
+      "id": "de-seefischg-2a",
+      "name": "Seefischereigesetz – § 2a Fanglizenzen",
+      "url": "https://www.gesetze-im-internet.de/seefischg/__2a.html",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Bundesrecht regelt Fanglizenzen, insbesondere Voraussetzungen bei fehlendem Sitz im Inland. Kein Nachweis einer automatischen Übertragung mit dem Kauf; BLE-Verfahren, Kapazität und Fangrechte getrennt prüfen.",
+      "foundBy": "de-national-2",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "de-whg-rechtsnachfolge",
+      "name": "Wasserhaushaltsgesetz – § 8 Absatz 4 Rechtsnachfolge",
+      "url": "https://www.gesetze-im-internet.de/whg_2009/__8.html",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "§ 8 des Wasserhaushaltsgesetzes auf dem amtlichen Portal geprüft. Amtlicher Gesetzes- oder Richtlinientext laut Quellenprüfung.",
+      "foundBy": "de-national-2",
+      "checkedOn": "2026-12-05",
+      "resourceId": "de-wasserrechtliche-rechtsnachfolge"
+    },
+    {
+      "id": "de-fischwirt-ausbildung",
+      "name": "Verordnung über die Berufsausbildung zum Fischwirt und zur Fischwirtin",
+      "url": "https://www.gesetze-im-internet.de/fischwausbv/BJNR031200016.html",
+      "kind": "TRAINING",
+      "status": "TO_CHECK",
+      "reason": "Bundesweite Ausbildungsordnung; fachliche Qualifikation für Aquakultur und Binnenfischerei sowie Küstenfischerei und kleine Hochseefischerei. Konkrete Ausbildungsstellen und Anerkennung für Fördervoraussetzungen prüfen.",
+      "foundBy": "de-national-1",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "de-federal-sea-funding",
+      "name": "Fischereiförderung Bund",
+      "url": "https://www.portal-fischerei.de/bund/fischereifoerderung",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "Bundesmittel zur nationalen Kofinanzierung von Seefischereiinvestitionen sowie Ausbildungszuschüsse; Länder wickeln ab. Dritte Änderung FIS-BMEL verlinkt, PDF nicht geprüft. Zuständigkeit in Niedersachsen anhand aktueller Landesseite bestätigen. Rechte offen.",
+      "foundBy": "de-national-1",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "expectedInstruments": [
+    {
+      "id": "de-expected-1",
+      "name": "Erste Übernahme oder Gründung eines Fischereibetriebs",
+      "kinds": ["FINANCIAL_SUPPORT"],
+      "lookFor": "Das öffentliche Portal beschreibt Förderstellen; ein für die Betriebsübergabe einschlägiges Verfahren und die Wiederverwendungsrechte sind einzeln zu prüfen."
+    },
+    {
+      "id": "de-expected-2",
+      "name": "Übertragung von Fischereiberechtigungen und Genehmigungen",
+      "kinds": ["POLICY", "ADVICE"],
+      "lookFor": "Das öffentliche Portal beschreibt Förderstellen; ein für die Betriebsübergabe einschlägiges Verfahren und die Wiederverwendungsrechte sind einzeln zu prüfen."
+    },
+    {
+      "id": "de-expected-3",
+      "name": "Übernahme von Aquakulturanlagen und Gewässernutzung",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "lookFor": "Das öffentliche Portal beschreibt Förderstellen; ein für die Betriebsübergabe einschlägiges Verfahren und die Wiederverwendungsrechte sind einzeln zu prüfen."
+    },
+    {
+      "id": "de-expected-4",
+      "name": "Fachliche Beratung und Ausbildung für neue Betreiber",
+      "kinds": ["TRAINING", "ADVICE"],
+      "lookFor": "Das öffentliche Portal beschreibt Förderstellen; ein für die Betriebsübergabe einschlägiges Verfahren und die Wiederverwendungsrechte sind einzeln zu prüfen."
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Recherchepläne für die Bundesländer angelegt; keine Quelle ohne Prüfung des geltenden Verfahrens und der Nutzungsbedingungen als Datensatz zugelassen."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Gezielte Recherche; amtliche Seiten ausgewertet, vollständige Instrumenten-, Rechte- und technische Prüfung noch offen. Kein neuer Ressourceneintrag."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "§ 8 des Wasserhaushaltsgesetzes auf dem amtlichen Portal geprüft. Der Eintrag de-wasserrechtliche-rechtsnachfolge wurde mit den am 5. Dezember im Original bestätigten Zitaten in die Ausgabe aufgenommen."
+    }
+  ]
+}

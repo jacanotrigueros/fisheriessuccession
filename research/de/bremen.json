@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "DE",
+    "region": "bremen"
+  },
+  "language": "de",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Für Bremen ist noch nicht nachgewiesen, welche öffentlichen Stellen eine gewerbliche Fischereiübernahme oder Aquakulturzulassung entscheiden."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "de-bremen-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Bremen Erwerbsfischerei Betriebserwerb Fischereirechte Genehmigung"
+    },
+    {
+      "id": "de-bremen-farm",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Bremen EMFAF Aquakultur Förderung Übernahme Fischzucht"
+    },
+    {
+      "id": "de-bremen-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Bremen berufliche Fischerei Ausbildung Jungfischer Förderung"
+    }
+  ],
+  "leads": [
+    {
+      "id": "de-hb-emfaf-fischwirtschaft",
+      "name": "Förderung – Fischereihafen und EMFAF",
+      "url": "https://www.haefen.bremen.de/foerderung-9917",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "Landesportal nennt Förderung von Betrieben und EMFAF im Fischereihafen Bremerhaven, verweist auf Richtlinie und BIS. Transparenzportal-Richtlinie lieferte HTTP 403. Konkrete Einstiegsmaßnahme, Frist und Rechte prüfen.",
+      "foundBy": "de-bremen-entry",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Recherchepläne für die Bundesländer angelegt; keine Quelle ohne Prüfung des geltenden Verfahrens und der Nutzungsbedingungen als Datensatz zugelassen."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Gezielte Recherche amtlicher Seiten; vollständige Instrumenten- und Rechteprüfung offen, keine Aufnahme in die Ausgabe."
+    }
+  ]
+}

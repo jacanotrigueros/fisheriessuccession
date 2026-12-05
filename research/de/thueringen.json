@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "DE",
+    "region": "thueringen"
+  },
+  "language": "de",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Für Thüringen ist noch nicht nachgewiesen, welche öffentlichen Stellen eine gewerbliche Fischereiübernahme oder Aquakulturzulassung entscheiden."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "de-thueringen-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Thüringen Erwerbsfischerei Betriebserwerb Fischereirechte Genehmigung"
+    },
+    {
+      "id": "de-thueringen-farm",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Thüringen EMFAF Aquakultur Förderung Übernahme Fischzucht"
+    },
+    {
+      "id": "de-thueringen-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Thüringen berufliche Fischerei Ausbildung Jungfischer Förderung"
+    }
+  ],
+  "leads": [
+    {
+      "id": "de-th-emfaf",
+      "name": "Richtlinie zur Förderung der Aquakultur und Fischwirtschaft in Thüringen (ThürFRL-EMFAF)",
+      "url": "https://umwelt.thueringen.de/fileadmin/Forst_und_Jagd_Fischerei/Fischerei/EMFAF/ThuerFRL-EMFAF_Endfassung_bf.pdf",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "PDF-Text Nr. 6.2.1.3 nennt Geschäftsplan, bei über 50.000 EUR Investitionskosten Machbarkeitsstudie mit Umweltprüfung und unabhängigen Vermarktungsbericht bei Erstantrag. Visuelle PDF-Prüfung scheiterte an CAPTCHA; Fassung, Antrag, Frist und Rechte nicht vollständig geprüft.",
+      "foundBy": "de-thueringen-farm"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Recherchepläne für die Bundesländer angelegt; keine Quelle ohne Prüfung des geltenden Verfahrens und der Nutzungsbedingungen als Datensatz zugelassen."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Gezielte Recherche: PDF-Text verfügbar, visuelle Prüfung blockiert. Keine vollständige Instrumentenprüfung und keine Aufnahme in die Ausgabe."
+    }
+  ]
+}
