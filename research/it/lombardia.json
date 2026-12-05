@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "IT",
+    "region": "lombardia"
+  },
+  "language": "it",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "La ricerca su Lombardia non stabilisce ancora quali uffici abbiano competenza nella pesca professionale e nell'acquacoltura.",
+    "Il territorio è un riferimento geografico; i diritti di pesca e le concessioni vanno verificati nella fonte originale."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "it-lombardia-vessel",
+      "kinds": ["FINANCIAL_SUPPORT", "POLICY", "SUCCESSION_SERVICE"],
+      "query": "Lombardia FEAMPA primo acquisto peschereccio pesca professionale licenze subentro"
+    },
+    {
+      "id": "it-lombardia-aqua",
+      "kinds": ["POLICY", "FINANCIAL_SUPPORT", "ADVICE"],
+      "query": "Lombardia acquacoltura voltura autorizzazione concessione impianto finanziamento"
+    },
+    {
+      "id": "it-lombardia-training",
+      "kinds": ["TRAINING", "ADVICE"],
+      "query": "Lombardia pesca professionale acquacoltura formazione giovani operatori consulenza"
+    }
+  ],
+  "leads": [
+    {
+      "id": "it-lombardia-professional-license-a",
+      "name": "Modalità rilascio licenze di pesca A e B — licenza A",
+      "url": "https://www.regione.lombardia.it/agricoltura/modalit--rilascio-licenze-di-pesca-a-e-b",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "La pagina regionale distingue la licenza professionale A, decennale, rilasciata dalla Regione o dalla Provincia di Sondrio, con corso ed esame di idoneità. Verificare normativa vigente, modalità di domanda e condizioni di riutilizzo del sito principale. La pesca dilettantistica è esclusa.",
+      "foundBy": "it-lombardia-vessel",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Preparata la ricerca territoriale con quesiti verificabili. Non sono ancora state ammesse risorse regionali né valutati i permessi di riutilizzo."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Letta la procedura regionale per la licenza professionale A; non accertati i diritti del sito principale."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "Nessuna risorsa di questo territorio ammessa nella ricerca del 5 dicembre."
+    }
+  ]
+}

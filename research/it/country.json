@@ -1,0 +1,122 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "COUNTRY",
+    "country": "IT"
+  },
+  "language": "it",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Il catalogo geografico regionale è un punto di partenza per la ricerca, non una prova di competenza amministrativa nella pesca professionale o nell'acquacoltura.",
+    "L'acquisto di un peschereccio, la voltura di una licenza e il trasferimento di un impianto di acquacoltura richiedono verifiche indipendenti presso le autorità competenti."
+  ],
+  "portals": [
+    {
+      "name": "MASAF — Pesca e acquacoltura",
+      "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/311",
+      "what": "Notizie e strumenti ufficiali relativi al settore della pesca professionale e dell'acquacoltura."
+    },
+    {
+      "name": "Commissione europea — acquacoltura in Italia",
+      "url": "https://aquaculture.ec.europa.eu/country-information/italy",
+      "what": "Punto di partenza per individuare autorità, norme e procedure di acquacoltura da verificare nelle fonti originali."
+    }
+  ],
+  "openData": [],
+  "queries": [
+    {
+      "id": "it-vessel-succession",
+      "kinds": ["SUCCESSION_SERVICE", "FINANCIAL_SUPPORT", "POLICY"],
+      "query": "Italia FEAMPA primo acquisto peschereccio giovani pescatori cambio proprietario licenza 2026"
+    },
+    {
+      "id": "it-fishfarm-transfer",
+      "kinds": ["POLICY", "ADVICE", "SUCCESSION_SERVICE"],
+      "query": "Italia acquacoltura voltura concessione autorizzazione impianto cessione azienda subentro"
+    },
+    {
+      "id": "it-regional-feampa",
+      "kinds": ["FINANCIAL_SUPPORT", "OFFICIAL_PORTAL"],
+      "query": "{region} FEAMPA 2021 2027 bandi pesca acquacoltura giovani imprenditori"
+    },
+    {
+      "id": "it-regional-permits",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "{region} pesca professionale trasferimento licenza concessione acquacoltura"
+    }
+  ],
+  "leads": [
+    {
+      "id": "it-masaf-fisheries",
+      "name": "MASAF — Pesca e Acquacoltura",
+      "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/311",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "Il portale ministeriale segnala documenti e interventi del settore; verificare ogni misura, le condizioni di riutilizzo e l'effettivo legame con il ricambio generazionale.",
+      "foundBy": "it-vessel-succession"
+    },
+    {
+      "id": "it-eu-aquaculture",
+      "name": "Commissione europea — informazioni sull'acquacoltura italiana",
+      "url": "https://aquaculture.ec.europa.eu/country-information/italy",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "La scheda europea elenca autorità e procedure, ma occorre risalire alla norma o al servizio gestito e verificarne i diritti di utilizzo.",
+      "foundBy": "it-fishfarm-transfer"
+    },
+    {
+      "id": "it-masaf-licenze",
+      "name": "Licenze di pesca",
+      "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/3402",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "La pagina del MASAF documenta il rilascio, il rinnovo e il nulla osta. Le note legali consentono il riutilizzo con attribuzione della fonte, salvo eccezioni.",
+      "foundBy": "it-vessel-succession",
+      "checkedOn": "2026-12-05",
+      "resourceId": "it-licenze-pesca-professionale"
+    }
+  ],
+  "expectedInstruments": [
+    {
+      "id": "it-first-vessel",
+      "name": "Aiuto alla prima acquisizione di un peschereccio",
+      "kinds": ["FINANCIAL_SUPPORT"],
+      "lookFor": "Bando FEAMPA applicato da autorità nazionale o regionale, con domanda, scadenza, beneficiari e condizioni."
+    },
+    {
+      "id": "it-vessel-transfer",
+      "name": "Trasferimento della titolarità e dei diritti di pesca",
+      "kinds": ["POLICY", "ADVICE"],
+      "lookFor": "Procedura ufficiale di cambio titolare, immatricolazione, licenza e autorizzazioni, senza presupporre trasferimenti automatici."
+    },
+    {
+      "id": "it-aquaculture-succession",
+      "name": "Subentro in un'impresa o impianto di acquacoltura",
+      "kinds": ["SUCCESSION_SERVICE", "POLICY", "ADVICE"],
+      "lookFor": "Regole ufficiali di cessione dell'attività e dell'eventuale concessione, voltura o nuovo rilascio del titolo."
+    },
+    {
+      "id": "it-entry-guidance",
+      "name": "Formazione o consulenza per l'ingresso nel settore",
+      "kinds": ["TRAINING", "ADVICE"],
+      "lookFor": "Servizi istituzionali identificabili e realmente accessibili a nuovi operatori professionali."
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Avviata la ricognizione nazionale e predisposte tutte le regioni come piste di ricerca. Nessuna nuova risorsa viene ammessa prima di verificare testo, diritti e ambito."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Lette la pagina ministeriale sulle licenze e le note legali. Non è stato verificato il procedimento completo di subentro; nessuna ammissione."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "Ammessa la scheda nazionale del MASAF sulle licenze, sul rinnovo e sul nulla osta per alcune operazioni sulle imbarcazioni."
+    }
+  ]
+}
