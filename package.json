@@ -1,6 +1,6 @@
 {
   "name": "fisheriessuccession",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "description": "Source-linked editions of public resources for people taking over a working fishing vessel.",
   "type": "module",
   "private": true,
