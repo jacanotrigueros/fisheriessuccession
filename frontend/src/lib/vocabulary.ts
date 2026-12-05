@@ -69,6 +69,17 @@ export const kindBlurb = vocabulary<Resource["kind"]>({
     OFFICIAL_PORTAL: "Portais oficiais com informação e procedimentos.",
     OTHER: "Outros recursos sobre a sucessão na pesca.",
   },
+  pl: {
+    FINANCIAL_SUPPORT: "Dotacje, premie i pożyczki na działalność rybacką.",
+    LAND_BANK: "Rejestry i wykazy.",
+    SUCCESSION_SERVICE: "Informacje o procedurach przejęcia działalności rybackiej.",
+    TRAINING: "Kursy i szkoły, w których można zdobyć wymagane kwalifikacje.",
+    ADVICE: "Informacje i kontakty dla osób rozpoczynających lub przejmujących działalność rybacką.",
+    NETWORK: "Sieci i porozumienia lokalne, które łączą osoby zaangażowane w przekazywanie działalności.",
+    POLICY: "Przepisy i strategie publiczne dotyczące wymiany pokoleń.",
+    OFFICIAL_PORTAL: "Urzędowe strony z informacjami i procedurami.",
+    OTHER: "Pozostałe zasoby dotyczące przejmowania statków rybackich.",
+  },
 });
 
 export const kindLabel = vocabulary<Resource["kind"]>({
@@ -105,6 +116,17 @@ export const kindLabel = vocabulary<Resource["kind"]>({
     NETWORK: "Rede",
     OTHER: "Outro",
   },
+  pl: {
+    LAND_BANK: "Rejestr lub wykaz",
+    SUCCESSION_SERVICE: "Procedura przejęcia",
+    FINANCIAL_SUPPORT: "Wsparcie finansowe",
+    TRAINING: "Szkolenia",
+    ADVICE: "Doradztwo",
+    OFFICIAL_PORTAL: "Portal urzędowy",
+    POLICY: "Przepisy i strategie",
+    NETWORK: "Sieć współpracy",
+    OTHER: "Inne",
+  },
 });
 
 /**
@@ -133,6 +155,13 @@ export const stateLabel = vocabulary<Resource["status"]>({
     DISCONTINUED: "Recurso descontinuado",
     UNKNOWN: "Estado por confirmar",
   },
+  pl: {
+    ACTIVE: "Aktywny zasób",
+    ANNOUNCED_NOT_OPERATING: "Zapowiedziany",
+    HISTORICAL: "Archiwalny",
+    DISCONTINUED: "Zakończony",
+    UNKNOWN: "Status niepotwierdzony",
+  },
 });
 
 /** How far a resource reaches. Said as an extent a reader can place themselves in, not as a tier name. */
@@ -158,6 +187,13 @@ export const reachLabel = vocabulary<Scope["level"]>({
     SUBREGIONAL: "Sub-regional",
     LOCAL: "Local",
   },
+  pl: {
+    EU: "Unia Europejska",
+    NATIONAL: "Krajowy",
+    REGIONAL: "Regionalny",
+    SUBREGIONAL: "Subregionalny",
+    LOCAL: "Lokalny",
+  },
 });
 
 /** How far the research of a territory went, which the note under it then qualifies. */
@@ -176,6 +212,11 @@ export const coverageLabel = vocabulary<EditionSnapshot["coverage"]["status"]>({
     NOT_STARTED: "Ainda por investigar",
     PARTIAL: "Ainda há fontes por verificar",
     SEARCHED: "Pesquisa documentada concluída",
+  },
+  pl: {
+    NOT_STARTED: "Przegląd źródeł przed nami",
+    PARTIAL: "Sprawdzono część źródeł",
+    SEARCHED: "Zakończono udokumentowany przegląd",
   },
 });
 
@@ -202,6 +243,13 @@ export const operatorTypeLabel = vocabulary<Resource["operatorType"]>({
     MIXED: "Entidades públicas e privadas",
     UNKNOWN: "As fontes não indicam",
   },
+  pl: {
+    PUBLIC: "Instytucja publiczna",
+    NONPROFIT: "Organizacja non-profit",
+    PRIVATE: "Przedsiębiorstwo prywatne",
+    MIXED: "Podmioty publiczne i prywatne",
+    UNKNOWN: "Brak informacji w źródłach",
+  },
 });
 
 export const costLabel = vocabulary<NonNullable<Resource["accessCostType"]>>({
@@ -222,6 +270,12 @@ export const costLabel = vocabulary<NonNullable<Resource["accessCostType"]>>({
     FEE_REQUIRED: "Sujeito a pagamento",
     NOT_APPLICABLE: "Não aplicável",
     UNKNOWN: "Por documentar",
+  },
+  pl: {
+    FREE: "Bezpłatne",
+    FEE_REQUIRED: "Odpłatne",
+    NOT_APPLICABLE: "Nie dotyczy",
+    UNKNOWN: "Brak danych",
   },
 });
 
@@ -246,6 +300,13 @@ export const instrumentLabel = vocabulary<NonNullable<Resource["instrumentType"]
     GUARANTEE: "Garantia",
     INTEREST_SUBSIDY: "Bonificação de juros",
     OTHER: "Outro",
+  },
+  pl: {
+    GRANT: "Dotacja",
+    LOAN: "Pożyczka",
+    GUARANTEE: "Gwarancja",
+    INTEREST_SUBSIDY: "Dopłata do oprocentowania",
+    OTHER: "Inne",
   },
 });
 
@@ -274,6 +335,14 @@ export const purposeLabel = vocabulary<NonNullable<Resource["purposes"]>[number]
     RETIREMENT_SUCCESSION: "Reforma e sucessão",
     OTHER: "Outro",
   },
+  pl: {
+    FIRST_ESTABLISHMENT: "Rozpoczęcie działalności",
+    INVESTMENT: "Inwestycje",
+    LAND_ACQUISITION: "Nabycie majątku",
+    TRANSFER: "Przekazanie",
+    RETIREMENT_SUCCESSION: "Przejście na emeryturę i przekazanie działalności",
+    OTHER: "Inne",
+  },
 });
 
 export const assetLabel = vocabulary<NonNullable<Resource["assetTypes"]>[number]>({
@@ -288,6 +357,10 @@ export const assetLabel = vocabulary<NonNullable<Resource["assetTypes"]>[number]
   pt: {
     PLOTS: "Parcelas",
     WHOLE_HOLDINGS: "Atividades completas",
+  },
+  pl: {
+    PLOTS: "Działki",
+    WHOLE_HOLDINGS: "Całe przedsiębiorstwa",
   },
 });
 
@@ -306,6 +379,11 @@ export const sectorLabel = vocabulary<NonNullable<Resource["sectors"]>[number]>(
     AGRICULTURE: "Agricultura",
     LIVESTOCK: "Pecuária",
     FORESTRY: "Atividade florestal",
+  },
+  pl: {
+    AGRICULTURE: "Rolnictwo",
+    LIVESTOCK: "Hodowla zwierząt",
+    FORESTRY: "Leśnictwo",
   },
 });
 
@@ -327,6 +405,12 @@ export const formatLabel = vocabulary<NonNullable<Resource["trainingFormats"]>[n
     ONLINE: "Em linha",
     HYBRID: "Mista",
     OTHER: "Outro",
+  },
+  pl: {
+    IN_PERSON: "Stacjonarnie",
+    ONLINE: "Online",
+    HYBRID: "Hybrydowo",
+    OTHER: "Inna forma",
   },
 });
 
@@ -367,6 +451,15 @@ export const profileLabel = vocabulary<NonNullable<Resource["targetProfiles"]>[n
     LAND_SEEKER: "Quem procura bens",
     GENERAL: "Qualquer pessoa",
   },
+  pl: {
+    YOUNG_FARMER: "Młody rybak lub hodowca",
+    NEW_ENTRANT: "Osoba rozpoczynająca lub planująca działalność",
+    SUCCESSOR: "Następca",
+    TRANSFEROR: "Osoba przekazująca działalność",
+    LANDOWNER: "Właściciel",
+    LAND_SEEKER: "Osoba szukająca majątku do przejęcia",
+    GENERAL: "Każdy",
+  },
 });
 
 /** What "anyone" becomes once the source has also named somebody: an addition, not the whole answer. */
@@ -375,6 +468,9 @@ const anyoneElse = vocabulary<"else">({
   es: { else: "cualquier otra persona" },
   pt: {
     else: "qualquer outra pessoa",
+  },
+  pl: {
+    else: "każda inna osoba",
   },
 });
 
@@ -417,6 +513,12 @@ export const callStateLabel = vocabulary<Call["state"]>({
     CLOSED: "Encerrada",
     NOT_PUBLISHED: "Por publicar",
   },
+  pl: {
+    UPCOMING: "Nadchodzący",
+    OPEN: "Otwarty",
+    CLOSED: "Zamknięty",
+    NOT_PUBLISHED: "Nieopublikowany",
+  },
 });
 
 export const channelLabel = vocabulary<ContactPoint["channel"]>({
@@ -427,6 +529,12 @@ export const channelLabel = vocabulary<ContactPoint["channel"]>({
     PHONE: "Telefone",
     FORM: "Formulário",
     OFFICE: "Balcão",
+  },
+  pl: {
+    EMAIL: "E-mail",
+    PHONE: "Telefon",
+    FORM: "Formularz",
+    OFFICE: "Biuro",
   },
 });
 
@@ -465,6 +573,17 @@ export const newsTypeLabel = vocabulary<NewsItem["type"]>({
     FIGURE: "Valor publicado",
     OTHER: "Ocorreu",
   },
+  pl: {
+    ANNOUNCEMENT: "Ogłoszono",
+    LAUNCH: "Uruchomiono",
+    CALL_OPENED: "Otwarto nabór",
+    CALL_CLOSED: "Zamknięto nabór",
+    LAW_OR_REGULATION: "Opublikowano przepisy",
+    CHANGE: "Wprowadzono zmianę",
+    DISCONTINUATION: "Zakończono",
+    FIGURE: "Opublikowano dane liczbowe",
+    OTHER: "Wydarzenie",
+  },
 });
 
 const UNITS = countedVocabulary<Metric["unit"]>({
@@ -497,6 +616,16 @@ const UNITS = countedVocabulary<Metric["unit"]>({
     HOLDINGS: ["exploração", "explorações"],
     PEOPLE: ["pessoa", "pessoas"],
     HOURS: ["hora", "horas"],
+  },
+  pl: {
+    EUR: ["euro", "euro", "euro"],
+    HECTARES: ["hektar", "hektary", "hektarów"],
+    PARCELS: ["działka", "działki", "działek"],
+    OFFERS: ["oferta", "oferty", "ofert"],
+    PROPERTIES: ["nieruchomość", "nieruchomości", "nieruchomości"],
+    HOLDINGS: ["przedsiębiorstwo", "przedsiębiorstwa", "przedsiębiorstw"],
+    PEOPLE: ["osoba", "osoby", "osób"],
+    HOURS: ["godzina", "godziny", "godzin"],
   },
 });
 
@@ -560,6 +689,23 @@ const LANGUAGE_NAMES = {
     el: "grego",
     pl: "polaco",
     hr: "croata",
+  },
+  pl: {
+    ro: "rumuński",
+    hu: "węgierski",
+    ca: "kataloński",
+    de: "niemiecki",
+    en: "angielski",
+    es: "hiszpański",
+    eu: "baskijski",
+    fr: "francuski",
+    gl: "galicyjski",
+    it: "włoski",
+    nl: "niderlandzki",
+    pt: "portugalski",
+    el: "grecki",
+    pl: "polski",
+    hr: "chorwacki",
   },
 } as const satisfies Record<Language, Record<string, string>>;
 
