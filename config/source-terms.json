@@ -304,6 +304,19 @@
         "link": "PERMITTED",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "entreprendre.service-public.gouv.fr",
+      "ground": "TERMS",
+      "termsUrl": "https://entreprendre.service-public.gouv.fr/vosdroits/R46003",
+      "readOn": "2026-12-05",
+      "quote": "Sauf mention contraire, tous les contenus de ce site sont sous licence etalab-2.0",
+      "finding": "The footer of every page places its content under the Licence Ouverte (Etalab 2.0) unless stated otherwise: reuse, including quoting, is free with attribution of the source and its date.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "PERMITTED"
+      }
     }
   ]
 }

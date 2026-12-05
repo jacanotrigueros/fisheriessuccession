@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "FR",
+    "region": "martinique"
+  },
+  "language": "fr",
+  "updatedOn": "2026-12-05",
+  "context": ["La recherche dans la région Martinique ne prouve pas encore l'existence d'un service régional de transmission d'activité."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "fr-martinique-capture",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Martinique FEAMPA première installation pêche professionnelle navire"
+    },
+    {
+      "id": "fr-martinique-aqua",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Martinique aquaculture conchyliculture cession autorisation installation"
+    },
+    {
+      "id": "fr-martinique-entry",
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
+      "query": "Martinique aide formation transmission entreprise pêche"
+    }
+  ],
+  "leads": [
+    {
+      "id": "fr-martinique-feampa",
+      "name": "FEAMPA – Programme 2021-2027, volet territorial",
+      "url": "https://www.europe-martinique.com/leurope-sengage-en-martinique/programmes-europeens/feamp/",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "Le portail désigne la CTM comme organisme intermédiaire, renvoie aux fiches OS1.1 et OS2.1 et au dépôt E-SYNERGIE. Vérifier la mesure de première acquisition et les échéances, ainsi que les droits.",
+      "foundBy": "fr-martinique-entry",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "fr-martinique-surcouts-2026",
+      "name": "FEAMPA : prolongation de l'aide à la compensation des surcoûts jusqu'au 31 mai 2026",
+      "url": "https://www.europe-martinique.com/feampa-prolongation-de-laide-a-la-compensation-des-surcouts-jusquau-31-mai-2026/",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "REJECTED",
+      "reason": "Compensation des surcoûts, échéance 31 mai 2026; ne constitue pas une aide d'installation ou de transmission. Le CAAMPA cité est une piste de recherche distincte, pas un service de succession vérifié.",
+      "foundBy": "fr-martinique-entry",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Préparation de la recherche par région; aucun nouveau dispositif n'est admis avant la vérification des droits de réutilisation et des critères."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Recherche ciblée; pages officielles récupérées, contrôles de droits et de couverture non achevés. Aucun dispositif admis."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "Aucun des dossiers vérifiés pour cette édition n’a donné lieu à une fiche propre à cette région."
+    }
+  ]
+}

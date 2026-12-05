@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "FR",
+    "region": "normandie"
+  },
+  "language": "fr",
+  "updatedOn": "2026-12-05",
+  "context": ["La recherche dans la région Normandie ne prouve pas encore l'existence d'un service régional de transmission d'activité."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "fr-normandie-capture",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Normandie FEAMPA première installation pêche professionnelle navire"
+    },
+    {
+      "id": "fr-normandie-aqua",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Normandie aquaculture conchyliculture cession autorisation installation"
+    },
+    {
+      "id": "fr-normandie-entry",
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
+      "query": "Normandie aide formation transmission entreprise pêche"
+    }
+  ],
+  "leads": [
+    {
+      "id": "fr-normandie-premier-navire",
+      "name": "Soutien aux entreprises de pêche cofinancé par le FEAMPA",
+      "url": "https://www.normandie.fr/soutien-aux-entreprises-de-peche-cofinance-par-le-feampa",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "La suspension affichée exclut l'installation jeune pêcheur; acquisition partielle exige au moins 50 % des parts selon la page. Attribution conditionnée aux crédits disponibles. Mentions légales réservent la représentation partielle sans autorisation expresse: ne pas publier de citation avant clarification.",
+      "foundBy": "fr-normandie-entry",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Préparation de la recherche par région; aucun nouveau dispositif n'est admis avant la vérification des droits de réutilisation et des critères."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Recherche ciblée et récupération de pages officielles; les limites de lecture, de droits et de couverture sont indiquées par piste. Aucun dispositif admis dans l'édition."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "Aucun des dossiers vérifiés pour cette édition n’a donné lieu à une fiche propre à cette région."
+    }
+  ]
+}

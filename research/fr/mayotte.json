@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "FR",
+    "region": "mayotte"
+  },
+  "language": "fr",
+  "updatedOn": "2026-12-05",
+  "context": ["La recherche dans la région Mayotte ne prouve pas encore l'existence d'un service régional de transmission d'activité."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "fr-mayotte-capture",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Mayotte FEAMPA première installation pêche professionnelle navire"
+    },
+    {
+      "id": "fr-mayotte-aqua",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Mayotte aquaculture conchyliculture cession autorisation installation"
+    },
+    {
+      "id": "fr-mayotte-entry",
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
+      "query": "Mayotte aide formation transmission entreprise pêche"
+    }
+  ],
+  "leads": [
+    {
+      "id": "fr-mayotte-dealm",
+      "name": "Direction de l'Environnement, de l'Aménagement, du Logement et de la Mer de Mayotte",
+      "url": "https://www.mayotte.gouv.fr/Services-de-l-Etat/Direction-de-l-Environnement-de-l-Amenagement-du-Logement-et-de-la-Mer-de-Mayotte-DEALM",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "Piste d'autorité compétente; ouverture directe échouée (502). Vérifier la répartition des compétences et les mesures de première installation sans supposer une aide ouverte.",
+      "foundBy": "fr-mayotte-entry"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Préparation de la recherche par région; aucun nouveau dispositif n'est admis avant la vérification des droits de réutilisation et des critères."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Recherche ciblée; échec d'ouverture des sources primaires. Territoire non vérifié; aucune absence de dispositif n'est établie."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "Aucun des dossiers vérifiés pour cette édition n’a donné lieu à une fiche propre à cette région."
+    }
+  ]
+}

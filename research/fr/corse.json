@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "FR",
+    "region": "corse"
+  },
+  "language": "fr",
+  "updatedOn": "2026-12-05",
+  "context": ["La recherche dans la région Corse ne prouve pas encore l'existence d'un service régional de transmission d'activité."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "fr-corse-capture",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Corse FEAMPA première installation pêche professionnelle navire"
+    },
+    {
+      "id": "fr-corse-aqua",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Corse aquaculture conchyliculture cession autorisation installation"
+    },
+    {
+      "id": "fr-corse-entry",
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
+      "query": "Corse aide formation transmission entreprise pêche"
+    }
+  ],
+  "leads": [
+    {
+      "id": "fr-corse-feampa-installation",
+      "name": "FEAMPA – Le Fonds Européen pour les Affaires Maritimes, la Pêche et l'Aquaculture",
+      "url": "https://www.oec.corsica/FEAMPA-Le-Fonds-Europeen-pour-les-Affaires-Maritimes-la-Peche-et-l-Aquaculture_a39.html",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "L'OEC est l'organisme intermédiaire régional; la stratégie prévoit l'installation des jeunes pêcheurs et des aquaculteurs. Vérifier la fiche opérationnelle, les dates, le dépôt et le droit de citation; le programme ne démontre pas un appel ouvert.",
+      "foundBy": "fr-corse-entry",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Préparation de la recherche par région; aucun nouveau dispositif n'est admis avant la vérification des droits de réutilisation et des critères."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Recherche ciblée et récupération de pages officielles; les limites de lecture, de droits et de couverture sont indiquées par piste. Aucun dispositif admis dans l'édition."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "Aucun des dossiers vérifiés pour cette édition n’a donné lieu à une fiche propre à cette région."
+    }
+  ]
+}

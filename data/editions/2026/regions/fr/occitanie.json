@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "regional-snapshot",
+  "edition": "2026",
+  "country": "FR",
+  "region": "occitanie",
+  "officialName": "Occitanie",
+  "published": "2026-12-05",
+  "summary": "Cette édition ne documente pas de démarche locale de pêche professionnelle ou d’aquaculture en Occitanie. Consultez les ressources nationales et européennes présentées sur cette page.",
+  "coverage": {
+    "status": "NOT_STARTED",
+    "note": "Cette édition ne présente aucune fiche validée pour les démarches propres à cette région.",
+    "methods": []
+  },
+  "metadata": {
+    "language": "fr",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "catalogue",
+        "tool": "OTHER",
+        "model": "Territorial catalogue",
+        "promptVersion": "1.0.0"
+      }
+    ]
+  },
+  "resources": [],
+  "news": [],
+  "limitations": []
+}
