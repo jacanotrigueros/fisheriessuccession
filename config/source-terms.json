@@ -81,6 +81,34 @@
         "link": "PERMITTED",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "www.gov.pl",
+      "ground": "TERMS",
+      "termsUrl": "https://www.gov.pl/web/gov/prawa-autorskie",
+      "readOn": "2026-12-05",
+      "quote": "Creative Commons: uznanie autorstwa - na tych samych warunkach 4.0 (CC BY-SA 4.0).",
+      "finding": "The portal licenses its published text under CC BY-SA 4.0, with specific exceptions in the notice and any separate notices.",
+      "route": "Attribute the source and identify its licence. Check for separate notices and preserve the licence conditions when reusing covered text.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "eli.gov.pl",
+      "ground": "TERMS",
+      "termsUrl": "https://eli.gov.pl/api/acts/DU/2022/2509/text.html",
+      "readOn": "2026-12-05",
+      "quote": "Nie stanowią przedmiotu prawa autorskiego:",
+      "finding": "Article 4 of Poland's Copyright and Related Rights Act excludes normative acts and their official drafts from copyright. The two cited ELI sources are statutory texts.",
+      "route": "Cite the title and link to the official legal text. The finding applies to legislation, and separate terms may govern other materials.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

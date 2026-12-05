@@ -395,6 +395,217 @@
           "kind": "autonomous-region"
         }
       ]
+    },
+    "PL": {
+      "name": "Polska",
+      "lang": "pl",
+      "locale": "pl-PL",
+      "hubLabel": "Województwa",
+      "leafLevel": "województwo",
+      "leafLabel": "Województwa",
+      "sources": [
+        {
+          "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19980960603",
+          "authority": "Sejm RP",
+          "purpose": "Podział administracyjny na 16 województw"
+        }
+      ],
+      "rationale": "Szesnaście województw stanowi geograficzny punkt wyjścia do badań nad rybołówstwem zawodowym i akwakulturą. Podział administracyjny nie przesądza o właściwości urzędów wydających zezwolenia ani o zasięgu programu.",
+      "hubs": [
+        {
+          "slug": "dolnoslaskie",
+          "name": "Dolnośląskie",
+          "members": ["dolnoslaskie"],
+          "nutsCode": "PL51"
+        },
+        {
+          "slug": "kujawsko-pomorskie",
+          "name": "Kujawsko-pomorskie",
+          "members": ["kujawsko-pomorskie"],
+          "nutsCode": "PL61"
+        },
+        {
+          "slug": "lubelskie",
+          "name": "Lubelskie",
+          "members": ["lubelskie"],
+          "nutsCode": "PL81"
+        },
+        {
+          "slug": "lubuskie",
+          "name": "Lubuskie",
+          "members": ["lubuskie"],
+          "nutsCode": "PL43"
+        },
+        {
+          "slug": "lodzkie",
+          "name": "Łódzkie",
+          "members": ["lodzkie"],
+          "nutsCode": "PL71"
+        },
+        {
+          "slug": "malopolskie",
+          "name": "Małopolskie",
+          "members": ["malopolskie"],
+          "nutsCode": "PL21"
+        },
+        {
+          "slug": "mazowieckie",
+          "name": "Mazowieckie",
+          "members": ["mazowieckie"]
+        },
+        {
+          "slug": "opolskie",
+          "name": "Opolskie",
+          "members": ["opolskie"],
+          "nutsCode": "PL52"
+        },
+        {
+          "slug": "podkarpackie",
+          "name": "Podkarpackie",
+          "members": ["podkarpackie"],
+          "nutsCode": "PL82"
+        },
+        {
+          "slug": "podlaskie",
+          "name": "Podlaskie",
+          "members": ["podlaskie"],
+          "nutsCode": "PL84"
+        },
+        {
+          "slug": "pomorskie",
+          "name": "Pomorskie",
+          "members": ["pomorskie"],
+          "nutsCode": "PL63"
+        },
+        {
+          "slug": "slaskie",
+          "name": "Śląskie",
+          "members": ["slaskie"],
+          "nutsCode": "PL22"
+        },
+        {
+          "slug": "swietokrzyskie",
+          "name": "Świętokrzyskie",
+          "members": ["swietokrzyskie"],
+          "nutsCode": "PL72"
+        },
+        {
+          "slug": "warminsko-mazurskie",
+          "name": "Warmińsko-mazurskie",
+          "members": ["warminsko-mazurskie"],
+          "nutsCode": "PL62"
+        },
+        {
+          "slug": "wielkopolskie",
+          "name": "Wielkopolskie",
+          "members": ["wielkopolskie"],
+          "nutsCode": "PL41"
+        },
+        {
+          "slug": "zachodniopomorskie",
+          "name": "Zachodniopomorskie",
+          "members": ["zachodniopomorskie"],
+          "nutsCode": "PL42"
+        }
+      ],
+      "regions": [
+        {
+          "slug": "dolnoslaskie",
+          "name": "Dolnośląskie",
+          "inPhrase": "w województwie dolnośląskim",
+          "parentHub": "dolnoslaskie"
+        },
+        {
+          "slug": "kujawsko-pomorskie",
+          "name": "Kujawsko-pomorskie",
+          "inPhrase": "w województwie kujawsko-pomorskim",
+          "parentHub": "kujawsko-pomorskie"
+        },
+        {
+          "slug": "lubelskie",
+          "name": "Lubelskie",
+          "inPhrase": "w województwie lubelskim",
+          "parentHub": "lubelskie"
+        },
+        {
+          "slug": "lubuskie",
+          "name": "Lubuskie",
+          "inPhrase": "w województwie lubuskim",
+          "parentHub": "lubuskie"
+        },
+        {
+          "slug": "lodzkie",
+          "name": "Łódzkie",
+          "inPhrase": "w województwie łódzkim",
+          "parentHub": "lodzkie"
+        },
+        {
+          "slug": "malopolskie",
+          "name": "Małopolskie",
+          "inPhrase": "w województwie małopolskim",
+          "parentHub": "malopolskie"
+        },
+        {
+          "slug": "mazowieckie",
+          "name": "Mazowieckie",
+          "inPhrase": "w województwie mazowieckim",
+          "parentHub": "mazowieckie"
+        },
+        {
+          "slug": "opolskie",
+          "name": "Opolskie",
+          "inPhrase": "w województwie opolskim",
+          "parentHub": "opolskie"
+        },
+        {
+          "slug": "podkarpackie",
+          "name": "Podkarpackie",
+          "inPhrase": "w województwie podkarpackim",
+          "parentHub": "podkarpackie"
+        },
+        {
+          "slug": "podlaskie",
+          "name": "Podlaskie",
+          "inPhrase": "w województwie podlaskim",
+          "parentHub": "podlaskie"
+        },
+        {
+          "slug": "pomorskie",
+          "name": "Pomorskie",
+          "inPhrase": "w województwie pomorskim",
+          "parentHub": "pomorskie"
+        },
+        {
+          "slug": "slaskie",
+          "name": "Śląskie",
+          "inPhrase": "w województwie śląskim",
+          "parentHub": "slaskie"
+        },
+        {
+          "slug": "swietokrzyskie",
+          "name": "Świętokrzyskie",
+          "inPhrase": "w województwie świętokrzyskim",
+          "parentHub": "swietokrzyskie"
+        },
+        {
+          "slug": "warminsko-mazurskie",
+          "name": "Warmińsko-mazurskie",
+          "inPhrase": "w województwie warmińsko-mazurskim",
+          "parentHub": "warminsko-mazurskie"
+        },
+        {
+          "slug": "wielkopolskie",
+          "name": "Wielkopolskie",
+          "inPhrase": "w województwie wielkopolskim",
+          "parentHub": "wielkopolskie"
+        },
+        {
+          "slug": "zachodniopomorskie",
+          "name": "Zachodniopomorskie",
+          "inPhrase": "w województwie zachodniopomorskim",
+          "parentHub": "zachodniopomorskie"
+        }
+      ]
     }
   }
 }
