@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "PL",
+    "region": "pomorskie"
+  },
+  "language": "pl",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Województwo Pomorskie jest jednostką badawczą, a istnienie regionalnego instrumentu sukcesji w rybactwie wymaga weryfikacji."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "pl-pomorskie-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Pomorskie rybołówstwo zawodowe przeniesienie zezwolenia statku"
+    },
+    {
+      "id": "pl-pomorskie-farm",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Pomorskie hodowla ryb akwakultura przekazanie gospodarstwa zezwolenie"
+    },
+    {
+      "id": "pl-pomorskie-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Pomorskie Fundusze Europejskie dla Rybactwa młody rybak szkolenie"
+    }
+  ],
+  "leads": [
+    {
+      "id": "pl-gdansk-contests",
+      "name": "Konkursy ofert na użytkowanie obwodów rybackich – RZGW w Gdańsku",
+      "url": "https://www.gov.pl/web/wody-polskie-gdansk/konkursy-ofert-na-uzytkowanie-obwodow-rybackich",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "Pakiety I i II zawierają konkretne obwody, m.in. Wyrówno i rzekę Piaśnicę; w pakiecie I wskazana zmiana terminu Wyrówna. Nie odczytano załączników ani dat zamknięcia. Zasięg RZGW przekracza granice województwa.",
+      "foundBy": "pl-pomorskie-rights",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "pl-slowinska-start-dg",
+      "name": "Nabór wniosków – Podejmowanie działalności w zakresie nowych technologii",
+      "url": "https://sgr.org.pl/nabor-wnioskow-podejmowanie-dzialalnosci-w-zakresie-nowych-technologii/",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "REJECTED",
+      "reason": "Nabór 1184876 w ramach PS WPR, 08.10–30.10.2026. Nie potwierdzono kwalifikowalności działalności rybackiej ani akwakultury; odrzucony jako potwierdzony instrument sektorowy. Nie mylić nazwy grupy z programem FER.",
+      "foundBy": "pl-pomorskie-entry",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "pl-polnocnokaszubska-schedule",
+      "name": "Harmonogram naborów – Północnokaszubska Lokalna Grupa Rybacka",
+      "url": "https://rybactwo.gov.pl/dokumenty/harmonogram-naborow-wnioskow-polnocnokaszubska-lokalna-grupa-rybacka/",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "Wersja od 29.10.2026; załącznik nieodczytany. Sprawdzić konkretne nabory, gminy LSR i prawa.",
+      "foundBy": "pl-pomorskie-entry",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Przygotowano zapytania dla województw; oferty i przepisy pozostają kandydatami do sprawdzenia, bez dodawania opublikowanych zasobów."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Odczytano strony instytucji lub operatorów; zasięg, terminy, prawa i ograniczenia zapisano przy kandydatach. Nie zakończono pełnej weryfikacji instrumentów."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "RESEARCHER",
+      "summary": "W tym wydaniu nie uwzględniono osobnej instrukcji ani naboru o zasięgu wojewódzkim. Trzy potwierdzone sprawy opisano na stronie krajowej."
+    }
+  ]
+}

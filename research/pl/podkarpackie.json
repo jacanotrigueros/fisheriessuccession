@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "PL",
+    "region": "podkarpackie"
+  },
+  "language": "pl",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Województwo Podkarpackie jest jednostką badawczą, a istnienie regionalnego instrumentu sukcesji w rybactwie wymaga weryfikacji."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "pl-podkarpackie-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Podkarpackie rybołówstwo zawodowe przeniesienie zezwolenia statku"
+    },
+    {
+      "id": "pl-podkarpackie-farm",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Podkarpackie hodowla ryb akwakultura przekazanie gospodarstwa zezwolenie"
+    },
+    {
+      "id": "pl-podkarpackie-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Podkarpackie Fundusze Europejskie dla Rybactwa młody rybak szkolenie"
+    }
+  ],
+  "leads": [
+    {
+      "id": "pl-rzeszow-rzgw",
+      "name": "Obwody rybackie – RZGW w Rzeszowie",
+      "url": "https://www.gov.pl/web/wody-polskie-rzeszow/obwody-rybackie",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "Strona podaje, że wszystkie obwody obszaru RZGW oddano w użytkowanie. Nie dowodzi braku możliwości sukcesji ani braku przyszłych konkursów. Sprawdzić aktualność, zasięg wodny i prawa.",
+      "foundBy": "pl-podkarpackie-rights",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "pl-roztocze-004-26",
+      "name": "Nabór IV – FEDR.03.01-IW.22-004/26",
+      "url": "https://www.rlgdroztocze.org/nabor-4/",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "REJECTED",
+      "reason": "Nabór 19.10–02.11.2026 dotyczy promocji tradycji i integracji społeczności, nie pierwszego przejęcia ani kwalifikacji zawodowej. Odrzucony jako samodzielna karta sukcesji; zasięg LSR sprawdzić dla przyszłych naborów.",
+      "foundBy": "pl-podkarpackie-entry",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Przygotowano zapytania dla województw; oferty i przepisy pozostają kandydatami do sprawdzenia, bez dodawania opublikowanych zasobów."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Odczytano strony instytucji lub operatorów; zasięg, terminy, prawa i ograniczenia zapisano przy kandydatach. Nie zakończono pełnej weryfikacji instrumentów."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "RESEARCHER",
+      "summary": "W tym wydaniu nie uwzględniono osobnej instrukcji ani naboru o zasięgu wojewódzkim. Trzy potwierdzone sprawy opisano na stronie krajowej."
+    }
+  ]
+}
