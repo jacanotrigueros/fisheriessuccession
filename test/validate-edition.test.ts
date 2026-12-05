@@ -351,22 +351,40 @@ test("the news of an edition is the news of its year, up to the day it was publi
   assert.match(errorsOf(fakeEdition({ news: [item, item] })), /news "land-bank-opened": duplicate id/u);
 });
 
-test("country context observations keep their own date and consistent age denominators", () => {
+test("country context observations keep their own date and age bands that add up to the employed", () => {
   const sourceUrl = "https://example.test/statistics";
+  const ages = {
+    year: 2023,
+    employed: 100,
+    upTo14: 0,
+    from15To24: 5,
+    from25To39: 20,
+    from40To64: 60,
+    atLeast65: 10,
+    unknown: 5,
+    sourceUrl,
+  };
   const context = {
     consultedOn: TODAY,
-    land: { year: 2023, hectares: 100, sourceUrl },
-    economy: { year: 2025, sectorValueAdded: 25, gdp: 1000, sectorSourceUrl: sourceUrl, gdpSourceUrl: sourceUrl },
-    succession: { year: 2023, holdings: 100, under25: 1, from25To34: 4, from35To39: 5, atLeast65: 40, sourceUrl },
+    workforce: { ...ages, reportUrl: sourceUrl, europe: ages },
+    fleet: { year: 2025, vessels: 10, sourceUrl },
+    aquaculture: { year: 2024, tonnes: 100, sourceUrl, europe: { year: 2024, tonnes: 1000, sourceUrl } },
   };
   const edition = fakeCountryEdition({ countryContext: context });
   const file = "2026/countries/xa.json";
   assert.deepEqual(compileDefinition("schema/edition.schema.json", "countrySnapshot").errors(edition), []);
   assert.equal(errorsOf(edition, file), "");
   assert.match(errorsOf({ ...edition, countryContext: { ...context, consultedOn: "2026-10-03" } }, file), /consultation date/u);
-  assert.match(errorsOf({ ...edition, countryContext: { ...context, land: { ...context.land, year: 2027 } } }, file), /observation year/u);
   assert.match(
-    errorsOf({ ...edition, countryContext: { ...context, succession: { ...context.succession, atLeast65: 99 } } }, file),
-    /age groups exceed/u,
+    errorsOf({ ...edition, countryContext: { ...context, fleet: { ...context.fleet, year: 2027 } } }, file),
+    /observation year/u,
+  );
+  assert.match(
+    errorsOf({ ...edition, countryContext: { ...context, workforce: { ...context.workforce, atLeast65: 11 } } }, file),
+    /age groups add up to 101, not to the 100 employed/u,
+  );
+  assert.match(
+    errorsOf({ ...edition, countryContext: { ...context, aquaculture: { ...context.aquaculture, year: 2023 } } }, file),
+    /aquaculture reference is for another year/u,
   );
 });

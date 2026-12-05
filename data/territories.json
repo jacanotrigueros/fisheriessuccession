@@ -1871,6 +1871,669 @@
           "parentHub": "zachodniopomorskie"
         }
       ]
+    },
+    "IE": {
+      "name": "Ireland",
+      "lang": "en",
+      "locale": "en-IE",
+      "hubLabel": "Regions",
+      "leafLevel": "county",
+      "leafLabel": "Counties",
+      "sources": [
+        {
+          "url": "https://www.cso.ie/en/methods/classifications/csodatastandardsandclassifications/csostatisticalclassifications/csocountyandnutsregionsclassification/",
+          "authority": "Central Statistics Office",
+          "purpose": "Classification of 26 geographic counties within NUTS regions"
+        },
+        {
+          "url": "https://www.cso.ie/en/methods/informationnotefordatausersrevisiontotheirishnuts2andnuts3regions/",
+          "authority": "Central Statistics Office",
+          "purpose": "Composition of the three NUTS 2 regions"
+        }
+      ],
+      "rationale": "The 26 geographic counties are research locations within three NUTS 2 groups, not local authority or fisheries licensing boundaries. National procedures, sea areas, harbour jurisdictions and FLAG territories must be checked independently. Northern Ireland is outside this EU jurisdiction.",
+      "hubs": [
+        {
+          "slug": "northern-and-western",
+          "name": "Northern and Western",
+          "nutsCode": "IE04",
+          "members": ["cavan", "donegal", "leitrim", "monaghan", "sligo", "galway", "mayo", "roscommon"]
+        },
+        {
+          "slug": "southern",
+          "name": "Southern",
+          "nutsCode": "IE05",
+          "members": ["clare", "limerick", "tipperary", "carlow", "kilkenny", "waterford", "wexford", "cork", "kerry"]
+        },
+        {
+          "slug": "eastern-and-midland",
+          "name": "Eastern and Midland",
+          "nutsCode": "IE06",
+          "members": ["dublin", "kildare", "louth", "meath", "wicklow", "laois", "longford", "offaly", "westmeath"]
+        }
+      ],
+      "regions": [
+        {
+          "slug": "cavan",
+          "name": "Cavan",
+          "inPhrase": "in County Cavan",
+          "parentHub": "northern-and-western"
+        },
+        {
+          "slug": "donegal",
+          "name": "Donegal",
+          "inPhrase": "in County Donegal",
+          "parentHub": "northern-and-western"
+        },
+        {
+          "slug": "leitrim",
+          "name": "Leitrim",
+          "inPhrase": "in County Leitrim",
+          "parentHub": "northern-and-western"
+        },
+        {
+          "slug": "monaghan",
+          "name": "Monaghan",
+          "inPhrase": "in County Monaghan",
+          "parentHub": "northern-and-western"
+        },
+        {
+          "slug": "sligo",
+          "name": "Sligo",
+          "inPhrase": "in County Sligo",
+          "parentHub": "northern-and-western"
+        },
+        {
+          "slug": "galway",
+          "name": "Galway",
+          "inPhrase": "in County Galway",
+          "parentHub": "northern-and-western"
+        },
+        {
+          "slug": "mayo",
+          "name": "Mayo",
+          "inPhrase": "in County Mayo",
+          "parentHub": "northern-and-western"
+        },
+        {
+          "slug": "roscommon",
+          "name": "Roscommon",
+          "inPhrase": "in County Roscommon",
+          "parentHub": "northern-and-western"
+        },
+        {
+          "slug": "clare",
+          "name": "Clare",
+          "inPhrase": "in County Clare",
+          "parentHub": "southern"
+        },
+        {
+          "slug": "limerick",
+          "name": "Limerick",
+          "inPhrase": "in County Limerick",
+          "parentHub": "southern"
+        },
+        {
+          "slug": "tipperary",
+          "name": "Tipperary",
+          "inPhrase": "in County Tipperary",
+          "parentHub": "southern"
+        },
+        {
+          "slug": "carlow",
+          "name": "Carlow",
+          "inPhrase": "in County Carlow",
+          "parentHub": "southern"
+        },
+        {
+          "slug": "kilkenny",
+          "name": "Kilkenny",
+          "inPhrase": "in County Kilkenny",
+          "parentHub": "southern"
+        },
+        {
+          "slug": "waterford",
+          "name": "Waterford",
+          "inPhrase": "in County Waterford",
+          "parentHub": "southern"
+        },
+        {
+          "slug": "wexford",
+          "name": "Wexford",
+          "inPhrase": "in County Wexford",
+          "parentHub": "southern"
+        },
+        {
+          "slug": "cork",
+          "name": "Cork",
+          "inPhrase": "in County Cork",
+          "parentHub": "southern"
+        },
+        {
+          "slug": "kerry",
+          "name": "Kerry",
+          "inPhrase": "in County Kerry",
+          "parentHub": "southern"
+        },
+        {
+          "slug": "dublin",
+          "name": "Dublin",
+          "inPhrase": "in County Dublin",
+          "parentHub": "eastern-and-midland"
+        },
+        {
+          "slug": "kildare",
+          "name": "Kildare",
+          "inPhrase": "in County Kildare",
+          "parentHub": "eastern-and-midland"
+        },
+        {
+          "slug": "louth",
+          "name": "Louth",
+          "inPhrase": "in County Louth",
+          "parentHub": "eastern-and-midland"
+        },
+        {
+          "slug": "meath",
+          "name": "Meath",
+          "inPhrase": "in County Meath",
+          "parentHub": "eastern-and-midland"
+        },
+        {
+          "slug": "wicklow",
+          "name": "Wicklow",
+          "inPhrase": "in County Wicklow",
+          "parentHub": "eastern-and-midland"
+        },
+        {
+          "slug": "laois",
+          "name": "Laois",
+          "inPhrase": "in County Laois",
+          "parentHub": "eastern-and-midland"
+        },
+        {
+          "slug": "longford",
+          "name": "Longford",
+          "inPhrase": "in County Longford",
+          "parentHub": "eastern-and-midland"
+        },
+        {
+          "slug": "offaly",
+          "name": "Offaly",
+          "inPhrase": "in County Offaly",
+          "parentHub": "eastern-and-midland"
+        },
+        {
+          "slug": "westmeath",
+          "name": "Westmeath",
+          "inPhrase": "in County Westmeath",
+          "parentHub": "eastern-and-midland"
+        }
+      ]
+    },
+    "AT": {
+      "name": "Österreich",
+      "lang": "de",
+      "locale": "de-AT",
+      "hubLabel": "Bundesländer",
+      "leafLevel": "Bundesland",
+      "leafLabel": "Bundesländer",
+      "sources": [
+        {
+          "url": "https://www.migration.gv.at/de/leben-und-arbeiten-in-oesterreich/oesterreich-stellt-sich-vor/geografie-und-bevoelkerung/",
+          "authority": "Österreichische Bundesregierung",
+          "purpose": "Geografische und administrative Einteilung in neun Bundesländer"
+        }
+      ],
+      "rationale": "Die neun Bundesländer sind geografische Rechercheeinheiten für gewerbliche Binnenfischerei und Aquakultur. Es gibt keine Meeresfischerei; Zuständigkeiten, Genehmigungen und Übertragungsregeln werden jeweils anhand offizieller Quellen geprüft.",
+      "hubs": [
+        {
+          "slug": "burgenland",
+          "name": "Burgenland",
+          "members": ["burgenland"]
+        },
+        {
+          "slug": "kaernten",
+          "name": "Kärnten",
+          "members": ["kaernten"]
+        },
+        {
+          "slug": "niederoesterreich",
+          "name": "Niederösterreich",
+          "members": ["niederoesterreich"]
+        },
+        {
+          "slug": "oberoesterreich",
+          "name": "Oberösterreich",
+          "members": ["oberoesterreich"]
+        },
+        {
+          "slug": "salzburg",
+          "name": "Salzburg",
+          "members": ["salzburg"]
+        },
+        {
+          "slug": "steiermark",
+          "name": "Steiermark",
+          "members": ["steiermark"]
+        },
+        {
+          "slug": "tirol",
+          "name": "Tirol",
+          "members": ["tirol"]
+        },
+        {
+          "slug": "vorarlberg",
+          "name": "Vorarlberg",
+          "members": ["vorarlberg"]
+        },
+        {
+          "slug": "wien",
+          "name": "Wien",
+          "members": ["wien"]
+        }
+      ],
+      "regions": [
+        {
+          "slug": "burgenland",
+          "name": "Burgenland",
+          "inPhrase": "im Burgenland",
+          "parentHub": "burgenland"
+        },
+        {
+          "slug": "kaernten",
+          "name": "Kärnten",
+          "inPhrase": "in Kärnten",
+          "parentHub": "kaernten"
+        },
+        {
+          "slug": "niederoesterreich",
+          "name": "Niederösterreich",
+          "inPhrase": "in Niederösterreich",
+          "parentHub": "niederoesterreich"
+        },
+        {
+          "slug": "oberoesterreich",
+          "name": "Oberösterreich",
+          "inPhrase": "in Oberösterreich",
+          "parentHub": "oberoesterreich"
+        },
+        {
+          "slug": "salzburg",
+          "name": "Salzburg",
+          "inPhrase": "in Salzburg",
+          "parentHub": "salzburg"
+        },
+        {
+          "slug": "steiermark",
+          "name": "Steiermark",
+          "inPhrase": "in der Steiermark",
+          "parentHub": "steiermark"
+        },
+        {
+          "slug": "tirol",
+          "name": "Tirol",
+          "inPhrase": "in Tirol",
+          "parentHub": "tirol"
+        },
+        {
+          "slug": "vorarlberg",
+          "name": "Vorarlberg",
+          "inPhrase": "in Vorarlberg",
+          "parentHub": "vorarlberg"
+        },
+        {
+          "slug": "wien",
+          "name": "Wien",
+          "inPhrase": "in Wien",
+          "parentHub": "wien"
+        }
+      ]
+    },
+    "FI": {
+      "name": "Suomi",
+      "lang": "fi",
+      "locale": "fi-FI",
+      "hubLabel": "Suuralueet",
+      "leafLevel": "maakunta",
+      "leafLabel": "Maakunnat",
+      "sources": [
+        {
+          "url": "https://stat.fi/fi/luokitukset/maakunta/maakunta_1_20260101",
+          "authority": "Tilastokeskus",
+          "purpose": "Vuoden 2026 maakuntajako"
+        },
+        {
+          "url": "https://stat.fi/fi/luokitukset/corrmaps/maakunta_1_20260101%23suuralue_1_20260101",
+          "authority": "Tilastokeskus",
+          "purpose": "Maakuntien ja suuralueiden välinen luokitusavain"
+        }
+      ],
+      "rationale": "Maakunnat ja suuralueet ovat maantieteellisiä hakuyksiköitä, eivät kalastusviranomaisten toimialueita. Ahvenanmaan itsehallinnon ja ruotsinkielisten lähteiden menettelyt tarkistetaan erikseen.",
+      "hubs": [
+        {
+          "slug": "uusimaa",
+          "name": "Helsinki-Uusimaa",
+          "members": ["uusimaa"]
+        },
+        {
+          "slug": "etela-suomi",
+          "name": "Etelä-Suomi",
+          "members": ["varsinais-suomi", "kanta-hame", "paijat-hame", "kymenlaakso", "etela-karjala"]
+        },
+        {
+          "slug": "lansi-suomi",
+          "name": "Länsi-Suomi",
+          "members": ["satakunta", "pirkanmaa", "keski-suomi", "etela-pohjanmaa", "pohjanmaa"]
+        },
+        {
+          "slug": "pohjois-ja-ita-suomi",
+          "name": "Pohjois- ja Itä-Suomi",
+          "members": ["etela-savo", "pohjois-savo", "pohjois-karjala", "keski-pohjanmaa", "pohjois-pohjanmaa", "kainuu", "lappi"]
+        },
+        {
+          "slug": "ahvenanmaa",
+          "name": "Ahvenanmaa",
+          "members": ["ahvenanmaa"]
+        }
+      ],
+      "regions": [
+        {
+          "slug": "uusimaa",
+          "name": "Uusimaa",
+          "inPhrase": "Uudellamaalla",
+          "parentHub": "uusimaa"
+        },
+        {
+          "slug": "varsinais-suomi",
+          "name": "Varsinais-Suomi",
+          "inPhrase": "Varsinais-Suomessa",
+          "parentHub": "etela-suomi"
+        },
+        {
+          "slug": "kanta-hame",
+          "name": "Kanta-Häme",
+          "inPhrase": "Kanta-Hämeessä",
+          "parentHub": "etela-suomi"
+        },
+        {
+          "slug": "paijat-hame",
+          "name": "Päijät-Häme",
+          "inPhrase": "Päijät-Hämeessä",
+          "parentHub": "etela-suomi"
+        },
+        {
+          "slug": "kymenlaakso",
+          "name": "Kymenlaakso",
+          "inPhrase": "Kymenlaaksossa",
+          "parentHub": "etela-suomi"
+        },
+        {
+          "slug": "etela-karjala",
+          "name": "Etelä-Karjala",
+          "inPhrase": "Etelä-Karjalassa",
+          "parentHub": "etela-suomi"
+        },
+        {
+          "slug": "satakunta",
+          "name": "Satakunta",
+          "inPhrase": "Satakunnassa",
+          "parentHub": "lansi-suomi"
+        },
+        {
+          "slug": "pirkanmaa",
+          "name": "Pirkanmaa",
+          "inPhrase": "Pirkanmaalla",
+          "parentHub": "lansi-suomi"
+        },
+        {
+          "slug": "keski-suomi",
+          "name": "Keski-Suomi",
+          "inPhrase": "Keski-Suomessa",
+          "parentHub": "lansi-suomi"
+        },
+        {
+          "slug": "etela-pohjanmaa",
+          "name": "Etelä-Pohjanmaa",
+          "inPhrase": "Etelä-Pohjanmaalla",
+          "parentHub": "lansi-suomi"
+        },
+        {
+          "slug": "pohjanmaa",
+          "name": "Pohjanmaa",
+          "inPhrase": "Pohjanmaalla",
+          "parentHub": "lansi-suomi"
+        },
+        {
+          "slug": "etela-savo",
+          "name": "Etelä-Savo",
+          "inPhrase": "Etelä-Savossa",
+          "parentHub": "pohjois-ja-ita-suomi"
+        },
+        {
+          "slug": "pohjois-savo",
+          "name": "Pohjois-Savo",
+          "inPhrase": "Pohjois-Savossa",
+          "parentHub": "pohjois-ja-ita-suomi"
+        },
+        {
+          "slug": "pohjois-karjala",
+          "name": "Pohjois-Karjala",
+          "inPhrase": "Pohjois-Karjalassa",
+          "parentHub": "pohjois-ja-ita-suomi"
+        },
+        {
+          "slug": "keski-pohjanmaa",
+          "name": "Keski-Pohjanmaa",
+          "inPhrase": "Keski-Pohjanmaalla",
+          "parentHub": "pohjois-ja-ita-suomi"
+        },
+        {
+          "slug": "pohjois-pohjanmaa",
+          "name": "Pohjois-Pohjanmaa",
+          "inPhrase": "Pohjois-Pohjanmaalla",
+          "parentHub": "pohjois-ja-ita-suomi"
+        },
+        {
+          "slug": "kainuu",
+          "name": "Kainuu",
+          "inPhrase": "Kainuussa",
+          "parentHub": "pohjois-ja-ita-suomi"
+        },
+        {
+          "slug": "lappi",
+          "name": "Lappi",
+          "inPhrase": "Lapissa",
+          "parentHub": "pohjois-ja-ita-suomi"
+        },
+        {
+          "slug": "ahvenanmaa",
+          "name": "Ahvenanmaa",
+          "inPhrase": "Ahvenanmaalla",
+          "parentHub": "ahvenanmaa",
+          "kind": "autonomous-region",
+          "searchNames": {
+            "sv": "Åland"
+          },
+          "note": "Ahvenanmaan itsehallinnon toimivalta ja ruotsinkieliset lähteet tarkistetaan erikseen."
+        }
+      ]
+    },
+    "GR": {
+      "name": "Ελλάδα",
+      "lang": "el",
+      "locale": "el-GR",
+      "hubLabel": "Περιφέρειες",
+      "leafLevel": "περιφέρεια",
+      "leafLabel": "Περιφέρειες",
+      "sources": [
+        {
+          "url": "https://www.ypes.gr/organogrammata/",
+          "authority": "Υπουργείο Εσωτερικών",
+          "purpose": "Κατάλογος των διοικητικών περιφερειών"
+        }
+      ],
+      "rationale": "Οι 13 περιφέρειες χρησιμοποιούνται ως αρχικές γεωγραφικές μονάδες έρευνας για την επαγγελματική αλιεία και την υδατοκαλλιέργεια. Η αρμοδιότητα κάθε μέτρου και κάθε άδειας πρέπει να επαληθευθεί ξεχωριστά.",
+      "hubs": [
+        {
+          "slug": "anatoliki-makedonia-kai-thraki",
+          "name": "Ανατολική Μακεδονία και Θράκη",
+          "members": ["anatoliki-makedonia-kai-thraki"],
+          "nutsCode": "EL51"
+        },
+        {
+          "slug": "kentriki-makedonia",
+          "name": "Κεντρική Μακεδονία",
+          "members": ["kentriki-makedonia"],
+          "nutsCode": "EL52"
+        },
+        {
+          "slug": "dytiki-makedonia",
+          "name": "Δυτική Μακεδονία",
+          "members": ["dytiki-makedonia"],
+          "nutsCode": "EL53"
+        },
+        {
+          "slug": "ipeiros",
+          "name": "Ήπειρος",
+          "members": ["ipeiros"],
+          "nutsCode": "EL54"
+        },
+        {
+          "slug": "thessalia",
+          "name": "Θεσσαλία",
+          "members": ["thessalia"],
+          "nutsCode": "EL61"
+        },
+        {
+          "slug": "ionia-nisia",
+          "name": "Ιόνια Νησιά",
+          "members": ["ionia-nisia"],
+          "nutsCode": "EL62"
+        },
+        {
+          "slug": "dytiki-ellada",
+          "name": "Δυτική Ελλάδα",
+          "members": ["dytiki-ellada"],
+          "nutsCode": "EL63"
+        },
+        {
+          "slug": "sterea-ellada",
+          "name": "Στερεά Ελλάδα",
+          "members": ["sterea-ellada"],
+          "nutsCode": "EL64"
+        },
+        {
+          "slug": "peloponnisos",
+          "name": "Πελοπόννησος",
+          "members": ["peloponnisos"],
+          "nutsCode": "EL65"
+        },
+        {
+          "slug": "attiki",
+          "name": "Αττική",
+          "members": ["attiki"],
+          "nutsCode": "EL30"
+        },
+        {
+          "slug": "voreio-aigaio",
+          "name": "Βόρειο Αιγαίο",
+          "members": ["voreio-aigaio"],
+          "nutsCode": "EL41"
+        },
+        {
+          "slug": "notio-aigaio",
+          "name": "Νότιο Αιγαίο",
+          "members": ["notio-aigaio"],
+          "nutsCode": "EL42"
+        },
+        {
+          "slug": "kriti",
+          "name": "Κρήτη",
+          "members": ["kriti"],
+          "nutsCode": "EL43"
+        }
+      ],
+      "regions": [
+        {
+          "slug": "anatoliki-makedonia-kai-thraki",
+          "name": "Ανατολική Μακεδονία και Θράκη",
+          "inPhrase": "στην Ανατολική Μακεδονία και Θράκη",
+          "parentHub": "anatoliki-makedonia-kai-thraki"
+        },
+        {
+          "slug": "kentriki-makedonia",
+          "name": "Κεντρική Μακεδονία",
+          "inPhrase": "στην Κεντρική Μακεδονία",
+          "parentHub": "kentriki-makedonia"
+        },
+        {
+          "slug": "dytiki-makedonia",
+          "name": "Δυτική Μακεδονία",
+          "inPhrase": "στη Δυτική Μακεδονία",
+          "parentHub": "dytiki-makedonia"
+        },
+        {
+          "slug": "ipeiros",
+          "name": "Ήπειρος",
+          "inPhrase": "στην Ήπειρο",
+          "parentHub": "ipeiros"
+        },
+        {
+          "slug": "thessalia",
+          "name": "Θεσσαλία",
+          "inPhrase": "στη Θεσσαλία",
+          "parentHub": "thessalia"
+        },
+        {
+          "slug": "ionia-nisia",
+          "name": "Ιόνια Νησιά",
+          "inPhrase": "στα Ιόνια Νησιά",
+          "parentHub": "ionia-nisia"
+        },
+        {
+          "slug": "dytiki-ellada",
+          "name": "Δυτική Ελλάδα",
+          "inPhrase": "στη Δυτική Ελλάδα",
+          "parentHub": "dytiki-ellada"
+        },
+        {
+          "slug": "sterea-ellada",
+          "name": "Στερεά Ελλάδα",
+          "inPhrase": "στη Στερεά Ελλάδα",
+          "parentHub": "sterea-ellada"
+        },
+        {
+          "slug": "peloponnisos",
+          "name": "Πελοπόννησος",
+          "inPhrase": "στην Πελοπόννησο",
+          "parentHub": "peloponnisos"
+        },
+        {
+          "slug": "attiki",
+          "name": "Αττική",
+          "inPhrase": "στην Αττική",
+          "parentHub": "attiki"
+        },
+        {
+          "slug": "voreio-aigaio",
+          "name": "Βόρειο Αιγαίο",
+          "inPhrase": "στο Βόρειο Αιγαίο",
+          "parentHub": "voreio-aigaio"
+        },
+        {
+          "slug": "notio-aigaio",
+          "name": "Νότιο Αιγαίο",
+          "inPhrase": "στο Νότιο Αιγαίο",
+          "parentHub": "notio-aigaio"
+        },
+        {
+          "slug": "kriti",
+          "name": "Κρήτη",
+          "inPhrase": "στην Κρήτη",
+          "parentHub": "kriti"
+        }
+      ]
     }
   }
 }

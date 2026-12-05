@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "FI",
+    "region": "lappi"
+  },
+  "language": "fi",
+  "updatedOn": "2026-12-05",
+  "context": ["Alue on maantieteellinen hakuyksikkö. Viranomaisen toimivalta ja ammatillinen käyttö on tarkistettava lähteistä."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "fi-lappi-vessel",
+      "query": "Lappi kaupallinen kalastus kalastusaluksen osto omistajanvaihdos rekisteröinti kalastuslisenssi",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "fi-lappi-aquaculture",
+      "query": "Lappi vesiviljely kalankasvatus yrityksen sukupolvenvaihdos ympäristölupa vesilupa siirto",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "fi-lappi-support",
+      "query": "Lappi EMKVR nuori kalastaja ensimmäinen alus investointituki Kalaleader",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "fi-lappi-inland",
+      "query": "Lappi kaupallinen sisävesikalastus kalastusoikeus lupa koulutus neuvonta",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "fi-lappi-local-network",
+      "name": "Lapin Kalaleader",
+      "url": "https://pohjoisinlappi.fi/tietoa-meista/kalaleader/",
+      "kind": "ADVICE",
+      "status": "TO_CHECK",
+      "reason": "Aloittavan kaupallisen kalastajan, jalostajan tai vesiviljelijän neuvonta mainitaan ryhmän sivulla. Tarkista kunta-alue, ajankohtainen rahoitus ja oikeudet.",
+      "foundBy": "fi-lappi-support",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Maantieteellinen tutkimusrakenne ja hakukysymykset valmisteltu. Ei hyväksyttyjä resursseja eikä vahvistettua alueellista kattavuutta."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Paikallinen tai jaettu kalatalousryhmän lähde löydetty; ei vahvistettua kattavuutta, hakua tai käyttöoikeutta eikä hyväksyttyä resurssia."
+    }
+  ]
+}

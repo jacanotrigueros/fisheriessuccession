@@ -138,12 +138,20 @@
             "No tener más de 40 años de edad en el momento de presentar la solicitud de ayuda",
             "Haber trabajado, por lo menos, cinco años como pescadora o tener la titulación",
             "Se entenderá como último día del plazo el correspondiente al mismo ordinal del día de la publicación",
-            "las solicitudes se presentarán obligatoriamente por medios electrónicos"
+            "las solicitudes se presentarán obligatoriamente por medios electrónicos",
+            "cofinanciadas con el Fondo Europeo Marítimo, de Pesca y de Acuicultura (FEMPA)"
           ]
         }
       ],
       "metaTitle": "Ayuda para el primer barco de pesca en Galicia (PE119A)",
-      "metaDescription": "Ayuda de la Xunta de Galicia para comprar el primer barco de pesca. El plazo de 2026 está cerrado."
+      "metaDescription": "Ayuda de la Xunta de Galicia para comprar el primer barco de pesca. El plazo de 2026 está cerrado.",
+      "implements": [
+        {
+          "resourceId": "eu-emfaf-first-vessel-acquisition",
+          "named": "FEMPA",
+          "sourceUrl": "https://fempa.xunta.gal/sites/default/files/axudas/AnuncioG0427-111225-0001_es.pdf"
+        }
+      ]
     }
   ],
   "news": [],

@@ -124,6 +124,28 @@ export const kindBlurb = vocabulary<Resource["kind"]>({
     OFFICIAL_PORTAL: "Urzędowe strony z informacjami i procedurami.",
     OTHER: "Pozostałe zasoby dotyczące przejmowania statków rybackich.",
   },
+  fi: {
+    FINANCIAL_SUPPORT: "Avustukset, palkkiot ja lainat kalastustoiminnan rahoittamiseen.",
+    LAND_BANK: "Rekisterit ja luettelot.",
+    SUCCESSION_SERVICE: "Palvelut, jotka selittävät kalastuksen siirtomenettelyjä.",
+    TRAINING: "Kurssit ja oppilaitokset pätevyyksiin, joita monet tukijärjestelmät edellyttävät.",
+    ADVICE: "Tietoa ja yhteystietoja kalastusyrityksen aloittamiseen tai jatkamiseen.",
+    NETWORK: "Verkostot ja alueelliset sopimukset, jotka yhdistävät sukupolvenvaihdoksen osapuolet.",
+    POLICY: "Julkiset säännöt ja strategiat, jotka muodostavat sukupolvenvaihdoksen kehyksen.",
+    OFFICIAL_PORTAL: "Viralliset portaalit, jotka kokoavat tietoa ja asiointia.",
+    OTHER: "Muut kalastusaluksen sukupolvenvaihdokseen liittyvät resurssit.",
+  },
+  el: {
+    TRAINING: "Μαθήματα και σχολές για την απόκτηση προσόντων που απαιτούν ορισμένα προγράμματα ενίσχυσης.",
+    NETWORK: "Δίκτυα και συνεργασίες που φέρνουν σε επαφή όσους ασχολούνται με την ανάληψη αγροτικών εκμεταλλεύσεων.",
+    POLICY: "Κανόνες και δημόσιες στρατηγικές για την ανανέωση των γενεών στη γεωργία.",
+    OFFICIAL_PORTAL: "Επίσημοι ιστότοποι με πληροφορίες και διαδικασίες.",
+    FINANCIAL_SUPPORT: "Επιχορηγήσεις, πριμοδοτήσεις και δάνεια για τη χρηματοδότηση της αλιευτικής δραστηριότητας.",
+    LAND_BANK: "Μητρώα και κατάλογοι.",
+    SUCCESSION_SERVICE: "Υπηρεσίες που εξηγούν τις διαδικασίες μεταβίβασης στην αλιεία.",
+    ADVICE: "Πληροφορίες και επαφές για την έναρξη ή την ανάληψη μιας αλιευτικής επιχείρησης.",
+    OTHER: "Άλλες καταχωρίσεις για την ανάληψη αλιευτικών σκαφών.",
+  },
 });
 
 export const kindLabel = vocabulary<Resource["kind"]>({
@@ -215,6 +237,28 @@ export const kindLabel = vocabulary<Resource["kind"]>({
     NETWORK: "Sieć współpracy",
     OTHER: "Inne",
   },
+  fi: {
+    LAND_BANK: "Rekisteri tai luettelo",
+    SUCCESSION_SERVICE: "Sukupolvenvaihdospalvelu",
+    FINANCIAL_SUPPORT: "Taloudellinen tuki",
+    TRAINING: "Koulutus",
+    ADVICE: "Neuvonta",
+    OFFICIAL_PORTAL: "Virallinen portaali",
+    POLICY: "Toimintakehys",
+    NETWORK: "Verkosto",
+    OTHER: "Muu",
+  },
+  el: {
+    SUCCESSION_SERVICE: "Υπηρεσία ανάληψης ή μεταβίβασης",
+    FINANCIAL_SUPPORT: "Οικονομική στήριξη",
+    TRAINING: "Κατάρτιση",
+    ADVICE: "Συμβουλευτική",
+    OFFICIAL_PORTAL: "Επίσημος ιστότοπος",
+    POLICY: "Πολιτικές και κανονισμοί",
+    NETWORK: "Δίκτυο",
+    OTHER: "Άλλα",
+    LAND_BANK: "Μητρώο ή κατάλογος",
+  },
 });
 
 /**
@@ -278,6 +322,20 @@ export const stateLabel = vocabulary<Resource["status"]>({
     DISCONTINUED: "Zakończony",
     UNKNOWN: "Status niepotwierdzony",
   },
+  fi: {
+    ACTIVE: "Toiminnassa oleva resurssi",
+    ANNOUNCED_NOT_OPERATING: "Ilmoitettu resurssi, ei vielä toiminnassa",
+    HISTORICAL: "Historiallinen resurssi",
+    DISCONTINUED: "Lakkautettu resurssi",
+    UNKNOWN: "Tilaa ei ole vahvistettu",
+  },
+  el: {
+    ACTIVE: "Σε ισχύ",
+    ANNOUNCED_NOT_OPERATING: "Έχει ανακοινωθεί, χωρίς να λειτουργεί ακόμη",
+    HISTORICAL: "Ιστορική καταχώριση",
+    DISCONTINUED: "Έχει διακοπεί",
+    UNKNOWN: "Ανεπιβεβαίωτη κατάσταση",
+  },
 });
 
 /** How far a resource reaches. Said as an extent a reader can place themselves in, not as a tier name. */
@@ -338,6 +396,20 @@ export const reachLabel = vocabulary<Scope["level"]>({
     SUBREGIONAL: "Subregionalny",
     LOCAL: "Lokalny",
   },
+  fi: {
+    EU: "Euroopan unioni",
+    NATIONAL: "Kansallinen",
+    REGIONAL: "Alueellinen",
+    SUBREGIONAL: "Seutukunnallinen",
+    LOCAL: "Paikallinen",
+  },
+  el: {
+    EU: "Ευρωπαϊκή Ένωση",
+    NATIONAL: "Εθνικό",
+    REGIONAL: "Περιφερειακό",
+    SUBREGIONAL: "Υποπεριφερειακό",
+    LOCAL: "Τοπικό",
+  },
 });
 
 /** How far the research of a territory went, which the note under it then qualifies. */
@@ -381,6 +453,16 @@ export const coverageLabel = vocabulary<EditionSnapshot["coverage"]["status"]>({
     NOT_STARTED: "Przegląd źródeł przed nami",
     PARTIAL: "Sprawdzono część źródeł",
     SEARCHED: "Zakończono udokumentowany przegląd",
+  },
+  fi: {
+    NOT_STARTED: "Ei vielä tutkittu",
+    PARTIAL: "Kaikkia lähteitä ei ole vielä tarkistettu",
+    SEARCHED: "Dokumentoitu haku tehty",
+  },
+  el: {
+    NOT_STARTED: "Η έρευνα δεν έχει ξεκινήσει",
+    PARTIAL: "Μερική έρευνα",
+    SEARCHED: "Η έρευνα έχει γίνει",
   },
 });
 
@@ -442,6 +524,20 @@ export const operatorTypeLabel = vocabulary<Resource["operatorType"]>({
     MIXED: "Podmioty publiczne i prywatne",
     UNKNOWN: "Brak informacji w źródłach",
   },
+  fi: {
+    PUBLIC: "Julkinen toimija",
+    NONPROFIT: "Voittoa tavoittelematon järjestö",
+    PRIVATE: "Yksityinen yritys",
+    MIXED: "Julkinen ja yksityinen yhdessä",
+    UNKNOWN: "Lähteet eivät kerro",
+  },
+  el: {
+    PUBLIC: "Δημόσιος φορέας",
+    NONPROFIT: "Μη κερδοσκοπικός φορέας",
+    PRIVATE: "Ιδιωτικός φορέας",
+    MIXED: "Μικτός φορέας",
+    UNKNOWN: "Άγνωστος",
+  },
 });
 
 export const costLabel = vocabulary<NonNullable<Resource["accessCostType"]>>({
@@ -492,6 +588,18 @@ export const costLabel = vocabulary<NonNullable<Resource["accessCostType"]>>({
     FEE_REQUIRED: "Odpłatne",
     NOT_APPLICABLE: "Nie dotyczy",
     UNKNOWN: "Brak danych",
+  },
+  fi: {
+    FREE: "Maksuton",
+    FEE_REQUIRED: "Maksullinen",
+    NOT_APPLICABLE: "Ei sovellu",
+    UNKNOWN: "Ei dokumentoitu",
+  },
+  el: {
+    FREE: "Δωρεάν",
+    FEE_REQUIRED: "Με χρέωση",
+    NOT_APPLICABLE: "Δεν ισχύει",
+    UNKNOWN: "Δεν έχει τεκμηριωθεί",
   },
 });
 
@@ -551,6 +659,20 @@ export const instrumentLabel = vocabulary<NonNullable<Resource["instrumentType"]
     GUARANTEE: "Gwarancja",
     INTEREST_SUBSIDY: "Dopłata do oprocentowania",
     OTHER: "Inne",
+  },
+  fi: {
+    GRANT: "Avustus",
+    LOAN: "Laina",
+    GUARANTEE: "Takaus",
+    INTEREST_SUBSIDY: "Korkotuki",
+    OTHER: "Muu",
+  },
+  el: {
+    GRANT: "Επιχορήγηση",
+    LOAN: "Δάνειο",
+    GUARANTEE: "Εγγύηση",
+    INTEREST_SUBSIDY: "Επιδότηση επιτοκίου",
+    OTHER: "Άλλη στήριξη",
   },
 });
 
@@ -619,6 +741,22 @@ export const purposeLabel = vocabulary<NonNullable<Resource["purposes"]>[number]
     RETIREMENT_SUCCESSION: "Przejście na emeryturę i przekazanie działalności",
     OTHER: "Inne",
   },
+  fi: {
+    FIRST_ESTABLISHMENT: "Toiminnan aloittaminen",
+    INVESTMENT: "Investointi",
+    LAND_ACQUISITION: "Omaisuuden hankinta",
+    TRANSFER: "Siirto",
+    RETIREMENT_SUCCESSION: "Eläköityminen ja jatkaminen",
+    OTHER: "Muu",
+  },
+  el: {
+    FIRST_ESTABLISHMENT: "Πρώτη εγκατάσταση",
+    INVESTMENT: "Επενδύσεις",
+    TRANSFER: "Ανάληψη ή μεταβίβαση εκμετάλλευσης",
+    RETIREMENT_SUCCESSION: "Συνταξιοδότηση και διαδοχή",
+    OTHER: "Άλλος σκοπός",
+    LAND_ACQUISITION: "Απόκτηση περιουσιακών στοιχείων",
+  },
 });
 
 export const assetLabel = vocabulary<NonNullable<Resource["assetTypes"]>[number]>({
@@ -653,6 +791,14 @@ export const assetLabel = vocabulary<NonNullable<Resource["assetTypes"]>[number]
   pl: {
     PLOTS: "Działki",
     WHOLE_HOLDINGS: "Całe przedsiębiorstwa",
+  },
+  fi: {
+    PLOTS: "Palstat",
+    WHOLE_HOLDINGS: "Kokonaiset yritykset",
+  },
+  el: {
+    PLOTS: "Αγροτεμάχια",
+    WHOLE_HOLDINGS: "Ολόκληρες επιχειρήσεις",
   },
 });
 
@@ -696,6 +842,16 @@ export const sectorLabel = vocabulary<NonNullable<Resource["sectors"]>[number]>(
     AGRICULTURE: "Rolnictwo",
     LIVESTOCK: "Hodowla zwierząt",
     FORESTRY: "Leśnictwo",
+  },
+  fi: {
+    AGRICULTURE: "Maatalous",
+    LIVESTOCK: "Kotieläintalous",
+    FORESTRY: "Metsätalous",
+  },
+  el: {
+    AGRICULTURE: "Γεωργία",
+    LIVESTOCK: "Κτηνοτροφία",
+    FORESTRY: "Δασοπονία",
   },
 });
 
@@ -747,6 +903,18 @@ export const formatLabel = vocabulary<NonNullable<Resource["trainingFormats"]>[n
     ONLINE: "Online",
     HYBRID: "Hybrydowo",
     OTHER: "Inna forma",
+  },
+  fi: {
+    IN_PERSON: "Lähiopetus",
+    ONLINE: "Verkossa",
+    HYBRID: "Monimuoto",
+    OTHER: "Muu",
+  },
+  el: {
+    IN_PERSON: "Διά ζώσης",
+    ONLINE: "Διαδικτυακή",
+    HYBRID: "Μικτή",
+    OTHER: "Άλλη μορφή",
   },
 });
 
@@ -832,6 +1000,24 @@ export const profileLabel = vocabulary<NonNullable<Resource["targetProfiles"]>[n
     LAND_SEEKER: "Osoba szukająca majątku do przejęcia",
     GENERAL: "Każdy",
   },
+  fi: {
+    YOUNG_FARMER: "Nuori ammattilainen",
+    NEW_ENTRANT: "Uusi tai tuleva ammattilainen",
+    SUCCESSOR: "Jatkaja",
+    TRANSFEROR: "Luovuttaja",
+    LANDOWNER: "Omistaja",
+    LAND_SEEKER: "Omaisuutta etsivä",
+    GENERAL: "Kuka tahansa",
+  },
+  el: {
+    SUCCESSOR: "άτομο που αναλαμβάνει αγροτική εκμετάλλευση",
+    TRANSFEROR: "άτομο που μεταβιβάζει αγροτική εκμετάλλευση",
+    GENERAL: "οποιοσδήποτε",
+    YOUNG_FARMER: "Νέος επαγγελματίας",
+    NEW_ENTRANT: "Νέος ή μελλοντικός επαγγελματίας",
+    LANDOWNER: "Ιδιοκτήτης",
+    LAND_SEEKER: "Αναζητά περιουσιακά στοιχεία",
+  },
 });
 
 /** What "anyone" becomes once the source has also named somebody: an addition, not the whole answer. */
@@ -855,6 +1041,12 @@ const anyoneElse = vocabulary<"else">({
   },
   pl: {
     else: "każda inna osoba",
+  },
+  fi: {
+    else: "kuka tahansa muu",
+  },
+  el: {
+    else: "οποιοσδήποτε άλλος",
   },
 });
 
@@ -927,6 +1119,18 @@ export const callStateLabel = vocabulary<Call["state"]>({
     CLOSED: "Zamknięty",
     NOT_PUBLISHED: "Nieopublikowany",
   },
+  fi: {
+    UPCOMING: "Tulossa",
+    OPEN: "Avoinna",
+    CLOSED: "Päättynyt",
+    NOT_PUBLISHED: "Ei julkaistu",
+  },
+  el: {
+    UPCOMING: "Θα ανοίξει σύντομα",
+    OPEN: "Ανοιχτή",
+    CLOSED: "Κλειστή",
+    NOT_PUBLISHED: "Δεν έχει δημοσιευτεί",
+  },
 });
 
 export const channelLabel = vocabulary<ContactPoint["channel"]>({
@@ -967,6 +1171,18 @@ export const channelLabel = vocabulary<ContactPoint["channel"]>({
     PHONE: "Telefon",
     FORM: "Formularz",
     OFFICE: "Biuro",
+  },
+  fi: {
+    EMAIL: "Sähköposti",
+    PHONE: "Puhelin",
+    FORM: "Lomake",
+    OFFICE: "Toimipiste",
+  },
+  el: {
+    EMAIL: "Email",
+    PHONE: "Τηλέφωνο",
+    FORM: "Φόρμα",
+    OFFICE: "Γραφείο",
   },
 });
 
@@ -1060,6 +1276,28 @@ export const newsTypeLabel = vocabulary<NewsItem["type"]>({
     FIGURE: "Opublikowano dane liczbowe",
     OTHER: "Wydarzenie",
   },
+  fi: {
+    ANNOUNCEMENT: "Ilmoitettu",
+    LAUNCH: "Toiminta alkoi",
+    CALL_OPENED: "Hakuaika alkoi",
+    CALL_CLOSED: "Hakuaika päättyi",
+    LAW_OR_REGULATION: "Sääntö julkaistu",
+    CHANGE: "Muuttunut",
+    DISCONTINUATION: "Päättynyt",
+    FIGURE: "Luku julkaistu",
+    OTHER: "Tapahtui",
+  },
+  el: {
+    ANNOUNCEMENT: "Ανακοίνωση",
+    LAUNCH: "Έναρξη λειτουργίας",
+    CALL_OPENED: "Άνοιξε η περίοδος αιτήσεων",
+    CALL_CLOSED: "Έληξε η περίοδος αιτήσεων",
+    LAW_OR_REGULATION: "Δημοσίευση νομικής πράξης",
+    CHANGE: "Αλλαγή",
+    DISCONTINUATION: "Διακοπή",
+    FIGURE: "Δημοσίευση αριθμητικού στοιχείου",
+    OTHER: "Άλλο γεγονός",
+  },
 });
 
 const UNITS = countedVocabulary<Metric["unit"]>({
@@ -1143,6 +1381,26 @@ const UNITS = countedVocabulary<Metric["unit"]>({
     PEOPLE: ["osoba", "osoby", "osób"],
     HOURS: ["godzina", "godziny", "godzin"],
   },
+  fi: {
+    EUR: ["euro", "euroa"],
+    HECTARES: ["hehtaari", "hehtaaria"],
+    PARCELS: ["palsta", "palstaa"],
+    OFFERS: ["tarjous", "tarjousta"],
+    PROPERTIES: ["kiinteistö", "kiinteistöä"],
+    HOLDINGS: ["yritys", "yritystä"],
+    PEOPLE: ["henkilö", "henkilöä"],
+    HOURS: ["tunti", "tuntia"],
+  },
+  el: {
+    EUR: ["ευρώ", "ευρώ"],
+    HECTARES: ["εκτάριο", "εκτάρια"],
+    PARCELS: ["αγροτεμάχιο", "αγροτεμάχια"],
+    OFFERS: ["προσφορά", "προσφορές"],
+    PROPERTIES: ["ακίνητο", "ακίνητα"],
+    HOLDINGS: ["εκμετάλλευση", "εκμεταλλεύσεις"],
+    PEOPLE: ["άτομο", "άτομα"],
+    HOURS: ["ώρα", "ώρες"],
+  },
 });
 
 /** A published figure with its unit, written the way the language writes both. */
@@ -1171,6 +1429,9 @@ const LANGUAGE_NAMES = {
     el: "Greek",
     pl: "Polish",
     hr: "Croatian",
+    ga: "Irish",
+    fi: "Finnish",
+    sv: "Swedish",
   },
   es: {
     ro: "rumano",
@@ -1188,6 +1449,9 @@ const LANGUAGE_NAMES = {
     el: "griego",
     pl: "polaco",
     hr: "croata",
+    ga: "irlandés",
+    fi: "finés",
+    sv: "sueco",
   },
   pt: {
     ro: "romeno",
@@ -1205,6 +1469,9 @@ const LANGUAGE_NAMES = {
     el: "grego",
     pl: "polaco",
     hr: "croata",
+    ga: "irlandês",
+    fi: "finlandês",
+    sv: "sueco",
   },
   it: {
     ro: "Rumeno",
@@ -1222,6 +1489,9 @@ const LANGUAGE_NAMES = {
     el: "Greco",
     pl: "Polacco",
     hr: "Croato",
+    ga: "Irlandese",
+    fi: "Finlandese",
+    sv: "Svedese",
   },
   nl: {
     ro: "Roemeens",
@@ -1238,6 +1508,9 @@ const LANGUAGE_NAMES = {
     pt: "Portugees",
     el: "Grieks",
     pl: "Pools",
+    ga: "Iers",
+    fi: "Fins",
+    sv: "Zweeds",
   },
   de: {
     ro: "Rumänisch",
@@ -1255,6 +1528,9 @@ const LANGUAGE_NAMES = {
     el: "Griechisch",
     pl: "Polnisch",
     hr: "Kroatisch",
+    ga: "Irisch",
+    fi: "Finnisch",
+    sv: "Schwedisch",
   },
   fr: {
     ro: "roumain",
@@ -1272,6 +1548,9 @@ const LANGUAGE_NAMES = {
     el: "grec",
     pl: "polonais",
     hr: "croate",
+    ga: "irlandais",
+    fi: "finnois",
+    sv: "suédois",
   },
   pl: {
     ro: "rumuński",
@@ -1289,6 +1568,49 @@ const LANGUAGE_NAMES = {
     el: "grecki",
     pl: "polski",
     hr: "chorwacki",
+    ga: "irlandzki",
+    fi: "fiński",
+    sv: "szwedzki",
+  },
+  fi: {
+    ro: "romania",
+    hu: "unkari",
+    ca: "katalaani",
+    de: "saksa",
+    en: "englanti",
+    es: "espanja",
+    eu: "baski",
+    fr: "ranska",
+    gl: "galicia",
+    it: "italia",
+    nl: "hollanti",
+    pt: "portugali",
+    el: "kreikka",
+    pl: "puola",
+    hr: "kroatia",
+    ga: "iiri",
+    fi: "suomi",
+    sv: "ruotsi",
+  },
+  el: {
+    ro: "ρουμανικά",
+    hu: "ουγγρικά",
+    ca: "καταλανικά",
+    de: "γερμανικά",
+    en: "αγγλικά",
+    es: "ισπανικά",
+    eu: "βασκικά",
+    fr: "γαλλικά",
+    gl: "γαλικιανά",
+    it: "ιταλικά",
+    nl: "ολλανδικά",
+    pt: "πορτογαλικά",
+    el: "ελληνικά",
+    pl: "πολωνικά",
+    hr: "κροατικά",
+    ga: "ιρλανδικά",
+    fi: "φινλανδικά",
+    sv: "σουηδικά",
   },
 } as const satisfies Record<Language, Record<string, string>>;
 

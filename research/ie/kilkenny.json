@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "IE",
+    "region": "kilkenny"
+  },
+  "language": "en",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "The county is a geographic research location, not proof of a licensing or funding authority. Professional scope and the relevant service area remain to be established."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "ie-kilkenny-vessel",
+      "query": "Kilkenny sea fishing boat first acquisition change ownership licence capacity transfer Ireland",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "ie-kilkenny-aquaculture",
+      "query": "Kilkenny aquaculture business succession transfer licence foreshore consent Ireland",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "ie-kilkenny-support",
+      "query": "Kilkenny EMFAF Young Fisher Scheme first vessel aquaculture grants Fisheries Local Action Groups Ireland",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "ie-kilkenny-inland",
+      "query": "Kilkenny commercial inland fishing rights transfer professional seafood training advisory services Ireland",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "ie-kilkenny-followup",
+      "name": "Kilkenny County Council – Discharge Licensing",
+      "url": "https://kilkennycoco.ie/eng/services/environment/air-noise-and-water-quality/water_quality/discharge_licences/",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Page opened: section 4 local authority licensing and sewer application to Irish Water. A separate DAFM screening search hit concerns trout aquaculture in Thomastown; not a general transfer route. Verify exact host reuse terms and qualifying browser reading before admission.",
+      "foundBy": "ie-kilkenny-aquaculture",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Territorial research scaffold and local queries prepared. No admitted resources or completed regional coverage."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Targeted county follow-up: local discharge route or official case/index/negative search finding recorded; no complete instrument coverage or edition admission."
+    }
+  ]
+}

@@ -358,6 +358,110 @@
         "link": "PERMITTED",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "ec.europa.eu",
+      "ground": "TERMS",
+      "termsUrl": "https://ec.europa.eu/eurostat/web/main/help/copyright-notice",
+      "readOn": "2026-12-05",
+      "quote": "Reuse of statistical data, metadata, publications, and other dissemination tools published on this website for commercial or non-commercial purposes is authorised provided the source is acknowledged.",
+      "finding": "Eurostat authorises reuse of its statistical data with the source acknowledged, under the Commission reuse Decision of 12 December 2011. Country pages show fleet and aquaculture figures with Eurostat named and the table linked. The reading is Eurostat's: a Commission subdomain with a notice of its own needs a reading of its own.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "PERMITTED"
+      }
+    },
+    {
+      "host": "stecf.jrc.ec.europa.eu",
+      "ground": "TERMS",
+      "termsUrl": "https://stecf.ec.europa.eu/data-dissemination_en",
+      "readOn": "2026-12-05",
+      "quote": "The data can be freely used for further analyses provided the source is acknowledged.",
+      "finding": "STECF publishes the Member States social data with free use when the source is acknowledged, and its report is CC BY 4.0. Country pages sum the fishing-fleet employment table by age, name STECF and link the data file and the report.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "PERMITTED"
+      }
+    },
+    {
+      "host": "fisheriesireland.ie",
+      "ground": "TERMS",
+      "termsUrl": "https://www.fisheriesireland.ie/ga/node/1367",
+      "readOn": "2026-12-05",
+      "quote": "Reproduction for non-commercial use is permitted, provided that the source is acknowledged.",
+      "finding": "FisheriesSuccession is free and non-commercial, so its records may quote Inland Fisheries Ireland pages with the source named and linked.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "ris.bka.gv.at",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001848&Paragraf=7",
+      "readOn": "2026-12-05",
+      "quote": "Gesetze, Verordnungen, amtliche Erlässe, Bekanntmachungen und Entscheidungen sowie ausschließlich oder vorwiegend zum amtlichen Gebrauch hergestellte amtliche Werke der im § 2 Z 1 oder 3 bezeichneten Art genießen keinen urheberrechtlichen Schutz.",
+      "finding": "Under § 7(1) of the Austrian Copyright Act, laws and official works carry no copyright. The site's own notice is silent on reuse; the statutes it publishes may be quoted and linked.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "PERMITTED"
+      }
+    },
+    {
+      "host": "baw.at",
+      "ground": "TERMS",
+      "termsUrl": "https://www.baw.at/impressum.html",
+      "readOn": "2026-12-05",
+      "quote": "Außer zu kommerziellen Zwecken ist bei Quellenangabe ein Nachdruck vorbehaltlich anderslautender Bestimmungen gestattet.",
+      "finding": "Reproduction for non-commercial purposes is allowed with the source named. FisheriesSuccession is free and non-commercial, and its training pages carry no other terms, so records quote them with the source linked.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "land-oberoesterreich.gv.at",
+      "ground": "TERMS",
+      "termsUrl": "https://www.land-oberoesterreich.gv.at/207220.htm",
+      "readOn": "2026-12-05",
+      "quote": "Sämtliche Informationen, Daten und Dokumente auf den Internetseiten des Landes Oberösterreich stehen kostenlos zur Weiterverwendung bereit",
+      "finding": "Upper Austria offers its web content for reuse free of charge unless a document says otherwise, with the source named. Records quote the aid page and link it.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "PERMITTED"
+      }
+    },
+    {
+      "host": "suomi.fi",
+      "ground": "TERMS",
+      "termsUrl": "https://kehittajille.suomi.fi/palvelut/palvelutietovaranto/ptv-tietojen-hyodyntaminen-ja-integraatiot/tekninen-dokumentaatio-integraation-toteuttajalle-versio-12",
+      "readOn": "2026-12-05",
+      "quote": "Tiedot annetaan vapaasti jatkohyödynnettäviksi CC0-lisenssillä, eli voit hyödyntää rajoituksetta.",
+      "finding": "The national service register behind suomi.fi service descriptions is published under CC0. Records quote the service descriptions and link them.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "PERMITTED"
+      }
+    },
+    {
+      "host": "mitos.gov.gr",
+      "ground": "TERMS",
+      "termsUrl": "https://mitos.gov.gr/index.php/%CE%8C%CF%81%CE%BF%CE%B9_%CE%A7%CF%81%CE%AE%CF%83%CE%B7%CF%82_%CE%B4%CE%B9%CE%BA%CF%84%CF%85%CE%B1%CE%BA%CE%BF%CF%8D_%CF%84%CF%8C%CF%80%CE%BF%CF%85",
+      "readOn": "2026-12-05",
+      "quote": "Άδεια χρήσης περιεχομένου: CC-BY-SA",
+      "finding": "The terms page states the content licence as CC-BY-SA. Records quote the procedure descriptions with the source named and linked.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

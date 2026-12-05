@@ -76,8 +76,16 @@
             "Ansprechpunkt: Ministerium für Klimaschutz, Landwirtschaft, ländliche Räume und Umwelt Mecklenburg-Vorpommern",
             "Zuwendung für den Ersterwerb eines Binnenfischereifahrzeugs",
             "zum Zeitpunkt der Antragstellung jünger als 40 Jahre alt sind",
-            "über eine Berufsqualifikation"
+            "über eine Berufsqualifikation",
+            "Das Land Mecklenburg-Vorpommern unterstützt Sie mit Mitteln des Europäischen Meeres-, Fischerei- und Aquakulturfonds (EMFAF) bei Vorhaben der Fischerei, Aquakultur und Fischwirtschaft."
           ]
+        }
+      ],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf-first-vessel-acquisition",
+          "named": "EMFAF",
+          "sourceUrl": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Mecklenburg-Vorpommern/fischerei-aquakultur-fischwirtschaft-in-mv.html"
         }
       ]
     }

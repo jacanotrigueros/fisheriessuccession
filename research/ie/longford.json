@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "IE",
+    "region": "longford"
+  },
+  "language": "en",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "The county is a geographic research location, not proof of a licensing or funding authority. Professional scope and the relevant service area remain to be established."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "ie-longford-vessel",
+      "query": "Longford sea fishing boat first acquisition change ownership licence capacity transfer Ireland",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "ie-longford-aquaculture",
+      "query": "Longford aquaculture business succession transfer licence foreshore consent Ireland",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "ie-longford-support",
+      "query": "Longford EMFAF Young Fisher Scheme first vessel aquaculture grants Fisheries Local Action Groups Ireland",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "ie-longford-inland",
+      "query": "Longford commercial inland fishing rights transfer professional seafood training advisory services Ireland",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "ie-longford-followup",
+      "name": "Longford County Council – Planning",
+      "url": "https://www.longfordcoco.ie/services/planning/",
+      "kind": "POLICY",
+      "status": "REJECTED",
+      "reason": "General planning page opened; no professional fisheries or aquaculture-specific transfer or funding procedure established. National aquaculture guidance says planning may be required for land-based operations. Generic portal is not an eligible standalone fisheries resource.",
+      "foundBy": "ie-longford-aquaculture",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Territorial research scaffold and local queries prepared. No admitted resources or completed regional coverage."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Targeted county follow-up: local discharge route or official case/index/negative search finding recorded; no complete instrument coverage or edition admission."
+    }
+  ]
+}

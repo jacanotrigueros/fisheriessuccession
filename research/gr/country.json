@@ -1,0 +1,200 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "COUNTRY",
+    "country": "GR"
+  },
+  "language": "el",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Οι περιφέρειες αποτελούν γεωγραφικά σημεία έρευνας και δεν τεκμηριώνουν από μόνες τους αρμοδιότητες ή διαθέσιμες ενισχύσεις."
+  ],
+  "portals": [
+    {
+      "name": "Ειδική Υπηρεσία Διαχείρισης Προγράμματος Αλιείας",
+      "url": "https://alieia.gr/",
+      "what": "Επίσημη ενημέρωση για το πρόγραμμα αλιείας, υδατοκαλλιέργειας και θάλασσας."
+    },
+    {
+      "name": "EU Aquaculture",
+      "url": "https://aquaculture.ec.europa.eu/country-information/greece",
+      "what": "Ευρωπαϊκή αφετηρία για έλεγχο αρμόδιων αρχών και διαδικασιών υδατοκαλλιέργειας."
+    }
+  ],
+  "openData": [],
+  "queries": [
+    {
+      "id": "gr-national-1",
+      "kinds": ["FINANCIAL_SUPPORT", "POLICY"],
+      "query": "Ελλάδα ΠΑΛΥΘ πρώτη αγορά αλιευτικού σκάφους νέοι αλιείς άδεια μεταβίβαση 2026"
+    },
+    {
+      "id": "gr-national-2",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Ελλάδα υδατοκαλλιέργεια μεταβίβαση άδειας εγκατάστασης εκμετάλλευσης"
+    },
+    {
+      "id": "gr-national-3",
+      "kinds": ["FINANCIAL_SUPPORT", "ADVICE"],
+      "query": "{region} ΠΑΛΥΘ ενισχύσεις αλιεία υδατοκαλλιέργεια"
+    },
+    {
+      "id": "gr-national-4",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "{region} επαγγελματική αλιεία αδειοδότηση αλλαγή δικαιούχου"
+    }
+  ],
+  "leads": [
+    {
+      "id": "gr-national-portal",
+      "name": "Ειδική Υπηρεσία Διαχείρισης Προγράμματος Αλιείας",
+      "url": "https://alieia.gr/",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "Η επίσημη σελίδα παρέχει αφετηρίες, όχι ελεγμένη διαδικασία διαδοχής. Να επιβεβαιωθούν οι όροι αναπαραγωγής και η ισχύς των μέτρων.",
+      "foundBy": "gr-national-1"
+    },
+    {
+      "id": "gr-eu-aquaculture",
+      "name": "EU Aquaculture",
+      "url": "https://aquaculture.ec.europa.eu/country-information/greece",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "Η επίσημη σελίδα παρέχει αφετηρίες, όχι ελεγμένη διαδικασία διαδοχής. Να επιβεβαιωθούν οι όροι αναπαραγωγής και η ισχύς των μέτρων.",
+      "foundBy": "gr-national-2"
+    },
+    {
+      "id": "gr-mitos-vessel-transfer",
+      "name": "Έγκριση μεταβίβασης επαγγελματικού αλιευτικού σκάφους",
+      "url": "https://mitos.gov.gr/index.php/%CE%94%CE%94:%CE%88%CE%B3%CE%BA%CF%81%CE%B9%CF%83%CE%B7_%CE%BC%CE%B5%CF%84%CE%B1%CE%B2%CE%AF%CE%B2%CE%B1%CF%83%CE%B7%CF%82_%CE%B5%CF%80%CE%B1%CE%B3%CE%B3%CE%B5%CE%BB%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CE%BF%CF%8D_%CE%B1%CE%BB%CE%B9%CE%B5%CF%85%CF%84%CE%B9%CE%BA%CE%BF%CF%8D_%CF%83%CE%BA%CE%AC%CF%86%CE%BF%CF%85%CF%82",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Η εθνική διαδικασία προβλέπει έγκριση από την Υπηρεσία Αλιείας της Περιφερειακής Ενότητας που τηρεί τον φάκελο. Απαιτείται ισχύουσα άδεια του σκάφους· προβλέπονται εξαιρέσεις για σύζυγο ή τέκνα, όχι για όλα τα εργαλεία. Να ελεγχθούν τα στάδια, οι ισχύουσες πράξεις και οι υποχρεώσεις CC BY-SA πριν από την ένταξη.",
+      "foundBy": "gr-national-1",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "gr-mitos-new-license",
+      "name": "Χορήγηση νέων αδειών αλιείας",
+      "url": "https://mitos.gov.gr/index.php/%CE%94%CE%94:%CE%A7%CE%BF%CF%81%CE%AE%CE%B3%CE%B7%CF%83%CE%B7_%CE%BD%CE%AD%CF%89%CE%BD_%CE%B1%CE%B4%CE%B5%CE%B9%CF%8E%CE%BD_%CE%B1%CE%BB%CE%B9%CE%B5%CE%AF%CE%B1%CF%82",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Η αίτηση φυσικού προσώπου διαβιβάζεται μέσω της περιφερειακής υπηρεσίας στο ΥΠΑΑΤ μετά από υπουργική πρόσκληση. Δεν τεκμηριώθηκε ανοικτή πρόσκληση. Να ελεγχθούν η ισχύς και οι όροι CC BY-SA.",
+      "foundBy": "gr-national-1",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "gr-mitos-replacement",
+      "name": "Αντικατάσταση επαγγελματικού αλιευτικού σκάφους",
+      "url": "https://mitos.gov.gr/index.php/%CE%94%CE%94:%CE%91%CE%BD%CF%84%CE%B9%CE%BA%CE%B1%CF%84%CE%AC%CF%83%CF%84%CE%B1%CF%83%CE%B7_%CE%B5%CF%80%CE%B1%CE%B3%CE%B3%CE%B5%CE%BB%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CE%BF%CF%8D_%CE%B1%CE%BB%CE%B9%CE%B5%CF%85%CF%84%CE%B9%CE%BA%CE%BF%CF%8D_%CF%83%CE%BA%CE%AC%CF%86%CE%BF%CF%85%CF%82",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Διακριτή διαδικασία από τη μεταβίβαση κυριότητας· η περιφερειακή έγκριση προϋποθέτει σύμφωνη γνώμη της αρμόδιας διεύθυνσης του ΥΠΑΑΤ. Να ελεγχθούν οι προϋποθέσεις και η άδεια χρήσης της πηγής.",
+      "foundBy": "gr-national-1",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "gr-mitos-freshwater-farm",
+      "name": "Γνωστοποίηση ίδρυσης μονάδας υδατοκαλλιέργειας εντατικής ή ημιεντατικής μορφής",
+      "url": "https://mitos.gov.gr/index.php/%CE%94%CE%94:%CE%93%CE%BD%CF%89%CF%83%CF%84%CE%BF%CF%80%CE%BF%CE%AF%CE%B7%CF%83%CE%B7_%CE%AF%CE%B4%CF%81%CF%85%CF%83%CE%B7%CF%82_%CE%BC%CE%BF%CE%BD%CE%AC%CE%B4%CE%B1%CF%82_%CF%85%CE%B4%CE%B1%CF%84%CE%BF%CE%BA%CE%B1%CE%BB%CE%BB%CE%B9%CE%AD%CF%81%CE%B3%CE%B5%CE%B9%CE%B1%CF%82_%CE%B5%CE%BD%CF%84%CE%B1%CF%84%CE%B9%CE%BA%CE%AE%CF%82_%CE%AE_%CE%B7%CE%BC%CE%B9%CE%B5%CE%BD%CF%84%CE%B1%CF%84%CE%B9%CE%BA%CE%AE%CF%82_%CE%BC%CE%BF%CF%81%CF%86%CE%AE%CF%82",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Αφορά συγκεκριμένη κατηγορία μονάδας γλυκού νερού σε ιδιωτική χερσαία έκταση. Η γνωστοποίηση δεν υποκαθιστά τα απαιτούμενα δικαιολογητικά ή την άδεια χρήσης νερού. Να ελεγχθούν η αλλαγή φορέα, οι όροι CC BY-SA και το συμβόλαιο έκδοσης για υδατοκαλλιέργεια.",
+      "foundBy": "gr-national-2",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "gr-palyth-vessel-investment",
+      "name": "Δράση 1.1.2: Επενδύσεις στα αλιευτικά σκάφη χωρίς να αυξάνεται η αλιευτική τους ικανότητα",
+      "url": "https://alieia.gr/category/programma-alieia-ydatokalliergeia-kai-thalassa-palyth-2021-2027/proskliseis-palyth-21-27/proteraiotita-1-proskliseis-palyth-21-27/drasi-1-1-2-ependyseis-sta-alieftika-skafi-choris-na-afxanetai-i-alieftiki-tous-ikanotita/",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Εθνική πρόσκληση για επενδύσεις σε ενεργά σκάφη, όχι τεκμηριωμένη ενίσχυση πρώτης αγοράς. Το αρχικό διάστημα ήταν 14 Μαΐου έως 15 Σεπτεμβρίου 2026. Υπάρχουν τροποποιήσεις· να ελεγχθεί η τελευταία πράξη και η συνάφεια με τη διαδοχή. Ο ιστότοπος δηλώνει επιφύλαξη δικαιωμάτων.",
+      "foundBy": "gr-national-1",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "gr-gr-metavivasi-alieftikou-skafous",
+      "name": "Έγκριση μεταβίβασης επαγγελματικού αλιευτικού σκάφους",
+      "url": "https://mitos.gov.gr/index.php/%CE%94%CE%94:%CE%88%CE%B3%CE%BA%CF%81%CE%B9%CF%83%CE%B7_%CE%BC%CE%B5%CF%84%CE%B1%CE%B2%CE%AF%CE%B2%CE%B1%CF%83%CE%B7%CF%82_%CE%B5%CF%80%CE%B1%CE%B3%CE%B3%CE%B5%CE%BB%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CE%BF%CF%8D_%CE%B1%CE%BB%CE%B9%CE%B5%CF%85%CF%84%CE%B9%CE%BA%CE%BF%CF%8D_%CF%83%CE%BA%CE%AC%CF%86%CE%BF%CF%85%CF%82",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Ελέγχθηκε η σελίδα του Μίτος: αρμόδια υπηρεσία, δικαιούχοι, υποβολή αίτησης. Το περιεχόμενο του Μίτος διατίθεται με άδεια CC-BY-SA.",
+      "checkedOn": "2026-12-05",
+      "resourceId": "gr-metavivasi-alieftikou-skafous"
+    },
+    {
+      "id": "gr-gr-nees-adeies-alieias",
+      "name": "Χορήγηση νέας άδειας αλιείας",
+      "url": "https://mitos.gov.gr/index.php/%CE%94%CE%94:%CE%A7%CE%BF%CF%81%CE%AE%CE%B3%CE%B7%CF%83%CE%B7_%CE%BD%CE%AD%CF%89%CE%BD_%CE%B1%CE%B4%CE%B5%CE%B9%CF%8E%CE%BD_%CE%B1%CE%BB%CE%B9%CE%B5%CE%AF%CE%B1%CF%82",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Ελέγχθηκε η σελίδα του Μίτος: σκοπός, δικαιούχοι, τρόποι κατάθεσης. Το περιεχόμενο του Μίτος διατίθεται με άδεια CC-BY-SA.",
+      "checkedOn": "2026-12-05",
+      "resourceId": "gr-nees-adeies-alieias"
+    },
+    {
+      "id": "gr-gr-antikatastasi-alieftikou-skafous",
+      "name": "Αντικατάσταση επαγγελματικού αλιευτικού σκάφους",
+      "url": "https://mitos.gov.gr/index.php/%CE%94%CE%94:%CE%91%CE%BD%CF%84%CE%B9%CE%BA%CE%B1%CF%84%CE%AC%CF%83%CF%84%CE%B1%CF%83%CE%B7_%CE%B5%CF%80%CE%B1%CE%B3%CE%B3%CE%B5%CE%BB%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CE%BF%CF%8D_%CE%B1%CE%BB%CE%B9%CE%B5%CF%85%CF%84%CE%B9%CE%BA%CE%BF%CF%8D_%CF%83%CE%BA%CE%AC%CF%86%CE%BF%CF%85%CF%82",
+      "kind": "OTHER",
+      "status": "ADMITTED",
+      "reason": "Ελέγχθηκε η σελίδα του Μίτος: αντικατάσταση σκάφους ή κινητήρα, απόσυρση και ίδια κατηγορία εργαλείων. Το περιεχόμενο του Μίτος διατίθεται με άδεια CC-BY-SA.",
+      "checkedOn": "2026-12-05",
+      "resourceId": "gr-antikatastasi-alieftikou-skafous"
+    },
+    {
+      "id": "gr-gr-metavivasi-ploiou-thanatos",
+      "name": "Μεταβίβαση πλοίου λόγω θανάτου",
+      "url": "https://mitos.gov.gr/index.php/%CE%94%CE%94:%CE%9C%CE%B5%CF%84%CE%B1%CE%B2%CE%AF%CE%B2%CE%B1%CF%83%CE%B7_%CF%80%CE%BB%CE%BF%CE%AF%CE%BF%CF%85_%CE%B1%CE%B9%CF%84%CE%AF%CE%B1_%CE%B8%CE%B1%CE%BD%CE%AC%CF%84%CE%BF%CF%85",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Ελέγχθηκε η σελίδα του Μίτος: αίτηση κληρονόμων, κατάθεση και επαγγελματικά αλιευτικά πλοία. Το περιεχόμενο του Μίτος διατίθεται με άδεια CC-BY-SA.",
+      "checkedOn": "2026-12-05",
+      "resourceId": "gr-metavivasi-ploiou-thanatos"
+    }
+  ],
+  "expectedInstruments": [
+    {
+      "id": "gr-instrument-1",
+      "name": "Πρώτη απόκτηση επαγγελματικού αλιευτικού σκάφους",
+      "kinds": ["FINANCIAL_SUPPORT"],
+      "lookFor": "Η επίσημη σελίδα παρέχει αφετηρίες, όχι ελεγμένη διαδικασία διαδοχής. Να επιβεβαιωθούν οι όροι αναπαραγωγής και η ισχύς των μέτρων."
+    },
+    {
+      "id": "gr-instrument-2",
+      "name": "Μεταβίβαση δικαιωμάτων ή αδειών αλιείας",
+      "kinds": ["POLICY", "ADVICE"],
+      "lookFor": "Η επίσημη σελίδα παρέχει αφετηρίες, όχι ελεγμένη διαδικασία διαδοχής. Να επιβεβαιωθούν οι όροι αναπαραγωγής και η ισχύς των μέτρων."
+    },
+    {
+      "id": "gr-instrument-3",
+      "name": "Άδεια και μεταβίβαση μονάδας υδατοκαλλιέργειας",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "lookFor": "Η επίσημη σελίδα παρέχει αφετηρίες, όχι ελεγμένη διαδικασία διαδοχής. Να επιβεβαιωθούν οι όροι αναπαραγωγής και η ισχύς των μέτρων."
+    },
+    {
+      "id": "gr-instrument-4",
+      "name": "Κατάρτιση και καθοδήγηση για νέους επαγγελματίες",
+      "kinds": ["TRAINING", "ADVICE"],
+      "lookFor": "Η επίσημη σελίδα παρέχει αφετηρίες, όχι ελεγμένη διαδικασία διαδοχής. Να επιβεβαιωθούν οι όροι αναπαραγωγής και η ισχύς των μέτρων."
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Προετοιμάστηκε έρευνα ανά περιφέρεια. Καμία νέα πηγή δεν εγκρίθηκε για δημοσίευση χωρίς έλεγχο δικαιωμάτων και στοιχείων."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Στοχευμένη ανάκτηση επίσημων ιστοσελίδων. Δεν ολοκληρώθηκε η επαλήθευση όλων των πράξεων, δικαιωμάτων και αναμενόμενων μέσων. Καμία ένταξη στην έκδοση."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "RESEARCHER",
+      "summary": "Προστέθηκαν τέσσερις εθνικές διαδικασίες: μεταβίβαση και αντικατάσταση αλιευτικού σκάφους, νέα άδεια αλιείας και μεταβίβαση πλοίου λόγω θανάτου."
+    }
+  ]
+}

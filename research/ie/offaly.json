@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "IE",
+    "region": "offaly"
+  },
+  "language": "en",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "The county is a geographic research location, not proof of a licensing or funding authority. Professional scope and the relevant service area remain to be established."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "ie-offaly-vessel",
+      "query": "Offaly sea fishing boat first acquisition change ownership licence capacity transfer Ireland",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "ie-offaly-aquaculture",
+      "query": "Offaly aquaculture business succession transfer licence foreshore consent Ireland",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "ie-offaly-support",
+      "query": "Offaly EMFAF Young Fisher Scheme first vessel aquaculture grants Fisheries Local Action Groups Ireland",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "ie-offaly-inland",
+      "query": "Offaly commercial inland fishing rights transfer professional seafood training advisory services Ireland",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "ie-offaly-followup",
+      "name": "DAFM – aquaculture application case T25-004",
+      "url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/aquaculture-licences/t25-004-irish-ornamental-fish-farms-ltd-aquaculture-licence-application-garr-bridge-rhode-co-offaly/",
+      "kind": "POLICY",
+      "status": "REJECTED",
+      "reason": "Official index/search hit concerns an individual application for ornamental fish in Rhode. Not a general access or succession service; no personal details recorded. Exclude from public directory.",
+      "foundBy": "ie-offaly-aquaculture",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Territorial research scaffold and local queries prepared. No admitted resources or completed regional coverage."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Targeted county follow-up: local discharge route or official case/index/negative search finding recorded; no complete instrument coverage or edition admission."
+    }
+  ]
+}

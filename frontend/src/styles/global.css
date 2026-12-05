@@ -72,6 +72,8 @@
   --color-accent-line: #c9a05e;
   --color-accent-tint: #faf1df;
   --color-focus: #1a4c93;
+  /* Close to the logo's waves, a shade deeper: type this thin reads lighter than a filled shape. For the second half of the name, which is large and bold. */
+  --color-brand-light: #2c6984;
   /* What a record says about itself: operating, or anything else (announced, historical, unknown…) */
   --color-status-active: #1c6536;
   --color-status-active-tint: #e3f3e7;

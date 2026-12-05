@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "AT",
+    "region": "wien"
+  },
+  "language": "de",
+  "updatedOn": "2026-12-05",
+  "context": ["Für Wien ist bislang kein gesondertes geprüftes Verfahren zur Übernahme eines Fischzuchtbetriebes nachgewiesen."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "at-wien-aquaculture",
+      "query": "Wien Fischzucht Betriebsübernahme Wasserrecht Bewilligung",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "at-wien-support",
+      "query": "Wien EMFAF Aquakultur Förderung Nachwuchs Betriebsnachfolge",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"]
+    },
+    {
+      "id": "at-wien-inland",
+      "query": "Wien gewerbliche Binnenfischerei Fischereirecht Übertragung",
+      "kinds": ["POLICY", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "at-wien-grundberatung",
+      "name": "Aquakultur Grundberatung",
+      "url": "https://wien.lko.at/aquakultur-grundberatung%2B2400%2B4090658",
+      "kind": "ADVICE",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Konkretes Beratungsangebot der LK Wien gefunden; das hosteigene Impressum verlangt schriftliche Zustimmung zur Textübernahme. Keine Zustimmung dokumentiert.",
+      "foundBy": "at-wien-aquaculture",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "at-wien-fischereirecht",
+      "name": "Rechtliches zur Fischerei in Wien - Fischerkarte, Lizenz",
+      "url": "https://www.wien.gv.at/umwelt/fischereirecht-fischerkarte-fischerlizenz",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Suchtreffer vorhanden, direkte Seite lieferte einen Abruffehler 500. Beruflicher Geltungsbereich und Nutzungsrechte nicht belegt; keine Freizeitfischerei übernehmen.",
+      "foundBy": "at-wien-inland",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Recherche zu Aquakultur, Binnenfischerei und Betriebsnachfolge je Bundesland vorbereitet; keine Quelle ohne Rechts- und Nutzungskontrolle zugelassen."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Deutschsprachige Webrecherche mit Abruf der Originalseiten bzw. dokumentiertem Abruffehler. Förder- und Rechtskandidaten geprüft, aber keine Zulassung: echte Browserlesung, Nutzungsrechte und vollständige fachliche Prüfung bzw. Validierung stehen aus. Die drei vorbereiteten Suchrichtungen sind noch nicht erschöpfend bearbeitet; fehlende InstrumentChecks sind offen, nicht als Abwesenheit gewertet."
+    }
+  ]
+}

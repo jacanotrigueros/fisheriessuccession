@@ -11,6 +11,7 @@
  * language as the page they came from, and complete before anything is typed.
  */
 import { Icon } from "astro-icon/components";
+import Wordmark from "./Wordmark.astro";
 import { countryTerritories, euTerritory, EUROPE_PAGE, href, languageOf } from "../lib/corpus.ts";
 import { countryNameIn } from "../lib/language.ts";
 import { flagOf, ICON } from "../lib/icons.ts";
@@ -65,7 +66,7 @@ const searchHref = search ?? searchPath("/", countryOf(here?.href ?? "/"));
   <div class="wrap flex flex-wrap items-center gap-x-3 gap-y-2 py-3">
     <a href="/" class="mr-auto flex min-h-(--spacing-target) min-w-0 items-center gap-2 text-lg font-bold no-underline sm:text-xl">
       <img src="/logo-mark.svg" alt="" width="40" height="41" class="h-10 w-10 shrink-0" />
-      <span class="min-w-0 text-brand-strong [overflow-wrap:anywhere]">{text.siteName}</span>
+      <Wordmark name={text.siteName} />
     </a>
 
     {/* The narrow header puts search on the wordmark row. Only the link for the current layout is focusable. */}
@@ -80,7 +81,7 @@ const searchHref = search ?? searchPath("/", countryOf(here?.href ?? "/"));
           <summary class="flex min-h-(--spacing-target) cursor-pointer list-none items-center justify-between gap-2 rounded-lg border border-line-strong bg-card px-3 font-bold text-brand-strong hover:border-brand">
             <span class="flex min-w-0 items-center gap-2">
               {here ? (
-                <img src={here.flag} alt="" width="24" height="18" class="h-4.5 w-6 shrink-0 rounded-xs border border-line object-cover" />
+                <img src={here.flag} alt="" width="24" height="18" class="h-4.5 w-6 shrink-0 rounded-sm border border-line object-cover" />
               ) : (
                 <Icon name={ICON.europe} aria-hidden="true" class="size-5 shrink-0 text-brand" />
               )}
@@ -102,7 +103,7 @@ const searchHref = search ?? searchPath("/", countryOf(here?.href ?? "/"));
                       alt=""
                       width="24"
                       height="18"
-                      class="h-4.5 w-6 shrink-0 rounded-xs border border-line object-cover"
+                      class="h-4.5 w-6 shrink-0 rounded-sm border border-line object-cover"
                     />
                     <span class="flex flex-col py-1 leading-tight">
                       {place.label}

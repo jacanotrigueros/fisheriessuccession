@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "IE",
+    "region": "mayo"
+  },
+  "language": "en",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "The county is a geographic research location, not proof of a licensing or funding authority. Professional scope and the relevant service area remain to be established."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "ie-mayo-vessel",
+      "query": "Mayo sea fishing boat first acquisition change ownership licence capacity transfer Ireland",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "ie-mayo-aquaculture",
+      "query": "Mayo aquaculture business succession transfer licence foreshore consent Ireland",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "ie-mayo-support",
+      "query": "Mayo EMFAF Young Fisher Scheme first vessel aquaculture grants Fisheries Local Action Groups Ireland",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "ie-mayo-inland",
+      "query": "Mayo commercial inland fishing rights transfer professional seafood training advisory services Ireland",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "ie-mayo-flag",
+      "name": "BIM FLAG North West",
+      "url": "https://bim.ie/fisheries/advisory-services/fisheries-local-action-groups-flags1/",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "The North West FLAG is a coastal-zone strategy, not a county-wide entitlement. BIM advisory list identifies Mayo and Sligo; current strategy boundaries remain to check. The national index shows a closing date of 17 February 2027, but older detailed pages describe the previous round. Confirm local caps, professional applicability and current documents. BIM terms restrict public reuse; no permission recorded.",
+      "foundBy": "ie-mayo-support",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Territorial research scaffold and local queries prepared. No admitted resources or completed regional coverage."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Mapped a shared FLAG coastal strategy to this county. No separate county-level scheme or complete territorial instrument coverage established. Source rights block publication."
+    }
+  ]
+}

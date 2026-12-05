@@ -13,7 +13,7 @@ import { internalReferencesInText, schemaCodesInText } from "./reader-text.ts";
 import { questionsOf } from "./reader-questions.ts";
 import { jurisdiction } from "./territories.ts";
 import { textProblems } from "./text-hygiene.ts";
-import type { EditionSnapshot, Metric, Resource, Source } from "./types/edition.ts";
+import type { CountryContext, EditionSnapshot, Metric, Resource, Source } from "./types/edition.ts";
 import type { Territories } from "./types/territories.ts";
 import { canonicalPage, samePage } from "./urls.ts";
 
@@ -94,21 +94,21 @@ export function checkSemantics(file: string, data: EditionSnapshot, territories:
   checkDates(data, today, found);
   checkCoverage(data, found);
   if (data.schemaId === "country-snapshot" && data.countryContext) {
-    const { consultedOn, land, economy, succession } = data.countryContext;
+    const { consultedOn, workforce, fleet, aquaculture } = data.countryContext;
     if (consultedOn > today) found.error("countryContext: consultation date is in the future");
-    if ([land.year, economy.year, succession.year].some((year) => year > Number(consultedOn.slice(0, 4)))) {
+    if ([workforce?.year, fleet?.year, aquaculture.year].some((year) => year !== undefined && year > Number(consultedOn.slice(0, 4)))) {
       found.error("countryContext: observation year is after the consultation year");
     }
-    for (const table of [succession, ...(succession.europe ? [succession.europe] : [])]) {
-      if (table.under25 + table.from25To34 + table.from35To39 + table.atLeast65 > table.holdings) {
-        found.error("countryContext: age groups exceed the total number of holdings");
-      }
+    // Every share on the page is a band over `employed`, so the bands must add up to it exactly.
+    for (const table of workforce ? [workforce, ...(workforce.europe ? [workforce.europe] : [])] : []) {
+      const bands = table.upTo14 + table.from15To24 + table.from25To39 + table.from40To64 + table.atLeast65 + table.unknown;
+      if (bands !== table.employed) found.error(`countryContext: age groups add up to ${bands}, not to the ${table.employed} employed`);
     }
-    if (succession.europe && succession.europe.year !== succession.year) {
-      found.error("countryContext: the EU-27 reference is for another year than the country's age table");
+    if (workforce?.europe && workforce.europe.year !== workforce.year) {
+      found.error("countryContext: the EU reference is for another year than the country's age table");
     }
-    if (land.europe && land.europe.year !== land.year) {
-      found.error("countryContext: the EU-27 land reference is for another year than the country's land figure");
+    if (aquaculture.europe && aquaculture.europe.year !== aquaculture.year) {
+      found.error("countryContext: the EU-27 aquaculture reference is for another year than the country's figure");
     }
   }
 
@@ -443,6 +443,12 @@ const sharedPage = (id: string, url: string, other: { file: string; id: string }
 /** Higher layers come first, so the file that owns an id or a page is the widest one that has it. */
 const LAYER_ORDER = { "eu-snapshot": 0, "country-snapshot": 1, "hub-snapshot": 2, "regional-snapshot": 3 } as const;
 
+/** The EU references a country page shows, one comparable value per figure; a figure it leaves out has none. */
+const europeOf = (context: CountryContext) => ({
+  workforce: context.workforce ? JSON.stringify(context.workforce.europe ?? null) : undefined,
+  aquaculture: JSON.stringify(context.aquaculture.europe ?? null),
+});
+
 /**
  * The rules that span the files of one edition. A reader's view is cumulative — EU, then the country,
  * then the region's hub when it has a file, then the region — so:
@@ -479,30 +485,18 @@ export function checkEdition(snapshots: readonly LoadedSnapshot[], territories: 
     }
   }
 
-  // Europe's comparison table and a country's own statistics come from the same Eurostat tables: when both
-  // exist they must agree, or the country page and Europe's page would show different numbers for one country.
-  const memberStates = ordered.find(({ data }) => data.schemaId === "eu-snapshot")?.data;
-  const europeRows = new Map(
-    memberStates?.schemaId === "eu-snapshot" ? (memberStates.memberStates?.countries ?? []).map((row) => [row.country, row] as const) : [],
-  );
+  // Every country page shows "fishing in figures" beside the same EU reference: two countries quoting
+  // different EU totals would contradict each other.
+  const europe = new Map<string, { file: string; value: string }>();
   for (const { file, data } of ordered) {
-    // A member state with a page shows its own figures ("the land in figures"): without them the country
-    // page silently loses the section every other country has, as Greece, Poland, Romania, Hungary and
-    // Croatia did until 27 Nov 2026.
-    if (data.schemaId === "country-snapshot" && !data.countryContext && europeRows.has(data.country)) {
-      errors.push({ file, message: `countryContext is missing although ${data.country} is in the EU memberStates table` });
-      continue;
+    if (data.schemaId !== "country-snapshot" || !data.countryContext) continue;
+    for (const [figure, value] of Object.entries(europeOf(data.countryContext))) {
+      if (value === undefined) continue;
+      const first = europe.get(figure);
+      if (first === undefined) europe.set(figure, { file, value });
+      else if (first.value !== value)
+        errors.push({ file, message: `countryContext: the EU ${figure} reference differs from the one in ${first.file}` });
     }
-    if (data.schemaId !== "country-snapshot" || !data.countryContext || europeRows.size === 0) continue;
-    const row = europeRows.get(data.country);
-    const { succession, land } = data.countryContext;
-    const differs =
-      !row ||
-      row.succession.year !== succession.year ||
-      (["holdings", "under25", "from25To34", "from35To39", "atLeast65"] as const).some((key) => row.succession[key] !== succession[key]) ||
-      row.land.year !== land.year ||
-      row.land.hectares !== land.hectares;
-    if (differs) errors.push({ file, message: `countryContext differs from ${data.country}'s row in the EU memberStates table` });
   }
 
   /** The files this one inherits from: its ancestors in the tree, never a sibling or another country. */

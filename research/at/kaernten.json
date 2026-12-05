@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "AT",
+    "region": "kaernten"
+  },
+  "language": "de",
+  "updatedOn": "2026-12-05",
+  "context": ["Für Kärnten ist bislang kein gesondertes geprüftes Verfahren zur Übernahme eines Fischzuchtbetriebes nachgewiesen."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "at-kaernten-aquaculture",
+      "query": "Kärnten Fischzucht Betriebsübernahme Wasserrecht Bewilligung",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "at-kaernten-support",
+      "query": "Kärnten EMFAF Aquakultur Förderung Nachwuchs Betriebsnachfolge",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"]
+    },
+    {
+      "id": "at-kaernten-inland",
+      "query": "Kärnten gewerbliche Binnenfischerei Fischereirecht Übertragung",
+      "kinds": ["POLICY", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "at-kaernten-emfaf",
+      "name": "Europäischer Meeres-, Fischerei- und Aquakulturfonds",
+      "url": "https://www.ktn.gv.at/Verwaltung/Amt-der-Kaerntner-Landesregierung/Abteilung-10/Foerderungen/Europ%C3%A4ischer%20Meeres-,%20Fischerei-%20und%20Aquakulturfonds",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Landesförderseite geöffnet; die Bundesübersicht nennt den abgelaufenen Auswahlstichtag 30.09.2026 für M4/M6, keine bestätigte spätere Runde. Impressum geöffnet; Text-, Link- und Nutzungsrechte nicht abschließend belegt.",
+      "foundBy": "at-kaernten-support",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "at-kaernten-lk-beratung",
+      "name": "Aquakultur - Förderberatung (in Kooperation mit LK NÖ)",
+      "url": "https://ktn.lko.at/aquakultur-f%C3%B6rderberatung-in-kooperation-mit-lk-n%C3%B6%2B2400%2B4239093",
+      "kind": "ADVICE",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Konkrete Förderberatung zur Aquakultur einschließlich Antragstellung und Abrechnung gefunden. Das hosteigene Impressum verlangt schriftliche Zustimmung zur Textübernahme; keine Zustimmung dokumentiert.",
+      "foundBy": "at-kaernten-support",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Recherche zu Aquakultur, Binnenfischerei und Betriebsnachfolge je Bundesland vorbereitet; keine Quelle ohne Rechts- und Nutzungskontrolle zugelassen."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Deutschsprachige Webrecherche mit Abruf der Originalseiten bzw. dokumentiertem Abruffehler. Förder- und Rechtskandidaten geprüft, aber keine Zulassung: echte Browserlesung, Nutzungsrechte und vollständige fachliche Prüfung bzw. Validierung stehen aus. Die drei vorbereiteten Suchrichtungen sind noch nicht erschöpfend bearbeitet; fehlende InstrumentChecks sind offen, nicht als Abwesenheit gewertet."
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "country-snapshot",
+  "edition": "2026",
+  "country": "AT",
+  "officialName": "Österreich",
+  "published": "2026-12-05",
+  "summary": "Hier finden Sie, was das Wasserrecht bei der Übernahme eines Betriebs verlangt, die Fach- und Meisterausbildung in der Fischereiwirtschaft und eine Förderung für Fischteiche in Oberösterreich.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "Am 5. Dezember 2026 wurden die Regel des Wasserrechtsgesetzes 1959 zu Wasserbenutzungsrechten, die Ausbildungsseiten des Bundesamts für Wasserwirtschaft und die Förderseite des Landes Oberösterreich geprüft. Förderungen der übrigen Länder und Fischereirechte sind hier nicht dokumentiert.",
+    "methods": [
+      {
+        "method": "OFFICIAL_GAZETTE",
+        "detail": "https://www.ris.bka.gv.at/eli/bgbl/1959/215/P22/NOR12141091"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.baw.at/aus-und-weiterbildung/Meisterin-und-Meister-der-Fischereiwirtschaft.html"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.land-oberoesterreich.gv.at/14496.htm"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "de",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "claude-at",
+        "tool": "CLAUDE",
+        "model": "Claude Opus 5.5",
+        "processedAt": "2026-12-05",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "at-wasserbenutzungsrechte-betriebsuebertragung",
+      "generatorId": "claude-at",
+      "name": "Wasserrechte bei der Übernahme eines Betriebs",
+      "metaTitle": "Wasserrechte bei der Betriebsübernahme in Österreich",
+      "metaDescription": "Wann Wasserbenutzungsrechte mit dem Betrieb übergehen und warum der neue Berechtigte die Übertragung der Wasserbuchbehörde anzeigen muss.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Wasserbuchbehörden",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Das Wasserrechtsgesetz 1959 legt fest, wem ein Wasserbenutzungsrecht zusteht. Ist das Recht mit einer Betriebsanlage oder Liegenschaft verbunden, ist Wasserberechtigter der jeweilige Eigentümer.",
+      "whoCanUseIt": "Wer eine Betriebsanlage oder Liegenschaft übernimmt, mit der Wasserbenutzungsrechte verbunden sind.",
+      "howToAccess": "Der neue Wasserberechtigte zeigt die Übertragung der Wasserbuchbehörde an, damit sie im Wasserbuch ersichtlich gemacht wird.",
+      "accessUrl": "https://www.ris.bka.gv.at/eli/bgbl/1959/215/P22/NOR12141091",
+      "targetProfiles": ["SUCCESSOR"],
+      "languages": ["de"],
+      "calls": [],
+      "notes": "Bei nicht ortsfesten Wasserbenutzungsanlagen ist die Bewilligung auf die Person des Berechtigten beschränkt und geht nicht mit dem Eigentum über. Die Vorschrift sagt nicht, welche weiteren Bewilligungen eines Aquakulturbetriebs bei einer Übernahme neu zu beantragen sind.",
+      "sources": [
+        {
+          "url": "https://www.ris.bka.gv.at/eli/bgbl/1959/215/P22/NOR12141091",
+          "title": "RIS - Wasserrechtsgesetz 1959 § 22 - Bundesrecht konsolidiert",
+          "consultedOn": "2026-12-05",
+          "quotes": [
+            "Persönliche oder dingliche Gebundenheit der Wasserbenutzungsrechte.",
+            "Bei nicht ortsfesten Wasserbenutzungsanlagen ist die Bewilligung auf die Person des Wasserberechtigten beschränkt",
+            "bei allen anderen Wasserbenutzungsrechten ist Wasserberechtigter der jeweilige Eigentümer der Betriebsanlage oder Liegenschaft, mit der diese Rechte verbunden sind.",
+            "Die Übertragung von Betriebsanlagen oder Liegenschaften, mit denen Wasserbenutzungsrechte verbunden sind, ist vom neuen Wasserberechtigten der Wasserbuchbehörde zur Ersichtlichmachung im Wasserbuch (§ 124) anzuzeigen."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at-facharbeiter-fischereiwirtschaft",
+      "generatorId": "claude-at",
+      "name": "Facharbeiterausbildung Fischereiwirtschaft",
+      "metaTitle": "Facharbeiter:in Fischereiwirtschaft: Kurse in Österreich",
+      "metaDescription": "Kurse zur Lehre in der Fischereiwirtschaft: Salmoniden-Aquakultur, Karpfenteichwirtschaft und Seenfischerei, zentral für ganz Österreich.",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Bundesamt für Wasserwirtschaft",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Das Bundesamt für Wasserwirtschaft organisiert zentral für ganz Österreich Kurse zur Facharbeiterausbildung, in Modulen zu Salmoniden-Aquakultur, Karpfenteichwirtschaft und Seenfischerei.",
+      "whoCanUseIt": "Lehrlinge der Fischereiwirtschaft: Die Kurse ersetzen die Berufsschule und ergänzen die berufliche Praxis im Betrieb.",
+      "howToAccess": "Die Anmeldung läuft über die Land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle Oberösterreich. Die Ausbildung schließt mit einer kommissionellen Facharbeiterabschlussprüfung ab.",
+      "accessUrl": "https://www.baw.at/aus-und-weiterbildung/Facharbeiterinnen-und-Facharbeiter-der-Fischereiwirtschaft0/facharbeiterinnen-und-facharbeiter-der-fischereiwirtschaft-allgemein.html",
+      "languages": ["de"],
+      "calls": [],
+      "notes": "Die Kurse werden zentral für ganz Österreich als Berufsschulersatzkurse organisiert.",
+      "sources": [
+        {
+          "url": "https://www.baw.at/aus-und-weiterbildung/Facharbeiterinnen-und-Facharbeiter-der-Fischereiwirtschaft0/facharbeiterinnen-und-facharbeiter-der-fischereiwirtschaft-allgemein.html",
+          "title": "Facharbeiterinnen und Facharbeiter der Fischereiwirtschaft",
+          "consultedOn": "2026-12-05",
+          "quotes": [
+            "zentral für ganz Österreich Berufsschulersatzkurse organisiert",
+            "In Ergänzung zur beruflichen Praxis",
+            "Modul 1 - Salmoniden-Aquakultur",
+            "Modul 2 - Karpfenteichwirtschaft",
+            "Modul 3 - Seenfischerei",
+            "Land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle Oberösterreich",
+            "kommissionelle Facharbeiterabschlussprüfung"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at-meister-fischereiwirtschaft",
+      "generatorId": "claude-at",
+      "name": "Meisterausbildung Fischereiwirtschaft",
+      "metaTitle": "Meister:in der Fischereiwirtschaft: Kurs in Österreich",
+      "metaDescription": "Meisterkurs Fischereiwirtschaft mit Forellen-Aquakultur, Karpfenteichwirtschaft, Kreislaufanlagen und Betriebsführung, zentral für ganz Österreich.",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Bundesamt für Wasserwirtschaft",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Das Bundesamt für Wasserwirtschaft führt zentral für ganz Österreich Meisterkurse durch, unter anderem zu Forellen-Aquakultur, Karpfenteichwirtschaft und Kreislaufanlagenmanagement sowie zur Betriebs- und Unternehmensführung.",
+      "whoCanUseIt": "Wer die Meisterqualifikation in der Fischereiwirtschaft anstrebt.",
+      "howToAccess": "Eine Voranmeldung bei der Land- und forstwirtschaftlichen Lehrlings- und Fachausbildungsstelle Oberösterreich ist jederzeit möglich. Einsteigen kann man nur zu Beginn eines vollständigen Modulturnus.",
+      "accessUrl": "https://www.baw.at/aus-und-weiterbildung/Meisterin-und-Meister-der-Fischereiwirtschaft.html",
+      "languages": ["de"],
+      "calls": [],
+      "notes": "Die Meisterkurse werden zentral für ganz Österreich durchgeführt.",
+      "sources": [
+        {
+          "url": "https://www.baw.at/aus-und-weiterbildung/Meisterin-und-Meister-der-Fischereiwirtschaft.html",
+          "title": "Meister:in der Fischereiwirtschaft",
+          "consultedOn": "2026-12-05",
+          "quotes": [
+            "Forellen-Aquakultur, Ökologie und Bewirtschaftung",
+            "Karpfenteichwirtschaft und Kreislaufanlagenmanagement",
+            "zentral für ganz Österreich Fischereiwirtschaftsmeisterkurse durchgeführt",
+            "Eine Voranmeldung an der land- und forstwirtschaftlichen Lehrlings- und Fachausbildungsstelle Oberösterreich ist jederzeit möglich.",
+            "Betriebs- und Unternehmensführung",
+            "der Einstieg ist nur für einen vollständigen Modulturnus möglich"
+          ]
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "limitations": [
+    "Welche Bewilligungen ein Aquakulturbetrieb bei einer Übernahme neu beantragen muss, geht aus der Regel des Wasserrechtsgesetzes zu Wasserbenutzungsrechten nicht allgemein hervor.",
+    "Förderungen der übrigen Bundesländer sind in dieser Ausgabe nicht dokumentiert."
+  ],
+  "metaTitle": "Österreich: Wasserrecht, Ausbildung und Fischteichförderung",
+  "metaDescription": "Was bei der Übernahme eines Betriebs mit Wasserrechten anzuzeigen ist, wo man Fischereiwirtschaft lernt und wie Oberösterreich Fischteiche fördert.",
+  "countryContext": {
+    "consultedOn": "2026-12-05",
+    "aquaculture": {
+      "year": 2024,
+      "tonnes": 5008,
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_aq2a?lang=en&time=2024&unit=TLW&fishreg=0&species=F00&aquaenv=TOTAL&aquameth=TOTAL&geo=AT",
+      "europe": {
+        "year": 2024,
+        "tonnes": 1009334,
+        "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_aq2a?lang=en&time=2024&unit=TLW&fishreg=0&species=F00&aquaenv=TOTAL&aquameth=TOTAL&geo=EU27_2020",
+        "flag": "IMPUTED"
+      }
+    }
+  }
+}

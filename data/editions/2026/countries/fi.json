@@ -1,0 +1,235 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "country-snapshot",
+  "edition": "2026",
+  "country": "FI",
+  "officialName": "Suomi",
+  "published": "2026-12-05",
+  "summary": "Täältä löydät, miten rekisteröidyt kaupalliseksi kalastajaksi, miten kalastusalus rekisteröidään, milloin yksityiselle vesialueelle voi saada kaupallisen kalastuksen luvan ja miten vesiviljelijä ilmoittautuu rekisteriin.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "5. joulukuuta 2026 luettiin neljä Suomi.fi-palvelukuvausta: kaupallisten kalastajien rekisteri, kalastusalusten rekisteröinti, alueellinen kaupallisen kalastuksen lupa ja vesiviljelyrekisteri. Tukia, koulutusta ja alusten tai lupien siirtoa uudelle omistajalle ei ole vielä dokumentoitu.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.suomi.fi/palvelut/kaupalliseksi-kalastajaksi-rekisteroityminen-elinvoimakeskus/7aaf2193-3d42-44fb-8cd8-8ed0bf2d5849"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.suomi.fi/palvelut/ilmoittautuminen-vesiviljelyrekisteriin-elinvoimakeskus/2eab49bc-cc0e-43a6-9a81-74ddfd30ad4f"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "fi",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "claude-fi",
+        "tool": "CLAUDE",
+        "model": "Claude Opus 5.5",
+        "processedAt": "2026-12-05",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "fi-kaupallisen-kalastajan-rekisterointi",
+      "generatorId": "claude-fi",
+      "name": "Rekisteröityminen kaupalliseksi kalastajaksi",
+      "metaTitle": "Kaupallisen kalastajan rekisteröinti Suomessa",
+      "metaDescription": "Kuka rekisteröidään kaupallisten kalastajien rekisteriin, kuka rekisteriä ylläpitää ja miten haet sähköisesti tai paperilomakkeella.",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Lounais-Suomen elinvoimakeskus",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Kaupallisten kalastajien rekisteri, jota ylläpitää Lounais-Suomen elinvoimakeskus.",
+      "whoCanUseIt": "Henkilöt ja yritykset, jotka saavat liikevaihtoa itse kalastamansa tai lukuunsa kalastetun kala- tai rapusaaliin tai siitä jalostettujen kalastustuotteiden myynnistä.",
+      "howToAccess": "Täytä hakemus ensisijaisesti sähköisesti. Jos asiointipalvelun käyttö ei ole mahdollista, voit käyttää tulostettavaa lomaketta.",
+      "accessUrl": "https://www.suomi.fi/palvelut/kaupalliseksi-kalastajaksi-rekisteroityminen-elinvoimakeskus/7aaf2193-3d42-44fb-8cd8-8ed0bf2d5849",
+      "languages": ["fi", "sv"],
+      "calls": [],
+      "notes": "Palvelu koskee koko maata Ahvenanmaata lukuun ottamatta.",
+      "sources": [
+        {
+          "url": "https://www.suomi.fi/palvelut/kaupalliseksi-kalastajaksi-rekisteroityminen-elinvoimakeskus/7aaf2193-3d42-44fb-8cd8-8ed0bf2d5849",
+          "title": "Kaupalliseksi kalastajaksi rekisteröityminen - Elinvoimakeskus - Suomi.fi",
+          "consultedOn": "2026-12-05",
+          "quotes": [
+            "Kaupallisten kalastajien rekisteriin rekisteröidään luonnolliset henkilöt ja oikeushenkilöt",
+            "Rekisteriä ylläpitää Lounais-Suomen elinvoimakeskus.",
+            "Täytä hakemus ensisijaisesti sähköisesti.",
+            "Koko maa poislukien Ahvenanmaa",
+            "Kaupallisten kalastajien rekisteriin rekisteröidään luonnolliset henkilöt ja oikeushenkilöt, jotka saavat liikevaihtoa itse kalastamansa tai lukuunsa kalastetun kala- tai rapusaaliin tai niistä jalostettujen kalastustuotteiden myynnistä.",
+            "Jos asiointipalvelun käyttö ei ole mahdollista, voit käyttää tulostettavaa lomaketta."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fi-kalastusaluksen-rekisterointi",
+      "generatorId": "claude-fi",
+      "name": "Kalastusaluksen rekisteröinti",
+      "metaTitle": "Kalastusaluksen rekisteröinti Suomessa",
+      "metaDescription": "Kaupalliseen kalastukseen käytettävä alus on rekisteröitävä ennen käyttöä. Lomake toimitetaan Lounais-Suomen elinvoimakeskukseen.",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Lounais-Suomen elinvoimakeskus",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Kaupalliseen kalastukseen käytettävän aluksen rekisteröinti ja rekisteristä poistaminen. Alus on rekisteröitävä ennen kuin sitä saa käyttää kaupalliseen kalastukseen.",
+      "whoCanUseIt": "Kaupalliseen kalastukseen käytettävän aluksen omistaja.",
+      "howToAccess": "Toimita lomake liitteineen Lounais-Suomen elinvoimakeskukseen. Aluksen poistaminen rekisteristä tehdään ilmoittamalla siitä kirjallisesti.",
+      "accessUrl": "https://www.suomi.fi/palvelut/kaupalliseen-kalastukseen-kaytettavan-aluksen-rekisterointi-elinvoimakeskus/1b1bae14-579e-4131-a0c3-040d5f62a44c",
+      "languages": ["fi", "sv"],
+      "calls": [],
+      "notes": "Rekisteri erottaa alle 12 metrin rannikkoalukset ja vähintään 12 metrin avomerialukset. Palvelu koskee koko maata Ahvenanmaata lukuun ottamatta.",
+      "sources": [
+        {
+          "url": "https://www.suomi.fi/palvelut/kaupalliseen-kalastukseen-kaytettavan-aluksen-rekisterointi-elinvoimakeskus/1b1bae14-579e-4131-a0c3-040d5f62a44c",
+          "title": "Kaupalliseen kalastukseen käytettävän aluksen rekisteröinti - Elinvoimakeskus - Suomi.fi",
+          "consultedOn": "2026-12-05",
+          "quotes": [
+            "Alus on rekisteröitävä ennen kuin sitä saadaan käyttää kaupalliseen kalastukseen.",
+            "Toimita lomake liitteineen Lounais-Suomen elinvoimakeskukseen",
+            "Kalastusaluksen poistaminen rekisteristä suoritetaan aluksen omistajan toimesta ilmoittamalla siitä kirjallisesti.",
+            "Koko maa poislukien Ahvenanmaa",
+            "kokonaispituudeltaan alle 12 metrin pituiset kalastusalukset (rannikkoalukset)",
+            "kokonaispituudeltaan vähintään 12 metrin pituiset kalastusalukset (avomerialukset).",
+            "Toimita lomake liitteineen Lounais-Suomen elinvoimakeskukseen yleisen asiointilomakkeen liitteenä."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fi-alueellinen-kaupallisen-kalastuksen-lupa",
+      "generatorId": "claude-fi",
+      "name": "Lupa kaupalliseen kalastukseen yksityisellä vesialueella",
+      "metaTitle": "Kaupallisen kalastuksen lupa yksityiselle vesialueelle",
+      "metaDescription": "Milloin elinvoimakeskus voi myöntää kaupalliselle kalastajalle enintään viiden vuoden luvan kalastaa yksityisellä vesialueella.",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Elinvoimakeskus",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Elinvoimakeskus voi myöntää kaupalliselle kalastajalle enintään viiden vuoden määräajaksi luvan kaupallisen kalastuksen harjoittamiseen yksityisellä vesialueella.",
+      "whoCanUseIt": "Kaupallinen kalastaja, joka ei ole päässyt sopimukseen kalastusoikeuden haltijan kanssa ja täyttää luvan ehdot.",
+      "howToAccess": "Pyri ensin vuokraamaan kalastusoikeus suoraan sen haltijalta ja käytä apuna kalatalousaluetta. Jos tämä ei onnistu, ota yhteyttä elinvoimakeskukseen ja täytä tulostettava lomake.",
+      "accessUrl": "https://www.suomi.fi/palvelut/alueellinen-lupa-kaupallisen-kalastuksen-harjoittamiseen-elinvoimakeskus/5d69a9bd-ddd4-4c8f-8f83-000deb172b6b",
+      "languages": ["fi", "sv"],
+      "calls": [],
+      "notes": "Palvelu koskee koko maata Ahvenanmaata lukuun ottamatta.",
+      "sources": [
+        {
+          "url": "https://www.suomi.fi/palvelut/alueellinen-lupa-kaupallisen-kalastuksen-harjoittamiseen-elinvoimakeskus/5d69a9bd-ddd4-4c8f-8f83-000deb172b6b",
+          "title": "Alueellinen lupa kaupallisen kalastuksen harjoittamiseen - Elinvoimakeskus - Suomi.fi",
+          "consultedOn": "2026-12-05",
+          "quotes": [
+            "enintään viiden vuoden määräajaksi luvan kaupallisen kalastuksen harjoittamiseen yksityisellä vesialueella",
+            "kalastusoikeuden haltijan kanssa ei ole päästy sopimukseen ja ehdot täyttyvät",
+            "Jos tämä ei onnistu, ota yhteyttä elinvoimakeskukseen.",
+            "Koko maa poislukien Ahvenanmaa",
+            "Elinvoimakeskus voi myöntää kaupalliselle kalastajalle enintään viiden vuoden määräajaksi luvan kaupallisen kalastuksen harjoittamiseen yksityisellä vesialueella.",
+            "Lupa voidaan myöntää ainoastaan tilanteessa, jossa kalastusoikeuden haltijan kanssa ei ole päästy sopimukseen ja ehdot täyttyvät.",
+            "Pyri ensisijaisesti vuokraamaan kalastusoikeus suoraan kalastusoikeuden haltijalta ja käytä apuna kalatalousaluetta.",
+            "Täytä tulostettava lomake."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fi-vesiviljelyrekisteriin-ilmoittautuminen",
+      "generatorId": "claude-fi",
+      "name": "Ilmoittautuminen vesiviljelyrekisteriin",
+      "metaTitle": "Vesiviljelyrekisteriin ilmoittautuminen Suomessa",
+      "metaDescription": "Kaloja, äyriäisiä tai nilviäisiä pitävän on ilmoittauduttava vesiviljelyrekisteriin. Näin ilmoitat laitoksen tiedot ja muutokset.",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Elinvoimakeskus ja Ruokavirasto",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Vesiviljelijän on ilmoittauduttava vesiviljelyrekisteriin. Tietojen muutoksista ja toiminnan lopettamisesta on ilmoitettava viipymättä rekisterin pitäjälle.",
+      "whoCanUseIt": "Kaikki, jotka pitävät kaloja, äyriäisiä tai nilviäisiä.",
+      "howToAccess": "Ilmoita laitoksen tiedot sille elinvoimakeskukselle, jonka toimialueella eläinten pääasiallinen pitopaikka sijaitsee. Täytä lisäksi Ruokaviraston sivuilta tulostettava ilmoittautumislomake.",
+      "accessUrl": "https://www.suomi.fi/palvelut/ilmoittautuminen-vesiviljelyrekisteriin-elinvoimakeskus/2eab49bc-cc0e-43a6-9a81-74ddfd30ad4f",
+      "languages": ["fi", "sv"],
+      "calls": [],
+      "notes": "Palvelu koskee koko maata Ahvenanmaata lukuun ottamatta.",
+      "sources": [
+        {
+          "url": "https://www.suomi.fi/palvelut/ilmoittautuminen-vesiviljelyrekisteriin-elinvoimakeskus/2eab49bc-cc0e-43a6-9a81-74ddfd30ad4f",
+          "title": "Ilmoittautuminen vesiviljelyrekisteriin - Elinvoimakeskus - Suomi.fi",
+          "consultedOn": "2026-12-05",
+          "quotes": [
+            "Vesiviljelijän tulee ilmoittautua vesiviljelyrekisteriin.",
+            "Ilmoita laitosta koskevat tiedot sille elinvoimakeskukselle",
+            "Ilmoitettujen tietojen muutoksista ja toiminnan lopettamisesta on ilmoitettava viipymättä rekisterin pitäjälle.",
+            "Koko maa poislukien Ahvenanmaa",
+            "Ilmoittautumisvelvollisuus koskee kaikkia, jotka pitävät kaloja, äyriäisiä ja/tai nilviäisiä.",
+            "Ilmoita laitosta koskevat tiedot sille elinvoimakeskukselle, jonka toimialueella eläinten pääasiallinen pitopaikka sijaitsee.",
+            "Lisäksi täytä Ruokaviraston sivuilta tulostettava ilmoittautumislomake"
+          ]
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "limitations": [
+    "Nämä palvelut eivät lähteidensä mukaan koske Ahvenanmaata. Ahvenanmaan omia lähteitä ei ole vielä luettu.",
+    "Kalastusaluksen tai kalastusluvan siirrosta uudelle omistajalle ei ole vielä dokumentoitu omaa palvelua."
+  ],
+  "metaTitle": "Suomi: kalastajan, aluksen ja vesiviljelyn rekisterit",
+  "metaDescription": "Kaupallisen kalastajan ja kalastusaluksen rekisteröinti, kalastuslupa yksityiselle vesialueelle ja vesiviljelyrekisteri Suomessa.",
+  "countryContext": {
+    "consultedOn": "2026-12-05",
+    "workforce": {
+      "year": 2023,
+      "employed": 1116,
+      "upTo14": 0,
+      "from15To24": 42,
+      "from25To39": 230,
+      "from40To64": 783,
+      "atLeast65": 61,
+      "unknown": 0,
+      "sourceUrl": "https://stecf.jrc.ec.europa.eu/documents/d/stecf/stecf_25-13_data",
+      "reportUrl": "https://stecf.jrc.ec.europa.eu/documents/d/stecf/stecf_25-13",
+      "europe": {
+        "year": 2023,
+        "employed": 121668,
+        "upTo14": 77,
+        "from15To24": 4376,
+        "from25To39": 27158,
+        "from40To64": 75385,
+        "atLeast65": 10183,
+        "unknown": 4489,
+        "sourceUrl": "https://stecf.jrc.ec.europa.eu/documents/d/stecf/stecf_25-13_data"
+      }
+    },
+    "fleet": {
+      "year": 2025,
+      "vessels": 3200,
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_fleet_alt?lang=en&time=2025&unit=NR&tonnage=TOTAL&length=TOTAL&age=TOTAL&geo=FI"
+    },
+    "aquaculture": {
+      "year": 2024,
+      "tonnes": 16616,
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_aq2a?lang=en&time=2024&unit=TLW&fishreg=0&species=F00&aquaenv=TOTAL&aquameth=TOTAL&geo=FI",
+      "europe": {
+        "year": 2024,
+        "tonnes": 1009334,
+        "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_aq2a?lang=en&time=2024&unit=TLW&fishreg=0&species=F00&aquaenv=TOTAL&aquameth=TOTAL&geo=EU27_2020",
+        "flag": "IMPUTED"
+      }
+    }
+  }
+}

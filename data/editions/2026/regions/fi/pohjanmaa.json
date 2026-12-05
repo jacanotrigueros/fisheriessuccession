@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "regional-snapshot",
+  "edition": "2026",
+  "country": "FI",
+  "region": "pohjanmaa",
+  "officialName": "Pohjanmaa",
+  "published": "2026-12-05",
+  "summary": "Täällä ovat kaupallista kalastusta ja vesiviljelyä koskevat valtakunnalliset ja EU:n resurssit, joita sovelletaan myös Pohjanmaalla. Maakunnan omia resursseja ei ole vielä dokumentoitu.",
+  "coverage": {
+    "status": "NOT_STARTED",
+    "note": "Maakunnan omien lähteiden tarkistus tätä painosta varten on vielä kesken.",
+    "methods": []
+  },
+  "metadata": {
+    "language": "fi",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "catalogue",
+        "tool": "OTHER",
+        "model": "Territorial catalogue",
+        "promptVersion": "1.0.0"
+      }
+    ]
+  },
+  "resources": [],
+  "news": [],
+  "limitations": []
+}

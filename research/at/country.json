@@ -1,0 +1,173 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "COUNTRY",
+    "country": "AT"
+  },
+  "language": "de",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Die Bundesländer sind geografische Sucheinstiege für Fischzucht und gewerbliche Binnenfischerei. Österreich hat keine Meeresfischerei; Erlaubnisse und Übertragbarkeit bleiben gesondert zu belegen.",
+    "Wasserbenutzungsrecht, Anlagenbetrieb, Fischereirecht und tiergesundheitsrechtliche Zulassung getrennt prüfen. Die EMFAF-Auswahlstichtage sind keine Garantie einer offenen Förderung oder einer Betriebsübernahme. Die regionale Stelle kann einen neueren Stichtag als die Bundesübersicht veröffentlichen."
+  ],
+  "portals": [
+    {
+      "name": "BMLUK — EMFAF-Stichtage und Förderstellen",
+      "url": "https://www.bmluk.gv.at/themen/landwirtschaft/eu-fischereipolitik/emfaf-2021-2027/foerderinfo/uebersicht-stichtage.html",
+      "what": "Offizielle Übersicht der Förderstichtage und zuständigen Stellen für Aquakultur und Binnenfischerei."
+    },
+    {
+      "name": "EU Aquaculture",
+      "url": "https://aquaculture.ec.europa.eu/country-information/austria",
+      "what": "Die amtliche Förderübersicht muss je Maßnahme auf aktuelle Fristen, Übertragungsregeln und Nutzungsrechte geprüft werden."
+    }
+  ],
+  "openData": [],
+  "queries": [
+    {
+      "id": "at-national-1",
+      "query": "Österreich EMFAF 2026 Aquakultur Betriebsnachfolge Fischzucht Übernahme",
+      "kinds": ["POLICY", "FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "at-national-2",
+      "query": "Österreich Wasserrecht Fischzucht Anlage Betriebsübergang Bewilligung",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "at-national-3",
+      "query": "{region} EMFAF Aquakultur Förderung Jungunternehmer",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"]
+    },
+    {
+      "id": "at-national-4",
+      "query": "{region} gewerbliche Binnenfischerei Fischereirecht Übertragung",
+      "kinds": ["POLICY", "OTHER"]
+    },
+    {
+      "id": "at-national-training",
+      "query": "Österreich Fischereiwirtschaft Facharbeiter Ausbildung Fischzucht Scharfling Bundesamt",
+      "kinds": ["TRAINING"]
+    },
+    {
+      "id": "at-national-wrg-22",
+      "query": "Österreich RIS Wasserrechtsgesetz § 22 Wasserbenutzungsrecht Eigentümer Fischzucht",
+      "kinds": ["POLICY"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "at-national-portal",
+      "name": "BMLUK — EMFAF-Stichtage und Förderstellen",
+      "url": "https://www.bmluk.gv.at/themen/landwirtschaft/eu-fischereipolitik/emfaf-2021-2027/foerderinfo/uebersicht-stichtage.html",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "Bundesübersicht geöffnet: M4 Aquakultur in allen Bundesländern; mehrere Auswahlstichtage 30.09.2026 abgelaufen, Burgenland und Wien ohne Stichtag. Vorarlberg nennt auf seiner eigenen Seite bereits 31.03.2027. Keine pauschale Aussage zur Antragsannahme; BMLUK-Impressum erlaubt Nachdruck nur nichtkommerziell mit Quellenangabe. Auslegung und tatsächliche Browserlesung vor Zulassung bestätigen.",
+      "foundBy": "at-national-1",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "at-eu-aquaculture",
+      "name": "EU Aquaculture",
+      "url": "https://aquaculture.ec.europa.eu/country-information/austria",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "Die amtliche Förderübersicht muss je Maßnahme auf aktuelle Fristen, Übertragungsregeln und Nutzungsrechte geprüft werden.",
+      "foundBy": "at-national-2"
+    },
+    {
+      "id": "at-wrg-22",
+      "name": "Wasserrechtsgesetz 1959 § 22",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1959/215/P22/NOR12141091",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "§ 22 WRG im RIS geprüft: Übergang dinglicher Wasserbenutzungsrechte mit dem Eigentum und Anzeigepflicht des neuen Berechtigten. Gesetze sind nach § 7 UrhG urheberrechtlich frei.",
+      "foundBy": "at-national-wrg-22",
+      "checkedOn": "2026-12-05",
+      "resourceId": "at-wasserbenutzungsrechte-betriebsuebertragung"
+    },
+    {
+      "id": "at-emfaf-srl",
+      "name": "Sonderrichtlinie und Auswahlkriterien EMFAF 2021 – 2027",
+      "url": "https://www.bmluk.gv.at/themen/landwirtschaft/eu-fischereipolitik/emfaf-2021-2027/foerderinfo/srl-awk-emfaf.html",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Bundesweite Sonderrichtlinie; Änderung seit 25.03.2025. Keine eigenständige offene Erstübernahmeförderung belegt. Maßnahmenspezifische Förderbedingungen und Textnutzung (Nachdruck nur nichtkommerziell) vor Zulassung prüfen.",
+      "foundBy": "at-national-1",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "at-facharbeiter",
+      "name": "Facharbeiterinnen und Facharbeiter der Fischereiwirtschaft",
+      "url": "https://www.baw.at/aus-und-weiterbildung/Facharbeiterinnen-und-Facharbeiter-der-Fischereiwirtschaft0.html",
+      "kind": "TRAINING",
+      "status": "TO_CHECK",
+      "reason": "Fachbezogene Ausbildung beim Bundesamt für Wasserwirtschaft in Scharfling, allgemeiner Teil in Altmünster. Zugang, aktuelle Termine und nationale Geltung in echter Browserlesung bestätigen. Impressum gestattet Nachdruck mit Quellenangabe nur für nichtkommerzielle Zwecke.",
+      "foundBy": "at-national-training",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "at-at-facharbeiter-fischereiwirtschaft",
+      "name": "Facharbeiterausbildung Fischereiwirtschaft",
+      "url": "https://www.baw.at/aus-und-weiterbildung/Facharbeiterinnen-und-Facharbeiter-der-Fischereiwirtschaft0/facharbeiterinnen-und-facharbeiter-der-fischereiwirtschaft-allgemein.html",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Seite des Bundesamts für Wasserwirtschaft geprüft: Module, Anmeldestelle und Abschlussprüfung. Nachdruck außer zu kommerziellen Zwecken mit Quellenangabe gestattet.",
+      "checkedOn": "2026-12-05",
+      "resourceId": "at-facharbeiter-fischereiwirtschaft"
+    },
+    {
+      "id": "at-at-meister-fischereiwirtschaft",
+      "name": "Meisterausbildung Fischereiwirtschaft",
+      "url": "https://www.baw.at/aus-und-weiterbildung/Meisterin-und-Meister-der-Fischereiwirtschaft.html",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Seite des Bundesamts für Wasserwirtschaft geprüft: Inhalte, Voranmeldung und Einstieg nur zum Modulturnus. Nachdruck außer zu kommerziellen Zwecken mit Quellenangabe gestattet.",
+      "checkedOn": "2026-12-05",
+      "resourceId": "at-meister-fischereiwirtschaft"
+    }
+  ],
+  "expectedInstruments": [
+    {
+      "id": "at-expected-1",
+      "name": "Betriebsübernahme einer Fischzucht oder Aquakulturanlage",
+      "lookFor": "Die amtliche Förderübersicht muss je Maßnahme auf aktuelle Fristen, Übertragungsregeln und Nutzungsrechte geprüft werden.",
+      "kinds": ["SUCCESSION_SERVICE", "ADVICE"]
+    },
+    {
+      "id": "at-expected-2",
+      "name": "Übertragung einer Aquakulturbewilligung und wasserrechtlicher Genehmigungen",
+      "lookFor": "Die amtliche Förderübersicht muss je Maßnahme auf aktuelle Fristen, Übertragungsregeln und Nutzungsrechte geprüft werden.",
+      "kinds": ["POLICY"]
+    },
+    {
+      "id": "at-expected-3",
+      "name": "EMFAF-Förderung für Neueinsteiger und Modernisierung",
+      "lookFor": "Die amtliche Förderübersicht muss je Maßnahme auf aktuelle Fristen, Übertragungsregeln und Nutzungsrechte geprüft werden.",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "at-expected-4",
+      "name": "Beratung und Berufsausbildung für Betreiber",
+      "lookFor": "Die amtliche Förderübersicht muss je Maßnahme auf aktuelle Fristen, Übertragungsregeln und Nutzungsrechte geprüft werden.",
+      "kinds": ["TRAINING", "ADVICE"]
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Recherche zu Aquakultur, Binnenfischerei und Betriebsnachfolge je Bundesland vorbereitet; keine Quelle ohne Rechts- und Nutzungskontrolle zugelassen."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Originalseiten des Bundesministeriums, RIS und Bundesamts für Wasserwirtschaft per Webabruf gelesen. Neun regionale Briefs ergänzt; keine zulassungsfähige Edition ohne Browserlesung, vollständige Rechte- und Vertragsprüfung. Keine maritime Erstanschaffung in Österreich; EU-Artikel 17 nicht dupliziert. EU-Aquaculture-Portal noch nicht erneut gelesen. Kein automatischer Lauf und keine Veröffentlichung."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "RESEARCHER",
+      "summary": "Drei bundesweite Einträge aufgenommen: Wasserrechte bei der Betriebsübernahme sowie Facharbeiter- und Meisterausbildung der Fischereiwirtschaft."
+    }
+  ]
+}
