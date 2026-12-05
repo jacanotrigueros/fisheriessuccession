@@ -269,7 +269,7 @@ test("country context gives each observation its year and source after the resou
     if (workforce) {
       assert.ok(block.includes(`href="${workforce.sourceUrl}"`), `${route}: no link to the STECF data`);
       assert.ok(block.includes(`href="${workforce.reportUrl}"`), `${route}: no link to the STECF report`);
-      if (workforce.europe) assert.match(block, /\b(EU|UE|ΕΕ)\b/u, `${route}: the age bars have no EU reference`);
+      if (workforce.europe) assert.match(block, /UE-27|EU-27|ΕΕ-27/u, `${route}: the age bars have no EU-27 reference`);
     }
     assert.ok(block.includes(`<time datetime="${consultedOn}"`));
   }
