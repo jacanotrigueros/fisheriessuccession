@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "IT",
+    "region": "campania"
+  },
+  "language": "it",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "La ricerca su Campania non stabilisce ancora quali uffici abbiano competenza nella pesca professionale e nell'acquacoltura.",
+    "Il territorio è un riferimento geografico; i diritti di pesca e le concessioni vanno verificati nella fonte originale."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "it-campania-vessel",
+      "kinds": ["FINANCIAL_SUPPORT", "POLICY", "SUCCESSION_SERVICE"],
+      "query": "Campania FEAMPA primo acquisto peschereccio pesca professionale licenze subentro"
+    },
+    {
+      "id": "it-campania-aqua",
+      "kinds": ["POLICY", "FINANCIAL_SUPPORT", "ADVICE"],
+      "query": "Campania acquacoltura voltura autorizzazione concessione impianto finanziamento"
+    },
+    {
+      "id": "it-campania-training",
+      "kinds": ["TRAINING", "ADVICE"],
+      "query": "Campania pesca professionale acquacoltura formazione giovani operatori consulenza"
+    }
+  ],
+  "leads": [
+    {
+      "id": "it-campania-feampa-action-6",
+      "name": "FEAMPA Obiettivo 1.1 — Azione 6",
+      "url": "https://agricoltura.regione.campania.it/FEAMPA/FEAMPA_OB-11.html",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Pagina di programmazione con operazione 06 di primo acquisto. Non è una convocazione con termine e domanda verificati; cercare il bando attuativo e le condizioni del portale.",
+      "foundBy": "it-campania-vessel",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Preparata la ricerca territoriale con quesiti verificabili. Non sono ancora state ammesse risorse regionali né valutati i permessi di riutilizzo."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Prima lettura mirata della pagina istituzionale indicata nei lead. Non è una ricognizione esaustiva; procedure, permessi e altri strumenti regionali restano da verificare."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "Nessuna risorsa di questo territorio ammessa nella ricerca del 5 dicembre."
+    }
+  ]
+}

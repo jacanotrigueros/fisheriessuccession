@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "IT",
+    "region": "sicilia"
+  },
+  "language": "it",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "La ricerca su Sicilia non stabilisce ancora quali uffici abbiano competenza nella pesca professionale e nell'acquacoltura.",
+    "Il territorio è un riferimento geografico; i diritti di pesca e le concessioni vanno verificati nella fonte originale."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "it-sicilia-vessel",
+      "kinds": ["FINANCIAL_SUPPORT", "POLICY", "SUCCESSION_SERVICE"],
+      "query": "Sicilia FEAMPA primo acquisto peschereccio pesca professionale licenze subentro"
+    },
+    {
+      "id": "it-sicilia-aqua",
+      "kinds": ["POLICY", "FINANCIAL_SUPPORT", "ADVICE"],
+      "query": "Sicilia acquacoltura voltura autorizzazione concessione impianto finanziamento"
+    },
+    {
+      "id": "it-sicilia-training",
+      "kinds": ["TRAINING", "ADVICE"],
+      "query": "Sicilia pesca professionale acquacoltura formazione giovani operatori consulenza"
+    }
+  ],
+  "leads": [
+    {
+      "id": "it-sicilia-aqua-investments-2026",
+      "name": "Imprese acquicole — investimenti produttivi per le imprese in acquacoltura",
+      "url": "https://regione.sicilia.it/istituzioni/servizi-informativi/bandi/bandoavviso-regia-ob-21-az-5-cod-221502acq-imprese-acquicole-investimenti-produttivi-imprese-acquacoltura-avanzati-sotto-profilo-sostenibilita-ambientale-0",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Dotazione complessiva di 12 milioni di euro, non aiuto individuale. Termine legato al novantesimo giorno dalla pubblicazione GURS: data effettiva e proroghe da verificare. Note legali dello stesso host limitano il riutilizzo a finalità non commerciali salvo eccezioni. Verificare condizioni per l'ingresso e ottenere autorizzazione compatibile.",
+      "foundBy": "it-sicilia-aqua",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Preparata la ricerca territoriale con quesiti verificabili. Non sono ancora state ammesse risorse regionali né valutati i permessi di riutilizzo."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Prima lettura mirata della pagina istituzionale indicata nei lead. Non è una ricognizione esaustiva; procedure, permessi e altri strumenti regionali restano da verificare."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "Nessuna risorsa di questo territorio ammessa nella ricerca del 5 dicembre."
+    }
+  ]
+}

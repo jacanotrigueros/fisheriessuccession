@@ -5,7 +5,7 @@ import path from "node:path";
 import { test } from "node:test";
 
 import { loadSnapshots } from "../src/editions.ts";
-import { addressesIn, hostOf, loadSourceTerms, refuses } from "../src/source-terms.ts";
+import { addressesIn, hostOf, loadSourceTerms, readingFor, refuses } from "../src/source-terms.ts";
 import type { SourceTerms } from "../src/types/source-terms.ts";
 
 /**
@@ -45,6 +45,22 @@ test("no published record sends a reader to a source this project may not quote"
     broken.map(({ where, url }) => `${where} cites ${url}`),
     [],
     "a record cites a host whose own terms do not permit the quoting every record here rests on",
+  );
+});
+
+test("every host a published record cites has had its terms read", () => {
+  // Refusing only the hosts somebody read as restrictive leaves a hole: a host nobody read passes, and
+  // the register says that silence is not permission. A record may cite a host only once its notice
+  // has been read and written down, so the next pass does not have to read it again.
+  const unread = new Map<string, string>();
+  for (const { where, url } of citedUrls()) {
+    const host = hostOf(url) ?? url;
+    if (readingFor(register, url) === null && !unread.has(host)) unread.set(host, where);
+  }
+  assert.deepEqual(
+    [...unread].map(([host, where]) => `${host} (first cited in ${where})`),
+    [],
+    "these hosts are cited but nobody has read their terms: read the legal notice and add a reading to config/source-terms.json before publishing",
   );
 });
 

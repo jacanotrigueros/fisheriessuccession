@@ -83,6 +83,149 @@
       }
     },
     {
+      "host": "boe.es",
+      "ground": "TERMS",
+      "termsUrl": "https://www.boe.es/informacion/aviso_legal/",
+      "readOn": "2026-12-05",
+      "quote": "Las presentes condiciones permiten la reutilización de los documentos sometidos a ellas para fines comerciales y no comerciales",
+      "finding": "The notice permits reuse of the documents on the site under the standard licence of 27 June 2024, provided the source is cited with a link to boe.es. Records cite and link the page.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "eur-lex.europa.eu",
+      "ground": "TERMS",
+      "termsUrl": "https://eur-lex.europa.eu/content/legal-notice/legal-notice.html",
+      "readOn": "2026-12-05",
+      "quote": "Unless otherwise specified, you can re-use the legal documents published in EUR-Lex",
+      "finding": "Legal documents may be reused under Decision 2011/833/EU unless otherwise specified; editorial content is CC BY 4.0. Records quote and link the act with its source.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "juntadeandalucia.es",
+      "ground": "TERMS",
+      "termsUrl": "https://www.juntadeandalucia.es/informacion/legal.html",
+      "readOn": "2026-12-05",
+      "quote": "La Junta de Andalucía promueve el libre uso y reutilización de los textos disponibles en el presente Portal sobre los que ostenta derechos de propiedad intelectual.",
+      "finding": "Texts are licensed under Creative Commons Attribution 3.0; reuse requires naming the source and not distorting the meaning. Records quote with attribution and a link.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "mapa.gob.es",
+      "ground": "TERMS",
+      "termsUrl": "https://www.mapa.gob.es/es/atencion-al-ciudadano/aviso-legal",
+      "readOn": "2026-12-05",
+      "quote": "La información contenida en el portal puede ser utilizada sin necesidad de autorización expresa, siempre que se cite la fuente de los documentos objeto de reutilización",
+      "finding": "Information on the portal may be used without express authorisation when the source is cited, except third-party protected content. Records cite and link the page.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "xunta.gal",
+      "ground": "TERMS",
+      "termsUrl": "https://www.xunta.gal/aviso-legal-do-portal-da-xunta",
+      "readOn": "2026-12-05",
+      "quote": "A información dispoñible neste Portal, salvo indicación expresa en contrario, é susceptible de reutilización",
+      "finding": "The Xunta portal permits reproduction and distribution for commercial and non-commercial use, citing the source. It does not govern sede.xunta.gal, which has its own, stricter reading.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "mar.xunta.gal",
+      "ground": "TERMS",
+      "termsUrl": "https://mar.xunta.gal/es/aviso-legal",
+      "readOn": "2026-12-05",
+      "quote": "La información disponible en este Portal, salvo indicación expresa en contrario, es susceptible de reutilización",
+      "finding": "The Consellería do Mar portal permits reproduction and distribution for commercial and non-commercial use, citing the source.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "fempa.xunta.gal",
+      "ground": "TERMS",
+      "termsUrl": "https://fempa.xunta.gal/gl/aviso-legal",
+      "readOn": "2026-12-05",
+      "quote": "A información dispoñible neste Portal, salvo indicación expresa en contrario, é susceptible de reutilización",
+      "finding": "The FEMPA Galicia portal permits reproduction and distribution for commercial and non-commercial use, citing the source.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "masaf.gov.it",
+      "ground": "TERMS",
+      "termsUrl": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/6",
+      "readOn": "2026-12-05",
+      "quote": "i testi di questo sito sono liberamente distribuibili e riutilizzabili, a patto che sia sempre citata la fonte",
+      "finding": "Unless otherwise stated, texts are freely distributable and reusable (CC BY) provided the source is always cited. Records cite and link the page.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "miprincipado.asturias.es",
+      "ground": "TERMS",
+      "termsUrl": "https://miprincipado.asturias.es/ast/sobre-miprincipado/licencias-y-terminos-uso",
+      "readOn": "2026-12-05",
+      "quote": "los conteníos y los conxuntos de datos qu'ufierta l'Alministración del Principáu d'Asturies, si nun s'indica lo contrario, publíquense baxo los términos de la llicencia Creative Commons-Reconocencia (CC-by 4.0)",
+      "finding": "Contents are published under CC BY 4.0 unless otherwise stated; reuse requires citing the administration as the source and the date of last update.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "sede.comunidad.madrid",
+      "ground": "TERMS",
+      "termsUrl": "https://sede.comunidad.madrid/aviso-legal",
+      "readOn": "2026-12-05",
+      "quote": "La Comunidad de Madrid permitirá la reutilización de todos los contenidos y datos difundidos por medio de este sitio, siempre que no se indique lo contrario",
+      "finding": "Reuse is permitted without altering the information, citing the source and the date of use, and without implying sponsorship. Records show the source and the day it was consulted.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "web.gencat.cat",
+      "ground": "TERMS",
+      "termsUrl": "https://web.gencat.cat/es/avis-legal",
+      "readOn": "2026-12-05",
+      "quote": "Se permite la reutilización de documentos y datos de acuerdo con la Ley 37/2007, de 16 de noviembre, sobre reutilización de la información del sector público.",
+      "finding": "Reuse, including copying, distribution and extraction, is permitted under the open licence of Catalonia or CC0, citing the source.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "PERMITTED"
+      }
+    },
+    {
       "host": "rvo.nl",
       "ground": "TERMS",
       "termsUrl": "https://www.rvo.nl/onderwerpen/open-data",

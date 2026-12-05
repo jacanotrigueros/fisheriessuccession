@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "IT",
+    "region": "umbria"
+  },
+  "language": "it",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "La ricerca su Umbria non stabilisce ancora quali uffici abbiano competenza nella pesca professionale e nell'acquacoltura.",
+    "Il territorio è un riferimento geografico; i diritti di pesca e le concessioni vanno verificati nella fonte originale."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "it-umbria-vessel",
+      "kinds": ["FINANCIAL_SUPPORT", "POLICY", "SUCCESSION_SERVICE"],
+      "query": "Umbria FEAMPA primo acquisto peschereccio pesca professionale licenze subentro"
+    },
+    {
+      "id": "it-umbria-aqua",
+      "kinds": ["POLICY", "FINANCIAL_SUPPORT", "ADVICE"],
+      "query": "Umbria acquacoltura voltura autorizzazione concessione impianto finanziamento"
+    },
+    {
+      "id": "it-umbria-training",
+      "kinds": ["TRAINING", "ADVICE"],
+      "query": "Umbria pesca professionale acquacoltura formazione giovani operatori consulenza"
+    }
+  ],
+  "leads": [
+    {
+      "id": "it-umbria-professional-license",
+      "name": "Rilascio licenza di pesca professionale",
+      "url": "https://www.regione.umbria.it/pesca-professionale-e-acquacoltura",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Le modalità regionali rinviano alla DGR 674/2018. Le note legali del medesimo portale riservano l'uso personale e non commerciale; non riprodurre la fonte senza autorizzazione o altra fonte ufficiale compatibile. Verificare anche il testo vigente.",
+      "foundBy": "it-umbria-vessel",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "it-umbria-aquaculture-authorisation",
+      "name": "Rilascio autorizzazione per gestione impianti di acquacoltura",
+      "url": "https://www.regione.umbria.it/pesca-professionale-e-acquacoltura",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "La pagina rinvia a determinazioni 7579/2017 e 8192/2017 e al registro regionale; verificare il subentro e trovare una fonte riutilizzabile. Le note legali del portale limitano l'uso a quello personale e non commerciale.",
+      "foundBy": "it-umbria-aqua",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Preparata la ricerca territoriale con quesiti verificabili. Non sono ancora state ammesse risorse regionali né valutati i permessi di riutilizzo."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Lette la pagina ufficiale e le note legali restrittive. Nessuna scheda ammessa."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "Nessuna risorsa di questo territorio ammessa nella ricerca del 5 dicembre."
+    }
+  ]
+}
