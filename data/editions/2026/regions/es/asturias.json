@@ -75,8 +75,16 @@
             "Régimen Especial de la Seguridad Social de los Trabajadores del Mar",
             "Desde 13/07/2026 00:00h",
             "Hasta 31/07/2026 23:59h",
-            "En el Registro Electrónico del Principado de Asturias"
+            "En el Registro Electrónico del Principado de Asturias",
+            "convocatoria de ayudas dirigidas a la adaptación de la flota pesquera para inversiones en buques pesqueros e inicial a jóvenes pescadores, en el ejercicio 2026, marco FEMPA"
           ]
+        }
+      ],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf-first-vessel-acquisition",
+          "named": "FEMPA",
+          "sourceUrl": "https://miprincipado.asturias.es/ast/-/dboid-6269000005535482307573"
         }
       ]
     }
