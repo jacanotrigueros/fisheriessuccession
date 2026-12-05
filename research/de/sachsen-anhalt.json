@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "DE",
+    "region": "sachsen-anhalt"
+  },
+  "language": "de",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Für Sachsen-Anhalt ist noch nicht nachgewiesen, welche öffentlichen Stellen eine gewerbliche Fischereiübernahme oder Aquakulturzulassung entscheiden."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "de-sachsen-anhalt-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Sachsen-Anhalt Erwerbsfischerei Betriebserwerb Fischereirechte Genehmigung"
+    },
+    {
+      "id": "de-sachsen-anhalt-farm",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Sachsen-Anhalt EMFAF Aquakultur Förderung Übernahme Fischzucht"
+    },
+    {
+      "id": "de-sachsen-anhalt-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Sachsen-Anhalt berufliche Fischerei Ausbildung Jungfischer Förderung"
+    }
+  ],
+  "leads": [
+    {
+      "id": "de-st-fischerei-foerdermittel",
+      "name": "Fördermittel Fischerei – Landesverwaltungsamt",
+      "url": "https://lvwa.sachsen-anhalt.de/das-lvwa/landwirtschaft-umwelt/agrarwirtschaft-laendliche-raeume-fischerei-forst-und-jagdhoheit/fischerei/fischerei/foerdermittel-fischerei",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "Zuständiges Landesverwaltungsamt mit Förderinformationen; spezielle Übernahme- oder Einstiegsförderung und professionelle Zielgruppe anhand aktueller Richtlinie prüfen. Fischereiabgabe nicht mit EMFAF gleichsetzen; Rechte offen.",
+      "foundBy": "de-sachsen-anhalt-entry",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Recherchepläne für die Bundesländer angelegt; keine Quelle ohne Prüfung des geltenden Verfahrens und der Nutzungsbedingungen als Datensatz zugelassen."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Gezielte Recherche amtlicher Seiten; vollständige Instrumenten- und Rechteprüfung offen, keine Aufnahme in die Ausgabe."
+    }
+  ]
+}

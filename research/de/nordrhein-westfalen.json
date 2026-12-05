@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "DE",
+    "region": "nordrhein-westfalen"
+  },
+  "language": "de",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Für Nordrhein-Westfalen ist noch nicht nachgewiesen, welche öffentlichen Stellen eine gewerbliche Fischereiübernahme oder Aquakulturzulassung entscheiden."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "de-nordrhein-westfalen-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Nordrhein-Westfalen Erwerbsfischerei Betriebserwerb Fischereirechte Genehmigung"
+    },
+    {
+      "id": "de-nordrhein-westfalen-farm",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Nordrhein-Westfalen EMFAF Aquakultur Förderung Übernahme Fischzucht"
+    },
+    {
+      "id": "de-nordrhein-westfalen-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Nordrhein-Westfalen berufliche Fischerei Ausbildung Jungfischer Förderung"
+    }
+  ],
+  "leads": [
+    {
+      "id": "de-nrw-emfaf-entrants",
+      "name": "EMFAF-Richtlinie NRW vom 6. Oktober 2023",
+      "url": "https://recht.nrw.de/mblnrw/2023-s1103/",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "reason": "EMFAF-Richtlinie im amtlichen Ministerialblatt geprüft. Amtlicher Gesetzes- oder Richtlinientext laut Quellenprüfung.",
+      "foundBy": "de-nordrhein-westfalen-farm",
+      "checkedOn": "2026-12-05",
+      "resourceId": "nordrhein-westfalen-emfaf-neueinsteiger"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Recherchepläne für die Bundesländer angelegt; keine Quelle ohne Prüfung des geltenden Verfahrens und der Nutzungsbedingungen als Datensatz zugelassen."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Gezielte Recherche; amtliche Seiten ausgewertet, vollständige Instrumenten-, Rechte- und technische Prüfung noch offen. Kein neuer Ressourceneintrag."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "EMFAF-Richtlinie im amtlichen Ministerialblatt geprüft. Der Eintrag nordrhein-westfalen-emfaf-neueinsteiger wurde mit den am 5. Dezember im Original bestätigten Zitaten in die Ausgabe aufgenommen."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "regional-snapshot",
+  "edition": "2026",
+  "country": "DE",
+  "region": "niedersachsen",
+  "officialName": "Niedersachsen",
+  "published": "2026-12-05",
+  "summary": "Die Förderdatenbank nennt einen Zuschuss zur Ausbildung in der Binnenfischerei in Niedersachsen.",
+  "metaTitle": "Niedersachsen: Ausbildungsförderung in der Binnenfischerei",
+  "metaDescription": "Förderung der Ausbildung zur Fischwirtin oder zum Fischwirt in Niedersachsen. Antrag per Post bei der Landwirtschaftskammer.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "Geprüft wurde der Eintrag zur Förderung der Binnenfischerei und Aquakultur. Fahrzeugerwerb und Aquakulturzulassung sind hier nicht dokumentiert.",
+    "methods": [
+      {
+        "method": "WEB_SEARCH",
+        "detail": "Recherche vom 5. Dezember 2026 mit zwei Modellen"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Niedersachsen/foerderung-der-binnenfischerei-und-aquakultur.html"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "de",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "chatgpt-1",
+        "tool": "CHATGPT",
+        "model": "gpt-6",
+        "processedAt": "2026-12-05",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "niedersachsen-ausbildung-binnenfischerei",
+      "generatorId": "chatgpt-1",
+      "name": "Zuschuss für die Ausbildung in der Binnenfischerei",
+      "metaTitle": "Niedersachsen: Förderung der Fischwirt-Ausbildung",
+      "metaDescription": "Zuschuss für die Ausbildung zur Fischwirtin oder zum Fischwirt in der Binnenfischerei. Antrag bei der Landwirtschaftskammer Niedersachsen.",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "UNKNOWN",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Niedersächsisches Ministerium für Ernährung, Landwirtschaft und Verbraucherschutz",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Das niedersächsische Programm für Binnenfischerei und Aquakultur nennt die Ausbildung zur Fischwirtin oder zum Fischwirt als förderfähige Maßnahme.",
+      "whoCanUseIt": "Die Förderdatenbank nennt Unternehmen als eine der Gruppen, die einen Zuschuss beantragen können.",
+      "howToAccess": "Der Antrag geht laut Förderdatenbank per Post an die Landwirtschaftskammer Niedersachsen.",
+      "accessUrl": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Niedersachsen/foerderung-der-binnenfischerei-und-aquakultur.html",
+      "instrumentType": "GRANT",
+      "purposes": ["OTHER"],
+      "targetProfiles": ["GENERAL"],
+      "languages": ["de"],
+      "calls": [
+        {
+          "name": "Antragszeitraum für die Ausbildungsförderung",
+          "state": "NOT_PUBLISHED",
+          "sourceUrl": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Niedersachsen/foerderung-der-binnenfischerei-und-aquakultur.html"
+        }
+      ],
+      "notes": "Die Bundesförderdatenbank beschreibt ein Programm Niedersachsens. Deshalb steht dieses Angebot auf der Seite des Landes. Eine aktuelle Antragsfrist ist in der geprüften Quelle nicht dokumentiert. Quelle der Zitate: Förderdatenbank des Bundes, CC BY-ND, soweit dort nicht anders gekennzeichnet.",
+      "sources": [
+        {
+          "url": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Niedersachsen/foerderung-der-binnenfischerei-und-aquakultur.html",
+          "title": "Förderung der Binnenfischerei und Aquakultur",
+          "consultedOn": "2026-12-05",
+          "quotes": [
+            "Förderberechtigte: Kommune, Öffentliche Einrichtung, Unternehmen, Verband/Vereinigung",
+            "Berufsausbildung zur Fischwirtin/zum Fischwirt",
+            "Stellen Sie Ihren Antrag bitte postalisch bei der Landwirtschaftskammer Niedersachsen."
+          ]
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "limitations": ["Die aktuelle Verfügbarkeit der Ausbildungsförderung ist nicht bestätigt."]
+}

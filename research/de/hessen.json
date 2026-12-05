@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "DE",
+    "region": "hessen"
+  },
+  "language": "de",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Für Hessen ist noch nicht nachgewiesen, welche öffentlichen Stellen eine gewerbliche Fischereiübernahme oder Aquakulturzulassung entscheiden."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "de-hessen-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Hessen Erwerbsfischerei Betriebserwerb Fischereirechte Genehmigung"
+    },
+    {
+      "id": "de-hessen-farm",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Hessen EMFAF Aquakultur Förderung Übernahme Fischzucht"
+    },
+    {
+      "id": "de-hessen-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Hessen berufliche Fischerei Ausbildung Jungfischer Förderung"
+    }
+  ],
+  "leads": [
+    {
+      "id": "de-he-fischereifoerderung",
+      "name": "Fischereiförderung",
+      "url": "https://rp-darmstadt.hessen.de/umwelt-und-energie/landwirtschaft-fischerei-und-weinbau/fischerei/fischereifoerderung",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Regierungspräsidium verweist auf Richtlinie vom 27.02.2012 und bestehende oder im Aufbau befindliche Betriebe. Aktuelle Rechtsgrundlage und Verfügbarkeit prüfen: andere amtliche Seiten weisen auf geänderte Verwendung der Fischereiabgabe hin. Keine aktuelle Gründungsförderung bestätigt.",
+      "foundBy": "de-hessen-farm",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Recherchepläne für die Bundesländer angelegt; keine Quelle ohne Prüfung des geltenden Verfahrens und der Nutzungsbedingungen als Datensatz zugelassen."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Gezielte Recherche amtlicher Seiten; vollständige Instrumenten- und Rechteprüfung offen, keine Aufnahme in die Ausgabe."
+    }
+  ]
+}

@@ -3,16 +3,203 @@
   "frozenOn": "2026-11-30",
   "principle": "EU and country layers follow independently verified fisheries and aquaculture sources. Subnational units are provisional geographic research scaffolding, not proof of coverage, competence or publication. Spain retains its documented fisheries model (17 autonomous communities plus Ceuta and Melilla); archipelagos and fishing grounds are scoped per source. A hub is a navigation/aggregation grouping, not necessarily a competent authority. Only evidenced professional fishing and aquaculture instruments may create published regional content. Recreational fishing is out of scope.",
   "jurisdictions": {
-    "EU": {
-      "name": "European Union",
-      "lang": "en",
-      "hubLabel": "European Union",
-      "leafLevel": "supranational",
-      "leafLabel": "European Union",
-      "sources": [],
-      "rationale": "The European Union provides the shared fisheries framework. This layer has no subnational units. National and regional calls are documented where the responsible authority publishes them.",
-      "hubs": [],
-      "regions": []
+    "DE": {
+      "name": "Deutschland",
+      "lang": "de",
+      "hubLabel": "Bundesländer",
+      "leafLevel": "Bundesland",
+      "leafLabel": "Bundesländer",
+      "sources": [
+        {
+          "url": "https://www.bundesrat.de/EN/funktionen-en/funktion-en/funktion-en-node.html",
+          "authority": "Bundesrat",
+          "purpose": "Federal-state administrative structure (16 Länder)"
+        }
+      ],
+      "rationale": "Die 16 Bundesländer bilden eine geografische Grundlage für die Recherche zu gewerblicher Fischerei und Aquakultur. Die Zuständigkeit für Genehmigungen, Fangrechte und Förderprogramme wird für jedes Angebot gesondert überprüft.",
+      "hubs": [
+        {
+          "slug": "baden-wuerttemberg",
+          "name": "Baden-Württemberg",
+          "members": ["baden-wuerttemberg"]
+        },
+        {
+          "slug": "bayern",
+          "name": "Bayern",
+          "members": ["bayern"]
+        },
+        {
+          "slug": "berlin",
+          "name": "Berlin",
+          "members": ["berlin"]
+        },
+        {
+          "slug": "brandenburg",
+          "name": "Brandenburg",
+          "members": ["brandenburg"]
+        },
+        {
+          "slug": "bremen",
+          "name": "Bremen",
+          "members": ["bremen"]
+        },
+        {
+          "slug": "hamburg",
+          "name": "Hamburg",
+          "members": ["hamburg"]
+        },
+        {
+          "slug": "hessen",
+          "name": "Hessen",
+          "members": ["hessen"]
+        },
+        {
+          "slug": "mecklenburg-vorpommern",
+          "name": "Mecklenburg-Vorpommern",
+          "members": ["mecklenburg-vorpommern"]
+        },
+        {
+          "slug": "niedersachsen",
+          "name": "Niedersachsen",
+          "members": ["niedersachsen"]
+        },
+        {
+          "slug": "nordrhein-westfalen",
+          "name": "Nordrhein-Westfalen",
+          "members": ["nordrhein-westfalen"]
+        },
+        {
+          "slug": "rheinland-pfalz",
+          "name": "Rheinland-Pfalz",
+          "members": ["rheinland-pfalz"]
+        },
+        {
+          "slug": "saarland",
+          "name": "Saarland",
+          "members": ["saarland"]
+        },
+        {
+          "slug": "sachsen",
+          "name": "Sachsen",
+          "members": ["sachsen"]
+        },
+        {
+          "slug": "sachsen-anhalt",
+          "name": "Sachsen-Anhalt",
+          "members": ["sachsen-anhalt"]
+        },
+        {
+          "slug": "schleswig-holstein",
+          "name": "Schleswig-Holstein",
+          "members": ["schleswig-holstein"]
+        },
+        {
+          "slug": "thueringen",
+          "name": "Thüringen",
+          "members": ["thueringen"]
+        }
+      ],
+      "regions": [
+        {
+          "slug": "baden-wuerttemberg",
+          "name": "Baden-Württemberg",
+          "inPhrase": "in Baden-Württemberg",
+          "parentHub": "baden-wuerttemberg"
+        },
+        {
+          "slug": "bayern",
+          "name": "Bayern",
+          "inPhrase": "in Bayern",
+          "parentHub": "bayern"
+        },
+        {
+          "slug": "berlin",
+          "name": "Berlin",
+          "inPhrase": "in Berlin",
+          "parentHub": "berlin",
+          "kind": "city-state"
+        },
+        {
+          "slug": "brandenburg",
+          "name": "Brandenburg",
+          "inPhrase": "in Brandenburg",
+          "parentHub": "brandenburg"
+        },
+        {
+          "slug": "bremen",
+          "name": "Bremen",
+          "inPhrase": "in Bremen",
+          "parentHub": "bremen",
+          "kind": "city-state"
+        },
+        {
+          "slug": "hamburg",
+          "name": "Hamburg",
+          "inPhrase": "in Hamburg",
+          "parentHub": "hamburg",
+          "kind": "city-state"
+        },
+        {
+          "slug": "hessen",
+          "name": "Hessen",
+          "inPhrase": "in Hessen",
+          "parentHub": "hessen"
+        },
+        {
+          "slug": "mecklenburg-vorpommern",
+          "name": "Mecklenburg-Vorpommern",
+          "inPhrase": "in Mecklenburg-Vorpommern",
+          "parentHub": "mecklenburg-vorpommern"
+        },
+        {
+          "slug": "niedersachsen",
+          "name": "Niedersachsen",
+          "inPhrase": "in Niedersachsen",
+          "parentHub": "niedersachsen"
+        },
+        {
+          "slug": "nordrhein-westfalen",
+          "name": "Nordrhein-Westfalen",
+          "inPhrase": "in Nordrhein-Westfalen",
+          "parentHub": "nordrhein-westfalen"
+        },
+        {
+          "slug": "rheinland-pfalz",
+          "name": "Rheinland-Pfalz",
+          "inPhrase": "in Rheinland-Pfalz",
+          "parentHub": "rheinland-pfalz"
+        },
+        {
+          "slug": "saarland",
+          "name": "Saarland",
+          "inPhrase": "im Saarland",
+          "parentHub": "saarland"
+        },
+        {
+          "slug": "sachsen",
+          "name": "Sachsen",
+          "inPhrase": "in Sachsen",
+          "parentHub": "sachsen"
+        },
+        {
+          "slug": "sachsen-anhalt",
+          "name": "Sachsen-Anhalt",
+          "inPhrase": "in Sachsen-Anhalt",
+          "parentHub": "sachsen-anhalt"
+        },
+        {
+          "slug": "schleswig-holstein",
+          "name": "Schleswig-Holstein",
+          "inPhrase": "in Schleswig-Holstein",
+          "parentHub": "schleswig-holstein"
+        },
+        {
+          "slug": "thueringen",
+          "name": "Thüringen",
+          "inPhrase": "in Thüringen",
+          "parentHub": "thueringen"
+        }
+      ]
     },
     "ES": {
       "name": "España",
@@ -285,6 +472,17 @@
           "kind": "inland-community"
         }
       ]
+    },
+    "EU": {
+      "name": "European Union",
+      "lang": "en",
+      "hubLabel": "European Union",
+      "leafLevel": "supranational",
+      "leafLabel": "European Union",
+      "sources": [],
+      "rationale": "The European Union provides the shared fisheries framework. This layer has no subnational units. National and regional calls are documented where the responsible authority publishes them.",
+      "hubs": [],
+      "regions": []
     },
     "PT": {
       "name": "Portugal",

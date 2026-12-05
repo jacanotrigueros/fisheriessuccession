@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "DE",
+    "region": "hamburg"
+  },
+  "language": "de",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Für Hamburg ist noch nicht nachgewiesen, welche öffentlichen Stellen eine gewerbliche Fischereiübernahme oder Aquakulturzulassung entscheiden."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "de-hamburg-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Hamburg Erwerbsfischerei Betriebserwerb Fischereirechte Genehmigung"
+    },
+    {
+      "id": "de-hamburg-farm",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Hamburg EMFAF Aquakultur Förderung Übernahme Fischzucht"
+    },
+    {
+      "id": "de-hamburg-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Hamburg berufliche Fischerei Ausbildung Jungfischer Förderung"
+    }
+  ],
+  "leads": [
+    {
+      "id": "de-hh-berufsfischer-schein",
+      "name": "Fischereischein beantragen",
+      "url": "https://www.hamburg.de/service/info/11256873/n0/",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "BUKEA stellt laut Verwaltungsleistung Fischereischeine für Berufsfischer aus. Persönlichen Schein von Fischereirecht und Nutzungsvertrag unterscheiden; berufsspezifische Voraussetzungen und Rechte prüfen. Freizeit-Angelkarte nicht als Ressource aufnehmen.",
+      "foundBy": "de-hamburg-rights",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Recherchepläne für die Bundesländer angelegt; keine Quelle ohne Prüfung des geltenden Verfahrens und der Nutzungsbedingungen als Datensatz zugelassen."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Gezielte Recherche amtlicher Seiten; vollständige Instrumenten- und Rechteprüfung offen, keine Aufnahme in die Ausgabe."
+    }
+  ]
+}
