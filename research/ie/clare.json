@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "IE",
+    "region": "clare"
+  },
+  "language": "en",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "The county is a geographic research location, not proof of a licensing or funding authority. Professional scope and the relevant service area remain to be established."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "ie-clare-vessel",
+      "query": "Clare sea fishing boat first acquisition change ownership licence capacity transfer Ireland",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "ie-clare-aquaculture",
+      "query": "Clare aquaculture business succession transfer licence foreshore consent Ireland",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "ie-clare-support",
+      "query": "Clare EMFAF Young Fisher Scheme first vessel aquaculture grants Fisheries Local Action Groups Ireland",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "ie-clare-inland",
+      "query": "Clare commercial inland fishing rights transfer professional seafood training advisory services Ireland",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "ie-clare-flag",
+      "name": "BIM FLAG West",
+      "url": "https://bim.ie/flag-west/",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "The West FLAG is a coastal-zone strategy, not a county-wide entitlement. BIM strategy page identifies this county's coastal zone. The national index shows a closing date of 17 February 2027, but older detailed pages describe the previous round. Confirm local caps, professional applicability and current documents. BIM terms restrict public reuse; no permission recorded.",
+      "foundBy": "ie-clare-support",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Territorial research scaffold and local queries prepared. No admitted resources or completed regional coverage."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Mapped a shared FLAG coastal strategy to this county. No separate county-level scheme or complete territorial instrument coverage established. Source rights block publication."
+    }
+  ]
+}

@@ -1171,6 +1171,9 @@ const LANGUAGE_NAMES = {
     el: "Greek",
     pl: "Polish",
     hr: "Croatian",
+    ga: "Irish",
+    fi: "Finnish",
+    sv: "Swedish",
   },
   es: {
     ro: "rumano",
@@ -1188,6 +1191,9 @@ const LANGUAGE_NAMES = {
     el: "griego",
     pl: "polaco",
     hr: "croata",
+    ga: "irlandés",
+    fi: "finés",
+    sv: "sueco",
   },
   pt: {
     ro: "romeno",
@@ -1205,6 +1211,9 @@ const LANGUAGE_NAMES = {
     el: "grego",
     pl: "polaco",
     hr: "croata",
+    ga: "irlandês",
+    fi: "finlandês",
+    sv: "sueco",
   },
   it: {
     ro: "Rumeno",
@@ -1222,6 +1231,9 @@ const LANGUAGE_NAMES = {
     el: "Greco",
     pl: "Polacco",
     hr: "Croato",
+    ga: "Irlandese",
+    fi: "Finlandese",
+    sv: "Svedese",
   },
   nl: {
     ro: "Roemeens",
@@ -1238,6 +1250,9 @@ const LANGUAGE_NAMES = {
     pt: "Portugees",
     el: "Grieks",
     pl: "Pools",
+    ga: "Iers",
+    fi: "Fins",
+    sv: "Zweeds",
   },
   de: {
     ro: "Rumänisch",
@@ -1255,6 +1270,9 @@ const LANGUAGE_NAMES = {
     el: "Griechisch",
     pl: "Polnisch",
     hr: "Kroatisch",
+    ga: "Irisch",
+    fi: "Finnisch",
+    sv: "Schwedisch",
   },
   fr: {
     ro: "roumain",
@@ -1272,6 +1290,9 @@ const LANGUAGE_NAMES = {
     el: "grec",
     pl: "polonais",
     hr: "croate",
+    ga: "irlandais",
+    fi: "finnois",
+    sv: "suédois",
   },
   pl: {
     ro: "rumuński",
@@ -1289,6 +1310,9 @@ const LANGUAGE_NAMES = {
     el: "grecki",
     pl: "polski",
     hr: "chorwacki",
+    ga: "irlandzki",
+    fi: "fiński",
+    sv: "szwedzki",
   },
 } as const satisfies Record<Language, Record<string, string>>;
 

@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "country-snapshot",
+  "edition": "2026",
+  "country": "IE",
+  "officialName": "Ireland",
+  "published": "2026-12-05",
+  "summary": "Find out how commercial oyster dredge licences are applied for in Ireland: the official form, the fee and the deadline of the last round.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "On 5 December 2026 the Inland Fisheries Ireland page on oyster dredge licences was checked. Sea-fishing boat licences, aquaculture licences and grant schemes for Ireland are not documented in this edition.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.fisheriesireland.ie/our-services/public-services/oyster-dredge-licences"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "en",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "claude-ie",
+        "tool": "CLAUDE",
+        "model": "Claude Opus 5.5",
+        "processedAt": "2026-12-05",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "ie-oyster-dredge-licence-applications",
+      "generatorId": "claude-ie",
+      "name": "Oyster dredge licence",
+      "metaTitle": "How to apply for an oyster dredge licence in Ireland",
+      "metaDescription": "Who can apply, where to send the official form, the €94 fee and the deadline for the 2026 oyster dredging season in Ireland.",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Inland Fisheries Ireland",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Inland Fisheries Ireland publishes the procedure and the application form for oyster dredge licences. The round for the 2026 season is closed.",
+      "whoCanUseIt": "Fishers who want to dredge for oysters. The form must be completed in full, with any information that helps Inland Fisheries Ireland assess the application.",
+      "howToAccess": "Send the official form to the relevant River Basin District Office with the licence fee, which was €94 for 2026. The form can be downloaded from the page or obtained from any Inland Fisheries Ireland regional office. For the 2026 season the deadline was 12 noon on 1 December 2025. Unsuccessful applicants get the fee back in full.",
+      "accessUrl": "https://www.fisheriesireland.ie/our-services/public-services/oyster-dredge-licences",
+      "targetProfiles": ["GENERAL"],
+      "languages": ["en", "ga"],
+      "calls": [
+        {
+          "name": "Oyster Dredge Licence Applications 2026",
+          "state": "CLOSED",
+          "closes": "2025-12-01",
+          "sourceUrl": "https://www.fisheriesireland.ie/our-services/public-services/oyster-dredge-licences"
+        }
+      ],
+      "notes": "The page describes the 2026 season only; no date for the next round had been published on 5 December 2026. An Irish-language form is also available on the page.",
+      "sources": [
+        {
+          "url": "https://www.fisheriesireland.ie/our-services/public-services/oyster-dredge-licences",
+          "title": "Oyster Dredge Licences",
+          "consultedOn": "2026-12-05",
+          "quotes": [
+            "As Gaeilge: Foirm Iarratais i leith Ceadúnas chun Oisrí a Dhreideáil - 2026",
+            "Procedure for Oyster Dredge Licence Applications 2026",
+            "Fishers wishing to apply for Oyster Dredge Licences for the 2026 season must apply on the official form to the relevant River Basin District Office before 12.00 Noon on Monday 1st of December 2025.",
+            "The official procedure and application form is available for download below.",
+            "Applicants must complete the application form in full and ensure that any relevant information that will assist Inland Fisheries Ireland in assessing their application is submitted with the application.",
+            "The relevant licence fee for 2026, €94 must also accompany the application.",
+            "Unsuccessful applicants will have their fee refunded in full.",
+            "Application forms are also available from",
+            "or from any Inland Fisheries Ireland Regional Office."
+          ]
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "limitations": [
+    "No date for the next oyster dredge licensing round had been published on 5 December 2026.",
+    "This edition does not document sea-fishing boat licences, aquaculture licences or grant schemes for Ireland."
+  ],
+  "metaTitle": "Ireland: oyster dredge licences for commercial fishers",
+  "metaDescription": "How to apply to Inland Fisheries Ireland for an oyster dredge licence: the official form, the €94 fee and the deadline of the 2026 round.",
+  "countryContext": {
+    "consultedOn": "2026-12-05",
+    "workforce": {
+      "year": 2023,
+      "employed": 2681,
+      "upTo14": 3,
+      "from15To24": 122,
+      "from25To39": 645,
+      "from40To64": 1385,
+      "atLeast65": 289,
+      "unknown": 237,
+      "sourceUrl": "https://stecf.jrc.ec.europa.eu/documents/d/stecf/stecf_25-13_data",
+      "reportUrl": "https://stecf.jrc.ec.europa.eu/documents/d/stecf/stecf_25-13",
+      "europe": {
+        "year": 2023,
+        "employed": 121668,
+        "upTo14": 77,
+        "from15To24": 4376,
+        "from25To39": 27158,
+        "from40To64": 75385,
+        "atLeast65": 10183,
+        "unknown": 4489,
+        "sourceUrl": "https://stecf.jrc.ec.europa.eu/documents/d/stecf/stecf_25-13_data"
+      }
+    },
+    "fleet": {
+      "year": 2025,
+      "vessels": 2022,
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_fleet_alt?lang=en&time=2025&unit=NR&tonnage=TOTAL&length=TOTAL&age=TOTAL&geo=IE"
+    },
+    "aquaculture": {
+      "year": 2024,
+      "tonnes": 35768,
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_aq2a?lang=en&time=2024&unit=TLW&fishreg=0&species=F00&aquaenv=TOTAL&aquameth=TOTAL&geo=IE",
+      "flag": "IMPUTED",
+      "europe": {
+        "year": 2024,
+        "tonnes": 1009334,
+        "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_aq2a?lang=en&time=2024&unit=TLW&fishreg=0&species=F00&aquaenv=TOTAL&aquameth=TOTAL&geo=EU27_2020",
+        "flag": "IMPUTED"
+      }
+    }
+  }
+}

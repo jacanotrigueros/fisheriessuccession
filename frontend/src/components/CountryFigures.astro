@@ -35,21 +35,25 @@ const tableOf = (apiUrl: string) => {
 };
 const flagged = (flag?: string) => (flag === "IMPUTED" ? labels.imputed : flag === "PROVISIONAL" ? labels.provisional : undefined);
 
-const europe = workforce.europe;
-const bands = [
-  { label: labels.olderShare, share: olderShare },
-  { label: labels.youngerShare, share: youngerShare },
-].map(({ label, share }) => ({
+const europe = workforce?.europe;
+const bands = (
+  workforce
+    ? [
+        { label: labels.olderShare, share: olderShare },
+        { label: labels.youngerShare, share: youngerShare },
+      ]
+    : []
+).map(({ label, share }) => ({
   label,
   rows: [
-    { who: name, value: share(workforce), country: true },
+    { who: name, value: share(workforce!), country: true },
     ...(europe ? [{ who: labels.europe, value: share(europe), country: false }] : []),
   ],
 }));
 const tick = new Intl.NumberFormat(locale, { style: "percent", maximumFractionDigits: 0 });
 const ticks = [0, SCALE / 2, SCALE].map((value) => tick.format(value));
 /** Said only where it matters: a few unrecorded ages change no reading, an eighth of the table does. */
-const unknownShare = workforce.unknown / workforce.employed;
+const unknownShare = workforce ? workforce.unknown / workforce.employed : 0;
 ---
 
 <section class="band wrap border-t border-line py-12" aria-labelledby="country-context" data-pagefind-ignore>
@@ -58,62 +62,66 @@ const unknownShare = workforce.unknown / workforce.employed;
       {labels.title}
     </h2>
     <dl class="mt-4 grid gap-3 lg:grid-cols-2">
-      <div class="card min-w-0 p-4 lg:col-span-2" data-source={workforce.sourceUrl}>
-        <dt class="font-bold">{labels.ageOfWorkers}</dt>
-        <dd class="mt-3 grid gap-6 sm:grid-cols-2">
-          {bands.map(({ label, rows }) => (
-            <div>
-              <p class="font-bold">{label}</p>
-              <ul class="mt-2 grid gap-3">
-                {rows.map(({ who, value, country }) => (
-                  <li>
-                    <span class="flex items-baseline justify-between gap-3">
-                      <span class="min-w-0">{who}</span>
-                      <strong class="whitespace-nowrap tabular-nums">{percent.format(value)}</strong>
-                    </span>
-                    {/* An SVG sets its width as an attribute: the site's content policy allows no inline style. */}
-                    <svg class="mt-1 block h-4 w-full" viewBox="0 0 100 4" preserveAspectRatio="none" aria-hidden="true">
-                      <rect width="100" height="4" rx="0.5" class="fill-page" />
-                      <rect width={width(value)} height="4" rx="0.5" class:list={[country ? "fill-brand" : "fill-reference"]} />
-                    </svg>
-                  </li>
-                ))}
-              </ul>
-              <p class="mt-1 flex justify-between text-muted tabular-nums" aria-hidden="true">
-                {ticks.map((value) => (
-                  <span>{value}</span>
-                ))}
-              </p>
-            </div>
-          ))}
-        </dd>
-        <dd class="mt-3" data-year={workforce.year}>
-          {workforce.year}
-        </dd>
-        {unknownShare >= 0.05 && <dd class="mt-1">{labels.unknown.replace("{value}", percent.format(unknownShare))}</dd>}
-        <dd class="mt-1 max-w-3xl text-muted">{labels.note}</dd>
-        <dd class="flex flex-wrap gap-x-4">
-          <a class="inline-flex min-h-(--spacing-target) items-center underline" href={workforce.sourceUrl}>
-            {labels.workforceSource}
-          </a>
-          <a class="inline-flex min-h-(--spacing-target) items-center underline" href={workforce.reportUrl}>
-            {labels.report}
-          </a>
-        </dd>
-      </div>
-      <div class="card min-w-0 p-4" data-source={fleet.sourceUrl}>
-        <dt class="font-bold">{labels.fleet}</dt>
-        <dd class="mt-2 text-2xl font-bold text-brand tabular-nums">{labels.vessels.replace("{value}", whole.format(fleet.vessels))}</dd>
-        <dd data-year={fleet.year}>
-          {fleet.year}
-          {flagged(fleet.flag) && ` · ${flagged(fleet.flag)}`}
-        </dd>
-        <dd>
-          <a class="inline-flex min-h-(--spacing-target) items-center underline" href={tableOf(fleet.sourceUrl)}>
-            {labels.fleetSource}
-          </a>
-        </dd>
-      </div>
+      {workforce && (
+        <div class="card min-w-0 p-4 lg:col-span-2" data-source={workforce.sourceUrl}>
+          <dt class="font-bold">{labels.ageOfWorkers}</dt>
+          <dd class="mt-3 grid gap-6 sm:grid-cols-2">
+            {bands.map(({ label, rows }) => (
+              <div>
+                <p class="font-bold">{label}</p>
+                <ul class="mt-2 grid gap-3">
+                  {rows.map(({ who, value, country }) => (
+                    <li>
+                      <span class="flex items-baseline justify-between gap-3">
+                        <span class="min-w-0">{who}</span>
+                        <strong class="whitespace-nowrap tabular-nums">{percent.format(value)}</strong>
+                      </span>
+                      {/* An SVG sets its width as an attribute: the site's content policy allows no inline style. */}
+                      <svg class="mt-1 block h-4 w-full" viewBox="0 0 100 4" preserveAspectRatio="none" aria-hidden="true">
+                        <rect width="100" height="4" rx="0.5" class="fill-page" />
+                        <rect width={width(value)} height="4" rx="0.5" class:list={[country ? "fill-brand" : "fill-reference"]} />
+                      </svg>
+                    </li>
+                  ))}
+                </ul>
+                <p class="mt-1 flex justify-between text-muted tabular-nums" aria-hidden="true">
+                  {ticks.map((value) => (
+                    <span>{value}</span>
+                  ))}
+                </p>
+              </div>
+            ))}
+          </dd>
+          <dd class="mt-3" data-year={workforce.year}>
+            {workforce.year}
+          </dd>
+          {unknownShare >= 0.05 && <dd class="mt-1">{labels.unknown.replace("{value}", percent.format(unknownShare))}</dd>}
+          <dd class="mt-1 max-w-3xl text-muted">{labels.note}</dd>
+          <dd class="flex flex-wrap gap-x-4">
+            <a class="inline-flex min-h-(--spacing-target) items-center underline" href={workforce.sourceUrl}>
+              {labels.workforceSource}
+            </a>
+            <a class="inline-flex min-h-(--spacing-target) items-center underline" href={workforce.reportUrl}>
+              {labels.report}
+            </a>
+          </dd>
+        </div>
+      )}
+      {fleet && (
+        <div class="card min-w-0 p-4" data-source={fleet.sourceUrl}>
+          <dt class="font-bold">{labels.fleet}</dt>
+          <dd class="mt-2 text-2xl font-bold text-brand tabular-nums">{labels.vessels.replace("{value}", whole.format(fleet.vessels))}</dd>
+          <dd data-year={fleet.year}>
+            {fleet.year}
+            {flagged(fleet.flag) && ` · ${flagged(fleet.flag)}`}
+          </dd>
+          <dd>
+            <a class="inline-flex min-h-(--spacing-target) items-center underline" href={tableOf(fleet.sourceUrl)}>
+              {labels.fleetSource}
+            </a>
+          </dd>
+        </div>
+      )}
       <div class="card min-w-0 p-4" data-source={aquaculture.sourceUrl}>
         <dt class="font-bold">{labels.aquaculture}</dt>
         <dd class="mt-2 text-2xl font-bold text-brand tabular-nums">
@@ -137,7 +145,8 @@ const unknownShare = workforce.unknown / workforce.employed;
       </div>
     </dl>
     <p class="mt-2 text-muted">
-      Eurostat · STECF · {text.recordedOn} <time datetime={context.consultedOn}>{dateIn(context.consultedOn, locale)}</time>
+      {workforce ? "Eurostat · STECF" : "Eurostat"} · {text.recordedOn}{" "}
+      <time datetime={context.consultedOn}>{dateIn(context.consultedOn, locale)}</time>
     </p>
   </Fold>
 </section>

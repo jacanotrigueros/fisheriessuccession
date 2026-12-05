@@ -584,14 +584,14 @@ export interface CountryIdentity {
   countryContext?: CountryContext;
 }
 /**
- * Dated national observations shown as "fishing in figures": who works in the fishing fleet by age, how many vessels it has and how much the country farms. Each keeps the URL of the exact table it was read from.
+ * Dated national observations shown as "fishing in figures": who works in the fishing fleet by age, how many vessels it has and how much the country farms. Each keeps the URL of the exact table it was read from. A landlocked country has no sea fleet in the register and no fleet employment table, so those two are left out rather than shown as zero.
  */
 export interface CountryContext {
   consultedOn: IsoDate;
   /**
    * Employment in the fishing fleet by age group, from the Member States submissions to the EU social data call, as published by STECF. It counts everyone working on board, not only owners.
    */
-  workforce: {
+  workforce?: {
     /**
      * Reference year of the reported observation.
      */
@@ -671,7 +671,7 @@ export interface CountryContext {
   /**
    * Vessels in the national fishing fleet register.
    */
-  fleet: {
+  fleet?: {
     /**
      * Reference year of the reported observation.
      */

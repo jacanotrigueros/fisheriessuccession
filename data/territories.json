@@ -1871,6 +1871,324 @@
           "parentHub": "zachodniopomorskie"
         }
       ]
+    },
+    "IE": {
+      "name": "Ireland",
+      "lang": "en",
+      "locale": "en-IE",
+      "hubLabel": "Regions",
+      "leafLevel": "county",
+      "leafLabel": "Counties",
+      "sources": [
+        {
+          "url": "https://www.cso.ie/en/methods/classifications/csodatastandardsandclassifications/csostatisticalclassifications/csocountyandnutsregionsclassification/",
+          "authority": "Central Statistics Office",
+          "purpose": "Classification of 26 geographic counties within NUTS regions"
+        },
+        {
+          "url": "https://www.cso.ie/en/methods/informationnotefordatausersrevisiontotheirishnuts2andnuts3regions/",
+          "authority": "Central Statistics Office",
+          "purpose": "Composition of the three NUTS 2 regions"
+        }
+      ],
+      "rationale": "The 26 geographic counties are research locations within three NUTS 2 groups, not local authority or fisheries licensing boundaries. National procedures, sea areas, harbour jurisdictions and FLAG territories must be checked independently. Northern Ireland is outside this EU jurisdiction.",
+      "hubs": [
+        {
+          "slug": "northern-and-western",
+          "name": "Northern and Western",
+          "nutsCode": "IE04",
+          "members": ["cavan", "donegal", "leitrim", "monaghan", "sligo", "galway", "mayo", "roscommon"]
+        },
+        {
+          "slug": "southern",
+          "name": "Southern",
+          "nutsCode": "IE05",
+          "members": ["clare", "limerick", "tipperary", "carlow", "kilkenny", "waterford", "wexford", "cork", "kerry"]
+        },
+        {
+          "slug": "eastern-and-midland",
+          "name": "Eastern and Midland",
+          "nutsCode": "IE06",
+          "members": ["dublin", "kildare", "louth", "meath", "wicklow", "laois", "longford", "offaly", "westmeath"]
+        }
+      ],
+      "regions": [
+        {
+          "slug": "cavan",
+          "name": "Cavan",
+          "inPhrase": "in County Cavan",
+          "parentHub": "northern-and-western"
+        },
+        {
+          "slug": "donegal",
+          "name": "Donegal",
+          "inPhrase": "in County Donegal",
+          "parentHub": "northern-and-western"
+        },
+        {
+          "slug": "leitrim",
+          "name": "Leitrim",
+          "inPhrase": "in County Leitrim",
+          "parentHub": "northern-and-western"
+        },
+        {
+          "slug": "monaghan",
+          "name": "Monaghan",
+          "inPhrase": "in County Monaghan",
+          "parentHub": "northern-and-western"
+        },
+        {
+          "slug": "sligo",
+          "name": "Sligo",
+          "inPhrase": "in County Sligo",
+          "parentHub": "northern-and-western"
+        },
+        {
+          "slug": "galway",
+          "name": "Galway",
+          "inPhrase": "in County Galway",
+          "parentHub": "northern-and-western"
+        },
+        {
+          "slug": "mayo",
+          "name": "Mayo",
+          "inPhrase": "in County Mayo",
+          "parentHub": "northern-and-western"
+        },
+        {
+          "slug": "roscommon",
+          "name": "Roscommon",
+          "inPhrase": "in County Roscommon",
+          "parentHub": "northern-and-western"
+        },
+        {
+          "slug": "clare",
+          "name": "Clare",
+          "inPhrase": "in County Clare",
+          "parentHub": "southern"
+        },
+        {
+          "slug": "limerick",
+          "name": "Limerick",
+          "inPhrase": "in County Limerick",
+          "parentHub": "southern"
+        },
+        {
+          "slug": "tipperary",
+          "name": "Tipperary",
+          "inPhrase": "in County Tipperary",
+          "parentHub": "southern"
+        },
+        {
+          "slug": "carlow",
+          "name": "Carlow",
+          "inPhrase": "in County Carlow",
+          "parentHub": "southern"
+        },
+        {
+          "slug": "kilkenny",
+          "name": "Kilkenny",
+          "inPhrase": "in County Kilkenny",
+          "parentHub": "southern"
+        },
+        {
+          "slug": "waterford",
+          "name": "Waterford",
+          "inPhrase": "in County Waterford",
+          "parentHub": "southern"
+        },
+        {
+          "slug": "wexford",
+          "name": "Wexford",
+          "inPhrase": "in County Wexford",
+          "parentHub": "southern"
+        },
+        {
+          "slug": "cork",
+          "name": "Cork",
+          "inPhrase": "in County Cork",
+          "parentHub": "southern"
+        },
+        {
+          "slug": "kerry",
+          "name": "Kerry",
+          "inPhrase": "in County Kerry",
+          "parentHub": "southern"
+        },
+        {
+          "slug": "dublin",
+          "name": "Dublin",
+          "inPhrase": "in County Dublin",
+          "parentHub": "eastern-and-midland"
+        },
+        {
+          "slug": "kildare",
+          "name": "Kildare",
+          "inPhrase": "in County Kildare",
+          "parentHub": "eastern-and-midland"
+        },
+        {
+          "slug": "louth",
+          "name": "Louth",
+          "inPhrase": "in County Louth",
+          "parentHub": "eastern-and-midland"
+        },
+        {
+          "slug": "meath",
+          "name": "Meath",
+          "inPhrase": "in County Meath",
+          "parentHub": "eastern-and-midland"
+        },
+        {
+          "slug": "wicklow",
+          "name": "Wicklow",
+          "inPhrase": "in County Wicklow",
+          "parentHub": "eastern-and-midland"
+        },
+        {
+          "slug": "laois",
+          "name": "Laois",
+          "inPhrase": "in County Laois",
+          "parentHub": "eastern-and-midland"
+        },
+        {
+          "slug": "longford",
+          "name": "Longford",
+          "inPhrase": "in County Longford",
+          "parentHub": "eastern-and-midland"
+        },
+        {
+          "slug": "offaly",
+          "name": "Offaly",
+          "inPhrase": "in County Offaly",
+          "parentHub": "eastern-and-midland"
+        },
+        {
+          "slug": "westmeath",
+          "name": "Westmeath",
+          "inPhrase": "in County Westmeath",
+          "parentHub": "eastern-and-midland"
+        }
+      ]
+    },
+    "AT": {
+      "name": "Österreich",
+      "lang": "de",
+      "locale": "de-AT",
+      "hubLabel": "Bundesländer",
+      "leafLevel": "Bundesland",
+      "leafLabel": "Bundesländer",
+      "sources": [
+        {
+          "url": "https://www.migration.gv.at/de/leben-und-arbeiten-in-oesterreich/oesterreich-stellt-sich-vor/geografie-und-bevoelkerung/",
+          "authority": "Österreichische Bundesregierung",
+          "purpose": "Geografische und administrative Einteilung in neun Bundesländer"
+        }
+      ],
+      "rationale": "Die neun Bundesländer sind geografische Rechercheeinheiten für gewerbliche Binnenfischerei und Aquakultur. Es gibt keine Meeresfischerei; Zuständigkeiten, Genehmigungen und Übertragungsregeln werden jeweils anhand offizieller Quellen geprüft.",
+      "hubs": [
+        {
+          "slug": "burgenland",
+          "name": "Burgenland",
+          "members": ["burgenland"]
+        },
+        {
+          "slug": "kaernten",
+          "name": "Kärnten",
+          "members": ["kaernten"]
+        },
+        {
+          "slug": "niederoesterreich",
+          "name": "Niederösterreich",
+          "members": ["niederoesterreich"]
+        },
+        {
+          "slug": "oberoesterreich",
+          "name": "Oberösterreich",
+          "members": ["oberoesterreich"]
+        },
+        {
+          "slug": "salzburg",
+          "name": "Salzburg",
+          "members": ["salzburg"]
+        },
+        {
+          "slug": "steiermark",
+          "name": "Steiermark",
+          "members": ["steiermark"]
+        },
+        {
+          "slug": "tirol",
+          "name": "Tirol",
+          "members": ["tirol"]
+        },
+        {
+          "slug": "vorarlberg",
+          "name": "Vorarlberg",
+          "members": ["vorarlberg"]
+        },
+        {
+          "slug": "wien",
+          "name": "Wien",
+          "members": ["wien"]
+        }
+      ],
+      "regions": [
+        {
+          "slug": "burgenland",
+          "name": "Burgenland",
+          "inPhrase": "im Burgenland",
+          "parentHub": "burgenland"
+        },
+        {
+          "slug": "kaernten",
+          "name": "Kärnten",
+          "inPhrase": "in Kärnten",
+          "parentHub": "kaernten"
+        },
+        {
+          "slug": "niederoesterreich",
+          "name": "Niederösterreich",
+          "inPhrase": "in Niederösterreich",
+          "parentHub": "niederoesterreich"
+        },
+        {
+          "slug": "oberoesterreich",
+          "name": "Oberösterreich",
+          "inPhrase": "in Oberösterreich",
+          "parentHub": "oberoesterreich"
+        },
+        {
+          "slug": "salzburg",
+          "name": "Salzburg",
+          "inPhrase": "in Salzburg",
+          "parentHub": "salzburg"
+        },
+        {
+          "slug": "steiermark",
+          "name": "Steiermark",
+          "inPhrase": "in der Steiermark",
+          "parentHub": "steiermark"
+        },
+        {
+          "slug": "tirol",
+          "name": "Tirol",
+          "inPhrase": "in Tirol",
+          "parentHub": "tirol"
+        },
+        {
+          "slug": "vorarlberg",
+          "name": "Vorarlberg",
+          "inPhrase": "in Vorarlberg",
+          "parentHub": "vorarlberg"
+        },
+        {
+          "slug": "wien",
+          "name": "Wien",
+          "inPhrase": "in Wien",
+          "parentHub": "wien"
+        }
+      ]
     }
   }
 }

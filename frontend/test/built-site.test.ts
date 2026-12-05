@@ -1190,7 +1190,10 @@ test("Spain lists every community and city and only indexes those with local cov
 
 test("support pages link to every language version", () => {
   for (const kind of ["aboutSlug", "reportSlug"] as const) {
-    const paths = Object.fromEntries(publicJurisdictions.map(([iso, { lang }]) => [lang, `${iso.toLowerCase()}/${words(lang)[kind]}/`]));
+    // A language spoken in two countries (German in Germany and Austria) has one version: the first country's.
+    const paths = Object.fromEntries(
+      publicJurisdictions.toReversed().map(([iso, { lang }]) => [lang, `${iso.toLowerCase()}/${words(lang)[kind]}/`]),
+    );
     paths.en = `${words("en")[kind]}/`;
     for (const language of LANGUAGES) {
       const current = pages.find(({ file }) => file === `${paths[language]}index.html`);

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "AT",
+    "region": "tirol"
+  },
+  "language": "de",
+  "updatedOn": "2026-12-05",
+  "context": ["Für Tirol ist bislang kein gesondertes geprüftes Verfahren zur Übernahme eines Fischzuchtbetriebes nachgewiesen."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "at-tirol-aquaculture",
+      "query": "Tirol Fischzucht Betriebsübernahme Wasserrecht Bewilligung",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "at-tirol-support",
+      "query": "Tirol EMFAF Aquakultur Förderung Nachwuchs Betriebsnachfolge",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"]
+    },
+    {
+      "id": "at-tirol-inland",
+      "query": "Tirol gewerbliche Binnenfischerei Fischereirecht Übertragung",
+      "kinds": ["POLICY", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "at-tirol-emfaf",
+      "name": "EMFAF-Programm 2021 bis 2027",
+      "url": "https://www.tirol.gv.at/landwirtschaft-forstwirtschaft/agrar/foerderungen-im-laendlichen-raum-und-der-fischerei/foerderungen-2023-bis-2027/emfaf-programm-2021-bis-2027/",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Landesförderseite und Impressum geöffnet. Bundesübersicht nennt M4-Auswahlstichtag 30.09.2026, abgelaufen; keine bestätigte neue Runde. Konkrete Text- und Linkrechte sowie nächste Auswahl prüfen.",
+      "foundBy": "at-tirol-support",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Recherche zu Aquakultur, Binnenfischerei und Betriebsnachfolge je Bundesland vorbereitet; keine Quelle ohne Rechts- und Nutzungskontrolle zugelassen."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Deutschsprachige Webrecherche mit Abruf der Originalseiten bzw. dokumentiertem Abruffehler. Förder- und Rechtskandidaten geprüft, aber keine Zulassung: echte Browserlesung, Nutzungsrechte und vollständige fachliche Prüfung bzw. Validierung stehen aus. Die drei vorbereiteten Suchrichtungen sind noch nicht erschöpfend bearbeitet; fehlende InstrumentChecks sind offen, nicht als Abwesenheit gewertet."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "AT",
+    "region": "burgenland"
+  },
+  "language": "de",
+  "updatedOn": "2026-12-05",
+  "context": ["Für Burgenland ist bislang kein gesondertes geprüftes Verfahren zur Übernahme eines Fischzuchtbetriebes nachgewiesen."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "at-burgenland-aquaculture",
+      "query": "Burgenland Fischzucht Betriebsübernahme Wasserrecht Bewilligung",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "at-burgenland-support",
+      "query": "Burgenland EMFAF Aquakultur Förderung Nachwuchs Betriebsnachfolge",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"]
+    },
+    {
+      "id": "at-burgenland-inland",
+      "query": "Burgenland gewerbliche Binnenfischerei Fischereirecht Übertragung",
+      "kinds": ["POLICY", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "at-burgenland-emfaf",
+      "name": "Europäischer Meeres-, Fischerei- und Aquakulturfonds (EMFAF) 2021-2027",
+      "url": "https://www.burgenland.at/themen/agrar/foerderungen/europaeischer-meeres-fischerei-und-aquakulturfonds-emfaf-2021-2027/",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Landesförderseite geöffnet; Bundesübersicht nennt derzeit keinen Stichtag für M4. Kein Nachweis einer offenen Auswahlrunde. Nutzungsbedingungen betreffen ausdrücklich Download-Medien, nicht die benötigte Textnutzung; zuständige Stelle und aktuelle Frist bestätigen.",
+      "foundBy": "at-burgenland-support",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "at-burgenland-neusiedler-arge",
+      "name": "Neue ARGE Neusiedler See-Fischerei",
+      "url": "https://www.burgenland.at/news-detail/neue-arge-neusiedler-see-fischerei-gemeinsame-bewirtschaftung-sichert-fischerei-am-neusiedler-see/",
+      "kind": "NEWS",
+      "status": "REJECTED",
+      "reason": "Historische Mitteilung über die Neuorganisation nach Auflösung des Fischereiverbands 2022; kein aktuelles Verfahren für die Übernahme oder Erteilung beruflicher Fischereirechte belegt. Betreiber und aktuelles Verfahren gesondert suchen.",
+      "foundBy": "at-burgenland-inland",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Recherche zu Aquakultur, Binnenfischerei und Betriebsnachfolge je Bundesland vorbereitet; keine Quelle ohne Rechts- und Nutzungskontrolle zugelassen."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Deutschsprachige Webrecherche mit Abruf der Originalseiten bzw. dokumentiertem Abruffehler. Förder- und Rechtskandidaten geprüft, aber keine Zulassung: echte Browserlesung, Nutzungsrechte und vollständige fachliche Prüfung bzw. Validierung stehen aus. Die drei vorbereiteten Suchrichtungen sind noch nicht erschöpfend bearbeitet; fehlende InstrumentChecks sind offen, nicht als Abwesenheit gewertet."
+    }
+  ]
+}

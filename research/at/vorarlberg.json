@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "AT",
+    "region": "vorarlberg"
+  },
+  "language": "de",
+  "updatedOn": "2026-12-05",
+  "context": ["Für Vorarlberg ist bislang kein gesondertes geprüftes Verfahren zur Übernahme eines Fischzuchtbetriebes nachgewiesen."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "at-vorarlberg-aquaculture",
+      "query": "Vorarlberg Fischzucht Betriebsübernahme Wasserrecht Bewilligung",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "at-vorarlberg-support",
+      "query": "Vorarlberg EMFAF Aquakultur Förderung Nachwuchs Betriebsnachfolge",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"]
+    },
+    {
+      "id": "at-vorarlberg-inland",
+      "query": "Vorarlberg gewerbliche Binnenfischerei Fischereirecht Übertragung",
+      "kinds": ["POLICY", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "at-vorarlberg-emfaf",
+      "name": "Fischereiförderung",
+      "url": "https://vorarlberg.at/-/fischereifoerderung",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Landesförderseite nennt den nächsten Auswahlstichtag 31.03.2027 für vollständig eingereichte Anträge; die Bundesübersicht nennt noch 30.09.2026. Kein pauschaler Schluss auf offenen Förderanspruch; Maßnahmenbedingungen und hosteigene Nutzungsrechte prüfen.",
+      "foundBy": "at-vorarlberg-support",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "at-vorarlberg-bodenseegesetz",
+      "name": "Bodenseefischereigesetz",
+      "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrVbg&Gesetzesnummer=20000573",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Konsolidiertes Landesrecht (Fassung 28.11.2026) unterscheidet Berufsfischerei und Angelfischerei; Voraussetzungen der Berufspatente und Übertragbarkeit je Patent gesondert auswerten. UrhG § 7 schützt Gesetze nicht urheberrechtlich; konkrete Normfassung, Linkrecht und echte Browserlesung noch bestätigen.",
+      "foundBy": "at-vorarlberg-inland",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "at-vorarlberg-berufsfischer-eap",
+      "name": "Berufsfischer nach Bodensee-Fischereigesetz - Anerkennung von Berufsqualifikationen aus anderen EU/EWR-Mitgliedstaaten",
+      "url": "https://eap.vorarlberg.gv.at/Verfahren.aspx?id=992cf1e3-02fd-4c6a-9a22-f990f5c36a63&lang=de&p=az",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Eigenes Anerkennungsverfahren für berufliche Qualifikationen gefunden, keine automatische Übertragung eines Patents. Seite zuletzt 08.02.2021 aktualisiert; Aktualität, konkrete Voraussetzungen und Nutzungsrechte beim EAP bestätigen.",
+      "foundBy": "at-vorarlberg-inland",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Recherche zu Aquakultur, Binnenfischerei und Betriebsnachfolge je Bundesland vorbereitet; keine Quelle ohne Rechts- und Nutzungskontrolle zugelassen."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Deutschsprachige Webrecherche mit Abruf der Originalseiten bzw. dokumentiertem Abruffehler. Förder- und Rechtskandidaten geprüft, aber keine Zulassung: echte Browserlesung, Nutzungsrechte und vollständige fachliche Prüfung bzw. Validierung stehen aus. Die drei vorbereiteten Suchrichtungen sind noch nicht erschöpfend bearbeitet; fehlende InstrumentChecks sind offen, nicht als Abwesenheit gewertet."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "IE",
+    "region": "tipperary"
+  },
+  "language": "en",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "The county is a geographic research location, not proof of a licensing or funding authority. Professional scope and the relevant service area remain to be established."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "ie-tipperary-vessel",
+      "query": "Tipperary sea fishing boat first acquisition change ownership licence capacity transfer Ireland",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "ie-tipperary-aquaculture",
+      "query": "Tipperary aquaculture business succession transfer licence foreshore consent Ireland",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "ie-tipperary-support",
+      "query": "Tipperary EMFAF Young Fisher Scheme first vessel aquaculture grants Fisheries Local Action Groups Ireland",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "ie-tipperary-inland",
+      "query": "Tipperary commercial inland fishing rights transfer professional seafood training advisory services Ireland",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "ie-tipperary-followup",
+      "name": "DAFM – aquaculture application case T26-013",
+      "url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/aquaculture-licences/t26-013-inland-fisheries-ireland-fanure-roscrea-co-tipperary/",
+      "kind": "POLICY",
+      "status": "REJECTED",
+      "reason": "Official search result concerns a trout licence application in Roscrea. Not a general transfer procedure or scheme. IFI commercial salmon application notice separately lists Clonmel office, not county-wide entitlement.",
+      "foundBy": "ie-tipperary-aquaculture",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Territorial research scaffold and local queries prepared. No admitted resources or completed regional coverage."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Targeted county follow-up: local discharge route or official case/index/negative search finding recorded; no complete instrument coverage or edition admission."
+    }
+  ]
+}

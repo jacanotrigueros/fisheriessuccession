@@ -252,14 +252,12 @@ test("country context gives each observation its year and source after the resou
     assert.ok(html.indexOf('id="country-context"') > html.indexOf('id="inherited"'), `${route}: context precedes resources`);
     assert.deepEqual(
       [...block.matchAll(/data-year="(\d{4})"/gu)].map((match) => Number(match[1])).toSorted(),
-      [workforce.year, fleet.year, aquaculture.year].toSorted(),
+      [workforce?.year, fleet?.year, aquaculture.year].filter((year) => year !== undefined).toSorted(),
       `${route}: every figure states its year`,
     );
-    for (const source of [workforce.sourceUrl, workforce.reportUrl, fleet.sourceUrl, aquaculture.sourceUrl]) {
-      assert.ok(block.includes(source), `${route}: missing source ${source}`);
-    }
     // The API query is kept for audit; the reader's link opens the same table in Eurostat's data browser.
-    for (const source of [fleet.sourceUrl, aquaculture.sourceUrl]) {
+    for (const source of [fleet?.sourceUrl, aquaculture.sourceUrl].filter((url) => url !== undefined)) {
+      assert.ok(block.includes(source), `${route}: missing source ${source}`);
       const table = new URL(source).pathname.split("/").pop();
       assert.match(
         block,
@@ -267,7 +265,12 @@ test("country context gives each observation its year and source after the resou
         `${route}: no readable table for ${table}`,
       );
     }
-    if (workforce.europe) assert.match(block, /UE-27|EU-27|ΕΕ-27/u, `${route}: the age bars have no EU-27 reference`);
+    // The age table is a data file, not a Eurostat table: the reader gets the file and the report that reads it.
+    if (workforce) {
+      assert.ok(block.includes(`href="${workforce.sourceUrl}"`), `${route}: no link to the STECF data`);
+      assert.ok(block.includes(`href="${workforce.reportUrl}"`), `${route}: no link to the STECF report`);
+      if (workforce.europe) assert.match(block, /UE-27|EU-27|ΕΕ-27/u, `${route}: the age bars have no EU-27 reference`);
+    }
     assert.ok(block.includes(`<time datetime="${consultedOn}"`));
   }
 });
