@@ -2053,7 +2053,7 @@ const DE = {
   reportSlug: "hinweis",
   reportTitle: "FisheriesSuccession kontaktieren",
   reportIntro:
-    "Schlagen Sie ein öffentliches Angebot vor, melden Sie eine Korrektur oder sagen Sie uns, was Sie nicht gefunden haben. Sie können auch eine Entfernung beantragen. Ein Konto ist nicht nötig.",
+    "Schlagen Sie ein öffentliches Angebot vor, melden Sie eine Korrektur oder beantragen Sie eine Entfernung. Ein Konto ist nicht nötig.",
   reportMissingTitle: "Ein Angebot fehlt",
   reportMissingLead:
     "Senden Sie die öffentliche Seite und einen Satz dazu, warum sie hierher gehört. Vor einer Veröffentlichung prüfen wir den Hinweis.",
