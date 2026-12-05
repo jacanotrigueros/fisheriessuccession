@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "NL",
+    "region": "drenthe"
+  },
+  "language": "nl",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Voor Drenthe is nog niet vastgesteld of er een afzonderlijke regeling voor overdracht van beroepsvisserij of aquacultuur bestaat.",
+    "De historische nota Noorderzijlvest 2015–2025 is in het Groningse brief opgenomen; werkgebied is provinciegrensoverschrijdend. Zoek actuele regeling voor het Drentse deel."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "nl-drenthe-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Drenthe beroepsvisserij vergunning visrechten bedrijfsoverdracht"
+    },
+    {
+      "id": "nl-drenthe-aqua",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Drenthe aquacultuur schelpdierkweek vergunning overname onderneming"
+    },
+    {
+      "id": "nl-drenthe-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Drenthe subsidie jonge vissers bedrijfsovername opleiding"
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Onderzoeksvragen per provincie voorbereid; geen regelingen opgenomen zonder controle van officiële tekst en hergebruiksvoorwaarden."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Gedeelde historische bron gevonden; geen afzonderlijk actueel provinciaal instrument vastgesteld. Verdere raadpleging vereist."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "RESEARCHER",
+      "summary": "De toegelaten procedures staan in de landelijke editie bij RVO en de NVWA. Voor deze provincie is geen afzonderlijk record toegelaten."
+    }
+  ]
+}

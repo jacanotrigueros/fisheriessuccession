@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "NL",
+    "region": "zeeland"
+  },
+  "language": "nl",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Voor Zeeland is nog niet vastgesteld of er een afzonderlijke regeling voor overdracht van beroepsvisserij of aquacultuur bestaat."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "nl-zeeland-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Zeeland beroepsvisserij vergunning visrechten bedrijfsoverdracht"
+    },
+    {
+      "id": "nl-zeeland-aqua",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Zeeland aquacultuur schelpdierkweek vergunning overname onderneming"
+    },
+    {
+      "id": "nl-zeeland-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Zeeland subsidie jonge vissers bedrijfsovername opleiding"
+    }
+  ],
+  "leads": [
+    {
+      "id": "nl-zeeland-natura",
+      "name": "Vergunning voor Natura 2000-gebied aanvragen",
+      "url": "https://www.zeeland.nl/loket/producten-en-diensten/vergunning-voor-natura-2000-gebied-aanvragen",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Provinciale procedure via Omgevingsloket; vergunningsplicht afhankelijk van activiteit en effecten. Specifieke schelpdierkweek en overdracht niet vastgesteld. Controleer bevoegd gezag en voorwaarden.",
+      "foundBy": "nl-zeeland-aqua",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "nl-zeeland-emfaf-index",
+      "name": "European Maritime Fisheries and Aquaculture Fund",
+      "url": "https://www.zeeland.nl/subsidie-aanvragen/overzicht-europese-subsidieregelingen/european-maritime-fisheries-and-aquaculture-fund",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "REJECTED",
+      "reason": "Verwijst naar nationaal RVO-programma 2021–2027. Geen zelfstandige provinciale oproep; niet verwarren met open aanvraagperiode.",
+      "foundBy": "nl-zeeland-entry",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Onderzoeksvragen per provincie voorbereid; geen regelingen opgenomen zonder controle van officiële tekst en hergebruiksvoorwaarden."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Gerichte webraadpleging; bronnen, grenzen en openstaande controles vastgelegd. Geen geldige browser- of monitorlezing voor toelating; geen nieuwe uitgaverecords."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "RESEARCHER",
+      "summary": "De toegelaten procedures staan in de landelijke editie bij RVO en de NVWA. Voor deze provincie is geen afzonderlijk record toegelaten."
+    }
+  ]
+}

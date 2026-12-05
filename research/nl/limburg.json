@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "NL",
+    "region": "limburg"
+  },
+  "language": "nl",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Voor Limburg is nog niet vastgesteld of er een afzonderlijke regeling voor overdracht van beroepsvisserij of aquacultuur bestaat."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "nl-limburg-rights",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Limburg beroepsvisserij vergunning visrechten bedrijfsoverdracht"
+    },
+    {
+      "id": "nl-limburg-aqua",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Limburg aquacultuur schelpdierkweek vergunning overname onderneming"
+    },
+    {
+      "id": "nl-limburg-entry",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
+      "query": "Limburg subsidie jonge vissers bedrijfsovername opleiding"
+    }
+  ],
+  "leads": [
+    {
+      "id": "nl-limburg-sport-policy",
+      "name": "Beleidsregels vergunningverlening Waterschap Limburg",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR601302",
+      "kind": "POLICY",
+      "status": "REJECTED",
+      "reason": "Gelezen passage over uitgifte van visrechten betreft hengelsport, geen aangetoonde beroepsopvolgingsprocedure. Afgewezen als professionele kaart; zoek afzonderlijke beroepsvisserijbron.",
+      "foundBy": "nl-limburg-rights",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Onderzoeksvragen per provincie voorbereid; geen regelingen opgenomen zonder controle van officiële tekst en hergebruiksvoorwaarden."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Gerichte webraadpleging; de gevonden bronnen, grenzen en openstaande controles zijn vastgelegd. Geen geldige browser- of monitorlezing voor toelating; geen nieuwe uitgaverecords."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "RESEARCHER",
+      "summary": "De toegelaten procedures staan in de landelijke editie bij RVO en de NVWA. Voor deze provincie is geen afzonderlijk record toegelaten."
+    }
+  ]
+}
