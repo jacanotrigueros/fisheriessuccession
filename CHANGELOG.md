@@ -3,6 +3,18 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
+## 1.1.0 — 2026-12-05
+
+- Add Ireland, Austria, Finland and Greece: 13 verified records, which brings the edition to 57 across
+  eleven countries and the EU framework, each quoted from its official source on 5 December 2026.
+- Publish the site in Finnish and Greek.
+- Show fishing in figures on every country page: the age of the people working in the fishing fleet
+  (STECF), the vessels in the fleet register and aquaculture production (Eurostat), with the EU
+  reference and the year of each figure.
+- Say who is behind the project and why access is free.
+- Link the regional first-vessel aids to the EU measure they apply.
+- Lighten the logo, square the favicon, let the mark fill the app icons and round the flags.
+
 ## 1.0.2 — 2026-12-05
 
 - Add Portugal, Italy, the Netherlands, Germany, France and Poland: 44 verified records across seven
