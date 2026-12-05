@@ -247,17 +247,19 @@ test("country context gives each observation its year and source after the resou
       assert.equal(block, undefined, `${route}: only countries with observations show context`);
       continue;
     }
-    const { land, economy, succession, consultedOn } = data.countryContext;
+    const { workforce, fleet, aquaculture, consultedOn } = data.countryContext;
     assert.ok(block, `${route}: missing context`);
     assert.ok(html.indexOf('id="country-context"') > html.indexOf('id="inherited"'), `${route}: context precedes resources`);
     assert.deepEqual(
       [...block.matchAll(/data-year="(\d{4})"/gu)].map((match) => Number(match[1])).toSorted(),
-      [land.year, economy.year, succession.year].toSorted(),
+      [workforce.year, fleet.year, aquaculture.year].toSorted(),
       `${route}: every figure states its year`,
     );
-    // The API query is kept for audit; the reader's link opens the same table in Eurostat's data browser.
-    for (const source of [land.sourceUrl, economy.sectorSourceUrl, economy.gdpSourceUrl, succession.sourceUrl]) {
+    for (const source of [workforce.sourceUrl, workforce.reportUrl, fleet.sourceUrl, aquaculture.sourceUrl]) {
       assert.ok(block.includes(source), `${route}: missing source ${source}`);
+    }
+    // The API query is kept for audit; the reader's link opens the same table in Eurostat's data browser.
+    for (const source of [fleet.sourceUrl, aquaculture.sourceUrl]) {
       const table = new URL(source).pathname.split("/").pop();
       assert.match(
         block,
@@ -265,7 +267,7 @@ test("country context gives each observation its year and source after the resou
         `${route}: no readable table for ${table}`,
       );
     }
-    if (succession.europe) assert.match(block, /UE-27|EU-27|ΕΕ-27/u, `${route}: the age bars have no EU-27 reference`);
+    if (workforce.europe) assert.match(block, /UE-27|EU-27|ΕΕ-27/u, `${route}: the age bars have no EU-27 reference`);
     assert.ok(block.includes(`<time datetime="${consultedOn}"`));
   }
 });
