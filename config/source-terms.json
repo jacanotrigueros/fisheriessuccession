@@ -252,6 +252,58 @@
         "link": "PERMITTED",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "foerderdatenbank.de",
+      "ground": "TERMS",
+      "termsUrl": "https://www.foerderdatenbank.de/FDB/DE/Meta/Impressum/impressum.html",
+      "readOn": "2026-12-05",
+      "quote": "Soweit nicht anders gekennzeichnet, stehen die Texte auf dieser Seite unter einer Creative Commons Namensnennung - Keine Bearbeitung 4.0 Deutschland Lizenz",
+      "finding": "Texts are licensed CC BY-ND 4.0 unless marked otherwise: a literal quote with attribution and a link is permitted; the licence forbids publishing an altered version of the text, which a record never does.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "gesetze-im-internet.de",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "readOn": "2026-12-05",
+      "quote": "Gesetze, Verordnungen, amtliche Erlasse und Bekanntmachungen sowie Entscheidungen und amtlich verfaßte Leitsätze zu Entscheidungen genießen keinen urheberrechtlichen Schutz.",
+      "finding": "The federal law portal publishes statutes, which section 5 of the Copyright Act places outside protection. Its own notes say deep links are expressly allowed (\"Eine Verlinkung auf Inhalte ... ist ausdrücklich erlaubt\").",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "recht.nrw.de",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "readOn": "2026-12-05",
+      "quote": "Gesetze, Verordnungen, amtliche Erlasse und Bekanntmachungen sowie Entscheidungen und amtlich verfaßte Leitsätze zu Entscheidungen genießen keinen urheberrechtlichen Schutz.",
+      "finding": "The North Rhine-Westphalia law portal publishes laws and official directives from the Ministerialblatt; its imprint is silent on reuse, and section 5 of the Copyright Act places these texts outside protection.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "recht.sachsen.de",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "readOn": "2026-12-05",
+      "quote": "Gesetze, Verordnungen, amtliche Erlasse und Bekanntmachungen sowie Entscheidungen und amtlich verfaßte Leitsätze zu Entscheidungen genießen keinen urheberrechtlichen Schutz.",
+      "finding": "The Saxony law portal publishes laws and official directives; its imprint is silent on reuse, and section 5 of the Copyright Act places these texts outside protection.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

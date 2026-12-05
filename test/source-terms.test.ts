@@ -31,7 +31,7 @@ function citedUrls(): { where: string; url: string }[] {
 test("the register is readable, and no host is read twice", () => {
   assert.ok(register.sources.length > 0, "an empty register proves nothing: it is the same as not having one");
   for (const reading of register.sources) {
-    if (reading.ground !== "TERMS") continue;
+    if (reading.ground !== "TERMS" && reading.ground !== "PUBLIC_DOMAIN_BY_LAW") continue;
     assert.ok(reading.quote, `${reading.host}: a reading of a document has to quote it, or nobody can check it`);
     assert.ok(reading.termsUrl, `${reading.host}: a reading of a document has to name it`);
   }
