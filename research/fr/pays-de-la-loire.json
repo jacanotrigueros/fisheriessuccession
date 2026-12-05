@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "FR",
+    "region": "pays-de-la-loire"
+  },
+  "language": "fr",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "La recherche dans la région Pays de la Loire ne prouve pas encore l'existence d'un service régional de transmission d'activité."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "fr-pays-de-la-loire-capture",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Pays de la Loire FEAMPA première installation pêche professionnelle navire"
+    },
+    {
+      "id": "fr-pays-de-la-loire-aqua",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Pays de la Loire aquaculture conchyliculture cession autorisation installation"
+    },
+    {
+      "id": "fr-pays-de-la-loire-entry",
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
+      "query": "Pays de la Loire aide formation transmission entreprise pêche"
+    }
+  ],
+  "leads": [
+    {
+      "id": "fr-pdl-jeunes-pecheurs",
+      "name": "Aider à la création d'entreprises pour les jeunes pêcheurs",
+      "url": "https://www.europe-en-france.gouv.fr/fr/appels-a-projet/aider-creation-entreprises-jeunes-pecheurs",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Portail national désigne le Conseil régional des Pays de la Loire et indique une mesure permanente pour le premier navire d'occasion. Le lien de dossier mentionne FEAMP; vérifier le document régional FEAMPA en vigueur et les droits du portail avant de conclure sur la disponibilité.",
+      "foundBy": "fr-pays-de-la-loire-entry",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "fr-pdl-loire-atlantique-licences",
+      "name": "Pêche professionnelle et pêche amateur : licences",
+      "url": "https://www.loire-atlantique.gouv.fr/index.php/layout/set/print/Actions-de-l-Etat/Environnement/Chasse-Peche/Peche-en-eau-douce/Peche-professionnelle-et-peche-amateur-licences",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Piste départementale; ouverture directe échouée (502). Vérifier exclusivement la procédure de pêche professionnelle et les droits du site.",
+      "foundBy": "fr-pays-de-la-loire-capture"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Préparation de la recherche par région; aucun nouveau dispositif n'est admis avant la vérification des droits de réutilisation et des critères."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Recherche ciblée et récupération de pages officielles; les limites de lecture, de droits et de couverture sont indiquées par piste. Aucun dispositif admis dans l'édition."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "Aucun des dossiers vérifiés pour cette édition n’a donné lieu à une fiche propre à cette région."
+    }
+  ]
+}

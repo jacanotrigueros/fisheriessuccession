@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "FR",
+    "region": "occitanie"
+  },
+  "language": "fr",
+  "updatedOn": "2026-12-05",
+  "context": ["La recherche dans la région Occitanie ne prouve pas encore l'existence d'un service régional de transmission d'activité."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "fr-occitanie-capture",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Occitanie FEAMPA première installation pêche professionnelle navire"
+    },
+    {
+      "id": "fr-occitanie-aqua",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Occitanie aquaculture conchyliculture cession autorisation installation"
+    },
+    {
+      "id": "fr-occitanie-entry",
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
+      "query": "Occitanie aide formation transmission entreprise pêche"
+    }
+  ],
+  "leads": [
+    {
+      "id": "fr-occitanie-m1",
+      "name": "FEAMPA - M1 – Aide à la première acquisition d'un navire de pêche d'occasion (OS 1.1.2)",
+      "url": "https://www.europe-en-occitanie.eu/FEAMPA-Aide-a-la-premiere-acquisition-d-un-navire-de-peche-d-occasion",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Mesure régionale avec engagement d'exploitation dans un port d'Occitanie pendant cinq ans. Vérifier fiche mesure, calendrier et crédits. Mentions légales interdisent l'utilisation hors reproduction et consultation individuelles et privées sans autorisation écrite.",
+      "foundBy": "fr-occitanie-entry",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Préparation de la recherche par région; aucun nouveau dispositif n'est admis avant la vérification des droits de réutilisation et des critères."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Recherche ciblée et récupération de pages officielles; les limites de lecture, de droits et de couverture sont indiquées par piste. Aucun dispositif admis dans l'édition."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "CHATGPT",
+      "summary": "Aucun des dossiers vérifiés pour cette édition n’a donné lieu à une fiche propre à cette région."
+    }
+  ]
+}
