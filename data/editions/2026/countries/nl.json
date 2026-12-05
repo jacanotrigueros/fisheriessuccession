@@ -118,7 +118,7 @@
       "name": "Een vangstcontingent reserveren, overdragen of overschrijven",
       "metaTitle": "Overdracht viscontingenten Nederland",
       "metaDescription": "Regel de overdracht, reservering of overschrijving van vangstcontingenten via de officiële procedures van RVO.",
-      "kind": "OFFICIAL_PORTAL",
+      "kind": "SUCCESSION_SERVICE",
       "status": "ACTIVE",
       "scope": {
         "level": "NATIONAL"
@@ -195,7 +195,7 @@
       "name": "Een huurcontract voor visrecht op staatswater aanvragen of overdragen",
       "metaTitle": "Visrecht binnenwateren Nederland",
       "metaDescription": "Vraag visrechten op staatswateren aan of regel de overdracht van een huurovereenkomst voor professionele binnenvisserij.",
-      "kind": "OFFICIAL_PORTAL",
+      "kind": "SUCCESSION_SERVICE",
       "status": "ACTIVE",
       "scope": {
         "level": "NATIONAL"
@@ -233,7 +233,7 @@
       "name": "Een beroepsvisvergunning voor het IJsselmeergebied overdragen",
       "metaTitle": "Visvergunning IJsselmeer overdragen",
       "metaDescription": "Wijzig of draag een bestaande vergunning voor beroepsvisserij op het IJsselmeer, Markermeer of IJmeer over via RVO.",
-      "kind": "OFFICIAL_PORTAL",
+      "kind": "SUCCESSION_SERVICE",
       "status": "ACTIVE",
       "scope": {
         "level": "NATIONAL"
@@ -269,7 +269,7 @@
       "name": "Een vergunning of huurcontract voor vaste vistuigen overdragen",
       "metaTitle": "Vaste vistuigen overdragen Nederland",
       "metaDescription": "Draag vergunningen en huurcontracten voor vaste vistuigen in Nederlandse kustwateren en zeegebieden over via RVO.",
-      "kind": "OFFICIAL_PORTAL",
+      "kind": "SUCCESSION_SERVICE",
       "status": "ACTIVE",
       "scope": {
         "level": "NATIONAL"
@@ -306,7 +306,7 @@
       "name": "Een schelpdiervergunning of huurcontract wijzigen of overdragen",
       "metaTitle": "Schelpdierrechten overdragen Nederland",
       "metaDescription": "Regel de overdracht van bestaande vergunningen en huurovereenkomsten voor mosselen, kokkels en andere schelpdieren.",
-      "kind": "OFFICIAL_PORTAL",
+      "kind": "SUCCESSION_SERVICE",
       "status": "ACTIVE",
       "scope": {
         "level": "NATIONAL"
@@ -391,7 +391,7 @@
       "name": "NVWA-erkenningen, registraties en vergunningen bij een bedrijfsovername",
       "metaTitle": "NVWA-erkenningen bij overname Nederland",
       "metaDescription": "Lees hoe de oude en nieuwe exploitant bij een bedrijfsovername erkenningen, registraties en vergunningen moeten regelen.",
-      "kind": "OFFICIAL_PORTAL",
+      "kind": "SUCCESSION_SERVICE",
       "status": "ACTIVE",
       "scope": {
         "level": "NATIONAL"
@@ -427,7 +427,7 @@
       "name": "Een garnalenvergunning overnemen of wijzigen",
       "metaTitle": "Garnalenvergunning wijzigen Nederland",
       "metaDescription": "Controleer de voorwaarden en documenten voor het overnemen of wijzigen van een vergunning voor professionele garnalenvisserij.",
-      "kind": "OFFICIAL_PORTAL",
+      "kind": "SUCCESSION_SERVICE",
       "status": "ACTIVE",
       "scope": {
         "level": "NATIONAL"
