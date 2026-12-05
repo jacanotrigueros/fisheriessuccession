@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { mock, test } from "node:test";
+import { LANGUAGES } from "../src/lib/language.ts";
 
 import { applyKey, rankedPeriods } from "../public/apply.js";
 
@@ -15,7 +16,7 @@ mock.method(globalThis, "fetch", async (input: URL | Request | string, init?: Re
 
 const moduleUrl = new URL("search-engine.js", dist);
 const { createEngine } = await import(moduleUrl.href);
-const engine = await createEngine({ bundles: new URL("pagefind/", dist).href, languages: ["en", "es"] });
+const engine = await createEngine({ bundles: new URL("pagefind/", dist).href, languages: LANGUAGES });
 
 type Fragment = { raw_url: string; meta: Record<string, string>; filters: { documentaryLayer: string[] } };
 type Hit = { data(): Promise<Fragment> };

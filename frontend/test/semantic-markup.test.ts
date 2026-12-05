@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { test } from "node:test";
+import { LANGUAGES } from "../src/lib/language.ts";
 import { gunzipSync } from "node:zlib";
 
 import { decodeHTML } from "entities";
@@ -66,7 +67,7 @@ test("the actual Pagefind fragments carry each record's language for live result
       `${fragment.url}: the result needs its record language; the search page's language describes its controls, not its multilingual results`,
     );
   }
-  assert.equal(checked.size, 2, "both language bundles must supply their metadata");
+  assert.deepEqual(new Set(checked), new Set(LANGUAGES));
 });
 
 test("the date that qualifies an application answer is a time element, not only formatted prose", () => {

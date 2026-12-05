@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { test } from "node:test";
+import { LANGUAGES } from "../src/lib/language.ts";
 
 import { decodeHTML } from "entities";
 
@@ -421,7 +422,7 @@ test("the 404 gives clear recovery actions and localized country links", () => {
  * never been indexed at all. The links stay exactly as they are, and they stop asking to be followed.
  */
 test("a link to the correction form does not ask a crawler to follow it", () => {
-  const slugs = [...new Set(["en", "es"].map((language) => words(language).reportSlug))];
+  const slugs = [...new Set(LANGUAGES.map((language) => words(language).reportSlug))];
   const toTheForm = new RegExp(`<a\\b[^>]*href="(/(?:[a-z]{2}/)?(?:${slugs.join("|")})/[^"]*)"[^>]*>`, "gu");
   let checked = 0;
   for (const { file, html } of pages) {
@@ -687,7 +688,7 @@ test("a European record can be searched for in every language, through the site'
   for (const { file, html } of european) {
     const terms = /data-pagefind-index-attrs="data-terms" data-terms="([^"]*)"/u.exec(html)?.[1];
     assert.ok(terms, `${file} gives the search no words in other languages, so a Spanish or Dutch reader finds it only by luck`);
-    for (const language of ["en", "es"]) {
+    for (const language of LANGUAGES) {
       assert.ok(terms.includes(words(language).euName), `${file}: the search terms leave out ${language}`);
     }
   }
@@ -697,7 +698,7 @@ test("a European record can be searched for in every language, through the site'
     // A national or regional record may carry the territory's other official names (Hargita megye for
     // Harghita), so a reader searching in a minority language finds it; never the European vocabulary.
     const terms = /data-terms="([^"]*)"/u.exec(html)?.[1] ?? "";
-    for (const language of ["en", "es"]) {
+    for (const language of LANGUAGES) {
       assert.ok(!terms.includes(words(language).euName), `${file} is written in its readers' language and needs no translated terms`);
     }
   }
@@ -994,7 +995,7 @@ test("every record prioritises actionable feedback with its context and retains 
     }
   }
   assert.ok(checked >= 3, `only ${checked} records asked the question; every record page should`);
-  assert.equal(byLanguage.size, 2, "the record feedback link must be tested in both languages");
+  assert.deepEqual(new Set(byLanguage), new Set(LANGUAGES));
 });
 
 test("every page links its scoped licence notice and every evidence block warns about third-party rights", () => {
@@ -1187,18 +1188,20 @@ test("Spain lists every community and city and only indexes those with local cov
   }
 });
 
-test("support pages are available in both languages", () => {
-  for (const [english, spanish] of [
-    ["about", "proyecto"],
-    ["report", "avisar"],
-  ]) {
-    const en = pages.find(({ file }) => file === `${english}/index.html`);
-    const es = pages.find(({ file }) => file === `es/${spanish}/index.html`);
-    assert.ok(en && es);
-    assert.match(en.html, /<html lang="en"/u);
-    assert.match(es.html, /<html lang="es"/u);
-    assert.ok(en.html.includes(`hreflang="es" href="${siteUrl}/es/${spanish}/"`));
-    assert.ok(es.html.includes(`hreflang="en" href="${siteUrl}/${english}/"`));
+test("support pages link to every language version", () => {
+  for (const kind of ["aboutSlug", "reportSlug"] as const) {
+    const paths = Object.fromEntries(publicJurisdictions.map(([iso, { lang }]) => [lang, `${iso.toLowerCase()}/${words(lang)[kind]}/`]));
+    paths.en = `${words("en")[kind]}/`;
+    for (const language of LANGUAGES) {
+      const current = pages.find(({ file }) => file === `${paths[language]}index.html`);
+      assert.ok(current, `missing ${kind} in ${language}`);
+      assert.ok(current.html.includes(`<html lang="${language}"`));
+      for (const other of LANGUAGES) {
+        if (other !== language) {
+          assert.ok(current.html.includes(`hreflang="${other}" href="${siteUrl}/${paths[other]}"`));
+        }
+      }
+    }
   }
 });
 
@@ -1208,6 +1211,8 @@ test("funding guidance connects the reader to EU rules where no local grant is d
   assert.match(page("es/regiones/cantabria/index.html"), link);
   assert.match(page("es/regiones/cantabria/index.html"), /Marco de la UE · Sin convocatorias locales documentadas/u);
   assert.doesNotMatch(page("es/regiones/galicia/index.html"), link, "Galicia documents a grant of its own, so the search lists it");
-  const without = published.filter(({ data }) => data.schemaId === "regional-snapshot" && data.resources.length === 0).length;
+  const without = published.filter(
+    ({ data }) => data.schemaId === "regional-snapshot" && data.country === "ES" && data.resources.length === 0,
+  ).length;
   assert.equal((page("es/index.html").match(new RegExp(words("es").noLocalCoverage, "gu")) ?? []).length, without);
 });
