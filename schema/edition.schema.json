@@ -133,42 +133,6 @@
       "properties": {
         "schemaId": {
           "const": "eu-snapshot"
-        },
-        "memberStates": {
-          "title": "MemberStates",
-          "description": "Optional legacy comparison table from the shared format. Fisheries editions do not use it.",
-          "type": "object",
-          "additionalProperties": false,
-          "required": ["consultedOn", "countries"],
-          "properties": {
-            "consultedOn": {
-              "description": "Day the Eurostat API was read.",
-              "$ref": "#/$defs/isoDate"
-            },
-            "countries": {
-              "type": "array",
-              "minItems": 1,
-              "items": {
-                "type": "object",
-                "additionalProperties": false,
-                "required": ["country", "succession", "land"],
-                "properties": {
-                  "country": {
-                    "description": "ISO 3166-1 alpha-2, uppercase (Greece is GR, not Eurostat's EL).",
-                    "type": "string",
-                    "pattern": "^[A-Z]{2}$"
-                  },
-                  "succession": {
-                    "$ref": "#/$defs/countryContext/properties/succession"
-                  },
-                  "land": {
-                    "$ref": "#/$defs/countryContext/properties/land"
-                  }
-                }
-              },
-              "description": "One row per documented EU member state."
-            }
-          }
         }
       }
     },
@@ -211,42 +175,84 @@
     },
     "countryContext": {
       "title": "CountryContext",
-      "description": "Legacy optional observations from the shared format. Fisheries editions do not use this table.",
+      "description": "Dated national observations shown as \"fishing in figures\": who works in the fishing fleet by age, how many vessels it has and how much the country farms. Each keeps the URL of the exact table it was read from.",
       "type": "object",
       "additionalProperties": false,
-      "required": ["consultedOn", "land", "economy", "succession"],
+      "required": ["consultedOn", "workforce", "fleet", "aquaculture"],
       "properties": {
         "consultedOn": {
           "$ref": "#/$defs/isoDate"
         },
-        "land": {
+        "workforce": {
           "type": "object",
           "additionalProperties": false,
-          "required": ["year", "hectares", "sourceUrl"],
+          "required": [
+            "year",
+            "employed",
+            "upTo14",
+            "from15To24",
+            "from25To39",
+            "from40To64",
+            "atLeast65",
+            "unknown",
+            "sourceUrl",
+            "reportUrl"
+          ],
+          "description": "Employment in the fishing fleet by age group, from the Member States submissions to the EU social data call, as published by STECF. It counts everyone working on board, not only owners.",
           "properties": {
             "year": {
               "type": "integer",
               "minimum": 1900,
               "maximum": 9999,
-              "description": "Reference year of the reported observations."
+              "description": "Reference year of the reported observation."
             },
-            "hectares": {
+            "employed": {
               "type": "integer",
               "minimum": 1,
-              "description": "Published utilised agricultural area in hectares."
+              "description": "People employed in the fishing fleet in the reference year, across all ages including those whose age was not reported. The denominator of every share."
+            },
+            "upTo14": {
+              "type": "integer",
+              "minimum": 0,
+              "description": "People aged 14 or under."
+            },
+            "from15To24": {
+              "type": "integer",
+              "minimum": 0,
+              "description": "People aged 15 to 24."
+            },
+            "from25To39": {
+              "type": "integer",
+              "minimum": 0,
+              "description": "People aged 25 to 39."
+            },
+            "from40To64": {
+              "type": "integer",
+              "minimum": 0,
+              "description": "People aged 40 to 64."
+            },
+            "atLeast65": {
+              "type": "integer",
+              "minimum": 0,
+              "description": "People aged 65 or over."
+            },
+            "unknown": {
+              "type": "integer",
+              "minimum": 0,
+              "description": "People whose age the Member State did not report."
             },
             "sourceUrl": {
               "$ref": "#/$defs/httpsUrl"
             },
-            "flag": {
-              "description": "Eurostat's status flag on the observation, when it has one: an estimate (imputed) or a provisional figure. Absent when the observation is final.",
-              "enum": ["IMPUTED", "PROVISIONAL"]
+            "reportUrl": {
+              "$ref": "#/$defs/httpsUrl",
+              "description": "The STECF report that analyses the table."
             },
             "europe": {
-              "description": "The EU-27's utilised agricultural area for the same year, so the countries can be read against Europe's total.",
               "type": "object",
               "additionalProperties": false,
-              "required": ["year", "hectares", "sourceUrl"],
+              "required": ["year", "employed", "upTo14", "from15To24", "from25To39", "from40To64", "atLeast65", "unknown", "sourceUrl"],
+              "description": "The same table summed over every Member State that reported, so a country can be read against Europe.",
               "properties": {
                 "year": {
                   "type": "integer",
@@ -254,92 +260,90 @@
                   "maximum": 9999,
                   "description": "Reference year of the reported observation."
                 },
-                "hectares": {
+                "employed": {
                   "type": "integer",
                   "minimum": 1,
-                  "description": "Published utilised agricultural area of the EU-27 in hectares."
+                  "description": "People employed in the fishing fleet in the reference year, across all ages including those whose age was not reported. The denominator of every share."
+                },
+                "upTo14": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "description": "People aged 14 or under."
+                },
+                "from15To24": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "description": "People aged 15 to 24."
+                },
+                "from25To39": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "description": "People aged 25 to 39."
+                },
+                "from40To64": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "description": "People aged 40 to 64."
+                },
+                "atLeast65": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "description": "People aged 65 or over."
+                },
+                "unknown": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "description": "People whose age the Member State did not report."
                 },
                 "sourceUrl": {
                   "$ref": "#/$defs/httpsUrl"
-                },
-                "flag": {
-                  "description": "Eurostat's status flag on the observation, when it has one.",
-                  "enum": ["IMPUTED", "PROVISIONAL"]
                 }
               }
             }
-          },
-          "description": "Utilised agricultural area from the farm structure survey."
+          }
         },
-        "economy": {
+        "fleet": {
           "type": "object",
           "additionalProperties": false,
-          "required": ["year", "sectorValueAdded", "gdp", "sectorSourceUrl", "gdpSourceUrl"],
+          "required": ["year", "vessels", "sourceUrl"],
+          "description": "Vessels in the national fishing fleet register.",
           "properties": {
             "year": {
               "type": "integer",
               "minimum": 1900,
               "maximum": 9999,
-              "description": "Reference year of the reported observations."
+              "description": "Reference year of the reported observation."
             },
-            "sectorValueAdded": {
-              "type": "number",
-              "minimum": 0,
-              "description": "Gross value added of crop and animal production (NACE A01), in million euros. Forestry and fishing are left out: fishing is another project's subject."
+            "vessels": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Number of vessels in the fleet register at the end of the year."
             },
-            "gdp": {
-              "type": "number",
-              "exclusiveMinimum": 0,
-              "description": "Gross domestic product at market prices, in million euros."
-            },
-            "sectorSourceUrl": {
-              "$ref": "#/$defs/httpsUrl"
-            },
-            "gdpSourceUrl": {
+            "sourceUrl": {
               "$ref": "#/$defs/httpsUrl"
             },
             "flag": {
               "description": "Eurostat's status flag on the observation, when it has one: an estimate (imputed) or a provisional figure. Absent when the observation is final.",
               "enum": ["IMPUTED", "PROVISIONAL"]
             }
-          },
-          "description": "Gross value added and gross domestic product from annual national accounts at current prices."
+          }
         },
-        "succession": {
+        "aquaculture": {
           "type": "object",
           "additionalProperties": false,
-          "required": ["year", "holdings", "under25", "from25To34", "from35To39", "atLeast65", "sourceUrl"],
+          "required": ["year", "tonnes", "sourceUrl"],
+          "description": "Production from aquaculture, excluding hatcheries and nurseries, all species, environments and methods.",
           "properties": {
             "year": {
               "type": "integer",
               "minimum": 1900,
               "maximum": 9999,
-              "description": "Reference year of the reported observations."
+              "description": "Reference year of the reported observation."
             },
-            "holdings": {
-              "type": "integer",
-              "minimum": 1,
-              "description": "Total units covered by the age table, across all ages."
-            },
-            "under25": {
+            "tonnes": {
               "type": "integer",
               "minimum": 0,
-              "description": "Units with a manager under 25."
-            },
-            "from25To34": {
-              "type": "integer",
-              "minimum": 0,
-              "description": "Units with a manager aged 25 to 34."
-            },
-            "from35To39": {
-              "type": "integer",
-              "minimum": 0,
-              "description": "Units with a manager aged 35 to 39."
-            },
-            "atLeast65": {
-              "type": "integer",
-              "minimum": 0,
-              "description": "Units with a manager aged 65 or over."
+              "description": "Tonnes live weight, rounded to the tonne."
             },
             "sourceUrl": {
               "$ref": "#/$defs/httpsUrl"
@@ -349,41 +353,21 @@
               "enum": ["IMPUTED", "PROVISIONAL"]
             },
             "europe": {
-              "description": "The same age table for the EU-27 aggregate and year, so a country's shares can be read against Europe's.",
               "type": "object",
               "additionalProperties": false,
-              "required": ["year", "holdings", "under25", "from25To34", "from35To39", "atLeast65", "sourceUrl"],
+              "required": ["year", "tonnes", "sourceUrl"],
+              "description": "The EU-27's production for the same year.",
               "properties": {
                 "year": {
                   "type": "integer",
                   "minimum": 1900,
                   "maximum": 9999,
-                  "description": "Reference year of the reported observations."
+                  "description": "Reference year of the reported observation."
                 },
-                "holdings": {
-                  "type": "integer",
-                  "minimum": 1,
-                  "description": "Total units covered by the age table, across all ages."
-                },
-                "under25": {
+                "tonnes": {
                   "type": "integer",
                   "minimum": 0,
-                  "description": "Units with a manager under 25."
-                },
-                "from25To34": {
-                  "type": "integer",
-                  "minimum": 0,
-                  "description": "Units with a manager aged 25 to 34."
-                },
-                "from35To39": {
-                  "type": "integer",
-                  "minimum": 0,
-                  "description": "Units with a manager aged 35 to 39."
-                },
-                "atLeast65": {
-                  "type": "integer",
-                  "minimum": 0,
-                  "description": "Units with a manager aged 65 or over."
+                  "description": "Tonnes live weight, rounded to the tonne."
                 },
                 "sourceUrl": {
                   "$ref": "#/$defs/httpsUrl"
@@ -394,8 +378,7 @@
                 }
               }
             }
-          },
-          "description": "Legacy observations grouped by the age of the person in charge."
+          }
         }
       }
     },

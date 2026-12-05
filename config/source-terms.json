@@ -358,6 +358,32 @@
         "link": "PERMITTED",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "ec.europa.eu",
+      "ground": "TERMS",
+      "termsUrl": "https://ec.europa.eu/eurostat/web/main/help/copyright-notice",
+      "readOn": "2026-12-05",
+      "quote": "Reuse of statistical data, metadata, publications, and other dissemination tools published on this website for commercial or non-commercial purposes is authorised provided the source is acknowledged.",
+      "finding": "Eurostat authorises reuse of its statistical data with the source acknowledged, under the Commission reuse Decision of 12 December 2011. Country pages show fleet and aquaculture figures with Eurostat named and the table linked. The reading is Eurostat's: a Commission subdomain with a notice of its own needs a reading of its own.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "PERMITTED"
+      }
+    },
+    {
+      "host": "stecf.jrc.ec.europa.eu",
+      "ground": "TERMS",
+      "termsUrl": "https://stecf.ec.europa.eu/data-dissemination_en",
+      "readOn": "2026-12-05",
+      "quote": "The data can be freely used for further analyses provided the source is acknowledged.",
+      "finding": "STECF publishes the Member States social data with free use when the source is acknowledged, and its report is CC BY 4.0. Country pages sum the fishing-fleet employment table by age, name STECF and link the data file and the report.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "PERMITTED"
+      }
     }
   ]
 }
