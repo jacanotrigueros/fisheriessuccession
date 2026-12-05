@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "IE",
+    "region": "kildare"
+  },
+  "language": "en",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "The county is a geographic research location, not proof of a licensing or funding authority. Professional scope and the relevant service area remain to be established."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "ie-kildare-vessel",
+      "query": "Kildare sea fishing boat first acquisition change ownership licence capacity transfer Ireland",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "ie-kildare-aquaculture",
+      "query": "Kildare aquaculture business succession transfer licence foreshore consent Ireland",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "ie-kildare-support",
+      "query": "Kildare EMFAF Young Fisher Scheme first vessel aquaculture grants Fisheries Local Action Groups Ireland",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "ie-kildare-inland",
+      "query": "Kildare commercial inland fishing rights transfer professional seafood training advisory services Ireland",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "ie-kildare-followup",
+      "name": "Kildare County Council – Planning",
+      "url": "https://kildarecoco.ie/AllServices/Planning/index.html",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Generic planning search hit; original page retrieval failed. No sector-specific measure verified; national aquaculture licensing and conditional local permissions remain the starting point. Verify exact host reuse terms and qualifying browser reading before admission.",
+      "foundBy": "ie-kildare-aquaculture",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Territorial research scaffold and local queries prepared. No admitted resources or completed regional coverage."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Targeted county follow-up: local discharge route or official case/index/negative search finding recorded; no complete instrument coverage or edition admission."
+    }
+  ]
+}

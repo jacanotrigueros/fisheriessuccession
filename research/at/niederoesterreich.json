@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "AT",
+    "region": "niederoesterreich"
+  },
+  "language": "de",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Für Niederösterreich ist bislang kein gesondertes geprüftes Verfahren zur Übernahme eines Fischzuchtbetriebes nachgewiesen."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "at-niederoesterreich-aquaculture",
+      "query": "Niederösterreich Fischzucht Betriebsübernahme Wasserrecht Bewilligung",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "at-niederoesterreich-support",
+      "query": "Niederösterreich EMFAF Aquakultur Förderung Nachwuchs Betriebsnachfolge",
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"]
+    },
+    {
+      "id": "at-niederoesterreich-inland",
+      "query": "Niederösterreich gewerbliche Binnenfischerei Fischereirecht Übertragung",
+      "kinds": ["POLICY", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "at-niederoesterreich-emfaf",
+      "name": "EU Meeres-, Fischerei- und Aquakulturfonds (EMFAF) 2021-2027",
+      "url": "https://www.noe.gv.at/noe/Landwirtschaft/EU-Meeres-Fischerei-Aquakulturfonds-EMFAF-2021-2027.html",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Landesstelle LF3 und Auswahlverfahren dokumentiert; Bundesübersicht nennt 30.09.2026, bereits abgelaufen. Das Impressum verlangt schriftliche Genehmigung für externe Weiterverwendung; keine Zustimmung dokumentiert.",
+      "foundBy": "at-niederoesterreich-support",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Recherche zu Aquakultur, Binnenfischerei und Betriebsnachfolge je Bundesland vorbereitet; keine Quelle ohne Rechts- und Nutzungskontrolle zugelassen."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Deutschsprachige Webrecherche mit Abruf der Originalseiten bzw. dokumentiertem Abruffehler. Förder- und Rechtskandidaten geprüft, aber keine Zulassung: echte Browserlesung, Nutzungsrechte und vollständige fachliche Prüfung bzw. Validierung stehen aus. Die drei vorbereiteten Suchrichtungen sind noch nicht erschöpfend bearbeitet; fehlende InstrumentChecks sind offen, nicht als Abwesenheit gewertet."
+    }
+  ]
+}

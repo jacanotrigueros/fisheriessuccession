@@ -9,6 +9,7 @@ import { decodeHTML } from "entities";
 
 import { dateIn } from "../src/lib/language.ts";
 import { words } from "../src/lib/words.ts";
+import territories from "../../data/territories.json" with { type: "json" };
 
 const DIST = path.join(import.meta.dirname, "..", "dist");
 function files(dir: string, suffix: string): string[] {
@@ -84,7 +85,11 @@ test("the date that qualifies an application answer is a time element, not only 
         time,
         `${file}: the source consultation date beside the answer must be a time element too; marking opening and closing dates does not mark when the evidence was read`,
       );
-      assert.equal(time[2], dateIn(time[1]!, language), `${file}: the machine-readable consultation date and the reader's date disagree`);
+      // A country page writes dates in its own country's conventions (en-IE, de-AT), not the bare language's.
+      const iso = path.relative(DIST, file).split(path.sep)[0]!.toUpperCase();
+      const jurisdictions = territories.jurisdictions as Record<string, { locale?: string }>;
+      const locale = jurisdictions[iso]?.locale ?? language;
+      assert.equal(time[2], dateIn(time[1]!, locale), `${file}: the machine-readable consultation date and the reader's date disagree`);
     }
   }
   assert.ok(checked > 0, "no application answers: the qualification date was never checked");

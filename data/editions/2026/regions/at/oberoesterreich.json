@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "regional-snapshot",
+  "edition": "2026",
+  "country": "AT",
+  "region": "oberoesterreich",
+  "officialName": "Oberösterreich",
+  "published": "2026-12-05",
+  "summary": "Hier finden Sie den Landeszuschuss für Fischteiche und Hälterbecken sowie die Angebote des Bundes und der EU.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "Am 5. Dezember 2026 wurde die Förderseite „Bäuerliche Fischproduktion“ des Landes geprüft. Weitere Landesquellen sind noch nicht ausgewertet.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.land-oberoesterreich.gv.at/14496.htm"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "de",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "claude-at",
+        "tool": "CLAUDE",
+        "model": "Claude Opus 5.5",
+        "processedAt": "2026-12-05",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "oberoesterreich-baeuerliche-fischproduktion",
+      "generatorId": "claude-at",
+      "name": "Förderung bäuerliche Fischproduktion",
+      "metaTitle": "Oberösterreich: Zuschuss für Fischteiche und Hälterbecken",
+      "metaDescription": "Nicht rückzahlbarer Landeszuschuss für Bau und Sanierung von Fischteichen und Hälterbecken land- und forstwirtschaftlicher Betriebe in Oberösterreich.",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Amt der Oberösterreichischen Landesregierung",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Das Land Oberösterreich gewährt einen nicht rückzahlbaren Zuschuss für die Errichtung und Sanierung von Fischteichanlagen und Hälterbecken. Die Instandhaltung wird nicht gefördert.",
+      "whoCanUseIt": "Bewirtschafterinnen und Bewirtschafter land- und forstwirtschaftlicher Betriebe mit Betriebs- und Anlagenstandort in Oberösterreich.",
+      "howToAccess": "Den Antrag stellt man nachträglich über das Online-Formular des Landes. Alle notwendigen Bewilligungen müssen vorliegen.",
+      "accessUrl": "https://www.land-oberoesterreich.gv.at/14496.htm",
+      "instrumentType": "GRANT",
+      "purposes": ["INVESTMENT"],
+      "languages": ["de"],
+      "calls": [],
+      "notes": "Die geförderte Anlage muss über mindestens fünf Jahre bewirtschaftet werden. Die Seite nennt keine Einreichfrist.",
+      "sources": [
+        {
+          "url": "https://www.land-oberoesterreich.gv.at/14496.htm",
+          "title": "Bäuerliche Fischproduktion",
+          "consultedOn": "2026-12-05",
+          "quotes": [
+            "Die Errichtung und Sanierung (keine Instandhaltung) von Fischteichanlagen und Hälterbecken",
+            "nicht rückzahlbaren Zuschuss aus Landesmitteln",
+            "Bewirtschafterinnen und Bewirtschafter land- und forstwirtschaftlicher Betriebe",
+            "Betriebs- und Anlagenstandort in Oberösterreich",
+            "Der Antrag ist mittels Online-Formular",
+            "Die Antragstellung hat im Nachhinein zu erfolgen",
+            "sämtliche notwendigen Bewilligungen müssen vorliegen",
+            "über einen Zeitraum von mindestens fünf Jahren"
+          ]
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "limitations": []
+}

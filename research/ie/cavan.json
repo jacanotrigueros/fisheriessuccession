@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "IE",
+    "region": "cavan"
+  },
+  "language": "en",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "The county is a geographic research location, not proof of a licensing or funding authority. Professional scope and the relevant service area remain to be established."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "ie-cavan-vessel",
+      "query": "Cavan sea fishing boat first acquisition change ownership licence capacity transfer Ireland",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "ie-cavan-aquaculture",
+      "query": "Cavan aquaculture business succession transfer licence foreshore consent Ireland",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "ie-cavan-support",
+      "query": "Cavan EMFAF Young Fisher Scheme first vessel aquaculture grants Fisheries Local Action Groups Ireland",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "ie-cavan-inland",
+      "query": "Cavan commercial inland fishing rights transfer professional seafood training advisory services Ireland",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "ie-cavan-followup",
+      "name": "Cavan County Council – Discharge Licences",
+      "url": "https://www.cavancoco.ie/services/environment-climate-action/pollution-control/water/discharge-licences/",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Page opened: surface/groundwater section 4 application forms and licence reviews, sewer discharge referred to Uisce Éireann. General environmental permission relevant to land-based aquaculture only where applicable; no aquaculture succession-specific scheme found. Verify exact host reuse terms and qualifying browser reading before admission.",
+      "foundBy": "ie-cavan-aquaculture",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Territorial research scaffold and local queries prepared. No admitted resources or completed regional coverage."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Targeted county follow-up: local discharge route or official case/index/negative search finding recorded; no complete instrument coverage or edition admission."
+    }
+  ]
+}

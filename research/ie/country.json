@@ -1,0 +1,268 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "COUNTRY",
+    "country": "IE"
+  },
+  "language": "en",
+  "updatedOn": "2026-12-05",
+  "context": [
+    "Professional sea and inland capture fisheries and aquaculture. Vessel ownership, registration, licensing, capacity, aquaculture and foreshore consents must be checked separately.",
+    "The 26 geographic counties are research locations within three NUTS 2 groups, not local authority or fisheries licensing boundaries. National procedures, sea areas, harbour jurisdictions and FLAG territories must be checked independently. Northern Ireland is outside this EU jurisdiction."
+  ],
+  "portals": [
+    {
+      "name": "Apply for an Aquaculture Licence",
+      "url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/services/apply-for-an-aquaculture-licence/",
+      "what": "Official starting point or search result; verify the exact procedure, current terms, authority and reuse rights before admission."
+    },
+    {
+      "name": "BIM Fisheries Funding",
+      "url": "https://bim.ie/fisheries/funding/",
+      "what": "Official starting point or search result; verify the exact procedure, current terms, authority and reuse rights before admission."
+    }
+  ],
+  "openData": [],
+  "queries": [
+    {
+      "id": "ie-national-vessel",
+      "query": "sea fishing boat first acquisition change ownership licence capacity transfer Ireland",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "ie-national-aquaculture",
+      "query": "aquaculture business succession transfer licence foreshore consent Ireland",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "ie-national-support",
+      "query": "EMFAF Young Fisher Scheme first vessel aquaculture grants Fisheries Local Action Groups Ireland",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "ie-national-inland",
+      "query": "commercial inland fishing rights transfer professional seafood training advisory services Ireland",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "ie-vessel-licensing",
+      "name": "Sea-Fishing Boat Licence Applications, Forms and Conditions",
+      "url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/collections/sea-fishing-boat-licence-applications-forms-and-conditions/",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "DAFM collection lists 2026 application, capacity assignment, deregistration and licensing forms. No assumption that an existing licence travels with the vessel. Department's own reuse notice permits reuse under CC BY 4.0; confirm precise forms, link and qualifying browser reading.",
+      "foundBy": "ie-national-vessel",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "ie-aquaculture-licence",
+      "name": "Apply for an Aquaculture Licence",
+      "url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/services/apply-for-an-aquaculture-licence/",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "DAFM application route; its own guidance distinguishes aquaculture and companion foreshore licences and local planning/discharge permits. Assignment/change of licensee requires separate legal verification. DAFM CC BY 4.0 notice retrieved.",
+      "foundBy": "ie-national-aquaculture",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "ie-bim-funding",
+      "name": "BIM Fisheries Funding",
+      "url": "https://bim.ie/fisheries/funding/",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Index opened 30 Nov: Young Fisher listed through 13 Jan 2027; FLAG through 17 Feb 2027 at 17:00; several entries show expired dates with Open status. BIM terms restrict personal-reference copying and linking; no permission recorded.",
+      "foundBy": "ie-national-support",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "ie-bim-aqua",
+      "name": "BIM Aquaculture Funding",
+      "url": "https://bim.ie/aquaculture/funding/",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Index lists Sustainable Aquaculture closed 11 Sep 2026, training open call and FLAG 17 Feb 2027; no first-acquisition aquaculture scheme established. BIM terms restrict use; no permission recorded.",
+      "foundBy": "ie-national-support",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "ie-young-fisher",
+      "name": "Young Fisher Scheme",
+      "url": "https://bim.ie/funding/young-fisher-scheme/",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Official announcement gives reopening 30 Sep 2026; current index closes 13 Jan 2027. Scheme page has older examples and application portal; 2026 guidelines must be confirmed (older version gives 40% and EUR 250,000 cap). BIM terms restrict copying; obtain permission before publication.",
+      "foundBy": "ie-national-support",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "ie-sea-fisheries-admin",
+      "name": "Sea Fisheries Administration",
+      "url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/organisation-information/sea-fisheries-administration/",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "DAFM licensing and registration division; capacity swaps have minimum 10 working day submission guidance and seller disclosure of assigned/proposed points. Verify current law and application form, separate vessel capacity and licence. DAFM CC BY 4.0.",
+      "foundBy": "ie-national-vessel",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "ie-aquaculture-foreshore",
+      "name": "Aquaculture & Foreshore Management",
+      "url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/publications/aquaculture-foreshore-management/",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "DAFM guidance updated 7 Jan 2026: aquaculture licensing under 1997 Act, companion foreshore licence for coastal operation; land-based facilities may need planning and discharge permission. Assignment remains to verify in law and individual licence. DAFM CC BY 4.0.",
+      "foundBy": "ie-national-aquaculture",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "ie-aquaculture-assign",
+      "name": "Aquaculture Licensing – assignment guidance",
+      "url": "https://www.ifa.ie/aquaculture-licence-application-guidelines/",
+      "kind": "ADVICE",
+      "status": "TO_CHECK",
+      "reason": "Industry association says assignment requires prior ministerial approval and generally restricted during first three years. Secondary lead only: verify original law, individual licence and IFA rights; not an admitted resource.",
+      "foundBy": "ie-national-aquaculture",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "ie-flag-current",
+      "name": "FLAG Coastal Communities Development Scheme",
+      "url": "https://bim.ie/fisheries/funding/fisheries-local-action-groups-flags/",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Current index lists 17 Feb 2027 at 17:00, detailed scheme page has older 29 Jan 2026 round; resolve version conflict and local strategy caps. BIM terms restrict reuse; no permission recorded.",
+      "foundBy": "ie-national-support",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "ie-flag-mapping",
+      "name": "Fisheries Local Action Groups",
+      "url": "https://bim.ie/fisheries/advisory-services/fisheries-local-action-groups-flags1/",
+      "kind": "NETWORK",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Advisory list has seven coastal groups but omits Limerick compared with current South West page; use current strategy-level scope, not whole county. BIM rights restrict use.",
+      "foundBy": "ie-national-support",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "ie-commercial-salmon-2026",
+      "name": "Commercial Salmon Fishing Licences 2026 (Draft Net)",
+      "url": "https://www.fisheriesireland.ie/news/notices/commercial-salmon-fishing-licences-2026-draft-net",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Official notice opened, dated 22 April 2026, statutory application deadline 30 April 2026 (closed). Professional draft-net route distinct from angling; next season not confirmed. The page contains inconsistent year wording; verify annual order and applicable districts. Rights unverified.",
+      "foundBy": "ie-national-inland",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "ie-young-fisher-neh",
+      "name": "Young Fisher Scheme – National Enterprise Hub",
+      "url": "https://www.neh.gov.ie/business-supports/young-fisher-scheme",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Official support page opened: 40% aid intensity, cap EUR 250,000, under 40, minimum 33% vessel share; separate current call date remains to be verified. NEH has its own copyright/terms, not DAFM blanket CC BY. Keep it separate from the BIM scheme; this is alternative evidence. Terms explicitly require written permission to reproduce or republish material, and none is recorded.",
+      "foundBy": "ie-national-support",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "ie-young-fisher-dafm-launch",
+      "name": "Minister launches a new scheme to support new entrants into the Fishing industry",
+      "url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/press-releases/minister-mcconalogue-launches-a-new-scheme-to-support-new-entrants-into-the-fishing-industry/",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Official DAFM search hit for original 8 July 2024 launch; not evidence of current 2026 call conditions. Department reuse notice candidate CC BY 4.0. Confirm current edition and qualifying reading; alternative source for same scheme.",
+      "foundBy": "ie-national-support",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "ie-aquaculture-health",
+      "name": "Fish Health Approval",
+      "url": "https://www.fishhealth.ie/fhu/fish-health-authorisation",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Marine Institute service search hit: fish, mollusc and crustacean farms require approval under EU animal health rules. Original alternate URL failed retrieval; verify transfer/operator change separately and host rights. Not a substitute for aquaculture licence.",
+      "foundBy": "ie-national-aquaculture",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "ie-aquaculture-section18",
+      "name": "Fisheries (Amendment) Act 1997 – section 18",
+      "url": "https://revisedacts.lawreform.ie/eli/1997/act/23/revised/en/html",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Revised Act opened: section 18 permits amendment by the licensing authority to give effect to subsequent agreements. Not proof of automatic assignment. Separate consent and licence conditions, and rights of the revised text, need verification. A recent official assignment certificate was surfaced but PDF screenshot failed; no private details reproduced.",
+      "foundBy": "ie-national-aquaculture",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "ie-inland-licensing",
+      "name": "Inland Fisheries",
+      "url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/policy-information/inland-fisheries/",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "TO_CHECK",
+      "reason": "Search hit describes commercial salmon/sea trout and dredge authorisation; original page 403. Do not infer active eel fishing or blanket commercial rights; verify annual restrictions and publisher-specific terms.",
+      "foundBy": "ie-national-inland",
+      "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "ie-ie-oyster-dredge-licence-applications",
+      "name": "Oyster dredge licence",
+      "url": "https://www.fisheriesireland.ie/our-services/public-services/oyster-dredge-licences",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Checked the procedure, the fee and the 2026 deadline on the Inland Fisheries Ireland page. Reproduction for non-commercial use is permitted with the source acknowledged.",
+      "checkedOn": "2026-12-05",
+      "resourceId": "ie-oyster-dredge-licence-applications"
+    }
+  ],
+  "expectedInstruments": [
+    {
+      "id": "ie-expected-1",
+      "name": "Fishing vessel or business transfer",
+      "lookFor": "Separate ownership, registration, capacity and licence rules.",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "ie-expected-2",
+      "name": "Aquaculture business transfer",
+      "lookFor": "Check licence, foreshore and environmental authorisations.",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "ie-expected-3",
+      "name": "New entrant and investment support",
+      "lookFor": "Identify actual calls, deadlines, applicants and application routes.",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "ie-expected-4",
+      "name": "Professional inland fishing and training",
+      "lookFor": "Verify professional rights and specific advisory or training services; exclude recreational fishing.",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Territorial research scaffold and local queries prepared. No admitted resources or completed regional coverage."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Targeted national discovery: first vessel, licence and capacity, aquaculture permissions, FLAG schemes and reuse rights. Index dates differ from older details. No qualifying real-browser or monitor reading, no full permission or admission."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Follow-up national and twelve inland county searches. Confirmed expired commercial salmon application notice and alternative first-vessel support source; recorded conditional land-based permissions and individual case exclusions. No source admission."
+    },
+    {
+      "date": "2026-12-05",
+      "by": "RESEARCHER",
+      "summary": "Admitted one national procedure: oyster dredge licence applications to Inland Fisheries Ireland."
+    }
+  ]
+}

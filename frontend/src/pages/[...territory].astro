@@ -79,16 +79,16 @@ const headlinePercent = {
   format: (share: number) => new Intl.NumberFormat(locale, { style: "percent", maximumFractionDigits: share < 0.1 ? 1 : 0 }).format(share),
 };
 /** Two figures a reader takes in at once, each beside the EU's, with the chart and its source a link away. */
-const keyFigures = context && {
-  title: figuresText.keyFigures.replace("{country}", name).replace("{year}", String(context.workforce.year)),
+const workforce = context?.workforce;
+const keyFigures = workforce && {
+  title: figuresText.keyFigures.replace("{country}", name).replace("{year}", String(workforce.year)),
   figures: [
     { share: olderShare, label: figuresText.olderShare },
     { share: youngerShare, label: figuresText.youngerShare },
   ].map(({ share, label }) => ({
-    value: headlinePercent.format(share(context.workforce)),
+    value: headlinePercent.format(share(workforce)),
     label,
-    europe:
-      context.workforce.europe && figuresText.europeAverage.replace("{value}", headlinePercent.format(share(context.workforce.europe))),
+    europe: workforce.europe && figuresText.europeAverage.replace("{value}", headlinePercent.format(share(workforce.europe))),
   })),
 };
 /**

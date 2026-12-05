@@ -175,10 +175,10 @@
     },
     "countryContext": {
       "title": "CountryContext",
-      "description": "Dated national observations shown as \"fishing in figures\": who works in the fishing fleet by age, how many vessels it has and how much the country farms. Each keeps the URL of the exact table it was read from.",
+      "description": "Dated national observations shown as \"fishing in figures\": who works in the fishing fleet by age, how many vessels it has and how much the country farms. Each keeps the URL of the exact table it was read from. A landlocked country has no sea fleet in the register and no fleet employment table, so those two are left out rather than shown as zero.",
       "type": "object",
       "additionalProperties": false,
-      "required": ["consultedOn", "workforce", "fleet", "aquaculture"],
+      "required": ["consultedOn", "aquaculture"],
       "properties": {
         "consultedOn": {
           "$ref": "#/$defs/isoDate"
