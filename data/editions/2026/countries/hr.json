@@ -1,0 +1,271 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "country-snapshot",
+  "edition": "2026",
+  "country": "HR",
+  "officialName": "Hrvatska",
+  "published": "2026-12-06",
+  "summary": "Ovdje ćeš pronaći potporu za mlade ribare pri prvoj kupnji ribarskog plovila, pravila o prijenosu povlastice za gospodarski ribolov na moru kad se plovilo proda, daruje ili naslijedi te kako se dobiva povlastica za gospodarski ribolov u kopnenim vodama.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "Dana 6. prosinca 2026. pročitani su propisi i natječaji objavljeni u Narodnim novinama. Službeni tekstovi nisu zaštićeni autorskim pravom kada su objavljeni radi službenog informiranja javnosti, pa se ovdje citiraju. Županijske potpore, dozvole za akvakulturu i osposobljavanje još nisu dokumentirani.",
+    "methods": [
+      {
+        "method": "OFFICIAL_GAZETTE",
+        "detail": "https://narodne-novine.nn.hr/"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "hr",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "claude-hr",
+        "tool": "CLAUDE",
+        "model": "Claude Opus 5.5",
+        "processedAt": "2026-12-06",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "hr-prva-kupnja-plovila-mladi-ribari",
+      "generatorId": "claude-hr",
+      "name": "Prva kupnja plovila za mlade ribare",
+      "metaTitle": "Hrvatska: potpora za prvu kupnju ribarskog plovila",
+      "metaDescription": "Bespovratna potpora mladim ribarima do 40 godina za prvu kupnju ribarskog plovila u Hrvatskoj: uvjeti, iznos i natječaj 2025.",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministarstvo poljoprivrede, šumarstva i ribarstva",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Bespovratna potpora za prvu kupnju ribarskog plovila. Pokriva 40 posto prihvatljivih troškova; natječaj iz 2025. odobravao je najviše 80.000,00 eura po korisniku.",
+      "whoCanUseIt": "Osoba koja na dan podnošenja zahtjeva nije starija od 40 godina, ima najmanje pet godina radnog iskustva kao ribar ili odgovarajuću kvalifikaciju i nikad nije bila vlasnik ni suvlasnik ribarskog plovila. Plovilo ne smije biti dulje od 24 metra.",
+      "howToAccess": "Korisnik se registrira u informacijskom sustavu FISHNET i ondje podnosi zahtjev za potporu, u roku koji odredi natječaj objavljen u Narodnim novinama.",
+      "accessUrl": "https://narodne-novine.nn.hr/clanci/oglasi/o8394068.html",
+      "instrumentType": "GRANT",
+      "purposes": ["FIRST_ESTABLISHMENT", "INVESTMENT"],
+      "targetProfiles": ["YOUNG_FARMER", "NEW_ENTRANT"],
+      "languages": ["hr"],
+      "lastEvidenceDate": "2026-10-30",
+      "legalBasis": [
+        {
+          "title": "Pravilnik o provedbi mjere I.4. »Prva kupnja plovila za mlade ribare«",
+          "sourceUrl": "https://narodne-novine.nn.hr/clanci/sluzbeni/full/2025_03_50_649.html"
+        }
+      ],
+      "calls": [
+        {
+          "name": "Natječaj 2025.",
+          "state": "CLOSED",
+          "opens": "2025-04-16",
+          "closes": "2025-07-15",
+          "sourceUrl": "https://narodne-novine.nn.hr/clanci/oglasi/o8394068.html"
+        }
+      ],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf-first-vessel-acquisition",
+          "named": "Europskog fonda za pomorstvo, ribarstvo i akvakulturu",
+          "sourceUrl": "https://narodne-novine.nn.hr/clanci/sluzbeni/full/2025_03_50_649.html"
+        }
+      ],
+      "notes": "Rok za prijavu bio je 90 dana od objave natječaja u Narodnim novinama 70/2025. Izmjena natječaja iz listopada 2026. produljuje samo rok za zahtjev za isplatu, do 31. prosinca 2027.; ne otvara novi rok za prijavu. Novi natječaj nije pronađen 6. prosinca 2026.",
+      "sources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/full/2025_03_50_649.html",
+          "title": "Pravilnik o provedbi mjere I.4. »Prva kupnja plovila za mlade ribare«",
+          "consultedOn": "2026-12-06",
+          "quotes": [
+            "Pravilnik o provedbi mjere I.4. »Prva kupnja plovila za mlade ribare« NN 50/2025 (19.3.2025.)",
+            "Predmet potpore je prva kupnja ribarskog plovila.",
+            "o uspostavi Europskog fonda za pomorstvo, ribarstvo i akvakulturu",
+            "a) nije starija od 40 godina na dan podnošenja Zahtjeva za potporu",
+            "b) ima radno iskustvo kao ribar od najmanje pet godina ili ima stečenu odgovarajuću kvalifikaciju, na dan podnošenja Zahtjeva za potporu",
+            "c) nikad nije bila u vlasništvu niti u suvlasništvu ribarskog plovila",
+            "d) ne smije biti duljine preko svega veće od 24 metra",
+            "Intenzitet javne potpore iznosi 40 posto ukupnih prihvatljivih troškova"
+          ]
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/oglasi/o8394068.html",
+          "title": "NATJEČAJ - Ministarstvo poljoprivrede, šumarstva i ribarstva",
+          "consultedOn": "2026-12-06",
+          "quotes": [
+            "NN 70/2025 (16.4.2025.)",
+            "Ministarstvo poljoprivrede, šumarstva i ribarstva objavljuje NATJEČAJ za dodjelu potpore u okviru mjere I.4. »Prva kupnja plovila za mlade ribare«",
+            "Najviši iznos potpore po korisniku na temelju ovoga Natječaja iznosi 80.000,00 eura.",
+            "Korisnik mora biti registriran u sustavu FISHNET kako bi sudjelovao u provedbi potpore te podnosio zahtjeve na temelju ovoga Natječaja i Pravilnika.",
+            "Rok za podnošenje Zahtjeva za potporu je 90 dana od objave Natječaja u »Narodnim novinama«."
+          ]
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/oglasi/o8425515.html",
+          "title": "IZMJENA NATJEČAJA - Ministarstvo poljoprivrede, šumarstva i ribarstva",
+          "consultedOn": "2026-12-06",
+          "quotes": [
+            "NN 124/2026 (30.10.2026.)",
+            "u točki 9. podtočki 4. riječi: »31. prosinca 2026. godine« zamjenjuju se riječima: »31. prosinca 2027. godine«",
+            "U ostalim dijelovima natječaj ostaje neizmijenjen."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hr-prijenos-povlastice-gospodarski-ribolov-more",
+      "generatorId": "claude-hr",
+      "name": "Prijenos povlastice za gospodarski ribolov na moru",
+      "metaTitle": "Hrvatska: prijenos povlastice za gospodarski ribolov na moru",
+      "metaDescription": "Kako povlastica za gospodarski ribolov na moru prelazi na novog vlasnika kad se ribarsko plovilo proda, daruje ili naslijedi.",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministarstvo poljoprivrede, šumarstva i ribarstva",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Pravilnik dopušta prijenos povlastice u cijelosti na novog vlasnika kad se plovilo s povlasticom kupi, daruje ili naslijedi. Novi vlasnik zadržava prava na iste ribolovne alate i ribolovne zone.",
+      "whoCanUseIt": "Novi vlasnik ribarskog plovila s povlasticom nakon kupoprodaje, darovanja ili nasljeđivanja, i bivši vlasnik koji plovilo prenosi.",
+      "howToAccess": "Prijenos se provodi na zahtjev: povlastica izdana bivšem vlasniku ukida se na njegov zahtjev, a novom vlasniku istog plovila izdaje se povlastica na njegov zahtjev.",
+      "accessUrl": "https://narodne-novine.nn.hr/clanci/sluzbeni/2017_11_116_2682.html",
+      "targetProfiles": ["SUCCESSOR", "TRANSFEROR"],
+      "languages": ["hr"],
+      "legalBasis": [
+        {
+          "title": "Pravilnik o povlastici za obavljanje gospodarskog ribolova na moru i Registru povlastica",
+          "sourceUrl": "https://narodne-novine.nn.hr/clanci/sluzbeni/2017_11_116_2682.html"
+        }
+      ],
+      "calls": [],
+      "notes": "Kasnije izmjene pravilnika mijenjaju članak 10. o prijenosu prava na upis pojedinih ribolovnih alata, a ne članak 8. o prijenosu povlastice u cijelosti. Prijenos povlastice bez plovila na drugo plovilo ima dodatne uvjete o ribolovnim danima i kapacitetu plovila.",
+      "sources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2017_11_116_2682.html",
+          "title": "Pravilnik o povlastici za obavljanje gospodarskog ribolova na moru i Registru povlastica",
+          "consultedOn": "2026-12-06",
+          "quotes": [
+            "Pravilnik o povlastici za obavljanje gospodarskog ribolova na moru i Registru povlastica NN 116/2017 (24.11.2017.)",
+            "uvjeti pod kojima je moguće prenijeti povlasticu u cijelosti s jednog vlasnika plovila na drugog vlasnika plovila odnosno s jednog plovila na drugo plovilo",
+            "1. prijenos povlastice na novog vlasnika radi kupoprodaje, darovanja ili nasljeđivanja plovila s povlasticom",
+            "Prijenos povlastice u cijelosti u slučajevima iz stavka 1. točke 1. ovoga članka izvršit će se ukidanjem povlastice izdane bivšem vlasniku plovila na njegov zahtjev i izdavanjem povlastice novom vlasniku istog plovila na njegov zahtjev, s pravima na iste ribolovne alate i ribolovne zone iz ukinute povlastice.",
+            "Prijenos jedne ili više povlastica iz stavka 1. točke 2. ovoga članka dozvoljen je samo ukoliko se odnosi na povlastice temeljem koje je obavljan ribolov najmanje 150 dana u razdoblju od prethodnih pet kalendarskih godina",
+            "Registar povlastica vodi se u elektroničkom obliku u bazi podataka Ministarstva"
+          ]
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2018_08_75_1549.html",
+          "title": "Pravilnik o izmjenama i dopuni Pravilnika o povlastici za obavljanje gospodarskog ribolova na moru i Registru povlastica",
+          "consultedOn": "2026-12-06",
+          "quotes": ["NN 75/2018 (22.8.2018.)", "članak 10. stavak 3. mijenja se i glasi"]
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2019_04_38_789.html",
+          "title": "Pravilnik o izmjeni Pravilnika o povlastici za obavljanje gospodarskog ribolova na moru i Registru povlastica",
+          "consultedOn": "2026-12-06",
+          "quotes": [
+            "NN 38/2019 (12.4.2019.)",
+            "(»Narodne novine«, br. 116/17, 29/18 i 75/18) članak 10. mijenja se i glasi",
+            "Prijenos prava na upis pojedinačnih ribolovnih alata ili ribolovne ronilačke opreme i pripadajućih ribolovnih zona iz jedne povlastice u drugu povlasticu vrši se temeljem zahtjeva vlasnika plovila"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hr-povlastica-gospodarski-ribolov-slatkovodno",
+      "generatorId": "claude-hr",
+      "name": "Povlastica za gospodarski ribolov u kopnenim vodama i ribarski ispit",
+      "metaTitle": "Hrvatska: povlastica za gospodarski slatkovodni ribolov",
+      "metaDescription": "Kako se u Hrvatskoj traži povlastica za gospodarski ribolov u kopnenim vodama i kako se polaže ribarski ispit.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Nadležna tijela županija i Ministarstvo poljoprivrede, šumarstva i ribarstva",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Pravilnik uređuje zahtjev za povlasticu za gospodarski ribolov u kopnenim vodama, koju rješenjem izdaje nadležno tijelo županije, te ribarski ispit koji organizira Ministarstvo.",
+      "whoCanUseIt": "Fizička osoba – obrtnik ili pravna osoba koja želi obavljati gospodarski ribolov u kopnenim vodama.",
+      "howToAccess": "Zahtjev za povlasticu podnosi se nadležnom tijelu županije, može i elektroničkim putem. Zahtjev za polaganje ribarskog ispita podnosi se Ministarstvu pisanim ili elektroničkim putem, a ispit se polaže usmeno pred Povjerenstvom.",
+      "accessUrl": "https://narodne-novine.nn.hr/clanci/sluzbeni/full/2022_02_21_254.html",
+      "languages": ["hr"],
+      "legalBasis": [
+        {
+          "title": "Pravilnik o gospodarskom ribolovu u slatkovodnom ribarstvu",
+          "sourceUrl": "https://narodne-novine.nn.hr/clanci/sluzbeni/full/2022_02_21_254.html"
+        }
+      ],
+      "calls": [],
+      "notes": "Tko je stekao odgovarajuću visokoškolsku kvalifikaciju iz ribarstva ili srodne struke, uvjerenje o ribarskom ispitu dobiva bez polaganja. Trošak ispita pravilnik iskazuje u kunama; aktualni iznos provjeri kod Ministarstva.",
+      "sources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/full/2022_02_21_254.html",
+          "title": "Pravilnik o gospodarskom ribolovu u slatkovodnom ribarstvu",
+          "consultedOn": "2026-12-06",
+          "quotes": [
+            "Pravilnik o gospodarskom ribolovu u slatkovodnom ribarstvu NN 21/2022 (18.2.2022.)",
+            "obrazac i sadržaj povlastice za gospodarski ribolov (u daljnjem tekstu: povlastice) te zahtjeva za izdavanje povlastice",
+            "Fizičkoj osobi – obrtniku ili pravnoj osobi nadležno tijelo županije izdaje rješenje o dodjeli povlastice",
+            "Zahtjev iz stavka 1. ovoga članka može se podnijeti i elektroničkim putem.",
+            "Kandidat koji želi polagati ribarski ispit podnosi zahtjev za polaganje ribarskog ispita Ministarstvu pisanim ili elektroničkim putem.",
+            "Ribarski ispit se polaže usmeno pred Povjerenstvom, a u iznimnim okolnostima on-line.",
+            "Uvjerenje o položenom ribarskom ispitu bez obveze polaganja ispita, izdaje se osobi koja je stekla strukovnu kvalifikaciju",
+            "Iznos visine troškova za provođenje ribarskog ispita po kandidatu iznosi 500,00 kuna."
+          ]
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "limitations": [
+    "Županijski natječaji za potporu ribarstvu i marikulturi još nisu dokumentirani: njihove stranice ne dopuštaju ponovnu uporabu sadržaja, a natječaji se ne objavljuju u Narodnim novinama.",
+    "Dozvola za akvakulturu i koncesije na pomorskom dobru još nisu dokumentirane: Zakon o akvakulturi mijenjan je nakon 2017. godine i treba pročitati njegov važeći tekst."
+  ],
+  "metaTitle": "Hrvatska: prijenos povlastice i potpora za prvo plovilo",
+  "metaDescription": "Prijenos povlastice za gospodarski ribolov na moru, potpora mladim ribarima za prvo plovilo i povlastica za gospodarski slatkovodni ribolov u Hrvatskoj.",
+  "countryContext": {
+    "consultedOn": "2026-12-06",
+    "workforce": {
+      "year": 2023,
+      "employed": 8988,
+      "upTo14": 0,
+      "from15To24": 422,
+      "from25To39": 2328,
+      "from40To64": 4852,
+      "atLeast65": 1166,
+      "unknown": 220,
+      "sourceUrl": "https://stecf.jrc.ec.europa.eu/documents/d/stecf/stecf_25-13_data",
+      "reportUrl": "https://stecf.jrc.ec.europa.eu/documents/d/stecf/stecf_25-13",
+      "europe": {
+        "year": 2023,
+        "employed": 121668,
+        "upTo14": 77,
+        "from15To24": 4376,
+        "from25To39": 27158,
+        "from40To64": 75385,
+        "atLeast65": 10183,
+        "unknown": 4489,
+        "sourceUrl": "https://stecf.jrc.ec.europa.eu/documents/d/stecf/stecf_25-13_data"
+      }
+    },
+    "fleet": {
+      "year": 2025,
+      "vessels": 6648,
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_fleet_alt?lang=en&time=2025&unit=NR&tonnage=TOTAL&length=TOTAL&age=TOTAL&geo=HR"
+    },
+    "aquaculture": {
+      "year": 2024,
+      "tonnes": 29419,
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_aq2a?lang=en&time=2024&unit=TLW&fishreg=0&species=F00&aquaenv=TOTAL&aquameth=TOTAL&geo=HR",
+      "europe": {
+        "year": 2024,
+        "tonnes": 1009334,
+        "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_aq2a?lang=en&time=2024&unit=TLW&fishreg=0&species=F00&aquaenv=TOTAL&aquameth=TOTAL&geo=EU27_2020",
+        "flag": "IMPUTED"
+      }
+    }
+  }
+}

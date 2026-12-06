@@ -92,8 +92,11 @@ test("one-call records still render one answer and active records without calls 
 });
 
 test("resources without a documented call describe availability rather than inventing an application question", () => {
+  // Once every record is confirmed there may be none of these; each one that exists must still be inspected.
+  const callless = records.filter(({ resource }) => !resource.calls?.length);
+  const notActive = callless.filter(({ resource }) => resource.status !== "ACTIVE").length;
   let checked = 0;
-  for (const { resource, country, language } of records.filter(({ resource }) => !resource.calls?.length)) {
+  for (const { resource, country, language } of callless) {
     const blocks = blocksOf(htmlOf(resource, country));
     if (blocks.length === 0) continue;
     const body = decodeHTML(blocks[0]![2]!);
@@ -101,7 +104,7 @@ test("resources without a documented call describe availability rather than inve
     assert.equal(heading, words(language).availabilityTitle, `${resource.id}: no call means no application-period question`);
     checked++;
   }
-  assert.ok(checked > 0, "announced and unconfirmed records must be inspected too");
+  assert.ok(checked >= notActive, "announced and unconfirmed records without calls must be inspected too");
 });
 
 test("the answer to whether a reader can apply comes before what the resource offers", () => {

@@ -1,120 +1,246 @@
 ---
 /**
- * The fisheries equivalent of FarmSuccession's EU comparison of farm structure.
- * These independent datasets intentionally keep capture, farming and demographic
- * indicators apart: none of them measures legal access or verified succession.
+ * The fisheries equivalent of FarmSuccession's EU comparison of farm structure: the four EU headlines, then
+ * every member state side by side. Age of the people on fishing vessels, fleet size and farmed output are
+ * independent datasets kept in separate columns; none of them measures legal access or verified succession.
  */
+import { Icon } from "astro-icon/components";
 import indicators from "../../../data/insights/european-aquatic-2024.json";
+import { ICON } from "../lib/icons.ts";
+import Fold from "./Fold.astro";
 
 type Props = { language: string };
 const { language } = Astro.props;
 const es = language === "es";
-const format = (value: number) => new Intl.NumberFormat(es ? "es-ES" : "en-GB").format(value);
-const sections = [
-  {
-    title: es ? "Acuicultura: producción total" : "Aquaculture: total production",
-    subtitle: es ? "Marina y continental, 2024 (toneladas)" : "Marine and inland, 2024 (tonnes)",
-    entries: indicators.aquacultureTotalTop,
-    source: indicators.sources.aquaculture,
-  },
-  {
-    title: es ? "Acuicultura de agua dulce" : "Freshwater aquaculture",
-    subtitle: es ? "Producción cultivada, 2024 (toneladas)" : "Farmed production, 2024 (tonnes)",
-    entries: indicators.freshwaterAquacultureTop,
-    source: indicators.sources.inland,
-  },
-  {
-    title: es ? "Pesca extractiva continental" : "Inland capture fishing",
-    subtitle: es ? "Capturas en agua dulce, 2024 (toneladas)" : "Freshwater catch, 2024 (tonnes)",
-    entries: indicators.freshwaterCaptureTop,
-    source: indicators.sources.inland,
-  },
-];
+const locale = es ? "es-ES" : "en-GB";
+const format = (value: number) => new Intl.NumberFormat(locale).format(value);
+const percent = (value: number) =>
+  `${new Intl.NumberFormat(locale, { minimumFractionDigits: 1, maximumFractionDigits: 1 }).format(value)} %`;
+const { memberStates, sources } = indicators;
+const countries = memberStates.countries.toSorted((a, b) => (es ? a.nameEs : a.nameEn).localeCompare(es ? b.nameEs : b.nameEn, locale));
+const noFleet = es ? "Sin flota marítima" : "No sea fleet";
+const notReported = es ? "No declarado" : "Not reported";
+const flagMark: Record<string, string> = {
+  ESTIMATED: "e",
+  BREAK_IN_SERIES: "b",
+  BREAK_IN_SERIES_ESTIMATED: "be",
+};
 const figures = [
   {
     value: es ? "≈1,0 M t" : "≈1.0 Mt",
     label: es ? "Acuicultura europea, 2024" : "EU aquaculture output, 2024",
-    source: indicators.sources.aquaculture,
+    source: sources.aquaculture,
   },
   {
     value: format(indicators.headline.fishingVessels),
     label: es ? "Buques pesqueros UE, 2024" : "EU fishing vessels, 2024",
-    source: indicators.sources.fleet,
+    source: sources.fleet,
   },
   {
     value: es ? "≈13.000" : "≈13,000",
     label: es ? "Empresas acuícolas, estimación 2024" : "Aquaculture businesses, 2024 estimate",
-    source: indicators.sources.enterprises,
+    source: sources.enterprises,
   },
   {
     value: "26 %",
     label: es ? "Pescadores menores de 40 años, 2023" : "Fishers under age 40, 2023",
-    source: indicators.sources.youngFishers,
+    source: sources.youngFishers,
   },
 ];
+const columns = [
+  { label: es ? "65 años o más" : "Aged 65 or over", detail: es ? "trabajadores de la flota, 2023" : "fleet workers, 2023" },
+  { label: es ? "Menores de 40" : "Under 40", detail: es ? "trabajadores de la flota, 2023" : "fleet workers, 2023" },
+  { label: es ? "Buques pesqueros" : "Fishing vessels", detail: "2025" },
+  { label: es ? "Acuicultura" : "Aquaculture", detail: es ? "toneladas, 2024" : "tonnes, 2024" },
+];
+const europe = memberStates.europe;
+/** A member state this site covers links to its own page; the others are plain names. */
+const covered = new Set(
+  Object.keys(import.meta.glob("../../../data/editions/2026/countries/*.json")).map((file) =>
+    file.replace(/^.*\/(\w+)\.json$/u, "$1").toUpperCase(),
+  ),
+);
+const noValue = (label: string) => `<span aria-hidden="true">—</span><span class="sr-only">${label}</span>`;
 ---
 
 <section class="band border-t border-line" aria-labelledby="aquatic-context">
   <div class="wrap py-12">
-    <h2 id="aquatic-context" class="scroll-mt-6 text-2xl font-bold">
-      {es ? "Pesca y acuicultura en cifras" : "Fishing and aquaculture in figures"}
-    </h2>
-    <p class="mt-2 max-w-5xl text-muted">
-      {es
-        ? "Indicadores europeos con su año y fuente. Las toneladas de acuicultura, las capturas y los buques son medidas diferentes: describen el sector, no la facilidad de relevo generacional."
-        : "European indicators with reference years and official sources. Aquaculture tonnage, wild catch and vessels measure different things: they describe the sector, not how easy succession is."}
-    </p>
-    <ul class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4" aria-label={es ? "Indicadores europeos" : "European indicators"}>
-      {figures.map((figure) => (
-        <li class="card flex min-w-0 flex-col p-4">
-          <strong class="text-2xl font-bold text-brand tabular-nums">{figure.value}</strong>
-          <span class="mt-2 flex-1 text-control">{figure.label}</span>
-          <a href={figure.source.url} rel="noopener" class="mt-3 inline-flex min-h-(--spacing-target) items-center text-control underline">
-            {es ? "Consultar fuente" : "View source"}
-          </a>
-        </li>
-      ))}
-    </ul>
-    <div class="mt-6 grid gap-4 lg:grid-cols-3">
-      {sections.map((section) => (
-        <section class="card min-w-0 p-5">
-          <h3 class="text-lg font-bold">{section.title}</h3>
-          <p class="meta mt-1">{section.subtitle}</p>
-          <table class="mt-4 w-full text-control">
-            <thead>
-              <tr class="border-b border-line">
-                <th scope="col" class="py-2 text-left">
-                  {es ? "País" : "Country"}
+    <Fold>
+      <h2 slot="heading" id="aquatic-context" class="flex scroll-mt-6 items-center gap-3 text-2xl font-bold">
+        <Icon name={ICON.europe} aria-hidden="true" class="size-6 shrink-0 text-brand" />
+        {es ? "Pesca y acuicultura en cifras" : "Fishing and aquaculture in figures"}
+      </h2>
+      <p class="mt-2 max-w-5xl text-muted">
+        {es
+          ? "Indicadores europeos con su año y fuente. La edad de quienes trabajan en la flota, el número de buques y las toneladas de acuicultura son medidas diferentes: describen el sector, no la facilidad de relevo generacional."
+          : "European indicators with reference years and official sources. The age of people working on fishing vessels, the number of vessels and aquaculture tonnage measure different things: they describe the sector, not how easy succession is."}
+      </p>
+      <ul class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4" aria-label={es ? "Indicadores europeos" : "European indicators"}>
+        {figures.map((figure) => (
+          <li class="card flex min-w-0 flex-col p-4">
+            <strong class="text-2xl font-bold text-brand tabular-nums">{figure.value}</strong>
+            <span class="mt-2 flex-1 text-control">{figure.label}</span>
+            <a
+              href={figure.source.url}
+              rel="noopener"
+              class="mt-3 inline-flex min-h-(--spacing-target) items-center text-control underline"
+            >
+              {es ? "Consultar fuente" : "View source"}
+            </a>
+          </li>
+        ))}
+      </ul>
+
+      <h3 id="member-states" class="mt-10 text-xl font-bold">
+        {es ? "Los 27 Estados miembros" : "All 27 member states"}
+      </h3>
+      <p class="mt-2 max-w-5xl text-muted">
+        {es
+          ? "Pulsa el título de una columna para ordenar la tabla. Austria, Chequia, Eslovaquia, Hungría y Luxemburgo no tienen flota pesquera marítima, por eso no aparecen sus buques ni la edad de sus pescadores."
+          : "Press a column heading to sort the table. Austria, Czechia, Hungary, Luxembourg and Slovakia have no sea fishing fleet, so they report neither vessels nor the age of fishers."}
+      </p>
+      <div class="mt-4 overflow-x-auto rounded-lg border border-line" role="region" tabindex="0" aria-labelledby="member-states">
+        <table class="w-full min-w-[40rem] text-control" data-sortable>
+          <thead class="bg-brand-tint">
+            <tr>
+              <th scope="col" class="px-3 py-2 text-left" data-sort="text" aria-sort="ascending">
+                {es ? "País" : "Country"}
+              </th>
+              {columns.map((column) => (
+                <th scope="col" class="px-3 py-2 text-right" data-sort="number">
+                  <span class="block whitespace-nowrap">{column.label}</span>
+                  <span class="meta block font-normal whitespace-nowrap">{column.detail}</span>
                 </th>
-                <th scope="col" class="py-2 text-right">
-                  {es ? "Toneladas" : "Tonnes"}
-                </th>
-              </tr>
-            </thead>
-            <tbody>
-              {section.entries.map((item) => (
-                <tr class="border-b border-line last:border-b-0">
-                  <th scope="row" class="py-2 pr-2 text-left font-normal">
-                    {es ? item.nameEs : item.nameEn}
-                  </th>
-                  <td class="py-2 text-right tabular-nums">{format(item.tonnes)}</td>
-                </tr>
               ))}
-            </tbody>
-          </table>
-          <p class="meta mt-3">
-            {es ? "Cinco mayores volúmenes de la UE para este indicador." : "Five highest EU-country volumes for this indicator."}
-          </p>
-          <a href={section.source.url} rel="noopener" class="mt-2 inline-flex min-h-(--spacing-target) items-center text-control underline">
-            {section.source.label}
-          </a>
-        </section>
-      ))}
-    </div>
-    <p class="mt-6 max-w-5xl text-muted">
-      {es
-        ? "El porcentaje de menores de 40 años se refiere a trabajadores de la pesca, no a titulares de explotaciones acuícolas. No existe aquí una estadística comparable de edad de quienes gestionan piscifactorías o bateas. Datos consultados el 29 de noviembre de 2026."
-        : "The share under 40 refers to people working in fisheries, not the owners or managers of aquaculture businesses. A comparable age series for fish farms and shellfish holdings is not established here. Sources checked on 29 November 2026."}
-    </p>
+            </tr>
+          </thead>
+          <tbody>
+            {countries.map((row) => {
+              const name = es ? row.nameEs : row.nameEn;
+              const old = row.workforce?.atLeast65Percent ?? null;
+              return (
+                <tr class="border-t border-line">
+                  <th scope="row" class="px-3 py-2 text-left font-normal" data-value={name}>
+                    {covered.has(row.country) ? (
+                      <a class="inline-flex min-h-(--spacing-target) items-center underline" href={`/${row.country.toLowerCase()}/`}>
+                        {name}
+                      </a>
+                    ) : (
+                      <span class="inline-flex min-h-(--spacing-target) items-center">{name}</span>
+                    )}
+                  </th>
+                  <td class="px-3 py-2 text-right tabular-nums" data-value={old ?? ""}>
+                    {row.workforce === null ? (
+                      <Fragment set:html={noValue(noFleet)} />
+                    ) : old === null ? (
+                      <span class="text-muted">{notReported}</span>
+                    ) : (
+                      percent(old)
+                    )}
+                  </td>
+                  <td class="px-3 py-2 text-right tabular-nums" data-value={row.workforce?.under40Percent ?? ""}>
+                    {row.workforce === null ? <Fragment set:html={noValue(noFleet)} /> : percent(row.workforce.under40Percent)}
+                  </td>
+                  <td class="px-3 py-2 text-right tabular-nums" data-value={row.vessels ?? ""}>
+                    {row.vessels === null ? <Fragment set:html={noValue(noFleet)} /> : format(row.vessels)}
+                  </td>
+                  <td class="px-3 py-2 text-right tabular-nums" data-value={row.aquacultureTonnes ?? ""}>
+                    {row.aquacultureTonnes === null ? (
+                      <span class="text-muted">{notReported}</span>
+                    ) : (
+                      <>
+                        {format(row.aquacultureTonnes)}
+                        {row.aquacultureFlag && <sup class="ml-0.5">{flagMark[row.aquacultureFlag]}</sup>}
+                      </>
+                    )}
+                  </td>
+                </tr>
+              );
+            })}
+          </tbody>
+          <tfoot>
+            <tr class="border-t-2 border-line font-bold">
+              <th scope="row" class="px-3 py-2 text-left">
+                {es ? "Unión Europea" : "European Union"}
+              </th>
+              <td class="px-3 py-2 text-right tabular-nums">{percent(europe.workforce.atLeast65Percent)}</td>
+              <td class="px-3 py-2 text-right tabular-nums">{percent(europe.workforce.under40Percent)}</td>
+              <td class="px-3 py-2 text-right tabular-nums">{format(europe.vesselsSumOfMemberStates)}</td>
+              <td class="px-3 py-2 text-right tabular-nums">
+                {format(europe.aquacultureTonnes)}
+                <sup class="ml-0.5">{flagMark[europe.aquacultureFlag]}</sup>
+              </td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+      <ul class="meta mt-3 grid max-w-5xl gap-1">
+        <li>
+          {es
+            ? "Edades: trabajadores de buques pesqueros declarados al STECF; la cuota se calcula sobre el total, incluidos los de edad desconocida. Rumanía no declara el tramo de 65 años o más."
+            : "Ages: people working on fishing vessels as reported to STECF; each share is taken over the total, including people of unknown age. Romania does not report an age band of 65 or over."}
+        </li>
+        <li>
+          {es
+            ? "Buques de la UE: suma de las cifras nacionales de 2025; Eurostat no publica un total europeo para ese año."
+            : "EU vessels: sum of the 2025 national figures; Eurostat publishes no European total for that year."}
+        </li>
+        <li>
+          {es
+            ? "e: estimación; b: ruptura de serie, según Eurostat. Luxemburgo no declara producción acuícola."
+            : "e: estimated; b: break in series, as flagged by Eurostat. Luxembourg reports no aquaculture output."}
+        </li>
+      </ul>
+      <ul class="mt-3 flex flex-wrap gap-x-6">
+        {[sources.workforceByAge, sources.fleetByCountry, sources.aquacultureByCountry].map((source) => (
+          <li>
+            <a href={source.url} rel="noopener" class="inline-flex min-h-(--spacing-target) items-center text-control underline">
+              {source.label}
+            </a>
+          </li>
+        ))}
+      </ul>
+      <p class="mt-6 max-w-5xl text-muted">
+        {es
+          ? "Las edades se refieren a trabajadores de la pesca, no a titulares de explotaciones acuícolas. No existe aquí una estadística comparable de edad de quienes gestionan piscifactorías o bateas. Datos consultados el 6 de diciembre de 2026."
+          : "The ages refer to people working in fisheries, not the owners or managers of aquaculture businesses. A comparable age series for fish farms and shellfish holdings is not established here. Sources checked on 6 December 2026."}
+      </p>
+      <script is:inline type="module" src="/sort.js" defer></script>
+    </Fold>
   </div>
 </section>
+
+<style is:global>
+  /* The buttons are made by /sort.js, after the build, so they are styled here and not with utility classes. */
+  [data-sortable] th > button {
+    /* A whole cell to hit, at least 44 × 44 px. */
+    display: inline-block;
+    width: 100%;
+    min-width: var(--spacing-target);
+    min-height: var(--spacing-target);
+    padding-block: 0.375rem;
+    font: inherit;
+    font-weight: 700;
+    color: var(--color-brand-strong);
+    text-align: inherit;
+    text-decoration: underline dotted;
+    text-underline-offset: 0.2em;
+    cursor: pointer;
+  }
+  [data-sortable] th.text-right > button {
+    text-align: right;
+  }
+  [data-sortable] th > button::after {
+    margin-inline-start: 0.25rem;
+    content: "↕" / "";
+    color: var(--color-muted);
+  }
+  [data-sortable] th[aria-sort="descending"] > button::after {
+    content: "↓" / "";
+    color: inherit;
+  }
+  [data-sortable] th[aria-sort="ascending"] > button::after {
+    content: "↑" / "";
+    color: inherit;
+  }
+</style>

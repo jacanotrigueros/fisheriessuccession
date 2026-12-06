@@ -3,6 +3,19 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
+## 1.2.0 — 2026-12-06
+
+- Add Croatia: the aid for a young fisher’s first vessel, handing on a sea fishing licence and the
+  freshwater commercial licence, quoted from Narodne novine on 6 December 2026. The edition now holds
+  61 records across twelve countries and the EU framework.
+- Publish the site in Croatian.
+- Add Lower Saxony’s aid for a young fisher’s first vessel, and confirm the status of the EU rule
+  and the Mecklenburg-Vorpommern and Lower Saxony aids against their sources.
+- Compare all 27 member states on the EU page — age of the fleet workforce, vessels and aquaculture —
+  in a table that folds away and sorts by any column.
+- Fold the territories that have no records of their own on country pages, so the ones that do come
+  first.
+
 ## 1.1.1 — 2026-12-06
 
 - Cite the current consolidated text of the Polish sea fisheries act (Dz.U. 2025 poz. 590) in the

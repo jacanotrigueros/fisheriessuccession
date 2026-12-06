@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "HR",
+    "region": "viroviticko-podravska"
+  },
+  "language": "hr",
+  "updatedOn": "2026-12-06",
+  "context": [
+    "Za područje Virovitičko-podravska županija još nije potvrđena posebna mjera za prijenos ribarskog ili akvakulturnog poslovanja."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "hr-viroviticko-podravska-capture",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Virovitičko-podravska županija gospodarski ribolov prijenos povlastice plovilo"
+    },
+    {
+      "id": "hr-viroviticko-podravska-aqua",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Virovitičko-podravska županija akvakultura uzgajalište prijenos dozvole koncesija"
+    },
+    {
+      "id": "hr-viroviticko-podravska-entry",
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
+      "query": "Virovitičko-podravska županija potpora mladim ribarima edukacija natječaj"
+    }
+  ],
+  "leads": [
+    {
+      "id": "hr-vpz-program-news-2026",
+      "name": "Predstavljeni novi programi i pravilnici za potpore u poljoprivredi, ribarstvu i zaštiti životinja",
+      "url": "https://www.vpz.hr/2026/10/predstavljeni-novi-programi-i-pravilnici-za-potpore-u-poljoprivredi-ribarstvu-i-zastiti-zivotinja-te-mjere-za-jacanje-konkurentnosti-i-ublazavanje-steta-u-proizvodnji/",
+      "kind": "NEWS",
+      "status": "REJECTED",
+      "reason": "Vijest o nacionalnim prijedlozima, ne zaseban regionalni postupak za ulazak ili prijenos.",
+      "foundBy": "hr-viroviticko-podravska-entry",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Pripremljeni su upiti za svaku županiju. Novi izvori nisu prihvaćeni za objavu prije provjere sadržaja i prava uporabe."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Ciljano pretraživanje i pregled službenih stranica; provjera svih instrumenata i prava nije dovršena. Nijedan novi resurs nije prihvaćen."
+    }
+  ]
+}
