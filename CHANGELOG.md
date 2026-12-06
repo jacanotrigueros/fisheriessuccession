@@ -3,6 +3,11 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
+## 1.1.1 — 2026-12-06
+
+- Cite the current consolidated text of the Polish sea fisheries act (Dz.U. 2025 poz. 590) in the
+  fishing-licence record; the 2024 text it cited expired on 5 May 2025. The quoted rule is unchanged.
+
 ## 1.1.0 — 2026-12-05
 
 - Add Ireland, Austria, Finland and Greece: 13 verified records, which brings the edition to 57 across
