@@ -3,7 +3,7 @@
   "schemaVersion": "1.0.0",
   "edition": "2026",
   "officialName": "European Union",
-  "published": "2026-11-14",
+  "published": "2026-12-06",
   "summary": "The EU sets the common rule that allows public support for a fisher’s first acquisition of a fishing vessel, in the regulation of the European Maritime, Fisheries and Aquaculture Fund. Applications are not made to the EU: support is granted through national or regional calls that apply it.",
   "coverage": {
     "status": "PARTIAL",
@@ -34,7 +34,7 @@
       "generatorId": "claude-1",
       "name": "EMFAF support for the first acquisition of a fishing vessel",
       "kind": "POLICY",
-      "status": "UNKNOWN",
+      "status": "ACTIVE",
       "scope": {
         "level": "EU"
       },
@@ -48,15 +48,16 @@
         {
           "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32021R1139",
           "title": "EMFAF regulation on EUR-Lex (Spanish text)",
-          "consultedOn": "2026-11-11",
+          "consultedOn": "2026-12-06",
           "quotes": [
             "Como excepción a lo dispuesto en el artículo 13, letra c), el FEMPA podrá apoyar la primera adquisición de un buque de pesca o la adquisición de su propiedad parcial.",
             "no tengan más de 40 años de edad en la fecha de presentación de la solicitud de apoyo, y",
-            "hayan trabajado al menos cinco años como pescador o hayan adquirido una cualificación adecuada."
+            "hayan trabajado al menos cinco años como pescador o hayan adquirido una cualificación adecuada.",
+            "In force: This act has been changed."
           ]
         }
       ],
-      "notes": "The status is unknown because the page read is the regulation’s text, not a page showing current operation; whether a call is open is always a national or regional question.",
+      "notes": "EUR-Lex shows the regulation in force. Whether a call is open is always a national or regional question; the resources that apply this article are listed on this page.",
       "metaTitle": "EU rules on funding your first fishing vessel",
       "metaDescription": "The EU rule that allows public support to buy a first fishing vessel. Applications go through national or regional calls."
     }
