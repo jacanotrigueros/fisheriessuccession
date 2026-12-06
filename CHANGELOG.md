@@ -3,6 +3,11 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
+## 1.2.1 — 2026-12-06
+
+- Add Schleswig-Holstein’s aid for a first fishing vessel, up to 40% of the cost, quoted from the federal
+  Förderdatenbank on 6 December 2026. The edition now holds 62 records.
+
 ## 1.2.0 — 2026-12-06
 
 - Add Croatia: the aid for a young fisher’s first vessel, handing on a sea fishing licence and the
