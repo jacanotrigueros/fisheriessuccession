@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "HR",
+    "region": "vukovarsko-srijemska"
+  },
+  "language": "hr",
+  "updatedOn": "2026-12-06",
+  "context": [
+    "Za područje Vukovarsko-srijemska županija još nije potvrđena posebna mjera za prijenos ribarskog ili akvakulturnog poslovanja.",
+    "NN 14/2022 navodi zone S3-A, S3-B i D3; vidjeti nacionalnu pistu hr-inland-zones. Provjeriti izmjene i slobodne povlastice."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "hr-vukovarsko-srijemska-capture",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Vukovarsko-srijemska županija gospodarski ribolov prijenos povlastice plovilo"
+    },
+    {
+      "id": "hr-vukovarsko-srijemska-aqua",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Vukovarsko-srijemska županija akvakultura uzgajalište prijenos dozvole koncesija"
+    },
+    {
+      "id": "hr-vukovarsko-srijemska-entry",
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
+      "query": "Vukovarsko-srijemska županija potpora mladim ribarima edukacija natječaj"
+    }
+  ],
+  "leads": [
+    {
+      "id": "hr-vusz-fish-2026",
+      "name": "Javni poziv za dodjelu potpora za razvoj i unapređenje ribarstva u Vukovarsko-srijemskoj županiji u 2026. godini",
+      "url": "https://vusz.hr/javni-poziv-za-dodjelu-potpora-za-razvoj-i-unapredenje-ribarstvau-vukovarsko-srijemskoj-zupaniji-u-2026-godini/",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "REJECTED",
+      "reason": "Rok 28.10.2026.; odluka o dodjeli 6.11.2026. Ukupno 40.000 EUR. Korisnici ovlaštenici ribolovnog prava i ribičke udruge, ne potvrđeni nositelji gospodarske povlastice; odbijeno za profesionalnu sukcesiju.",
+      "foundBy": "hr-vukovarsko-srijemska-entry",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Pripremljeni su upiti za svaku županiju. Novi izvori nisu prihvaćeni za objavu prije provjere sadržaja i prava uporabe."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Ciljano pretraživanje i pregled službenih stranica; provjera svih instrumenata i prava nije dovršena. Nijedan novi resurs nije prihvaćen."
+    }
+  ]
+}

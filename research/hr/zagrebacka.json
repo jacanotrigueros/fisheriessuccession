@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "HR",
+    "region": "zagrebacka"
+  },
+  "language": "hr",
+  "updatedOn": "2026-12-06",
+  "context": ["Za područje Zagrebačka županija još nije potvrđena posebna mjera za prijenos ribarskog ili akvakulturnog poslovanja."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "hr-zagrebacka-capture",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Zagrebačka županija gospodarski ribolov prijenos povlastice plovilo"
+    },
+    {
+      "id": "hr-zagrebacka-aqua",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Zagrebačka županija akvakultura uzgajalište prijenos dozvole koncesija"
+    },
+    {
+      "id": "hr-zagrebacka-entry",
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
+      "query": "Zagrebačka županija potpora mladim ribarima edukacija natječaj"
+    }
+  ],
+  "leads": [
+    {
+      "id": "hr-zagreb-county-fish-2026",
+      "name": "Javni natječaj za poticanje razvoja ribarstva u Zagrebačkoj županiji u 2026. godini",
+      "url": "https://www.zagrebacka-zupanija.hr/natjecaji/685/javni-natjecaj-za-poticanje-razvoja-ribarstva-u-za",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "TO_CHECK",
+      "reason": "Prijave 3.2.–5.3.2026. zatvorene. Prilozi nisu pregledani; provjeriti profesionalne korisnike, relevantnost za sukcesiju i prava.",
+      "foundBy": "hr-zagrebacka-entry",
+      "checkedOn": "2026-11-30"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Pripremljeni su upiti za svaku županiju. Novi izvori nisu prihvaćeni za objavu prije provjere sadržaja i prava uporabe."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Ciljano pretraživanje i pregled službenih stranica; provjera svih instrumenata i prava nije dovršena. Nijedan novi resurs nije prihvaćen."
+    }
+  ]
+}
