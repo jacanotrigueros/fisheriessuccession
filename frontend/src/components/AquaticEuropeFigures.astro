@@ -54,6 +54,13 @@ const columns = [
   { label: es ? "Acuicultura" : "Aquaculture", detail: es ? "toneladas, 2024" : "tonnes, 2024" },
 ];
 const europe = memberStates.europe;
+/** A member state this site covers links to its own page; the others are plain names. */
+const covered = new Set(
+  Object.keys(import.meta.glob("../../../data/editions/2026/countries/*.json")).map((file) =>
+    file.replace(/^.*\/(\w+)\.json$/u, "$1").toUpperCase(),
+  ),
+);
+const noValue = (label: string) => `<span aria-hidden="true">—</span><span class="sr-only">${label}</span>`;
 ---
 
 <section class="band border-t border-line" aria-labelledby="aquatic-context">
@@ -89,18 +96,18 @@ const europe = memberStates.europe;
       </h3>
       <p class="mt-2 max-w-5xl text-muted">
         {es
-          ? "Ordenados alfabéticamente. Austria, Chequia, Eslovaquia, Hungría y Luxemburgo no tienen flota pesquera marítima, por eso no aparecen sus buques ni la edad de sus pescadores."
-          : "In alphabetical order. Austria, Czechia, Hungary, Luxembourg and Slovakia have no sea fishing fleet, so they report neither vessels nor the age of fishers."}
+          ? "Pulsa el título de una columna para ordenar la tabla. Austria, Chequia, Eslovaquia, Hungría y Luxemburgo no tienen flota pesquera marítima, por eso no aparecen sus buques ni la edad de sus pescadores."
+          : "Press a column heading to sort the table. Austria, Czechia, Hungary, Luxembourg and Slovakia have no sea fishing fleet, so they report neither vessels nor the age of fishers."}
       </p>
       <div class="mt-4 overflow-x-auto rounded-lg border border-line" role="region" tabindex="0" aria-labelledby="member-states">
-        <table class="w-full min-w-[40rem] text-control">
+        <table class="w-full min-w-[40rem] text-control" data-sortable>
           <thead class="bg-brand-tint">
             <tr>
-              <th scope="col" class="px-3 py-2 text-left">
+              <th scope="col" class="px-3 py-2 text-left" data-sort="text" aria-sort="ascending">
                 {es ? "País" : "Country"}
               </th>
               {columns.map((column) => (
-                <th scope="col" class="px-3 py-2 text-right">
+                <th scope="col" class="px-3 py-2 text-right" data-sort="number">
                   <span class="block whitespace-nowrap">{column.label}</span>
                   <span class="meta block font-normal whitespace-nowrap">{column.detail}</span>
                 </th>
@@ -108,40 +115,48 @@ const europe = memberStates.europe;
             </tr>
           </thead>
           <tbody>
-            {countries.map((row) => (
-              <tr class="border-t border-line">
-                <th scope="row" class="px-3 py-2 text-left font-normal">
-                  {es ? row.nameEs : row.nameEn}
-                </th>
-                {row.workforce === null ? (
-                  <td colspan="3" class="px-3 py-2 text-right text-muted">
-                    {noFleet}
+            {countries.map((row) => {
+              const name = es ? row.nameEs : row.nameEn;
+              const old = row.workforce?.atLeast65Percent ?? null;
+              return (
+                <tr class="border-t border-line">
+                  <th scope="row" class="px-3 py-2 text-left font-normal" data-value={name}>
+                    {covered.has(row.country) ? (
+                      <a class="inline-flex min-h-(--spacing-target) items-center underline" href={`/${row.country.toLowerCase()}/`}>
+                        {name}
+                      </a>
+                    ) : (
+                      <span class="inline-flex min-h-(--spacing-target) items-center">{name}</span>
+                    )}
+                  </th>
+                  <td class="px-3 py-2 text-right tabular-nums" data-value={old ?? ""}>
+                    {row.workforce === null ? (
+                      <Fragment set:html={noValue(noFleet)} />
+                    ) : old === null ? (
+                      <span class="text-muted">{notReported}</span>
+                    ) : (
+                      percent(old)
+                    )}
                   </td>
-                ) : (
-                  <>
-                    <td class="px-3 py-2 text-right tabular-nums">
-                      {row.workforce.atLeast65Percent === null ? (
-                        <span class="text-muted">{notReported}</span>
-                      ) : (
-                        percent(row.workforce.atLeast65Percent)
-                      )}
-                    </td>
-                    <td class="px-3 py-2 text-right tabular-nums">{percent(row.workforce.under40Percent)}</td>
-                    <td class="px-3 py-2 text-right tabular-nums">{row.vessels === null ? "—" : format(row.vessels)}</td>
-                  </>
-                )}
-                <td class="px-3 py-2 text-right tabular-nums">
-                  {row.aquacultureTonnes === null ? (
-                    <span class="text-muted">{notReported}</span>
-                  ) : (
-                    <>
-                      {format(row.aquacultureTonnes)}
-                      {row.aquacultureFlag && <sup class="ml-0.5">{flagMark[row.aquacultureFlag]}</sup>}
-                    </>
-                  )}
-                </td>
-              </tr>
-            ))}
+                  <td class="px-3 py-2 text-right tabular-nums" data-value={row.workforce?.under40Percent ?? ""}>
+                    {row.workforce === null ? <Fragment set:html={noValue(noFleet)} /> : percent(row.workforce.under40Percent)}
+                  </td>
+                  <td class="px-3 py-2 text-right tabular-nums" data-value={row.vessels ?? ""}>
+                    {row.vessels === null ? <Fragment set:html={noValue(noFleet)} /> : format(row.vessels)}
+                  </td>
+                  <td class="px-3 py-2 text-right tabular-nums" data-value={row.aquacultureTonnes ?? ""}>
+                    {row.aquacultureTonnes === null ? (
+                      <span class="text-muted">{notReported}</span>
+                    ) : (
+                      <>
+                        {format(row.aquacultureTonnes)}
+                        {row.aquacultureFlag && <sup class="ml-0.5">{flagMark[row.aquacultureFlag]}</sup>}
+                      </>
+                    )}
+                  </td>
+                </tr>
+              );
+            })}
           </tbody>
           <tfoot>
             <tr class="border-t-2 border-line font-bold">
@@ -190,6 +205,42 @@ const europe = memberStates.europe;
           ? "Las edades se refieren a trabajadores de la pesca, no a titulares de explotaciones acuícolas. No existe aquí una estadística comparable de edad de quienes gestionan piscifactorías o bateas. Datos consultados el 6 de diciembre de 2026."
           : "The ages refer to people working in fisheries, not the owners or managers of aquaculture businesses. A comparable age series for fish farms and shellfish holdings is not established here. Sources checked on 6 December 2026."}
       </p>
+      <script is:inline type="module" src="/sort.js" defer></script>
     </Fold>
   </div>
 </section>
+
+<style is:global>
+  /* The buttons are made by /sort.js, after the build, so they are styled here and not with utility classes. */
+  [data-sortable] th > button {
+    /* A whole cell to hit, at least 44 × 44 px. */
+    display: inline-block;
+    width: 100%;
+    min-width: var(--spacing-target);
+    min-height: var(--spacing-target);
+    padding-block: 0.375rem;
+    font: inherit;
+    font-weight: 700;
+    color: var(--color-brand-strong);
+    text-align: inherit;
+    text-decoration: underline dotted;
+    text-underline-offset: 0.2em;
+    cursor: pointer;
+  }
+  [data-sortable] th.text-right > button {
+    text-align: right;
+  }
+  [data-sortable] th > button::after {
+    margin-inline-start: 0.25rem;
+    content: "↕" / "";
+    color: var(--color-muted);
+  }
+  [data-sortable] th[aria-sort="descending"] > button::after {
+    content: "↓" / "";
+    color: inherit;
+  }
+  [data-sortable] th[aria-sort="ascending"] > button::after {
+    content: "↑" / "";
+    color: inherit;
+  }
+</style>
