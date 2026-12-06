@@ -5,27 +5,101 @@
   "country": "DE",
   "region": "schleswig-holstein",
   "officialName": "Schleswig-Holstein",
-  "published": "2026-12-05",
-  "summary": "Für die gewerbliche Fischerei und Aquakultur in Schleswig-Holstein gibt es hier die nachgewiesenen Angebote des Bundes und der EU. Eigene Einträge des Landes liegen noch nicht vor.",
+  "published": "2026-12-06",
+  "summary": "Die Förderdatenbank des Bundes nennt einen Zuschuss für den Ersterwerb eines Fischereifahrzeugs in Schleswig-Holstein.",
+  "metaTitle": "Schleswig-Holstein: Fischereiförderung und erstes Fahrzeug",
+  "metaDescription": "Zuschuss für den Ersterwerb eines Fischereifahrzeugs in Schleswig-Holstein, dazu die bundesweiten und europäischen Angebote mit amtlichen Quellen.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Die Prüfung landeseigener Quellen für diese Ausgabe steht noch aus.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Geprüft wurde der Eintrag der Förderdatenbank zur Förderung der Kutter- und Küstenfischerei sowie der Binnenfischerei. Fischereirechte und Aquakulturzulassung sind hier nicht dokumentiert.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Schleswig-Holstein/kutter-und-kuestenfischerei-binnenfischerei.html"
+      }
+    ]
   },
-  "metaDescription": "Bundesweite und europäische Informationen für die gewerbliche Fischerei und Aquakultur in Schleswig-Holstein, mit Links zu den amtlichen Quellen.",
   "metadata": {
     "language": "de",
     "sourcePolicy": "PUBLIC_SOURCES_ONLY",
     "generatedBy": [
       {
-        "id": "catalogue",
-        "tool": "OTHER",
-        "model": "Territorial catalogue",
-        "promptVersion": "1.0.0"
+        "id": "claude-1",
+        "tool": "CLAUDE",
+        "model": "Claude Opus 5.5",
+        "processedAt": "2026-12-06",
+        "promptVersion": "1.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "id": "schleswig-holstein-ersterwerb-fischereifahrzeug",
+      "generatorId": "claude-1",
+      "name": "Zuschuss für den Ersterwerb eines Fischereifahrzeugs",
+      "metaTitle": "Schleswig-Holstein: Zuschuss für das erste Fischereifahrzeug",
+      "metaDescription": "Zuschuss aus dem EMFAF von bis zu 40% für den Ersterwerb eines Fischereifahrzeugs in Schleswig-Holstein. Antrag vor Beginn beim Landesamt.",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Ministerium für Landwirtschaft, ländliche Räume, Europa und Verbraucherschutz",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Schleswig-Holstein fördert mit Mitteln des EMFAF den Ersterwerb eines Fischereifahrzeugs durch eine Fischerin oder einen Fischer. Der Zuschuss beträgt bis zu 40% der förderfähigen Gesamtkosten.",
+      "whoCanUseIt": "Eine natürliche Person, die ihr erstes Fischereifahrzeug erwirbt, unter den Bedingungen von Artikel 17 der EMFAF-Verordnung. Antragsberechtigt sind unter anderem haupterwerbliche Unternehmen der Kutter- und Küstenfischerei mit Betriebsstätte oder Niederlassung in Schleswig-Holstein.",
+      "howToAccess": "Der Antrag geht vor Beginn der Maßnahme an das Landesamt für Landwirtschaft und nachhaltige Landentwicklung, Abteilung Fischerei.",
+      "accessUrl": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Schleswig-Holstein/kutter-und-kuestenfischerei-binnenfischerei.html",
+      "instrumentType": "GRANT",
+      "purposes": ["FIRST_ESTABLISHMENT", "INVESTMENT"],
+      "targetProfiles": ["NEW_ENTRANT"],
+      "languages": ["de"],
+      "legalBasis": [
+        {
+          "title": "Richtlinie zur Förderung der Kutter- und Küstenfischerei sowie der Binnenfischerei in Schleswig-Holstein",
+          "sourceUrl": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Schleswig-Holstein/kutter-und-kuestenfischerei-binnenfischerei.html"
+        }
+      ],
+      "calls": [
+        {
+          "name": "Antragszeitraum für den Ersterwerb",
+          "state": "NOT_PUBLISHED",
+          "sourceUrl": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Schleswig-Holstein/kutter-und-kuestenfischerei-binnenfischerei.html"
+        }
+      ],
+      "notes": "Die Richtlinie vom 25. Januar 2023, geändert am 29. August 2023, ist bis zum 31.12.2029 befristet. Eine Antragsfrist nennt die Förderdatenbank nicht. Quelle der Zitate: Förderdatenbank des Bundes, CC BY-ND, soweit dort nicht anders gekennzeichnet.",
+      "sources": [
+        {
+          "url": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Schleswig-Holstein/kutter-und-kuestenfischerei-binnenfischerei.html",
+          "title": "Förderung der Kutter- und Küstenfischerei sowie der Binnenfischerei",
+          "consultedOn": "2026-12-06",
+          "quotes": [
+            "Das Land Schleswig-Holstein unterstützt Sie als Fischerin und Fischer und als Fischereigenossenschaft bei Ihren Investitionen in die Kutter-, Küsten- und Binnenfischerei. Dies geschieht mit Mitteln des Europäischen Meeres-, Fischerei- und Aquakulturfonds (EMFAF).",
+            "Ersterwerb eines Fischereifahrzeugs durch eine Fischerin und einen Fischer",
+            "der Ersterwerb eines Fischereifahrzeugs durch eine natürliche Person unter den in Artikel 17 der EMFAF-Verordnung genannten Bedingungen",
+            "Ersterwerb eines Fischereifahrzeugs gem. Ziffer 3.1.1; bis zu 40%",
+            "Sie bekommen die Förderung als Zuschuss.",
+            "Antragsberechtigt sind haupterwerbliche Unternehmen der Kutter- und Küstenfischerei",
+            "mit Betriebsstätte oder Niederlassung in Schleswig-Holstein",
+            "Richten Sie Ihren Antrag bitte vor Beginn Ihrer Maßnahme an das Landesamt für Landwirtschaft und nachhaltige Landentwicklung.",
+            "Abteilung Fischerei",
+            "Ministerium für Landwirtschaft, ländliche Räume, Europa und Verbraucherschutz",
+            "Richtlinie zur Förderung der Kutter- und Küstenfischerei sowie der Binnenfischerei in Schleswig-Holstein",
+            "Bekanntmachung des Ministeriums für Landwirtschaft, ländliche Räume, Europa und Verbraucherschutz vom 25. Januar 2023",
+            "geändert durch Bekanntmachung des Ministeriums für Landwirtschaft, ländliche Räume, Europa und Verbraucherschutz vom 29. August 2023",
+            "Diese Richtlinie tritt am Tag ihrer Veröffentlichung in Kraft und ist befristet bis zum 31.12.2029."
+          ]
+        }
+      ],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf-first-vessel-acquisition",
+          "named": "EMFAF",
+          "sourceUrl": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Schleswig-Holstein/kutter-und-kuestenfischerei-binnenfischerei.html"
+        }
+      ]
+    }
+  ],
   "news": [],
-  "limitations": []
+  "limitations": ["Ob derzeit Anträge angenommen werden und bis wann, nennt die Förderdatenbank nicht."]
 }
