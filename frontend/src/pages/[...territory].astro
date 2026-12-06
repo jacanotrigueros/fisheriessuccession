@@ -135,6 +135,16 @@ const territoryLists = (
       }))
     : [{ title: undefined, members: ungrouped }]
 ).filter(({ members }) => members.length > 0);
+/**
+ * On a country page a territory with records of its own gets a card, and the ones that only inherit are
+ * folded into one list underneath. A grid of twenty regions each saying "no local resources" pushed the
+ * few that have some out of sight; folded, every territory stays one tap away from the same picker.
+ */
+const hasOwn = (place: Territory): boolean => place.data.resources.length > 0;
+const cardLists = isCountry
+  ? territoryLists.map(({ title, members }) => ({ title, members: members.filter(hasOwn) })).filter(({ members }) => members.length > 0)
+  : territoryLists;
+const foldedTerritories = isCountry ? territoryLists.flatMap(({ members }) => members.filter((member) => !hasOwn(member))) : [];
 const groups = groupings
   .map((hub) => ({ hub, members: children.filter((child) => hubOf(child) === hub) }))
   .filter(({ members }) => members.length > 0);
@@ -465,7 +475,7 @@ const reportQuery = new URLSearchParams({ type: "missing", territory: name, from
         </h2>
         <p class="mt-2 max-w-5xl text-muted">{showsInstall ? text.installTerritoriesLead : text.territoriesLead}</p>
         <div class="mt-6 grid gap-4">
-          {territoryLists.map(({ title, members }) => (
+          {cardLists.map(({ title, members }) => (
             <div>
               {title && <h3 class="mb-2 text-lg font-bold">{title}</h3>}
               <ul class="territory-list grid grid-cols-1 gap-2 md:grid-cols-2">
@@ -501,6 +511,19 @@ const reportQuery = new URLSearchParams({ type: "missing", territory: name, from
               </section>
             );
           })}
+          {foldedTerritories.length > 0 && (
+            <details class="empty-territories">
+              <summary class="inline-flex min-h-(--spacing-target) cursor-pointer list-none items-center gap-2 rounded-md px-1 font-bold text-brand-strong hover:bg-brand-tint">
+                <Icon name={ICON.chevronDown} aria-hidden="true" class="group-chevron size-5 shrink-0" />
+                {text.emptyTerritoriesSummary.replace("{count}", String(foldedTerritories.length))}
+              </summary>
+              <ul class="territory-list mt-3 grid grid-cols-1 gap-2 md:grid-cols-2">
+                {foldedTerritories.map((child) => (
+                  <TerritoryCard child={child} language={language} withRecords={isCountry} />
+                ))}
+              </ul>
+            </details>
+          )}
         </div>
       </Fold>
     </section>
@@ -694,5 +717,14 @@ const reportQuery = new URLSearchParams({ type: "missing", territory: name, from
     .territory-list > :global(li.territory:first-child) {
       border-top-width: 1px;
     }
+  }
+</style>
+
+<style>
+  details.empty-territories > summary::-webkit-details-marker {
+    display: none;
+  }
+  details.empty-territories[open] > summary :global(.group-chevron) {
+    transform: rotate(180deg);
   }
 </style>
