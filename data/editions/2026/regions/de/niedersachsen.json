@@ -5,13 +5,13 @@
   "country": "DE",
   "region": "niedersachsen",
   "officialName": "Niedersachsen",
-  "published": "2026-12-05",
+  "published": "2026-12-06",
   "summary": "Die Förderdatenbank nennt einen Zuschuss zur Ausbildung in der Binnenfischerei in Niedersachsen.",
   "metaTitle": "Niedersachsen: Ausbildungsförderung in der Binnenfischerei",
   "metaDescription": "Förderung der Ausbildung zur Fischwirtin oder zum Fischwirt in Niedersachsen. Antrag per Post bei der Landwirtschaftskammer.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Geprüft wurde der Eintrag zur Förderung der Binnenfischerei und Aquakultur. Fahrzeugerwerb und Aquakulturzulassung sind hier nicht dokumentiert.",
+    "note": "Geprüft wurde der Eintrag zur Förderung der Binnenfischerei und Aquakultur: Ausbildungsförderung und Zuschuss für den ersten Erwerb eines Fischereifahrzeugs. Die Aquakulturzulassung ist hier nicht dokumentiert.",
     "methods": [
       {
         "method": "WEB_SEARCH",
@@ -44,7 +44,7 @@
       "metaTitle": "Niedersachsen: Förderung der Fischwirt-Ausbildung",
       "metaDescription": "Zuschuss für die Ausbildung zur Fischwirtin oder zum Fischwirt in der Binnenfischerei. Antrag bei der Landwirtschaftskammer Niedersachsen.",
       "kind": "FINANCIAL_SUPPORT",
-      "status": "UNKNOWN",
+      "status": "ACTIVE",
       "scope": {
         "level": "REGIONAL"
       },
@@ -70,12 +70,79 @@
         {
           "url": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Niedersachsen/foerderung-der-binnenfischerei-und-aquakultur.html",
           "title": "Förderung der Binnenfischerei und Aquakultur",
-          "consultedOn": "2026-12-05",
+          "consultedOn": "2026-12-06",
           "quotes": [
             "Förderberechtigte: Kommune, Öffentliche Einrichtung, Unternehmen, Verband/Vereinigung",
             "Berufsausbildung zur Fischwirtin/zum Fischwirt",
-            "Stellen Sie Ihren Antrag bitte postalisch bei der Landwirtschaftskammer Niedersachsen."
+            "Stellen Sie Ihren Antrag bitte postalisch bei der Landwirtschaftskammer Niedersachsen.",
+            "Richtlinie über die Gewährung von Zuwendungen zur Förderung der Binnenfischerei und Aquakultur in Niedersachsen vom: 02.09.2025"
           ]
+        }
+      ],
+      "lastEvidenceDate": "2025-09-02",
+      "legalBasis": [
+        {
+          "title": "Richtlinie über die Gewährung von Zuwendungen zur Förderung der Binnenfischerei und Aquakultur in Niedersachsen",
+          "sourceUrl": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Niedersachsen/foerderung-der-binnenfischerei-und-aquakultur.html"
+        }
+      ]
+    },
+    {
+      "id": "niedersachsen-ersterwerb-fischereifahrzeug-binnenfischerei",
+      "generatorId": "claude-1",
+      "name": "Zuschuss für den ersten Erwerb eines Fischereifahrzeugs in der Binnenfischerei",
+      "metaTitle": "Niedersachsen: Zuschuss für das erste Fischereifahrzeug",
+      "metaDescription": "Zuschuss aus dem EMFAF für junge Fischerinnen und Fischer, die in Niedersachsen ihr erstes Fischereifahrzeug der Binnenfischerei erwerben.",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Niedersächsisches Ministerium für Ernährung, Landwirtschaft und Verbraucherschutz",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Das niedersächsische Programm für Binnenfischerei und Aquakultur fördert den ersten Erwerb eines Fischereifahrzeugs durch junge Fischerinnen und Fischer mit einem Zuschuss.",
+      "whoCanUseIt": "Junge Fischerinnen und Fischer in der Binnenfischerei. Die zuwendungsfähigen Ausgaben müssen in diesem Fall grundsätzlich mindestens 6.250 EUR betragen.",
+      "howToAccess": "Der Antrag geht laut Förderdatenbank per Post an die Landwirtschaftskammer Niedersachsen.",
+      "accessUrl": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Niedersachsen/foerderung-der-binnenfischerei-und-aquakultur.html",
+      "instrumentType": "GRANT",
+      "purposes": ["FIRST_ESTABLISHMENT", "INVESTMENT"],
+      "targetProfiles": ["NEW_ENTRANT"],
+      "languages": ["de"],
+      "lastEvidenceDate": "2025-09-02",
+      "legalBasis": [
+        {
+          "title": "Richtlinie über die Gewährung von Zuwendungen zur Förderung der Binnenfischerei und Aquakultur in Niedersachsen",
+          "sourceUrl": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Niedersachsen/foerderung-der-binnenfischerei-und-aquakultur.html"
+        }
+      ],
+      "calls": [
+        {
+          "name": "Antragszeitraum für den Ersterwerb",
+          "state": "NOT_PUBLISHED",
+          "sourceUrl": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Niedersachsen/foerderung-der-binnenfischerei-und-aquakultur.html"
+        }
+      ],
+      "notes": "Die Bundesförderdatenbank beschreibt ein Programm Niedersachsens. Eine Antragsfrist nennt sie nicht. Quelle der Zitate: Förderdatenbank des Bundes, CC BY-ND, soweit dort nicht anders gekennzeichnet.",
+      "sources": [
+        {
+          "url": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Niedersachsen/foerderung-der-binnenfischerei-und-aquakultur.html",
+          "title": "Förderung der Binnenfischerei und Aquakultur",
+          "consultedOn": "2026-12-06",
+          "quotes": [
+            "Das Land Niedersachsen unterstützt Sie mit Mitteln des Europäischen Meeres-, Fischerei- und Aquakulturfonds (EMFAF) bei der nachhaltigen Entwicklung der Binnenfischerei und der Aquakultur.",
+            "den 1. Erwerb eines Fischereifahrzeugs durch junge Fischerinnen und Fischer",
+            "im Fall des 1. Erwerbs eines Fischereifahrzeugs durch junge Fischerinnen und Fischer sowie bei Austausch oder Modernisierung von Motoren von Fischereifahrzeugen grundsätzlich mindestens 6.250 EUR",
+            "Sie erhalten die Förderung als Zuschuss.",
+            "Stellen Sie Ihren Antrag bitte postalisch bei der Landwirtschaftskammer Niedersachsen.",
+            "Richtlinie über die Gewährung von Zuwendungen zur Förderung der Binnenfischerei und Aquakultur in Niedersachsen vom: 02.09.2025"
+          ]
+        }
+      ],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf-first-vessel-acquisition",
+          "named": "EMFAF",
+          "sourceUrl": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Niedersachsen/foerderung-der-binnenfischerei-und-aquakultur.html"
         }
       ]
     }
