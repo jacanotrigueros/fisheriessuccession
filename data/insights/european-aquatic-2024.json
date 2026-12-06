@@ -1,16 +1,11 @@
 {
   "year": 2024,
-  "consultedOn": "2026-11-29",
-  "method": "Context indicators only. Aquaculture measures output from farming, not enterprise count. Inland capture measures wild-caught freshwater fish, not aquaculture. Country rankings are output rankings, not rankings of succession opportunities. Sources may revise estimates.",
+  "consultedOn": "2026-12-06",
+  "method": "Context indicators only. Aquaculture measures farmed output, not enterprise count. Vessel counts and the age of people working on fishing vessels describe the sea fleet; landlocked member states report no sea fleet. None of these figures ranks succession opportunities. Sources may revise estimates.",
   "sources": {
     "aquaculture": {
       "label": "Eurostat — aquaculture production, fish_aq2a",
       "url": "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20260423-3",
-      "year": 2024
-    },
-    "inland": {
-      "label": "FAO EIFAAC — freshwater capture and aquaculture production",
-      "url": "https://www.fao.org/eifaac/data/en",
       "year": 2024
     },
     "fleet": {
@@ -27,6 +22,21 @@
       "label": "European Commission — first annual social report on fisheries, aquaculture and processing",
       "url": "https://oceans-and-fisheries.ec.europa.eu/news/commission-publishes-first-annual-social-report-fisheries-aquaculture-and-fish-processing-2026-06-22_en",
       "year": 2023
+    },
+    "workforceByAge": {
+      "label": "STECF 25-13 — fleet employment by age, data annex",
+      "url": "https://stecf.jrc.ec.europa.eu/documents/d/stecf/stecf_25-13_data",
+      "year": 2023
+    },
+    "fleetByCountry": {
+      "label": "Eurostat — fishing fleet by country, fish_fleet_alt",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/fish_fleet_alt/default/table",
+      "year": 2025
+    },
+    "aquacultureByCountry": {
+      "label": "Eurostat — aquaculture production by country, fish_aq2a",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/fish_aq2a/default/table",
+      "year": 2024
     }
   },
   "headline": {
@@ -36,100 +46,352 @@
     "aquacultureEnterprisesApprox": 13000,
     "fishersUnder40Percent": 26
   },
-  "aquacultureTotalTop": [
-    {
-      "country": "ES",
-      "nameEn": "Spain",
-      "nameEs": "España",
-      "tonnes": 246137
+  "memberStates": {
+    "workforceYear": 2023,
+    "fleetYear": 2025,
+    "aquacultureYear": 2024,
+    "europe": {
+      "workforce": {
+        "employed": 121667,
+        "under40Percent": 26.0,
+        "atLeast65Percent": 8.4
+      },
+      "vesselsSumOfMemberStates": 68318,
+      "aquacultureTonnes": 1009334,
+      "aquacultureFlag": "BREAK_IN_SERIES_ESTIMATED"
     },
-    {
-      "country": "FR",
-      "nameEn": "France",
-      "nameEs": "Francia",
-      "tonnes": 181434
-    },
-    {
-      "country": "GR",
-      "nameEn": "Greece",
-      "nameEs": "Grecia",
-      "tonnes": 127493
-    },
-    {
-      "country": "IT",
-      "nameEn": "Italy",
-      "nameEs": "Italia",
-      "tonnes": 98051
-    },
-    {
-      "country": "PL",
-      "nameEn": "Poland",
-      "nameEs": "Polonia",
-      "tonnes": 43554
-    }
-  ],
-  "freshwaterAquacultureTop": [
-    {
-      "country": "FR",
-      "nameEn": "France",
-      "nameEs": "Francia",
-      "tonnes": 43767
-    },
-    {
-      "country": "PL",
-      "nameEn": "Poland",
-      "nameEs": "Polonia",
-      "tonnes": 43554
-    },
-    {
-      "country": "IT",
-      "nameEn": "Italy",
-      "nameEs": "Italia",
-      "tonnes": 33426
-    },
-    {
-      "country": "HU",
-      "nameEn": "Hungary",
-      "nameEs": "Hungría",
-      "tonnes": 19435
-    },
-    {
-      "country": "CZ",
-      "nameEn": "Czechia",
-      "nameEs": "Chequia",
-      "tonnes": 18685
-    }
-  ],
-  "freshwaterCaptureTop": [
-    {
-      "country": "FI",
-      "nameEn": "Finland",
-      "nameEs": "Finlandia",
-      "tonnes": 32919
-    },
-    {
-      "country": "DE",
-      "nameEn": "Germany",
-      "nameEs": "Alemania",
-      "tonnes": 15213
-    },
-    {
-      "country": "PL",
-      "nameEn": "Poland",
-      "nameEs": "Polonia",
-      "tonnes": 14638
-    },
-    {
-      "country": "SE",
-      "nameEn": "Sweden",
-      "nameEs": "Suecia",
-      "tonnes": 8432
-    },
-    {
-      "country": "HU",
-      "nameEn": "Hungary",
-      "nameEs": "Hungría",
-      "tonnes": 4744
-    }
-  ]
+    "countries": [
+      {
+        "country": "AT",
+        "nameEn": "Austria",
+        "nameEs": "Austria",
+        "workforce": null,
+        "vessels": null,
+        "aquacultureTonnes": 5008,
+        "aquacultureFlag": null
+      },
+      {
+        "country": "BE",
+        "nameEn": "Belgium",
+        "nameEs": "Bélgica",
+        "workforce": {
+          "employed": 506,
+          "under40Percent": 50.2,
+          "atLeast65Percent": 0.4
+        },
+        "vessels": 61,
+        "aquacultureTonnes": 253,
+        "aquacultureFlag": null
+      },
+      {
+        "country": "BG",
+        "nameEn": "Bulgaria",
+        "nameEs": "Bulgaria",
+        "workforce": {
+          "employed": 1620,
+          "under40Percent": 13.5,
+          "atLeast65Percent": 21.9
+        },
+        "vessels": 1741,
+        "aquacultureTonnes": 11429,
+        "aquacultureFlag": null
+      },
+      {
+        "country": "HR",
+        "nameEn": "Croatia",
+        "nameEs": "Croacia",
+        "workforce": {
+          "employed": 8987,
+          "under40Percent": 30.6,
+          "atLeast65Percent": 13.0
+        },
+        "vessels": 6648,
+        "aquacultureTonnes": 29419,
+        "aquacultureFlag": null
+      },
+      {
+        "country": "CY",
+        "nameEn": "Cyprus",
+        "nameEs": "Chipre",
+        "workforce": {
+          "employed": 1231,
+          "under40Percent": 21.2,
+          "atLeast65Percent": 22.5
+        },
+        "vessels": 811,
+        "aquacultureTonnes": 9054,
+        "aquacultureFlag": null
+      },
+      {
+        "country": "CZ",
+        "nameEn": "Czechia",
+        "nameEs": "Chequia",
+        "workforce": null,
+        "vessels": null,
+        "aquacultureTonnes": 18685,
+        "aquacultureFlag": null
+      },
+      {
+        "country": "DK",
+        "nameEn": "Denmark",
+        "nameEs": "Dinamarca",
+        "workforce": {
+          "employed": 1645,
+          "under40Percent": 27.0,
+          "atLeast65Percent": 20.9
+        },
+        "vessels": 1708,
+        "aquacultureTonnes": 34281,
+        "aquacultureFlag": null
+      },
+      {
+        "country": "EE",
+        "nameEn": "Estonia",
+        "nameEs": "Estonia",
+        "workforce": {
+          "employed": 1013,
+          "under40Percent": 12.2,
+          "atLeast65Percent": 13.7
+        },
+        "vessels": 2058,
+        "aquacultureTonnes": 963,
+        "aquacultureFlag": null
+      },
+      {
+        "country": "FI",
+        "nameEn": "Finland",
+        "nameEs": "Finlandia",
+        "workforce": {
+          "employed": 1116,
+          "under40Percent": 24.4,
+          "atLeast65Percent": 5.5
+        },
+        "vessels": 3200,
+        "aquacultureTonnes": 16616,
+        "aquacultureFlag": null
+      },
+      {
+        "country": "FR",
+        "nameEn": "France",
+        "nameEs": "Francia",
+        "workforce": {
+          "employed": 11625,
+          "under40Percent": 41.4,
+          "atLeast65Percent": 3.8
+        },
+        "vessels": 5856,
+        "aquacultureTonnes": 181434,
+        "aquacultureFlag": "BREAK_IN_SERIES"
+      },
+      {
+        "country": "DE",
+        "nameEn": "Germany",
+        "nameEs": "Alemania",
+        "workforce": {
+          "employed": 1114,
+          "under40Percent": 32.9,
+          "atLeast65Percent": 10.9
+        },
+        "vessels": 1087,
+        "aquacultureTonnes": 32688,
+        "aquacultureFlag": null
+      },
+      {
+        "country": "GR",
+        "nameEn": "Greece",
+        "nameEs": "Grecia",
+        "workforce": {
+          "employed": 17232,
+          "under40Percent": 15.5,
+          "atLeast65Percent": 14.3
+        },
+        "vessels": 11452,
+        "aquacultureTonnes": 127493,
+        "aquacultureFlag": null
+      },
+      {
+        "country": "HU",
+        "nameEn": "Hungary",
+        "nameEs": "Hungría",
+        "workforce": null,
+        "vessels": null,
+        "aquacultureTonnes": 19486,
+        "aquacultureFlag": null
+      },
+      {
+        "country": "IE",
+        "nameEn": "Ireland",
+        "nameEs": "Irlanda",
+        "workforce": {
+          "employed": 2681,
+          "under40Percent": 28.7,
+          "atLeast65Percent": 10.8
+        },
+        "vessels": 2022,
+        "aquacultureTonnes": 35768,
+        "aquacultureFlag": "ESTIMATED"
+      },
+      {
+        "country": "IT",
+        "nameEn": "Italy",
+        "nameEs": "Italia",
+        "workforce": {
+          "employed": 20745,
+          "under40Percent": 15.5,
+          "atLeast65Percent": 9.8
+        },
+        "vessels": 12321,
+        "aquacultureTonnes": 98051,
+        "aquacultureFlag": "ESTIMATED"
+      },
+      {
+        "country": "LV",
+        "nameEn": "Latvia",
+        "nameEs": "Letonia",
+        "workforce": {
+          "employed": 474,
+          "under40Percent": 24.9,
+          "atLeast65Percent": 6.5
+        },
+        "vessels": 671,
+        "aquacultureTonnes": 746,
+        "aquacultureFlag": null
+      },
+      {
+        "country": "LT",
+        "nameEn": "Lithuania",
+        "nameEs": "Lituania",
+        "workforce": {
+          "employed": 390,
+          "under40Percent": 33.1,
+          "atLeast65Percent": 8.7
+        },
+        "vessels": 105,
+        "aquacultureTonnes": 4055,
+        "aquacultureFlag": null
+      },
+      {
+        "country": "LU",
+        "nameEn": "Luxembourg",
+        "nameEs": "Luxemburgo",
+        "workforce": null,
+        "vessels": null,
+        "aquacultureTonnes": null,
+        "aquacultureFlag": null
+      },
+      {
+        "country": "MT",
+        "nameEn": "Malta",
+        "nameEs": "Malta",
+        "workforce": {
+          "employed": 1026,
+          "under40Percent": 31.9,
+          "atLeast65Percent": 13.7
+        },
+        "vessels": 845,
+        "aquacultureTonnes": 19125,
+        "aquacultureFlag": null
+      },
+      {
+        "country": "NL",
+        "nameEn": "Netherlands",
+        "nameEs": "Países Bajos",
+        "workforce": {
+          "employed": 3359,
+          "under40Percent": 46.8,
+          "atLeast65Percent": 8.2
+        },
+        "vessels": 767,
+        "aquacultureTonnes": 32821,
+        "aquacultureFlag": "ESTIMATED"
+      },
+      {
+        "country": "PL",
+        "nameEn": "Poland",
+        "nameEs": "Polonia",
+        "workforce": {
+          "employed": 2280,
+          "under40Percent": 23.7,
+          "atLeast65Percent": 9.7
+        },
+        "vessels": 662,
+        "aquacultureTonnes": 43554,
+        "aquacultureFlag": null
+      },
+      {
+        "country": "PT",
+        "nameEn": "Portugal",
+        "nameEs": "Portugal",
+        "workforce": {
+          "employed": 12804,
+          "under40Percent": 21.6,
+          "atLeast65Percent": 9.2
+        },
+        "vessels": 6782,
+        "aquacultureTonnes": 16865,
+        "aquacultureFlag": null
+      },
+      {
+        "country": "RO",
+        "nameEn": "Romania",
+        "nameEs": "Rumanía",
+        "workforce": {
+          "employed": 383,
+          "under40Percent": 35.8,
+          "atLeast65Percent": null
+        },
+        "vessels": 151,
+        "aquacultureTonnes": 10054,
+        "aquacultureFlag": "ESTIMATED"
+      },
+      {
+        "country": "SK",
+        "nameEn": "Slovakia",
+        "nameEs": "Eslovaquia",
+        "workforce": null,
+        "vessels": null,
+        "aquacultureTonnes": 2569,
+        "aquacultureFlag": null
+      },
+      {
+        "country": "SI",
+        "nameEn": "Slovenia",
+        "nameEs": "Eslovenia",
+        "workforce": {
+          "employed": 111,
+          "under40Percent": 16.2,
+          "atLeast65Percent": 11.7
+        },
+        "vessels": 133,
+        "aquacultureTonnes": 987,
+        "aquacultureFlag": null
+      },
+      {
+        "country": "ES",
+        "nameEn": "Spain",
+        "nameEs": "España",
+        "workforce": {
+          "employed": 29964,
+          "under40Percent": 31.7,
+          "atLeast65Percent": 0.7
+        },
+        "vessels": 8324,
+        "aquacultureTonnes": 246137,
+        "aquacultureFlag": null
+      },
+      {
+        "country": "SE",
+        "nameEn": "Sweden",
+        "nameEs": "Suecia",
+        "workforce": {
+          "employed": 1361,
+          "under40Percent": 26.4,
+          "atLeast65Percent": 28.0
+        },
+        "vessels": 913,
+        "aquacultureTonnes": 11794,
+        "aquacultureFlag": null
+      }
+    ]
+  }
 }
