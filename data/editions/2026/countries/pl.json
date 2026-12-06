@@ -4,7 +4,7 @@
   "edition": "2026",
   "country": "PL",
   "officialName": "Polska",
-  "published": "2026-12-05",
+  "published": "2026-12-06",
   "summary": "Sprawdź, jak przejąć umowę użytkowania obwodu rybackiego, zmienić dane statku w rejestrze i wystąpić o licencję połowową.",
   "coverage": {
     "status": "PARTIAL",
@@ -139,9 +139,9 @@
           ]
         },
         {
-          "url": "https://eli.gov.pl/api/acts/DU/2024/243/text.html",
-          "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 9 lutego 2024 r. w sprawie ogłoszenia jednolitego tekstu ustawy o rybołówstwie morskim",
-          "consultedOn": "2026-12-05",
+          "url": "https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20250000590/T/D20250590L.pdf",
+          "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 10 kwietnia 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o rybołówstwie morskim",
+          "consultedOn": "2026-12-06",
           "quotes": ["Minister właściwy do spraw rybołówstwa na wniosek armatora statku rybackiego wydaje, w drodze decyzji, licencję"]
         }
       ]
