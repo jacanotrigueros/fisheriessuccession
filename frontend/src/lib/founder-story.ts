@@ -135,4 +135,16 @@ export const founderStory = {
       "Η προσωπική και επαγγελματική αξία που έχει για μένα το έργο μού επιτρέπει να προσφέρω δωρεάν πρόσβαση στον κατάλογο. Η συντήρησή του εξαρτάται από τους διαθέσιμους πόρους.",
     ],
   },
+  hr: {
+    personalTitle: "Tko stoji iza projekta",
+    freeTitle: "Zašto je pristup besplatan",
+    personal: [
+      "Zovem se José Antonio Cano Trigueros i radim kao programer. Dio mojeg rada u tehnologiji odvija se u okruženju koje povezuje poljoprivrednike i njihove proizvode s potrošačima. FisheriesSuccession je moj osobni projekt.",
+    ],
+    free: [
+      "Izrada i održavanje imenika imaju i profesionalnu vrijednost za mene. To je javni portfelj u kojem mogu primijeniti i pokazati svoje programerske vještine, isprobavati ideje, učiti i preuzimati inicijativu. Radno iskustvo pokazalo mi je da se spremnost na učenje i inicijativa cijene.",
+      "Pristup je besplatan, a objava podrazumijeva troškove infrastrukture i alata za razvoj i istraživanje te neplaćeni rad u slobodno vrijeme. Koristim i alate koji se plaćaju, uključujući umjetnu inteligenciju. Neke pretplate nisu nužne ili ih koristim za više projekata. Objavljeno statičko web-mjesto može raditi i bez njih. Rezultati koje daju alati sami po sebi nisu dokaz i ne zamjenjuju izvore, ljudsku provjeru ni mišljenje stručnjaka.",
+      "Osobna i profesionalna vrijednost projekta omogućuje mi da ponudim besplatan pristup imeniku. Održavanje ovisi o raspoloživim resursima.",
+    ],
+  },
 } as const satisfies Record<Language, FounderStory>;

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "HR",
+    "region": "istarska"
+  },
+  "language": "hr",
+  "updatedOn": "2026-12-06",
+  "context": ["Za područje Istarska županija još nije potvrđena posebna mjera za prijenos ribarskog ili akvakulturnog poslovanja."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "hr-istarska-capture",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Istarska županija gospodarski ribolov prijenos povlastice plovilo"
+    },
+    {
+      "id": "hr-istarska-aqua",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Istarska županija akvakultura uzgajalište prijenos dozvole koncesija"
+    },
+    {
+      "id": "hr-istarska-entry",
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
+      "query": "Istarska županija potpora mladim ribarima edukacija natječaj"
+    }
+  ],
+  "leads": [
+    {
+      "id": "hr-istra-lim-concession-plan",
+      "name": "Srednjoročni plan davanja koncesija – Istarska županija",
+      "url": "https://www.istra-istria.hr/media/filer_public/3b/09/3b09a244-68f2-4f98-9d6b-385612bb07d8/06-09-e.pdf",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Rezultat pretraživanja upućuje na koncesiju za uzgoj školjkaša u Limskom zaljevu. PDF nije otvoren niti pregledan; provjeriti aktualni natječaj, datume i prava.",
+      "foundBy": "hr-istarska-aqua"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-29",
+      "by": "RESEARCHER",
+      "summary": "Pripremljeni su upiti za svaku županiju. Novi izvori nisu prihvaćeni za objavu prije provjere sadržaja i prava uporabe."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "RESEARCHER",
+      "summary": "Pronađena PDF pista; dokument nije otvoren ni pregledan. Županijski instrumenti nisu provjereni."
+    }
+  ]
+}

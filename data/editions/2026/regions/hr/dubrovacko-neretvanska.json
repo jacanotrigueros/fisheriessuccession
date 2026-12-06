@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "regional-snapshot",
+  "edition": "2026",
+  "country": "HR",
+  "region": "dubrovacko-neretvanska",
+  "officialName": "Dubrovačko-neretvanska županija",
+  "published": "2026-12-06",
+  "summary": "Za profesionalni ribolov i akvakulturu u Dubrovačko-neretvanskoj županiji ovdje vrijede nacionalni resursi i resursi Europske unije. Resursi same županije još nisu dokumentirani.",
+  "coverage": {
+    "status": "NOT_STARTED",
+    "note": "Provjera izvora same županije za ovo izdanje još nije završena.",
+    "methods": []
+  },
+  "metadata": {
+    "language": "hr",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "catalogue",
+        "tool": "OTHER",
+        "model": "Territorial catalogue",
+        "promptVersion": "1.0.0"
+      }
+    ]
+  },
+  "resources": [],
+  "news": [],
+  "limitations": []
+}

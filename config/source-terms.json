@@ -462,6 +462,19 @@
         "link": "PERMITTED",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "narodne-novine.nn.hr",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://narodne-novine.nn.hr/clanci/sluzbeni/2021_10_111_1941.html",
+      "readOn": "2026-12-06",
+      "quote": "U trenutku kad budu predani u bilo kakav službeni postupak ili budu predani službenoj osobi radi informiranja javnosti ili javnog korištenja ili kad budu objavljeni radi službenog informiranja javnosti, prestaju biti zaštićeni autorskim pravom.",
+      "finding": "Under Article 18(3) of the Croatian Copyright and Related Rights Act (NN 111/2021), official legislative, administrative and judicial texts stop being protected once published to inform the public. The gazette's own notice defers to that Act. Records quote and link the official texts it publishes, never its editorial content.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "PERMITTED"
+      }
     }
   ]
 }
