@@ -65,6 +65,9 @@ const story = founderStory[asLanguage(language)];
 const sections = [
   { id: "overview", label: text.overviewTitle },
   { id: "behind", label: story.personalTitle },
+  { id: "why-succession", label: story.whyTitle },
+  { id: "origin", label: story.originTitle },
+  { id: "costs", label: story.costsTitle },
   { id: "free-access", label: story.freeTitle },
   { id: "method", label: text.methodTitle },
   { id: "contact", label: text.contactTitle2 },
@@ -105,12 +108,50 @@ const sections = [
         <p class="mt-3">{text.stewardshipLead}</p>
       </section>
 
-      {/* The person, then why reading costs nothing: the founder's own words, shared with FarmSuccession. */}
+      {/* The person, why succession matters, the origin, the costs and why reading costs nothing: the founder's own words. */}
       <section class="border-t border-line py-8" aria-labelledby="behind">
         <h2 id="behind" class="scroll-mt-6 text-2xl font-bold">
           {story.personalTitle}
         </h2>
         {story.personal.map((paragraph) => (
+          <p class="mt-3">{paragraph}</p>
+        ))}
+      </section>
+
+      <section class="border-t border-line py-8" aria-labelledby="why-succession">
+        <h2 id="why-succession" class="scroll-mt-6 text-2xl font-bold">
+          {story.whyTitle}
+        </h2>
+        {story.why.map((paragraph) => (
+          <p class="mt-3">{paragraph}</p>
+        ))}
+      </section>
+
+      <section class="border-t border-line py-8" aria-labelledby="origin">
+        <h2 id="origin" class="scroll-mt-6 text-2xl font-bold">
+          {story.originTitle}
+        </h2>
+        {/* The sibling project is named here and nowhere else, and every mention leads to it. */}
+        {story.origin.map((paragraph) => (
+          <p class="mt-3" data-origin>
+            {paragraph.split(/(FarmSuccession)/u).map((part) =>
+              part === "FarmSuccession" ? (
+                <a class="underline" href="https://farmsuccession.eu/" rel="noopener">
+                  {part}
+                </a>
+              ) : (
+                part
+              ),
+            )}
+          </p>
+        ))}
+      </section>
+
+      <section class="border-t border-line py-8" aria-labelledby="costs">
+        <h2 id="costs" class="scroll-mt-6 text-2xl font-bold">
+          {story.costsTitle}
+        </h2>
+        {story.costs.map((paragraph) => (
           <p class="mt-3">{paragraph}</p>
         ))}
       </section>
