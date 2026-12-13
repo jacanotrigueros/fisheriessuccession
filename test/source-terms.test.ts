@@ -201,3 +201,35 @@ test("FIS-002 keeps the Galicia procedures as non-publishable leads", () => {
     assert.equal(lead.resourceId, undefined, code);
   }
 });
+
+test("a host whose notice reserves nothing lets a record through, and cannot be recorded as refusing (FarmSuccession decision 052)", () => {
+  const dir = mkdtempSync(path.join(tmpdir(), "terms-"));
+  const unreserved = {
+    host: "unreserved.example",
+    uses: { quote: "UNKNOWN", link: "UNKNOWN", extract: "UNKNOWN" },
+    ground: "UNRESERVED",
+    finding: "The notice states no reuse terms, for this test only.",
+    readOn: "2026-12-14",
+    termsUrl: "https://unreserved.example/imprint",
+  } as const;
+  const file = path.join(dir, "source-terms.json");
+  writeFileSync(file, JSON.stringify({ purpose: register.purpose, sources: [unreserved] }));
+  assert.equal(
+    refuses(loadSourceTerms(file), "https://www.unreserved.example/page"),
+    null,
+    "a notice that reserves nothing kept a record out, which FarmSuccession decision 052 no longer does",
+  );
+  const contradiction = path.join(dir, "contradiction.json");
+  writeFileSync(
+    contradiction,
+    JSON.stringify({
+      purpose: register.purpose,
+      sources: [{ ...unreserved, uses: { quote: "NOT_PERMITTED", link: "UNKNOWN", extract: "UNKNOWN" } }],
+    }),
+  );
+  assert.throws(
+    () => loadSourceTerms(contradiction),
+    /source-terms register/u,
+    "a notice read as reserving nothing was recorded as refusing quotes, and the register accepted it",
+  );
+});
