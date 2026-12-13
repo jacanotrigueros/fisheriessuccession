@@ -855,6 +855,78 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "bim.ie",
+      "ground": "NO_PERMISSION",
+      "readOn": "2026-12-14",
+      "finding": "No permission for quoting or linking this host is on record, so no record cites it.",
+      "route": "A permission from the operator, or a published notice that grants these uses, would let a record cite it.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "portugal2030.pt",
+      "ground": "NO_PERMISSION",
+      "readOn": "2026-12-14",
+      "finding": "No permission for quoting or linking this host is on record, so no record cites it.",
+      "route": "A permission from the operator, or a published notice that grants these uses, would let a record cite it.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "grandest.fr",
+      "ground": "NO_PERMISSION",
+      "readOn": "2026-12-14",
+      "finding": "No permission for quoting or linking this host is on record, so no record cites it.",
+      "route": "A permission from the operator, or a published notice that grants these uses, would let a record cite it.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "europe-guadeloupe.fr",
+      "ground": "NO_PERMISSION",
+      "readOn": "2026-12-14",
+      "finding": "No permission for quoting or linking this host is on record, so no record cites it.",
+      "route": "A permission from the operator, or a published notice that grants these uses, would let a record cite it.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "normandie.fr",
+      "ground": "NO_PERMISSION",
+      "readOn": "2026-12-14",
+      "finding": "No permission for quoting or linking this host is on record, so no record cites it.",
+      "route": "A permission from the operator, or a published notice that grants these uses, would let a record cite it.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "europe-en-occitanie.eu",
+      "ground": "NO_PERMISSION",
+      "readOn": "2026-12-14",
+      "finding": "No permission for quoting or linking this host is on record, so no record cites it.",
+      "route": "A permission from the operator, or a published notice that grants these uses, would let a record cite it.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
