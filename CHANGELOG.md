@@ -3,7 +3,7 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
-## Unreleased
+## 1.3.0 — 2026-12-13
 
 - The project page says why succession in fishing matters, how the directory started, with a link to
   FarmSuccession, and what keeping it costs.
