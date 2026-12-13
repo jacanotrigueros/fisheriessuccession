@@ -1163,8 +1163,9 @@ test("the edition exposes its admitted fisheries resources without the restricte
     "every record of the edition has one page, and no page exists without a record",
   );
   for (const { file, html } of pages) {
+    // The project page tells where the directory comes from, so that one paragraph may name its sibling.
     assert.doesNotMatch(
-      decodeHTML(html),
+      decodeHTML(html.replaceAll(/<p\b[^>]*\bdata-origin\b[^>]*>[\s\S]*?<\/p>/gu, "")),
       /farmsuccession|banco de tierras|relevo agrario|access to land|sede\.xunta\.gal|PE401[EC]/iu,
       `${file} leaks content from outside the admitted records`,
     );
