@@ -3,7 +3,7 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
-## Unreleased
+## 1.6.0 — 2026-12-14
 
 - Say on every page who maintains the site and that it is free, and describe in `llms.txt` what the directory
   holds and what it is not.
