@@ -5,12 +5,17 @@
   "country": "DE",
   "region": "brandenburg",
   "officialName": "Brandenburg",
-  "published": "2026-12-05",
-  "summary": "Für die gewerbliche Fischerei und Aquakultur in Brandenburg gibt es hier die nachgewiesenen Angebote des Bundes und der EU. Eigene Einträge des Landes liegen noch nicht vor.",
+  "published": "2026-12-14",
+  "summary": "In Brandenburg ist die Ausbildung zur Fischwirtin oder zum Fischwirt in der Aquakultur und Binnenfischerei dokumentiert. Die Angebote des Bundes und der EU gelten hier ebenfalls.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Die Prüfung landeseigener Quellen für diese Ausgabe steht noch aus.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Geprüft wurde die Seite des Landesamts zur Ausbildung Fischwirt/-in. Förderungen für den Einstieg und Verfahren der Übergabe sind nicht dokumentiert.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://lelf.brandenburg.de/lelf/de/landwirtschaft/berufliche-bildung/berufsausbildung/fischwirtin/"
+      }
+    ]
   },
   "metaDescription": "Bundesweite und europäische Informationen für die gewerbliche Fischerei und Aquakultur in Brandenburg, mit Links zu den amtlichen Quellen.",
   "metadata": {
@@ -18,14 +23,52 @@
     "sourcePolicy": "PUBLIC_SOURCES_ONLY",
     "generatedBy": [
       {
-        "id": "catalogue",
-        "tool": "OTHER",
-        "model": "Territorial catalogue",
-        "promptVersion": "1.0.0"
+        "id": "claude-2026-12",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.5",
+        "processedAt": "2026-12-14",
+        "promptVersion": "1.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "generatorId": "claude-2026-12",
+      "status": "ACTIVE",
+      "operatorType": "PUBLIC",
+      "id": "brandenburg-ausbildung-fischwirt",
+      "name": "Ausbildung Fischwirt/-in",
+      "kind": "TRAINING",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Landesamt für Ländliche Entwicklung, Landwirtschaft und Flurneuordnung",
+      "metaTitle": "Brandenburg: Ausbildung zur Fischwirtin",
+      "metaDescription": "Ausbildung zum Fischwirt in Brandenburg in der Fachrichtung Aquakultur und Binnenfischerei: Inhalte, Vertrag und Prüfungen.",
+      "whatItOffers": "Das Landesamt informiert über die Berufsausbildung zur Fischwirtin und zum Fischwirt. In Brandenburg wird in der Fachrichtung Aquakultur und Binnenfischerei ausgebildet; die Küstenfischerei und kleine Hochseefischerei wird in anderen Ländern ausgebildet.",
+      "howToAccess": "Die Seite führt zum Abschluss eines Berufsausbildungsvertrages, zu den Ausbildungsbetrieben und zu den Prüfungen.",
+      "accessUrl": "https://lelf.brandenburg.de/lelf/de/landwirtschaft/berufliche-bildung/berufsausbildung/fischwirtin/",
+      "targetProfiles": ["NEW_ENTRANT"],
+      "languages": ["de"],
+      "sources": [
+        {
+          "url": "https://lelf.brandenburg.de/lelf/de/landwirtschaft/berufliche-bildung/berufsausbildung/fischwirtin/",
+          "title": "Fischwirtin | LELF",
+          "consultedOn": "2026-12-14",
+          "quotes": [
+            "In Brandenburg erfolgt die Ausbildung in der Fachrichtung Aquakultur und Binnenfischerei.",
+            "Fischwirtinnen und Fischwirte in Brandenburg betreiben die Fischerei auf den Flüssen und Seen des Landes oder auf bewirtschafteten Teichen.",
+            "Die Ausbildung in der Fachrichtung Küstenfischerei und kleine Hochseefischerei kannst Du in Mecklenburg-Vorpommern und Schleswig-Holstein absolvieren.",
+            "Abschließen eines Berufsausbildungsvertrages"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-14",
+            "method": "FETCH"
+          }
+        }
+      ]
+    }
+  ],
   "news": [],
-  "limitations": []
+  "limitations": ["Ein Förderangebot für die Übernahme eines Betriebs ist für Brandenburg nicht dokumentiert."]
 }

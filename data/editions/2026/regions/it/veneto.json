@@ -5,26 +5,191 @@
   "country": "IT",
   "region": "veneto",
   "officialName": "Veneto",
-  "published": "2026-12-05",
-  "summary": "Per la pesca professionale e l’acquacoltura in Veneto, consulta le risorse nazionali ed europee elencate in questa pagina.",
+  "published": "2026-12-14",
+  "summary": "In Veneto il bando FEAMPA del 2025 ha offerto un contributo per il primo acquisto di un peschereccio e un premio per i giovani acquacoltori; è scaduto il 29/01/2026. Valgono anche le risorse nazionali ed europee di questa pagina.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Questa edizione non documenta risorse specifiche del territorio.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "È stato verificato il bando FEAMPA 2025 della Regione del Veneto per giovani pescatori e acquacoltori. Trasferimenti di licenze e formazione non sono documentati.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=12523"
+      }
+    ]
   },
   "metadata": {
     "language": "it",
     "sourcePolicy": "PUBLIC_SOURCES_ONLY",
     "generatedBy": [
       {
-        "id": "catalogue",
-        "tool": "OTHER",
-        "model": "Territorial catalogue",
-        "promptVersion": "1.0.0"
+        "id": "claude-2026-12",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.5",
+        "processedAt": "2026-12-14",
+        "promptVersion": "1.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "generatorId": "claude-2026-12",
+      "status": "ACTIVE",
+      "operatorType": "PUBLIC",
+      "id": "veneto-primo-peschereccio-giovani",
+      "name": "Sostegno ai giovani pescatori per il primo acquisto di un peschereccio",
+      "kind": "FINANCIAL_SUPPORT",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Regione del Veneto",
+      "metaTitle": "Veneto: contributo per il primo peschereccio",
+      "metaDescription": "Bando FEAMPA del Veneto per il primo acquisto di un peschereccio usato: età, requisiti e intensità. Scaduto il 29/01/2026.",
+      "whatItOffers": "Il bando FEAMPA sostiene il primo acquisto di un peschereccio usato, o di una sua quota di almeno il 33%. Il contributo pubblico arriva al massimo al 40% della spesa ammissibile. Il bando del 2025 è scaduto il 29/01/2026.",
+      "whoCanUseIt": "Persone fisiche che alla data della domanda non superino i 40 anni e abbiano lavorato almeno cinque anni come pescatore o abbiano un’adeguata formazione.",
+      "accessUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=12523",
+      "instrumentType": "GRANT",
+      "purposes": ["FIRST_ESTABLISHMENT"],
+      "targetProfiles": ["NEW_ENTRANT"],
+      "languages": ["it"],
+      "calls": [
+        {
+          "name": "Bando 2025 (DGR n. 1272 del 14/10/2025)",
+          "state": "CLOSED",
+          "closes": "2026-01-29",
+          "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=12523"
+        }
+      ],
+      "lastEvidenceDate": "2026-01-29",
+      "implements": [
+        {
+          "resourceId": "eu-emfaf-first-vessel-acquisition",
+          "named": "FEAMPA",
+          "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=12523"
+        }
+      ],
+      "metrics": [
+        {
+          "measure": "BUDGET_TOTAL",
+          "label": "Risorse del bando per il primo acquisto di un peschereccio",
+          "value": 150000,
+          "unit": "EUR",
+          "asOf": "2025-10-14",
+          "sourceUrl": "https://bandi.regione.veneto.it/Public/Download?idAllegato=35305"
+        }
+      ],
+      "notes": "Fonte delle cifre: Regione del Veneto, DGR n. 1272 del 14 ottobre 2025, allegato A.",
+      "sources": [
+        {
+          "url": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=12523",
+          "title": "Dettaglio Bando o Finanziamento n. 12523 - Bandi, Avvisi e Concorsi",
+          "consultedOn": "2026-12-14",
+          "quotes": [
+            "Sovvenzioni per il primo acquisto di un peschereccio ed un premio per i giovani imprenditori acquicoli",
+            "29/01/2026 23:59",
+            "Bando di finanziamento in attuazione del Piano nazionale FEAMPA 2021-2027"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-14",
+            "method": "FETCH"
+          }
+        },
+        {
+          "url": "https://bandi.regione.veneto.it/Public/Download?idAllegato=35305",
+          "title": "Allegato A - DGR n. 1272 del 14 ottobre 2025",
+          "consultedOn": "2026-12-14",
+          "quotes": [
+            "Euro 150.000,00= di cui:",
+            "a) alla data di presentazione della domanda di sostegno non superi i 40 anni di età; e",
+            "b) abbia lavorato per almeno cinque anni come pescatore o abbia acquisito un’adeguata formazione.",
+            "in quanto possiede almeno il 33% del peschereccio o delle quote del peschereccio",
+            "L’aliquota massima del contributo pubblico erogato ai beneficiari è pari al 40% della spesa totale"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-14",
+            "method": "FETCH"
+          }
+        }
+      ]
+    },
+    {
+      "generatorId": "claude-2026-12",
+      "status": "ACTIVE",
+      "operatorType": "PUBLIC",
+      "id": "veneto-premio-giovani-acquacoltori",
+      "name": "Premio per giovani imprenditori acquicoli",
+      "kind": "FINANCIAL_SUPPORT",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Regione del Veneto",
+      "metaTitle": "Veneto: premio per giovani acquacoltori",
+      "metaDescription": "Premio FEAMPA del Veneto per il primo insediamento di un giovane in acquacoltura. Il bando del 2025 è scaduto il 29/01/2026.",
+      "whatItOffers": "Un premio di 30.000 euro per il primo insediamento di un giovane in un’impresa di acquacoltura. Il bando del 2025 è scaduto il 29/01/2026.",
+      "whoCanUseIt": "Giovani tra i 18 e 40 anni che assumono per la prima volta la responsabilità dell’impresa.",
+      "accessUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=12523",
+      "instrumentType": "GRANT",
+      "purposes": ["FIRST_ESTABLISHMENT"],
+      "targetProfiles": ["NEW_ENTRANT"],
+      "languages": ["it"],
+      "calls": [
+        {
+          "name": "Bando 2025 (DGR n. 1272 del 14/10/2025)",
+          "state": "CLOSED",
+          "closes": "2026-01-29",
+          "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=12523"
+        }
+      ],
+      "lastEvidenceDate": "2026-01-29",
+      "metrics": [
+        {
+          "measure": "AID_PER_BENEFICIARY_BASE",
+          "label": "Valore del premio",
+          "value": 30000,
+          "unit": "EUR",
+          "asOf": "2025-10-14",
+          "sourceUrl": "https://bandi.regione.veneto.it/Public/Download?idAllegato=35306"
+        },
+        {
+          "measure": "BUDGET_TOTAL",
+          "label": "Risorse del bando per il premio",
+          "value": 300000,
+          "unit": "EUR",
+          "asOf": "2025-10-14",
+          "sourceUrl": "https://bandi.regione.veneto.it/Public/Download?idAllegato=35306"
+        }
+      ],
+      "notes": "Fonte delle cifre: Regione del Veneto, DGR n. 1272 del 14 ottobre 2025, allegato B.",
+      "sources": [
+        {
+          "url": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=12523",
+          "title": "Dettaglio Bando o Finanziamento n. 12523 - Bandi, Avvisi e Concorsi",
+          "consultedOn": "2026-12-14",
+          "quotes": [
+            "Sovvenzioni per il primo acquisto di un peschereccio ed un premio per i giovani imprenditori acquicoli",
+            "29/01/2026 23:59"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-14",
+            "method": "FETCH"
+          }
+        },
+        {
+          "url": "https://bandi.regione.veneto.it/Public/Download?idAllegato=35306",
+          "title": "Allegato B - DGR n. 1272 del 14 ottobre 2025",
+          "consultedOn": "2026-12-14",
+          "quotes": [
+            "Euro 300.000,00= di cui:",
+            "Il premio per i giovani imprenditori acquicoli sarà riconosciuto per un valore di 30.000,00 Euro.",
+            "di un giovane, di età tra i 18 e 40 anni assumendone per la prima volta la responsabilità civile e fiscale della"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-14",
+            "method": "FETCH"
+          }
+        }
+      ]
+    }
+  ],
   "news": [],
-  "limitations": []
+  "limitations": ["Non è stato trovato un nuovo bando successivo a quello scaduto il 29/01/2026."]
 }

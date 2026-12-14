@@ -184,7 +184,9 @@ test("country pages expose each regional resource inside its territory rather th
     const regional = snapshots.filter(({ layer }) => (layer.level === "REGION" || layer.level === "HUB") && layer.country === iso);
     const local = regional.flatMap(({ data }) => data.resources);
     if (local.length === 0) continue;
-    assert.match(html, /class="regional-resources /u, `${cc}: no in-place regional resources`);
+    // First-establishment aid is featured on the territory card itself; only the rest needs a disclosure.
+    if (local.some((resource) => !isFirstEstablishmentAid(resource)))
+      assert.match(html, /class="regional-resources /u, `${cc}: no in-place regional resources`);
     for (const resource of local) {
       const url = resourceUrl(resource.id, iso);
       assert.equal(links(html).filter((value) => value === url).length, 1, `${cc}: ${resource.id} must have exactly one direct index link`);

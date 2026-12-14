@@ -4,11 +4,11 @@
   "edition": "2026",
   "country": "FI",
   "officialName": "Suomi",
-  "published": "2026-12-05",
-  "summary": "Täältä löydät, miten rekisteröidyt kaupalliseksi kalastajaksi, miten kalastusalus rekisteröidään, milloin yksityiselle vesialueelle voi saada kaupallisen kalastuksen luvan ja miten vesiviljelijä ilmoittautuu rekisteriin.",
+  "published": "2026-12-14",
+  "summary": "Täältä löydät, miten aloittava kalastaja saa tukea ja neuvoja, miten rekisteröidyt kaupalliseksi kalastajaksi, miten kalastusalus rekisteröidään, milloin yksityiselle vesialueelle voi saada kaupallisen kalastuksen luvan ja miten vesiviljelijä ilmoittautuu rekisteriin.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "5. joulukuuta 2026 luettiin neljä Suomi.fi-palvelukuvausta: kaupallisten kalastajien rekisteri, kalastusalusten rekisteröinti, alueellinen kaupallisen kalastuksen lupa ja vesiviljelyrekisteri. Tukia, koulutusta ja alusten tai lupien siirtoa uudelle omistajalle ei ole vielä dokumentoitu.",
+    "note": "5. joulukuuta 2026 luettiin neljä Suomi.fi-palvelukuvausta ja 14. joulukuuta 2026 merijakalatalous.fi-sivuston sivut aloittavan kalastajan tuista, kalastuksen investoinneista ja kalaleader-ryhmistä. Koulutusta ja alusten tai lupien siirtoa uudelle omistajalle ei ole vielä dokumentoitu.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
@@ -16,7 +16,15 @@
       },
       {
         "method": "OFFICIAL_PORTAL",
-        "detail": "https://www.suomi.fi/palvelut/ilmoittautuminen-vesiviljelyrekisteriin-elinvoimakeskus/2eab49bc-cc0e-43a6-9a81-74ddfd30ad4f"
+        "detail": "https://merijakalatalous.fi/kalatalous-suomessa/haluatko-ammattikalastajaksi/"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://merijakalatalous.fi/emkvr/tuen-hakeminen/mihin-voin-saada-tukea/kaupallinen-kalastus/"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://merijakalatalous.fi/kalaleader/kalaleader-ryhmat/"
       }
     ]
   },
@@ -29,6 +37,13 @@
         "tool": "CLAUDE",
         "model": "Claude Opus 5.5",
         "processedAt": "2026-12-05",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-2026-12",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.5",
+        "processedAt": "2026-12-14",
         "promptVersion": "1.1.0"
       }
     ]
@@ -179,6 +194,170 @@
             "Ilmoita laitosta koskevat tiedot sille elinvoimakeskukselle, jonka toimialueella eläinten pääasiallinen pitopaikka sijaitsee.",
             "Lisäksi täytä Ruokaviraston sivuilta tulostettava ilmoittautumislomake"
           ]
+        }
+      ]
+    },
+    {
+      "generatorId": "claude-2026-12",
+      "status": "ACTIVE",
+      "operatorType": "PUBLIC",
+      "id": "fi-aloittavan-kalastajan-tuet",
+      "name": "Haluatko ammattikalastajaksi?",
+      "kind": "OFFICIAL_PORTAL",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Maa- ja metsätalousministeriö",
+      "metaTitle": "Ammattikalastajaksi: kokeilu- ja käynnistystuki",
+      "metaDescription": "Näin aloitat kaupallisen kalastuksen: kokeilutuki, käynnistystuki, haku Hyrrä-palvelussa ja rekisteröityminen kaupalliseksi kalastajaksi.",
+      "whatItOffers": "Sivu kuvaa aloittavan kalastajan polun. Kokeilutuella voi kokeilla kaupallista kalastusta esimerkiksi vuokra-aluksella, ja käynnistystuella aloittaa yritystoiminnan. Kokeilutuki on enintään 5 000 euroa ja käynnistystuki enintään 10 000 euroa, kumpikin enintään 75 % hyväksyttävistä kustannuksista.",
+      "howToAccess": "Rahoitusta haetaan elinvoimakeskuksilta sähköisesti Hyrrä-verkkopalvelussa. Kaupalliseksi kalastajaksi on rekisteröidyttävä viimeistään silloin, kun kalastustoiminta käynnistyy.",
+      "accessUrl": "https://merijakalatalous.fi/kalatalous-suomessa/haluatko-ammattikalastajaksi/",
+      "targetProfiles": ["NEW_ENTRANT"],
+      "languages": ["fi"],
+      "metrics": [
+        {
+          "measure": "AID_PER_BENEFICIARY_MAX",
+          "label": "Kalastuksen kokeilutuen enimmäismäärä",
+          "value": 5000,
+          "unit": "EUR",
+          "asOf": "2026-12-14",
+          "sourceUrl": "https://merijakalatalous.fi/wp-content/uploads/Ohje_setelit.pdf"
+        },
+        {
+          "measure": "AID_PER_BENEFICIARY_MAX",
+          "label": "Kalastuksen käynnistystuen enimmäismäärä",
+          "value": 10000,
+          "unit": "EUR",
+          "asOf": "2026-12-14",
+          "sourceUrl": "https://merijakalatalous.fi/wp-content/uploads/Ohje_setelit.pdf"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://merijakalatalous.fi/kalatalous-suomessa/haluatko-ammattikalastajaksi/",
+          "title": "Haluatko ammattikalastajaksi? - Meri- ja kalatalous",
+          "consultedOn": "2026-12-14",
+          "quotes": [
+            "Kalastuksen kokeilutuella eli ”kokeilusetelillä” voit kokeilla kaupallista kalastusta ilman heti alussa tehtäviä investointeja.",
+            "Kalastuksen käynnistystuki",
+            "Rahoitusta haetaan elinvoimakeskuksilta sähköisesti Hyrrä-verkkopalvelussa.",
+            "kaupalliseksi kalastajaksi on rekisteröidyttävä viimeistään silloin, kun kalastustoiminta käynnistyy."
+          ],
+          "verification": {
+            "checkedOn": "2026-12-14",
+            "method": "FETCH"
+          }
+        },
+        {
+          "url": "https://merijakalatalous.fi/wp-content/uploads/Ohje_setelit.pdf",
+          "title": "Innovaatioseteleitä, aloittavan kalastajan seteleitä ja kunnostusseteliä koskeva hakuohje",
+          "consultedOn": "2026-12-14",
+          "quotes": [
+            "Kokeilu: enintään 5 000 euroa ja enintään 75 % hankkeen hyväksyttävistä",
+            "Käynnistys: enintään 10 000 euroa ja 75 % hankkeen hyväksyttävistä"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-14",
+            "method": "FETCH"
+          }
+        }
+      ]
+    },
+    {
+      "generatorId": "claude-2026-12",
+      "status": "ACTIVE",
+      "operatorType": "PUBLIC",
+      "id": "fi-ensialuksen-hankinnan-tuki",
+      "name": "EMKVR: kalastuksen investoinnit ja ensimmäisen aluksen hankinta",
+      "kind": "FINANCIAL_SUPPORT",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Maa- ja metsätalousministeriö",
+      "metaTitle": "Ensimmäisen kalastusaluksen tuki (EMKVR)",
+      "metaDescription": "Uuden kaupallisen kalastajan alkuinvestoinnit ja ensimmäisen aluksen hankinta: kenelle EMKVR-tuki on ja kuinka suuri se voi olla.",
+      "whatItOffers": "EMKVR:n kalastuksen investointituesta voidaan rahoittaa uusien kalastajien alkuinvestointeja, myös ensimmäisen aluksen hankinta asetuksen (EU) 2021/1139 art. 17 mukaisin ehdoin. Ensialuksen hankinnassa tuki on enintään 40 % hyväksyttävistä kustannuksista.",
+      "whoCanUseIt": "Kaupalliset kalastajat. Uusien kalastajien alkuinvestointeihin tukea voidaan myöntää vain pienimuotoiseen sisävesi- ja rannikkokalastukseen.",
+      "howToAccess": "Suunnitelman mukaan toimenpide 1.1.2 on jatkuvassa haussa.",
+      "accessUrl": "https://merijakalatalous.fi/emkvr/tuen-hakeminen/mihin-voin-saada-tukea/kaupallinen-kalastus/",
+      "instrumentType": "GRANT",
+      "purposes": ["FIRST_ESTABLISHMENT", "INVESTMENT"],
+      "targetProfiles": ["NEW_ENTRANT"],
+      "languages": ["fi"],
+      "calls": [
+        {
+          "name": "Jatkuva haku",
+          "state": "OPEN",
+          "sourceUrl": "https://merijakalatalous.fi/wp-content/uploads/EMKVR-Suunnitelma-hakumenettelyiden-avaamisesta-092026.pdf"
+        }
+      ],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf-first-vessel-acquisition",
+          "named": "(EU) 2021/1139",
+          "sourceUrl": "https://merijakalatalous.fi/emkvr/tuen-hakeminen/mihin-voin-saada-tukea/kaupallinen-kalastus/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://merijakalatalous.fi/emkvr/tuen-hakeminen/mihin-voin-saada-tukea/kaupallinen-kalastus/",
+          "title": "Kaupallinen kalastus - Meri- ja kalatalous",
+          "consultedOn": "2026-12-14",
+          "quotes": [
+            "Uusien kalastajien alkuinvestoinnit (ml. ensimmäisen aluksen hankinta asetuksen (EU) 2021/1139 art. 17 mukaisin ehdoin). Tukea voidaan myöntää vain pienimuotoiseen sisävesi- ja rannikkokalastukseen.",
+            "Tukea yksityisiin investointihankkeisiin voidaan myöntää kaupallisille kalastajille.",
+            "tuen enimmäismäärä on kuitenkin 40 % hankkeen hyväksyttävistä kokonaiskustannuksista."
+          ],
+          "verification": {
+            "checkedOn": "2026-12-14",
+            "method": "FETCH"
+          }
+        },
+        {
+          "url": "https://merijakalatalous.fi/wp-content/uploads/EMKVR-Suunnitelma-hakumenettelyiden-avaamisesta-092026.pdf",
+          "title": "Suunnitelma EMKVR:n hakumenettelyistä Manner-Suomessa",
+          "consultedOn": "2026-12-14",
+          "quotes": ["Jatkuvassa haussa, ei", "1.1.2 Kalastuksen investoinnit"],
+          "verification": {
+            "checkedOn": "2026-12-14",
+            "method": "FETCH"
+          }
+        }
+      ]
+    },
+    {
+      "generatorId": "claude-2026-12",
+      "status": "ACTIVE",
+      "operatorType": "MIXED",
+      "id": "fi-kalaleader-ryhmat",
+      "name": "Kalaleader-ryhmät",
+      "kind": "ADVICE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Kalatalouden paikalliset toimintaryhmät",
+      "metaTitle": "Kalaleader-ryhmät: apua kalastuksen aloittamiseen",
+      "metaDescription": "Kalatalouden paikalliset toimintaryhmät rahoittavat hankkeita ja auttavat kalastuksen aloittamisen käytännön asioissa.",
+      "whatItOffers": "Kalaleaderit rahoittavat hankkeita alueillaan ja voivat auttaa esimerkiksi EMKVR-hankkeiden hakemisessa sekä kalastuksen aloittamiseen liittyvissä käytännön asioissa.",
+      "howToAccess": "Sivulla on jokaisen kalaleader-ryhmän yhteystiedot ja verkkosivu.",
+      "accessUrl": "https://merijakalatalous.fi/kalaleader/kalaleader-ryhmat/",
+      "targetProfiles": ["GENERAL"],
+      "languages": ["fi"],
+      "sources": [
+        {
+          "url": "https://merijakalatalous.fi/kalaleader/kalaleader-ryhmat/",
+          "title": "Kalaleader-ryhmät - Meri- ja kalatalous",
+          "consultedOn": "2026-12-14",
+          "quotes": [
+            "Kalaleaderit rahoittavat hankkeita alueillaan paikallisen strategian mukaisesti.",
+            "muissa kalatalouden harjoittamiseen ja aloittamiseen liittyvissä käytännön asioissa.",
+            "Manner-Suomessa toimii 10 kalaleader-ryhmää ja Ahvenanmaalla yksi ryhmä."
+          ],
+          "verification": {
+            "checkedOn": "2026-12-14",
+            "method": "FETCH"
+          }
         }
       ]
     }

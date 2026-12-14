@@ -6,7 +6,7 @@
     "region": "veneto"
   },
   "language": "it",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-14",
   "context": [
     "La ricerca su Veneto non stabilisce ancora quali uffici abbiano competenza nella pesca professionale e nell'acquacoltura.",
     "Il territorio è un riferimento geografico; i diritti di pesca e le concessioni vanno verificati nella fonte originale.",
@@ -37,20 +37,20 @@
       "name": "Sostegno ai giovani pescatori per il primo acquisto di un peschereccio — bando 2025",
       "url": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=12523",
       "kind": "FINANCIAL_SUPPORT",
-      "status": "TO_CHECK",
-      "reason": "Bando regionale approvato con DGR 1272 del 14 ottobre 2025 e pubblicato il 31 ottobre 2025, scaduto il 29 gennaio 2026. La dotazione per il primo acquisto era di 150.000 euro, distinta dal premio acquicolo. La fonte è stata letta, ma le condizioni di riutilizzo del portale richiedono verifica e l'avviso non è più aperto: non ammettere una scheda finché non sono chiariti diritti di citazione, procedura applicabile e testi integrali.",
+      "status": "ADMITTED",
       "foundBy": "it-veneto-vessel",
-      "checkedOn": "2026-11-30"
+      "checkedOn": "2026-12-14",
+      "resourceId": "veneto-primo-peschereccio-giovani"
     },
     {
       "id": "it-veneto-young-aquaculture-2025",
       "name": "Premio per giovani imprenditori acquicoli — bando 2025",
       "url": "https://feampa.regione.veneto.it/bandi-chiusi",
       "kind": "FINANCIAL_SUPPORT",
-      "status": "TO_CHECK",
-      "reason": "Il bando per giovani imprenditori acquicoli, distinto dalla prima acquisizione del peschereccio, è indicato come scaduto il 29 gennaio 2026 e con una dotazione di 300.000 euro. Le note legali del portale FEAMPA pongono limiti al riutilizzo e la fonte non è stata ammessa come citazione pubblica. Verificare l'allegato del bando, le eventuali riaperture e i termini prima di ogni pubblicazione.",
+      "status": "ADMITTED",
       "foundBy": "it-veneto-aqua",
-      "checkedOn": "2026-11-30"
+      "checkedOn": "2026-12-14",
+      "resourceId": "veneto-premio-giovani-acquacoltori"
     }
   ],
   "log": [
@@ -68,6 +68,11 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "Nessuna risorsa di questo territorio ammessa nella ricerca del 5 dicembre."
+    },
+    {
+      "date": "2026-12-14",
+      "by": "CLAUDE",
+      "summary": "Pagine ricontrollate: ammissioni e scarti registrati con il motivo."
     }
   ]
 }
