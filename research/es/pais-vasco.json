@@ -36,10 +36,10 @@
       "name": "Ayuda inicial a jóvenes pescadores y pescadoras 2026",
       "url": "https://www.euskadi.eus/ayuda_subvencion/fempa-jovenes-pescadores-y-pescadoras-2026/web01-tramite/es/",
       "kind": "FINANCIAL_SUPPORT",
-      "status": "TO_CHECK",
-      "reason": "Primera adquisición de buque, plazo cerrado el 31 de octubre de 2026. El aviso legal de euskadi.eus advierte contra la utilización no autorizada sin decir qué usos la requieren: no se publica hasta tener el permiso del Gobierno Vasco.",
+      "status": "ADMITTED",
       "foundBy": "es-pais-vasco-fempa",
-      "checkedOn": "2026-12-14"
+      "checkedOn": "2026-12-14",
+      "resourceId": "euskadi-jovenes-pescadores-primer-buque"
     }
   ],
   "log": [
@@ -56,7 +56,7 @@
     {
       "date": "2026-12-14",
       "by": "CLAUDE",
-      "summary": "Se deja pendiente hasta tener permiso de la fuente."
+      "summary": "Se admite la ayuda del primer buque: el artículo 36.2 del Decreto 91/2023 permite reutilizar la información de euskadi.eus sin autorización previa, citando fuente y fecha."
     }
   ]
 }
