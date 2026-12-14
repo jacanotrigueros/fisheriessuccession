@@ -3,6 +3,14 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
+## Unreleased
+
+- Say on every page who maintains the site and that it is free, and describe in `llms.txt` what the directory
+  holds and what it is not.
+- State that a removal request is checked and honoured within seven days.
+- Give every address in the sitemap a date that somebody stated.
+- Word the interface as FarmSuccession does in the languages both write, with its grammar checks.
+
 ## 1.5.0 — 2026-12-14
 
 - Add twelve records, each quoted from its source on 14 December 2026: help for starting out in Finland
