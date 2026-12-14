@@ -3,6 +3,14 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
+## 1.5.0 — 2026-12-14
+
+- Add twelve records, each quoted from its source on 14 December 2026: help for starting out in Finland
+  and the aid for a first vessel there, the Corsican and Basque aid for young fishers, how to hand over a
+  fishing vessel in Crete and Thessaly, the closed 2025 calls for young fishers and fish farmers in Veneto,
+  fish-farming apprenticeship in Brandenburg and how to set up a fish farm in Portugal. The edition now holds
+  74 records.
+
 ## 1.4.0 — 2026-12-14
 
 - A source whose legal notice neither grants nor reserves quoting can now be cited, with short attributed
