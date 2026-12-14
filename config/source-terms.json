@@ -689,14 +689,29 @@
     },
     {
       "host": "mar2030.pt",
-      "ground": "UNRESERVED",
-      "termsUrl": "https://www.mar2030.pt/",
+      "ground": "TERMS",
+      "termsUrl": "https://mar2030.pt/termo-de-responsabilidade",
       "readOn": "2026-12-14",
-      "finding": "The programme's site links only a privacy policy and states no reuse terms.",
-      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "quote": "Os conteúdos e design deste website são propriedade da Autoridade de Gestão do Programa Operacional MAR 2030. A reprodução de conteúdos é autorizada mediante indicação da fonte.",
+      "finding": "The programme's disclaimer page authorises reproducing the site's contents when the source is named.",
+      "route": "Name the Autoridade de Gestão do MAR 2030 as the source and link the page used.",
       "uses": {
-        "quote": "UNKNOWN",
-        "link": "UNKNOWN",
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "backoffice.mar2030.pt",
+      "ground": "TERMS",
+      "termsUrl": "https://mar2030.pt/termo-de-responsabilidade",
+      "readOn": "2026-12-14",
+      "quote": "Os conteúdos e design deste website são propriedade da Autoridade de Gestão do Programa Operacional MAR 2030. A reprodução de conteúdos é autorizada mediante indicação da fonte.",
+      "finding": "The file store behind mar2030.pt: the call documents are the site's own contents, linked from its front page, and it carries no notice of its own. The site's disclaimer authorises reproduction with the source named.",
+      "route": "Name the Autoridade de Gestão do MAR 2030 as the source and link the page used.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
         "extract": "UNKNOWN"
       }
     },
@@ -922,6 +937,19 @@
       "readOn": "2026-12-14",
       "finding": "No permission for quoting or linking this host is on record, so no record cites it.",
       "route": "A permission from the operator, or a published notice that grants these uses, would let a record cite it.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "diariodarepublica.pt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://diariodarepublica.pt/dr/geral/avisos-legais",
+      "readOn": "2026-12-14",
+      "finding": "The legal notice assures free access, printing and archiving of published acts and says nothing on quoting; the footer reserves all rights in general words only.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
       "uses": {
         "quote": "UNKNOWN",
         "link": "UNKNOWN",

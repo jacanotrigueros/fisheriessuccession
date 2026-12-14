@@ -5,10 +5,10 @@
   "country": "PT",
   "officialName": "Portugal",
   "published": "2026-12-14",
-  "summary": "Consulte como instalar um estabelecimento aquícola, transmitir um título de aquicultura, adquirir uma embarcação de pesca, pedir uma primeira licença ou comunicar a transferência de quotas de pescada. O Alentejo tem ainda uma ficha sobre a pesca à linha apeada no Sudoeste Alentejano e Costa Vicentina.",
+  "summary": "Consulte como instalar um estabelecimento aquícola, transmitir um título de aquicultura, adquirir uma embarcação de pesca, pedir uma primeira licença ou comunicar a transferência de quotas de pescada. Há também o apoio do Mar 2030 à primeira embarcação de jovens pescadores. O Alentejo tem ainda uma ficha sobre a pesca à linha apeada no Sudoeste Alentejano e Costa Vicentina.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Em 5 de dezembro de 2026 foram consultadas as páginas do gov.pt e da DGRM sobre os procedimentos publicados. Ficaram por verificar os regimes próprios das regiões autónomas, as regras de pesca profissional em águas interiores e os avisos de apoio do Mar 2030.",
+    "note": "Em 5 de dezembro de 2026 foram consultadas as páginas do gov.pt e da DGRM sobre os procedimentos publicados. Ficaram por verificar os regimes próprios das regiões autónomas, as regras de pesca profissional em águas interiores e os avisos de apoio do Mar 2030 além do aviso para jovens pescadores, lido em 14 de dezembro de 2026.",
     "methods": [
       {
         "method": "WEB_SEARCH",
@@ -325,6 +325,89 @@
             "o requerente receberá uma notificação para pagamento da taxa devida;",
             "Uma vez paga a taxa o procedimento e respetivos prazos são iniciados;",
             "título de atividade aquícola - águas interiores"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-14",
+            "method": "BROWSER"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pt-arranque-jovens-pescadores",
+      "generatorId": "claude-2026-12",
+      "name": "Apoio ao arranque da atividade de jovens pescadores",
+      "metaTitle": "Primeira embarcação: apoio a jovens pescadores",
+      "metaDescription": "Aviso do Mar 2030 para jovens pescadores até 40 anos na primeira aquisição de uma embarcação no continente: condições, prazo e candidatura.",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Autoridade de Gestão do MAR 2030",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Apoio não reembolsável do Mar 2030, em Portugal continental, para a primeira aquisição de uma embarcação de pesca, ou de pelo menos 33 % dela ou de participações equivalentes na empresa proprietária. A taxa de apoio público vai até 40 % das despesas elegíveis.",
+      "whoCanUseIt": "Jovens pescadores até 40 anos com cédula marítima válida, cinco anos de profissão ou qualificação adequada, e que nunca tenham sido proprietários ou comproprietários de uma embarcação de pesca; também sociedades detidas totalmente por pessoas nessas condições. A embarcação tem requisitos próprios, entre eles até 24 metros e registo num porto do continente.",
+      "howToAccess": "A candidatura é apresentada online no Balcão dos Fundos (balcaofundosue.pt), com o formulário e os documentos listados no anexo A do aviso. O aviso indica candidaturas de 31 de outubro de 2023 a 31 de dezembro de 2027.",
+      "accessUrl": "https://backoffice.mar2030.pt/uploads/2023_10_24_Jovens_pescadores_d53104d272.pdf",
+      "instrumentType": "GRANT",
+      "purposes": ["FIRST_ESTABLISHMENT", "INVESTMENT"],
+      "targetProfiles": ["YOUNG_FARMER", "NEW_ENTRANT"],
+      "languages": ["pt"],
+      "legalBasis": [
+        {
+          "title": "Portaria n.º 186/2023",
+          "sourceUrl": "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2023-223573627"
+        }
+      ],
+      "calls": [
+        {
+          "name": "Aviso MAR2030-2023-13",
+          "state": "OPEN",
+          "opens": "2023-10-31",
+          "closes": "2027-12-31",
+          "sourceUrl": "https://backoffice.mar2030.pt/uploads/2023_10_24_Jovens_pescadores_d53104d272.pdf"
+        }
+      ],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf-first-vessel-acquisition",
+          "named": "FEAMPA",
+          "sourceUrl": "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2023-223573627"
+        }
+      ],
+      "notes": "O aviso data de outubro de 2023 e o regulamento foi alterado depois; confirme as condições na versão consolidada e junto da Autoridade de Gestão. A dotação é limitada. O apoio não transmite licenças de pesca.",
+      "sources": [
+        {
+          "url": "https://backoffice.mar2030.pt/uploads/2023_10_24_Jovens_pescadores_d53104d272.pdf",
+          "title": "Aviso MAR2030-2023-13, Apoio ao arranque da atividade de jovens pescadores",
+          "consultedOn": "2026-12-14",
+          "quotes": [
+            "Apoio ao arranque da atividade de jovens pescadores",
+            "31/10/2023 a 31/12/2027",
+            "a primeira aquisição de uma embarcação de pesca",
+            "A taxa de apoio público para as operações é de 40% das despesas elegíveis.",
+            "Sejam titulares de uma cédula marítima válida;",
+            "Nunca tenham sido proprietários ou comproprietários de uma embarcação de pesca.",
+            "online no Balcão dos Fundos",
+            "Portaria n.º 186/2023 de 3 de julho, que adota o Regulamento específico das medidas de apoio do Programa Mar 2030"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-14",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2023-223573627",
+          "title": "Regulamento Específico das Medidas de Apoio do Programa Mar 2030, texto consolidado",
+          "consultedOn": "2026-12-14",
+          "quotes": [
+            "A taxa de apoio público para as operações apresentadas ao abrigo da presente secção é de até 40 % das despesas elegíveis.",
+            "De comprimento fora a fora não superior a 24 m;",
+            "em pelo menos 33 % do mesmo",
+            "Portaria n.º 186/2023",
+            "do FEAMPA, a que se refere o n.º 1 do artigo 3.º do Regulamento (UE) 2021/1139",
+            "Registada num porto do continente e licenciada ou licenciável para o exercício da atividade de pesca;"
           ],
           "verification": {
             "checkedOn": "2026-12-14",
