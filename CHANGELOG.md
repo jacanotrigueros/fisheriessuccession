@@ -5,6 +5,8 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 
 ## Unreleased
 
+- Add the Mar 2030 aid for a young fisher's first vessel in mainland Portugal, quoted from the
+  programme's own call and the consolidated regulation on 14 December 2026.
 - Say on every page who maintains the site and that it is free, and describe in `llms.txt` what the directory
   holds and what it is not.
 - State that a removal request is checked and honoured within seven days.

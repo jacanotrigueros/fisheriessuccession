@@ -67,12 +67,13 @@
     {
       "id": "pt-mar2030-2023-13",
       "name": "Apoio ao arranque da atividade de jovens pescadores — MAR2030-2023-13",
-      "url": "https://portugal2030.pt/wp-content/uploads/sites/3/2025/01/Aviso-MAR2030_2023_13-1.pdf",
+      "url": "https://backoffice.mar2030.pt/uploads/2023_10_24_Jovens_pescadores_d53104d272.pdf",
       "kind": "FINANCIAL_SUPPORT",
-      "status": "TO_CHECK",
-      "reason": "Aviso para Portugal continental, de 31/10/2023 a 31/12/2027, dotação indicativa FEAMPA de 2.980.000 euros; apoio público até 40% das despesas elegíveis, distinto da taxa de cofinanciamento. Primeira aquisição total ou parcial (mínimo 33%), jovens até 40 anos, embarcação de porto continental. Páginas 1 e 2 inspecionadas visualmente; confirmar retificações, fases, saldo e termos de reutilização do aviso. Os termos do Portugal 2030 reservam a cópia e distribuição, ressalvando citações legais.",
+      "status": "ADMITTED",
+      "reason": "Aviso lido no sítio do Mar 2030, que autoriza a reprodução de conteúdos com indicação da fonte e o lista entre os avisos abertos. Condições confirmadas na Portaria n.º 186/2023 consolidada. A cópia do Portugal 2030 não é usada: os seus termos reservam a cópia.",
       "foundBy": "pt-national-1",
-      "checkedOn": "2026-11-30"
+      "checkedOn": "2026-12-14",
+      "resourceId": "pt-arranque-jovens-pescadores"
     },
     {
       "id": "pt-dgrm-aquisicao",
@@ -161,10 +162,11 @@
       "name": "Regulamento Específico das Medidas de Apoio do Programa Mar 2030",
       "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2023-223573627",
       "kind": "POLICY",
-      "status": "TO_CHECK",
-      "reason": "A versão consolidada distingue apoio ao arranque de jovens pescadores, investimentos aquícolas e serviços de gestão e aconselhamento. Não é aviso aberto; procurar medidas operacionais e verificar direitos.",
+      "status": "ADMITTED",
+      "reason": "Fonte normativa da ficha do aviso para jovens pescadores. As restantes medidas continuam por verificar.",
       "foundBy": "pt-national-1",
-      "checkedOn": "2026-11-30"
+      "checkedOn": "2026-12-14",
+      "resourceId": "pt-arranque-jovens-pescadores"
     },
     {
       "id": "lead-pt-transmissao-taa-aguas-marinhas",
