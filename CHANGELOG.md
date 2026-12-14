@@ -3,6 +3,12 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
+## 1.4.0 — 2026-12-14
+
+- A source whose legal notice neither grants nor reserves quoting can now be cited, with short attributed
+  quotes and a link; a notice that reserves those uses, a refusal or a request to be taken out still keeps
+  it out. No record changes in this version.
+
 ## 1.3.0 — 2026-12-13
 
 - The project page says why succession in fishing matters, how the directory started, with a link to
