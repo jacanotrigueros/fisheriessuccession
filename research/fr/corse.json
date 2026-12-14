@@ -6,7 +6,7 @@
     "region": "corse"
   },
   "language": "fr",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-14",
   "context": ["La recherche dans la région Corse ne prouve pas encore l'existence d'un service régional de transmission d'activité."],
   "portals": [],
   "openData": [],
@@ -33,10 +33,10 @@
       "name": "FEAMPA – Le Fonds Européen pour les Affaires Maritimes, la Pêche et l'Aquaculture",
       "url": "https://www.oec.corsica/FEAMPA-Le-Fonds-Europeen-pour-les-Affaires-Maritimes-la-Peche-et-l-Aquaculture_a39.html",
       "kind": "OFFICIAL_PORTAL",
-      "status": "TO_CHECK",
-      "reason": "L'OEC est l'organisme intermédiaire régional; la stratégie prévoit l'installation des jeunes pêcheurs et des aquaculteurs. Vérifier la fiche opérationnelle, les dates, le dépôt et le droit de citation; le programme ne démontre pas un appel ouvert.",
+      "status": "ADMITTED",
       "foundBy": "fr-corse-entry",
-      "checkedOn": "2026-11-30"
+      "checkedOn": "2026-12-14",
+      "resourceId": "corse-feampa-installation-pecheurs"
     }
   ],
   "log": [
@@ -54,6 +54,11 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "Aucun des dossiers vérifiés pour cette édition n’a donné lieu à une fiche propre à cette région."
+    },
+    {
+      "date": "2026-12-14",
+      "by": "CLAUDE",
+      "summary": "La fiche du FEAMPA en Corse a été vérifiée et ajoutée."
     }
   ]
 }

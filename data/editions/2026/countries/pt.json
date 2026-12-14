@@ -4,8 +4,8 @@
   "edition": "2026",
   "country": "PT",
   "officialName": "Portugal",
-  "published": "2026-12-05",
-  "summary": "Consulte como transmitir um título de aquicultura, adquirir uma embarcação de pesca, pedir uma primeira licença ou comunicar a transferência de quotas de pescada. O Alentejo tem ainda uma ficha sobre a pesca à linha apeada no Sudoeste Alentejano e Costa Vicentina.",
+  "published": "2026-12-14",
+  "summary": "Consulte como instalar um estabelecimento aquícola, transmitir um título de aquicultura, adquirir uma embarcação de pesca, pedir uma primeira licença ou comunicar a transferência de quotas de pescada. O Alentejo tem ainda uma ficha sobre a pesca à linha apeada no Sudoeste Alentejano e Costa Vicentina.",
   "coverage": {
     "status": "PARTIAL",
     "note": "Em 5 de dezembro de 2026 foram consultadas as páginas do gov.pt e da DGRM sobre os procedimentos publicados. Ficaram por verificar os regimes próprios das regiões autónomas, as regras de pesca profissional em águas interiores e os avisos de apoio do Mar 2030.",
@@ -33,6 +33,13 @@
         "tool": "CHATGPT",
         "model": "GPT-6",
         "processedAt": "2026-12-05",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-2026-12",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.5",
+        "processedAt": "2026-12-14",
         "promptVersion": "1.1.0"
       }
     ]
@@ -287,6 +294,44 @@
         }
       ],
       "generatorId": "chatgpt-pt"
+    },
+    {
+      "generatorId": "claude-2026-12",
+      "status": "ACTIVE",
+      "operatorType": "PUBLIC",
+      "id": "pt-instalar-estabelecimento-aquicola",
+      "name": "Instalar um novo estabelecimento aquícola",
+      "kind": "OFFICIAL_PORTAL",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Instituto da Conservação da Natureza e das Florestas, I.P.",
+      "metaTitle": "Instalar um estabelecimento aquícola: pedir o TAA",
+      "metaDescription": "Como pedir o Título de Atividade Aquícola em águas interiores: serviço online, documentos, taxa e análise do pedido.",
+      "whatItOffers": "A página do ICNF explica como pedir o Título de Atividade Aquícola (TAA) para instalar um novo estabelecimento em águas interiores, que documentos juntar e que entidades são consultadas.",
+      "howToAccess": "O pedido é feito no ePortugal/Balcão do Empreendedor, com autenticação por Cartão de Cidadão ou Chave Móvel Digital. Depois do pagamento da taxa começam o procedimento e os prazos.",
+      "accessUrl": "https://www.icnf.pt/pesca/aquiculturacomercial/instalarnovoestabelecimentoaquicola",
+      "targetProfiles": ["NEW_ENTRANT"],
+      "languages": ["pt"],
+      "accessCostType": "FEE_REQUIRED",
+      "sources": [
+        {
+          "url": "https://www.icnf.pt/pesca/aquiculturacomercial/instalarnovoestabelecimentoaquicola",
+          "title": "ICNF - Instituto da Conservação da Natureza e das Florestas",
+          "consultedOn": "2026-12-14",
+          "quotes": [
+            "Os procedimentos para atribuição de Título de Atividade Aquícola (TAA) decorrem no EPortugal/Balcão do Empreendedor",
+            "Autenticar-se, utilizando para o efeito o Cartão de Cidadão ou a Chave Móvel Digital;",
+            "o requerente receberá uma notificação para pagamento da taxa devida;",
+            "Uma vez paga a taxa o procedimento e respetivos prazos são iniciados;",
+            "título de atividade aquícola - águas interiores"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-14",
+            "method": "BROWSER"
+          }
+        }
+      ]
     }
   ],
   "news": [],

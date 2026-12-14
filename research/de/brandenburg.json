@@ -6,7 +6,7 @@
     "region": "brandenburg"
   },
   "language": "de",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-14",
   "context": [
     "Für Brandenburg ist noch nicht nachgewiesen, welche öffentlichen Stellen eine gewerbliche Fischereiübernahme oder Aquakulturzulassung entscheiden."
   ],
@@ -35,20 +35,20 @@
       "name": "Förderung der Aquakultur und Binnenfischerei in Brandenburg und Berlin",
       "url": "https://lelf.brandenburg.de/lelf/de/service/foerderung/aquakultur-und-binnenfischerei/",
       "kind": "FINANCIAL_SUPPORT",
-      "status": "TO_CHECK",
-      "reason": "Gemeinsame Richtlinie vom 07.05.2024 für beide Länder; keine zwei unabhängigen Maßnahmen. Richtlinie, konkrete Einstiegstatbestände, Fristen und Rechte prüfen; gemeinsame Geltung in Berliner Brief vermerkt.",
+      "status": "REJECTED",
+      "reason": "Allgemeine EMFAF-Förderung der Aquakultur und Binnenfischerei ohne eigenes Angebot für Einstieg oder Übergabe.",
       "foundBy": "de-brandenburg-farm",
-      "checkedOn": "2026-11-30"
+      "checkedOn": "2026-12-14"
     },
     {
       "id": "de-bb-training",
       "name": "Fischwirtin / Fischwirt – Ausbildung",
       "url": "https://lelf.brandenburg.de/lelf/de/landwirtschaft/berufliche-bildung/berufsausbildung/fischwirtin/",
       "kind": "TRAINING",
-      "status": "TO_CHECK",
-      "reason": "LELF beschreibt Ausbildungsfachrichtung Aquakultur und Binnenfischerei in Brandenburg; Küstenfischerei in M-V und Schleswig-Holstein. Aktuelle Ausbildungswege und Nutzungsrechte prüfen.",
+      "status": "ADMITTED",
       "foundBy": "de-brandenburg-entry",
-      "checkedOn": "2026-11-30"
+      "checkedOn": "2026-12-14",
+      "resourceId": "brandenburg-ausbildung-fischwirt"
     }
   ],
   "log": [
@@ -61,6 +61,11 @@
       "date": "2026-11-30",
       "by": "RESEARCHER",
       "summary": "Gezielte Recherche; amtliche Seiten ausgewertet, vollständige Instrumenten-, Rechte- und technische Prüfung noch offen. Kein neuer Ressourceneintrag."
+    },
+    {
+      "date": "2026-12-14",
+      "by": "CLAUDE",
+      "summary": "Quellen erneut geprüft: Aufnahme und Ablehnung mit Begründung erfasst."
     }
   ]
 }

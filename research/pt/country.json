@@ -5,7 +5,7 @@
     "country": "PT"
   },
   "language": "pt",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-14",
   "context": [
     "As regiões NUTS servem apenas para organizar a pesquisa; as competências da pesca e da aquicultura devem ser comprovadas em cada fonte."
   ],
@@ -50,9 +50,10 @@
       "name": "Programa MAR 2030",
       "url": "https://mar2030.pt/",
       "kind": "OFFICIAL_PORTAL",
-      "status": "TO_CHECK",
-      "reason": "O portal identifica possíveis avisos e entidades, mas nenhum foi aceite como recurso de sucessão sem verificação do texto, do prazo e dos termos de utilização.",
-      "foundBy": "pt-national-1"
+      "status": "REJECTED",
+      "reason": "Página inicial geral do programa MAR 2030, sem um percurso próprio de entrada ou transmissão.",
+      "foundBy": "pt-national-1",
+      "checkedOn": "2026-12-14"
     },
     {
       "id": "pt-eu-aquaculture",
@@ -139,10 +140,11 @@
       "id": "pt-icnf-aqua-install",
       "name": "Instalar novo estabelecimento aquícola",
       "url": "https://www.icnf.pt/pesca/aquiculturacomercial/instalarnovoestabelecimentoaquicola",
-      "kind": "POLICY",
-      "status": "TO_CHECK",
-      "reason": "A pesquisa apontou para o serviço de TAA em águas interiores. A abertura direta devolveu apenas a estrutura do portal; falta leitura substantiva, condições e direitos.",
-      "foundBy": "pt-national-2"
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "foundBy": "pt-national-2",
+      "resourceId": "pt-instalar-estabelecimento-aquicola",
+      "checkedOn": "2026-12-14"
     },
     {
       "id": "pt-dgrm-formacao",
@@ -272,6 +274,11 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "Integração de seis fichas verificadas na edição de 2026."
+    },
+    {
+      "date": "2026-12-14",
+      "by": "CLAUDE",
+      "summary": "Páginas revistas: admissões e exclusões registadas com o motivo."
     }
   ]
 }

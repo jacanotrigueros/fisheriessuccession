@@ -6,7 +6,7 @@
     "region": "zuid-holland"
   },
   "language": "nl",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-14",
   "context": [
     "Voor Zuid-Holland is nog niet vastgesteld of er een afzonderlijke regeling voor overdracht van beroepsvisserij of aquacultuur bestaat."
   ],
@@ -35,10 +35,10 @@
       "name": "Ondertekening aangepast convenant Visserij Ontwikkelplan Hollandse Haringkust",
       "url": "https://www.zuid-holland.nl/politiek-bestuur/gedeputeerde-staten/besluiten/besluit/ondertekening-aangepast-convenant-visserij-ontwikkelplan-hollandse-haringkust",
       "kind": "ADVICE",
-      "status": "TO_CHECK",
-      "reason": "Zuid-Holland penvoerder voor gezamenlijke regio met Noord-Holland en gemeenten Den Haag, Katwijk en Velsen. Projecten onderwijs, erfgoed en clusterontwikkeling; geen rechtstreeks aanvraagbare overnamehulp aangetoond. Controleer uitvoerder en dienst.",
+      "status": "REJECTED",
+      "reason": "Convenant over gemeenschapsprojecten; geen dienst of aanvraag voor wie instroomt of overdraagt.",
       "foundBy": "nl-zuid-holland-entry",
-      "checkedOn": "2026-11-30"
+      "checkedOn": "2026-12-14"
     },
     {
       "id": "nl-stc-sw6",
@@ -66,6 +66,11 @@
       "date": "2026-12-05",
       "by": "RESEARCHER",
       "summary": "De toegelaten procedures staan in de landelijke editie bij RVO en de NVWA. Voor deze provincie is geen afzonderlijk record toegelaten."
+    },
+    {
+      "date": "2026-12-14",
+      "by": "CLAUDE",
+      "summary": "Kandidaat beoordeeld en met reden afgewezen."
     }
   ]
 }
