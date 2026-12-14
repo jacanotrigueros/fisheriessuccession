@@ -6,7 +6,7 @@
     "region": "marche"
   },
   "language": "it",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-14",
   "context": [
     "La ricerca su Marche non stabilisce ancora quali uffici abbiano competenza nella pesca professionale e nell'acquacoltura.",
     "Il territorio è un riferimento geografico; i diritti di pesca e le concessioni vanno verificati nella fonte originale."
@@ -36,9 +36,10 @@
       "name": "FAQ sulle licenze di pesca nelle acque interne",
       "url": "https://www.regione.marche.it/Entra-in-Regione/URP/La-Regione-risponde/Faq/Post/86356/Occorre-una-licenza-per-esercitare-la-pesca-nelle-acque-interne",
       "kind": "POLICY",
-      "status": "TO_CHECK",
-      "reason": "Solo pista da ricerca: l'apertura della pagina è fallita. Non si attribuiscono contenuti, competenza o diritti; riprovare la fonte primaria e distinguere la licenza professionale da quella ricreativa.",
-      "foundBy": "it-marche-vessel"
+      "status": "REJECTED",
+      "reason": "Domanda generale sulle licenze nelle acque interne, senza il percorso professionale.",
+      "foundBy": "it-marche-vessel",
+      "checkedOn": "2026-12-14"
     }
   ],
   "log": [
@@ -56,6 +57,11 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "Nessuna risorsa di questo territorio ammessa nella ricerca del 5 dicembre."
+    },
+    {
+      "date": "2026-12-14",
+      "by": "CLAUDE",
+      "summary": "Pagine ricontrollate: ammissioni e scarti registrati con il motivo."
     }
   ]
 }

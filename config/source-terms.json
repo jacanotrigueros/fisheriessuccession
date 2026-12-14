@@ -611,11 +611,11 @@
     },
     {
       "host": "euskadi.eus",
-      "ground": "UNRESERVED",
+      "ground": "NO_PERMISSION",
       "termsUrl": "https://www.euskadi.eus/informacion/-/informacion-legal/",
       "readOn": "2026-12-14",
-      "finding": "The notice warns against unauthorised use of its information without requiring prior consent or forbidding quotes.",
-      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "finding": "The notice warns that unauthorised use of the site's information will lead to legal action and does not say which uses need authorisation. Where that is not clear, this project asks first.",
+      "route": "Ask the Basque Government for permission to quote and link.",
       "uses": {
         "quote": "UNKNOWN",
         "link": "UNKNOWN",
