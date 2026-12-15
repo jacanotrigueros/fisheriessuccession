@@ -7,6 +7,8 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 
 - Spain: two national records for somebody taking over a fishing vessel, on reporting the change of owner
   within three months and the change of operator. The coverage note now counts eight regions, not seven.
+- Add Slovenia, with Slovenian and its twelve statistical regions: the water permit transfer and an aquaculture
+  investment call, read on 15 December 2026.
 - Re-read every cited page once a week in GitHub Actions and report on an issue what changed, what is new and
   what has to be read by hand (`docs/source-watch.md`). A page nothing could read is never counted as verified.
 - Ireland: the oyster dredge licence record now states the 2027 round, open until 12 noon on 18 December
