@@ -1020,6 +1020,71 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "gov.si",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.gov.si/o-spletnem-mestu/",
+      "readOn": "2026-12-15",
+      "finding": "No reuse notice was found on the about page or in the footer of the pages read.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "ktn.lko.at",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://ktn.lko.at/impressum+2400+2121838",
+      "readOn": "2026-12-15",
+      "finding": "The imprint limits the information to personal use, forbids further use and passing it on without the organisation's consent, and asks for written consent to take over texts («Ebenso bedarf eine Übernahme von Texten der schriftlichen Zustimmung»). Hyperlinks are welcome when they open in a new window. No permission for quoting or linking is on record; the publish gate keeps it out.",
+      "route": "A permission from the operator covering own descriptions, a link and short attributed quotes in the public data files, or a published notice that grants them, would allow its records.",
+      "uses": {
+        "quote": "NOT_PERMITTED",
+        "link": "UNKNOWN",
+        "extract": "NOT_PERMITTED"
+      }
+    },
+    {
+      "host": "stmk.lko.at",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://stmk.lko.at/impressum+2400+2121827",
+      "readOn": "2026-12-15",
+      "finding": "The imprint limits the information to personal use, forbids further use and passing it on without the organisation's consent, and asks for written consent to take over texts («Ebenso bedarf eine Übernahme von Texten der schriftlichen Zustimmung»). Hyperlinks are welcome when they open in a new window. No permission for quoting or linking is on record; the publish gate keeps it out.",
+      "route": "A permission from the operator covering own descriptions, a link and short attributed quotes in the public data files, or a published notice that grants them, would allow its records.",
+      "uses": {
+        "quote": "NOT_PERMITTED",
+        "link": "UNKNOWN",
+        "extract": "NOT_PERMITTED"
+      }
+    },
+    {
+      "host": "wien.lko.at",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://wien.lko.at/impressum+2400+2121834",
+      "readOn": "2026-12-15",
+      "finding": "The imprint limits the information to personal use, forbids further use and passing it on without the organisation's consent, and asks for written consent to take over texts («Ebenso bedarf eine Übernahme von Texten der schriftlichen Zustimmung»). Hyperlinks are welcome when they open in a new window. No permission for quoting or linking is on record; the publish gate keeps it out.",
+      "route": "A permission from the operator covering own descriptions, a link and short attributed quotes in the public data files, or a published notice that grants them, would allow its records.",
+      "uses": {
+        "quote": "NOT_PERMITTED",
+        "link": "UNKNOWN",
+        "extract": "NOT_PERMITTED"
+      }
+    },
+    {
+      "host": "fishhealth.ie",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://www.fishhealth.ie/fhu/terms-use",
+      "readOn": "2026-12-15",
+      "finding": "Section 16.1 of the terms of use reserves all rights: «you will not copy, reproduce, alter, modify, or create derivative works from the Website». No permission for quoting or linking is on record; the publish gate keeps it out.",
+      "route": "A permission from the operator covering own descriptions, a link and short attributed quotes in the public data files, or a published notice that grants them, would allow its records.",
+      "uses": {
+        "quote": "NOT_PERMITTED",
+        "link": "UNKNOWN",
+        "extract": "NOT_PERMITTED"
+      }
     }
   ]
 }

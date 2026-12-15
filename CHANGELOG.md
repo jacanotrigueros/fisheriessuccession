@@ -3,6 +3,17 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
+## Unreleased
+
+- Add Sweden, with Swedish and its twenty-one counties: seven national records on the fishing licence, vessel
+  ownership, fishing opportunities, fishing leases and aquaculture start-up aid, read on 15 December 2026.
+- Add Slovenia, with Slovenian and its twelve statistical regions: the water permit transfer and an aquaculture
+  investment call, read on 15 December 2026.
+- Re-read every cited page once a week in GitHub Actions and report on an issue what changed, what is new and
+  what has to be read by hand (`docs/source-watch.md`). A page nothing could read is never counted as verified.
+- Ireland: the oyster dredge licence record now states the 2027 round, open until 12 noon on 18 December
+  2026, and that only applicants with boats on the sea fishing boat register are accepted.
+
 ## 1.7.0 — 2026-12-14
 
 - Add the Mar 2030 aid for a young fisher's first vessel in mainland Portugal, quoted from the

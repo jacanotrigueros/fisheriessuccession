@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "SI",
+    "region": "pomurska"
+  },
+  "language": "sl",
+  "updatedOn": "2026-12-15",
+  "context": ["Posebnega ukrepa za prenos ribiške ali ribogojske dejavnosti v Pomurski regiji še nismo potrdili."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "si-pomurska-1",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Pomurska regija gospodarski ribolov dovoljenje prenos"
+    },
+    {
+      "id": "si-pomurska-2",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Pomurska regija akvakultura vodno dovoljenje prevzem ribogojnice"
+    },
+    {
+      "id": "si-pomurska-3",
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
+      "query": "Pomurska regija podpora ribiči akvakultura usposabljanje"
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-15",
+      "by": "RESEARCHER",
+      "summary": "Za vsako regijo so pripravljene poizvedbe. Regionalni viri še niso sprejeti za objavo."
+    }
+  ]
+}

@@ -29,6 +29,7 @@ export const LANGUAGE_NAMES: Record<string, string> = {
   hu: "Hungarian",
   hr: "Croatian",
   sv: "Swedish",
+  sl: "Slovenian",
   fi: "Finnish",
   bg: "Bulgarian",
 };
@@ -83,6 +84,7 @@ const OWN_ONLY: Record<string, ReadonlySet<string>> = {
   sv: words(
     "och att det som en ett på är av för med till den om inte eller från har kan ska vid även också efter utan mellan under över när där vilka deras denna dessa",
   ),
+  sl: words("in je na za se da ki po pri ali so ne če lahko bo kot tudi med brez pred iz od do ob"),
   hr: words(
     "a ako ali bez bi bila bile bili bilo bio bismo biste će ćemo ćete da do ga gdje i ili im iz ja je jer joj ju kad kako kao kod koji koja koje kroz li me mi mu na nad nam nas ne nego ni o od on ona oni pa po pod prema pri sa sam se si smo ste su što te ti u uz za",
   ),
