@@ -36,7 +36,7 @@ export const founderStory = {
     costsTitle: "What it costs to maintain",
     costs: [
       "The expensive part of this directory is not the website but the data: discovering each resource, checking it against its source and, where its terms require it, obtaining permission before publishing it. Without that permission, it is not published.",
-      "The directory has more than 60 records, with resources from 12 countries and the European framework, and hundreds of verbatim quotes.",
+      "The directory has more than 60 records, with resources from 13 countries and the European framework, and hundreds of verbatim quotes.",
       "Once that work is done, the infrastructure is simple: a static website generated from the data and hosted on GitHub Pages, at no cost while the repository is public. The fisheriessuccession.eu domain and its DNS are with OVH, and renewing the domain is a recurring expense. I paid for the OVH contact mailbox once. There’s no further charge for it as long as I keep the domain. I use Formspree’s free tier for the report form and GoatCounter’s free tier to count pageviews.",
     ],
     free: [
@@ -63,7 +63,7 @@ export const founderStory = {
     costsTitle: "Qué cuesta mantenerlo",
     costs: [
       "Lo caro de este directorio no es la web, sino el dato: descubrir cada recurso, comprobarlo en su fuente y, cuando sus condiciones lo exigen, obtener autorización antes de publicarlo. Si no la tengo, no se publica.",
-      "El directorio supera las 60 fichas, con recursos de 12 países y del marco europeo, y cientos de citas textuales.",
+      "El directorio supera las 60 fichas, con recursos de 13 países y del marco europeo, y cientos de citas textuales.",
       "Hecho ese trabajo, la infraestructura es sencilla: una web estática generada a partir de los datos y alojada en GitHub Pages, sin coste mientras el repositorio sea público. El dominio fisheriessuccession.eu y su DNS están en OVH, y la renovación del dominio es un gasto recurrente. Pagué una sola vez por el buzón de contacto en OVH. No hay más cargos por el buzón mientras mantenga el dominio. Uso el plan gratuito de Formspree para el formulario de avisos y el de GoatCounter para contar las páginas vistas.",
     ],
     free: [
@@ -90,7 +90,7 @@ export const founderStory = {
     costsTitle: "Quanto custa mantê-lo",
     costs: [
       "A parte cara deste diretório não é o site, mas os dados: descobrir cada recurso, verificá-lo na fonte e, quando as suas condições o exigem, obter autorização antes de o publicar. Sem essa autorização, não é publicado.",
-      "O diretório ultrapassa as 60 fichas, com recursos de 12 países e do quadro europeu, e centenas de citações textuais.",
+      "O diretório ultrapassa as 60 fichas, com recursos de 13 países e do quadro europeu, e centenas de citações textuais.",
       "Feito esse trabalho, a infraestrutura é simples: um site estático gerado a partir dos dados e alojado no GitHub Pages, sem custos enquanto o repositório for público. O domínio fisheriessuccession.eu e o respetivo DNS estão na OVH, e a renovação do domínio é uma despesa recorrente. Paguei uma única vez pela caixa de correio de contacto na OVH. Não haverá mais encargos pela caixa de correio enquanto eu mantiver o domínio. Uso o plano gratuito da Formspree para o formulário de comunicação de problemas e o da GoatCounter para contar as visualizações de páginas.",
     ],
     free: [
@@ -117,7 +117,7 @@ export const founderStory = {
     costsTitle: "Quanto costa mantenerlo",
     costs: [
       "La parte costosa di questo repertorio non è il sito, ma il dato: scoprire ogni risorsa, verificarla alla fonte e, quando le sue condizioni lo richiedono, ottenere un’autorizzazione prima di pubblicarla. Senza autorizzazione, non viene pubblicata.",
-      "Il repertorio supera le 60 schede, con risorse di 12 paesi e del quadro europeo, e centinaia di citazioni testuali.",
+      "Il repertorio supera le 60 schede, con risorse di 13 paesi e del quadro europeo, e centinaia di citazioni testuali.",
       "Fatto questo lavoro, l’infrastruttura è semplice: un sito statico generato dai dati e ospitato su GitHub Pages, senza costi finché il repository è pubblico. Il dominio fisheriessuccession.eu e il suo DNS sono presso OVH, e il rinnovo del dominio è una spesa ricorrente. Ho pagato una sola volta la casella di posta di contatto presso OVH. Non ci sono altri costi per la casella finché mantengo il dominio. Uso il piano gratuito di Formspree per il modulo di segnalazione e quello di GoatCounter per contare le visualizzazioni delle pagine.",
     ],
     free: [
@@ -144,7 +144,7 @@ export const founderStory = {
     costsTitle: "Wat het onderhoud kost",
     costs: [
       "Het dure deel van deze gids is niet de website maar de data: elke bron vinden, controleren bij de oorsprong en, wanneer de voorwaarden dat vereisen, toestemming krijgen vóór publicatie. Zonder die toestemming wordt er niet gepubliceerd.",
-      "De gids telt meer dan 60 vermeldingen, met bronnen uit 12 landen en het Europese kader, en honderden letterlijke citaten.",
+      "De gids telt meer dan 60 vermeldingen, met bronnen uit 13 landen en het Europese kader, en honderden letterlijke citaten.",
       "Als dat werk gedaan is, is de infrastructuur eenvoudig: een statische website die uit de data wordt opgebouwd en op GitHub Pages staat, zonder kosten zolang de repository openbaar is. Het domein fisheriessuccession.eu en de DNS ervan staan bij OVH, en de verlenging van het domein is een terugkerende uitgave. Ik heb de contactmailbox bij OVH eenmalig betaald. Zolang ik het domein aanhoud, komen er voor de mailbox geen kosten bij. Ik gebruik het gratis abonnement van Formspree voor het meldformulier en dat van GoatCounter om paginaweergaven te tellen.",
     ],
     free: [
@@ -171,7 +171,7 @@ export const founderStory = {
     costsTitle: "Was die Pflege kostet",
     costs: [
       "Teuer an diesem Verzeichnis ist nicht die Website, sondern die Daten: jedes Angebot finden, an der Quelle prüfen und, wo deren Bedingungen es verlangen, vor der Veröffentlichung eine Genehmigung einholen. Ohne diese Genehmigung wird nichts veröffentlicht.",
-      "Das Verzeichnis umfasst mehr als 60 Einträge mit Angeboten aus 12 Ländern und dem europäischen Rahmen sowie Hunderte wörtliche Zitate.",
+      "Das Verzeichnis umfasst mehr als 60 Einträge mit Angeboten aus 13 Ländern und dem europäischen Rahmen sowie Hunderte wörtliche Zitate.",
       "Ist diese Arbeit getan, ist die Infrastruktur einfach: eine aus den Daten erzeugte statische Website auf GitHub Pages, kostenlos, solange das Repository öffentlich ist. Die Domain fisheriessuccession.eu und ihr DNS liegen bei OVH; die Verlängerung der Domain ist eine wiederkehrende Ausgabe. Das Kontaktpostfach bei OVH habe ich einmalig bezahlt. Solange ich die Domain behalte, fallen für das Postfach keine weiteren Gebühren an. Für das Meldeformular nutze ich den kostenlosen Tarif von Formspree und für die Zählung der Seitenaufrufe den von GoatCounter.",
     ],
     free: [
@@ -198,7 +198,7 @@ export const founderStory = {
     costsTitle: "Ce que coûte sa maintenance",
     costs: [
       "La partie coûteuse de cet annuaire n’est pas le site, mais la donnée : découvrir chaque ressource, la vérifier à la source et, lorsque ses conditions l’exigent, obtenir une autorisation avant de la publier. Sans cette autorisation, elle n’est pas publiée.",
-      "L’annuaire compte plus de 60 fiches, avec des ressources de 12 pays et du cadre européen, et des centaines de citations textuelles.",
+      "L’annuaire compte plus de 60 fiches, avec des ressources de 13 pays et du cadre européen, et des centaines de citations textuelles.",
       "Une fois ce travail fait, l’infrastructure est simple : un site statique généré à partir des données et hébergé sur GitHub Pages, sans frais tant que le dépôt est public. Le domaine fisheriessuccession.eu et son DNS sont chez OVH, et le renouvellement du domaine est une dépense récurrente. J’ai payé une seule fois la boîte mail de contact chez OVH. Il n’y a pas de frais supplémentaires pour cette boîte tant que je conserve le nom de domaine. J’utilise l’offre gratuite de Formspree pour le formulaire de signalement et celle de GoatCounter pour compter les pages vues.",
     ],
     free: [
@@ -225,7 +225,7 @@ export const founderStory = {
     costsTitle: "Ile kosztuje utrzymanie",
     costs: [
       "Kosztowną częścią tego katalogu nie jest strona, lecz dane: odnalezienie każdego zasobu, sprawdzenie go u źródła i, gdy wymagają tego jego warunki, uzyskanie zgody przed publikacją. Bez tej zgody zasób nie jest publikowany.",
-      "Katalog liczy ponad 60 wpisów, z zasobami z 12 krajów i ram europejskich, oraz setki dosłownych cytatów.",
+      "Katalog liczy ponad 60 wpisów, z zasobami z 13 krajów i ram europejskich, oraz setki dosłownych cytatów.",
       "Po wykonaniu tej pracy infrastruktura jest prosta: statyczna strona generowana z danych i utrzymywana na GitHub Pages, bez opłat, dopóki repozytorium jest publiczne. Domena fisheriessuccession.eu i jej DNS są w OVH, a odnowienie domeny to powtarzający się wydatek. Za skrzynkę kontaktową w OVH zapłaciłem raz. Dopóki utrzymuję domenę, nie ponoszę dodatkowych opłat za skrzynkę. Korzystam z bezpłatnego planu Formspree do obsługi formularza zgłoszeń i z bezpłatnego planu GoatCounter do zliczania odsłon.",
     ],
     free: [
@@ -252,7 +252,7 @@ export const founderStory = {
     costsTitle: "Mitä ylläpito maksaa",
     costs: [
       "Tässä hakemistossa kallista ei ole sivusto vaan tieto: jokaisen resurssin löytäminen, tarkistaminen lähteestä ja, kun lähteen ehdot sitä edellyttävät, luvan hankkiminen ennen julkaisemista. Ilman lupaa sitä ei julkaista.",
-      "Hakemistossa on yli 60 tietuetta, resursseja 12 maasta ja Euroopan tasolta sekä satoja sanatarkkoja lainauksia.",
+      "Hakemistossa on yli 60 tietuetta, resursseja 13 maasta ja Euroopan tasolta sekä satoja sanatarkkoja lainauksia.",
       "Kun tämä työ on tehty, infrastruktuuri on yksinkertainen: tiedoista tuotettu staattinen sivusto GitHub Pages -palvelussa, maksutta niin kauan kuin tietovarasto on julkinen. Verkkotunnus fisheriessuccession.eu ja sen DNS ovat OVH:lla, ja verkkotunnuksen uusiminen on toistuva kulu. Maksoin OVH:n yhteyssähköpostista kertamaksun. Siitä ei tule lisäkuluja niin kauan kuin pidän verkkotunnuksen. Käytän ilmoituslomakkeeseen Formspreen maksutonta versiota ja sivunäyttöjen laskemiseen GoatCounterin maksutonta versiota.",
     ],
     free: [
@@ -279,7 +279,7 @@ export const founderStory = {
     costsTitle: "Τι κοστίζει η συντήρησή του",
     costs: [
       "Το ακριβό μέρος αυτού του καταλόγου δεν είναι ο ιστότοπος, αλλά τα δεδομένα: να εντοπιστεί κάθε πόρος, να ελεγχθεί στην πηγή του και, όταν το απαιτούν οι όροι της, να ληφθεί άδεια πριν από τη δημοσίευση. Χωρίς την άδεια, δεν δημοσιεύεται.",
-      "Ο κατάλογος έχει περισσότερες από 60 καταχωρίσεις, με πόρους από 12 χώρες και το ευρωπαϊκό πλαίσιο, και εκατοντάδες αυτολεξεί αποσπάσματα.",
+      "Ο κατάλογος έχει περισσότερες από 60 καταχωρίσεις, με πόρους από 13 χώρες και το ευρωπαϊκό πλαίσιο, και εκατοντάδες αυτολεξεί αποσπάσματα.",
       "Αφού γίνει αυτή η δουλειά, η υποδομή είναι απλή: ένας στατικός ιστότοπος που παράγεται από τα δεδομένα και φιλοξενείται στο GitHub Pages, χωρίς κόστος όσο το αποθετήριο είναι δημόσιο. Το όνομα χώρου fisheriessuccession.eu και το DNS του βρίσκονται στην OVH, και η ανανέωσή του είναι επαναλαμβανόμενη δαπάνη. Πλήρωσα μία φορά για το γραμματοκιβώτιο επικοινωνίας στην OVH. Δεν υπάρχει άλλη χρέωση για το γραμματοκιβώτιο όσο διατηρώ το όνομα χώρου. Χρησιμοποιώ το δωρεάν πακέτο της Formspree για τη φόρμα αναφοράς προβλημάτων και το αντίστοιχο πακέτο του GoatCounter για την καταμέτρηση των προβολών σελίδων.",
     ],
     free: [
@@ -306,13 +306,40 @@ export const founderStory = {
     costsTitle: "Koliko košta održavanje",
     costs: [
       "Skupi dio ovog imenika nije web-mjesto, nego podaci: pronaći svaki resurs, provjeriti ga na izvoru i, kad to uvjeti izvora zahtijevaju, dobiti dopuštenje prije objave. Bez dopuštenja se ne objavljuje.",
-      "Imenik ima više od 60 zapisa, s resursima iz 12 zemalja i europskog okvira, te stotine doslovnih navoda.",
+      "Imenik ima više od 60 zapisa, s resursima iz 13 zemalja i europskog okvira, te stotine doslovnih navoda.",
       "Kad je taj posao obavljen, infrastruktura je jednostavna: statičko web-mjesto izrađeno iz podataka i smješteno na GitHub Pages, bez troška dok je repozitorij javan. Domena fisheriessuccession.eu i njezin DNS su kod OVH-a, a obnova domene ponavljajući je trošak. Pretinac e-pošte za kontakt kod OVH-a platio sam jednokratno. Za njega nema dodatnih troškova dok zadržavam domenu. Za obrazac za prijavu problema koristim besplatni paket Formspreeja, a za brojanje pregleda stranica besplatni paket GoatCountera.",
     ],
     free: [
       "Izrada i održavanje imenika imaju i profesionalnu vrijednost za mene. To je javni portfelj u kojem mogu primijeniti i pokazati svoje programerske vještine, isprobavati ideje, učiti i preuzimati inicijativu. Radno iskustvo pokazalo mi je da se spremnost na učenje i inicijativa cijene.",
       "Pristup je besplatan, ali projekt zahtijeva neplaćeni rad u slobodno vrijeme. Koristim i alate koji se plaćaju, uključujući umjetnu inteligenciju. Neke pretplate nisu nužne ili ih koristim za više projekata. Objavljeno statičko web-mjesto može raditi i bez njih. Rezultati koje daju alati sami po sebi nisu dokaz i ne zamjenjuju izvore, ljudsku provjeru ni mišljenje stručnjaka.",
       "Osobna i profesionalna korist koju imam od projekta omogućuje mi da imenik nudim besplatno. Imenik će ostati besplatan. Davanje dopuštenja za objavu organizaciju nikad ništa ne košta. Buduće održavanje nije zajamčeno.",
+    ],
+  },
+  sv: {
+    personalTitle: "Personen bakom projektet",
+    freeTitle: "Varför det är gratis",
+    personal: [
+      "Jag heter José Antonio Cano Trigueros och är mjukvaruutvecklare. Jag arbetar yrkesmässigt med teknik, bland annat i en miljö som kopplar samman jordbrukares produkter med konsumenter. FisheriesSuccession är ett personligt projekt.",
+      "Jag har ingen koppling till fisket.",
+    ],
+    whyTitle: "Varför generationsskiftet i fisket är viktigt",
+    why: [
+      "Generationsväxlingen är inte bara ett problem för jordbruket utan för hela primärnäringen. När ingen för en verksamhet vidare kan också utövarnas kunskap gå förlorad. Inom fiske och vattenbruk kan ett övertagande dessutom gälla fartyg, licenser, fiskerättigheter eller koncessioner, var och en med sina egna förfaranden.",
+    ],
+    originTitle: "Hur det började",
+    origin: [
+      "FisheriesSuccession är den naturliga fortsättningen på FarmSuccession. Under de första veckorna fick FarmSuccession besök, syntes i sökmotorer och började anges som källa i svar från artificiell intelligens. Det uppmuntrade mig att använda samma metod för yrkesfisket och vattenbruket. Katalogen förmedlar och handlägger ingenting; den hjälper dig att hitta vem du ska vända dig till.",
+    ],
+    costsTitle: "Vad det kostar att hålla igång",
+    costs: [
+      "Det dyra med katalogen är inte webbplatsen utan uppgifterna: att hitta varje resurs, kontrollera den mot källan och, när källans villkor kräver det, få tillstånd innan den publiceras. Utan tillståndet publiceras den inte.",
+      "Katalogen har fler än 60 poster, med resurser från 13 länder och det europeiska ramverket, och hundratals ordagranna citat.",
+      "När det arbetet är gjort är infrastrukturen enkel: en statisk webbplats som skapas ur uppgifterna och ligger på GitHub Pages, utan kostnad så länge arkivet är offentligt. Domänen fisheriessuccession.eu och dess DNS finns hos OVH, och förnyelsen av domänen är en återkommande utgift. Jag betalade en engångsavgift för OVH:s e-postlåda för kontakt. Den kostar inget mer så länge jag behåller domänen. Jag använder Formsprees gratisnivå för anmälningsformuläret och GoatCounters gratisnivå för att räkna sidvisningar.",
+    ],
+    free: [
+      "Att bygga och sköta katalogen har också ett yrkesmässigt värde för mig. Den är en verklig offentlig portfölj där jag kan tillämpa och visa min förmåga att utveckla mjukvara, experimentera, lära mig och ta initiativ. Under mitt yrkesliv har jag märkt att viljan att lära sig och ta initiativ värdesätts. Projektet ger den ansträngningen ett praktiskt syfte.",
+      "Att tillgången är gratis betyder inte att det inte finns kostnader. Jag lägger obetald fritid på det. Jag använder vissa betalda verktyg, bland annat AI, för att utnyttja fritiden bättre. En del abonnemang är frivilliga eller delas med andra projekt; jag tänker inte behålla alla på obestämd tid. Den publicerade statiska webbplatsen kan fortsätta att fungera utan dessa utvecklingsabonnemang. Jag använder programvara och AI-verktyg som hjälp i efterforskning och underhåll. Det de tar fram är inte i sig något belägg och ersätter inte originalkällor, mänsklig granskning eller sakkunnig bedömning.",
+      "Det personliga och yrkesmässiga värde jag får ut av projektet gör att jag kan erbjuda katalogen gratis, och den kommer att förbli gratis. Att ge tillstånd att publicera kostar aldrig en organisation något. Framtida underhåll kan inte garanteras.",
     ],
   },
 } as const satisfies Record<Language, FounderStory>;

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "SE",
+    "region": "orebro"
+  },
+  "language": "sv",
+  "updatedOn": "2026-12-15",
+  "context": ["Länet är en geografisk sökenhet. Myndighetens behörighet och yrkesmässig användning ska kontrolleras mot källorna."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "se-orebro-vessel",
+      "query": "Örebro län yrkesfiske fiskebåt ägarbyte generationsskifte fiskelicens",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "se-orebro-aquaculture",
+      "query": "Örebro län vattenbruk fiskodling tillstånd överlåtelse ny ägare",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "se-orebro-support",
+      "query": "Örebro län havs- fiskeri- och vattenbruksprogrammet startstöd yrkesfiskare investeringsstöd",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "se-orebro-inland",
+      "query": "Örebro län insjöfiske yrkesfiske fiskearrende fiskerätt utbildning rådgivning",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-15",
+      "by": "CLAUDE",
+      "summary": "Geografisk struktur och sökfrågor förberedda. Inga källor för länet är lästa och inga resurser är godkända."
+    }
+  ]
+}

@@ -1,46 +1,50 @@
 {
   "/about/": {
-    "date": "2026-12-14",
-    "text": "4f654600555f28fd"
+    "date": "2026-12-15",
+    "text": "9646c59310961f1f"
   },
   "/de/projekt/": {
-    "date": "2026-12-14",
-    "text": "3987a4f2287cc1fe"
+    "date": "2026-12-15",
+    "text": "459825ae98471654"
   },
   "/es/proyecto/": {
-    "date": "2026-12-14",
-    "text": "51d0fedd11509693"
+    "date": "2026-12-15",
+    "text": "f79c9fd5eabf9b31"
   },
   "/fi/tietoa/": {
-    "date": "2026-12-14",
-    "text": "402f69c37c9f0fed"
+    "date": "2026-12-15",
+    "text": "9ec84c2ce6292fc3"
   },
   "/fr/a-propos/": {
-    "date": "2026-12-14",
-    "text": "0bcadd33242ee4ca"
+    "date": "2026-12-15",
+    "text": "92bbfeac871db36d"
   },
   "/gr/sxetika/": {
-    "date": "2026-12-14",
-    "text": "c22e962e2e30522c"
+    "date": "2026-12-15",
+    "text": "743d302de418262a"
   },
   "/hr/o-projektu/": {
-    "date": "2026-12-14",
-    "text": "a0b5998dad2e0618"
+    "date": "2026-12-15",
+    "text": "d896de145c5b7089"
   },
   "/it/progetto/": {
-    "date": "2026-12-14",
-    "text": "a7702a516a20fbcf"
+    "date": "2026-12-15",
+    "text": "8fd4f72ab46949f6"
   },
   "/nl/over/": {
-    "date": "2026-12-14",
-    "text": "f5aa4489d08e86f2"
+    "date": "2026-12-15",
+    "text": "a4b31f56ce60aba6"
   },
   "/pl/o-projekcie/": {
-    "date": "2026-12-14",
-    "text": "0c394e76a29f2ea4"
+    "date": "2026-12-15",
+    "text": "a91a90287221e749"
   },
   "/pt/sobre/": {
-    "date": "2026-12-14",
-    "text": "5d17ea595becd0ac"
+    "date": "2026-12-15",
+    "text": "a7aa42da7655e02f"
+  },
+  "/se/om/": {
+    "date": "2026-12-15",
+    "text": "9bd041eb6f9afc24"
   }
 }
