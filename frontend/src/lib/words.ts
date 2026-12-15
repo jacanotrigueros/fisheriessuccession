@@ -5152,10 +5152,13 @@ const SITUATIONS = {
     },
   },
   sv: {
-    handover: { title: "Ta över ett fartyg eller en fiskodling", hint: "Kontrollera överlåtelsen och tillstånden innan du köper." },
-    money: { title: "Hitta finansiering", hint: "Se stöd till ett första fartyg och publicerade ansökningsdatum." },
-    learn: { title: "Skaffa en yrkesbehörighet", hint: "Se vilka behörigheter, kurser och prov som krävs." },
-    context: { title: "Kontrollera reglerna", hint: "Läs fiskets regelverk och myndigheternas vägledning." },
+    handover: {
+      title: "Ta över ett fiskefartyg eller en vattenbruksanläggning",
+      hint: "Kontrollera vilka regler som gäller för överlåtelsen och tillstånden innan du köper.",
+    },
+    money: { title: "Hitta finansiering", hint: "Se stöd till förvärv av ett första fiskefartyg och publicerade ansökningsdatum." },
+    learn: { title: "Skaffa en yrkesbehörighet", hint: "Se vilka behörigheter, kurser och prov som kan krävas." },
+    context: { title: "Kontrollera reglerna", hint: "Läs regelverket för yrkesfiske och vattenbruk samt myndigheternas vägledning." },
   },
   sl: {
     handover: { title: "Prevzem ribiškega plovila ali ribogojnice", hint: "Pred nakupom preverite postopek prenosa in dovoljenja." },
