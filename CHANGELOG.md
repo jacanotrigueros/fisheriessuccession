@@ -5,6 +5,8 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 
 ## Unreleased
 
+- Spain: two national records for somebody taking over a fishing vessel, on reporting the change of owner
+  within three months and the change of operator. The coverage note now counts eight regions, not seven.
 - Add Sweden, with Swedish and its twenty-one counties: seven national records on the fishing licence, vessel
   ownership, fishing opportunities, fishing leases and aquaculture start-up aid, read on 15 December 2026.
 - Add Slovenia, with Slovenian and its twelve statistical regions: the water permit transfer and an aquaculture
