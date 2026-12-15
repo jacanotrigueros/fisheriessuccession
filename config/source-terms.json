@@ -1020,6 +1020,19 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "gov.si",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.gov.si/o-spletnem-mestu/",
+      "readOn": "2026-12-15",
+      "finding": "No reuse notice was found on the about page or in the footer of the pages read.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

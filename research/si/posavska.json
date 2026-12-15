@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "SI",
+    "region": "posavska"
+  },
+  "language": "sl",
+  "updatedOn": "2026-12-15",
+  "context": ["Posebnega ukrepa za prenos ribiške ali ribogojske dejavnosti v Posavski regiji še nismo potrdili."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "si-posavska-1",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Posavska regija gospodarski ribolov dovoljenje prenos"
+    },
+    {
+      "id": "si-posavska-2",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Posavska regija akvakultura vodno dovoljenje prevzem ribogojnice"
+    },
+    {
+      "id": "si-posavska-3",
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
+      "query": "Posavska regija podpora ribiči akvakultura usposabljanje"
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-15",
+      "by": "RESEARCHER",
+      "summary": "Za vsako regijo so pripravljene poizvedbe. Regionalni viri še niso sprejeti za objavo."
+    }
+  ]
+}
