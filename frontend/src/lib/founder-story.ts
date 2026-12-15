@@ -324,7 +324,7 @@ export const founderStory = {
     ],
     whyTitle: "Varför generationsskiftet i fisket är viktigt",
     why: [
-      "Generationsväxlingen är inte bara ett problem för jordbruket utan för hela primärnäringen. När ingen för en verksamhet vidare kan också utövarnas kunskap gå förlorad. Inom fiske och vattenbruk kan ett övertagande dessutom gälla fartyg, licenser, fiskerättigheter eller koncessioner, var och en med sina egna förfaranden.",
+      "Generationsskiftet är inte bara ett problem för jordbruket utan för hela primärnäringen. När ingen för en verksamhet vidare kan också utövarnas kunskap gå förlorad. Inom yrkesfiske och vattenbruk kan ett övertagande dessutom gälla fartyg, licenser, fiskerättigheter eller koncessioner, var och en med sina egna förfaranden.",
     ],
     originTitle: "Hur det började",
     origin: [
@@ -338,7 +338,7 @@ export const founderStory = {
     ],
     free: [
       "Att bygga och sköta katalogen har också ett yrkesmässigt värde för mig. Den är en verklig offentlig portfölj där jag kan tillämpa och visa min förmåga att utveckla mjukvara, experimentera, lära mig och ta initiativ. Under mitt yrkesliv har jag märkt att viljan att lära sig och ta initiativ värdesätts. Projektet ger den ansträngningen ett praktiskt syfte.",
-      "Att tillgången är gratis betyder inte att det inte finns kostnader. Jag lägger obetald fritid på det. Jag använder vissa betalda verktyg, bland annat AI, för att utnyttja fritiden bättre. En del abonnemang är frivilliga eller delas med andra projekt; jag tänker inte behålla alla på obestämd tid. Den publicerade statiska webbplatsen kan fortsätta att fungera utan dessa utvecklingsabonnemang. Jag använder programvara och AI-verktyg som hjälp i efterforskning och underhåll. Det de tar fram är inte i sig något belägg och ersätter inte originalkällor, mänsklig granskning eller sakkunnig bedömning.",
+      "Att katalogen är gratis att använda betyder inte att den är kostnadsfri att driva. Jag lägger obetald fritid på det. Jag använder vissa betalda verktyg, bland annat AI, för att utnyttja fritiden bättre. En del abonnemang är valfria eller delas med andra projekt; jag tänker inte behålla alla på obestämd tid. Den publicerade statiska webbplatsen kan fortsätta att fungera utan dessa utvecklingsabonnemang. Jag använder programvara och AI-verktyg som hjälp i efterforskning och underhåll. Det de tar fram är inte i sig något belägg och ersätter inte originalkällor, mänsklig granskning eller sakkunnig bedömning.",
       "Det personliga och yrkesmässiga värde jag får ut av projektet gör att jag kan erbjuda katalogen gratis, och den kommer att förbli gratis. Att ge tillstånd att publicera kostar aldrig en organisation något. Framtida underhåll kan inte garanteras.",
     ],
   },
