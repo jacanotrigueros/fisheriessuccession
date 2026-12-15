@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "COUNTRY",
+    "country": "SE"
+  },
+  "language": "sv",
+  "updatedOn": "2026-12-15",
+  "context": [
+    "Den 15 december 2026 lästes lagen om fiskearrenden och Jordbruksverkets sida om startstöd. Licenser för yrkesfisket, kvoter, utbildning och regionala stöd är ännu inte dokumenterade."
+  ],
+  "portals": [
+    {
+      "name": "Jordbruksverket: stöd till fiske och vattenbruk",
+      "url": "https://jordbruksverket.se/stod/fiske-och-vattenbruk",
+      "what": "Statliga stöd till fiske och vattenbruk."
+    }
+  ],
+  "openData": [],
+  "queries": [
+    {
+      "id": "se-national-1",
+      "kinds": ["POLICY", "FINANCIAL_SUPPORT"],
+      "query": "Sverige yrkesfiske överlåtelse licens arrende"
+    }
+  ],
+  "leads": [
+    {
+      "id": "lead-se-yrkesfiskearrende-arrendatorns-dod",
+      "name": "Arrende för yrkesfiske när arrendatorn dör",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1957390-om-fiskearrenden_sfs-1957-390/",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "foundBy": "se-national-1",
+      "checkedOn": "2026-12-15",
+      "resourceId": "se-yrkesfiskearrende-arrendatorns-dod"
+    },
+    {
+      "id": "lead-se-startstod-vattenbruk",
+      "name": "Startstöd för vattenbruk",
+      "url": "https://jordbruksverket.se/stod/fiske-och-vattenbruk/hallbara-vattenbruk/startstod",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "foundBy": "se-national-1",
+      "checkedOn": "2026-12-15",
+      "resourceId": "se-startstod-vattenbruk"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-15",
+      "by": "CLAUDE (claude-sonnet-5-5)",
+      "summary": "Två nationella källor lästes i webbläsare och godkändes. Övriga fynd väntar på kontroll."
+    }
+  ]
+}

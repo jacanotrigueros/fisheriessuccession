@@ -45,6 +45,60 @@ export const founderStory = {
       "The personal and professional value I get from the project allows me to offer the directory free of charge, and it will stay free. Giving permission to publish never costs an organisation anything. Future maintenance is not guaranteed.",
     ],
   },
+  sv: {
+    personalTitle: "Personen bakom projektet",
+    freeTitle: "Varför tillgången är kostnadsfri",
+    personal: [
+      "Jag heter José Antonio Cano Trigueros och arbetar som mjukvaruutvecklare. Yrkesmässigt arbetar jag med teknik, bland annat i en verksamhet som för samman lantbrukares produkter med konsumenter. FisheriesSuccession är ett personligt projekt.",
+      "Jag har ingen anknytning till fisket.",
+    ],
+    whyTitle: "Varför generationsväxling inom fisket är viktig",
+    why: [
+      "Generationsväxling är inte bara en utmaning för jordbruket utan för hela primärsektorn. När ingen för en verksamhet vidare kan även yrkesutövarnas kunskaper gå förlorade. Inom fiske och vattenbruk kan ett övertagande också omfatta fartyg, licenser, fiskerättigheter eller koncessioner, var och en med sina egna förfaranden.",
+    ],
+    originTitle: "Hur det började",
+    origin: [
+      "FisheriesSuccession är en naturlig fortsättning på FarmSuccession. Redan under de första veckorna fick FarmSuccession besök, dök upp i sökmotorer och började anges som källa i svar från artificiell intelligens. Det uppmuntrade mig att tillämpa samma metod på yrkesfiske och vattenbruk. Katalogen förmedlar ingenting och handlägger inga ärenden; den hjälper dig att hitta vem du ska vända dig till.",
+    ],
+    costsTitle: "Vad det kostar att underhålla katalogen",
+    costs: [
+      "Det kostsamma med katalogen är inte webbplatsen utan uppgifterna: att hitta varje resurs, kontrollera den mot dess källa och, när källans villkor kräver det, få tillstånd innan resursen publiceras. Utan det tillståndet publiceras den inte.",
+      "Katalogen innehåller fler än 60 resursposter, med resurser från 12 länder och det europeiska ramverket, samt hundratals ordagranna citat.",
+      "När det arbetet är gjort är infrastrukturen enkel: en statisk webbplats som genereras från uppgifterna och ligger på GitHub Pages, utan kostnad så länge kodarkivet är offentligt. Domänen fisheriessuccession.eu och dess DNS hanteras av OVH, och domänförnyelsen är en återkommande utgift. Jag betalade en engångsavgift för kontaktbrevlådan hos OVH. Den medför ingen ytterligare kostnad så länge jag behåller domänen. Jag använder Formsprees kostnadsfria abonnemang för kontaktformuläret och GoatCounters kostnadsfria abonnemang för att räkna sidvisningar.",
+    ],
+    free: [
+      "Att bygga och underhålla katalogen har också ett yrkesmässigt värde för mig. Det är en verklig, offentlig portfolio där jag kan tillämpa och visa mina kunskaper inom mjukvaruutveckling, experimentera, lära mig och visa initiativförmåga. Under min yrkeskarriär har jag märkt att viljan att lära sig och ta initiativ uppskattas. Projektet ger det arbetet ett praktiskt syfte.",
+      "Kostnadsfri tillgång innebär inte att det saknas kostnader. Jag lägger ner obetald tid på fritiden. Jag använder vissa verktyg som kostar pengar, bland annat AI, för att bättre utnyttja min fritid. Vissa abonnemang är valfria eller delas med andra projekt; jag har inte för avsikt att behålla alla på obestämd tid. Den publicerade statiska webbplatsen kan fortsätta fungera utan dessa utvecklingsabonnemang. Jag använder mjukvaru- och AI-verktyg som stöd vid undersökning och underhåll. Deras resultat utgör inte i sig belägg och ersätter inte originalkällor, mänsklig granskning eller sakkunniga bedömningar.",
+      "Det personliga och yrkesmässiga värde som projektet ger mig gör att jag kan erbjuda katalogen utan kostnad, och den kommer att förbli kostnadsfri. Att ge tillstånd till publicering kostar aldrig en organisation något. Framtida underhåll garanteras inte.",
+    ],
+  },
+  sl: {
+    personalTitle: "Kdo stoji za projektom",
+    freeTitle: "Zakaj je dostop brezplačen",
+    personal: [
+      "Sem José Antonio Cano Trigueros, razvijalec programske opreme. Poklicno delujem na področju tehnologije, med drugim v okolju, ki povezuje kmetijske pridelke s potrošniki. FisheriesSuccession je moj osebni projekt.",
+      "Z ribištvom nisem povezan.",
+    ],
+    whyTitle: "Zakaj je nasledstvo v ribištvu pomembno",
+    why: [
+      "Generacijska pomladitev ni le izziv kmetijstva, temveč celotnega primarnega sektorja. Ko dejavnosti nihče ne nadaljuje, se lahko izgubi tudi znanje ljudi, ki jo opravljajo. V ribištvu in akvakulturi lahko prevzem vključuje tudi plovila, licence, ribolovne pravice ali koncesije, pri čemer ima vsak od teh elementov svoje postopke.",
+    ],
+    originTitle: "Kako se je začelo",
+    origin: [
+      "FisheriesSuccession je naravno nadaljevanje projekta FarmSuccession. FarmSuccession je že v prvih tednih beležil obiske, se pojavil v spletnih iskalnikih in postal eden od virov, ki jih umetna inteligenca navaja v svojih odgovorih. To me je spodbudilo, da sem isto metodo uporabil pri gospodarskem ribolovu in akvakulturi. Katalog ne posreduje pri poslih in ne vodi postopkov; pomaga vam najti, na koga se lahko obrnete.",
+    ],
+    costsTitle: "Koliko stane vzdrževanje kataloga",
+    costs: [
+      "Najdražji del tega kataloga ni spletišče, temveč podatki: odkrivanje posameznih virov, preverjanje informacij na podlagi izvirnih virov in, kadar to zahtevajo njihovi pogoji, pridobivanje dovoljenja pred objavo. Brez tega dovoljenja vir ni objavljen.",
+      "Katalog vsebuje več kot 60 zapisov z viri iz 12 držav in evropskega okvira ter na stotine dobesednih navedkov.",
+      "Ko je to delo opravljeno, je infrastruktura preprosta: statično spletišče, ustvarjeno iz podatkov, gostuje na GitHub Pages brez stroškov, dokler je repozitorij javen. Domena fisheriessuccession.eu in njen DNS sta pri ponudniku OVH, podaljševanje domene pa je ponavljajoči se strošek. Za kontaktni e-poštni predal pri OVH sem plačal enkrat. Zanj ni dodatnih stroškov, dokler obdržim domeno. Za obrazec za sporočila uporabljam brezplačni paket storitve Formspree, za štetje ogledov strani pa brezplačni paket storitve GoatCounter.",
+    ],
+    free: [
+      "Izdelava in vzdrževanje kataloga imata zame tudi poklicno vrednost. Gre za resničen javni portfelj, v katerem lahko uporabljam in prikazujem svoje znanje razvoja programske opreme, preizkušam novosti, se učim in pokažem samoiniciativnost. Na svoji poklicni poti sem ugotovil, da sta pripravljenost na učenje in samoiniciativnost cenjeni. Ta projekt daje temu trudu praktičen namen.",
+      "Brezplačen dostop ne pomeni, da ni stroškov. Projektu namenjam svoj neplačani prosti čas. Uporabljam nekatera plačljiva orodja, tudi umetno inteligenco, da bolje izkoristim prosti čas. Nekatere naročnine so neobvezne ali jih uporabljam tudi pri drugih projektih; vseh ne nameravam obdržati za nedoločen čas. Objavljeno statično spletišče lahko deluje tudi brez teh naročnin na razvojna orodja. Pri raziskovanju in vzdrževanju si pomagam s programsko opremo in orodji umetne inteligence. Njihovi rezultati sami po sebi niso dokaz in ne nadomeščajo izvirnih virov, človeškega pregleda ali strokovne presoje.",
+      "Osebna in poklicna vrednost, ki mi jo prinaša projekt, mi omogočata, da katalog ponujam brezplačno, in tako bo tudi ostalo. Organizacije za izdajo dovoljenja za objavo nikoli nimajo stroškov. Nadaljnje vzdrževanje ni zagotovljeno.",
+    ],
+  },
   es: {
     personalTitle: "Quién está detrás",
     freeTitle: "Por qué el acceso es gratuito",

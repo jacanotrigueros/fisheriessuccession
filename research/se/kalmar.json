@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "SE",
+    "region": "kalmar"
+  },
+  "language": "sv",
+  "updatedOn": "2026-12-15",
+  "context": ["Någon särskild åtgärd för överlåtelse av en fiske- eller vattenbruksverksamhet i Kalmar län har ännu inte bekräftats."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "se-kalmar-1",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Kalmar län yrkesfiske överlåtelse licens arrende"
+    },
+    {
+      "id": "se-kalmar-2",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Kalmar län vattenbruk odlingstillstånd överlåtelse"
+    },
+    {
+      "id": "se-kalmar-3",
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
+      "query": "Kalmar län stöd unga yrkesfiskare utbildning"
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-15",
+      "by": "RESEARCHER",
+      "summary": "Sökfrågor förberedda för varje län. Inga regionala källor har godkänts för publicering."
+    }
+  ]
+}

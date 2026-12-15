@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "SE",
+    "region": "stockholms"
+  },
+  "language": "sv",
+  "updatedOn": "2026-12-15",
+  "context": ["Någon särskild åtgärd för överlåtelse av en fiske- eller vattenbruksverksamhet i Stockholms län har ännu inte bekräftats."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "se-stockholms-1",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Stockholms län yrkesfiske överlåtelse licens arrende"
+    },
+    {
+      "id": "se-stockholms-2",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Stockholms län vattenbruk odlingstillstånd överlåtelse"
+    },
+    {
+      "id": "se-stockholms-3",
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
+      "query": "Stockholms län stöd unga yrkesfiskare utbildning"
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-15",
+      "by": "RESEARCHER",
+      "summary": "Sökfrågor förberedda för varje län. Inga regionala källor har godkänts för publicering."
+    }
+  ]
+}

@@ -39,6 +39,8 @@ export const SEARCH_SLUGS = {
   HR: "trazi",
   IE: "search",
   FI: "haku",
+  SE: "sok",
+  SI: "isci",
 };
 
 /**
@@ -65,6 +67,8 @@ export const REGION_SLUGS = {
   HR: "podrucja",
   IE: "counties",
   FI: "maakunnat",
+  SE: "lan",
+  SI: "regije",
 };
 
 /** @param {string} country */
@@ -92,6 +96,8 @@ export const RECORD_SLUGS = {
   HR: "resursi",
   IE: "resources",
   FI: "resurssit",
+  SE: "resurser",
+  SI: "viri",
 };
 
 /** @param {string} country */

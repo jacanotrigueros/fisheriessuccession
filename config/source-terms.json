@@ -955,6 +955,45 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "riksdagen.se",
+      "ground": "TERMS",
+      "termsUrl": "https://www.riksdagen.se/sv/dokument-och-lagar/riksdagens-oppna-data/",
+      "readOn": "2026-12-15",
+      "quote": "Öppna data får användas fritt utan avgifter eller licenser. Ange dock alltid Sveriges riksdag som källa.",
+      "finding": "The Riksdag releases its open data, the statute texts included, for free use with attribution. Records quote the statute and name the Riksdag.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "jordbruksverket.se",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://jordbruksverket.se/om-webbplatsen/upphovsratt",
+      "readOn": "2026-12-15",
+      "finding": "The copyright page says reusing the agency's graphics or texts has to respect copyright and states no prohibition or permission for quoting; its specific limits are on photographs, illustrations and the logo.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "gov.si",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.gov.si/o-spletnem-mestu/",
+      "readOn": "2026-12-15",
+      "finding": "No reuse notice was found on the about page or in the footer of the pages read.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

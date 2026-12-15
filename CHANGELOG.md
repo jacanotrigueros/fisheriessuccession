@@ -3,6 +3,12 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
+## Unreleased
+
+- Add Sweden and Slovenia with their languages and four records: a commercial fishing lease after the lessee's death
+  and the aquaculture start-up aid in Sweden, and the water permit transfer and an aquaculture investment call in
+  Slovenia, read on 15 December 2026.
+
 ## 1.7.0 — 2026-12-14
 
 - Add the Mar 2030 aid for a young fisher's first vessel in mainland Portugal, quoted from the

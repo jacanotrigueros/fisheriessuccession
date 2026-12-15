@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "SE",
+    "region": "vastmanlands"
+  },
+  "language": "sv",
+  "updatedOn": "2026-12-15",
+  "context": [
+    "Någon särskild åtgärd för överlåtelse av en fiske- eller vattenbruksverksamhet i Västmanlands län har ännu inte bekräftats."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "se-vastmanlands-1",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Västmanlands län yrkesfiske överlåtelse licens arrende"
+    },
+    {
+      "id": "se-vastmanlands-2",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Västmanlands län vattenbruk odlingstillstånd överlåtelse"
+    },
+    {
+      "id": "se-vastmanlands-3",
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
+      "query": "Västmanlands län stöd unga yrkesfiskare utbildning"
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-15",
+      "by": "RESEARCHER",
+      "summary": "Sökfrågor förberedda för varje län. Inga regionala källor har godkänts för publicering."
+    }
+  ]
+}

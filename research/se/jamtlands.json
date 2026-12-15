@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "SE",
+    "region": "jamtlands"
+  },
+  "language": "sv",
+  "updatedOn": "2026-12-15",
+  "context": ["Någon särskild åtgärd för överlåtelse av en fiske- eller vattenbruksverksamhet i Jämtlands län har ännu inte bekräftats."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "se-jamtlands-1",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Jämtlands län yrkesfiske överlåtelse licens arrende"
+    },
+    {
+      "id": "se-jamtlands-2",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Jämtlands län vattenbruk odlingstillstånd överlåtelse"
+    },
+    {
+      "id": "se-jamtlands-3",
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
+      "query": "Jämtlands län stöd unga yrkesfiskare utbildning"
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-15",
+      "by": "RESEARCHER",
+      "summary": "Sökfrågor förberedda för varje län. Inga regionala källor har godkänts för publicering."
+    }
+  ]
+}

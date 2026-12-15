@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "country-snapshot",
+  "edition": "2026",
+  "country": "SE",
+  "officialName": "Sverige",
+  "published": "2026-12-15",
+  "summary": "Här finns reglerna om vad som händer med ett arrende för yrkesfiske när arrendatorn dör och startstödet för nya vattenbruksföretag.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "Den 15 december 2026 lästes lagen om fiskearrenden och Jordbruksverkets sida om startstöd. Licenser för yrkesfisket, kvoter, utbildning och regionala stöd är ännu inte dokumenterade.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://jordbruksverket.se/stod/fiske-och-vattenbruk"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "sv",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "claude-se",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.5",
+        "processedAt": "2026-12-15",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "se-yrkesfiskearrende-arrendatorns-dod",
+      "generatorId": "claude-se",
+      "name": "Arrende för yrkesfiske när arrendatorn dör",
+      "metaTitle": "Sverige: fiskearrende när yrkesfiskaren dör",
+      "metaDescription": "Lagen om fiskearrenden: dödsboet får sätta in en annan arrendator eller säga upp avtalet inom sex månader. Överlåtelse kräver ägarens medgivande.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Sveriges riksdag (lagtext)",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Regler för arrende av fiskerätt när ändamålet är yrkesfiske eller annat fiske av väsentlig betydelse för arrendatorns försörjning. Dör arrendatorn före arrendetidens utgång får dödsboet sätta en annan i sitt ställe, som ägaren skäligen kan nöjas med, eller säga upp avtalet inom sex månader, om inte annat har avtalats.",
+      "whoCanUseIt": "Dödsbon efter arrendatorer av fiske som omfattas av lagen. Arrendatorn får annars inte överlåta eller upplåta fisket utan fastighetsägarens medgivande.",
+      "howToAccess": "Läs arrendeavtalet först, eftersom det kan ha andra villkor, och ta upp frågan med fastighetens ägare. Lagen anger sex månader för att säga upp avtalet.",
+      "accessUrl": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1957390-om-fiskearrenden_sfs-1957-390/",
+      "targetProfiles": ["SUCCESSOR"],
+      "languages": ["sv"],
+      "calls": [],
+      "legalBasis": [
+        {
+          "title": "Lag (1957:390) om fiskearrenden",
+          "provisions": ["9 §", "10 §"],
+          "sourceUrl": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1957390-om-fiskearrenden_sfs-1957-390/"
+        }
+      ],
+      "notes": "Särskilda regler gäller för arrende på livstid. Lagen säger inget om fiskelicenser eller andra tillstånd, som prövas för sig.",
+      "sources": [
+        {
+          "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1957390-om-fiskearrenden_sfs-1957-390/",
+          "title": "Lag (1957:390) om fiskearrenden | Sveriges riksdag",
+          "consultedOn": "2026-12-15",
+          "quotes": [
+            "Lag (1957:390) om fiskearrenden",
+            "om upplåtelsens ändamål är yrkesfiske eller annat fiske som är av väsentlig betydelse för arrendatorns försörjning.",
+            "9 § Utan medgivande av fastighetens ägare må ej arrendatorn åt annan överlåta eller upplåta fisket eller del därav.",
+            "10 § Dör arrendatorn före arrendetidens utgång, är dödsboet berättigat att i sitt ställe sätta annan, med vilken ägaren skäligen kan nöjas, eller att inom sex månader uppsäga avtalet.",
+            "Vad som sagts nu gäller ej, om annat avtalats."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "se-startstod-vattenbruk",
+      "generatorId": "claude-se",
+      "name": "Startstöd för vattenbruk",
+      "metaTitle": "Startstöd för vattenbruk i Sverige: villkor 2026",
+      "metaDescription": "Startstöd för nya vattenbruksföretag 2021–2027: 50 procent av stödberättigade utgifter. Inga nya beslut 2026; beslut kan komma först 2027.",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Jordbruksverket",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Stöd för inköp av investeringar när man startar ett hållbart vattenbruksföretag, med 50 procent av de stödberättigade utgifterna och högst 6 000 000 kronor per ansökan.",
+      "whoCanUseIt": "Mikro- eller småföretag inom vattenbruk som inte har sålt egna vattenbruksprodukter för mer än 25 000 kronor under de två kalenderåren före ansökan.",
+      "howToAccess": "Ansök i Jordbruksverkets e-tjänst. Enligt sidan går det att ansöka, men inga beslut fattas förrän 2027.",
+      "accessUrl": "https://jordbruksverket.se/stod/fiske-och-vattenbruk/hallbara-vattenbruk/startstod",
+      "instrumentType": "GRANT",
+      "purposes": ["FIRST_ESTABLISHMENT", "INVESTMENT"],
+      "targetProfiles": ["NEW_ENTRANT"],
+      "languages": ["sv"],
+      "calls": [
+        {
+          "name": "Löpande ansökan 2021–2027",
+          "state": "OPEN",
+          "sourceUrl": "https://jordbruksverket.se/stod/fiske-och-vattenbruk/hallbara-vattenbruk/startstod"
+        }
+      ],
+      "notes": "Stöd ges inte till akvaponi eller odling av genetiskt modifierade organismer. Att ansökan tas emot betyder inte att den beviljas.",
+      "sources": [
+        {
+          "url": "https://jordbruksverket.se/stod/fiske-och-vattenbruk/hallbara-vattenbruk/startstod",
+          "title": "Startstöd för vattenbruk - Jordbruksverket.se",
+          "consultedOn": "2026-12-15",
+          "quotes": [
+            "Du kan få stöd för inköp av investeringar när du startar ett hållbart vattenbruksföretag.",
+            "Du kan fortsätta att ansöka men vi kommer inte att kunna fatta beslut om stöd förrän 2027.",
+            "Vattenbruksföretag som är mikro- eller småföretag och som inte har sålt vattenbruksprodukter från egen produktion för mer än 25 000 kronor",
+            "Stödet är 50 procent av dina utgifter som ger rätt till stöd.",
+            "Du kan som mest få 6 000 000 kronor i stöd per ansökan."
+          ]
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "limitations": [],
+  "countryContext": {
+    "consultedOn": "2026-12-15",
+    "fleet": {
+      "year": 2025,
+      "vessels": 913,
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_fleet_alt?lang=en&time=2025&unit=NR&tonnage=TOTAL&length=TOTAL&age=TOTAL&geo=SE"
+    },
+    "aquaculture": {
+      "year": 2024,
+      "tonnes": 11794,
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_aq2a?lang=en&time=2024&unit=TLW&fishreg=0&species=F00&aquaenv=TOTAL&aquameth=TOTAL&geo=SE",
+      "europe": {
+        "year": 2024,
+        "tonnes": 1009334,
+        "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_aq2a?lang=en&time=2024&unit=TLW&fishreg=0&species=F00&aquaenv=TOTAL&aquameth=TOTAL&geo=EU27_2020",
+        "flag": "IMPUTED"
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="flag-icons-si" viewBox="0 0 640 480">
+  <path fill="#fff" d="M0 0h640v160H0z"/>
+  <path fill="#005da4" d="M0 160h640v160H0z"/>
+  <path fill="#ed1c24" d="M0 320h640v160H0z"/>
+  <path fill="#005da4" stroke="#ed1c24" stroke-width="10" d="M112 72h128v112c0 44-28 72-64 88-36-16-64-44-64-88z"/>
+  <path fill="#fff" d="m118 208 34-52 24 28 24-28 34 52-14 24h-88z"/>
+</svg>

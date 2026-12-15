@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "SE",
+    "region": "vasternorrlands"
+  },
+  "language": "sv",
+  "updatedOn": "2026-12-15",
+  "context": [
+    "Någon särskild åtgärd för överlåtelse av en fiske- eller vattenbruksverksamhet i Västernorrlands län har ännu inte bekräftats."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "se-vasternorrlands-1",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Västernorrlands län yrkesfiske överlåtelse licens arrende"
+    },
+    {
+      "id": "se-vasternorrlands-2",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Västernorrlands län vattenbruk odlingstillstånd överlåtelse"
+    },
+    {
+      "id": "se-vasternorrlands-3",
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
+      "query": "Västernorrlands län stöd unga yrkesfiskare utbildning"
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-15",
+      "by": "RESEARCHER",
+      "summary": "Sökfrågor förberedda för varje län. Inga regionala källor har godkänts för publicering."
+    }
+  ]
+}

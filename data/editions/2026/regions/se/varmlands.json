@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "regional-snapshot",
+  "edition": "2026",
+  "country": "SE",
+  "region": "varmlands",
+  "officialName": "Värmlands län",
+  "published": "2026-12-15",
+  "summary": "För yrkesfiske och vattenbruk i Värmlands län gäller de nationella resurserna och EU-resurserna. Länets egna resurser är ännu inte dokumenterade.",
+  "coverage": {
+    "status": "NOT_STARTED",
+    "note": "Länets egna källor har ännu inte kontrollerats för denna utgåva.",
+    "methods": []
+  },
+  "metadata": {
+    "language": "sv",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "catalogue",
+        "tool": "OTHER",
+        "model": "Territorial catalogue",
+        "promptVersion": "1.0.0"
+      }
+    ]
+  },
+  "resources": [],
+  "news": [],
+  "limitations": []
+}
