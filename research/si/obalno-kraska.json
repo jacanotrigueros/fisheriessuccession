@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "SI",
+    "region": "obalno-kraska"
+  },
+  "language": "sl",
+  "updatedOn": "2026-12-15",
+  "context": ["Posebnega ukrepa za prenos ribiške ali ribogojske dejavnosti v Obalno-kraški regiji še nismo potrdili."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "si-obalno-kraska-1",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "query": "Obalno-kraška regija gospodarski ribolov dovoljenje prenos"
+    },
+    {
+      "id": "si-obalno-kraska-2",
+      "kinds": ["POLICY", "ADVICE"],
+      "query": "Obalno-kraška regija akvakultura vodno dovoljenje prevzem ribogojnice"
+    },
+    {
+      "id": "si-obalno-kraska-3",
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
+      "query": "Obalno-kraška regija podpora ribiči akvakultura usposabljanje"
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-15",
+      "by": "RESEARCHER",
+      "summary": "Za vsako regijo so pripravljene poizvedbe. Regionalni viri še niso sprejeti za objavo."
+    }
+  ]
+}

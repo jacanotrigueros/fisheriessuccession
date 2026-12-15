@@ -15,6 +15,7 @@ const LOCALES = {
   hu: "hu-HU",
   hr: "hr-HR",
   sv: "sv-SE",
+  sl: "sl-SI",
 };
 
 /**
@@ -44,6 +45,8 @@ export const formIndex = (value, language, forms = 2) => {
   const locale = localeOf(language);
   const form = new Intl.PluralRules(locale).select(value);
   if (form === "one") return 0;
+  // Slovene has four: 1 vir, 2 vira, 3 viri, 5 virov.
+  if (forms > 3) return form === "two" ? 1 : form === "few" ? 2 : 3;
   const third = form === "many" || (form === "other" && locale.startsWith("hr-"));
   return forms > 2 && third ? 2 : 1;
 };
