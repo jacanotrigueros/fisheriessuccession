@@ -955,6 +955,71 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "havochvatten.se",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.havochvatten.se/om-oss-kontakt-och-karriar/om-havs--och-vattenmyndigheten/grafisk-profil-och-logo/om-havs--och-vattenmyndighetens-profil.html",
+      "readOn": "2026-12-15",
+      "quote": "Citera gärna texter från Havs- och vattenmyndigheten, men var noga med att alltid uppge källan.",
+      "finding": "The notice invites quotation with the source named and says statutes, ordinances, decisions and opinions are not protected by copyright. It does not address links to its pages and reserves neither use, so both stay unknown here.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "jordbruksverket.se",
+      "ground": "TERMS",
+      "termsUrl": "https://jordbruksverket.se/om-webbplatsen/upphovsratt",
+      "readOn": "2026-12-15",
+      "quote": "Om du vill använda texter från webbplatsen ska du alltid ange Jordbruksverket som källa.",
+      "finding": "Texts may be used with Jordbruksverket named as the source, and links are welcomed, without its logo and without framing. The notice recommends linking rather than copying.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "riksdagen.se",
+      "ground": "TERMS",
+      "termsUrl": "https://www.riksdagen.se/sv/dokument-och-lagar/riksdagens-oppna-data/",
+      "readOn": "2026-12-15",
+      "quote": "Öppna data får användas fritt utan avgifter eller licenser. Ange dock alltid Sveriges riksdag som källa.",
+      "finding": "Open data, statutes included, may be used freely with the Riksdag named as the source. Its linking policy asks for a plain hypertext link, without the logo and without framing.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "scb.se",
+      "ground": "TERMS",
+      "termsUrl": "https://www.scb.se/om-scb/om-scb.se-och-anvandningsvillkor/",
+      "readOn": "2026-12-15",
+      "quote": "För allt övrigt material på SCB:s webbplats används licensen Creative Commons Erkännande 4.0 Internationell (CC BY).",
+      "finding": "Text and tables are under CC BY 4.0 and open statistical data under CC0; SCB is named as the source. Photographs are excluded.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "transportstyrelsen.se",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.transportstyrelsen.se/sv/om-oss/om-webbplatsen/",
+      "readOn": "2026-12-15",
+      "finding": "The page about the site, the privacy page and the footer were read: none grants or reserves quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

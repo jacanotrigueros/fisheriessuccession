@@ -14,6 +14,7 @@ const LOCALES = {
   fi: "fi-FI",
   hu: "hu-HU",
   hr: "hr-HR",
+  sv: "sv-SE",
 };
 
 /**
