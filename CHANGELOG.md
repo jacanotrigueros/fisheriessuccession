@@ -5,6 +5,8 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 
 ## Unreleased
 
+- Let readers leave an optional contact email on the shared report form so that the maintainer can reply or ask for clarification.
+
 - Add Sweden, with Swedish and its twenty-one counties: seven national records on the fishing licence, vessel
   ownership, fishing opportunities, fishing leases and aquaculture start-up aid, read on 15 December 2026.
 - Add Slovenia, with Slovenian and its twelve statistical regions: the water permit transfer and an aquaculture
