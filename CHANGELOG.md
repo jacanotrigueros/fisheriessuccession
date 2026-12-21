@@ -5,6 +5,10 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 
 ## Unreleased
 
+- Fix wording found in a site review: no call is called open on the Slovenian page, the Croatian and Spanish
+  licence cards name the step with the authority, Spain no longer states a count of communities, the European
+  first-vessel card reads in each country's language and the country menu's second names are 16 px.
+- Record on the Swedish and Slovenian pages what was found about first-vessel support.
 - Add Sweden, with Swedish and its twenty-one counties: seven national records on the fishing licence, vessel
   ownership, fishing opportunities, fishing leases and aquaculture start-up aid, read on 15 December 2026.
 - Add Slovenia, with Slovenian and its twelve statistical regions: the water permit transfer and an aquaculture

@@ -121,7 +121,7 @@ Still open:
 
 What this file does not cover:
 
-- Siete comunidades tienen recursos propios en esta edición; el resto siguen pendientes.
+- No todas las comunidades tienen recursos propios en esta edición; las demás siguen pendientes.
 - No se han revisado los censos de flota.
 
 ### France — country
@@ -321,6 +321,10 @@ Publishes 2 records:
 - Javni razpis za naložbe male vrednosti v akvakulturi (ESPRA) — financial support
 - Prenos vodnega dovoljenja ob prevzemu ali dedovanju — policy
 
+What this file does not cover:
+
+- V prvem javnem razpisu za aktivnost »Konkurenčna in energetsko bolj učinkovita flota« je nakup ribiških plovil naveden med neupravičenimi stroški. Druge možnosti podpore za prvo pridobitev ribiškega plovila še niso preverjene.
+
 ### Suomi — country
 
 Publishes 7 records:
@@ -369,6 +373,7 @@ What this file does not cover:
 - Det är ännu inte dokumenterat om eller hur ett tillstånd för en vattenbruksanläggning kan överföras till en ny ägare.
 - Yrkesutbildning för fiske och vattenbruk är ännu inte dokumenterad.
 - Regionala källor i de enskilda länen har ännu inte lästs.
+- I den svenska förordningen om stöd från Europeiska havs-, fiskeri- och vattenbruksfonden hittades ingen bestämmelse om stöd till det första förvärvet av ett fiskefartyg. Andra stödformer för ett sådant förvärv har inte kontrollerats.
 
 ### Ελλάδα — country
 
