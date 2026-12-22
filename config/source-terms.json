@@ -1344,6 +1344,19 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "data.legilux.public.lu",
+      "ground": "TERMS",
+      "termsUrl": "https://data.legilux.public.lu/home/intro",
+      "readOn": "2026-12-22",
+      "quote": "Les textes et les métadonnées sont mis à disposition selon la licence d’utilisation http://creativecommons.org/licenses/by/4.0/",
+      "finding": "The legislative data portal licenses texts and metadata under CC BY 4.0, commercial use included. Records credit the Service central de législation, link the licence and say that consolidated texts are not authentic. Official acts are also excepted by article 10(8) of the Copyright Act of 18 April 2001. The licence is read for data.legilux.public.lu only.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

@@ -5139,6 +5139,118 @@
           "parentHub": "gzira-ta-malta"
         }
       ]
+    },
+    "LU": {
+      "name": "Luxembourg",
+      "lang": "fr",
+      "locale": "fr-LU",
+      "hubLabel": "Circonscriptions",
+      "leafLevel": "canton",
+      "leafLabel": "Cantons",
+      "sources": [
+        {
+          "url": "https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2003/02/18/n1/jo/fr/html/eli-etat-leg-loi-2003-02-18-n1-jo-fr-html.html",
+          "authority": "Legilux",
+          "purpose": "Les douze cantons et les quatre circonscriptions électorales."
+        }
+      ],
+      "rationale": "Les douze cantons sont des unités géographiques de recherche, regroupées selon les quatre circonscriptions électorales. L’aquaculture relève des textes nationaux.",
+      "hubs": [
+        {
+          "slug": "sud",
+          "name": "Sud",
+          "members": ["capellen", "esch-sur-alzette"]
+        },
+        {
+          "slug": "centre",
+          "name": "Centre",
+          "members": ["luxembourg", "mersch"]
+        },
+        {
+          "slug": "nord",
+          "name": "Nord",
+          "members": ["clervaux", "diekirch", "redange", "vianden", "wiltz"]
+        },
+        {
+          "slug": "est",
+          "name": "Est",
+          "members": ["echternach", "grevenmacher", "remich"]
+        }
+      ],
+      "regions": [
+        {
+          "slug": "capellen",
+          "name": "Capellen",
+          "inPhrase": "dans le canton de Capellen",
+          "parentHub": "sud"
+        },
+        {
+          "slug": "clervaux",
+          "name": "Clervaux",
+          "inPhrase": "dans le canton de Clervaux",
+          "parentHub": "nord"
+        },
+        {
+          "slug": "diekirch",
+          "name": "Diekirch",
+          "inPhrase": "dans le canton de Diekirch",
+          "parentHub": "nord"
+        },
+        {
+          "slug": "echternach",
+          "name": "Echternach",
+          "inPhrase": "dans le canton d’Echternach",
+          "parentHub": "est"
+        },
+        {
+          "slug": "esch-sur-alzette",
+          "name": "Esch-sur-Alzette",
+          "inPhrase": "dans le canton d’Esch-sur-Alzette",
+          "parentHub": "sud"
+        },
+        {
+          "slug": "grevenmacher",
+          "name": "Grevenmacher",
+          "inPhrase": "dans le canton de Grevenmacher",
+          "parentHub": "est"
+        },
+        {
+          "slug": "luxembourg",
+          "name": "Luxembourg",
+          "inPhrase": "dans le canton de Luxembourg",
+          "parentHub": "centre"
+        },
+        {
+          "slug": "mersch",
+          "name": "Mersch",
+          "inPhrase": "dans le canton de Mersch",
+          "parentHub": "centre"
+        },
+        {
+          "slug": "redange",
+          "name": "Redange",
+          "inPhrase": "dans le canton de Redange",
+          "parentHub": "nord"
+        },
+        {
+          "slug": "remich",
+          "name": "Remich",
+          "inPhrase": "dans le canton de Remich",
+          "parentHub": "est"
+        },
+        {
+          "slug": "vianden",
+          "name": "Vianden",
+          "inPhrase": "dans le canton de Vianden",
+          "parentHub": "nord"
+        },
+        {
+          "slug": "wiltz",
+          "name": "Wiltz",
+          "inPhrase": "dans le canton de Wiltz",
+          "parentHub": "nord"
+        }
+      ]
     }
   }
 }

@@ -5,6 +5,8 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 
 ## Unreleased
 
+- Add Luxembourg, with French and its twelve cantons: three national records on aid for recirculation
+  aquaculture, the classification of fish farms and the water permit, read on 22 December 2026.
 - Add Malta, with Maltese and its sixty-eight localities: three national records on transferring an aquaculture
   permit, passing a fishing licence to a parent or child and registering a local fishing vessel, read on
   22 December 2026.

@@ -27,6 +27,7 @@ const LANGUAGES: Record<string, string> = {
   ET: "est",
   FI: "fin",
   FR: "fra",
+  LU: "fra",
   GA: "gle",
   HR: "hrv",
   HU: "hun",
