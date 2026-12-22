@@ -5,6 +5,11 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 
 ## Unreleased
 
+- Search result excerpts no longer show the country's name in other languages; the site still finds records
+  by those words.
+- A search result on a phone is as tall as what it says, not as the longest result of the list.
+- Search result excerpts no longer open with the country's name in other languages; the site still finds
+  records by those words.
 - Add Cyprus, with Greek and the four district units of the fisheries department: three national records
   on the transfer of coastal fishing and aquaculture licences and on onshore fish farms, read on
   22 December 2026.
