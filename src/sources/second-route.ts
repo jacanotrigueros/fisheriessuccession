@@ -28,6 +28,7 @@ const LANGUAGES: Record<string, string> = {
   FI: "fin",
   FR: "fra",
   LU: "fra",
+  CY: "ell",
   GA: "gle",
   HR: "hrv",
   HU: "hun",

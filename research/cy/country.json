@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "COUNTRY",
+    "country": "CY"
+  },
+  "language": "el",
+  "updatedOn": "2026-12-22",
+  "context": [
+    "Η ερασιτεχνική αλιεία είναι εκτός πεδίου. Οι γεωργικές ενισχύσεις δεν ισχύουν για την υδατοκαλλιέργεια εκτός αν το κείμενο την αναφέρει.",
+    "Το CyLaw ζητεί από άλλες υπηρεσίες να παίρνουν τα κείμενα από την αρχική πηγή· παρατίθενται μόνο τα αρχεία του Τμήματος στο gov.cy."
+  ],
+  "portals": [
+    {
+      "name": "Τμήμα Αλιείας και Θαλασσίων Ερευνών",
+      "url": "https://www.gov.cy/moa-dfmr/",
+      "what": "Νομοθεσία, άδειες και ανακοινώσεις."
+    }
+  ],
+  "openData": [],
+  "queries": [
+    {
+      "id": "cy-vessel",
+      "query": "Κύπρος άδεια αλιείας μεταβίβαση σκάφους",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "cy-aquaculture",
+      "query": "Κύπρος άδεια ιχθυοτροφείου μεταβίβαση",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "cy-support",
+      "query": "Κύπρος ενίσχυση νέων ψαράδων υδατοκαλλιέργεια",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "cy-inland",
+      "query": "Κύπρος αλιεία κατάρτιση συμβουλές",
+      "kinds": ["TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "cy-adeia-paraktias-alieias-metavivasi-keimeno",
+      "name": "Μεταβίβαση άδειας παράκτιας αλιείας μικρών σκαφών",
+      "url": "https://www.gov.cy/media/sites/2/2024/02/%CE%9D.-170-%CE%99-_-2019-%CE%9F-%CF%80%CE%B5%CF%81%CE%AF-%CE%91%CE%BB%CE%B9%CE%B5%CE%AF%CE%B1%CF%82-%CE%A4%CF%81%CE%BF%CF%80%CE%BF%CF%80%CE%BF%CE%B9%CE%B7%CF%84%CE%B9%CE%BA%CF%8C%CF%82-%CE%9D%CF%8C%CE%BC%CE%BF%CF%82-%CF%84%CE%BF%CF%85-2019.pdf",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Το επίσημο κείμενο διαβάστηκε και η εγγραφή στηρίζεται σε αυτό.",
+      "foundBy": "cy-vessel",
+      "checkedOn": "2026-12-22",
+      "resourceId": "cy-adeia-paraktias-alieias-metavivasi"
+    },
+    {
+      "id": "cy-adeia-ydatokalliergeias-metavivasi-keimeno",
+      "name": "Μεταβίβαση άδειας υδατοκαλλιέργειας",
+      "url": "https://www.gov.cy/app/uploads/sites/2/2024/02/N.117I.2000.pdf",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Το επίσημο κείμενο διαβάστηκε και η εγγραφή στηρίζεται σε αυτό.",
+      "foundBy": "cy-aquaculture",
+      "checkedOn": "2026-12-22",
+      "resourceId": "cy-adeia-ydatokalliergeias-metavivasi"
+    },
+    {
+      "id": "cy-adeies-chersaiou-ichthyotrofeiou-keimeno",
+      "name": "Άδειες για ιχθυοτροφείο στην ξηρά",
+      "url": "https://www.gov.cy/moa-dfmr/documents/diadikasia-exasfalisis-adeias-idrysis-kai-leitoyrgias-ichthyotrofeioy-gia-monades-ydatokalliergeias-oi-opoies-drastiriopoioyntai-sti-xira-chersaies-egkatastaseis-2/",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Το επίσημο κείμενο διαβάστηκε και η εγγραφή στηρίζεται σε αυτό.",
+      "foundBy": "cy-aquaculture",
+      "checkedOn": "2026-12-22",
+      "resourceId": "cy-adeies-chersaiou-ichthyotrofeiou"
+    }
+  ],
+  "expectedInstruments": [
+    {
+      "id": "cy-expected-1",
+      "name": "Μεταβίβαση αλιευτικού σκάφους",
+      "lookFor": "Τι γίνεται με την άδεια όταν αλλάζει ιδιοκτήτη το σκάφος.",
+      "kinds": ["POLICY"]
+    },
+    {
+      "id": "cy-expected-2",
+      "name": "Θάνατος του κατόχου",
+      "lookFor": "Κανόνας για τις άδειες σε κληρονομική διαδοχή.",
+      "kinds": ["POLICY"]
+    },
+    {
+      "id": "cy-expected-3",
+      "name": "Ενισχύσεις",
+      "lookFor": "Ενισχύσεις του Προγράμματος Θάλασσας, Αλιείας και Υδατοκαλλιέργειας 2021-2027 για νέους.",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-22",
+      "by": "CLAUDE (claude-sonnet-5-6)",
+      "summary": "Πρώτη ανάγνωση νόμων και σελίδων του Τμήματος στο gov.cy."
+    }
+  ]
+}

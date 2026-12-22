@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "CY",
+    "region": "larnaka"
+  },
+  "language": "el",
+  "updatedOn": "2026-12-22",
+  "context": ["Η Επαρχιακή Μονάδα του Τμήματος είναι γεωγραφική μονάδα έρευνας. Η αρμοδιότητα ελέγχεται στις πηγές."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "cy-larnaka-vessel",
+      "query": "Λάρνακα άδεια αλιείας μεταβίβαση σκάφους",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "cy-larnaka-aquaculture",
+      "query": "Λάρνακα άδεια ιχθυοτροφείου μεταβίβαση",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "cy-larnaka-support",
+      "query": "Λάρνακα ενίσχυση νέων ψαράδων υδατοκαλλιέργεια",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "cy-larnaka-inland",
+      "query": "Λάρνακα αλιεία κατάρτιση συμβουλές",
+      "kinds": ["TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-22",
+      "by": "CLAUDE",
+      "summary": "Προετοιμάστηκαν η γεωγραφική δομή και τα ερωτήματα. Δεν διαβάστηκε τοπική πηγή."
+    }
+  ]
+}

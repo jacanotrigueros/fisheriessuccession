@@ -5,6 +5,9 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 
 ## Unreleased
 
+- Add Cyprus, with Greek and the four district units of the fisheries department: three national records
+  on the transfer of coastal fishing and aquaculture licences and on onshore fish farms, read on
+  22 December 2026.
 - Add Luxembourg, with French and its twelve cantons: three national records on aid for recirculation
   aquaculture, the classification of fish farms and the water permit, read on 22 December 2026.
 - Add Malta, with Maltese and its sixty-eight localities: three national records on transferring an aquaculture
