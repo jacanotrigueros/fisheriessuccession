@@ -1098,6 +1098,55 @@
         "link": "UNKNOWN",
         "extract": "NOT_PERMITTED"
       }
+    },
+    {
+      "host": "retsinformation.dk",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://www.retsinformation.dk/eli/lta/2023/1093",
+      "readOn": "2026-12-22",
+      "quote": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret.",
+      "finding": "The Danish legal information system publishes acts and orders, which section 9 of the Copyright Act places outside copyright.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "mst.dk",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://mst.dk/om-miljoestyrelsen",
+      "readOn": "2026-12-22",
+      "finding": "The Environmental Protection Agency's site links privacy, cookie, accessibility and whistleblower pages only and states no reuse terms.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "soefartsstyrelsen.dk",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.soefartsstyrelsen.dk/",
+      "readOn": "2026-12-22",
+      "finding": "The Maritime Authority's site links privacy, accessibility, whistleblower and cookie pages only and states no reuse terms.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "foedevarestyrelsen.dk",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.foedevarestyrelsen.dk/om-os/data-design-og-web",
+      "readOn": "2026-12-22",
+      "finding": "The Veterinary and Food Administration's site links privacy, cookie, accessibility and logo pages only and states no reuse terms for its texts.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

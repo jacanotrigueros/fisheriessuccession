@@ -3161,6 +3161,37 @@
           "nutsCode": "SI044"
         }
       ]
+    },
+    "DK": {
+      "name": "Danmark",
+      "lang": "da",
+      "locale": "da-DK",
+      "hubLabel": "Land",
+      "leafLevel": "land",
+      "leafLabel": "Land",
+      "sources": [
+        {
+          "url": "https://mst.dk/erhverv/fiskeri/erhvervsfiskeri",
+          "authority": "Miljøstyrelsen",
+          "purpose": "National forvaltning af erhvervsfiskeriet."
+        }
+      ],
+      "rationale": "Erhvervsfiskeriet forvaltes nationalt, så landet er én søgeenhed.",
+      "hubs": [
+        {
+          "slug": "danmark",
+          "name": "Danmark",
+          "members": ["danmark"]
+        }
+      ],
+      "regions": [
+        {
+          "slug": "danmark",
+          "name": "Danmark",
+          "inPhrase": "i Danmark",
+          "parentHub": "danmark"
+        }
+      ]
     }
   }
 }

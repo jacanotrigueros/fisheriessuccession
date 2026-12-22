@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "DK",
+    "region": "danmark"
+  },
+  "language": "da",
+  "updatedOn": "2026-12-22",
+  "context": ["Danmark er én søgeenhed, fordi fiskeriet forvaltes nationalt."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "dk-danmark-vessel",
+      "query": "Danmark erhvervsfiskeri fiskefartøj ejerskifte generationsskifte fiskerilicens",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "dk-danmark-aquaculture",
+      "query": "Danmark akvakultur dambrug tilladelse overdragelse ny ejer",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "dk-danmark-support",
+      "query": "Danmark hav- fiskeri- og akvakulturprogrammet støtte yngre fiskere førstegangsetablering",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "dk-danmark-inland",
+      "query": "Danmark ferskvandsfiskeri fiskeret uddannelse rådgivning erhvervsfisker",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-22",
+      "by": "CLAUDE",
+      "summary": "Geografisk struktur og søgespørgsmål forberedt. Ingen lokale kilder er læst."
+    }
+  ]
+}

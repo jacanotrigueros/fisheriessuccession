@@ -45,6 +45,11 @@ const CARDS: Record<string, { name: string; offers: string }> = {
     offers:
       "Evropska uredba omogoča financiranje prve pridobitve ribiškega plovila ali deleža v njem. Podpora se lahko dodeli na podlagi nacionalnih ali regionalnih javnih razpisov, v katerih se uporablja to pravilo.",
   },
+  da: {
+    name: "EU-støtte til den første erhvervelse af et fiskefartøj",
+    offers:
+      "EU-forordningen gør det muligt at finansiere den første erhvervelse af et fiskefartøj eller en andel i det. Støtte kan ydes gennem nationale eller regionale ansøgningsrunder, der anvender reglen.",
+  },
   sv: {
     name: "EU-stöd för det första förvärvet av ett fiskefartyg",
     offers:

@@ -168,6 +168,17 @@ export const kindBlurb = vocabulary<Resource["kind"]>({
     OFFICIAL_PORTAL: "Officiella portaler som samlar information och förfaranden.",
     OTHER: "Andra resurser om generationsskifte inom yrkesfiske och vattenbruk.",
   },
+  da: {
+    FINANCIAL_SUPPORT: "Tilskud, præmier og lån til finansiering af erhvervsfiskeri og akvakultur.",
+    LAND_BANK: "Registre og fortegnelser.",
+    SUCCESSION_SERVICE: "Tjenester, der forklarer, hvordan overdragelser i fiskeri og akvakultur foregår.",
+    TRAINING: "Kurser og uddannelser, der giver de kvalifikationer, som nogle støtteordninger kræver.",
+    ADVICE: "Information og kontakter til dig, der vil starte eller overtage en virksomhed i fiskeri eller akvakultur.",
+    NETWORK: "Netværk og regionale samarbejdsaftaler om generationsskifte.",
+    POLICY: "Officielle regler og strategier for generationsskifte.",
+    OFFICIAL_PORTAL: "Officielle portaler, der samler information og procedurer.",
+    OTHER: "Andre ressourcer om generationsskifte i fiskeri og akvakultur.",
+  },
   sl: {
     FINANCIAL_SUPPORT: "Nepovratna sredstva, premije in posojila za financiranje ribiške dejavnosti.",
     LAND_BANK: "Registri in evidence.",
@@ -314,6 +325,17 @@ export const kindLabel = vocabulary<Resource["kind"]>({
     NETWORK: "Nätverk",
     OTHER: "Annat",
   },
+  da: {
+    LAND_BANK: "Register eller fortegnelse",
+    SUCCESSION_SERVICE: "Tjeneste til generationsskifte",
+    FINANCIAL_SUPPORT: "Økonomisk støtte",
+    TRAINING: "Uddannelse",
+    ADVICE: "Rådgivning",
+    OFFICIAL_PORTAL: "Officiel portal",
+    POLICY: "Regler",
+    NETWORK: "Netværk",
+    OTHER: "Andet",
+  },
   sl: {
     LAND_BANK: "Register ali evidenca",
     SUCCESSION_SERVICE: "Storitev za nasledstvo",
@@ -416,6 +438,13 @@ export const stateLabel = vocabulary<Resource["status"]>({
     DISCONTINUED: "Nedlagd resurs",
     UNKNOWN: "Status inte bekräftad",
   },
+  da: {
+    ACTIVE: "Aktiv ressource",
+    ANNOUNCED_NOT_OPERATING: "Annonceret ressource, endnu ikke i gang",
+    HISTORICAL: "Historisk ressource",
+    DISCONTINUED: "Nedlagt ressource",
+    UNKNOWN: "Status ikke bekræftet",
+  },
   sl: {
     ACTIVE: "Aktiven vir",
     ANNOUNCED_NOT_OPERATING: "Napovedan vir, ki še ne deluje",
@@ -511,6 +540,13 @@ export const reachLabel = vocabulary<Scope["level"]>({
     SUBREGIONAL: "Delregional",
     LOCAL: "Lokal",
   },
+  da: {
+    EU: "Den Europæiske Union",
+    NATIONAL: "National",
+    REGIONAL: "Regional",
+    SUBREGIONAL: "Subregional",
+    LOCAL: "Lokal",
+  },
   sl: {
     EU: "Evropska unija",
     NATIONAL: "Državna",
@@ -581,6 +617,11 @@ export const coverageLabel = vocabulary<EditionSnapshot["coverage"]["status"]>({
     NOT_STARTED: "Inte undersökt ännu",
     PARTIAL: "Alla källor är inte kontrollerade ännu",
     SEARCHED: "Dokumenterad sökning genomförd",
+  },
+  da: {
+    NOT_STARTED: "Ikke undersøgt endnu",
+    PARTIAL: "Ikke alle kilder er kontrolleret endnu",
+    SEARCHED: "Dokumenteret søgning gennemført",
   },
   sl: {
     NOT_STARTED: "Še ni raziskano",
@@ -675,6 +716,13 @@ export const operatorTypeLabel = vocabulary<Resource["operatorType"]>({
     MIXED: "Offentliga och privata aktörer",
     UNKNOWN: "Källorna säger inte",
   },
+  da: {
+    PUBLIC: "Offentligt organ",
+    NONPROFIT: "Nonprofitorganisation",
+    PRIVATE: "Privat virksomhed",
+    MIXED: "Offentlige og private aktører",
+    UNKNOWN: "Kilderne siger det ikke",
+  },
   sl: {
     PUBLIC: "Javni organ",
     NONPROFIT: "Nepridobitna organizacija",
@@ -756,6 +804,12 @@ export const costLabel = vocabulary<NonNullable<Resource["accessCostType"]>>({
     FEE_REQUIRED: "Avgift krävs",
     NOT_APPLICABLE: "Inte tillämpligt",
     UNKNOWN: "Inte dokumenterat",
+  },
+  da: {
+    FREE: "Gratis",
+    FEE_REQUIRED: "Gebyr kræves",
+    NOT_APPLICABLE: "Ikke relevant",
+    UNKNOWN: "Ikke dokumenteret",
   },
   sl: {
     FREE: "Brezplačno",
@@ -849,6 +903,13 @@ export const instrumentLabel = vocabulary<NonNullable<Resource["instrumentType"]
     GUARANTEE: "Garanti",
     INTEREST_SUBSIDY: "Räntestöd",
     OTHER: "Annat",
+  },
+  da: {
+    GRANT: "Tilskud",
+    LOAN: "Lån",
+    GUARANTEE: "Garanti",
+    INTEREST_SUBSIDY: "Rentestøtte",
+    OTHER: "Andet",
   },
   sl: {
     GRANT: "Nepovratna sredstva",
@@ -956,6 +1017,14 @@ export const purposeLabel = vocabulary<NonNullable<Resource["purposes"]>[number]
     RETIREMENT_SUCCESSION: "Pensionering och generationsskifte",
     OTHER: "Annat",
   },
+  da: {
+    FIRST_ESTABLISHMENT: "Førstegangsetablering",
+    INVESTMENT: "Investering",
+    LAND_ACQUISITION: "Erhvervelse af aktiver",
+    TRANSFER: "Overdragelse",
+    RETIREMENT_SUCCESSION: "Pensionering og generationsskifte",
+    OTHER: "Andet",
+  },
   sl: {
     FIRST_ESTABLISHMENT: "Prvi začetek dejavnosti",
     INVESTMENT: "Naložba",
@@ -1014,6 +1083,10 @@ export const assetLabel = vocabulary<NonNullable<Resource["assetTypes"]>[number]
   sv: {
     PLOTS: "Markskiften",
     WHOLE_HOLDINGS: "Hela verksamheter",
+  },
+  da: {
+    PLOTS: "Jordlodder",
+    WHOLE_HOLDINGS: "Hele virksomheder",
   },
   sl: {
     PLOTS: "Parcele",
@@ -1081,6 +1154,11 @@ export const sectorLabel = vocabulary<NonNullable<Resource["sectors"]>[number]>(
     AGRICULTURE: "Jordbruk",
     LIVESTOCK: "Djurhållning",
     FORESTRY: "Skogsbruk",
+  },
+  da: {
+    AGRICULTURE: "Landbrug",
+    LIVESTOCK: "Husdyrhold",
+    FORESTRY: "Skovbrug",
   },
   sl: {
     AGRICULTURE: "Kmetijstvo",
@@ -1161,6 +1239,12 @@ export const formatLabel = vocabulary<NonNullable<Resource["trainingFormats"]>[n
     ONLINE: "På distans",
     HYBRID: "Blandad form",
     OTHER: "Annan",
+  },
+  da: {
+    IN_PERSON: "Fremmøde",
+    ONLINE: "Online",
+    HYBRID: "Blandet form",
+    OTHER: "Anden",
   },
   sl: {
     IN_PERSON: "V živo",
@@ -1288,6 +1372,15 @@ export const profileLabel = vocabulary<NonNullable<Resource["targetProfiles"]>[n
     LAND_SEEKER: "Den som söker tillgångar",
     GENERAL: "Alla",
   },
+  da: {
+    YOUNG_FARMER: "Ung erhvervsudøver",
+    NEW_ENTRANT: "Ny eller kommende erhvervsudøver",
+    SUCCESSOR: "Den, der overtager",
+    TRANSFEROR: "Den, der overdrager",
+    LANDOWNER: "Ejer",
+    LAND_SEEKER: "Den, der søger aktiver",
+    GENERAL: "Alle",
+  },
   sl: {
     YOUNG_FARMER: "Mladi poklicni izvajalec dejavnosti",
     NEW_ENTRANT: "Novi ali bodoči poklicni izvajalec dejavnosti",
@@ -1333,6 +1426,7 @@ const anyoneElse = vocabulary<"else">({
   sv: {
     else: "alla andra",
   },
+  da: { else: "alle andre" },
   sl: { else: "vsi drugi" },
 });
 
@@ -1429,6 +1523,12 @@ export const callStateLabel = vocabulary<Call["state"]>({
     CLOSED: "Stängd",
     NOT_PUBLISHED: "Inte publicerad",
   },
+  da: {
+    UPCOMING: "Kommende",
+    OPEN: "Åben",
+    CLOSED: "Lukket",
+    NOT_PUBLISHED: "Ikke offentliggjort",
+  },
   sl: {
     UPCOMING: "Prihajajoči",
     OPEN: "Odprt",
@@ -1500,6 +1600,7 @@ export const channelLabel = vocabulary<ContactPoint["channel"]>({
     FORM: "Formulär",
     OFFICE: "Kontor",
   },
+  da: { EMAIL: "E-mail", PHONE: "Telefon", FORM: "Formular", OFFICE: "Kontor" },
   sl: { EMAIL: "E-pošta", PHONE: "Telefon", FORM: "Obrazec", OFFICE: "Pisarna" },
 });
 
@@ -1637,6 +1738,17 @@ export const newsTypeLabel = vocabulary<NewsItem["type"]>({
     FIGURE: "Uppgift publicerad",
     OTHER: "Händelse",
   },
+  da: {
+    ANNOUNCEMENT: "Annonceret",
+    LAUNCH: "Startet",
+    CALL_OPENED: "Ansøgningsperioden åbnede",
+    CALL_CLOSED: "Ansøgningsperioden sluttede",
+    LAW_OR_REGULATION: "Regel offentliggjort",
+    CHANGE: "Ændret",
+    DISCONTINUATION: "Afsluttet",
+    FIGURE: "Tal offentliggjort",
+    OTHER: "Hændelse",
+  },
   sl: {
     ANNOUNCEMENT: "Napovedano",
     LAUNCH: "Začetek delovanja",
@@ -1771,6 +1883,16 @@ const UNITS = countedVocabulary<Metric["unit"]>({
     PEOPLE: ["person", "personer"],
     HOURS: ["timme", "timmar"],
   },
+  da: {
+    EUR: ["euro", "euro"],
+    HECTARES: ["hektar", "hektar"],
+    PARCELS: ["lod", "lodder"],
+    OFFERS: ["tilbud", "tilbud"],
+    PROPERTIES: ["ejendom", "ejendomme"],
+    HOLDINGS: ["virksomhed", "virksomheder"],
+    PEOPLE: ["person", "personer"],
+    HOURS: ["time", "timer"],
+  },
   sl: {
     EUR: ["evro", "evra", "evri", "evrov"],
     HECTARES: ["hektar", "hektarja", "hektarji", "hektarjev"],
@@ -1813,6 +1935,7 @@ const LANGUAGE_NAMES = {
     fi: "Finnish",
     sv: "Swedish",
     sl: "Slovenian",
+    da: "Danish",
   },
   es: {
     ro: "rumano",
@@ -1834,6 +1957,7 @@ const LANGUAGE_NAMES = {
     fi: "finés",
     sv: "sueco",
     sl: "esloveno",
+    da: "danés",
   },
   pt: {
     ro: "romeno",
@@ -1855,6 +1979,7 @@ const LANGUAGE_NAMES = {
     fi: "finlandês",
     sv: "sueco",
     sl: "esloveno",
+    da: "dinamarquês",
   },
   it: {
     ro: "rumeno",
@@ -1876,6 +2001,7 @@ const LANGUAGE_NAMES = {
     fi: "finlandese",
     sv: "svedese",
     sl: "sloveno",
+    da: "danese",
   },
   nl: {
     ro: "Roemeens",
@@ -1897,6 +2023,7 @@ const LANGUAGE_NAMES = {
     fi: "Fins",
     sv: "Zweeds",
     sl: "Sloveens",
+    da: "Deens",
   },
   de: {
     ro: "Rumänisch",
@@ -1918,6 +2045,7 @@ const LANGUAGE_NAMES = {
     fi: "Finnisch",
     sv: "Schwedisch",
     sl: "Slowenisch",
+    da: "Dänisch",
   },
   fr: {
     ro: "roumain",
@@ -1939,6 +2067,7 @@ const LANGUAGE_NAMES = {
     fi: "finnois",
     sv: "suédois",
     sl: "slovène",
+    da: "danois",
   },
   pl: {
     ro: "rumuński",
@@ -1960,6 +2089,7 @@ const LANGUAGE_NAMES = {
     fi: "fiński",
     sv: "szwedzki",
     sl: "słoweński",
+    da: "duński",
   },
   fi: {
     ro: "romania",
@@ -1981,6 +2111,7 @@ const LANGUAGE_NAMES = {
     fi: "suomi",
     sv: "ruotsi",
     sl: "sloveeni",
+    da: "tanska",
   },
   el: {
     ro: "ρουμανικά",
@@ -2002,6 +2133,7 @@ const LANGUAGE_NAMES = {
     fi: "φινλανδικά",
     sv: "σουηδικά",
     sl: "σλοβενικά",
+    da: "δανικά",
   },
   hr: {
     ro: "rumunjski",
@@ -2023,6 +2155,7 @@ const LANGUAGE_NAMES = {
     fi: "finski",
     sv: "švedski",
     sl: "slovenski",
+    da: "danski",
   },
   sv: {
     ro: "rumänska",
@@ -2044,6 +2177,29 @@ const LANGUAGE_NAMES = {
     fi: "finska",
     sv: "svenska",
     sl: "Slovenska",
+    da: "danska",
+  },
+  da: {
+    ro: "rumænsk",
+    hu: "ungarsk",
+    ca: "catalansk",
+    de: "tysk",
+    en: "engelsk",
+    es: "spansk",
+    eu: "baskisk",
+    fr: "fransk",
+    gl: "galicisk",
+    it: "italiensk",
+    nl: "nederlandsk",
+    pt: "portugisisk",
+    el: "græsk",
+    pl: "polsk",
+    hr: "kroatisk",
+    ga: "irsk",
+    fi: "finsk",
+    sv: "svensk",
+    sl: "slovensk",
+    da: "dansk",
   },
   sl: {
     ro: "Romunščina",
@@ -2065,6 +2221,7 @@ const LANGUAGE_NAMES = {
     fi: "Finščina",
     sv: "Švedščina",
     sl: "Slovenščina",
+    da: "danščina",
   },
 } as const satisfies Record<Language, Record<string, string>>;
 
