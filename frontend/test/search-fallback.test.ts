@@ -7,6 +7,7 @@ import { decodeHTML } from "entities";
 
 import { publicCountryCodes } from "./public-corpus.ts";
 import { searchPath } from "../public/search-scope.js";
+import { stateLabel } from "../src/lib/vocabulary.ts";
 import { words } from "../src/lib/words.ts";
 
 const DIST = path.join(import.meta.dirname, "..", "dist");
@@ -17,6 +18,17 @@ for (const country of ["EU", ...publicCountryCodes]) {
   const language = /<html[^>]*lang="([^"]+)"/u.exec(html)?.[1];
   assert.ok(language, `${route}: no language for the fallback`);
   const text = words(language);
+
+  test(`${route}: a result's state is worded, never shown as its code`, () => {
+    const labels = /\bdata-labels="([^"]*)"/u.exec(html)?.[1];
+    assert.ok(labels, `${route}: no labels for the client to word results with`);
+    const { options } = JSON.parse(decodeHTML(labels)) as { options: { status?: Record<string, string> } };
+    assert.equal(
+      options.status?.["ACTIVE"],
+      stateLabel("ACTIVE", language),
+      `${route}: search.js falls back to the schema code, so a reader sees «ACTIVE» on every result`,
+    );
+  });
 
   test(`${route}: the inert status never claims to be loading without a script`, () => {
     const state = /<p\b([^>]*\bdata-state\b[^>]*)>([\s\S]*?)<\/p>/u.exec(html);
