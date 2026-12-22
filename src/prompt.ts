@@ -95,19 +95,72 @@ function requireCountryBrief(layer: Layer, researchDir: string): void {
   throw new Error(`the country brief ${path.relative(ROOT, file)} is required: research ${layer.country} before ${name}`);
 }
 
+/**
+ * What the newest older edition holds for one file, with the year it comes from. A pass for 2027 starts
+ * from what 2026 found: without it the researcher invents new ids for instruments that already have one,
+ * which is the break `npm run validate` warns about (decisions/013).
+ */
+export function previousEditionFile(
+  editionsDir: string,
+  edition: string,
+  file: string,
+): { edition: string; text: string; data: EditionSnapshot } | undefined {
+  const schema = compileSchema<EditionSnapshot>("schema/edition.schema.json");
+  const years = existsSync(editionsDir) ? readdirSync(editionsDir).filter((name) => /^[0-9]{4}$/u.test(name) && name < edition) : [];
+  for (const year of years.toSorted().toReversed()) {
+    const full = path.join(editionsDir, year, file);
+    if (!existsSync(full)) continue;
+    const text = read(full);
+    const data: unknown = JSON.parse(text);
+    if (schema.accepts(data)) return { edition: year, text, data };
+  }
+  return undefined;
+}
+
 /** The resources a reader of this territory already sees, which this pass must not write again. */
 function higherLayerResources(layer: Layer, territories: Territories, edition: string, editionsDir: string): string {
   const schema = compileSchema<EditionSnapshot>("schema/edition.schema.json");
   const lines = ancestorLayers(layer, territories).flatMap((above) => {
     const file = editionPathFor(above);
     const full = path.join(editionsDir, edition, file);
-    // A hub file is optional, so its absence is not a gap worth reporting.
-    if (!existsSync(full)) return above.level === "HUB" ? [] : [`- ${file}: not written yet for ${edition}`];
+    if (!existsSync(full)) {
+      // A hub file is optional, so its absence is not a gap worth reporting.
+      if (above.level === "HUB") return [];
+      // The layer above has not had its pass yet. What the last edition listed there is what this pass will
+      // probably find again, so it is named, as something that edition read and this one has not.
+      const earlier = previousEditionFile(editionsDir, edition, file);
+      const listed = (earlier?.data.resources ?? []).map(
+        (resource) => `  - ${earlier?.edition} listed \`${resource.id}\` — ${resource.name} — ${resource.accessUrl}`,
+      );
+      return [`- ${file}: not written yet for ${edition}`].concat(listed);
+    }
     const data: unknown = JSON.parse(readFileSync(full, "utf8"));
     if (!schema.accepts(data)) return [`- ${file}: not valid against the schema; run npm run validate`];
     return data.resources.map((resource) => `- ${file}: \`${resource.id}\` — ${resource.name} — ${resource.accessUrl}`);
   });
   return lines.length ? lines.join("\n") : "None: this is the highest layer.";
+}
+
+/**
+ * The file of the last edition for this territory, when it recorded something, with what a pass may and
+ * may not do with it. It is a list of what to read again, never a draft: every date, amount, call state
+ * and quote in it was true on the day it was read and says nothing about today.
+ */
+function previousEditionSection(layer: Layer, edition: string, editionsDir: string): string[] {
+  const previous = previousEditionFile(editionsDir, edition, editionPathFor(layer));
+  if (!previous || previous.data.resources.length === 0) return [];
+  const { edition: year, data } = previous;
+  return [
+    fenced(`Previous edition file (data/editions/${year}/${editionPathFor(layer)}), to re-read and not to copy`, previous.text),
+    `This is what the ${year} pass found: ${data.resources.length} record(s). Open every page it cites again today and write only`,
+    "what you read there now:",
+    "",
+    `- Keep the \`id\` of every record whose instrument still exists, so a reader can follow it from ${year} to ${edition}.`,
+    "- A record whose page is gone or no longer describes the instrument stays, with status DISCONTINUED or HISTORICAL; never delete it.",
+    `- Copy no date, amount, call state, contact or quote from ${year}: what you cannot find on the page today is not written.`,
+    "- A page you cannot open today is a gap to record in the brief, not a reading to carry over.",
+    "",
+  ];
 }
 
 /**
@@ -164,6 +217,7 @@ function buildContext(layer: Layer, request: PromptRequest, dirs: PromptDirs, te
     "",
     higherLayerResources(layer, territories, request.edition, dirs.editions),
     "",
+    ...previousEditionSection(layer, request.edition, dirs.editions),
     fenced(
       `Current edition file (data/editions/${editionFile})`,
       readOr(path.join(dirs.editions, editionFile), `{ "note": "No file yet for ${request.edition}. Write it." }`),
