@@ -322,6 +322,20 @@ test("a measure and the records that apply it link to each other, so neither pag
   }
 });
 
+/** Listed by hand: a new page under a country is added here, on purpose. */
+const HANDOVER_SLUGS: Record<string, string[]> = {
+  ES: [
+    "cuotas-de-pesca",
+    "traspasar-un-barco-de-pesca",
+    "traspasar-permiso-de-marisqueo",
+    "traspasar-una-batea",
+    "traspasar-una-piscifactoria",
+    "jubilarse-y-retirar-un-barco",
+  ],
+  IT: ["comprare-o-ereditare-un-peschereccio", "subingresso-concessione-acquacoltura"],
+  NL: ["vissersschip-overnemen", "binnenvisserij-overnemen", "aquacultuurbedrijf-overnemen"],
+};
+
 /**
  * Two namespaces that must not become one.
  *
@@ -337,8 +351,8 @@ test("a territory never shares a namespace with a page of the site", () => {
 
   for (const [iso, { lang }] of countries) {
     const text = words(lang);
-    // Spain also has the page for somebody leaving fishing, written in Spanish only.
-    const written = iso === "ES" ? ["dejar-la-pesca"] : [];
+    // The pages on handing a business over, where a country has them, written in its language.
+    const written = HANDOVER_SLUGS[iso] ?? [];
     const own = new Set([text.aboutSlug, text.reportSlug, SEARCH_SLUGS[iso] ?? "", regionSlug(iso), recordSlug(iso), ...written]);
     const published = new Set(
       pages

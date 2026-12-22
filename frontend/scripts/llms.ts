@@ -26,7 +26,21 @@ const PRODUCT = {
     "- Check every resource with the responsible authority. A call's status is what its source said on the date shown.",
     "- Recreational fishing is excluded.",
   ],
-  pages: [["Search the directory", "/search/"]],
+  pages: [
+    ["Search the directory", "/search/"],
+    ["Spain, in Spanish: handing over or inheriting a fishing boat, shellfish licence, raft or fish farm, with sources", "/es/"],
+    ["Spain, in Spanish: handing over or inheriting a fishing boat", "/es/traspasar-un-barco-de-pesca/"],
+    ["Spain, in Spanish: whether a shellfish gathering licence can be transferred", "/es/traspasar-permiso-de-marisqueo/"],
+    ["Spain, in Spanish: handing over or inheriting a mussel raft or marine farm", "/es/traspasar-una-batea/"],
+    ["Spain, in Spanish: handing over or inheriting a fish farm", "/es/traspasar-una-piscifactoria/"],
+    ["Spain, in Spanish: retiring from the sea and withdrawing a fishing boat", "/es/jubilarse-y-retirar-un-barco/"],
+    ["Spain, in Spanish: a boat's fishing quota, how to look it up, lend it and transfer it, with sources", "/es/cuotas-de-pesca/"],
+    ["Netherlands, in Dutch: buying, selling or taking over a fishing vessel, with sources", "/nl/vissersschip-overnemen/"],
+    ["Netherlands, in Dutch: taking over professional inland fishing, its permits and fishing rights", "/nl/binnenvisserij-overnemen/"],
+    ["Netherlands, in Dutch: taking over a fish or shellfish farm", "/nl/aquacultuurbedrijf-overnemen/"],
+    ["Italy, in Italian: buying, selling or inheriting a fishing vessel, with sources", "/it/comprare-o-ereditare-un-peschereccio/"],
+    ["Italy, in Italian: taking over a maritime state concession used for aquaculture", "/it/subingresso-concessione-acquacoltura/"],
+  ],
 };
 
 const languageName = new Intl.DisplayNames(["en"], { type: "language" });

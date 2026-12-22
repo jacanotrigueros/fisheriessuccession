@@ -447,7 +447,9 @@ test("header actions share one wrapping row with a gap, so two buttons never tou
 });
 
 const sectionOrder = (html: string): string[] =>
-  [...html.matchAll(/<(?:section|div)\b[^>]*aria-labelledby="(territories|needs|own|inherited|countries)"/gu)].map((match) => match[1]!);
+  [...html.matchAll(/<(?:section|div)\b[^>]*aria-labelledby="(territories|needs|handover|own|inherited|countries)"/gu)].map(
+    (match) => match[1]!,
+  );
 
 test("every kind of page shows its sections in one order, the same in every country", () => {
   const expected: Record<string, string[]> = {
@@ -465,7 +467,9 @@ test("every kind of page shows its sections in one order, the same in every coun
           ? layer.country.toLowerCase()
           : `/${layer.country.toLowerCase()}/${regionSlug(layer.country)}/${layer.level === "REGION" ? layer.region : layer.hub}/`;
     const seen = sectionOrder(htmlAt(route));
-    const order = expected[layer.level]!.filter((id) => seen.includes(id));
+    // Where a country has pages on handing over, what somebody taking over came for is not put under its regions.
+    const levelOrder = seen.includes("handover") ? ["needs", "handover", "territories", "own", "inherited"] : expected[layer.level]!;
+    const order = levelOrder.filter((id) => seen.includes(id));
     assert.deepEqual(seen, order, `${route}: sections out of the shared order`);
     checked++;
   }

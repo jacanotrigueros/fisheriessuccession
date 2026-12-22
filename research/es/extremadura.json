@@ -6,7 +6,7 @@
     "region": "extremadura"
   },
   "language": "es",
-  "updatedOn": "2026-11-30",
+  "updatedOn": "2026-12-22",
   "context": [
     "La división territorial de Extremadura sirve para investigar recursos específicos y no supone que exista una ayuda o un permiso transferible.",
     "En una comunidad sin costa, se buscarán piscifactorías y pesca continental comercial documentada; las autorizaciones recreativas no forman parte del catálogo."
@@ -40,6 +40,17 @@
       "reason": "Procedimiento autonómico para explotaciones de acuicultura con proyecto técnico y resolución de la dirección general competente en tres meses, silencio desestimatorio. Verificar cambio de titular, autorización de aguas y condiciones del host; no se presume transferibilidad.",
       "foundBy": "es-extremadura-acuicultura",
       "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "lead-extremadura-autorizacion-acuicultura",
+      "name": "Autorización de acuicultura: vigencia y pérdida",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-19048",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "resourceId": "extremadura-autorizacion-acuicultura",
+      "reason": "Norma leída en el texto consolidado del BOE, cuyas condiciones permiten citar y enlazar.",
+      "foundBy": "es-extremadura-pesca",
+      "checkedOn": "2026-12-22"
     }
   ],
   "log": [
