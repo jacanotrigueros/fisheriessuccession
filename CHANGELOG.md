@@ -3,6 +3,19 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
+## Unreleased
+
+- Prepare the 2027 edition without changing what the site shows: the edition it publishes is now declared, not the
+  newest folder, so 2027 can be written on `develop` beside a complete 2026 (`decisions/101`). No record changes.
+- Research prompt 1.2.0: a pass for a new year starts from the previous edition's file, marked as something to
+  re-read and not to copy, keeps the ids, and is told the reader questions every 2027 record must answer or say its
+  source is silent on. `npm run prompt` carries that file into the prompt.
+- `npm run validate` no longer reports a territory's records as lost while the newer edition has not yet written that
+  territory; a territory that is written and drops a record is still reported.
+- Add `npm run report:readiness -- 2027`, which counts per territory file what the earlier edition holds, what
+  carries a call, a figure or news, which calls were live, which records leave a reader question open and what the
+  new edition has written.
+
 ## 1.8.0 — 2026-12-22
 
 - Galicia: three records for somebody taking over, on the vessel's exploitation permit when the owner
