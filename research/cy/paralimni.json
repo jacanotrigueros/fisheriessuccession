@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "CY",
+    "region": "paralimni"
+  },
+  "language": "el",
+  "updatedOn": "2026-12-22",
+  "context": ["Η Επαρχιακή Μονάδα του Τμήματος είναι γεωγραφική μονάδα έρευνας. Η αρμοδιότητα ελέγχεται στις πηγές."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "cy-paralimni-vessel",
+      "query": "Παραλίμνι άδεια αλιείας μεταβίβαση σκάφους",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "cy-paralimni-aquaculture",
+      "query": "Παραλίμνι άδεια ιχθυοτροφείου μεταβίβαση",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "cy-paralimni-support",
+      "query": "Παραλίμνι ενίσχυση νέων ψαράδων υδατοκαλλιέργεια",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "cy-paralimni-inland",
+      "query": "Παραλίμνι αλιεία κατάρτιση συμβουλές",
+      "kinds": ["TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-22",
+      "by": "CLAUDE",
+      "summary": "Προετοιμάστηκαν η γεωγραφική δομή και τα ερωτήματα. Δεν διαβάστηκε τοπική πηγή."
+    }
+  ]
+}

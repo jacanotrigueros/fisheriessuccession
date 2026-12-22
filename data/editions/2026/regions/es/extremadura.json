@@ -52,7 +52,7 @@
       "operatorType": "PUBLIC",
       "whatItOffers": "Las explotaciones de acuicultura necesitan autorización previa, válida nueve años y prorrogable por periodos iguales. Puede revocarse tras tres años seguidos sin actividad.",
       "whoCanUseIt": "Titulares de explotaciones de acuicultura en Extremadura.",
-      "howToAccess": "Antes de asumir una instalación conviene comprobar la fecha de la autorización y si ha habido actividad.",
+      "howToAccess": "La prórroga está condicionada a que se cumplan la ley y la normativa que la desarrolle. La autorización de acuicultura no exime de otras que exijan otras leyes.",
       "accessUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-19048",
       "notes": "Los artículos leídos no dicen cómo cambia de titular. Las autorizaciones de aguas van aparte.",
       "languages": ["es"],
@@ -64,6 +64,8 @@
           "quotes": [
             "Las explotaciones de acuicultura deben contar con autorización previa emitida por el órgano competente en materia de acuicultura",
             "La autorización tendrá una vigencia de nueve años prorrogables por períodos iguales",
+            "siempre que se cumpla lo estipulado en esta Ley y en la normativa que la desarrolle",
+            "Esta autorización no exime de cualquier otra que sea necesaria",
             "Transcurso de tres años consecutivos sin que haya actividad acuícola"
           ]
         }

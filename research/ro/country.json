@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "COUNTRY",
+    "country": "RO"
+  },
+  "language": "ro",
+  "updatedOn": "2026-12-22",
+  "context": [
+    "Țineți separat proprietatea navei, licența de pescuit, permisul individual și cotele.",
+    "Legea 176/2024 abrogă prevederile privind pescuitul din OUG 23/2008; acvacultura are legea ei."
+  ],
+  "portals": [
+    {
+      "name": "Agenția Națională pentru Pescuit și Acvacultură",
+      "url": "https://www.anpa.ro/",
+      "what": "Acte normative și informații despre pescuit și acvacultură."
+    },
+    {
+      "name": "Portal Legislativ",
+      "url": "https://legislatie.just.ro/",
+      "what": "Textele legilor, inclusiv formele consolidate neoficiale."
+    }
+  ],
+  "openData": [],
+  "queries": [
+    {
+      "id": "ro-vessel",
+      "query": "România pescuit comercial navă schimbare proprietar licență",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "ro-aquaculture",
+      "query": "România fermă de acvacultură licență schimbare proprietar",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "ro-support",
+      "query": "România sprijin pescuit acvacultură tineri începere activitate",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "ro-inland",
+      "query": "România pescuit comercial ape interioare permis curs consultanță",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "ro-licenta-la-schimbarea-proprietarului-sursa",
+      "name": "Licența de pescuit comercial la schimbarea proprietarului navei",
+      "url": "https://www.anpa.ro/wp-content/uploads/2011/05/LEGEA-nr.-176-din-3-iunie-2024.pdf",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Textul legii a fost citit în browser și fișa se bazează pe el.",
+      "foundBy": "ro-vessel",
+      "checkedOn": "2026-12-22",
+      "resourceId": "ro-licenta-la-schimbarea-proprietarului"
+    },
+    {
+      "id": "ro-fisierul-navelor-de-pescuit-sursa",
+      "name": "Fișierul navelor și ambarcațiunilor de pescuit comercial",
+      "url": "https://www.anpa.ro/wp-content/uploads/2011/05/LEGEA-nr.-176-din-3-iunie-2024.pdf",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Textul legii a fost citit în browser și fișa se bazează pe el.",
+      "foundBy": "ro-vessel",
+      "checkedOn": "2026-12-22",
+      "resourceId": "ro-fisierul-navelor-de-pescuit"
+    },
+    {
+      "id": "ro-permis-de-pescuit-comercial-sursa",
+      "name": "Permisul de pescuit comercial",
+      "url": "https://www.anpa.ro/wp-content/uploads/2011/05/LEGEA-nr.-176-din-3-iunie-2024.pdf",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Textul legii a fost citit în browser și fișa se bazează pe el.",
+      "foundBy": "ro-inland",
+      "checkedOn": "2026-12-22",
+      "resourceId": "ro-permis-de-pescuit-comercial"
+    },
+    {
+      "id": "ro-licenta-de-acvacultura-sursa",
+      "name": "Licența de acvacultură și schimbarea titularului",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocument/304932",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Textul legii a fost citit în browser și fișa se bazează pe el.",
+      "foundBy": "ro-aquaculture",
+      "checkedOn": "2026-12-22",
+      "resourceId": "ro-licenta-de-acvacultura"
+    }
+  ],
+  "expectedInstruments": [
+    {
+      "id": "ro-expected-1",
+      "name": "Licență nouă după schimbarea proprietarului",
+      "lookFor": "Ordinul și formularele pentru o nouă licență și pentru cote.",
+      "kinds": ["POLICY"]
+    },
+    {
+      "id": "ro-expected-2",
+      "name": "Ordinul privind licența de acvacultură",
+      "lookFor": "Condițiile de înscriere în ROUA și de eliberare a unei noi înregistrări sau licențe.",
+      "kinds": ["POLICY"]
+    },
+    {
+      "id": "ro-expected-3",
+      "name": "Sprijin pentru începători",
+      "lookFor": "Ajutoare pentru pescari și fermieri noi, apeluri deschise sau închise.",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "ro-expected-4",
+      "name": "Consultanță la succesiune",
+      "lookFor": "Consultanță sau rețea pentru cine preia sau predă.",
+      "kinds": ["ADVICE", "NETWORK"]
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-22",
+      "by": "CLAUDE (claude-sonnet-5-6)",
+      "summary": "Prima trecere: Legea 176/2024 citită în browser pe site-ul Agenției și Legea 206/2025 pe Portalul Legislativ. OUG 23/2008 de pe site-ul Agenției este o formă consolidată veche și nu a fost citată."
+    }
+  ]
+}

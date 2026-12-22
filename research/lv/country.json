@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "COUNTRY",
+    "country": "LV"
+  },
+  "language": "lv",
+  "updatedOn": "2026-12-22",
+  "context": [
+    "Nošķiriet kuģa īpašumtiesības, licenci, iznomātās zvejas tiesības un kvotas.",
+    "Zivju audzēšanai ir pašvaldības atļauja, kas nav zvejas licence."
+  ],
+  "portals": [
+    {
+      "name": "likumi.lv",
+      "url": "https://likumi.lv/",
+      "what": "Latvijas tiesību akti."
+    }
+  ],
+  "openData": [],
+  "queries": [
+    {
+      "id": "lv-vessel",
+      "query": "Latvija komerciālā zveja kuģis īpašnieka maiņa licence",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "lv-aquaculture",
+      "query": "Latvija zivju audzētava atļauja īpašnieka maiņa",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "lv-support",
+      "query": "Latvija atbalsts zvejniecība akvakultūra jaunie uzņēmēji",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "lv-inland",
+      "query": "Latvija zveja iekšējos ūdeņos tiesību noma apmācība konsultācija",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "lv-zvejas-tiesibu-noma-avots",
+      "name": "Iznomātās rūpnieciskās zvejas tiesības un to nodošana",
+      "url": "https://likumi.lv/ta/id/34871-zvejniecibas-likums",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Tiesību akta teksts lasīts pārlūkā, un ieraksts balstīts uz to.",
+      "foundBy": "lv-inland",
+      "checkedOn": "2026-12-22",
+      "resourceId": "lv-zvejas-tiesibu-noma"
+    },
+    {
+      "id": "lv-zvejas-licences-pargistracija-avots",
+      "name": "Speciālā atļauja (licence) komercdarbībai zvejniecībā un pārreģistrācija",
+      "url": "https://likumi.lv/ta/id/197452",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Tiesību akta teksts lasīts pārlūkā, un ieraksts balstīts uz to.",
+      "foundBy": "lv-vessel",
+      "checkedOn": "2026-12-22",
+      "resourceId": "lv-zvejas-licences-pargistracija"
+    },
+    {
+      "id": "lv-zivju-audzesanas-atlauja-avots",
+      "name": "Pašvaldības atļauja zivju audzēšanai",
+      "url": "https://likumi.lv/ta/id/34871-zvejniecibas-likums",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Tiesību akta teksts lasīts pārlūkā, un ieraksts balstīts uz to.",
+      "foundBy": "lv-aquaculture",
+      "checkedOn": "2026-12-22",
+      "resourceId": "lv-zivju-audzesanas-atlauja"
+    }
+  ],
+  "expectedInstruments": [
+    {
+      "id": "lv-expected-1",
+      "name": "Kvotu nodošana",
+      "lookFor": "Zemkopības ministrijas kārtība zvejas kvotu nodošanai.",
+      "kinds": ["POLICY"]
+    },
+    {
+      "id": "lv-expected-2",
+      "name": "Atbalsts iesācējiem",
+      "lookFor": "Lauku atbalsta dienesta uzsaukumi pirmajam kuģim un jaunajiem uzņēmējiem, atvērti vai slēgti.",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "lv-expected-3",
+      "name": "Konsultācijas pārņemšanā",
+      "lookFor": "Konsultācijas vai tīkls tiem, kas pārņem vai nodod.",
+      "kinds": ["ADVICE", "NETWORK"]
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-22",
+      "by": "CLAUDE (claude-sonnet-5-6)",
+      "summary": "Pirmā caurskatīšana: Zvejniecības likums un MK noteikumi Nr. 918 un Nr. 1015 lasīti portālā likumi.lv. Zemkopības ministrijas pakalpojuma lapa tikai norāda uz noteikumiem un nav citēta."
+    }
+  ]
+}

@@ -342,6 +342,168 @@ export const founderStory = {
       "Den personlige og faglige værdi, jeg får ud af projektet, gør, at jeg kan tilbyde kataloget gratis, og det vil forblive gratis. At give tilladelse til offentliggørelse koster aldrig en organisation noget. Fremtidig vedligeholdelse kan ikke garanteres.",
     ],
   },
+  et: {
+    personalTitle: "Inimene projekti taga",
+    freeTitle: "Miks see on tasuta",
+    personal: [
+      "Minu nimi on José Antonio Cano Trigueros ja olen tarkvaraarendaja. Töötan tehnoloogia alal, muu hulgas keskkonnas, mis ühendab põllumeeste tooted tarbijatega. FisheriesSuccession on isiklik projekt.",
+      "Mul puudub seos kalandusega.",
+    ],
+    whyTitle: "Miks on põlvkondade vahetus kalanduses oluline",
+    why: [
+      "Põlvkondade vahetus ei ole ainult põllumajanduse, vaid kogu esmatootmise küsimus. Kui keegi tegevust edasi ei vii, võivad kaduda ka tegijate teadmised. Kutselises kalapüügis ja vesiviljeluses võib ülevõtmine hõlmata ka laevu, lube, püügiõigusi või kontsessioone, millest igaühel on oma kord.",
+    ],
+    originTitle: "Kuidas see algas",
+    origin: [
+      "FisheriesSuccession on FarmSuccessioni loomulik jätk. Esimestel nädalatel külastati FarmSuccessioni veebilehte, see oli otsingumootorites leitav ja sellele hakati viitama kui allikale tehisaru vastustes. See julgustas mind kasutama sama meetodit kutselise kalapüügi ja vesiviljeluse jaoks. Kataloog ei vahenda ega menetle midagi; see aitab leida, kelle poole pöörduda.",
+    ],
+    costsTitle: "Mida ülalpidamine maksab",
+    costs: [
+      "Kataloogi juures ei ole kallis veebileht, vaid töö andmetega: iga allika leidmine, andmete kontrollimine allika põhjal ja, kui allika tingimused seda nõuavad, loa saamine enne avaldamist. Ilma loata seda ei avaldata.",
+      "Kataloogis on üle 60 kirje 14 riigi allikatega, teave ELi raamistiku kohta ja sadu sõnasõnalisi tsitaate.",
+      "Kui see töö on tehtud, on taristu lihtne: andmetest loodud staatiline veebileht GitHub Pagesis, mis on tasuta, kuni hoidla on avalik. Domeen fisheriessuccession.eu ja selle DNS asuvad OVHs ning domeeni pikendamine on korduv kulu. Kontaktiks mõeldud OVH postkasti eest maksin ühekordse tasu. See ei maksa rohkem, kuni domeen on minu oma. Kasutan teatamisvormiks Formspree tasuta paketti ja lehevaatamiste loendamiseks GoatCounteri tasuta paketti.",
+    ],
+    free: [
+      "Kataloogi loomisel ja hooldamisel on minu jaoks ka ametialane väärtus. See on avalik portfoolio konkreetsete projektidega, kus saan rakendada ja näidata oskust tarkvara arendada, katsetada, õppida ja initsiatiivi üles näidata. Oma tööelus olen kogenud, et õppimistahet ja algatusvõimet hinnatakse. Projekt annab sellele pingutusele praktilise eesmärgi.",
+      "See, et kataloogi kasutamine on tasuta, ei tähenda, et selle pidamine ei maksa midagi. Kulutan sellele tasustamata vaba aega. Kasutan mõningaid tasulisi tööriistu, sealhulgas tehisaru, et vaba aega paremini ära kasutada. Mõned tellimused on valikulised või jagatud teiste projektidega; ma ei kavatse neid kõiki määramata ajaks alles hoida. Avaldatud staatiline veebileht saab töötada ka ilma nende arendustellimusteta. Kasutan uurimisel ja hooldamisel tarkvara ja tehisaru tööriistu. Nende loodu ei ole iseenesest tõend ega asenda algallikaid, inimese kontrolli ega asjatundja hinnangut.",
+      "Projektist saadav isiklik ja ametialane väärtus võimaldab mul pakkuda kataloogi tasuta ja see jääb tasuta. Avaldamiseks loa andmine ei maksa organisatsioonile kunagi midagi. Edasist hooldust ei saa garanteerida.",
+    ],
+  },
+  bg: {
+    personalTitle: "Човекът зад проекта",
+    freeTitle: "Защо е безплатно",
+    personal: [
+      "Казвам се José Antonio Cano Trigueros и съм разработчик на софтуер. Работя в областта на технологиите, включително в среда, която свързва продуктите на земеделските производители с потребителите. FisheriesSuccession е личен проект.",
+      "Нямам връзка с рибарството.",
+    ],
+    whyTitle: "Защо приемствеността в рибарството е важна",
+    why: [
+      "Приемствеността не е въпрос само на земеделието, а на цялото първично производство. Ако никой не продължи дейността, могат да изчезнат и знанията на хората, които я упражняват. В стопанския риболов и аквакултурите поемането на дейността може да включва кораби, разрешителни, права на риболов или концесии, за които се прилагат различни процедури.",
+    ],
+    originTitle: "Как започна",
+    origin: [
+      "FisheriesSuccession е естествено продължение на FarmSuccession. През първите седмици FarmSuccession получаваше посещения, намираше се в търсачките и започна да се посочва като източник в отговори на изкуствен интелект. Това ме насърчи да приложа същия метод за стопанския риболов и аквакултурите. Каталогът не посредничи и не обработва преписки; той помага да разберете към кого да се обърнете.",
+    ],
+    costsTitle: "Колко струва поддръжката",
+    costs: [
+      "Скъпото в каталога не е сайтът, а работата с данните: намирането на всеки източник, проверката по него и, когато условията му го изискват, получаването на разрешение преди публикуване. Без разрешение той не се публикува.",
+      "В каталога има над 60 записа с източници от 14 държави, информация за рамката на ЕС и стотици дословни цитати.",
+      "Когато тази работа е свършена, инфраструктурата е проста: статичен сайт, генериран от данните, в GitHub Pages, който е безплатен, докато хранилището е публично. Домейнът fisheriessuccession.eu и неговият DNS са в OVH и подновяването на домейна е повтарящ се разход. За пощенската кутия за контакт в OVH платих еднократна такса. Тя не струва повече, докато домейнът е мой. За формуляра за сигнали използвам безплатния план на Formspree, а за броене на прегледите – безплатния план на GoatCounter.",
+    ],
+    free: [
+      "Създаването и поддържането на каталога имат за мен и професионална стойност. Това е публично портфолио с конкретни проекти, в което мога да прилагам и показвам умения за разработка на софтуер, експериментиране, учене и инициативност. В работата си съм видял, че желанието за учене и инициативата се ценят. Проектът дава на това усилие практическа цел.",
+      "Това, че ползването на каталога е безплатно, не означава, че поддържането му не струва нищо. Отделям за него незаплатено свободно време. Използвам някои платени инструменти, включително изкуствен интелект, за да оползотворявам по-добре свободното си време. Някои абонаменти са по избор или се споделят с други проекти; не възнамерявам да ги пазя всичките безсрочно. Публикуваният статичен сайт може да работи и без тези абонаменти за разработка. При проучването и поддръжката използвам софтуерни инструменти и инструменти с изкуствен интелект. Създаденото от тях само по себе си не е доказателство и не замества първоизточниците, човешката проверка или експертната преценка.",
+      "Личната и професионалната стойност, която получавам от проекта, ми позволява да предлагам каталога безплатно и той ще остане безплатен. Даването на разрешение за публикуване никога не струва нищо на организациите. Бъдещата поддръжка не може да бъде гарантирана.",
+    ],
+  },
+  ro: {
+    personalTitle: "Persoana din spatele proiectului",
+    freeTitle: "De ce este gratuit",
+    personal: [
+      "Mă numesc José Antonio Cano Trigueros și sunt dezvoltator de software. Lucrez în tehnologie, inclusiv într-un mediu care apropie produsele fermierilor de consumatori. FisheriesSuccession este un proiect personal.",
+      "Nu am nicio legătură cu pescuitul.",
+    ],
+    whyTitle: "De ce contează schimbul de generații în pescuit",
+    why: [
+      "Schimbul de generații nu privește doar agricultura, ci întreaga producție primară. Dacă nimeni nu duce activitatea mai departe, se pot pierde și cunoștințele celor care o practică. În pescuitul comercial și în acvacultură, preluarea poate implica nave, autorizații, drepturi de pescuit sau concesiuni, fiecare cu propria procedură.",
+    ],
+    originTitle: "Cum a început",
+    origin: [
+      "FisheriesSuccession este continuarea firească a FarmSuccession. În primele săptămâni, FarmSuccession a primit vizite, a putut fi găsit în motoarele de căutare și a început să fie indicat ca sursă în răspunsuri ale inteligenței artificiale. Asta m-a încurajat să folosesc aceeași metodă pentru pescuitul comercial și acvacultură. Catalogul nu intermediază și nu instrumentează dosare; te ajută să afli cui să te adresezi.",
+    ],
+    costsTitle: "Cât costă întreținerea",
+    costs: [
+      "Partea scumpă a catalogului nu este site-ul, ci munca cu datele: găsirea fiecărei surse, verificarea informațiilor în sursa respectivă și, când condițiile acesteia o cer, obținerea permisiunii înainte de publicare. Fără permisiune nu se publică.",
+      "Catalogul are peste 60 de înregistrări cu surse din 14 țări, informații despre cadrul UE și sute de citate textuale.",
+      "După această muncă, infrastructura este simplă: un site static generat din date, pe GitHub Pages, gratuit cât timp depozitul este public. Domeniul fisheriessuccession.eu și DNS-ul lui sunt la OVH, iar reînnoirea domeniului este o cheltuială recurentă. Pentru căsuța de contact de la OVH am plătit o taxă unică. Nu implică alte costuri cât timp domeniul este al meu. Folosesc planul gratuit Formspree pentru formularul de semnalare și planul gratuit GoatCounter pentru numărarea vizualizărilor.",
+    ],
+    free: [
+      "Crearea și întreținerea catalogului au pentru mine și o valoare profesională. Este un portofoliu public cu proiecte concrete, în care îmi pot pune în practică și demonstra capacitatea de a dezvolta software, de a experimenta, de a învăța și de a avea inițiativă. În viața profesională am văzut că dorința de a învăța și inițiativa sunt apreciate. Proiectul dă acestui efort un scop practic.",
+      "Faptul că folosirea catalogului este gratuită nu înseamnă că întreținerea lui nu costă nimic. Îi dedic timp liber neplătit. Folosesc câteva instrumente plătite, inclusiv inteligență artificială, pentru a folosi mai bine timpul liber. Unele abonamente sunt opționale sau sunt folosite și pentru alte proiecte; nu intenționez să le păstrez pe toate la nesfârșit. Site-ul static publicat poate funcționa și fără aceste abonamente de dezvoltare. Folosesc instrumente software și de inteligență artificială pentru cercetare și întreținere. Ce produc ele nu este în sine o dovadă și nu înlocuiește sursele primare, verificarea umană sau judecata unui expert.",
+      "Valoarea personală și profesională pe care o obțin din proiect îmi permite să ofer catalogul gratuit, iar catalogul va rămâne gratuit. Acordarea permisiunii de publicare nu implică niciodată costuri pentru organizații. Întreținerea viitoare nu poate fi garantată.",
+    ],
+  },
+  lv: {
+    personalTitle: "Kas veido projektu?",
+    freeTitle: "Kāpēc tas ir bez maksas",
+    personal: [
+      "Mani sauc José Antonio Cano Trigueros, un es esmu programmatūras izstrādātājs. Strādāju tehnoloģiju jomā, tostarp vidē, kas palīdz lauksaimnieku produkcijai sasniegt patērētājus. FisheriesSuccession ir personīgs projekts.",
+      "Man nav saistības ar zvejniecību.",
+    ],
+    whyTitle: "Kāpēc paaudžu maiņa zvejniecībā ir svarīga",
+    why: [
+      "Paaudžu maiņa attiecas ne tikai uz lauksaimniecību, bet uz visu primāro ražošanu. Ja neviens neturpina darbību, var zust arī to cilvēku zināšanas, kuri ar to nodarbojas. Komerciālajā zvejā un akvakultūrā darbības pārņemšana var ietvert kuģus, atļaujas, zvejas tiesības vai koncesijas, un katrā gadījumā ir sava kārtība.",
+    ],
+    originTitle: "Kā tas sākās",
+    origin: [
+      "FisheriesSuccession ir FarmSuccession dabisks turpinājums. Jau pirmajās nedēļās FarmSuccession vietni apmeklēja lietotāji, tā bija atrodama meklētājprogrammās un sāka parādīties kā avots mākslīgā intelekta atbildēs. Tas mani mudināja izmantot to pašu metodi komerciālajai zvejai un akvakultūrai. Katalogs nedarbojas kā starpnieks un nekārto lietas; tas palīdz noskaidrot, pie kā vērsties.",
+    ],
+    costsTitle: "Cik maksā uzturēšana",
+    costs: [
+      "Lielākās kataloga izmaksas rada nevis vietne, bet darbs ar datiem: atrast katru avotu, pārbaudīt informāciju tajā un, ja to prasa avota nosacījumi, iegūt atļauju pirms publicēšanas. Bez atļaujas nepublicē.",
+      "Katalogā ir vairāk nekā 60 ierakstu ar avotiem no 14 valstīm, informācija par ES satvaru un simtiem burtisku citātu.",
+      "Savukārt tehniskā infrastruktūra ir vienkārša: no datiem ģenerēta statiska vietne GitHub Pages, bez maksas, kamēr repozitorijs ir publisks. Domēns fisheriessuccession.eu un tā DNS ir OVH, un domēna reģistrācijas pagarināšana ir regulārs izdevums. Par OVH saziņas pastkastīti samaksāju vienreizēju maksu. Citu izmaksu nav, kamēr domēns ir mans. Ziņojumu veidlapai izmantoju Formspree bezmaksas plānu un skatījumu skaitīšanai GoatCounter bezmaksas plānu.",
+    ],
+    free: [
+      "Kataloga izveidei un uzturēšanai man ir arī profesionāla vērtība. Tas ir publisks portfolio ar konkrētiem projektiem, kuros varu likt lietā un parādīt spēju izstrādāt programmatūru, eksperimentēt, mācīties un izrādīt iniciatīvu. Darba dzīvē esmu redzējis, ka vēlmi mācīties un iniciatīvu novērtē. Projekts šīm pūlēm dod praktisku mērķi.",
+      "Tas, ka katalogu var lietot bez maksas, nenozīmē, ka tā uzturēšana neko nemaksā. Veltu tam neapmaksātu brīvo laiku. Izmantoju dažus maksas rīkus, tostarp mākslīgo intelektu, lai labāk izmantotu brīvo laiku. Daži abonementi nav obligāti vai tiek izmantoti arī citiem projektiem; neplānoju tos visus paturēt bezgalīgi. Publicētā statiskā vietne var darboties arī bez šiem izstrādes abonementiem. Pētniecībai un uzturēšanai izmantoju programmatūras un mākslīgā intelekta rīkus. To radītais pats par sevi nav pierādījums un neaizstāj primāros avotus, cilvēka veiktu pārbaudi vai eksperta vērtējumu.",
+      "Personīgā un profesionālā vērtība, ko gūstu no projekta, ļauj man katalogu piedāvāt bez maksas, un tas paliks bez maksas. Organizācijām par publicēšanas atļaujas sniegšanu nekad nav jāmaksā. Uzturēšanu nākotnē nevar garantēt.",
+    ],
+  },
+  lt: {
+    personalTitle: "Kas rengia projektą",
+    freeTitle: "Kodėl tai nemokama",
+    personal: [
+      "Esu José Antonio Cano Trigueros, programinės įrangos kūrėjas. Dirbu technologijų srityje, taip pat aplinkoje, kuri padeda ūkininkų produkcijai pasiekti vartotojus. FisheriesSuccession yra asmeninis projektas.",
+      "Su žvejyba nesu susijęs.",
+    ],
+    whyTitle: "Kodėl svarbi kartų kaita žvejyboje",
+    why: [
+      "Kartų kaita aktuali ne tik žemės ūkiui, bet ir visai pirminei gamybai. Jei niekas netęsia veiklos, gali dingti ir ja užsiimančių žmonių žinios. Perimant verslinės žvejybos ar akvakultūros veiklą, gali būti perimami laivai, leidimai, žvejybos teisės ar koncesijos. Kiekvienu atveju galioja sava tvarka.",
+    ],
+    originTitle: "Kaip viskas prasidėjo",
+    origin: [
+      "FisheriesSuccession yra natūralus FarmSuccession tęsinys. Jau pirmosiomis savaitėmis FarmSuccession sulaukė lankytojų, buvo randamas paieškos sistemose ir pradėtas nurodyti kaip šaltinis dirbtinio intelekto atsakymuose. Tai paskatino tą patį metodą pritaikyti verslinei žvejybai ir akvakultūrai. Katalogas netarpininkauja ir netvarko bylų; jis padeda sužinoti, į ką kreiptis.",
+    ],
+    costsTitle: "Kiek kainuoja katalogo priežiūra",
+    costs: [
+      "Brangiausia katalogo dalis yra ne svetainė, o darbas su duomenimis: surasti kiekvieną šaltinį, patikrinti jame esančią informaciją ir, jei to reikalauja šaltinio sąlygos, prieš skelbiant gauti leidimą. Be leidimo neskelbiama.",
+      "Kataloge yra daugiau nei 60 įrašų su šaltiniais iš 14 šalių, informacija apie ES sistemą ir šimtai pažodinių citatų.",
+      "Atlikus šį darbą, lieka paprasta techninė infrastruktūra: iš duomenų sugeneruota statinė svetainė priglobta GitHub Pages platformoje, kuria galima naudotis nemokamai, kol saugykla vieša. Domeną fisheriessuccession.eu ir jo DNS administruoju per OVH, o už domeno registracijos pratęsimą tenka reguliariai mokėti. Už susisiekti skirtą OVH el. pašto dėžutę sumokėjau vienkartinį mokestį. Kitų išlaidų nėra, kol domenas mano. Pranešimų formai naudoju nemokamą Formspree planą, o peržiūroms skaičiuoti — nemokamą GoatCounter planą.",
+    ],
+    free: [
+      "Katalogo kūrimas ir priežiūra man turi ir profesinę vertę. Tai viešas darbų aplankas su konkrečiais projektais, kuriuose galiu pritaikyti ir parodyti savo gebėjimus kurti programinę įrangą, eksperimentuoti, mokytis ir imtis iniciatyvos. Profesinėje veikloje įsitikinau, kad noras mokytis ir iniciatyva vertinami. Projektas šioms pastangoms suteikia praktinį tikslą.",
+      "Tai, kad katalogu galima naudotis nemokamai, nereiškia, kad jo priežiūra nieko nekainuoja. Skiriu jam savo laisvalaikį ir už šį darbą atlygio negaunu. Naudoju kai kuriuos mokamus įrankius, įskaitant dirbtinį intelektą, kad geriau išnaudočiau laisvą laiką. Kai kurios prenumeratos nėra būtinos arba naudojamos ir kitiems projektams; neketinu visų jų pratęsti neribotą laiką. Paskelbta statinė svetainė gali veikti ir be jos kūrimui naudojamų įrankių prenumeratų. Tyrimams ir priežiūrai naudoju programinės įrangos ir dirbtinio intelekto įrankius. Tai, ką jie sukuria, savaime nėra įrodymas ir nepakeičia pirminių šaltinių, žmogaus atliekamos patikros ar eksperto vertinimo.",
+      "Asmeninė ir profesinė vertė, kurią gaunu iš projekto, leidžia katalogą siūlyti nemokamai, ir jis liks nemokamas. Suteikti leidimą skelbti organizacijoms nieko nekainuoja. Priežiūros ateityje garantuoti negalima.",
+    ],
+  },
+  mt: {
+    personalTitle: "Il-persuna wara l-proġett",
+    freeTitle: "Għaliex huwa bla ħlas",
+    personal: [
+      "Jisimni José Antonio Cano Trigueros u niżviluppa s-software. Naħdem fit-teknoloġija, fost l-oħrajn f’ambjent li jgħin biex il-prodotti tal-bdiewa jaslu għand il-konsumaturi. FisheriesSuccession huwa proġett personali.",
+      "M’għandi l-ebda rabta mas-sajd.",
+    ],
+    whyTitle: "Għaliex is-suċċessjoni fis-sajd hija importanti",
+    why: [
+      "Is-suċċessjoni ma tikkonċernax biss l-agrikoltura, iżda l-produzzjoni primarja kollha. Jekk ħadd ma jkompli l-attività, jista’ jintilef ukoll l-għarfien ta’ min jagħmilha. Fis-sajd kummerċjali u fl-akkwakultura, meta xi ħadd jieħu attività f’idejh, dan jista’ jinvolvi bastimenti, permessi, drittijiet tas-sajd jew konċessjonijiet, u kull wieħed għandu l-proċedura tiegħu.",
+    ],
+    originTitle: "Kif beda",
+    origin: [
+      "FisheriesSuccession huwa t-tkomplija naturali ta’ FarmSuccession. Fl-ewwel ġimgħat, FarmSuccession kellu viżitaturi, seta’ jinstab permezz tal-magni tat-tiftix u beda jidher bħala sors fit-tweġibiet tal-intelliġenza artifiċjali. Dan ħeġġiġni nuża l-istess metodu għas-sajd kummerċjali u għall-akkwakultura. Il-katalgu mhux intermedjarju u ma jieħux ħsieb il-każijiet; jgħinek issir taf ma’ min għandek titkellem.",
+    ],
+    costsTitle: "Kemm jiswa biex jinżamm",
+    costs: [
+      "Il-parti għalja tal-katalgu mhix is-sit, iżda x-xogħol fuq id-dejta: li ssib kull sors, tiċċekkja l-informazzjoni fih u, jekk il-kundizzjonijiet tas-sors jitolbuh, tikseb permess qabel tippubblika. Mingħajr permess ma jiġix ippubblikat.",
+      "Il-katalgu fih aktar minn 60 skeda b’sorsi minn 14-il pajjiż, informazzjoni dwar il-qafas tal-UE u mijiet ta’ kwotazzjonijiet kelma b’kelma.",
+      "Wara dan ix-xogħol, l-infrastruttura hija sempliċi: sit statiku ġġenerat mid-dejta fuq GitHub Pages, bla ħlas sakemm ir-repożitorju jkun pubbliku. Id-dominju fisheriessuccession.eu u d-DNS tiegħu huma ma’ OVH, u t-tiġdid tad-dominju huwa spiża regolari. Għall-kaxxa tal-email ta’ OVH għall-kuntatt ħallast darba biss. M’hemmx spejjeż oħra sakemm id-dominju jkun tiegħi. Għall-formola tar-rapporti nuża l-pjan b’xejn ta’ Formspree, u għall-għadd taż-żjarat il-pjan b’xejn ta’ GoatCounter.",
+    ],
+    free: [
+      "Il-ħolqien u ż-żamma tal-katalgu għandhom valur professjonali għalija wkoll. Huwa portafoll pubbliku bi proġetti konkreti li fihom nista’ nuża u nuri l-ħila li niżviluppa s-software, nesperimenta, nitgħallem u nieħu l-inizjattiva. Fil-ħajja tax-xogħol rajt li r-rieda li titgħallem u l-inizjattiva huma apprezzati. Il-proġett jagħti skop prattiku lil dawn l-isforzi.",
+      "Il-fatt li l-katalgu jista’ jintuża bla ħlas ma jfissirx li ma jiswa xejn biex jinżamm. Nagħtih il-ħin liberu tiegħi mingħajr ħlas. Nuża xi għodod bi ħlas, inkluża l-intelliġenza artifiċjali, biex nisfrutta aħjar il-ħin liberu. Xi abbonamenti mhumiex meħtieġa jew jintużaw ukoll għal proġetti oħra; ma nippjanax li nżommhom kollha għal dejjem. Is-sit statiku ppubblikat jista’ jaħdem ukoll mingħajr dawn l-abbonamenti. Għar-riċerka u għaż-żamma nuża għodod tas-software u tal-intelliġenza artifiċjali. Dak li jipproduċu mhux prova minnu nnifsu u ma jiħux post is-sorsi primarji, il-verifika minn persuna jew il-ġudizzju ta’ espert.",
+      "Il-valur personali u professjonali li nikseb mill-proġett jippermettili noffri l-katalgu bla ħlas, u se jibqa’ bla ħlas. L-organizzazzjonijiet qatt ma jħallsu biex jagħtu permess għall-pubblikazzjoni. Iż-żamma fil-ġejjieni ma tistax tiġi garantita.",
+    ],
+  },
   sv: {
     personalTitle: "Personen bakom projektet",
     freeTitle: "Varför det är gratis",

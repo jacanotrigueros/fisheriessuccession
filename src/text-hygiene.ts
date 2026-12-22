@@ -24,12 +24,16 @@ export const LANGUAGE_NAMES: Record<string, string> = {
   pt: "Portuguese",
   nl: "Dutch",
   ro: "Romanian",
+  lv: "Latvian",
+  lt: "Lithuanian",
+  mt: "Maltese",
   el: "Greek",
   pl: "Polish",
   hu: "Hungarian",
   hr: "Croatian",
   sv: "Swedish",
   sl: "Slovenian",
+  et: "Estonian",
   da: "Danish",
   fi: "Finnish",
   bg: "Bulgarian",
@@ -86,6 +90,7 @@ const OWN_ONLY: Record<string, ReadonlySet<string>> = {
     "och att det som en ett på är av för med till den om inte eller från har kan ska vid även också efter utan mellan under över när där vilka deras denna dessa",
   ),
   da: words("og i at det en til er som på de med han af for ikke der var sig men et har om vi havde ham hun eller"),
+  et: words("ja on ei et kui ka või mis see oma ning kes mida saab võib selle ole kuid siis juba nagu"),
   sl: words("in je na za se da ki po pri ali so ne če lahko bo kot tudi med brez pred iz od do ob"),
   hr: words(
     "a ako ali bez bi bila bile bili bilo bio bismo biste će ćemo ćete da do ga gdje i ili im iz ja je jer joj ju kad kako kao kod koji koja koje kroz li me mi mu na nad nam nas ne nego ni o od on ona oni pa po pod prema pri sa sam se si smo ste su što te ti u uz za",
@@ -99,6 +104,9 @@ const OWN_ONLY: Record<string, ReadonlySet<string>> = {
   bg: words(
     "и в на за от с се по да не е са или които която който което при до като това тези този след преди между само също ако но към през без",
   ),
+  lv: words("un ir ar par no uz kas lai vai ka to tā tas šis šī kur kad bet arī pēc pie līdz var nav tiek tās tiem savu viņa"),
+  lt: words("ir yra kad iš į kaip šis ši jų prie nuo už apie dėl pagal būti gali arba kurie taip"),
+  mt: words("il tal fil għal li ta u jew ma dan din huwa hija mill bil lill kull meta jekk biss"),
   nl: words("de en van in is op te die met of als er aan om tot dan door zo dit nu wat wie kan moet zal"),
 };
 

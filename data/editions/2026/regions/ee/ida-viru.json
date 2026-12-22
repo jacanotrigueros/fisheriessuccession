@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "regional-snapshot",
+  "edition": "2026",
+  "country": "EE",
+  "region": "ida-viru",
+  "officialName": "Ida-Viru maakond",
+  "published": "2026-12-22",
+  "summary": "Selle maakonna allikaid pole veel loetud (Ida-Viru maakond). Vaata Eesti riiklikke kirjeid.",
+  "coverage": {
+    "status": "NOT_STARTED",
+    "note": "Maakonna kohta pole otsingut tehtud.",
+    "methods": []
+  },
+  "metadata": {
+    "language": "et",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "catalogue",
+        "tool": "OTHER",
+        "model": "Territorial catalogue",
+        "promptVersion": "1.0.0"
+      }
+    ]
+  },
+  "resources": [],
+  "news": [],
+  "limitations": []
+}

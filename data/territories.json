@@ -3192,6 +3192,2129 @@
           "parentHub": "danmark"
         }
       ]
+    },
+    "EE": {
+      "name": "Eesti",
+      "lang": "et",
+      "locale": "et-EE",
+      "hubLabel": "Riik",
+      "leafLevel": "maakond",
+      "leafLabel": "Maakonnad",
+      "sources": [
+        {
+          "url": "https://www.stat.ee/nimed/TOP_MAAKONNAD",
+          "authority": "Statistikaamet",
+          "purpose": "Maakondade loetelu."
+        }
+      ],
+      "rationale": "Maakond on otsingutasand. Kalandust korraldatakse riiklikult, seega on üks rühm kogu riigi kohta.",
+      "hubs": [
+        {
+          "slug": "eesti",
+          "name": "Eesti",
+          "members": [
+            "harju",
+            "hiiu",
+            "ida-viru",
+            "jogeva",
+            "jarva",
+            "laane",
+            "laane-viru",
+            "polva",
+            "parnu",
+            "rapla",
+            "saare",
+            "tartu",
+            "valga",
+            "viljandi",
+            "voru"
+          ]
+        }
+      ],
+      "regions": [
+        {
+          "slug": "harju",
+          "name": "Harju maakond",
+          "inPhrase": "Harju maakonnas",
+          "parentHub": "eesti"
+        },
+        {
+          "slug": "hiiu",
+          "name": "Hiiu maakond",
+          "inPhrase": "Hiiu maakonnas",
+          "parentHub": "eesti"
+        },
+        {
+          "slug": "ida-viru",
+          "name": "Ida-Viru maakond",
+          "inPhrase": "Ida-Viru maakonnas",
+          "parentHub": "eesti"
+        },
+        {
+          "slug": "jogeva",
+          "name": "Jõgeva maakond",
+          "inPhrase": "Jõgeva maakonnas",
+          "parentHub": "eesti"
+        },
+        {
+          "slug": "jarva",
+          "name": "Järva maakond",
+          "inPhrase": "Järva maakonnas",
+          "parentHub": "eesti"
+        },
+        {
+          "slug": "laane",
+          "name": "Lääne maakond",
+          "inPhrase": "Lääne maakonnas",
+          "parentHub": "eesti"
+        },
+        {
+          "slug": "laane-viru",
+          "name": "Lääne-Viru maakond",
+          "inPhrase": "Lääne-Viru maakonnas",
+          "parentHub": "eesti"
+        },
+        {
+          "slug": "polva",
+          "name": "Põlva maakond",
+          "inPhrase": "Põlva maakonnas",
+          "parentHub": "eesti"
+        },
+        {
+          "slug": "parnu",
+          "name": "Pärnu maakond",
+          "inPhrase": "Pärnu maakonnas",
+          "parentHub": "eesti"
+        },
+        {
+          "slug": "rapla",
+          "name": "Rapla maakond",
+          "inPhrase": "Rapla maakonnas",
+          "parentHub": "eesti"
+        },
+        {
+          "slug": "saare",
+          "name": "Saare maakond",
+          "inPhrase": "Saare maakonnas",
+          "parentHub": "eesti"
+        },
+        {
+          "slug": "tartu",
+          "name": "Tartu maakond",
+          "inPhrase": "Tartu maakonnas",
+          "parentHub": "eesti"
+        },
+        {
+          "slug": "valga",
+          "name": "Valga maakond",
+          "inPhrase": "Valga maakonnas",
+          "parentHub": "eesti"
+        },
+        {
+          "slug": "viljandi",
+          "name": "Viljandi maakond",
+          "inPhrase": "Viljandi maakonnas",
+          "parentHub": "eesti"
+        },
+        {
+          "slug": "voru",
+          "name": "Võru maakond",
+          "inPhrase": "Võru maakonnas",
+          "parentHub": "eesti"
+        }
+      ]
+    },
+    "BG": {
+      "name": "България",
+      "lang": "bg",
+      "locale": "bg-BG",
+      "hubLabel": "Държава",
+      "leafLevel": "област",
+      "leafLabel": "Области",
+      "sources": [
+        {
+          "url": "https://iisda.government.bg/ras/governing_bodies/gb_district_administrations",
+          "authority": "Административен регистър",
+          "purpose": "Списък на областите."
+        }
+      ],
+      "rationale": "Областта е нивото за търсене. Рибарството се управлява национално, затова има една група за цялата държава.",
+      "hubs": [
+        {
+          "slug": "bulgaria",
+          "name": "България",
+          "members": [
+            "blagoevgrad",
+            "burgas",
+            "varna",
+            "veliko-tarnovo",
+            "vidin",
+            "vratsa",
+            "gabrovo",
+            "dobrich",
+            "kardzhali",
+            "kyustendil",
+            "lovech",
+            "montana",
+            "pazardzhik",
+            "pernik",
+            "pleven",
+            "plovdiv",
+            "razgrad",
+            "ruse",
+            "silistra",
+            "sliven",
+            "smolyan",
+            "sofiyska-oblast",
+            "sofia",
+            "stara-zagora",
+            "targovishte",
+            "haskovo",
+            "shumen",
+            "yambol"
+          ]
+        }
+      ],
+      "regions": [
+        {
+          "slug": "blagoevgrad",
+          "name": "Област Благоевград",
+          "inPhrase": "в област Благоевград",
+          "parentHub": "bulgaria"
+        },
+        {
+          "slug": "burgas",
+          "name": "Област Бургас",
+          "inPhrase": "в област Бургас",
+          "parentHub": "bulgaria"
+        },
+        {
+          "slug": "varna",
+          "name": "Област Варна",
+          "inPhrase": "в област Варна",
+          "parentHub": "bulgaria"
+        },
+        {
+          "slug": "veliko-tarnovo",
+          "name": "Област Велико Търново",
+          "inPhrase": "в област Велико Търново",
+          "parentHub": "bulgaria"
+        },
+        {
+          "slug": "vidin",
+          "name": "Област Видин",
+          "inPhrase": "в област Видин",
+          "parentHub": "bulgaria"
+        },
+        {
+          "slug": "vratsa",
+          "name": "Област Враца",
+          "inPhrase": "в област Враца",
+          "parentHub": "bulgaria"
+        },
+        {
+          "slug": "gabrovo",
+          "name": "Област Габрово",
+          "inPhrase": "в област Габрово",
+          "parentHub": "bulgaria"
+        },
+        {
+          "slug": "dobrich",
+          "name": "Област Добрич",
+          "inPhrase": "в област Добрич",
+          "parentHub": "bulgaria"
+        },
+        {
+          "slug": "kardzhali",
+          "name": "Област Кърджали",
+          "inPhrase": "в област Кърджали",
+          "parentHub": "bulgaria"
+        },
+        {
+          "slug": "kyustendil",
+          "name": "Област Кюстендил",
+          "inPhrase": "в област Кюстендил",
+          "parentHub": "bulgaria"
+        },
+        {
+          "slug": "lovech",
+          "name": "Област Ловеч",
+          "inPhrase": "в област Ловеч",
+          "parentHub": "bulgaria"
+        },
+        {
+          "slug": "montana",
+          "name": "Област Монтана",
+          "inPhrase": "в област Монтана",
+          "parentHub": "bulgaria"
+        },
+        {
+          "slug": "pazardzhik",
+          "name": "Област Пазарджик",
+          "inPhrase": "в област Пазарджик",
+          "parentHub": "bulgaria"
+        },
+        {
+          "slug": "pernik",
+          "name": "Област Перник",
+          "inPhrase": "в област Перник",
+          "parentHub": "bulgaria"
+        },
+        {
+          "slug": "pleven",
+          "name": "Област Плевен",
+          "inPhrase": "в област Плевен",
+          "parentHub": "bulgaria"
+        },
+        {
+          "slug": "plovdiv",
+          "name": "Област Пловдив",
+          "inPhrase": "в област Пловдив",
+          "parentHub": "bulgaria"
+        },
+        {
+          "slug": "razgrad",
+          "name": "Област Разград",
+          "inPhrase": "в област Разград",
+          "parentHub": "bulgaria"
+        },
+        {
+          "slug": "ruse",
+          "name": "Област Русе",
+          "inPhrase": "в област Русе",
+          "parentHub": "bulgaria"
+        },
+        {
+          "slug": "silistra",
+          "name": "Област Силистра",
+          "inPhrase": "в област Силистра",
+          "parentHub": "bulgaria"
+        },
+        {
+          "slug": "sliven",
+          "name": "Област Сливен",
+          "inPhrase": "в област Сливен",
+          "parentHub": "bulgaria"
+        },
+        {
+          "slug": "smolyan",
+          "name": "Област Смолян",
+          "inPhrase": "в област Смолян",
+          "parentHub": "bulgaria"
+        },
+        {
+          "slug": "sofiyska-oblast",
+          "name": "Софийска област",
+          "inPhrase": "в Софийска област",
+          "parentHub": "bulgaria"
+        },
+        {
+          "slug": "sofia",
+          "name": "Област София",
+          "inPhrase": "в област София",
+          "parentHub": "bulgaria"
+        },
+        {
+          "slug": "stara-zagora",
+          "name": "Област Стара Загора",
+          "inPhrase": "в област Стара Загора",
+          "parentHub": "bulgaria"
+        },
+        {
+          "slug": "targovishte",
+          "name": "Област Търговище",
+          "inPhrase": "в област Търговище",
+          "parentHub": "bulgaria"
+        },
+        {
+          "slug": "haskovo",
+          "name": "Област Хасково",
+          "inPhrase": "в област Хасково",
+          "parentHub": "bulgaria"
+        },
+        {
+          "slug": "shumen",
+          "name": "Област Шумен",
+          "inPhrase": "в област Шумен",
+          "parentHub": "bulgaria"
+        },
+        {
+          "slug": "yambol",
+          "name": "Област Ямбол",
+          "inPhrase": "в област Ямбол",
+          "parentHub": "bulgaria"
+        }
+      ]
+    },
+    "RO": {
+      "name": "România",
+      "lang": "ro",
+      "locale": "ro-RO",
+      "hubLabel": "Țară",
+      "leafLevel": "județ",
+      "leafLabel": "Județe",
+      "sources": [
+        {
+          "url": "https://www.prefectura.mai.gov.ro/",
+          "authority": "Portalul instituțiilor prefectului",
+          "purpose": "Lista județelor și a municipiului București."
+        }
+      ],
+      "rationale": "Județul este nivelul de căutare. Pescuitul se administrează național, deci există un singur grup pentru toată țara.",
+      "hubs": [
+        {
+          "slug": "romania",
+          "name": "România",
+          "members": [
+            "alba",
+            "arad",
+            "arges",
+            "bacau",
+            "bihor",
+            "bistrita-nasaud",
+            "botosani",
+            "braila",
+            "brasov",
+            "bucuresti",
+            "buzau",
+            "calarasi",
+            "caras-severin",
+            "cluj",
+            "constanta",
+            "covasna",
+            "dambovita",
+            "dolj",
+            "galati",
+            "giurgiu",
+            "gorj",
+            "harghita",
+            "hunedoara",
+            "ialomita",
+            "iasi",
+            "ilfov",
+            "maramures",
+            "mehedinti",
+            "mures",
+            "neamt",
+            "olt",
+            "prahova",
+            "salaj",
+            "satu-mare",
+            "sibiu",
+            "suceava",
+            "teleorman",
+            "timis",
+            "tulcea",
+            "valcea",
+            "vaslui",
+            "vrancea"
+          ]
+        }
+      ],
+      "regions": [
+        {
+          "slug": "alba",
+          "name": "Județul Alba",
+          "inPhrase": "în județul Alba",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "arad",
+          "name": "Județul Arad",
+          "inPhrase": "în județul Arad",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "arges",
+          "name": "Județul Argeș",
+          "inPhrase": "în județul Argeș",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "bacau",
+          "name": "Județul Bacău",
+          "inPhrase": "în județul Bacău",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "bihor",
+          "name": "Județul Bihor",
+          "inPhrase": "în județul Bihor",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "bistrita-nasaud",
+          "name": "Județul Bistrița-Năsăud",
+          "inPhrase": "în județul Bistrița-Năsăud",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "botosani",
+          "name": "Județul Botoșani",
+          "inPhrase": "în județul Botoșani",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "braila",
+          "name": "Județul Brăila",
+          "inPhrase": "în județul Brăila",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "brasov",
+          "name": "Județul Brașov",
+          "inPhrase": "în județul Brașov",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "bucuresti",
+          "name": "Municipiul București",
+          "inPhrase": "în București",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "buzau",
+          "name": "Județul Buzău",
+          "inPhrase": "în județul Buzău",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "calarasi",
+          "name": "Județul Călărași",
+          "inPhrase": "în județul Călărași",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "caras-severin",
+          "name": "Județul Caraș-Severin",
+          "inPhrase": "în județul Caraș-Severin",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "cluj",
+          "name": "Județul Cluj",
+          "inPhrase": "în județul Cluj",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "constanta",
+          "name": "Județul Constanța",
+          "inPhrase": "în județul Constanța",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "covasna",
+          "name": "Județul Covasna",
+          "inPhrase": "în județul Covasna",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "dambovita",
+          "name": "Județul Dâmbovița",
+          "inPhrase": "în județul Dâmbovița",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "dolj",
+          "name": "Județul Dolj",
+          "inPhrase": "în județul Dolj",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "galati",
+          "name": "Județul Galați",
+          "inPhrase": "în județul Galați",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "giurgiu",
+          "name": "Județul Giurgiu",
+          "inPhrase": "în județul Giurgiu",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "gorj",
+          "name": "Județul Gorj",
+          "inPhrase": "în județul Gorj",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "harghita",
+          "name": "Județul Harghita",
+          "inPhrase": "în județul Harghita",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "hunedoara",
+          "name": "Județul Hunedoara",
+          "inPhrase": "în județul Hunedoara",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "ialomita",
+          "name": "Județul Ialomița",
+          "inPhrase": "în județul Ialomița",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "iasi",
+          "name": "Județul Iași",
+          "inPhrase": "în județul Iași",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "ilfov",
+          "name": "Județul Ilfov",
+          "inPhrase": "în județul Ilfov",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "maramures",
+          "name": "Județul Maramureș",
+          "inPhrase": "în județul Maramureș",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "mehedinti",
+          "name": "Județul Mehedinți",
+          "inPhrase": "în județul Mehedinți",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "mures",
+          "name": "Județul Mureș",
+          "inPhrase": "în județul Mureș",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "neamt",
+          "name": "Județul Neamț",
+          "inPhrase": "în județul Neamț",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "olt",
+          "name": "Județul Olt",
+          "inPhrase": "în județul Olt",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "prahova",
+          "name": "Județul Prahova",
+          "inPhrase": "în județul Prahova",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "salaj",
+          "name": "Județul Sălaj",
+          "inPhrase": "în județul Sălaj",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "satu-mare",
+          "name": "Județul Satu Mare",
+          "inPhrase": "în județul Satu Mare",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "sibiu",
+          "name": "Județul Sibiu",
+          "inPhrase": "în județul Sibiu",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "suceava",
+          "name": "Județul Suceava",
+          "inPhrase": "în județul Suceava",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "teleorman",
+          "name": "Județul Teleorman",
+          "inPhrase": "în județul Teleorman",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "timis",
+          "name": "Județul Timiș",
+          "inPhrase": "în județul Timiș",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "tulcea",
+          "name": "Județul Tulcea",
+          "inPhrase": "în județul Tulcea",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "valcea",
+          "name": "Județul Vâlcea",
+          "inPhrase": "în județul Vâlcea",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "vaslui",
+          "name": "Județul Vaslui",
+          "inPhrase": "în județul Vaslui",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "vrancea",
+          "name": "Județul Vrancea",
+          "inPhrase": "în județul Vrancea",
+          "parentHub": "romania"
+        }
+      ]
+    },
+    "LV": {
+      "name": "Latvija",
+      "lang": "lv",
+      "locale": "lv-LV",
+      "hubLabel": "Valsts",
+      "leafLevel": "pašvaldība",
+      "leafLabel": "Novadi un valstspilsētas",
+      "sources": [
+        {
+          "url": "https://likumi.lv/ta/id/315654-administrativo-teritoriju-un-apdzivoto-vietu-likums",
+          "authority": "likumi.lv",
+          "purpose": "Valstspilsētu un novadu saraksts."
+        }
+      ],
+      "rationale": "Pašvaldība ir meklēšanas līmenis. Zvejniecību pārvalda valsts un pašvaldības, tāpēc visai valstij ir viena grupa.",
+      "hubs": [
+        {
+          "slug": "latvija",
+          "name": "Latvija",
+          "members": [
+            "daugavpils",
+            "jelgava",
+            "jurmala",
+            "liepaja",
+            "rezekne",
+            "riga",
+            "ventspils",
+            "aizkraukles",
+            "aluksnes",
+            "augsdaugavas",
+            "adazu",
+            "balvu",
+            "bauskas",
+            "cesu",
+            "dienvidkurzemes",
+            "dobeles",
+            "gulbenes",
+            "jelgavas",
+            "jekabpils",
+            "kraslavas",
+            "kuldigas",
+            "kekavas",
+            "limbazu",
+            "livanu",
+            "ludzas",
+            "madonas",
+            "marupes",
+            "ogres",
+            "olaines",
+            "preilu",
+            "rezeknes",
+            "ropazu",
+            "salaspils",
+            "saldus",
+            "saulkrastu",
+            "siguldas",
+            "smiltenes",
+            "talsu",
+            "tukuma",
+            "valkas",
+            "valmieras",
+            "ventspils-novads"
+          ]
+        }
+      ],
+      "regions": [
+        {
+          "slug": "daugavpils",
+          "name": "Daugavpils",
+          "inPhrase": "Daugavpilī",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "jelgava",
+          "name": "Jelgava",
+          "inPhrase": "Jelgavā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "jurmala",
+          "name": "Jūrmala",
+          "inPhrase": "Jūrmalā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "liepaja",
+          "name": "Liepāja",
+          "inPhrase": "Liepājā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "rezekne",
+          "name": "Rēzekne",
+          "inPhrase": "Rēzeknē",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "riga",
+          "name": "Rīga",
+          "inPhrase": "Rīgā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "ventspils",
+          "name": "Ventspils",
+          "inPhrase": "Ventspilī",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "aizkraukles",
+          "name": "Aizkraukles novads",
+          "inPhrase": "Aizkraukles novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "aluksnes",
+          "name": "Alūksnes novads",
+          "inPhrase": "Alūksnes novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "augsdaugavas",
+          "name": "Augšdaugavas novads",
+          "inPhrase": "Augšdaugavas novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "adazu",
+          "name": "Ādažu novads",
+          "inPhrase": "Ādažu novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "balvu",
+          "name": "Balvu novads",
+          "inPhrase": "Balvu novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "bauskas",
+          "name": "Bauskas novads",
+          "inPhrase": "Bauskas novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "cesu",
+          "name": "Cēsu novads",
+          "inPhrase": "Cēsu novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "dienvidkurzemes",
+          "name": "Dienvidkurzemes novads",
+          "inPhrase": "Dienvidkurzemes novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "dobeles",
+          "name": "Dobeles novads",
+          "inPhrase": "Dobeles novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "gulbenes",
+          "name": "Gulbenes novads",
+          "inPhrase": "Gulbenes novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "jelgavas",
+          "name": "Jelgavas novads",
+          "inPhrase": "Jelgavas novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "jekabpils",
+          "name": "Jēkabpils novads",
+          "inPhrase": "Jēkabpils novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "kraslavas",
+          "name": "Krāslavas novads",
+          "inPhrase": "Krāslavas novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "kuldigas",
+          "name": "Kuldīgas novads",
+          "inPhrase": "Kuldīgas novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "kekavas",
+          "name": "Ķekavas novads",
+          "inPhrase": "Ķekavas novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "limbazu",
+          "name": "Limbažu novads",
+          "inPhrase": "Limbažu novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "livanu",
+          "name": "Līvānu novads",
+          "inPhrase": "Līvānu novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "ludzas",
+          "name": "Ludzas novads",
+          "inPhrase": "Ludzas novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "madonas",
+          "name": "Madonas novads",
+          "inPhrase": "Madonas novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "marupes",
+          "name": "Mārupes novads",
+          "inPhrase": "Mārupes novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "ogres",
+          "name": "Ogres novads",
+          "inPhrase": "Ogres novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "olaines",
+          "name": "Olaines novads",
+          "inPhrase": "Olaines novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "preilu",
+          "name": "Preiļu novads",
+          "inPhrase": "Preiļu novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "rezeknes",
+          "name": "Rēzeknes novads",
+          "inPhrase": "Rēzeknes novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "ropazu",
+          "name": "Ropažu novads",
+          "inPhrase": "Ropažu novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "salaspils",
+          "name": "Salaspils novads",
+          "inPhrase": "Salaspils novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "saldus",
+          "name": "Saldus novads",
+          "inPhrase": "Saldus novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "saulkrastu",
+          "name": "Saulkrastu novads",
+          "inPhrase": "Saulkrastu novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "siguldas",
+          "name": "Siguldas novads",
+          "inPhrase": "Siguldas novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "smiltenes",
+          "name": "Smiltenes novads",
+          "inPhrase": "Smiltenes novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "talsu",
+          "name": "Talsu novads",
+          "inPhrase": "Talsu novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "tukuma",
+          "name": "Tukuma novads",
+          "inPhrase": "Tukuma novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "valkas",
+          "name": "Valkas novads",
+          "inPhrase": "Valkas novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "valmieras",
+          "name": "Valmieras novads",
+          "inPhrase": "Valmieras novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "ventspils-novads",
+          "name": "Ventspils novads",
+          "inPhrase": "Ventspils novadā",
+          "parentHub": "latvija"
+        }
+      ]
+    },
+    "LT": {
+      "name": "Lietuva",
+      "lang": "lt",
+      "locale": "lt-LT",
+      "hubLabel": "Šalis",
+      "leafLevel": "savivaldybė",
+      "leafLabel": "Savivaldybės",
+      "sources": [
+        {
+          "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.5911/asr",
+          "authority": "e-seimas.lrs.lt",
+          "purpose": "Savivaldybių sąrašas."
+        }
+      ],
+      "rationale": "Savivaldybė yra paieškos lygmuo. Žuvininkystė reglamentuojama šalies lygmeniu, todėl visai šaliai yra viena grupė.",
+      "hubs": [
+        {
+          "slug": "lietuva",
+          "name": "Lietuva",
+          "members": [
+            "vilniaus-miestas",
+            "alytaus-miestas",
+            "kauno-miestas",
+            "klaipedos-miestas",
+            "palangos-miestas",
+            "panevezio-miestas",
+            "siauliu-miestas",
+            "birstono",
+            "druskininku",
+            "marijampoles",
+            "neringos",
+            "visagino",
+            "elektrenu",
+            "kalvarijos",
+            "kazlu-rudos",
+            "pagegiu",
+            "rietavo",
+            "akmenes-rajonas",
+            "alytaus-rajonas",
+            "anyksciu-rajonas",
+            "birzu-rajonas",
+            "ignalinos-rajonas",
+            "jonavos-rajonas",
+            "joniskio-rajonas",
+            "jurbarko-rajonas",
+            "kaisiadoriu-rajonas",
+            "kauno-rajonas",
+            "kedainiu-rajonas",
+            "kelmes-rajonas",
+            "klaipedos-rajonas",
+            "kretingos-rajonas",
+            "kupiskio-rajonas",
+            "lazdiju-rajonas",
+            "mazeikiu-rajonas",
+            "moletu-rajonas",
+            "pakruojo-rajonas",
+            "panevezio-rajonas",
+            "pasvalio-rajonas",
+            "plunges-rajonas",
+            "prienu-rajonas",
+            "radviliskio-rajonas",
+            "raseiniu-rajonas",
+            "rokiskio-rajonas",
+            "skuodo-rajonas",
+            "sakiu-rajonas",
+            "salcininku-rajonas",
+            "siauliu-rajonas",
+            "silales-rajonas",
+            "silutes-rajonas",
+            "sirvintu-rajonas",
+            "svencioniu-rajonas",
+            "taurages-rajonas",
+            "telsiu-rajonas",
+            "traku-rajonas",
+            "ukmerges-rajonas",
+            "utenos-rajonas",
+            "varenos-rajonas",
+            "vilkaviskio-rajonas",
+            "vilniaus-rajonas",
+            "zarasu-rajonas"
+          ]
+        }
+      ],
+      "regions": [
+        {
+          "slug": "vilniaus-miestas",
+          "name": "Vilniaus miesto savivaldybė",
+          "inPhrase": "Vilniaus miesto savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "alytaus-miestas",
+          "name": "Alytaus miesto savivaldybė",
+          "inPhrase": "Alytaus miesto savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "kauno-miestas",
+          "name": "Kauno miesto savivaldybė",
+          "inPhrase": "Kauno miesto savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "klaipedos-miestas",
+          "name": "Klaipėdos miesto savivaldybė",
+          "inPhrase": "Klaipėdos miesto savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "palangos-miestas",
+          "name": "Palangos miesto savivaldybė",
+          "inPhrase": "Palangos miesto savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "panevezio-miestas",
+          "name": "Panevėžio miesto savivaldybė",
+          "inPhrase": "Panevėžio miesto savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "siauliu-miestas",
+          "name": "Šiaulių miesto savivaldybė",
+          "inPhrase": "Šiaulių miesto savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "birstono",
+          "name": "Birštono savivaldybė",
+          "inPhrase": "Birštono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "druskininku",
+          "name": "Druskininkų savivaldybė",
+          "inPhrase": "Druskininkų savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "marijampoles",
+          "name": "Marijampolės savivaldybė",
+          "inPhrase": "Marijampolės savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "neringos",
+          "name": "Neringos savivaldybė",
+          "inPhrase": "Neringos savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "visagino",
+          "name": "Visagino savivaldybė",
+          "inPhrase": "Visagino savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "elektrenu",
+          "name": "Elektrėnų savivaldybė",
+          "inPhrase": "Elektrėnų savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "kalvarijos",
+          "name": "Kalvarijos savivaldybė",
+          "inPhrase": "Kalvarijos savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "kazlu-rudos",
+          "name": "Kazlų Rūdos savivaldybė",
+          "inPhrase": "Kazlų Rūdos savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "pagegiu",
+          "name": "Pagėgių savivaldybė",
+          "inPhrase": "Pagėgių savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "rietavo",
+          "name": "Rietavo savivaldybė",
+          "inPhrase": "Rietavo savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "akmenes-rajonas",
+          "name": "Akmenės rajono savivaldybė",
+          "inPhrase": "Akmenės rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "alytaus-rajonas",
+          "name": "Alytaus rajono savivaldybė",
+          "inPhrase": "Alytaus rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "anyksciu-rajonas",
+          "name": "Anykščių rajono savivaldybė",
+          "inPhrase": "Anykščių rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "birzu-rajonas",
+          "name": "Biržų rajono savivaldybė",
+          "inPhrase": "Biržų rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "ignalinos-rajonas",
+          "name": "Ignalinos rajono savivaldybė",
+          "inPhrase": "Ignalinos rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "jonavos-rajonas",
+          "name": "Jonavos rajono savivaldybė",
+          "inPhrase": "Jonavos rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "joniskio-rajonas",
+          "name": "Joniškio rajono savivaldybė",
+          "inPhrase": "Joniškio rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "jurbarko-rajonas",
+          "name": "Jurbarko rajono savivaldybė",
+          "inPhrase": "Jurbarko rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "kaisiadoriu-rajonas",
+          "name": "Kaišiadorių rajono savivaldybė",
+          "inPhrase": "Kaišiadorių rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "kauno-rajonas",
+          "name": "Kauno rajono savivaldybė",
+          "inPhrase": "Kauno rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "kedainiu-rajonas",
+          "name": "Kėdainių rajono savivaldybė",
+          "inPhrase": "Kėdainių rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "kelmes-rajonas",
+          "name": "Kelmės rajono savivaldybė",
+          "inPhrase": "Kelmės rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "klaipedos-rajonas",
+          "name": "Klaipėdos rajono savivaldybė",
+          "inPhrase": "Klaipėdos rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "kretingos-rajonas",
+          "name": "Kretingos rajono savivaldybė",
+          "inPhrase": "Kretingos rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "kupiskio-rajonas",
+          "name": "Kupiškio rajono savivaldybė",
+          "inPhrase": "Kupiškio rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "lazdiju-rajonas",
+          "name": "Lazdijų rajono savivaldybė",
+          "inPhrase": "Lazdijų rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "mazeikiu-rajonas",
+          "name": "Mažeikių rajono savivaldybė",
+          "inPhrase": "Mažeikių rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "moletu-rajonas",
+          "name": "Molėtų rajono savivaldybė",
+          "inPhrase": "Molėtų rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "pakruojo-rajonas",
+          "name": "Pakruojo rajono savivaldybė",
+          "inPhrase": "Pakruojo rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "panevezio-rajonas",
+          "name": "Panevėžio rajono savivaldybė",
+          "inPhrase": "Panevėžio rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "pasvalio-rajonas",
+          "name": "Pasvalio rajono savivaldybė",
+          "inPhrase": "Pasvalio rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "plunges-rajonas",
+          "name": "Plungės rajono savivaldybė",
+          "inPhrase": "Plungės rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "prienu-rajonas",
+          "name": "Prienų rajono savivaldybė",
+          "inPhrase": "Prienų rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "radviliskio-rajonas",
+          "name": "Radviliškio rajono savivaldybė",
+          "inPhrase": "Radviliškio rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "raseiniu-rajonas",
+          "name": "Raseinių rajono savivaldybė",
+          "inPhrase": "Raseinių rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "rokiskio-rajonas",
+          "name": "Rokiškio rajono savivaldybė",
+          "inPhrase": "Rokiškio rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "skuodo-rajonas",
+          "name": "Skuodo rajono savivaldybė",
+          "inPhrase": "Skuodo rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "sakiu-rajonas",
+          "name": "Šakių rajono savivaldybė",
+          "inPhrase": "Šakių rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "salcininku-rajonas",
+          "name": "Šalčininkų rajono savivaldybė",
+          "inPhrase": "Šalčininkų rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "siauliu-rajonas",
+          "name": "Šiaulių rajono savivaldybė",
+          "inPhrase": "Šiaulių rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "silales-rajonas",
+          "name": "Šilalės rajono savivaldybė",
+          "inPhrase": "Šilalės rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "silutes-rajonas",
+          "name": "Šilutės rajono savivaldybė",
+          "inPhrase": "Šilutės rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "sirvintu-rajonas",
+          "name": "Širvintų rajono savivaldybė",
+          "inPhrase": "Širvintų rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "svencioniu-rajonas",
+          "name": "Švenčionių rajono savivaldybė",
+          "inPhrase": "Švenčionių rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "taurages-rajonas",
+          "name": "Tauragės rajono savivaldybė",
+          "inPhrase": "Tauragės rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "telsiu-rajonas",
+          "name": "Telšių rajono savivaldybė",
+          "inPhrase": "Telšių rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "traku-rajonas",
+          "name": "Trakų rajono savivaldybė",
+          "inPhrase": "Trakų rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "ukmerges-rajonas",
+          "name": "Ukmergės rajono savivaldybė",
+          "inPhrase": "Ukmergės rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "utenos-rajonas",
+          "name": "Utenos rajono savivaldybė",
+          "inPhrase": "Utenos rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "varenos-rajonas",
+          "name": "Varėnos rajono savivaldybė",
+          "inPhrase": "Varėnos rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "vilkaviskio-rajonas",
+          "name": "Vilkaviškio rajono savivaldybė",
+          "inPhrase": "Vilkaviškio rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "vilniaus-rajonas",
+          "name": "Vilniaus rajono savivaldybė",
+          "inPhrase": "Vilniaus rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "zarasu-rajonas",
+          "name": "Zarasų rajono savivaldybė",
+          "inPhrase": "Zarasų rajono savivaldybėje",
+          "parentHub": "lietuva"
+        }
+      ]
+    },
+    "MT": {
+      "name": "Malta",
+      "lang": "mt",
+      "locale": "mt-MT",
+      "hubLabel": "Gżira",
+      "leafLevel": "lokalità",
+      "leafLabel": "Lokalitajiet",
+      "sources": [
+        {
+          "url": "https://legislation.mt/eli/cap/363/mlt",
+          "authority": "legislation.mt",
+          "purpose": "Il-lista tal-lokalitajiet (It-Tieni Skeda)."
+        }
+      ],
+      "rationale": "Il-lokalità tal-kunsill lokali hija l-livell tat-tiftix. Il-lokalitajiet huma miġburin skont il-gżira.",
+      "hubs": [
+        {
+          "slug": "gzira-ta-malta",
+          "name": "Malta",
+          "members": [
+            "il-belt-valletta",
+            "l-imdina",
+            "il-birgu",
+            "l-isla",
+            "bormla",
+            "hal-qormi",
+            "haz-zebbug",
+            "haz-zabbar",
+            "is-siggiewi",
+            "iz-zejtun",
+            "h-attard",
+            "hal-balzan",
+            "birkirkara",
+            "birzebbuga",
+            "had-dingli",
+            "il-fgura",
+            "floriana",
+            "il-gudja",
+            "il-gzira",
+            "hal-gharghur",
+            "hal-ghaxaq",
+            "il-hamrun",
+            "l-iklin",
+            "il-kalkara",
+            "hal-kirkop",
+            "hal-lija",
+            "hal-luqa",
+            "il-marsa",
+            "marsaskala",
+            "marsaxlokk",
+            "il-mellieha",
+            "l-imgarr",
+            "il-mosta",
+            "l-imqabba",
+            "l-imsida",
+            "in-naxxar",
+            "paola",
+            "pembroke",
+            "tal-pieta",
+            "il-qrendi",
+            "ir-rabat",
+            "hal-safi",
+            "san-giljan",
+            "san-gwann",
+            "san-pawl-il-bahar",
+            "santa-lucija",
+            "santa-venera",
+            "tas-sliema",
+            "is-swieqi",
+            "ta-xbiex",
+            "hal-tarxien",
+            "ix-xghajra",
+            "iz-zurrieq",
+            "l-imtarfa"
+          ]
+        },
+        {
+          "slug": "ghawdex",
+          "name": "Għawdex",
+          "members": [
+            "ir-rabat-ghawdex",
+            "il-fontana",
+            "ghajnsielem",
+            "l-gharb",
+            "l-ghasri",
+            "ta-kercem",
+            "il-munxar",
+            "in-nadur",
+            "il-qala",
+            "san-lawrenz",
+            "ta-sannat",
+            "ix-xaghra",
+            "ix-xewkija",
+            "iz-zebbug"
+          ]
+        }
+      ],
+      "regions": [
+        {
+          "slug": "il-belt-valletta",
+          "name": "Il-Belt Valletta",
+          "inPhrase": "fil-Belt Valletta",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "l-imdina",
+          "name": "L-Imdina",
+          "inPhrase": "fl-Imdina",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "il-birgu",
+          "name": "Il-Birgu",
+          "inPhrase": "fil-Birgu",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "l-isla",
+          "name": "L-Isla",
+          "inPhrase": "fl-Isla",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "bormla",
+          "name": "Bormla",
+          "inPhrase": "f’Bormla",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "hal-qormi",
+          "name": "Ħal Qormi",
+          "inPhrase": "f’Ħal Qormi",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "haz-zebbug",
+          "name": "Ħaż-Żebbuġ",
+          "inPhrase": "f’Ħaż-Żebbuġ",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "haz-zabbar",
+          "name": "Ħaż-Żabbar",
+          "inPhrase": "f’Ħaż-Żabbar",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "is-siggiewi",
+          "name": "Is-Siġġiewi",
+          "inPhrase": "fis-Siġġiewi",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "iz-zejtun",
+          "name": "Iż-Żejtun",
+          "inPhrase": "fiż-Żejtun",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "ir-rabat-ghawdex",
+          "name": "Ir-Rabat, Għawdex",
+          "inPhrase": "fir-Rabat, Għawdex",
+          "parentHub": "ghawdex"
+        },
+        {
+          "slug": "h-attard",
+          "name": "Ħ’Attard",
+          "inPhrase": "f’Ħ’Attard",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "hal-balzan",
+          "name": "Ħal Balzan",
+          "inPhrase": "f’Ħal Balzan",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "birkirkara",
+          "name": "Birkirkara",
+          "inPhrase": "f’Birkirkara",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "birzebbuga",
+          "name": "Birżebbuġa",
+          "inPhrase": "f’Birżebbuġa",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "had-dingli",
+          "name": "Ħad-Dingli",
+          "inPhrase": "f’Ħad-Dingli",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "il-fgura",
+          "name": "Il-Fgura",
+          "inPhrase": "fil-Fgura",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "floriana",
+          "name": "Floriana",
+          "inPhrase": "f’Floriana",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "il-fontana",
+          "name": "Il-Fontana",
+          "inPhrase": "fil-Fontana",
+          "parentHub": "ghawdex"
+        },
+        {
+          "slug": "il-gudja",
+          "name": "Il-Gudja",
+          "inPhrase": "fil-Gudja",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "il-gzira",
+          "name": "Il-Gżira",
+          "inPhrase": "fil-Gżira",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "ghajnsielem",
+          "name": "Għajnsielem",
+          "inPhrase": "f’Għajnsielem",
+          "parentHub": "ghawdex"
+        },
+        {
+          "slug": "l-gharb",
+          "name": "L-Għarb",
+          "inPhrase": "fl-Għarb",
+          "parentHub": "ghawdex"
+        },
+        {
+          "slug": "hal-gharghur",
+          "name": "Ħal Għargħur",
+          "inPhrase": "f’Ħal Għargħur",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "l-ghasri",
+          "name": "L-Għasri",
+          "inPhrase": "fl-Għasri",
+          "parentHub": "ghawdex"
+        },
+        {
+          "slug": "hal-ghaxaq",
+          "name": "Ħal Għaxaq",
+          "inPhrase": "f’Ħal Għaxaq",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "il-hamrun",
+          "name": "Il-Ħamrun",
+          "inPhrase": "fil-Ħamrun",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "l-iklin",
+          "name": "L-Iklin",
+          "inPhrase": "fl-Iklin",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "il-kalkara",
+          "name": "Il-Kalkara",
+          "inPhrase": "fil-Kalkara",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "ta-kercem",
+          "name": "Ta’ Kerċem",
+          "inPhrase": "f’Ta’ Kerċem",
+          "parentHub": "ghawdex"
+        },
+        {
+          "slug": "hal-kirkop",
+          "name": "Ħal Kirkop",
+          "inPhrase": "f’Ħal Kirkop",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "hal-lija",
+          "name": "Ħal Lija",
+          "inPhrase": "f’Ħal Lija",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "hal-luqa",
+          "name": "Ħal Luqa",
+          "inPhrase": "f’Ħal Luqa",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "il-marsa",
+          "name": "Il-Marsa",
+          "inPhrase": "fil-Marsa",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "marsaskala",
+          "name": "Marsaskala",
+          "inPhrase": "f’Marsaskala",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "marsaxlokk",
+          "name": "Marsaxlokk",
+          "inPhrase": "f’Marsaxlokk",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "il-mellieha",
+          "name": "Il-Mellieħa",
+          "inPhrase": "fil-Mellieħa",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "l-imgarr",
+          "name": "L-Imġarr",
+          "inPhrase": "fl-Imġarr",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "il-mosta",
+          "name": "Il-Mosta",
+          "inPhrase": "fil-Mosta",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "l-imqabba",
+          "name": "L-Imqabba",
+          "inPhrase": "fl-Imqabba",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "l-imsida",
+          "name": "L-Imsida",
+          "inPhrase": "fl-Imsida",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "il-munxar",
+          "name": "Il-Munxar",
+          "inPhrase": "fil-Munxar",
+          "parentHub": "ghawdex"
+        },
+        {
+          "slug": "in-nadur",
+          "name": "In-Nadur",
+          "inPhrase": "fin-Nadur",
+          "parentHub": "ghawdex"
+        },
+        {
+          "slug": "in-naxxar",
+          "name": "In-Naxxar",
+          "inPhrase": "fin-Naxxar",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "paola",
+          "name": "Paola",
+          "inPhrase": "f’Paola",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "pembroke",
+          "name": "Pembroke",
+          "inPhrase": "f’Pembroke",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "tal-pieta",
+          "name": "Tal-Pietà",
+          "inPhrase": "fil-Pietà",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "il-qala",
+          "name": "Il-Qala",
+          "inPhrase": "fil-Qala",
+          "parentHub": "ghawdex"
+        },
+        {
+          "slug": "il-qrendi",
+          "name": "Il-Qrendi",
+          "inPhrase": "fil-Qrendi",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "ir-rabat",
+          "name": "Ir-Rabat",
+          "inPhrase": "fir-Rabat",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "hal-safi",
+          "name": "Ħal Safi",
+          "inPhrase": "f’Ħal Safi",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "san-giljan",
+          "name": "San Ġiljan",
+          "inPhrase": "f’San Ġiljan",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "san-gwann",
+          "name": "San Ġwann",
+          "inPhrase": "f’San Ġwann",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "san-lawrenz",
+          "name": "San Lawrenz",
+          "inPhrase": "f’San Lawrenz",
+          "parentHub": "ghawdex"
+        },
+        {
+          "slug": "san-pawl-il-bahar",
+          "name": "San Pawl il-Baħar",
+          "inPhrase": "f’San Pawl il-Baħar",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "ta-sannat",
+          "name": "Ta’ Sannat",
+          "inPhrase": "f’Ta’ Sannat",
+          "parentHub": "ghawdex"
+        },
+        {
+          "slug": "santa-lucija",
+          "name": "Santa Luċija",
+          "inPhrase": "f’Santa Luċija",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "santa-venera",
+          "name": "Santa Venera",
+          "inPhrase": "f’Santa Venera",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "tas-sliema",
+          "name": "Tas-Sliema",
+          "inPhrase": "f’Tas-Sliema",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "is-swieqi",
+          "name": "Is-Swieqi",
+          "inPhrase": "fis-Swieqi",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "ta-xbiex",
+          "name": "Ta’ Xbiex",
+          "inPhrase": "f’Ta’ Xbiex",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "hal-tarxien",
+          "name": "Ħal Tarxien",
+          "inPhrase": "f’Ħal Tarxien",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "ix-xaghra",
+          "name": "Ix-Xagħra",
+          "inPhrase": "fix-Xagħra",
+          "parentHub": "ghawdex"
+        },
+        {
+          "slug": "ix-xewkija",
+          "name": "Ix-Xewkija",
+          "inPhrase": "fix-Xewkija",
+          "parentHub": "ghawdex"
+        },
+        {
+          "slug": "ix-xghajra",
+          "name": "Ix-Xgħajra",
+          "inPhrase": "fix-Xgħajra",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "iz-zebbug",
+          "name": "Iż-Żebbuġ",
+          "inPhrase": "fiż-Żebbuġ",
+          "parentHub": "ghawdex"
+        },
+        {
+          "slug": "iz-zurrieq",
+          "name": "Iż-Żurrieq",
+          "inPhrase": "fiż-Żurrieq",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "l-imtarfa",
+          "name": "L-Imtarfa",
+          "inPhrase": "fl-Imtarfa",
+          "parentHub": "gzira-ta-malta"
+        }
+      ]
+    },
+    "LU": {
+      "name": "Luxembourg",
+      "lang": "fr",
+      "locale": "fr-LU",
+      "hubLabel": "Circonscriptions",
+      "leafLevel": "canton",
+      "leafLabel": "Cantons",
+      "sources": [
+        {
+          "url": "https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2003/02/18/n1/jo/fr/html/eli-etat-leg-loi-2003-02-18-n1-jo-fr-html.html",
+          "authority": "Legilux",
+          "purpose": "Les douze cantons et les quatre circonscriptions électorales."
+        }
+      ],
+      "rationale": "Les douze cantons sont des unités géographiques de recherche, regroupées selon les quatre circonscriptions électorales. L’aquaculture relève des textes nationaux.",
+      "hubs": [
+        {
+          "slug": "sud",
+          "name": "Sud",
+          "members": ["capellen", "esch-sur-alzette"]
+        },
+        {
+          "slug": "centre",
+          "name": "Centre",
+          "members": ["luxembourg", "mersch"]
+        },
+        {
+          "slug": "nord",
+          "name": "Nord",
+          "members": ["clervaux", "diekirch", "redange", "vianden", "wiltz"]
+        },
+        {
+          "slug": "est",
+          "name": "Est",
+          "members": ["echternach", "grevenmacher", "remich"]
+        }
+      ],
+      "regions": [
+        {
+          "slug": "capellen",
+          "name": "Capellen",
+          "inPhrase": "dans le canton de Capellen",
+          "parentHub": "sud"
+        },
+        {
+          "slug": "clervaux",
+          "name": "Clervaux",
+          "inPhrase": "dans le canton de Clervaux",
+          "parentHub": "nord"
+        },
+        {
+          "slug": "diekirch",
+          "name": "Diekirch",
+          "inPhrase": "dans le canton de Diekirch",
+          "parentHub": "nord"
+        },
+        {
+          "slug": "echternach",
+          "name": "Echternach",
+          "inPhrase": "dans le canton d’Echternach",
+          "parentHub": "est"
+        },
+        {
+          "slug": "esch-sur-alzette",
+          "name": "Esch-sur-Alzette",
+          "inPhrase": "dans le canton d’Esch-sur-Alzette",
+          "parentHub": "sud"
+        },
+        {
+          "slug": "grevenmacher",
+          "name": "Grevenmacher",
+          "inPhrase": "dans le canton de Grevenmacher",
+          "parentHub": "est"
+        },
+        {
+          "slug": "luxembourg",
+          "name": "Luxembourg",
+          "inPhrase": "dans le canton de Luxembourg",
+          "parentHub": "centre"
+        },
+        {
+          "slug": "mersch",
+          "name": "Mersch",
+          "inPhrase": "dans le canton de Mersch",
+          "parentHub": "centre"
+        },
+        {
+          "slug": "redange",
+          "name": "Redange",
+          "inPhrase": "dans le canton de Redange",
+          "parentHub": "nord"
+        },
+        {
+          "slug": "remich",
+          "name": "Remich",
+          "inPhrase": "dans le canton de Remich",
+          "parentHub": "est"
+        },
+        {
+          "slug": "vianden",
+          "name": "Vianden",
+          "inPhrase": "dans le canton de Vianden",
+          "parentHub": "nord"
+        },
+        {
+          "slug": "wiltz",
+          "name": "Wiltz",
+          "inPhrase": "dans le canton de Wiltz",
+          "parentHub": "nord"
+        }
+      ]
+    },
+    "CY": {
+      "name": "Κύπρος",
+      "lang": "el",
+      "locale": "el-CY",
+      "hubLabel": "Περιοχές",
+      "leafLevel": "district-unit",
+      "leafLabel": "Επαρχιακές Μονάδες",
+      "sources": [
+        {
+          "url": "https://www.gov.cy/moa-dfmr/contact/",
+          "authority": "Τμήμα Αλιείας και Θαλασσίων Ερευνών",
+          "purpose": "Οι Επαρχιακές Μονάδες του Τμήματος."
+        }
+      ],
+      "rationale": "Ακολουθούνται οι Επαρχιακές Μονάδες του Τμήματος Αλιείας και Θαλασσίων Ερευνών ως μονάδες έρευνας, όχι η διοικητική διαίρεση της χώρας. Οι άδειες ρυθμίζονται από εθνικούς νόμους.",
+      "hubs": [
+        {
+          "slug": "lemesos",
+          "name": "Λεμεσός",
+          "members": ["lemesos"]
+        },
+        {
+          "slug": "larnaka",
+          "name": "Λάρνακα",
+          "members": ["larnaka"]
+        },
+        {
+          "slug": "pafos",
+          "name": "Πάφος",
+          "members": ["pafos"]
+        },
+        {
+          "slug": "paralimni",
+          "name": "Παραλίμνι",
+          "members": ["paralimni"]
+        }
+      ],
+      "regions": [
+        {
+          "slug": "lemesos",
+          "name": "Λεμεσός",
+          "inPhrase": "στην Επαρχιακή Μονάδα Λεμεσού",
+          "parentHub": "lemesos"
+        },
+        {
+          "slug": "larnaka",
+          "name": "Λάρνακα",
+          "inPhrase": "στην Επαρχιακή Μονάδα Λάρνακας",
+          "parentHub": "larnaka"
+        },
+        {
+          "slug": "pafos",
+          "name": "Πάφος",
+          "inPhrase": "στην Επαρχιακή Μονάδα Πάφου",
+          "parentHub": "pafos"
+        },
+        {
+          "slug": "paralimni",
+          "name": "Παραλίμνι",
+          "inPhrase": "στην Επαρχιακή Μονάδα Παραλιμνίου",
+          "parentHub": "paralimni"
+        }
+      ]
     }
   }
 }

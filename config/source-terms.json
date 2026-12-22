@@ -1245,6 +1245,131 @@
         "link": "PERMITTED",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "riigiteataja.ee",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://www.riigiteataja.ee/akt/aut%C3%B5s",
+      "readOn": "2026-12-22",
+      "quote": "õigusaktidele ja haldusdokumentidele (seadused, seadlused, määrused, põhimäärused, juhendid, käskkirjad) ning nende ametlikele tõlgetele",
+      "finding": "The state gazette publishes legislation, which section 5 of the Copyright Act places outside the Act.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "pta.agri.ee",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://pta.agri.ee/kalalaevade-register-klr",
+      "readOn": "2026-12-22",
+      "finding": "The Agriculture and Food Board's footer links data protection, accessibility and cookie pages only and states no reuse terms.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "iara.government.bg",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://iara.government.bg/",
+      "readOn": "2026-12-22",
+      "finding": "The fisheries agency's footer carries a bare copyright line and links a privacy policy only; it states no terms on reuse.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "anpa.ro",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.anpa.ro/?page_id=329",
+      "readOn": "2026-12-22",
+      "finding": "The fisheries agency's footer carries a bare copyright line and no terms page is linked; it states no terms on reuse.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "legislatie.just.ro",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://legislatie.just.ro/Public/Termeni",
+      "readOn": "2026-12-22",
+      "finding": "The portal's terms say official legislative texts have no copyright protection under Law no. 8/1996 and that legal texts may be reused; consolidated versions are unofficial.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      },
+      "quote": "textele oficiale de natură legislativă nu beneficiază de protecţia legală a dreptului de autor"
+    },
+    {
+      "host": "likumi.lv",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://likumi.lv/par-mums/portala-lietosanas-noteikumi",
+      "readOn": "2026-12-22",
+      "finding": "The portal's terms of use give free access to the published information and state nothing on reuse; the footer carries a bare copyright line of the official publisher.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "e-seimas.lrs.lt",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.81676/asr",
+      "readOn": "2026-12-22",
+      "finding": "Article 5 of the Law on Copyright and Related Rights excludes legal acts and official documents of an administrative, legal or regulatory nature from copyright.",
+      "quote": "teisės aktai, oficialūs administracinio, teisinio ar norminio pobūdžio dokumentai (sprendimai, nuosprendžiai, nuostatai, normos, teritorijų planavimo ir kiti oficialūs dokumentai), taip pat jų oficialūs vertimai",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "legislation.mt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://legislation.mt/Home/PrivacyPolicy",
+      "readOn": "2026-12-22",
+      "finding": "The site's footer links a privacy, a cookie and an accessibility statement and carries a copyright line of the Office of the State Advocate; no terms of use or reuse conditions are published there.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "data.legilux.public.lu",
+      "ground": "TERMS",
+      "termsUrl": "https://data.legilux.public.lu/home/intro",
+      "readOn": "2026-12-22",
+      "quote": "Les textes et les métadonnées sont mis à disposition selon la licence d’utilisation http://creativecommons.org/licenses/by/4.0/",
+      "finding": "The legislative data portal licenses texts and metadata under CC BY 4.0, commercial use included. Records credit the Service central de législation, link the licence and say that consolidated texts are not authentic. Official acts are also excepted by article 10(8) of the Copyright Act of 18 April 2001. The licence is read for data.legilux.public.lu only.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "gov.cy",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.gov.cy/moa-dfmr/",
+      "readOn": "2026-12-22",
+      "quote": "© Republic of Cyprus, 2026",
+      "finding": "The footers of gov.cy and of the Department of Fisheries link only to privacy, cookies, accessibility and the assistant policy: no terms of use were found. The one notice is a general copyright line, which neither grants nor reserves quoting or linking in particular.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

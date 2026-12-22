@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "EE",
+    "region": "tartu"
+  },
+  "language": "et",
+  "updatedOn": "2026-12-22",
+  "context": ["Maakond on geograafiline otsinguüksus. Asutuse pädevus tuleb kontrollida allikatest."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "ee-tartu-vessel",
+      "query": "Tartu maakond kutseline kalapüük kalalaev omaniku vahetus püügiluba üleandmine",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "ee-tartu-aquaculture",
+      "query": "Tartu maakond vesiviljelus kalakasvandus tegevusluba üleandmine uus omanik",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "ee-tartu-support",
+      "query": "Tartu maakond kalanduse ja vesiviljeluse toetus noor kalur alustamine",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "ee-tartu-inland",
+      "query": "Tartu maakond sisevete kalapüük püügiõigus koolitus nõustamine",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-22",
+      "by": "CLAUDE",
+      "summary": "Geograafiline struktuur ja otsingupäringud ette valmistatud. Maakonna allikaid pole loetud."
+    }
+  ]
+}

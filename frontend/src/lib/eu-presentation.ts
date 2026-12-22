@@ -50,6 +50,36 @@ const CARDS: Record<string, { name: string; offers: string }> = {
     offers:
       "EU-forordningen gør det muligt at finansiere den første erhvervelse af et fiskefartøj eller en andel i det. Støtte kan ydes gennem nationale eller regionale ansøgningsrunder, der anvender reglen.",
   },
+  et: {
+    name: "ELi toetus esimese kalalaeva soetamiseks",
+    offers:
+      "ELi määrus võimaldab rahastada kalalaeva või selle osa esmakordset soetamist. Toetust võib anda riiklike või piirkondlike taotlusvoorude kaudu, kus seda reeglit rakendatakse.",
+  },
+  bg: {
+    name: "Помощ от ЕС за първи риболовен кораб",
+    offers:
+      "Регламент на ЕС позволява финансиране на първото придобиване на риболовен кораб или на част от него. Помощта може да се предоставя чрез национални или регионални покани там, където това правило се прилага.",
+  },
+  ro: {
+    name: "Sprijin UE pentru prima navă de pescuit",
+    offers:
+      "Un regulament al UE permite finanțarea primei achiziții a unei nave de pescuit sau a unei părți din ea. Sprijinul poate fi acordat prin apeluri naționale sau regionale acolo unde această regulă este aplicată.",
+  },
+  lv: {
+    name: "ES atbalsts pirmā zvejas kuģa iegādei",
+    offers:
+      "ES regula ļauj finansēt pirmā zvejas kuģa vai tā daļas iegādi. Atbalstu var piešķirt valsts vai reģionālā līmeņa pieteikšanās kārtās tur, kur šo noteikumu piemēro.",
+  },
+  lt: {
+    name: "ES parama pirmajam žvejybos laivui įsigyti",
+    offers:
+      "ES reglamentas leidžia finansuoti pirmą kartą įsigyjamą žvejybos laivą ar jo dalį. Ten, kur ši taisyklė taikoma, parama gali būti skiriama pagal šalies ar regiono kvietimus teikti paraiškas.",
+  },
+  mt: {
+    name: "Għajnuna tal-UE għall-ewwel bastiment tas-sajd",
+    offers:
+      "Ir-regolament tal-UE jippermetti li jiġi ffinanzjat l-ewwel akkwist ta’ bastiment tas-sajd jew ta’ parti minnu. L-għajnuna tista’ tingħata permezz ta’ sejħiet nazzjonali jew reġjonali fejn din ir-regola tiġi applikata.",
+  },
   sv: {
     name: "EU-stöd för det första förvärvet av ett fiskefartyg",
     offers:

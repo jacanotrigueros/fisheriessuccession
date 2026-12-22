@@ -1,0 +1,200 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "country-snapshot",
+  "edition": "2026",
+  "country": "EE",
+  "officialName": "Eesti",
+  "published": "2026-12-22",
+  "summary": "Siit leiad ametlikest allikatest pärinevat teavet ajaloolise püügiõiguse võõrandamise, kalalaevade registri, kutselise kalapüügi lubade ja vesiviljeluse tegevusloa kohta.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "22. detsembril 2026 loeti kalapüügiseadust ning Põllumajandus- ja Toiduameti lehti kalalaevade registri, püügilubade ja vesiviljeluse kohta. Toetused, koolitus, nõustamine ja keskkonnalubade üleandmine ei ole veel dokumenteeritud.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.riigiteataja.ee/akt/112052026037"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://pta.agri.ee/kalalaevade-register-klr"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://pta.agri.ee/ettevotjale-tootjale-ja-turustajale/kutseline-kalapuuk/puugiload-ja-voimalused"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://pta.agri.ee/ettevotjale-tootjale-ja-turustajale/loomakasvatus/vesiviljelus"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "et",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "claude-ee",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-22",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "ee-ajaloolise-puugioiguse-voorandamine",
+      "generatorId": "claude-ee",
+      "name": "Ajaloolise püügiõiguse võõrandamine",
+      "metaTitle": "Ajaloolise püügiõiguse võõrandamine Eestis",
+      "metaDescription": "Kalapüügiseaduse reeglid ajaloolise püügiõiguse võõrandamise ja tehingu notariaalse tõestamise kohta.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Riigi Teataja",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Kalapüügiseadus lubab võõrandada ajaloolist püügiõigust isikule, kellele tohib anda kalapüügiloa. Tehing peab olema notariaalselt tõestatud. Väikesaare püsielanike õigustele kehtivad eraldi tingimused.",
+      "whoCanUseIt": "Ajaloolise püügiõiguse omaja ja isik, kellele tohib anda kalapüügiloa.",
+      "howToAccess": "Loe seadusest ajaloolise püügiõiguse võõrandamise sätteid ja sõlmi tehing notari juures.",
+      "accessUrl": "https://www.riigiteataja.ee/akt/112052026037",
+      "languages": ["et"],
+      "calls": [],
+      "notes": "Kalalaeva ostmine ei anna iseenesest püügiõigust.",
+      "sources": [
+        {
+          "url": "https://www.riigiteataja.ee/akt/112052026037",
+          "title": "Kalapüügiseadus, § 60",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Ajaloolist püügiõigust on lubatud võõrandada isikule, kellele tohib anda kalapüügiluba.",
+            "Käesoleva paragrahvi lõikes 1 nimetatud võõrandamise tehing peab olema notariaalselt tõestatud."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ee-laeva-registrisse-kandmise-oigus",
+      "generatorId": "claude-ee",
+      "name": "Kalalaeva kandmine kalalaevade registrisse",
+      "metaTitle": "Kalalaevade register ja registrisse kandmise õigus",
+      "metaDescription": "PTA kalalaevade registri reeglid: meresegmentide piirangud ja uue laeva registrisse kandmise õiguse loovutamine.",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Põllumajandus- ja Toiduamet",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Teave selle kohta, millal saab laeva kanda meresegmentidesse, ning uue laeva registrisse kandmise õiguse loovutamise kokkuleppe vorm.",
+      "whoCanUseIt": "Kalalaeva omanik, tema kirjalikult volitatud isik või laeva valdaja. Omanik või valdaja peab olema äriregistris ettevõtjana registreeritud.",
+      "howToAccess": "Esita avaldus koos nõutud dokumentidega PTA piirkondlikule esindusele.",
+      "accessUrl": "https://pta.agri.ee/kalalaevade-register-klr",
+      "languages": ["et"],
+      "calls": [],
+      "notes": "Registrisse kandmise õigus, laeva omandiõigus ja kalapüügiluba on eraldi asjad.",
+      "sources": [
+        {
+          "url": "https://pta.agri.ee/kalalaevade-register-klr",
+          "title": "Kalalaevade register (KLR) | Põllumajandus- ja Toiduamet",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Kutseliseks kalapüügiks merel võib kasutada ainult sellist kalalaeva, mis on kantud kalalaevade registri meresegmentidesse.",
+            "Sellisel juhul on uue laeva registrisse kandmise õigus isikul, kes laeva registrist välja kandis, või isikul, kellele ta selle õiguse loovutas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ee-kutselise-kalapuugi-load",
+      "generatorId": "claude-ee",
+      "name": "Kutselise kalapüügi load ja püügivõimalused",
+      "metaTitle": "Kutselise kalapüügi load ja võimalused Eestis",
+      "metaDescription": "PTA teave kalalaeva ja kaluri püügilubade, püügivõimaluste jaotamise ja taotlemise aja kohta.",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Põllumajandus- ja Toiduamet",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Teave kalalaeva ja kaluri kalapüügilubade, nende alusel antavate püügivõimaluste ning taotlusvormide kohta.",
+      "whoCanUseIt": "Äriregistris registreeritud ettevõtja. Kaluri kalapüügiloale kantud kaluritel peab olema nõutav kutsekvalifikatsioon.",
+      "howToAccess": "Järgmise aasta püügiloa taotlusi saab PTA andmetel esitada 1. septembrist 1. detsembrini.",
+      "accessUrl": "https://pta.agri.ee/ettevotjale-tootjale-ja-turustajale/kutseline-kalapuuk/puugiload-ja-voimalused",
+      "languages": ["et"],
+      "calls": [],
+      "notes": "Püügiluba antakse ettevõtjale. Allikas ei ütle, et luba läheks laeva ostjale üle.",
+      "sources": [
+        {
+          "url": "https://pta.agri.ee/ettevotjale-tootjale-ja-turustajale/kutseline-kalapuuk/puugiload-ja-voimalused",
+          "title": "Püügiload ja -võimalused | Põllumajandus- ja Toiduamet",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Kalalaeva kalapüügiluba antakse äriregistris registreeritud ettevõtjale tema valduses olevale kalalaevale",
+            "Püügiloa taotlusi järgmiseks aastaks saab esitada 1. septembrist 1. detsembrini"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ee-vesiviljeluse-tegevusluba",
+      "generatorId": "claude-ee",
+      "name": "Vesiviljeluse tegevusluba",
+      "metaTitle": "Vesiviljeluse tegevusluba Eestis",
+      "metaDescription": "PTA teave selle kohta, millal tuleb enne veeloomade pidamise alustamist taotleda tegevusluba.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Põllumajandus- ja Toiduamet",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Teave vesiviljeluse registreerimise, tegevusloa taotlemise ja bioturvalisuse kohta.",
+      "whoCanUseIt": "Ettevõtja, kes soovib veeloomi pidada turule viimise eesmärgil.",
+      "howToAccess": "Registreeri ehitis PRIA-s ja taotle PTA-lt tegevusluba enne tegevuse alustamist.",
+      "accessUrl": "https://pta.agri.ee/ettevotjale-tootjale-ja-turustajale/loomakasvatus/vesiviljelus",
+      "languages": ["et"],
+      "calls": [],
+      "notes": "Leht kirjeldab luba, mitte seda, kas luba saab uuele omanikule üle anda.",
+      "sources": [
+        {
+          "url": "https://pta.agri.ee/ettevotjale-tootjale-ja-turustajale/loomakasvatus/vesiviljelus",
+          "title": "Vesiviljelus (kala- ja vähikasvatus) | Põllumajandus- ja Toiduamet",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Ettevõtja, kes soovib tegeleda veeloomade pidamisega turuleviimise eesmärgil, peab enne tegevuse alustamist omama tegevusluba."
+          ]
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "limitations": [
+    "Kalapüügiloa või keskkonnaloa üleminek uuele omanikule ei ole dokumenteeritud.",
+    "Koolitus ja nõustamine kutselise kalapüügi ja vesiviljeluse alal ei ole veel dokumenteeritud.",
+    "Avatud toetust esimese kalalaeva soetamiseks ei ole dokumenteeritud. Muid toetusi ei ole kontrollitud."
+  ],
+  "metaTitle": "Eesti: võta üle kalalaev või vesiviljelusettevõte",
+  "metaDescription": "Ajaloolise püügiõiguse võõrandamine, kalalaevade register, püügiload ja vesiviljeluse tegevusluba Eestis, ametlike allikatega.",
+  "countryContext": {
+    "consultedOn": "2026-12-22",
+    "fleet": {
+      "year": 2025,
+      "vessels": 2058,
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_fleet_alt?lang=en&time=2025&unit=NR&tonnage=TOTAL&length=TOTAL&age=TOTAL&geo=EE"
+    },
+    "aquaculture": {
+      "year": 2024,
+      "tonnes": 963,
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_aq2a?lang=en&time=2024&unit=TLW&fishreg=0&species=F00&aquaenv=TOTAL&aquameth=TOTAL&geo=EE",
+      "europe": {
+        "year": 2024,
+        "tonnes": 1009334,
+        "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_aq2a?lang=en&time=2024&unit=TLW&fishreg=0&species=F00&aquaenv=TOTAL&aquameth=TOTAL&geo=EU27_2020",
+        "flag": "IMPUTED"
+      }
+    }
+  }
+}

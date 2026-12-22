@@ -3,6 +3,37 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
+## 1.11.0 — 2026-12-23
+
+- Search result excerpts no longer show the country's name in other languages; the site still finds records
+  by those words.
+- A search result on a phone is as tall as what it says, not as the longest result of the list.
+- Search result excerpts no longer open with the country's name in other languages; the site still finds
+  records by those words.
+- Add Cyprus, with Greek and the four district units of the fisheries department: three national records
+  on the transfer of coastal fishing and aquaculture licences and on onshore fish farms, read on
+  22 December 2026.
+- Add Luxembourg, with French and its twelve cantons: three national records on aid for recirculation
+  aquaculture, the classification of fish farms and the water permit, read on 22 December 2026.
+- Add Malta, with Maltese and its sixty-eight localities: three national records on transferring an aquaculture
+  permit, passing a fishing licence to a parent or child and registering a local fishing vessel, read on
+  22 December 2026.
+- Add Lithuania, with Lithuanian and its sixty municipalities: four national records on fishing capacity when a
+  vessel changes owner, transferring sea fishing rights, transferring an inland quota and the ownership of farmed
+  fish, read on 22 December 2026.
+- Add Latvia, with Latvian, its seven state cities and thirty-five municipalities: three national records on leased
+  fishing rights, re-registering a commercial fishing licence and the municipal permit to farm fish, read on
+  22 December 2026.
+- Add Romania, with Romanian, its forty-one counties and Bucharest: four national records on the commercial fishing
+  licence when a vessel changes owner, the fishing vessel file, the commercial fishing permit and the aquaculture
+  licence when its holder changes, read on 22 December 2026.
+- Add Bulgaria, with Bulgarian and its twenty-eight provinces: four national records on registering a fishing
+  vessel, the right to use a fish resource, aquaculture registration and the commercial fishing certificate, read
+  on 22 December 2026.
+- Add Estonia, with Estonian and its fifteen counties: four national records on transferring historical fishing
+  rights, the fishing vessel register, commercial fishing permits and the aquaculture activity licence, read on
+  22 December 2026.
+
 ## 1.10.0 — 2026-12-22
 
 - Spain: the single page for leaving fishing gives way to one page per activity (taking over a fishing vessel, a

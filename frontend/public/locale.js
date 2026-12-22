@@ -17,6 +17,11 @@ const LOCALES = {
   sv: "sv-SE",
   sl: "sl-SI",
   da: "da-DK",
+  et: "et-EE",
+  bg: "bg-BG",
+  lv: "lv-LV",
+  lt: "lt-LT",
+  mt: "mt-MT",
 };
 
 /**
@@ -48,7 +53,7 @@ export const formIndex = (value, language, forms = 2) => {
   if (form === "one") return 0;
   // Slovene has four: 1 vir, 2 vira, 3 viri, 5 virov.
   if (forms > 3) return form === "two" ? 1 : form === "few" ? 2 : 3;
-  const third = form === "many" || (form === "other" && locale.startsWith("hr-"));
+  const third = form === "many" || (form === "other" && /^(hr|lt|mt)-/.test(locale));
   return forms > 2 && third ? 2 : 1;
 };
 
@@ -56,7 +61,7 @@ export const formIndex = (value, language, forms = 2) => {
 export const numberIn = (value, language) => value.toLocaleString(localeOf(language), { maximumFractionDigits: 2 });
 
 /**
- * Two forms ([one, other]) for most languages; Polish and Croatian give three ([one, few, many]):
+ * Two forms ([one, other]) for most languages; Polish, Croatian, Lithuanian and Maltese give three ([one, few, many]):
  * 1 gospodarstwo, 2 gospodarstwa, 5 gospodarstw; 1 gospodarstvo, 2 gospodarstva, 5 gospodarstava.
  * Polish fractions ("other") take the "few" form. Hungarian repeats one form: 5 gazdaság.
  * @param {number} value @param {readonly string[]} forms @param {string} language
@@ -65,7 +70,8 @@ export const counted = (value, forms, language) => {
   const locale = localeOf(language);
   const form = new Intl.PluralRules(locale).select(value);
   // Romanian puts “de” between the number and noun for counts such as 20 and 100.
-  const separator = locale.startsWith("ro-") && form === "other" ? " de " : " ";
+  // Maltese joins 11 to 19 to the noun with “-il”: 11-il sors.
+  const separator = locale.startsWith("ro-") && form === "other" ? " de " : locale.startsWith("mt-") && form === "many" ? "-il " : " ";
   return `${numberIn(value, language)}${separator}${forms[formIndex(value, language, forms.length)]}`;
 };
 

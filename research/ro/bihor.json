@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "RO",
+    "region": "bihor"
+  },
+  "language": "ro",
+  "updatedOn": "2026-12-22",
+  "context": ["Județul este o unitate geografică de căutare. Competența instituției se verifică în surse."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "ro-bihor-vessel",
+      "query": "Județul Bihor pescuit comercial navă schimbare proprietar licență",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "ro-bihor-aquaculture",
+      "query": "Județul Bihor fermă de acvacultură licență schimbare proprietar",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "ro-bihor-support",
+      "query": "Județul Bihor sprijin pescuit acvacultură tineri începere activitate",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "ro-bihor-inland",
+      "query": "Județul Bihor pescuit comercial ape interioare permis curs consultanță",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-22",
+      "by": "CLAUDE",
+      "summary": "Au fost pregătite structura geografică și interogările. Nu au fost citite surse pentru acest teritoriu."
+    }
+  ]
+}

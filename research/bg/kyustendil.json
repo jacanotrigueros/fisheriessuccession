@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "BG",
+    "region": "kyustendil"
+  },
+  "language": "bg",
+  "updatedOn": "2026-12-22",
+  "context": ["Областта е географска единица за търсене. Компетентността на институцията се проверява в източниците."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "bg-kyustendil-vessel",
+      "query": "Област Кюстендил стопански риболов кораб смяна на собственик разрешително прехвърляне",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "bg-kyustendil-aquaculture",
+      "query": "Област Кюстендил аквакултури рибовъдно стопанство регистрация нов собственик",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "bg-kyustendil-support",
+      "query": "Област Кюстендил помощ рибарство аквакултури млад рибар започване на дейност",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "bg-kyustendil-inland",
+      "query": "Област Кюстендил вътрешен риболов язовир права обучение консултация",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-22",
+      "by": "CLAUDE",
+      "summary": "Подготвени са географската структура и заявките за търсене. Източници за областта не са прочетени."
+    }
+  ]
+}
