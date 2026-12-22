@@ -1270,6 +1270,18 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "iara.government.bg",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://iara.government.bg/",
+      "readOn": "2026-12-22",
+      "finding": "The fisheries agency's footer carries a bare copyright line and links a privacy policy only; it states no terms on reuse.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

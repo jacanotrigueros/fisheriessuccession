@@ -1,0 +1,122 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "COUNTRY",
+    "country": "BG"
+  },
+  "language": "bg",
+  "updatedOn": "2026-12-22",
+  "context": [
+    "Дръжте разделно собствеността на кораба, регистрацията, разрешителното за стопански риболов и правото за усвояване на ресурс.",
+    "Аквакултурите имат отделни регистрации и водни разрешителни."
+  ],
+  "portals": [
+    {
+      "name": "Изпълнителна агенция по рибарство и аквакултури",
+      "url": "https://iara.government.bg/",
+      "what": "Административни услуги за риболов и аквакултури."
+    }
+  ],
+  "openData": [],
+  "queries": [
+    {
+      "id": "bg-vessel",
+      "query": "България стопански риболов кораб смяна на собственик разрешително прехвърляне",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "bg-aquaculture",
+      "query": "България аквакултури рибовъдно стопанство регистрация нов собственик",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "bg-support",
+      "query": "България помощ рибарство аквакултури млад рибар започване на дейност",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "bg-inland",
+      "query": "България вътрешен риболов язовир права обучение консултация",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "bg-registraciya-na-ribolovni-korabi-iztochnik",
+      "name": "Регистрация на риболовни кораби",
+      "url": "https://iara.government.bg/wps/portal/iara-web/administrative-services/admin-services/Usluga%201806",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "reason": "Страницата е прочетена в браузър и записът се основава на нейния текст.",
+      "foundBy": "bg-vessel",
+      "checkedOn": "2026-12-22",
+      "resourceId": "bg-registraciya-na-ribolovni-korabi"
+    },
+    {
+      "id": "bg-udostoverenie-za-resurs-iztochnik",
+      "name": "Удостоверение за право за усвояване на ресурс",
+      "url": "https://iara.government.bg/wps/portal/iara-web/administrative-services/admin-services/Usluga%201805",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Страницата е прочетена в браузър и записът се основава на нейния текст.",
+      "foundBy": "bg-vessel",
+      "checkedOn": "2026-12-22",
+      "resourceId": "bg-udostoverenie-za-resurs"
+    },
+    {
+      "id": "bg-registraciya-akvakulturi-iztochnik",
+      "name": "Регистрация за развъждане и отглеждане на риба",
+      "url": "https://iara.government.bg/wps/portal/iara-web/administrative-services/admin-services/Usluga%201354",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Страницата е прочетена в браузър и записът се основава на нейния текст.",
+      "foundBy": "bg-aquaculture",
+      "checkedOn": "2026-12-22",
+      "resourceId": "bg-registraciya-akvakulturi"
+    },
+    {
+      "id": "bg-svidetelstvo-za-pravosposobnost-iztochnik",
+      "name": "Курс и свидетелство за стопански риболов",
+      "url": "https://iara.government.bg/wps/portal/iara-web/administrative-services/admin-services/Usluga%202354",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Страницата е прочетена в браузър и записът се основава на нейния текст.",
+      "foundBy": "bg-inland",
+      "checkedOn": "2026-12-22",
+      "resourceId": "bg-svidetelstvo-za-pravosposobnost"
+    }
+  ],
+  "expectedInstruments": [
+    {
+      "id": "bg-expected-1",
+      "name": "Смяна на собственик или титуляр",
+      "lookFor": "Правила и формуляри за преминаване на разрешително или регистрация към нов титуляр.",
+      "kinds": ["POLICY"]
+    },
+    {
+      "id": "bg-expected-2",
+      "name": "Помощ за започващи",
+      "lookFor": "Помощи за млади или нови рибари и производители на аквакултури, отворени или затворени покани.",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "bg-expected-3",
+      "name": "Водни разрешителни",
+      "lookFor": "Разрешителни за ползване на вода и тяхното изменение при нов титуляр.",
+      "kinds": ["POLICY"]
+    },
+    {
+      "id": "bg-expected-4",
+      "name": "Консултации при приемственост",
+      "lookFor": "Консултации или мрежа за приемник или прехвърлител.",
+      "kinds": ["ADVICE", "NETWORK"]
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-22",
+      "by": "CLAUDE (claude-sonnet-5-6)",
+      "summary": "Първи преглед: четири страници на ИАРА за услуги са прочетени в браузър. Административният регистър запазва права върху необществена информация и не е цитиран. Помощите и водните разрешителни не са прочетени."
+    }
+  ]
+}

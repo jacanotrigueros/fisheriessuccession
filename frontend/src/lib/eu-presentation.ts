@@ -55,6 +55,11 @@ const CARDS: Record<string, { name: string; offers: string }> = {
     offers:
       "ELi määrus võimaldab rahastada kalalaeva või selle osa esmakordset soetamist. Toetust võib anda riiklike või piirkondlike taotlusvoorude kaudu, kus seda reeglit rakendatakse.",
   },
+  bg: {
+    name: "Помощ от ЕС за първи риболовен кораб",
+    offers:
+      "Регламент на ЕС позволява финансиране на първото придобиване на риболовен кораб или на част от него. Помощта може да се предоставя чрез национални или регионални покани там, където това правило се прилага.",
+  },
   sv: {
     name: "EU-stöd för det första förvärvet av ett fiskefartyg",
     offers:
