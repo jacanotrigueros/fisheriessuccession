@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "COUNTRY",
+    "country": "EE"
+  },
+  "language": "et",
+  "updatedOn": "2026-12-22",
+  "context": [
+    "Hoia lahus kalalaeva omanik, registrisse kandmise õigus, püügiluba ja ajalooline püügiõigus.",
+    "Vesiviljelusel on oma load; veeluba annab Keskkonnaamet, tegevusloa Põllumajandus- ja Toiduamet."
+  ],
+  "portals": [
+    {
+      "name": "Põllumajandus- ja Toiduamet",
+      "url": "https://pta.agri.ee/",
+      "what": "Püügiload, kalalaevade register ja vesiviljeluse tegevusload."
+    },
+    {
+      "name": "Riigi Teataja",
+      "url": "https://www.riigiteataja.ee/",
+      "what": "Seadused ja määrused."
+    }
+  ],
+  "openData": [],
+  "queries": [
+    {
+      "id": "ee-vessel",
+      "query": "Eesti kutseline kalapüük kalalaev omaniku vahetus püügiluba üleandmine",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "ee-aquaculture",
+      "query": "Eesti vesiviljelus kalakasvandus tegevusluba üleandmine uus omanik",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "ee-support",
+      "query": "Eesti kalanduse ja vesiviljeluse toetus noor kalur alustamine",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "ee-inland",
+      "query": "Eesti sisevete kalapüük püügiõigus koolitus nõustamine",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "ee-ajaloolise-puugioiguse-voorandamine-allikas",
+      "name": "Ajaloolise püügiõiguse võõrandamine",
+      "url": "https://www.riigiteataja.ee/akt/112052026037",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Leht loeti veebilehitsejas ja kirje põhineb selle sõnastusel.",
+      "foundBy": "ee-vessel",
+      "checkedOn": "2026-12-22",
+      "resourceId": "ee-ajaloolise-puugioiguse-voorandamine"
+    },
+    {
+      "id": "ee-laeva-registrisse-kandmise-oigus-allikas",
+      "name": "Kalalaeva kandmine kalalaevade registrisse",
+      "url": "https://pta.agri.ee/kalalaevade-register-klr",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "reason": "Leht loeti veebilehitsejas ja kirje põhineb selle sõnastusel.",
+      "foundBy": "ee-vessel",
+      "checkedOn": "2026-12-22",
+      "resourceId": "ee-laeva-registrisse-kandmise-oigus"
+    },
+    {
+      "id": "ee-kutselise-kalapuugi-load-allikas",
+      "name": "Kutselise kalapüügi load ja püügivõimalused",
+      "url": "https://pta.agri.ee/ettevotjale-tootjale-ja-turustajale/kutseline-kalapuuk/puugiload-ja-voimalused",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Leht loeti veebilehitsejas ja kirje põhineb selle sõnastusel.",
+      "foundBy": "ee-vessel",
+      "checkedOn": "2026-12-22",
+      "resourceId": "ee-kutselise-kalapuugi-load"
+    },
+    {
+      "id": "ee-vesiviljeluse-tegevusluba-allikas",
+      "name": "Vesiviljeluse tegevusluba",
+      "url": "https://pta.agri.ee/ettevotjale-tootjale-ja-turustajale/loomakasvatus/vesiviljelus",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Leht loeti veebilehitsejas ja kirje põhineb selle sõnastusel.",
+      "foundBy": "ee-aquaculture",
+      "checkedOn": "2026-12-22",
+      "resourceId": "ee-vesiviljeluse-tegevusluba"
+    }
+  ],
+  "expectedInstruments": [
+    {
+      "id": "ee-expected-1",
+      "name": "Loa või omaniku vahetus",
+      "lookFor": "Reeglid ja vormid, kuidas luba või registreering läheb uuele omajale.",
+      "kinds": ["POLICY"]
+    },
+    {
+      "id": "ee-expected-2",
+      "name": "Toetus alustajale",
+      "lookFor": "Toetused noortele või uutele kaluritele ja vesiviljelejatele, avatud või suletud voorud.",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "ee-expected-3",
+      "name": "Kutseõpe",
+      "lookFor": "Koolitused ja kutsetunnistused kalapüügiks ja vesiviljeluseks.",
+      "kinds": ["TRAINING"]
+    },
+    {
+      "id": "ee-expected-4",
+      "name": "Nõustamine põlvkondade vahetusel",
+      "lookFor": "Nõustamine või võrgustik ülevõtjale või üleandjale.",
+      "kinds": ["ADVICE", "NETWORK"]
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-22",
+      "by": "CLAUDE (claude-sonnet-5-6)",
+      "summary": "Esimene läbivaatus: kalapüügiseaduse § 60 ja PTA lehed kalalaevade registri, püügilubade ja vesiviljeluse kohta loeti veebilehitsejas. Keskkonnaameti lubade üleandmist ja PRIA toetusi ei ole loetud."
+    }
+  ]
+}

@@ -1147,6 +1147,31 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "riigiteataja.ee",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://www.riigiteataja.ee/akt/aut%C3%B5s",
+      "readOn": "2026-12-22",
+      "quote": "õigusaktidele ja haldusdokumentidele (seadused, seadlused, määrused, põhimäärused, juhendid, käskkirjad) ning nende ametlikele tõlgetele",
+      "finding": "The state gazette publishes legislation, which section 5 of the Copyright Act places outside the Act.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "pta.agri.ee",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://pta.agri.ee/kalalaevade-register-klr",
+      "readOn": "2026-12-22",
+      "finding": "The Agriculture and Food Board's footer links data protection, accessibility and cookie pages only and states no reuse terms.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

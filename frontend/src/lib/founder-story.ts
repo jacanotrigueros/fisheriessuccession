@@ -342,6 +342,33 @@ export const founderStory = {
       "Den personlige og faglige værdi, jeg får ud af projektet, gør, at jeg kan tilbyde kataloget gratis, og det vil forblive gratis. At give tilladelse til offentliggørelse koster aldrig en organisation noget. Fremtidig vedligeholdelse kan ikke garanteres.",
     ],
   },
+  et: {
+    personalTitle: "Inimene projekti taga",
+    freeTitle: "Miks see on tasuta",
+    personal: [
+      "Minu nimi on José Antonio Cano Trigueros ja olen tarkvaraarendaja. Töötan tehnoloogia alal, muu hulgas keskkonnas, mis ühendab põllumeeste tooted tarbijatega. FisheriesSuccession on isiklik projekt.",
+      "Mul puudub seos kalandusega.",
+    ],
+    whyTitle: "Miks on põlvkondade vahetus kalanduses oluline",
+    why: [
+      "Põlvkondade vahetus ei ole ainult põllumajanduse, vaid kogu esmatootmise küsimus. Kui keegi tegevust edasi ei vii, võivad kaduda ka tegijate teadmised. Kutselises kalapüügis ja vesiviljeluses võib ülevõtmine hõlmata ka laevu, lube, püügiõigusi või kontsessioone, millest igaühel on oma kord.",
+    ],
+    originTitle: "Kuidas see algas",
+    origin: [
+      "FisheriesSuccession on FarmSuccessioni loomulik jätk. Esimestel nädalatel külastati FarmSuccessioni veebilehte, see oli otsingumootorites leitav ja sellele hakati viitama kui allikale tehisaru vastustes. See julgustas mind kasutama sama meetodit kutselise kalapüügi ja vesiviljeluse jaoks. Kataloog ei vahenda ega menetle midagi; see aitab leida, kelle poole pöörduda.",
+    ],
+    costsTitle: "Mida ülalpidamine maksab",
+    costs: [
+      "Kataloogi juures ei ole kallis veebileht, vaid töö andmetega: iga allika leidmine, andmete kontrollimine allika põhjal ja, kui allika tingimused seda nõuavad, loa saamine enne avaldamist. Ilma loata seda ei avaldata.",
+      "Kataloogis on üle 60 kirje 14 riigi allikatega, teave ELi raamistiku kohta ja sadu sõnasõnalisi tsitaate.",
+      "Kui see töö on tehtud, on taristu lihtne: andmetest loodud staatiline veebileht GitHub Pagesis, mis on tasuta, kuni hoidla on avalik. Domeen fisheriessuccession.eu ja selle DNS asuvad OVHs ning domeeni pikendamine on korduv kulu. Kontaktiks mõeldud OVH postkasti eest maksin ühekordse tasu. See ei maksa rohkem, kuni domeen on minu oma. Kasutan teatamisvormiks Formspree tasuta paketti ja lehevaatamiste loendamiseks GoatCounteri tasuta paketti.",
+    ],
+    free: [
+      "Kataloogi loomisel ja hooldamisel on minu jaoks ka ametialane väärtus. See on avalik portfoolio konkreetsete projektidega, kus saan rakendada ja näidata oskust tarkvara arendada, katsetada, õppida ja initsiatiivi üles näidata. Oma tööelus olen kogenud, et õppimistahet ja algatusvõimet hinnatakse. Projekt annab sellele pingutusele praktilise eesmärgi.",
+      "See, et kataloogi kasutamine on tasuta, ei tähenda, et selle pidamine ei maksa midagi. Kulutan sellele tasustamata vaba aega. Kasutan mõningaid tasulisi tööriistu, sealhulgas tehisaru, et vaba aega paremini ära kasutada. Mõned tellimused on valikulised või jagatud teiste projektidega; ma ei kavatse neid kõiki määramata ajaks alles hoida. Avaldatud staatiline veebileht saab töötada ka ilma nende arendustellimusteta. Kasutan uurimisel ja hooldamisel tarkvara ja tehisaru tööriistu. Nende loodu ei ole iseenesest tõend ega asenda algallikaid, inimese kontrolli ega asjatundja hinnangut.",
+      "Projektist saadav isiklik ja ametialane väärtus võimaldab mul pakkuda kataloogi tasuta ja see jääb tasuta. Avaldamiseks loa andmine ei maksa organisatsioonile kunagi midagi. Edasist hooldust ei saa garanteerida.",
+    ],
+  },
   sv: {
     personalTitle: "Personen bakom projektet",
     freeTitle: "Varför det är gratis",

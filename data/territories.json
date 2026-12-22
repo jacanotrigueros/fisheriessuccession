@@ -3192,6 +3192,137 @@
           "parentHub": "danmark"
         }
       ]
+    },
+    "EE": {
+      "name": "Eesti",
+      "lang": "et",
+      "locale": "et-EE",
+      "hubLabel": "Riik",
+      "leafLevel": "maakond",
+      "leafLabel": "Maakonnad",
+      "sources": [
+        {
+          "url": "https://www.stat.ee/nimed/TOP_MAAKONNAD",
+          "authority": "Statistikaamet",
+          "purpose": "Maakondade loetelu."
+        }
+      ],
+      "rationale": "Maakond on otsingutasand. Kalandust korraldatakse riiklikult, seega on üks rühm kogu riigi kohta.",
+      "hubs": [
+        {
+          "slug": "eesti",
+          "name": "Eesti",
+          "members": [
+            "harju",
+            "hiiu",
+            "ida-viru",
+            "jogeva",
+            "jarva",
+            "laane",
+            "laane-viru",
+            "polva",
+            "parnu",
+            "rapla",
+            "saare",
+            "tartu",
+            "valga",
+            "viljandi",
+            "voru"
+          ]
+        }
+      ],
+      "regions": [
+        {
+          "slug": "harju",
+          "name": "Harju maakond",
+          "inPhrase": "Harju maakonnas",
+          "parentHub": "eesti"
+        },
+        {
+          "slug": "hiiu",
+          "name": "Hiiu maakond",
+          "inPhrase": "Hiiu maakonnas",
+          "parentHub": "eesti"
+        },
+        {
+          "slug": "ida-viru",
+          "name": "Ida-Viru maakond",
+          "inPhrase": "Ida-Viru maakonnas",
+          "parentHub": "eesti"
+        },
+        {
+          "slug": "jogeva",
+          "name": "Jõgeva maakond",
+          "inPhrase": "Jõgeva maakonnas",
+          "parentHub": "eesti"
+        },
+        {
+          "slug": "jarva",
+          "name": "Järva maakond",
+          "inPhrase": "Järva maakonnas",
+          "parentHub": "eesti"
+        },
+        {
+          "slug": "laane",
+          "name": "Lääne maakond",
+          "inPhrase": "Lääne maakonnas",
+          "parentHub": "eesti"
+        },
+        {
+          "slug": "laane-viru",
+          "name": "Lääne-Viru maakond",
+          "inPhrase": "Lääne-Viru maakonnas",
+          "parentHub": "eesti"
+        },
+        {
+          "slug": "polva",
+          "name": "Põlva maakond",
+          "inPhrase": "Põlva maakonnas",
+          "parentHub": "eesti"
+        },
+        {
+          "slug": "parnu",
+          "name": "Pärnu maakond",
+          "inPhrase": "Pärnu maakonnas",
+          "parentHub": "eesti"
+        },
+        {
+          "slug": "rapla",
+          "name": "Rapla maakond",
+          "inPhrase": "Rapla maakonnas",
+          "parentHub": "eesti"
+        },
+        {
+          "slug": "saare",
+          "name": "Saare maakond",
+          "inPhrase": "Saare maakonnas",
+          "parentHub": "eesti"
+        },
+        {
+          "slug": "tartu",
+          "name": "Tartu maakond",
+          "inPhrase": "Tartu maakonnas",
+          "parentHub": "eesti"
+        },
+        {
+          "slug": "valga",
+          "name": "Valga maakond",
+          "inPhrase": "Valga maakonnas",
+          "parentHub": "eesti"
+        },
+        {
+          "slug": "viljandi",
+          "name": "Viljandi maakond",
+          "inPhrase": "Viljandi maakonnas",
+          "parentHub": "eesti"
+        },
+        {
+          "slug": "voru",
+          "name": "Võru maakond",
+          "inPhrase": "Võru maakonnas",
+          "parentHub": "eesti"
+        }
+      ]
     }
   }
 }
