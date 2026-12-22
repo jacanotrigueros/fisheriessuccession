@@ -315,6 +315,33 @@ export const founderStory = {
       "Osobna i profesionalna korist koju imam od projekta omogućuje mi da imenik nudim besplatno. Imenik će ostati besplatan. Davanje dopuštenja za objavu organizaciju nikad ništa ne košta. Buduće održavanje nije zajamčeno.",
     ],
   },
+  da: {
+    personalTitle: "Personen bag projektet",
+    freeTitle: "Hvorfor det er gratis",
+    personal: [
+      "Jeg hedder José Antonio Cano Trigueros og er softwareudvikler. Jeg arbejder professionelt med teknologi, blandt andet i et miljø, der forbinder landmænds produkter med forbrugerne. FisheriesSuccession er et personligt projekt.",
+      "Jeg har ingen tilknytning til fiskeriet.",
+    ],
+    whyTitle: "Hvorfor generationsskiftet i fiskeriet er vigtigt",
+    why: [
+      "Udfordringen med generationsskifte gælder ikke kun landbruget, men hele den primære sektor. Når ingen fører en virksomhed videre, kan udøvernes viden også gå tabt. I erhvervsfiskeri og akvakultur kan en overtagelse desuden omfatte fartøjer, licenser, fiskerirettigheder eller koncessioner, hver med sine egne procedurer.",
+    ],
+    originTitle: "Hvordan det begyndte",
+    origin: [
+      "FisheriesSuccession er den naturlige fortsættelse af FarmSuccession. I de første uger fik FarmSuccession besøg, kunne findes i søgemaskiner og begyndte at blive nævnt som kilde i svar fra kunstig intelligens. Det opmuntrede mig til at bruge samme metode på erhvervsfiskeriet og akvakulturen. Kataloget formidler ikke handler og behandler ikke sager; det hjælper dig med at finde ud af, hvem du skal henvende dig til.",
+    ],
+    costsTitle: "Hvad det koster at holde det i gang",
+    costs: [
+      "Det dyre ved kataloget er ikke webstedet, men oplysningerne: at finde hver ressource, kontrollere den mod kilden og, når kildens vilkår kræver det, få tilladelse, før den offentliggøres. Uden tilladelsen offentliggøres den ikke.",
+      "Kataloget har mere end 60 poster med ressourcer fra 14 lande og oplysninger om EU's ramme samt hundredvis af ordrette citater.",
+      "Når det arbejde er gjort, er infrastrukturen enkel: et statisk websted, der genereres ud fra oplysningerne og ligger på GitHub Pages uden omkostninger, så længe arkivet er offentligt. Domænet fisheriessuccession.eu og dets DNS ligger hos OVH, og fornyelsen af domænet er en tilbagevendende udgift. Jeg betalte et engangsbeløb for OVH's postkasse til kontakt. Den koster ikke mere, så længe jeg beholder domænet. Jeg bruger Formsprees gratisniveau til indberetningsformularen og GoatCounters gratisniveau til at tælle sidevisninger.",
+    ],
+    free: [
+      "At bygge og vedligeholde kataloget har også en faglig værdi for mig. Det er en offentlig portfolio med konkrete projekter, hvor jeg kan anvende og vise min evne til at udvikle software, eksperimentere, lære og tage initiativ. I mit arbejdsliv har jeg oplevet, at viljen til at lære og tage initiativ bliver værdsat. Projektet giver den indsats et praktisk formål.",
+      "At kataloget er gratis at bruge, betyder ikke, at det er omkostningsfrit at drive. Jeg bruger ubetalt fritid på det. Jeg bruger visse betalte værktøjer, blandt andet AI, for at udnytte fritiden bedre. Nogle abonnementer er valgfri eller deles med andre projekter; jeg har ikke tænkt mig at beholde dem alle på ubestemt tid. Det offentliggjorte statiske websted kan fortsætte med at fungere uden disse udviklingsabonnementer. Jeg bruger software og AI-værktøjer som hjælp til research og vedligeholdelse. Det, de frembringer, er ikke i sig selv dokumentation og erstatter hverken originalkilder, menneskelig gennemgang eller faglig vurdering.",
+      "Den personlige og faglige værdi, jeg får ud af projektet, gør, at jeg kan tilbyde kataloget gratis, og det vil forblive gratis. At give tilladelse til offentliggørelse koster aldrig en organisation noget. Fremtidig vedligeholdelse kan ikke garanteres.",
+    ],
+  },
   sv: {
     personalTitle: "Personen bakom projektet",
     freeTitle: "Varför det är gratis",

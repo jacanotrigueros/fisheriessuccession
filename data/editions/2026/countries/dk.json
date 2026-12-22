@@ -1,0 +1,240 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "country-snapshot",
+  "edition": "2026",
+  "country": "DK",
+  "officialName": "Danmark",
+  "published": "2026-12-22",
+  "summary": "Her finder du oplysninger fra officielle kilder om fiskerilicens ved ejerskifte, overdragelse af kvoter, registrering af ejerskifte, lånekvoter til førstegangsetablerede og godkendelse af akvakulturvirksomheder.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "22. december 2026 blev fiskeriloven, reguleringsbekendtgørelserne og sider fra Miljøstyrelsen, Søfartsstyrelsen og Fødevarestyrelsen læst. Uddannelse, rådgivning, støtte og overdragelse af akvakulturtilladelser er ikke dokumenteret endnu.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.retsinformation.dk/eli/lta/2023/205"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.retsinformation.dk/eli/lta/2025/1571"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.retsinformation.dk/eli/lta/2026/1440"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://mst.dk/erhverv/fiskeri/erhvervsfiskeri/tilladelser/overdragelse-af-aarsmaengde-og-kvoteandele"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.soefartsstyrelsen.dk/syn-and-registrering/skibsregistrering-og-afgift/ejerskifte"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.foedevarestyrelsen.dk/dyr/autorisation-godkendelse-registrering-og-tilladelse/registrering-og-godkendelse/godkendelse-af-akvakulturvirksomheder"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "da",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "claude-dk",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-22",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "dk-fiskerilicens-ejerskifte",
+      "generatorId": "claude-dk",
+      "name": "Fiskerilicens, når et fartøj skifter ejer",
+      "metaTitle": "Fiskerilicens ved ejerskifte af fiskefartøj",
+      "metaDescription": "Hvad fiskeriloven siger om fiskerilicensen, når et fiskefartøj skifter ejer, og hvem der kan få licens til et fartøj.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Miljøstyrelsen",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Fiskeriloven fastsætter, hvilke krav ejerne af et fartøj skal opfylde, for at fartøjet kan få fiskerilicens, og at licensen bortfalder ved ejerskifte, hvis de nye ejere ikke opfylder betingelserne.",
+      "whoCanUseIt": "Ejere og kommende ejere af fartøjer til erhvervsmæssigt fiskeri.",
+      "howToAccess": "Læs lovteksten, og kontakt Miljøstyrelsen, før et fartøj overdrages.",
+      "accessUrl": "https://www.retsinformation.dk/eli/lta/2023/205",
+      "languages": ["da"],
+      "calls": [],
+      "notes": "At købe et fartøj giver ikke i sig selv ret til at fiske med det.",
+      "sources": [
+        {
+          "url": "https://www.retsinformation.dk/eli/lta/2023/205",
+          "title": "Bekendtgørelse af lov om fiskeri og fiskeopdræt (fiskeriloven), § 39",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "kan kun udstedes for fartøjer, der for 2/3’s vedkommende ejes af personer, der er registreret som berettigede til at drive erhvervs- eller bierhvervsfiskeri",
+            "Hvis et fartøj skifter ejer, bortfalder fiskerilicensen til at anvende fartøjet til erhvervsmæssigt fiskeri, hvis de nye ejere ikke opfylder betingelserne i stk. 1."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dk-overdragelse-kvoteandele",
+      "generatorId": "claude-dk",
+      "name": "Overdragelse af årsmængder og kvoteandele",
+      "metaTitle": "Overdragelse af kvoteandele og årsmængder i Danmark",
+      "metaDescription": "Miljøstyrelsens oplysninger om overdragelse af FKA- og IOK-årsmængder og kvoteandele, selskaber og midlertidig opbevaring af kvoter.",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Miljøstyrelsen",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Ansøgningsskemaer til overdragelse af kvoteandele og årsmængder og regler om opbevaring af kvoter hos styrelsen, når et fartøj er solgt eller registreret inaktivt.",
+      "whoCanUseIt": "Fartøjsejere og selskaber, der overdrager eller modtager kvoter. Et selskab skal være godkendt som erhvervsfiskerselskab, før kvoter overdrages til det.",
+      "howToAccess": "Ansøg på styrelsens skemaer.",
+      "accessUrl": "https://mst.dk/erhverv/fiskeri/erhvervsfiskeri/tilladelser/overdragelse-af-aarsmaengde-og-kvoteandele",
+      "languages": ["da"],
+      "calls": [],
+      "notes": "Kvoter er adskilt fra ejerskabet af fartøjet. Overdragelsen skal søges særskilt.",
+      "sources": [
+        {
+          "url": "https://mst.dk/erhverv/fiskeri/erhvervsfiskeri/tilladelser/overdragelse-af-aarsmaengde-og-kvoteandele",
+          "title": "Overdragelse af årsmængde og kvoteandele - Miljøstyrelsen",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Inden overdragelse af kvoter til et selskab, skal selskabet skal være godkendt som erhvervsfiskerselskab.",
+            "Kvoter kan placeres på en flyvende hollænder i op til 24 måneder."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dk-ejerskifte-skibsregistret",
+      "generatorId": "claude-dk",
+      "name": "Anmeldelse af ejerskifte til Skibsregistret",
+      "metaTitle": "Ejerskifte af fartøj i Skibsregistret",
+      "metaDescription": "Søfartsstyrelsens side om at anmelde ejerskifte, når et skib registreret i et dansk skibsregister skal skifte ejer.",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Søfartsstyrelsen",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Vejledning og blanketter til at anmelde ejerskifte af et skib, der er registreret i et dansk register eller en dansk fortegnelse.",
+      "whoCanUseIt": "Ejere af skibe, der er registreret i et dansk skibsregister.",
+      "howToAccess": "Følg vejledningen om ejerskifte, og send den blanket, der passer til den nye ejers forhold.",
+      "accessUrl": "https://www.soefartsstyrelsen.dk/syn-and-registrering/skibsregistrering-og-afgift/ejerskifte",
+      "languages": ["da"],
+      "calls": [],
+      "notes": "Registreringen af ejerskabet giver ikke fiskerilicens eller kvoter.",
+      "sources": [
+        {
+          "url": "https://www.soefartsstyrelsen.dk/syn-and-registrering/skibsregistrering-og-afgift/ejerskifte",
+          "title": "Ejerskifte - Søfartsstyrelsen",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Når skibe registreret i et dansk skibsregister skal skifte ejer eller ønskes slettet, skal dette anmeldes til Skibsregistret."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dk-foerstegangsetablerede-laanekvoter",
+      "generatorId": "claude-dk",
+      "name": "Låne-FKA og låne-IOK til førstegangsetablerede",
+      "metaTitle": "Låne-FKA og låne-IOK til førstegangsetablerede",
+      "metaDescription": "Reguleringsbekendtgørelsens regler om, at førstegangsetablerede fiskere kan søge om låne-FKA og låne-IOK.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Miljøstyrelsen",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Førstegangsetablerede med et godkendt eller forhåndsgodkendt fartøj kan søge om låne-FKA eller låne-IOK fra kvoteandele, der er afsat til formålet. Tildelingen sker for en periode på otte år.",
+      "whoCanUseIt": "Førstegangsetablerede, som opfylder betingelserne i bekendtgørelsen.",
+      "howToAccess": "Der kan ansøges om låne-FKA eller låne-IOK senest den 31. marts i det pågældende år.",
+      "accessUrl": "https://www.retsinformation.dk/eli/lta/2026/1440",
+      "languages": ["da"],
+      "calls": [],
+      "notes": "Bekendtgørelse nr. 1440 afløser nr. 1571 fra 1. januar 2027. Kontrollér den gældende bekendtgørelse, før du søger.",
+      "sources": [
+        {
+          "url": "https://www.retsinformation.dk/eli/lta/2025/1571",
+          "title": "Bekendtgørelse om regulering af fiskeriet, nr. 1571 af 4. december 2025, § 118",
+          "consultedOn": "2026-12-22",
+          "quotes": ["kan senest den 31. marts i pågældende år ansøge om låne-FKA eller låne-IOK"]
+        },
+        {
+          "url": "https://www.retsinformation.dk/eli/lta/2026/1440",
+          "title": "Bekendtgørelse om regulering af fiskeriet, nr. 1440 af 8. december 2026",
+          "consultedOn": "2026-12-22",
+          "quotes": ["kan senest den 31. marts i pågældende år ansøge om låne-FKA eller låne-IOK", "træder i kraft den 1. januar 2027"]
+        }
+      ]
+    },
+    {
+      "id": "dk-godkendelse-akvakulturvirksomhed",
+      "generatorId": "claude-dk",
+      "name": "Godkendelse af akvakulturvirksomheder",
+      "metaTitle": "Godkendelse af akvakulturvirksomheder i Danmark",
+      "metaDescription": "Fødevarestyrelsens oplysninger om, hvilke akvakulturvirksomheder der skal godkendes, før de må begynde.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Fødevarestyrelsen",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Oplysninger om godkendelse og registrering af akvakulturvirksomheder og vandudskiftningssteder efter dyresundhedsreglerne.",
+      "whoCanUseIt": "Den, der vil drive en akvakulturvirksomhed af en type, der skal godkendes.",
+      "howToAccess": "Søg om godkendelse hos Fødevarestyrelsen, før aktiviteten begynder.",
+      "accessUrl": "https://www.foedevarestyrelsen.dk/dyr/autorisation-godkendelse-registrering-og-tilladelse/registrering-og-godkendelse/godkendelse-af-akvakulturvirksomheder",
+      "languages": ["da"],
+      "calls": [],
+      "notes": "Siden beskriver godkendelsen, ikke om en godkendelse kan overdrages til en ny ejer.",
+      "sources": [
+        {
+          "url": "https://www.foedevarestyrelsen.dk/dyr/autorisation-godkendelse-registrering-og-tilladelse/registrering-og-godkendelse/godkendelse-af-akvakulturvirksomheder",
+          "title": "Godkendelse af akvakulturvirksomheder og vandudskiftningssteder - Fødevarestyrelsen",
+          "consultedOn": "2026-12-22",
+          "quotes": ["Disse virksomheder må ikke påbegynde deres aktiviteter, før de har modtaget en godkendelse fra Fødevarestyrelsen."]
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "limitations": [
+    "Det er ikke dokumenteret, om eller hvordan en godkendelse eller miljøtilladelse til akvakultur kan overdrages til en ny ejer.",
+    "Uddannelse og rådgivning til erhvervsfiskeri og akvakultur er ikke dokumenteret endnu.",
+    "Ingen åben støtteordning til køb af det første fiskefartøj er dokumenteret. Andre støtteformer er ikke kontrolleret."
+  ],
+  "metaTitle": "Danmark: overtag fiskeri, fiskefartøj eller akvakultur",
+  "metaDescription": "Fiskerilicens ved ejerskifte, overdragelse af kvoter, Skibsregistret og godkendelse af akvakultur i Danmark, med officielle kilder.",
+  "countryContext": {
+    "consultedOn": "2026-12-22",
+    "fleet": {
+      "year": 2025,
+      "vessels": 1708,
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_fleet_alt?lang=en&time=2025&unit=NR&tonnage=TOTAL&length=TOTAL&age=TOTAL&geo=DK"
+    },
+    "aquaculture": {
+      "year": 2024,
+      "tonnes": 34281,
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_aq2a?lang=en&time=2024&unit=TLW&fishreg=0&species=F00&aquaenv=TOTAL&aquameth=TOTAL&geo=DK",
+      "europe": {
+        "year": 2024,
+        "tonnes": 1009334,
+        "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_aq2a?lang=en&time=2024&unit=TLW&fishreg=0&species=F00&aquaenv=TOTAL&aquameth=TOTAL&geo=EU27_2020",
+        "flag": "IMPUTED"
+      }
+    }
+  }
+}

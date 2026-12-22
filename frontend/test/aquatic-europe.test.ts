@@ -86,3 +86,9 @@ test("the approved fisheries mark is referenced as both browser favicon formats"
   assert.match(layout, /href="\/favicon.ico"/u);
   assert.match(layout, /#f2f7f9/u);
 });
+
+test("the scrolling EU table keeps its screen-reader text inside the scroll box", () => {
+  const source = read("frontend/src/components/AquaticEuropeFigures.astro");
+  const box = source.match(/class="([^"]*overflow-x-auto[^"]*)"/u)?.[1];
+  assert.match(box ?? "", /(^|\s)relative(\s|$)/u, "without relative, sr-only text in the cells widens the whole page at 320 px");
+});
