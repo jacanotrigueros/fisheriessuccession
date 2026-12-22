@@ -23,6 +23,20 @@ export type {
 
 export const EDITIONS_DIR = path.join(ROOT, "data/editions");
 
+/**
+ * The edition the site publishes, and the only place that says so (decisions/101).
+ *
+ * It used to be the newest folder under `data/editions/`, which meant the first file written for the
+ * next year would have replaced the whole site with that one file. An edition is written over weeks, so
+ * the one a reader sees is declared here and moves on the day the next one is published, in the same
+ * pull request that lists the retired one in `frontend/archives.json`. A folder newer than this is an
+ * edition in preparation: validated with everything else, never built into the site.
+ */
+export const CURRENT_EDITION = "2026";
+
+/** An edition written ahead of its publication: newer than the one the site shows. */
+export const isInPreparation = (edition: string, current = CURRENT_EDITION): boolean => edition > current;
+
 export type SchemaId = EditionSnapshot["schemaId"];
 export type LoadedSnapshot = { file: string; data: EditionSnapshot };
 export type LoadProblem = { file: string; message: string };
@@ -40,6 +54,12 @@ const DEFINITION_BY_SCHEMA_ID: Record<SchemaId, string> = {
 
 /** The edition a file belongs to, which its path says and nothing else decides. */
 export const editionOf = (relativePath: string): string => relativePath.slice(0, 4);
+
+/**
+ * Where a file sits within its edition (`countries/es.json`), on either path separator: how the same
+ * territory is found in two years.
+ */
+export const insideEdition = (relativePath: string): string => relativePath.replaceAll("\\", "/").split("/").slice(1).join("/");
 
 /**
  * The identity a snapshot must carry, read from its path relative to `data/editions`:

@@ -58,12 +58,14 @@ import {
   type Territory,
 } from "../lib/corpus.ts";
 import { goalOf, isAppliedFor, isPdf } from "../lib/goals.ts";
+import { guidesFor } from "../lib/guides/index.ts";
 import { namesPlace, shortTitleTail } from "../lib/place-name.ts";
 import { snippet } from "../lib/snippet.ts";
 import { codesInBrackets, recordSubdivisions, titleWithCodes } from "../lib/subdivision.ts";
 import { flagOf, ICON, PRACTICAL_ICON } from "../lib/icons.ts";
 import { euCardIn } from "../lib/eu-presentation.ts";
 import { countryNameIn, dateIn } from "../lib/language.ts";
+import { SEARCH_ALIASES } from "../lib/search-aliases.ts";
 import {
   assetLabel,
   channelLabel,
@@ -425,7 +427,13 @@ const searchTerms = isEuropean
         ]),
       ),
     ].join(" · ")
-  : territorySearchNames(territory.layer, territories).join(" · ");
+  : [
+      ...new Set([
+        ...searchLanguages.map((other) => countryNameIn("country" in territory.layer ? territory.layer.country : "", other)),
+        ...territorySearchNames(territory.layer, territories),
+        ...(SEARCH_ALIASES[resource.id] ?? []),
+      ]),
+    ].join(" · ");
 const trail = [
   { label: text.allCountries, href: "/" },
   ...view(territory)
@@ -443,14 +451,19 @@ const reaches = leafLayers(territory.layer)
   .map((leaf) => (leaf.level === "REGION" ? `${leaf.country}/${leaf.region}` : ""))
   .filter(Boolean);
 
+/** The sources a machine reads in this record's structured data: the ones the evidence section shows. */
+const citation = resource.sources.map(({ title, url }) => ({ title, url }));
+
 /** A way back into the same territorial catalogue after checking the evidence. */
 const browseHere = searchUrl("/", {
   country: country || null,
   selected: belowCountry ? { territory: reaches } : {},
 });
+/** The pages that put this record as the answer to a question. */
+const guides = guidesFor(resource.id);
 ---
 
-<SiteLayout title={pageTitle} description={pageDescription} language={language} current={pageOf(territory.layer)}>
+<SiteLayout title={pageTitle} description={pageDescription} language={language} current={pageOf(territory.layer)} citation={citation}>
   {/*
    * This page is the unit the search index is built from, and the only one: the territory pages list the
    * same records, and indexing them too would return a reader the same record several times over, once
@@ -841,6 +854,23 @@ const browseHere = searchUrl("/", {
         </Fold>
       </div>
     </section>
+
+    {guides && (
+      <nav class="wrap pt-8" aria-labelledby="guides" data-pagefind-ignore>
+        <h2 id="guides" class="text-xl font-bold">
+          {guides.title}
+        </h2>
+        <ul class="mt-2">
+          {guides.links.map(({ href, linkText }) => (
+            <li>
+              <a class="inline-flex min-h-(--spacing-target) items-center underline" href={href}>
+                {linkText}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    )}
 
     <section class="wrap py-8" aria-labelledby="helpful" data-pagefind-ignore>
       <p class="mb-6">

@@ -5,7 +5,7 @@
     "country": "NL"
   },
   "language": "nl",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-22",
   "context": [
     "Provincies vormen een geografisch vertrekpunt; de bevoegdheid voor visvergunningen, schepen en schelpdierteelt moet voor iedere regeling afzonderlijk worden onderzocht."
   ],
@@ -203,6 +203,39 @@
       "resourceId": "nl-garnalenvergunning-wijzigen",
       "reason": "Officiële RVO-procedure geraadpleegd op 5 december 2026. RVO staat hergebruik van openbare informatie toe.",
       "checkedOn": "2026-12-05"
+    },
+    {
+      "id": "nl-lead-ilt-certificaten-bij-overname",
+      "name": "Certificaten aanvragen bij overname van een vissersvaartuig",
+      "url": "https://ondernemersplein.overheid.nl/wetten-en-regels/vissersvaartuig-registreren/",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "reason": "Gelezen in de officiële bron op 22 december 2026; de gelezen voorwaarden staan citeren met een link toe.",
+      "foundBy": "nl-national-1",
+      "checkedOn": "2026-12-22",
+      "resourceId": "nl-ilt-certificaten-bij-overname"
+    },
+    {
+      "id": "nl-lead-visrecht-huur-bij-overlijden",
+      "name": "Gehuurd visrecht als de huurder overlijdt",
+      "url": "https://wetten.overheid.nl/BWBR0002416",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Gelezen in de officiële bron op 22 december 2026; de gelezen voorwaarden staan citeren met een link toe.",
+      "foundBy": "nl-national-1",
+      "checkedOn": "2026-12-22",
+      "resourceId": "nl-visrecht-huur-bij-overlijden"
+    },
+    {
+      "id": "nl-lead-visrecht-verlenging-pensioenleeftijd",
+      "name": "Gehuurd visrecht verlengen rond de AOW-leeftijd",
+      "url": "https://wetten.overheid.nl/BWBR0002416",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Gelezen in de officiële bron op 22 december 2026; de gelezen voorwaarden staan citeren met een link toe.",
+      "foundBy": "nl-national-1",
+      "checkedOn": "2026-12-22",
+      "resourceId": "nl-visrecht-verlenging-pensioenleeftijd"
     }
   ],
   "expectedInstruments": [
@@ -246,6 +279,16 @@
       "date": "2026-12-05",
       "by": "RESEARCHER",
       "summary": "Elf procedures van RVO en NVWA toegelaten. De RVO-procedures voor onder meer het IJsselmeer en voor schelpdieren blijven landelijk ingedeeld; de werkelijke geografische reikwijdte staat bij de betreffende records."
+    },
+    {
+      "date": "2026-12-22",
+      "by": "RESEARCHER",
+      "summary": "Visserijwet 1963 en Ondernemersplein gelezen. De Kadaster-pagina over de nationaliteitstoets is niet opgenomen: hergebruik vraagt schriftelijke toestemming."
+    },
+    {
+      "date": "2026-12-22",
+      "by": "RESEARCHER",
+      "summary": "Teksten van de overnamepagina’s opnieuw aan de bronnen getoetst. De ILT-pagina over certificaten bij overname is als bron toegevoegd (CC0)."
     }
   ]
 }

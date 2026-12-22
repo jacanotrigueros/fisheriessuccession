@@ -6,7 +6,7 @@
     "region": "cataluna"
   },
   "language": "es",
-  "updatedOn": "2026-12-04",
+  "updatedOn": "2026-12-22",
   "context": [
     "La división territorial de Cataluña sirve para investigar recursos específicos y no supone que exista una ayuda o un permiso transferible.",
     "Los permisos de buque, las autorizaciones acuícolas y la propiedad del negocio son cuestiones diferentes: no se presume la transferencia automática de ninguno."
@@ -41,6 +41,28 @@
       "foundBy": "es-cataluna-acuicultura",
       "checkedOn": "2026-12-04",
       "resourceId": "cataluna-cambio-titular-cultivos-acuicolas"
+    },
+    {
+      "id": "lead-cataluna-herencia-acuicultura",
+      "name": "Heredar o traspasar una instalación de acuicultura",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-4179",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "resourceId": "cataluna-herencia-acuicultura",
+      "reason": "Norma leída en el texto consolidado del BOE, cuyas condiciones permiten citar y enlazar.",
+      "foundBy": "es-cataluna-pesca",
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "lead-cataluna-licencia-marisqueo-continental",
+      "name": "Licencias de marisqueo sin barco y de pesca en aguas continentales",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-4179",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "resourceId": "cataluna-licencia-marisqueo-continental",
+      "reason": "Norma leída en el texto consolidado del BOE, cuyas condiciones permiten citar y enlazar.",
+      "foundBy": "es-cataluna-pesca",
+      "checkedOn": "2026-12-22"
     }
   ],
   "log": [

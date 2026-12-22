@@ -1,6 +1,6 @@
 {
   "name": "fisheriessuccession",
-  "version": "1.9.0",
+  "version": "1.10.0",
   "description": "Source-linked editions of public resources for people taking over a working fishing vessel.",
   "type": "module",
   "private": true,
@@ -25,6 +25,7 @@
     "report": "node scripts/report.ts",
     "report:check": "node scripts/report.ts --check",
     "report:sources": "node scripts/report-sources.ts",
+    "report:readiness": "node scripts/report-readiness.ts",
     "prompt": "node src/prompt.ts",
     "ingest": "node src/ingest.ts",
     "diff": "node src/diff.ts",

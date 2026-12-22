@@ -1,7 +1,25 @@
 # Planning the 2027 edition
 
-**Proposal, 2026-12-15. Nothing here is built.** It records what the repository already decides about a
-second edition, what would go wrong if one were started today, and what a workflow can and cannot do for it.
+**Proposal of 2026-12-15; its preparation was built on 2026-12-22 (`decisions/101`).** It records what the
+repository already decides about a second edition, what would have gone wrong if one were started on 15 December,
+and what a workflow can and cannot do for it. No 2027 data exists yet, and none can before 1 January: a source
+cannot be read before the edition begins, and a file cannot be published in the future.
+
+## What the preparation builds
+
+| Risk                                        | What now covers it                                                                                                                                                   |
+| ------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1. One 2027 file would replace the site     | `CURRENT_EDITION` in `src/editions.ts` is the edition the site shows; a folder newer than it is in preparation and is never built (`decisions/101`)                  |
+| 2. The prompt starts blind                  | `npm run prompt -- 2027 <territory>` inlines the previous edition's file as something to re-read and not to copy; prompt 1.2.0 says what a pass does with it         |
+| 3. The watch asks for corrections to frozen | Unchanged: it skips archived editions and watches the current one together with the one in preparation                                                               |
+| A half-written edition floods `validate`    | The continuity warning compares only the territories whose 2027 file exists, so unwritten territories are not reported as lost                                       |
+| Moving on would lose 2026                   | A test refuses a current edition whose predecessor is not in `frontend/archives.json`                                                                                |
+| Nobody can tell how far the pass is         | `npm run report:readiness -- 2027` counts, per territory file, the records, the time-bound ones, the live calls, the open reader questions and what 2027 has written |
+
+Still to do by people, in this order: the readiness run in the first days of January, the passes by territory (calls
+first), and publication day (below). On 2026-12-22 the report counted 89 records in 35 territory files, 17 of them
+with a call, a figure or news, 5 calls open or upcoming when they were read, and 44 records that leave a reader
+question open and would be refused from 2027.
 
 ## What is already decided
 
@@ -19,7 +37,7 @@ second edition, what would go wrong if one were started today, and what a workfl
 - **Dates for 2027 found in 2026** belong in the 2026 file, as what the page said that day. 2027 picks them up when
   it re-reads.
 
-## What would go wrong if somebody started today
+## What would go wrong if somebody started on 15 December
 
 1. **One 2027 file would replace the whole site.** `currentEdition` in `frontend/src/lib/corpus.ts` is the newest
    folder under `data/editions/`. The next release after the first 2027 file lands on `develop` would publish a
@@ -79,19 +97,22 @@ first:** run the readiness report once, see how many records fall in the first p
 
 ## Order of work
 
-1. **Before the year ends:** the declared current edition, the prompt that carries last year's file, a test that
-   says what a half-prepared edition may and may not do.
+1. **Before the year ends (done):** the declared current edition, the prompt that carries last year's file, the
+   tests that say what a half-prepared edition may and may not do, and the readiness report.
 2. **First days of January:** run the readiness workflow; decide whether the first pile is worth a carry-over.
 3. **January to the publication date:** passes by territory, in the order the report gives, each in its own commit.
 4. **Until 2027 is published,** corrections go into 2026 in place, as they do now.
-5. **Publication day:** list 2026 in `frontend/archives.json` with the last release tag that published it; release;
-   `npm run checksums:edition -- 2027` and the new revision in `CITATION.md`; `npm run report` for
-   `research/findings-2027.md`; `npm run diff -- 2026 2027` read before the changelog is written.
+5. **Publication day** (the checklist is in `docs/deployment.md`): move `CURRENT_EDITION` to 2027 and list 2026 in
+   `frontend/archives.json` with the last release tag that published it, in one pull request; release;
+   `npm run checksums:edition -- 2027` into `data/manifests/2027.sha256`; the copyright years and the suggested
+   citation in `LICENSE`; `npm run report` for `research/findings-2027.md`; `npm run diff -- 2026 2027` read before
+   the changelog is written.
 
 ## Decisions for the founder
 
-- **When is 2027 published:** when every territory has had its pass, or country by country? The site shows one
-  edition at a time, so the second needs a change to how the current edition is chosen.
+- **When is 2027 published:** when every territory has had its pass, or country by country? The declared edition
+  moves the whole site in one pull request; showing one country in 2027 while the rest stay in 2026 would need a
+  decision of its own.
 - **Does the readiness workflow run by hand or on a schedule?** Suggested: by hand in January, then weekly until
   publication.
 - **Is a carry-over worth a decision of its own,** after the numbers are in?

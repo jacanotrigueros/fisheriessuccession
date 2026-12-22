@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 
-import { continuityWarnings, diffEditions, renderDiff } from "../src/diff.ts";
+import { continuityWarnings, diffEditions, renderDiff, writtenIn } from "../src/diff.ts";
 import type { LoadedSnapshot } from "../src/editions.ts";
 import type { Resource } from "../src/types/edition.ts";
 import { fakeEdition, fakeResource, fakeSource } from "./fixtures.ts";
@@ -119,4 +119,35 @@ test("the report says what it covers, including when nothing happened", () => {
   assert.match(text, /^## Added \(0\)\n\nNone\.$/mu);
   assert.match(text, /^## Changed \(1\)\n\n- `north-isle-land-bank` Land bank of North Isle: status ACTIVE → UNKNOWN$/mu);
   assert.match(text, /^## News recorded in 2026 \(0\)$/mu);
+});
+
+/** South Isle, the other region of the fictional catalogue, with one record in the year given. */
+const southIsle = (year: string): LoadedSnapshot => ({
+  file: `${year}/regions/xa/south-isle.json`,
+  data: fakeEdition({
+    edition: year,
+    region: "south-isle",
+    published: `${year}-09-27`,
+    resources: [fakeResource({ id: "south-isle-land-bank" })],
+  }),
+});
+
+test("only the territories the newer edition has written are compared, so a half-written edition has lost nothing yet", () => {
+  const before = [edition(FILE_2025, "2025", [fakeResource()]), southIsle("2025")];
+  const after = [edition(FILE_2026, "2026", [fakeResource()])];
+  assert.deepEqual(
+    writtenIn(before, after).map(({ file }) => file),
+    [FILE_2025],
+    "South Isle has no 2026 file: nobody has read its records again",
+  );
+  const unwritten = diffEditions("2025", writtenIn(before, after), "2026", after);
+  assert.deepEqual(continuityWarnings(unwritten), []);
+  const everything = diffEditions("2025", before, "2026", after);
+  assert.match(messages(continuityWarnings(everything)), /south-isle-land-bank/u, "compared whole, the same edition would read as a loss");
+});
+
+test("a territory is found in the newer edition by its place in the edition, on either path separator", () => {
+  const older = edition("2025\\regions\\xa\\north-isle.json", "2025", [fakeResource()]);
+  const newer = edition(FILE_2026, "2026", [fakeResource()]);
+  assert.equal(writtenIn([older], [newer]).length, 1);
 });

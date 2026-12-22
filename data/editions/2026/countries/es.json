@@ -4,11 +4,11 @@
   "edition": "2026",
   "country": "ES",
   "officialName": "España",
-  "published": "2026-12-15",
-  "summary": "Esta edición recoge la licencia de pesca y el registro de barcos del Estado, el cambio de propietario y de armador de un barco, el traspaso de posibilidades de pesca, los títulos profesionales y el secretariado de relevo generacional. Ocho comunidades tienen fichas propias.",
+  "published": "2026-12-22",
+  "summary": "Recursos sobre cómo hacerse cargo de un barco de pesca o una explotación de acuicultura en España, cambiar su titularidad, consultar las cuotas de pesca y encontrar ayudas, permisos y formación.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "El 4 de diciembre de 2026 se leyeron las páginas del Ministerio sobre licencias, registro de la flota y relevo generacional, y en el BOE los textos sobre títulos profesionales y posibilidades de pesca. El 15 de diciembre se leyeron las normas y las sedes sobre el cambio de propietario y de armador. No se revisaron los censos de flota ni la transmisión de un barco por herencia.",
+    "note": "El 4 de diciembre de 2026 se leyeron las páginas del Ministerio sobre licencias, registro de la flota y relevo generacional, y en el BOE los textos sobre títulos profesionales y posibilidades de pesca. El 15 de diciembre se leyeron las normas y las sedes sobre el cambio de propietario y de armador. No se revisó la transmisión de un barco por herencia. El 22 de diciembre se leyeron las reglas sobre la cuota asignada a cada barco, su cesión, su traspaso y los cierres. También se leyeron los artículos de la Ley 5/2023 sobre los censos de la flota. También se leyeron las reglas sobre el cambio de puerto base. También se leyeron las normas sobre la propiedad del barco, las bajas de la flota, la retirada, el cambio de censo, la jubilación, las concesiones de agua y el registro de explotaciones.",
     "methods": [
       {
         "method": "WEB_SEARCH",
@@ -33,6 +33,54 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://sede.mapa.gob.es/portal/site/seMAPA/ficha-procedimiento?procedure_suborg_responsable=28&procedure_etiqueta_pdu=null&procedure_id=873&by=type"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.mapa.gob.es/es/pesca/temas/control-cuota"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.mapa.gob.es/es/pesca/temas/control-inspeccion-lucha-pesca-ilegal/aperturasycierres"
+      },
+      {
+        "method": "OFFICIAL_GAZETTE",
+        "detail": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-2816"
+      },
+      {
+        "method": "OFFICIAL_GAZETTE",
+        "detail": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-7052"
+      },
+      {
+        "method": "OFFICIAL_GAZETTE",
+        "detail": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-23044"
+      },
+      {
+        "method": "OFFICIAL_GAZETTE",
+        "detail": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-7877"
+      },
+      {
+        "method": "OFFICIAL_GAZETTE",
+        "detail": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-14283"
+      },
+      {
+        "method": "OFFICIAL_GAZETTE",
+        "detail": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-10675"
+      },
+      {
+        "method": "OFFICIAL_GAZETTE",
+        "detail": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-18478"
+      },
+      {
+        "method": "OFFICIAL_GAZETTE",
+        "detail": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11346"
+      },
+      {
+        "method": "OFFICIAL_GAZETTE",
+        "detail": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10638"
+      },
+      {
+        "method": "OFFICIAL_GAZETTE",
+        "detail": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-6426"
       }
     ]
   },
@@ -52,6 +100,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.5",
         "processedAt": "2026-12-15",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-2026-12-22",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-22",
         "promptVersion": "1.1.0"
       }
     ]
@@ -100,7 +155,7 @@
       },
       "operator": "Ministerio de Agricultura, Pesca y Alimentación",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Autoriza a un armador a la pesca marítima con un barco concreto de la lista 3ª. La licencia va unida al barco y no se puede transmitir por separado. Si cambia el armador, el nuevo tiene que comunicarlo al Ministerio.",
+      "whatItOffers": "La licencia va unida al barco y no se puede transmitir por separado. Si cambia el armador, el nuevo tiene que comunicarlo al Ministerio. Autoriza a un armador a la pesca marítima con un barco concreto de la lista 3ª.",
       "whoCanUseIt": "Armadores de barcos de la lista 3ª que estén de alta en la Sección 1 del Registro General de la Flota Pesquera.",
       "howToAccess": "El Ministerio expide la primera licencia al registrar el barco. El nuevo armador tiene que comunicar el cambio al Ministerio.",
       "accessUrl": "https://www.mapa.gob.es/es/pesca/temas/control-inspeccion-lucha-pesca-ilegal/licencias-autorizaciones-permisos-pesca",
@@ -135,7 +190,7 @@
       },
       "operator": "Ministerio de Transportes y Movilidad Sostenible",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Fija que la transferencia de la propiedad de un barco entre vivos, pagando o gratis, se comunique a Marina Mercante. Quien adquiere tiene un máximo de tres meses desde la firma de la escritura o del contrato de compraventa.",
+      "whatItOffers": "La compraventa o donación del barco se comunica a Marina Mercante: a la Dirección General si mide seis metros o más entre perpendiculares, y a la Jefatura Provincial si mide menos. Quien adquiere tiene un máximo de tres meses desde la firma de la escritura o del contrato de compraventa.",
       "whoCanUseIt": "Quien adquiere un barco entre vivos. Las fuentes leídas no dicen cómo se hace en una herencia.",
       "howToAccess": "La sede electrónica del Ministerio de Transportes ofrece el trámite de anotación de transferencia de propiedad. El reglamento pide una copia autorizada de la escritura.",
       "accessUrl": "https://sede.transportes.gob.es/areas-actividad/marina-mercantemaritimo/registro-buques/buques-servicio/otros-tramites-relativas-datos-registrales",
@@ -145,11 +200,13 @@
         {
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-19704",
           "title": "Real Decreto 1027/1989, sobre abanderamiento, matriculación de buques y registro marítimo",
-          "consultedOn": "2026-12-15",
+          "consultedOn": "2026-12-22",
           "quotes": [
             "la transferencia ínter vivos a título oneroso o lucrativo, de la propiedad de un buque",
             "será necesaria notificación a la Dirección General de la Marina Mercante",
-            "deberán ser comunicadas por el adquirente, aportando, dentro del plazo máximo de tres meses, contados desde la fecha en que se firmó la escritura, una copia autorizada de la misma"
+            "deberán ser comunicadas por el adquirente, aportando, dentro del plazo máximo de tres meses, contados desde la fecha en que se firmó la escritura, una copia autorizada de la misma",
+            "eslora entre perpendiculares sea igual o superior a seis metros",
+            "se notificará a la Jefatura Provincial de la Marina Mercante"
           ]
         },
         {
@@ -205,6 +262,51 @@
           "title": "Ley 5/2023, de pesca sostenible e investigación pesquera",
           "consultedOn": "2026-12-15",
           "quotes": ["En caso de cambio de armador, el nuevo armador deberá comunicarlo al Ministerio de Agricultura, Pesca y Alimentación"]
+        }
+      ]
+    },
+    {
+      "id": "es-cambio-puerto-base",
+      "generatorId": "claude-2026-12-22",
+      "name": "Cambio de puerto base tras cambiar de dueño o armador",
+      "metaTitle": "Cambiar el puerto base de un barco de pesca",
+      "metaDescription": "Cómo pedir otro puerto base tras cambiar el dueño o el armador de un barco de pesca, quién lo autoriza y en qué plazo.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministerio de Agricultura, Pesca y Alimentación",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Tras cambiar de propietario o de armador, permite pedir otro puerto base en la comunidad autónoma de su domicilio social o fiscal, sin cambiar de caladero y sin tener que haber hecho allí la mayoría de los días de desembarque del último año.",
+      "whoCanUseIt": "Barcos que cambian de propietario o de armador, para un puerto de la comunidad autónoma donde estos tengan su domicilio social o fiscal y sin cambiar de caladero.",
+      "howToAccess": "Se solicita en los seis meses siguientes al cambio en el Registro de Flota. Dentro de una misma comunidad autónoma decide esta; entre comunidades distintas, o en Ceuta y Melilla, la persona propietaria lo pide a la Dirección General de Ordenación Pesquera y Acuicultura, que resuelve en seis meses; sin respuesta, se entiende denegado.",
+      "accessUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-23044",
+      "notes": "El puerto tiene que adaptarse a las necesidades del barco, permitir vender las capturas y prestar servicios, y el cambio no puede ir contra las medidas que limitan el esfuerzo pesquero. Vale desde que consta en el Registro de Flota.",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-23044",
+          "title": "Real Decreto 1044/2022, de 27 de diciembre, de ordenación de la flota pesquera",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Cuando se efectúe el cambio de la persona propietaria o del armador o armadora, y siempre que el puerto base solicitado esté ubicado en la comunidad autónoma donde tengan su domicilio social o fiscal, sin que esto suponga un cambio de caladero.",
+            "La solicitud se efectuará en los seis meses siguientes a la fecha de cambio de la propiedad o de armador o armadora en el Registro de Flota.",
+            "cuando el puerto base de procedencia y el solicitado, estén ubicados en comunidades autónomas distintas o en puertos de las ciudades de Ceuta y Melilla",
+            "dictará resolución motivada en el plazo máximo de seis meses desde la presentación de la solicitud",
+            "la solicitud se entenderá desestimada por silencio administrativo",
+            "Los cambios de puerto base serán efectivos una vez sean anotados en el Registro de Flota"
+          ]
+        },
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-6008",
+          "title": "Ley 3/2001, de 26 de marzo, de Pesca Marítima del Estado",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Que las características y particularidades del puerto se adapten a las necesidades del buque.",
+            "Que existan posibilidades de comercialización y de prestación de servicios.",
+            "Que no se contravengan, en su caso, las medidas específicas de contención del esfuerzo pesquero."
+          ]
         }
       ]
     },
@@ -275,10 +377,10 @@
     },
     {
       "id": "es-traspaso-posibilidades-pesca",
-      "generatorId": "claude-2",
+      "generatorId": "claude-2026-12-22",
       "name": "Traspaso definitivo de posibilidades de pesca entre barcos",
       "metaTitle": "Traspaso de cuotas de pesca entre barcos en España",
-      "metaDescription": "Quién puede traspasar para siempre la cuota de pesca de un barco a otro y qué autorización necesita.",
+      "metaDescription": "Quién puede traspasar definitivamente la cuota de pesca de un barco a otro y qué autorización necesita.",
       "kind": "POLICY",
       "status": "ACTIVE",
       "scope": {
@@ -286,32 +388,641 @@
       },
       "operator": "Ministerio de Agricultura, Pesca y Alimentación",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Fija cómo se traspasan para siempre las posibilidades de pesca de un barco a otro de su mismo censo.",
-      "whoCanUseIt": "Armadores de barcos con posibilidades de pesca asignadas, con el consentimiento del propietario del barco.",
-      "howToAccess": "Se solicita por medios electrónicos a la Dirección General de Pesca Sostenible, que tiene que autorizar el traspaso.",
+      "whatItOffers": "Fija cómo se traspasan definitivamente las posibilidades de pesca de un barco a otro de su mismo censo.",
+      "whoCanUseIt": "Armadores de barcos con cuota asignada barco a barco, con el consentimiento expreso del propietario. La cuota asignada a grupos de barcos no se puede traspasar definitivamente.",
+      "howToAccess": "Se solicita por medios electrónicos a la Dirección General de Pesca Sostenible, que resuelve en un máximo de tres meses; sin respuesta, se entiende denegado.",
       "accessUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24307",
-      "notes": "Algunas pesquerías tienen reglas propias.",
+      "notes": "La comunidad autónoma del puerto base informa, sin carácter vinculante. Con la baja definitiva del barco las cuotas quedan a disposición de la Administración; si la baja se debe a un siniestro que impide faenar, hay dos años para traspasarlas. Algunas pesquerías tienen reglas propias. Cada pesquería puede fijar un máximo por armador y un mínimo por barco: quien se queda por debajo del mínimo tiene que dejar la pesquería.",
       "languages": ["es"],
       "sources": [
         {
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24307",
           "title": "Real Decreto 1017/2026, de 18 de noviembre, por el que se regula el acceso y la gestión de los recursos pesqueros",
-          "consultedOn": "2026-12-04",
+          "consultedOn": "2026-12-22",
           "quotes": [
             "el armador, con el consentimiento expreso de la persona propietaria del buque, podrán transmitir definitivamente las posibilidades de pesca asignadas al buque a otros buques que pertenezcan a su mismo censo por caladero y modalidad",
             "requerirán autorización de la Dirección General de Pesca Sostenible",
             "se presentarán en todo caso de forma electrónica",
-            "se regirán por su normativa específica"
+            "Si en el plazo de tres meses no se hubiera notificado la resolución, la solicitud se entenderá desestimada",
+            "Cuando un buque pase a situación de baja definitiva, las posibilidades de pesca quedarán definitivamente a disposición de la Administración.",
+            "durante los dos años posteriores podrán transmitir definitivamente las posibilidades de pesca",
+            "el porcentaje máximo de posibilidades de pesca que puede acumular un mismo armador",
+            "el porcentaje mínimo de posibilidades de pesca que cada buque ha de mantener para permanecer en dicha pesquería",
+            "De no cumplirse con dicho porcentaje mínimo el buque deberá abandonar la pesquería"
+          ]
+        },
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-7052",
+          "title": "Ley 5/2023, de 17 de marzo, de pesca sostenible e investigación pesquera",
+          "consultedOn": "2026-12-22",
+          "quotes": ["No cabe la transmisión definitiva de posibilidades de pesca asignadas por grupos de buques."]
+        }
+      ]
+    },
+    {
+      "id": "es-cuota-asignada-por-barco",
+      "generatorId": "claude-2026-12-22",
+      "name": "Cuota asignada a cada barco cada año",
+      "metaTitle": "Qué cuota de pesca se asigna a cada barco",
+      "metaDescription": "Dónde se publica cada año lo que se asigna a cada barco de pesca en España y cómo encontrarlo en el BOE.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministerio de Agricultura, Pesca y Alimentación",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Lo asignado a cada barco y grupo de barcos se publica en cada ejercicio por resolución de la Secretaría General de Pesca.",
+      "howToAccess": "Se busca en el BOE la resolución de la pesquería y del censo del barco. Por ejemplo, la del 4 de febrero de 2026 da las cuotas de 2026 de cada barco de altura y palangre que faena en el Atlántico Nordeste.",
+      "accessUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24307",
+      "notes": "El ejemplo vale solo para ese censo: cada pesquería tiene sus propias resoluciones.",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24307",
+          "title": "Real Decreto 1017/2026, de 18 de noviembre, por el que se regula el acceso y la gestión de los recursos pesqueros",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "mediante resolución de la persona titular de la Secretaría General de Pesca, se publicarán las posibilidades de pesca asignadas a cada buque y grupo de buques"
+          ]
+        },
+        {
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-2816",
+          "title": "Resolución de 4 de febrero de 2026, de la Secretaría General de Pesca, sobre el censo y las posibilidades de pesca en el Atlántico Nordeste",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Resolución de 4 de febrero de 2026, de la Secretaría General de Pesca",
+            "se indican las posibilidades de pesca asignadas (cuotas y esfuerzo pesquero) teniendo en cuenta las correspondientes transferencias definitivas realizadas en el año precedente"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-gestcuotas",
+      "generatorId": "claude-2026-12-22",
+      "name": "Gestcuotas: cuota disponible y consumida",
+      "metaTitle": "Gestcuotas: consultar la cuota de pesca disponible",
+      "metaDescription": "Qué muestra Gestcuotas, quién puede entrar y cómo se pide el usuario para consultar la cuota de pesca disponible.",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministerio de Agricultura, Pesca y Alimentación",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Es la plataforma del Ministerio donde figura la cuota disponible en cada momento, con su consumo. Se entra con usuario y contraseña.",
+      "whoCanUseIt": "Armadores, cofradías, asociaciones y otras entidades del sector, y las comunidades autónomas.",
+      "howToAccess": "Hace falta usuario y contraseña: se piden enviando el formulario que corresponda al buzón bzn-asistencialic@mapa.es.",
+      "accessUrl": "https://www.mapa.gob.es/es/pesca/temas/control-cuota",
+      "notes": "La página del Ministerio anuncia todavía «en breve» el detalle por barco, y no dice que pueda entrar quien aún no es armador.",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://www.mapa.gob.es/es/pesca/temas/control-cuota",
+          "title": "Control de cuota",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "La web Gestcuotas da respuesta a las necesidades de información de armadores, entidades asociativas (cofradías, asociaciones, OPPs, etc.) y C.C.A.A.",
+            "Para poder acceder a la misma es preciso obtener previamente usuario y contraseña."
+          ]
+        },
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24307",
+          "title": "Real Decreto 1017/2026, de 18 de noviembre, por el que se regula el acceso y la gestión de los recursos pesqueros",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "la cuota disponible en cada momento será la que figure en la plataforma para el seguimiento y gestión de cuotas pesqueras «Gestcuotas»"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-cierre-pesquerias",
+      "generatorId": "claude-2026-12-22",
+      "name": "Aperturas y cierres de pesquerías",
+      "metaTitle": "Pesquerías cerradas y reabiertas en España",
+      "metaDescription": "Dónde consultar si una pesquería está cerrada y cuándo puede cerrarse aunque un barco todavía tenga cuota.",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministerio de Agricultura, Pesca y Alimentación",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Página del Ministerio con las pesquerías de la flota española que se cierran o se reabren.",
+      "howToAccess": "Se consulta en la web del Ministerio, que lista los cierres y las reaperturas por trimestre.",
+      "accessUrl": "https://www.mapa.gob.es/es/pesca/temas/control-inspeccion-lucha-pesca-ilegal/aperturasycierres",
+      "notes": "El cierre preventivo se puede declarar al gastarse el 90 % del total, o antes, de forma motivada, aunque algún barco conserve cuota propia. Mientras dura, no se puede capturar ni llevar a bordo esa especie, salvo lo capturado y declarado antes del cierre.",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://www.mapa.gob.es/es/pesca/temas/control-inspeccion-lucha-pesca-ilegal/aperturasycierres",
+          "title": "Aperturas y cierres de pesquerías",
+          "consultedOn": "2026-12-22",
+          "quotes": ["toda la información actualizada sobre aperturas y cierres de pesquerías en las que faena la flota pesquera española"]
+        },
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24307",
+          "title": "Real Decreto 1017/2026, de 18 de noviembre, por el que se regula el acceso y la gestión de los recursos pesqueros",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "cuando se alcance el 90 % de consumo global de las posibilidades de pesca",
+            "incluso aunque determinados buques todavía dispongan de cuota individual",
+            "los buques no podrán capturar ni retener a bordo ejemplares de la especie o stock",
+            "las cantidades capturadas y declaradas antes de la fecha de cierre, que se podrán desembarcar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-transmision-temporal-posibilidades",
+      "generatorId": "claude-2026-12-22",
+      "name": "Cesión temporal de cuota entre barcos",
+      "metaTitle": "Ceder cuota de pesca a otro barco por un tiempo",
+      "metaDescription": "Cómo se cede cuota de pesca a otro barco hasta final de año o de campaña, quién lo autoriza y en qué plazo.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministerio de Agricultura, Pesca y Alimentación",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Permite ceder cuota de un barco a otro hasta que termine el año o la campaña.",
+      "whoCanUseIt": "Armadores y entidades de gestión conjunta con cuota asignada barco a barco, hacia barcos de su mismo censo, o de otro censo si la población pesquera es compartida.",
+      "howToAccess": "Se pide por medios electrónicos a la Dirección General de Ordenación Pesquera y Acuicultura, que responde en diez días hábiles; sin respuesta, se entiende denegada.",
+      "accessUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24307",
+      "notes": "Quien cede más del 80 % de su asignación inicial de una población dos años seguidos queda, con carácter general, limitado al 20 % durante cinco; no cuentan los años anteriores a este real decreto. Un barco en baja provisional solo puede pedir la cesión los dos primeros años y en el primer semestre. La cuota de un grupo de barcos se cede con el acuerdo de todos sus armadores durante el año, o de la mayoría, con un voto por barco, al terminar.",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24307",
+          "title": "Real Decreto 1017/2026, de 18 de noviembre, por el que se regula el acceso y la gestión de los recursos pesqueros",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "estas transmisiones surtirán efectos hasta la finalización del año natural o la campaña anual",
+            "en el plazo máximo de diez días hábiles",
+            "Si en el plazo de diez días hábiles no se hubiera notificado la resolución, la solicitud se entenderá desestimada",
+            "sólo se podrá transmitir temporalmente hasta el 20 % de la asignación inicial",
+            "cuando se transmita temporalmente más de un 80 % de la asignación inicial",
+            "Durante el ejercicio, para lo que se requerirá unanimidad de todos los armadores",
+            "A la finalización del mismo, para lo que se exigirá el acuerdo de la mayoría de los armadores",
+            "durante los dos primeros años en situación de baja provisional, en el primer semestre de cada ejercicio",
+            "relativo a la transmisión de más del 80 % de las posibilidades de pesca durante dos ejercicios consecutivos, no se tomarán en consideración los ejercicios anteriores a la entrada en vigor de este real decreto",
+            "Cada armador dispondrá de tantos votos como buques incluidos en el grupo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-censos-de-flota",
+      "generatorId": "claude-2026-12-22",
+      "name": "Censos de la flota: dónde puede pescar un barco",
+      "metaTitle": "Censo de un barco de pesca: qué es y dónde mirarlo",
+      "metaDescription": "Qué es el censo de un barco de pesca en España, por qué hace falta para tener licencia y dónde se consulta.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministerio de Agricultura, Pesca y Alimentación",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Los barcos pesqueros de la sección 1 del Registro General de la Flota están adscritos a un censo por caladero y, dentro de él, a una modalidad de pesca.",
+      "howToAccess": "El censo por modalidad y el puerto base de cada barco se consultan en el Registro General de la Flota Pesquera.",
+      "accessUrl": "https://www.mapa.gob.es/es/pesca/temas/registro-flota",
+      "notes": "Solo los barcos incluidos en un censo por caladero y modalidad pueden tener licencia de pesca. Algunas pesquerías o zonas exigen además un censo específico, que puede limitar cuántos barcos entran.",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-7052",
+          "title": "Ley 5/2023, de 17 de marzo, de pesca sostenible e investigación pesquera",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Todos los buques incluidos en la Sección 1 del Registro General de la Flota Pesquera estarán adscritos a un censo por caladero y, dentro de éste, a una modalidad de pesca.",
+            "Sólo los buques incluidos en un censo por caladero y modalidad podrán ser provistos de una licencia de pesca.",
+            "podrá establecer censos específicos para el acceso a determinadas pesquerías o para el ejercicio de la actividad en ciertas zonas",
+            "pudiéndose limitar el número de buques o la capacidad pesquera"
+          ]
+        },
+        {
+          "url": "https://www.mapa.gob.es/es/pesca/temas/registro-flota",
+          "title": "Registro general de la flota pesquera",
+          "consultedOn": "2026-12-22",
+          "quotes": ["censo por modalidad, puerto base y situación registral."]
+        }
+      ]
+    },
+    {
+      "id": "es-inscripcion-propiedad-buque",
+      "generatorId": "claude-2026-12-22",
+      "name": "Inscribir quién es el dueño de un barco",
+      "metaTitle": "Inscribir la propiedad de un barco de pesca",
+      "metaDescription": "Dónde tiene que constar quién es el dueño de un barco y qué dicen las normas leídas sobre la herencia.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Registro de Bienes Muebles y Dirección General de la Marina Mercante",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "La ley pide que la adquisición de un barco conste por escrito y, para que valga frente a terceros, que se inscriba en la Sección de Buques del Registro de Bienes Muebles.",
+      "whoCanUseIt": "Quien adquiere un barco.",
+      "howToAccess": "Se inscribe con escritura pública, póliza ante notario, sentencia firme o documento administrativo. La notificación a Marina Mercante, con la escritura y en tres meses, está prevista para ventas y donaciones entre vivos.",
+      "accessUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-7877",
+      "notes": "Las normas leídas no tratan aparte la herencia ni dicen cómo se anota en Marina Mercante. Inscribir la propiedad no basta para la licencia: si cambia el armador, el nuevo debe comunicarlo al Ministerio.",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-7877",
+          "title": "Ley 14/2014, de 24 de julio, de Navegación Marítima",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "La adquisición del buque, embarcación y artefacto naval deberá constar en documento escrito y para que produzca efectos respecto de terceros deberá inscribirse en la Sección de Buques del Registro de Bienes Muebles",
+            "La inscripción en el Registro se practicará en virtud de escritura pública, póliza intervenida por notario, resolución judicial firme o documento administrativo"
+          ]
+        },
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-19704",
+          "title": "Real Decreto 1027/1989, sobre abanderamiento, matriculación de buques y registro marítimo",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Para que surta efectos administrativos la transferencia ínter vivos a título oneroso o lucrativo, de la propiedad de un buque",
+            "dentro del plazo máximo de tres meses, contados desde la fecha en que se firmó la escritura"
+          ]
+        },
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-7052",
+          "title": "Ley 5/2023, de 17 de marzo, de pesca sostenible e investigación pesquera",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "En caso de cambio de armador, el nuevo armador deberá comunicarlo al Ministerio de Agricultura, Pesca y Alimentación a efectos del conocimiento de la subrogación en el uso de la licencia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-baja-flota-inactividad",
+      "generatorId": "claude-2026-12-22",
+      "name": "Barco parado: baja provisional y definitiva",
+      "metaTitle": "Cuándo se da de baja un barco de pesca parado",
+      "metaDescription": "Qué pasa en el Registro de Flota si un barco de pesca deja de faenar y cómo se pide su retirada.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Autoridad pesquera competente",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Un barco sin ningún desembarque durante dos años seguidos pasa a baja provisional, que suspende su licencia y autorizaciones de pesca. Puede causar baja definitiva tras más de cinco años en esa baja, o más de siete sin actividad.",
+      "whoCanUseIt": "Barcos de pesca del Registro de Flota o de los registros autonómicos.",
+      "howToAccess": "Para recuperarlo, el propietario o armador puede pedir la reactivación en los cinco años siguientes a la baja provisional. La retirada voluntaria la pide el propietario; se resuelve en tres meses y, sin respuesta, se entiende denegada.",
+      "accessUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-23044",
+      "notes": "Con cuota propia, si el barco vuelve a cumplir después del segundo año en baja provisional, no puede usarla hasta el año siguiente. Tras una baja por siniestro, su capacidad se puede aportar durante dos años para dar entrada a otro, también por los herederos si el propietario ha fallecido.",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-23044",
+          "title": "Real Decreto 1044/2022, de ordenación de la flota pesquera",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Cuando no realicen ninguna actividad pesquera durante dos años continuados.",
+            "Que hayan estado durante más de cinco años de baja provisional por falta de actividad pesquera",
+            "Que estando de alta o baja provisional, lleve más de siete años sin actividad pesquera.",
+            "La baja provisional se efectuará de oficio por la autoridad pesquera competente y se comunicará a la persona propietaria.",
+            "dictará resolución en el plazo máximo de tres meses",
+            "la solicitud se entenderá desestimada por silencio administrativo",
+            "De baja definitiva por siniestro, siempre que no hayan transcurrido dos años desde la fecha de baja",
+            "salvo fallecimiento de éste, en cuyo caso se admitirá la aportación por parte de los herederos",
+            "La baja provisional de un buque conllevará la suspensión temporal de la licencia y autorizaciones de pesca que tuviese asignadas.",
+            "en el plazo máximo de cinco años desde la fecha de la baja provisional"
+          ]
+        },
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24307",
+          "title": "Real Decreto 1017/2026, de 18 de noviembre, por el que se regula el acceso y la gestión de los recursos pesqueros",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Aquellos buques que vuelvan a cumplir con los requisitos de acceso una vez transcurrido el segundo año en situación de baja provisional no podrán hacer uso de sus posibilidades de pesca hasta el ejercicio siguiente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-paralizacion-definitiva-ayuda",
+      "generatorId": "claude-2026-12-22",
+      "name": "Ayuda por retirar un barco para siempre",
+      "metaTitle": "Ayuda por paralización definitiva de un barco",
+      "metaDescription": "Condiciones del fondo europeo FEMPA para compensar la retirada definitiva de un barco de pesca.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministerio de Agricultura, Pesca y Alimentación y comunidades autónomas",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "El fondo europeo FEMPA puede compensar la paralización definitiva de la actividad pesquera, desguazando el barco o adaptándolo a otra actividad, si está prevista en un plan de acción de la flota.",
+      "whoCanUseIt": "Propietarios de barcos afectados y pescadores que hayan trabajado a bordo. El barco debe estar activo y haber faenado al menos 90 días al año en los dos últimos años civiles anteriores a la solicitud.",
+      "howToAccess": "Depende de que haya una convocatoria para esa flota. Esta ficha no dice que haya ninguna abierta.",
+      "accessUrl": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32021R1139",
+      "notes": "Quien la cobra no puede registrar otro barco de pesca en los cinco años siguientes.",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32021R1139",
+          "title": "Reglamento (UE) 2021/1139, del Fondo Europeo Marítimo, de Pesca y de Acuicultura",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "el FEMPA podrá apoyar una compensación por la paralización permanente de las actividades pesqueras",
+            "la paralización se prevé como una herramienta de uno de los planes de acción",
+            "la paralización se consigue mediante el desguace del buque pesquero o a través de su retirada y su readaptación a actividades distintas de la pesca comercial",
+            "ha llevado a cabo actividades pesqueras en el mar al menos 90 días al año durante los dos últimos años civiles anteriores a la fecha de presentación de la solicitud de ayuda",
+            "el beneficiario no podrá registrar ningún buque de pesca en los cinco años siguientes a la recepción del apoyo",
+            "propietarios de buques pesqueros de la Unión afectados por la paralización definitiva"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-cambio-de-censo",
+      "generatorId": "claude-2026-12-22",
+      "name": "Cambiar un barco de censo o de modalidad",
+      "metaTitle": "Cómo cambiar de censo un barco de pesca",
+      "metaDescription": "Cómo se pide cambiar de censo o de modalidad un barco de pesca, cuánto tarda y cuándo no se autoriza.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministerio de Agricultura, Pesca y Alimentación",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "En los caladeros nacionales que regula este real decreto, permite pedir un cambio definitivo de censo, o un cambio temporal de modalidad dentro del mismo caladero de hasta tres meses al año, ampliables otros tres.",
+      "whoCanUseIt": "No se autoriza el cambio definitivo si el barco está de baja definitiva o no tiene la cuota mínima de su censo; tampoco si, estando de alta en un censo con cuota por barco, no ha faenado en los dos años anteriores. Los barcos en baja provisional pueden intercambiar censo.",
+      "howToAccess": "Por internet. El definitivo lo resuelve la Dirección General de Pesca Sostenible en tres meses; el temporal, la de Ordenación Pesquera y Acuicultura en un mes. Sin respuesta, puede entenderse denegado.",
+      "accessUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-10675",
+      "notes": "Para entrar en un censo con cuotas por barco hay que disponer de al menos su cuota mínima, y quien deja uno debe transmitir las suyas. Hay además límites de capacidad y eslora que dependen de cada barco.",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-10675",
+          "title": "Real Decreto 502/2022, sobre el ejercicio de la pesca en los caladeros nacionales",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "periodos de tiempo de hasta tres meses en cada año natural, siendo ampliables hasta otros tres meses",
+            "alguno de los buques esté de baja definitiva en el Registro General de la Flota Pesquera",
+            "alguno de los buques no ha efectuado actividad pesquera en los dos años anteriores al momento de la solicitud",
+            "Las solicitudes de autorización de cambio o intercambio definitivo de censo se dirigirán por medios electrónicos",
+            "Dicha resolución se dictará y publicará en el plazo máximo de tres meses",
+            "la solicitud podrá entenderse desestimada",
+            "el buque que abandona un censo con posibilidades de pesca repartidas de manera individual deberá transmitir de manera definitiva dichas posibilidades",
+            "Será de aplicación a los buques de pabellón español censados en las modalidades de arrastre de fondo, cerco, volanta, palangre de fondo, rasco y artes menores de los caladeros nacionales del Cantábrico y Noroeste, Golfo de Cádiz y Mediterráneo.",
+            "no tenga el mínimo de posibilidades de pesca que exige su censo",
+            "buques que estando de alta pertenezcan a censos con un reparto individual de cuotas",
+            "En el caso de aquellos buques que estén de baja provisional, se permitirá el intercambio.",
+            "al menos con los mínimos exigidos en ese censo de destino para mantenerse en la pesquería",
+            "se dirigirán por medios electrónicos a la Dirección General de Pesca Sostenible",
+            "se dirigirán a la Dirección General de Ordenación Pesquera y Acuicultura por medios electrónicos",
+            "Dicha resolución se dictará y notificará en el plazo máximo de un mes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-entrada-pesqueria-reserva",
+      "generatorId": "claude-2026-12-22",
+      "name": "Entrar en una pesquería sin actividad anterior",
+      "metaTitle": "Cuota para quien no tiene actividad histórica",
+      "metaDescription": "Cuándo puede usarse la reserva de cuota para un barco sin actividad histórica en una pesquería.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministerio de Agricultura, Pesca y Alimentación",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Las cuotas por barco se reparten con criterios como la actividad histórica. El Ministerio puede guardar una reserva que sirve, entre otras cosas, para dejar entrar a barcos que no cumplen la actividad exigida a consecuencia de una reducción de la cuota de España.",
+      "whoCanUseIt": "Solo barcos en ese supuesto. La orden puede reservar entonces una parte para barcos de armadores o propietarios jóvenes o mujeres.",
+      "howToAccess": "La reserva se fija por orden del Ministerio. La ley no crea una solicitud general para quien empieza.",
+      "accessUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-7052",
+      "notes": "Fuera de ese caso, la vía que recogen estas páginas es el traspaso de cuota entre barcos.",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-7052",
+          "title": "Ley 5/2023, de pesca sostenible e investigación pesquera",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "La actividad pesquera desarrollada históricamente, cifrada en volumen de capturas, esfuerzo de pesca, tiempo o presencia en zona",
+            "podrá fijar mediante orden reservas de posibilidades de pesca",
+            "Permitir la entrada en una pesquería de buques que no reúnan los requisitos de actividad histórica exigidos en la misma, cuando tal circunstancia sea consecuencia de reducciones en las posibilidades de pesca asignadas al Reino de España."
+          ]
+        },
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24307",
+          "title": "Real Decreto 1017/2026, de 18 de noviembre, por el que se regula el acceso y la gestión de los recursos pesqueros",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "la orden podrá reservar una parte de tales posibilidades de pesca para asignarlas a buques cuyos armadores o propietarios sean jóvenes o mujeres"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-jubilacion-regimen-mar",
+      "generatorId": "claude-2026-12-22",
+      "name": "Jubilarse antes en el Régimen del Mar",
+      "metaTitle": "Jubilación anticipada de pescadores y mariscadores",
+      "metaDescription": "Qué trabajos del mar adelantan la edad de jubilación, con qué coeficientes y con qué tope.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Seguridad Social, Régimen Especial de los Trabajadores del Mar",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "La edad de jubilación se rebaja según el tiempo trabajado en el mar. El coeficiente va de 0,15 a 0,40 según el barco de pesca y es de 0,15 para mariscadores, percebeiros y recogedores de algas, con un máximo de 10 años.",
+      "whoCanUseIt": "Cuenta el trabajo efectivo en esas actividades, incluidos los desembarcos por enfermedad o accidente, las vacaciones y los permisos. No se aplica si se accede a la jubilación sin estar de alta.",
+      "howToAccess": "Los años en cada actividad se multiplican por su coeficiente. La pensión se pide a la entidad gestora de la Seguridad Social.",
+      "accessUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-18478",
+      "notes": "Esta ficha no calcula la edad de nadie ni la cuantía de la pensión.",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-18478",
+          "title": "Real Decreto 1311/2007, sobre la jubilación en el Régimen Especial de los Trabajadores del Mar",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Pesca. Trabajos de cualquier naturaleza a bordo de los siguientes tipos de embarcaciones",
+            "Congeladores, bacaladeros y parejas de bacaladeros, balleneros: 0,40.",
+            "Embarcaciones pesqueras de hasta 10 toneladas de registro bruto (TRB): 0,15.",
+            "con el tope máximo de 10 unidades",
+            "Únicamente darán derecho a la aplicación de los coeficientes reductores establecidos en el artículo anterior los períodos de vida laboral que impliquen un trabajo efectivo",
+            "se considerarán incluidos en dichos períodos de vida laboral los períodos de desembarco debidos a enfermedad y accidente, así como vacaciones, permisos u otras licencias retribuidas"
+          ]
+        },
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11346",
+          "title": "Ley 47/2015, de protección social de las personas trabajadoras del sector marítimo-pesquero",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Los citados coeficientes reductores son los establecidos en el Real Decreto 1311/2007",
+            "No procederá la aplicación de los coeficientes reductores de edad, cuando se acceda a la pensión de jubilación desde la situación de no alta.",
+            "para las actividades de marisqueo, recogida de percebes y recogida de algas mediante la aplicación del siguiente coeficiente reductor: 0,15"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-transferencia-concesion-aguas",
+      "generatorId": "claude-2026-12-22",
+      "name": "Piscifactoría: cambiar el titular de la concesión de agua",
+      "metaTitle": "Transferir la concesión de agua de una piscifactoría",
+      "metaDescription": "Cómo se inscribe el nuevo titular de una concesión de agua y el plazo si el cambio es por fallecimiento.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Organismo de cuenca",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Cuando una concesión de agua cambia de titular, el nuevo debe pedir que se inscriba la transferencia en el Registro de Aguas.",
+      "whoCanUseIt": "El nuevo titular de una concesión de agua, también la que abastece una piscifactoría.",
+      "howToAccess": "Se pide ante el Organismo de cuenca con un documento público o fehaciente del cambio y una declaración jurada sobre el aprovechamiento. El plazo es de un año si se debe a un fallecimiento y de tres meses en los demás casos. Al aprobarse, el nuevo titular asume los derechos y obligaciones del anterior.",
+      "accessUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10638",
+      "notes": "La concesión de agua es distinta de la autorización de acuicultura. La inscripción es provisional si la toma no está en condiciones de explotarse o ha cambiado; si ha estado parada más de tres años seguidos, se inicia la extinción de la concesión.",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10638",
+          "title": "Real Decreto 849/1986, Reglamento del Dominio Público Hidráulico",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Cuando cambie la titularidad de una concesión, el nuevo titular deberá solicitar mediante instancia presentada ante el Organismo de cuenca la oportuna inscripción de transferencia en el Registro de Aguas",
+            "Tal instancia deberá presentarse dentro del año siguiente a producirse el cambio de titularidad, cuando éste sea debido a sucesión mortis causa, y dentro del plazo de tres meses a partir del cambio en cualquier otro supuesto.",
+            "Documento público o fehaciente que acredite el tracto sucesivo de la concesión o su reanudación.",
+            "Declaración jurada sobre la coincidencia o variaciones existentes",
+            "quedando subrogado desde ese momento el nuevo titular en los derechos y obligaciones del anterior",
+            "Esta inscripción tendrá carácter provisional",
+            "había estado paralizada por un periodo de tiempo superior a tres años consecutivos, se dictará resolución iniciando el expediente de extinción de la concesión"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-registro-explotacion-acuicola",
+      "generatorId": "claude-2026-12-22",
+      "name": "Piscifactoría: comunicar cambios al registro de explotaciones",
+      "metaTitle": "Comunicar el cambio de titular de una piscifactoría",
+      "metaDescription": "Qué plazo hay para comunicar al registro de explotaciones los cambios de una instalación de acuicultura.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Comunidades autónomas",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "El registro de explotaciones incluye especies de acuicultura y recoge los datos del titular. Los cambios en esos datos hay que comunicarlos.",
+      "whoCanUseIt": "Titulares de explotaciones inscritas.",
+      "howToAccess": "Se comunica a la comunidad autónoma en el plazo que ella fije, que no puede pasar de un mes desde el cambio.",
+      "accessUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-6426",
+      "notes": "Comunicar el cambio al registro no traspasa la autorización de acuicultura ni la concesión de agua.",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-6426",
+          "title": "Real Decreto 479/2004, Registro general de explotaciones ganaderas",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "El titular de explotación deberá comunicar los cambios en los datos consignados en el registro a la autoridad competente en el plazo que ésta determine, que no podrá exceder de un mes desde que se produzcan.",
+            "Datos del titular de la explotación",
+            "Especies animales de acuicultura"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-posibilidades-no-utilizadas",
+      "generatorId": "claude-2026-12-22",
+      "name": "Cuota sin usar: cuándo se pierde",
+      "metaTitle": "Cuota de pesca no utilizada: cuándo se pierde",
+      "metaDescription": "Qué pasa con la cuota de un barco que no la captura durante dos campañas seguidas.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Secretaría General de Pesca",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Si durante dos campañas seguidas un barco no captura al menos el 10 % de la cuota que tiene asignada de una población, esa cuota queda a disposición de la Secretaría General de Pesca.",
+      "whoCanUseIt": "Barcos con cuota asignada.",
+      "howToAccess": "La Secretaría General de Pesca lo resuelve después de oír al armador y al propietario.",
+      "accessUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24307",
+      "notes": "La ley prevé casos que no cuentan, como fuerza mayor, avería o enfermedad prolongada del patrón; la herencia no figura entre los que cita. No se cuentan los años anteriores a este real decreto.",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24307",
+          "title": "Real Decreto 1017/2026, de 18 de noviembre, por el que se regula el acceso y la gestión de los recursos pesqueros",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Cuando durante dos campañas consecutivas las capturas no alcancen un porcentaje mínimo del 10 % de las posibilidades de pesca de un determinado stock asignadas a un buque, éstas quedarán a disposición de la Secretaría General de Pesca.",
+            "previa audiencia al armador y propietario de los buques",
+            "relativo a las posibilidades de pesca no utilizadas, no se tomarán en consideración los ejercicios anteriores a la entrada en vigor de este real decreto"
+          ]
+        },
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-7052",
+          "title": "Ley 5/2023, de 17 de marzo, de pesca sostenible e investigación pesquera",
+          "consultedOn": "2026-12-22",
+          "quotes": ["tales como fuerza mayor", "por avería; o por enfermedad prolongada del patrón del buque"]
+        }
+      ]
+    },
+    {
+      "id": "es-cuota-unida-al-barco",
+      "generatorId": "claude-2026-12-22",
+      "name": "Cuota y herencia: la cuota va unida a un barco",
+      "metaTitle": "Herencia de un barco: qué pasa con la cuota de pesca",
+      "metaDescription": "La ley española une la cuota de pesca a un barco. Qué dice sobre quién la usa y qué no dice sobre la herencia.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Secretaría General de Pesca",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "La cuota va unida a un barco: la ley dice que no puede desvincularse de él, y solo pasa de un barco a otro con autorización. En una herencia, por tanto, hay que mirar quién se queda con el barco.",
+      "whoCanUseIt": "Propietarios y armadores de barcos con cuota.",
+      "howToAccess": "El barco tiene que conservar la licencia, el alta en el Registro de Flota y el censo. Si cambia el armador, el nuevo debe comunicarlo al Ministerio.",
+      "accessUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-7052",
+      "notes": "La ley no describe un trámite propio para la herencia, ni dice que quien hereda el barco pueda faenar sin más. Ningún acuerdo privado puede cambiar las reglas para transmitir la cuota.",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-7052",
+          "title": "Ley 5/2023, de 17 de marzo, de pesca sostenible e investigación pesquera",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "tengan unas posibilidades de pesca, que no pueden desvincularse de un buque",
+            "se podrán asignar posibilidades de pesca a buques o a grupos de buques",
+            "previa autorización del Ministerio de Agricultura, Pesca y Alimentación, se podrán transmitir total o parcialmente",
+            "Ningún negocio jurídico podrá alterar, limitar o excluir el régimen de transmisión de las posibilidades de pesca de los buques",
+            "En caso de cambio de armador, el nuevo armador deberá comunicarlo al Ministerio de Agricultura, Pesca y Alimentación"
+          ]
+        },
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24307",
+          "title": "Real Decreto 1017/2026, de 18 de noviembre, por el que se regula el acceso y la gestión de los recursos pesqueros",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Disponer de una licencia de pesca en vigor",
+            "estar en situación de alta en el Registro General de la Flota Pesquera",
+            "pertenecer a un censo por caladero y modalidad"
           ]
         }
       ]
     }
   ],
   "news": [],
-  "limitations": [
-    "Ocho comunidades tienen recursos propios en esta edición; el resto siguen pendientes.",
-    "No se han revisado los censos de flota."
-  ],
+  "limitations": ["Diez comunidades tienen recursos propios en esta edición; el resto siguen pendientes."],
   "metaTitle": "Pesca profesional en España: ayudas, permisos y títulos",
   "metaDescription": "Permisos y registro de barcos, traspaso de cultivos marinos, títulos de pesca y ayudas para comprar el primer barco en España.",
   "countryContext": {

@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { mock, test } from "node:test";
 import { LANGUAGES } from "../src/lib/language.ts";
+import { SEARCH_ALIASES } from "../src/lib/search-aliases.ts";
 
 import { applyKey, rankedPeriods } from "../public/apply.js";
 
@@ -47,6 +48,13 @@ test("an unknown word with matches only on untyped initials has no results or fa
     /\/galicia-formacion-nautico-pesquera\/$/u,
     "valid queries must keep Pagefind's matching and ranking",
   );
+});
+
+test("an unknown word that only shares its first letters with real ones has no results", async () => {
+  for (const term of ["Denqqq", "Gerxyzq"]) {
+    const { results } = await engine.query(term, {}, []);
+    assert.equal(results.length, 0, `"${term}" is not a word, so showing records for it would pass guesses off as matches`);
+  }
 });
 
 test("filtered results keep the engine's scores and order and count only the remaining matches", async () => {
@@ -164,4 +172,17 @@ test("the dated open filter uses the record answer and drops an elapsed window w
   }
   const text = await mockEngine.query("grant", { openCalls: ["OPEN"] }, ["openCalls"], "2026-11-27");
   assert.equal(text.results.length, 2, "the date filter composes with the text query");
+});
+
+test("every everyday word given to a record finds that record", async () => {
+  for (const [id, terms] of Object.entries(SEARCH_ALIASES)) {
+    for (const term of terms) {
+      const { results } = await engine.query(term, {}, []);
+      const urls = (await Promise.all(results.map((hit: Hit) => hit.data()))) as Fragment[];
+      assert.ok(
+        urls.some(({ raw_url }) => raw_url.endsWith(`/${id}/`)),
+        `"${term}" must find ${id}: the record was renamed or withdrawn, or the index no longer carries its aliases`,
+      );
+    }
+  }
 });

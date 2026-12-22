@@ -5,7 +5,7 @@
     "country": "IT"
   },
   "language": "it",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-22",
   "context": [
     "Il catalogo geografico regionale è un punto di partenza per la ricerca, non una prova di competenza amministrativa nella pesca professionale o nell'acquacoltura.",
     "L'acquisto di un peschereccio, la voltura di una licenza e il trasferimento di un impianto di acquacoltura richiedono verifiche indipendenti presso le autorità competenti."
@@ -74,6 +74,39 @@
       "foundBy": "it-vessel-succession",
       "checkedOn": "2026-12-05",
       "resourceId": "it-licenze-pesca-professionale"
+    },
+    {
+      "id": "it-lead-dichiarazione-armatore",
+      "name": "Dichiarare di essere l’armatore di una nave",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-30;327~art265",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "reason": "Letto su Normattiva il 22 dicembre 2026; le note legali consentono la riproduzione citando fonte, carattere non autentico e gratuito.",
+      "foundBy": "it-vessel-succession",
+      "checkedOn": "2026-12-22",
+      "resourceId": "it-dichiarazione-armatore"
+    },
+    {
+      "id": "it-lead-trascrizione-proprieta-nave",
+      "name": "Trascrivere il passaggio di proprietà di una nave",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-30;327~art250",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "reason": "Letto su Normattiva il 22 dicembre 2026; le note legali consentono la riproduzione citando fonte, carattere non autentico e gratuito.",
+      "foundBy": "it-vessel-succession",
+      "checkedOn": "2026-12-22",
+      "resourceId": "it-trascrizione-proprieta-nave"
+    },
+    {
+      "id": "it-lead-subingresso-concessione-demaniale",
+      "name": "Subentrare in una concessione demaniale marittima",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-30;327~art46",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "reason": "Letto su Normattiva il 22 dicembre 2026; le note legali consentono la riproduzione citando fonte, carattere non autentico e gratuito.",
+      "foundBy": "it-vessel-succession",
+      "checkedOn": "2026-12-22",
+      "resourceId": "it-subingresso-concessione-demaniale"
     }
   ],
   "expectedInstruments": [
@@ -117,6 +150,16 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "Ammessa la scheda nazionale del MASAF sulle licenze, sul rinnovo e sul nulla osta per alcune operazioni sulle imbarcazioni."
+    },
+    {
+      "date": "2026-12-22",
+      "by": "RESEARCHER",
+      "summary": "Letti su Normattiva gli articoli 46, 250, 251, 254 e 265 del Codice della navigazione."
+    },
+    {
+      "date": "2026-12-22",
+      "by": "RESEARCHER",
+      "summary": "Letta nella Gazzetta Ufficiale la circolare del 2012 sulle licenze di pesca, aggiunta come fonte della scheda del MASAF. Non è stato verificato se istruzioni successive l’abbiano modificata."
     }
   ]
 }
