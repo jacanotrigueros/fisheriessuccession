@@ -3,7 +3,7 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
-## Unreleased
+## 1.11.0 — 2026-12-23
 
 - Search result excerpts no longer show the country's name in other languages; the site still finds records
   by those words.
