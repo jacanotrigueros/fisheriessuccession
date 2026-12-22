@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "COUNTRY",
+    "country": "DK"
+  },
+  "language": "da",
+  "updatedOn": "2026-12-22",
+  "context": [
+    "Hold fartøjets ejer, fiskerilicensen, kvoteandele, årsmængder og registreringen i Skibsregistret adskilt. Fiskeriet har siden juli 2026 ligget hos Miljøstyrelsen; skibsregistrering hos Søfartsstyrelsen.",
+    "Akvakultur kræver egne godkendelser; dyresundhedsgodkendelsen gives af Fødevarestyrelsen."
+  ],
+  "portals": [
+    {
+      "name": "Miljøstyrelsen",
+      "url": "https://mst.dk/erhverv/fiskeri/erhvervsfiskeri",
+      "what": "Tilladelser, kvoter og regler for erhvervsfiskeriet."
+    },
+    {
+      "name": "Retsinformation",
+      "url": "https://www.retsinformation.dk/",
+      "what": "Love og bekendtgørelser."
+    }
+  ],
+  "openData": [],
+  "queries": [
+    {
+      "id": "dk-vessel",
+      "query": "Danmark erhvervsfiskeri fiskefartøj ejerskifte generationsskifte fiskerilicens",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "dk-aquaculture",
+      "query": "Danmark akvakultur dambrug tilladelse overdragelse ny ejer",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "dk-support",
+      "query": "Danmark hav- fiskeri- og akvakulturprogrammet støtte yngre fiskere førstegangsetablering",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "dk-inland",
+      "query": "Danmark ferskvandsfiskeri fiskeret uddannelse rådgivning erhvervsfisker",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "dk-fiskerilicens-ejerskifte-kilde",
+      "name": "Fiskerilicens, når et fartøj skifter ejer",
+      "url": "https://www.retsinformation.dk/eli/lta/2023/205",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Siden blev læst i en browser, og posten bygger på dens ordlyd.",
+      "foundBy": "dk-vessel",
+      "checkedOn": "2026-12-22",
+      "resourceId": "dk-fiskerilicens-ejerskifte"
+    },
+    {
+      "id": "dk-overdragelse-kvoteandele-kilde",
+      "name": "Overdragelse af årsmængder og kvoteandele",
+      "url": "https://mst.dk/erhverv/fiskeri/erhvervsfiskeri/tilladelser/overdragelse-af-aarsmaengde-og-kvoteandele",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "reason": "Siden blev læst i en browser, og posten bygger på dens ordlyd.",
+      "foundBy": "dk-vessel",
+      "checkedOn": "2026-12-22",
+      "resourceId": "dk-overdragelse-kvoteandele"
+    },
+    {
+      "id": "dk-ejerskifte-skibsregistret-kilde",
+      "name": "Anmeldelse af ejerskifte til Skibsregistret",
+      "url": "https://www.soefartsstyrelsen.dk/syn-and-registrering/skibsregistrering-og-afgift/ejerskifte",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "reason": "Siden blev læst i en browser, og posten bygger på dens ordlyd.",
+      "foundBy": "dk-vessel",
+      "checkedOn": "2026-12-22",
+      "resourceId": "dk-ejerskifte-skibsregistret"
+    },
+    {
+      "id": "dk-foerstegangsetablerede-laanekvoter-kilde",
+      "name": "Låne-FKA og låne-IOK til førstegangsetablerede",
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1440",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Siden blev læst i en browser, og posten bygger på dens ordlyd.",
+      "foundBy": "dk-support",
+      "checkedOn": "2026-12-22",
+      "resourceId": "dk-foerstegangsetablerede-laanekvoter"
+    },
+    {
+      "id": "dk-godkendelse-akvakulturvirksomhed-kilde",
+      "name": "Godkendelse af akvakulturvirksomheder",
+      "url": "https://www.foedevarestyrelsen.dk/dyr/autorisation-godkendelse-registrering-og-tilladelse/registrering-og-godkendelse/godkendelse-af-akvakulturvirksomheder",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Siden blev læst i en browser, og posten bygger på dens ordlyd.",
+      "foundBy": "dk-aquaculture",
+      "checkedOn": "2026-12-22",
+      "resourceId": "dk-godkendelse-akvakulturvirksomhed"
+    }
+  ],
+  "expectedInstruments": [
+    {
+      "id": "dk-expected-1",
+      "name": "Skift af indehaver eller ejer",
+      "lookFor": "Regler og blanketter for, hvordan licens, tilladelse eller registrering går til en ny indehaver.",
+      "kinds": ["POLICY"]
+    },
+    {
+      "id": "dk-expected-2",
+      "name": "Støtte til nye i erhvervet",
+      "lookFor": "Støtte til yngre eller nye fiskere og akvakulturproducenter med åbne eller lukkede runder.",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "dk-expected-3",
+      "name": "Erhvervsuddannelse",
+      "lookFor": "Uddannelser og beviser til erhvervsfiskeri og akvakultur.",
+      "kinds": ["TRAINING"]
+    },
+    {
+      "id": "dk-expected-4",
+      "name": "Rådgivning om generationsskifte",
+      "lookFor": "Rådgivning eller netværk for den, der vil overtage eller overdrage en virksomhed.",
+      "kinds": ["ADVICE", "NETWORK"]
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-22",
+      "by": "CLAUDE (claude-sonnet-5-6)",
+      "summary": "Første gennemgang: fiskeriloven, reguleringsbekendtgørelse 1571/2025 og 1440/2026, kvoteoverdragelse, ejerskifte i Skibsregistret og godkendelse af akvakultur læst i browser. Fiskeafgiftsfondens ordning for yngre fiskere (https://fiskeafgiftsfonden.dk/tilskudsordning-yngre-fiskere/) angiver 31. december 2021 som sidste ansøgningsdag og er ikke optaget. ug.dk var ikke tilgængelig."
+    }
+  ]
+}

@@ -16,8 +16,21 @@ the diff. `master` receives releases only; work in progress is listed under Unre
   carries a call, a figure or news, which calls were live, which records leave a reader question open and what the
   new edition has written.
 
+## 1.9.0 — 2026-12-22
+
+- Let readers leave an optional contact email on the shared report form so that the maintainer can reply or ask for clarification.
+- Add Denmark, with Danish: five national records on the fishing licence at a change of owner, quota transfer,
+  the ship register, loan quotas for first-time established fishers and aquaculture approval, read on 22 December 2026.
+- Slovenian: the interface phrases that named a place with "na območju »…«" now read naturally for the country
+  and for a region.
+- Fix the European page on narrow phones: the member states table no longer lets the whole page scroll sideways.
+- Spain has a page for somebody leaving fishing or aquaculture (`/es/dejar-la-pesca/`): what changes hands, the
+  boat, its operator, the licence, the fishing opportunities and the regional permits, each as the record that
+  says who decides it, and what the page does not cover.
+
 ## 1.8.0 — 2026-12-22
 
+- The edition now holds 89 records, up from 75.
 - Galicia: three records for somebody taking over, on the vessel's exploitation permit when the owner
   changes, handing over a mussel raft concession and the on-foot shellfishing permit.
 - Spain: two national records for somebody taking over a fishing vessel, on reporting the change of owner

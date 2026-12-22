@@ -158,6 +158,10 @@ test("every link inside the site reaches a page the build produced", () => {
       });
     })(PUBLIC),
   );
+  // The open data files are written by their own build step (scripts/export-data.ts), not by a page.
+  for (const name of readdirSync(path.join(DIST, "data"), { recursive: true, encoding: "utf8" })) {
+    if (name.endsWith(".json")) assets.add(`/data/${name.split(path.sep).join("/")}`);
+  }
   for (const { file, html } of pages) {
     for (const [, link] of html.matchAll(/<a\b[^>]*\bhref\s*=\s*["'](\/[^"'#]*)/giu)) {
       // A query narrows what a page shows; it does not name a different page.
@@ -333,7 +337,9 @@ test("a territory never shares a namespace with a page of the site", () => {
 
   for (const [iso, { lang }] of countries) {
     const text = words(lang);
-    const own = new Set([text.aboutSlug, text.reportSlug, SEARCH_SLUGS[iso] ?? "", regionSlug(iso), recordSlug(iso)]);
+    // Spain also has the page for somebody leaving fishing, written in Spanish only.
+    const written = iso === "ES" ? ["dejar-la-pesca"] : [];
+    const own = new Set([text.aboutSlug, text.reportSlug, SEARCH_SLUGS[iso] ?? "", regionSlug(iso), recordSlug(iso), ...written]);
     const published = new Set(
       pages
         .map(({ file }) => file.split(path.sep))
