@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "MT",
+    "region": "hal-lija"
+  },
+  "language": "mt",
+  "updatedOn": "2026-12-22",
+  "context": ["It-territorju huwa unità ġeografika tat-tiftix. Il-kompetenza tal-awtorità tiġi ċċekkjata fis-sorsi."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "mt-hal-lija-vessel",
+      "query": "Ħal Lija sajd kummerċjali bastiment bidla ta’ sid liċenzja",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "mt-hal-lija-aquaculture",
+      "query": "Ħal Lija akkwakultura permess trasferiment",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "mt-hal-lija-support",
+      "query": "Ħal Lija għajnuna sajd akkwakultura imprendituri żgħażagħ",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "mt-hal-lija-inland",
+      "query": "Ħal Lija sajjieda taħriġ parir suċċessjoni",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-22",
+      "by": "CLAUDE",
+      "summary": "Tħejjiet l-istruttura ġeografika u l-mistoqsijiet tat-tiftix. Is-sorsi ta’ dan it-territorju ma nqrawx."
+    }
+  ]
+}

@@ -212,6 +212,17 @@ export const kindBlurb = vocabulary<Resource["kind"]>({
     OFFICIAL_PORTAL: "Portaluri oficiale care reunesc informații și proceduri.",
     OTHER: "Alte surse despre schimbul de generații în pescuit și acvacultură.",
   },
+  mt: {
+    FINANCIAL_SUPPORT: "Għajnuna, primjums u self biex jiġu ffinanzjati s-sajd kummerċjali u l-akkwakultura.",
+    LAND_BANK: "Reġistri u listi.",
+    SUCCESSION_SERVICE: "Servizzi li jispjegaw il-proċeduri tat-trasferiment fis-sajd u fl-akkwakultura.",
+    TRAINING: "Korsijiet u taħriġ li jagħtu l-kwalifika meħtieġa.",
+    ADVICE: "Informazzjoni u kuntatti għal min irid jibda jew jieħu f’idejh attività ta’ sajd jew ta’ akkwakultura.",
+    NETWORK: "Netwerks u ftehimiet lokali għas-suċċessjoni.",
+    POLICY: "Regoli u strateġiji uffiċjali dwar is-suċċessjoni.",
+    OFFICIAL_PORTAL: "Portali uffiċjali li jiġbru informazzjoni u proċeduri.",
+    OTHER: "Sorsi oħra dwar is-suċċessjoni fis-sajd u fl-akkwakultura.",
+  },
   lt: {
     FINANCIAL_SUPPORT: "Parama, išmokos ir paskolos verslinei žvejybai ir akvakultūrai finansuoti.",
     LAND_BANK: "Registrai ir sąrašai.",
@@ -424,6 +435,17 @@ export const kindLabel = vocabulary<Resource["kind"]>({
     NETWORK: "Rețea",
     OTHER: "Altele",
   },
+  mt: {
+    LAND_BANK: "Reġistru jew lista",
+    SUCCESSION_SERVICE: "Servizz ta’ appoġġ għas-suċċessjoni",
+    FINANCIAL_SUPPORT: "Għajnuna finanzjarja",
+    TRAINING: "Taħriġ",
+    ADVICE: "Parir",
+    OFFICIAL_PORTAL: "Portal uffiċjali",
+    POLICY: "Regoli",
+    NETWORK: "Netwerk",
+    OTHER: "Oħrajn",
+  },
   lt: {
     LAND_BANK: "Registras ar sąrašas",
     SUCCESSION_SERVICE: "Pagalba perimant veiklą",
@@ -576,6 +598,13 @@ export const stateLabel = vocabulary<Resource["status"]>({
     DISCONTINUED: "Încetat",
     UNKNOWN: "Statut neconfirmat",
   },
+  mt: {
+    ACTIVE: "Sors attiv",
+    ANNOUNCED_NOT_OPERATING: "Imħabbar, għadu ma jaħdimx",
+    HISTORICAL: "Sors storiku",
+    DISCONTINUED: "Imwaqqaf",
+    UNKNOWN: "Status mhux ikkonfermat",
+  },
   lt: {
     ACTIVE: "Veikiantis šaltinis",
     ANNOUNCED_NOT_OPERATING: "Paskelbta, dar neveikia",
@@ -713,6 +742,13 @@ export const reachLabel = vocabulary<Scope["level"]>({
     SUBREGIONAL: "Subregional",
     LOCAL: "Local",
   },
+  mt: {
+    EU: "Unjoni Ewropea",
+    NATIONAL: "Nazzjonali",
+    REGIONAL: "Reġjonali",
+    SUBREGIONAL: "Subreġjonali",
+    LOCAL: "Lokali",
+  },
   lt: {
     EU: "Europos Sąjunga",
     NATIONAL: "Šalies",
@@ -817,6 +853,11 @@ export const coverageLabel = vocabulary<EditionSnapshot["coverage"]["status"]>({
     NOT_STARTED: "Încă necercetat",
     PARTIAL: "Nu toate sursele au fost verificate",
     SEARCHED: "Căutare documentată efectuată",
+  },
+  mt: {
+    NOT_STARTED: "Għadha ma saritx riċerka",
+    PARTIAL: "Mhux is-sorsi kollha ġew iċċekkjati",
+    SEARCHED: "Sar tiftix dokumentat",
   },
   lt: {
     NOT_STARTED: "Dar netirta",
@@ -949,6 +990,13 @@ export const operatorTypeLabel = vocabulary<Resource["operatorType"]>({
     MIXED: "Participanți publici și privați",
     UNKNOWN: "Sursele nu precizează",
   },
+  mt: {
+    PUBLIC: "Awtorità pubblika",
+    NONPROFIT: "Organizzazzjoni mingħajr skop ta’ qligħ",
+    PRIVATE: "Kumpanija privata",
+    MIXED: "Parteċipanti pubbliċi u privati",
+    UNKNOWN: "Is-sorsi ma jindikawx",
+  },
   lt: {
     PUBLIC: "Viešoji institucija",
     NONPROFIT: "Pelno nesiekianti organizacija",
@@ -1068,6 +1116,12 @@ export const costLabel = vocabulary<NonNullable<Resource["accessCostType"]>>({
     FEE_REQUIRED: "Se percepe o taxă",
     NOT_APPLICABLE: "Nu se aplică",
     UNKNOWN: "Nedocumentat",
+  },
+  mt: {
+    FREE: "Bla ħlas",
+    FEE_REQUIRED: "Bi ħlas",
+    NOT_APPLICABLE: "Mhux applikabbli",
+    UNKNOWN: "Mhux dokumentat",
   },
   lt: {
     FREE: "Nemokamai",
@@ -1201,6 +1255,13 @@ export const instrumentLabel = vocabulary<NonNullable<Resource["instrumentType"]
     GUARANTEE: "Garanție",
     INTEREST_SUBSIDY: "Subvenție pentru dobândă",
     OTHER: "Altele",
+  },
+  mt: {
+    GRANT: "Għotja",
+    LOAN: "Self",
+    GUARANTEE: "Garanzija",
+    INTEREST_SUBSIDY: "Sussidju fuq l-imgħax",
+    OTHER: "Oħrajn",
   },
   lt: {
     GRANT: "Negrąžinamoji parama",
@@ -1354,6 +1415,14 @@ export const purposeLabel = vocabulary<NonNullable<Resource["purposes"]>[number]
     RETIREMENT_SUCCESSION: "Pensionare și succesiune",
     OTHER: "Altele",
   },
+  mt: {
+    FIRST_ESTABLISHMENT: "Bidu tal-attività",
+    INVESTMENT: "Investiment",
+    LAND_ACQUISITION: "Akkwist ta’ assi",
+    TRANSFER: "Trasferiment",
+    RETIREMENT_SUCCESSION: "Irtirar u suċċessjoni",
+    OTHER: "Oħrajn",
+  },
   lt: {
     FIRST_ESTABLISHMENT: "Veiklos pradžia",
     INVESTMENT: "Investicija",
@@ -1444,6 +1513,10 @@ export const assetLabel = vocabulary<NonNullable<Resource["assetTypes"]>[number]
   ro: {
     PLOTS: "Terenuri",
     WHOLE_HOLDINGS: "Exploatații întregi",
+  },
+  mt: {
+    PLOTS: "Biċċiet ta’ art",
+    WHOLE_HOLDINGS: "Impriżi sħaħ",
   },
   lt: {
     PLOTS: "Žemės sklypai",
@@ -1539,6 +1612,11 @@ export const sectorLabel = vocabulary<NonNullable<Resource["sectors"]>[number]>(
     AGRICULTURE: "Agricultură",
     LIVESTOCK: "Creșterea animalelor",
     FORESTRY: "Silvicultură",
+  },
+  mt: {
+    AGRICULTURE: "Agrikoltura",
+    LIVESTOCK: "Trobbija tal-bhejjem",
+    FORESTRY: "Forestrija",
   },
   lt: {
     AGRICULTURE: "Žemės ūkis",
@@ -1653,6 +1731,12 @@ export const formatLabel = vocabulary<NonNullable<Resource["trainingFormats"]>[n
     ONLINE: "Online",
     HYBRID: "Mixt",
     OTHER: "Altele",
+  },
+  mt: {
+    IN_PERSON: "Wiċċ imb wiċċ",
+    ONLINE: "Online",
+    HYBRID: "Imħallat",
+    OTHER: "Oħrajn",
   },
   lt: {
     IN_PERSON: "Kontaktiniu būdu",
@@ -1828,6 +1912,15 @@ export const profileLabel = vocabulary<NonNullable<Resource["targetProfiles"]>[n
     LAND_SEEKER: "Persoană care caută bunuri",
     GENERAL: "Toți",
   },
+  mt: {
+    YOUNG_FARMER: "Imprenditur żagħżugħ",
+    NEW_ENTRANT: "Imprenditur ġdid jew futur",
+    SUCCESSOR: "Suċċessur",
+    TRANSFEROR: "Min jittrasferixxi",
+    LANDOWNER: "Sid",
+    LAND_SEEKER: "Min qed ifittex assi",
+    GENERAL: "Kulħadd",
+  },
   lt: {
     YOUNG_FARMER: "Jaunas verslininkas",
     NEW_ENTRANT: "Naujas ar būsimas verslininkas",
@@ -1895,6 +1988,7 @@ const anyoneElse = vocabulary<"else">({
   et: { else: "kõik teised" },
   bg: { else: "всички останали" },
   ro: { else: "toți ceilalți" },
+  mt: { else: "l-oħrajn kollha" },
   lt: { else: "visi kiti" },
   lv: { else: "visi pārējie" },
   sl: { else: "vsi drugi" },
@@ -2017,6 +2111,12 @@ export const callStateLabel = vocabulary<Call["state"]>({
     CLOSED: "Închis",
     NOT_PUBLISHED: "Nepublicat",
   },
+  mt: {
+    UPCOMING: "Ġejja",
+    OPEN: "Miftuħa",
+    CLOSED: "Magħluqa",
+    NOT_PUBLISHED: "Mhux ippubblikata",
+  },
   lt: {
     UPCOMING: "Numatomas",
     OPEN: "Atviras",
@@ -2104,6 +2204,7 @@ export const channelLabel = vocabulary<ContactPoint["channel"]>({
   et: { EMAIL: "E-post", PHONE: "Telefon", FORM: "Vorm", OFFICE: "Kontor" },
   bg: { EMAIL: "Имейл", PHONE: "Телефон", FORM: "Формуляр", OFFICE: "Офис" },
   ro: { EMAIL: "E-mail", PHONE: "Telefon", FORM: "Formular", OFFICE: "Birou" },
+  mt: { EMAIL: "Email", PHONE: "Telefon", FORM: "Formola", OFFICE: "Uffiċċju" },
   lt: { EMAIL: "El. paštas", PHONE: "Telefonas", FORM: "Forma", OFFICE: "Biuras" },
   lv: { EMAIL: "E-pasts", PHONE: "Tālrunis", FORM: "Veidlapa", OFFICE: "Birojs" },
   sl: { EMAIL: "E-pošta", PHONE: "Telefon", FORM: "Obrazec", OFFICE: "Pisarna" },
@@ -2286,6 +2387,17 @@ export const newsTypeLabel = vocabulary<NewsItem["type"]>({
     DISCONTINUATION: "Încetare",
     FIGURE: "Cifră publicată",
     OTHER: "Eveniment",
+  },
+  mt: {
+    ANNOUNCEMENT: "Avviż",
+    LAUNCH: "Tnedija",
+    CALL_OPENED: "Ftuħ tal-applikazzjonijiet",
+    CALL_CLOSED: "Għeluq tal-applikazzjonijiet",
+    LAW_OR_REGULATION: "Liġi ppubblikata",
+    CHANGE: "Bidla",
+    DISCONTINUATION: "Waqfien",
+    FIGURE: "Ċifra ppubblikata",
+    OTHER: "Avveniment",
   },
   lt: {
     ANNOUNCEMENT: "Pranešimas",
@@ -2483,6 +2595,16 @@ const UNITS = countedVocabulary<Metric["unit"]>({
     PEOPLE: ["persoană", "persoane"],
     HOURS: ["oră", "ore"],
   },
+  mt: {
+    EUR: ["ewro", "ewro", "ewro"],
+    HECTARES: ["ettaru", "ettari", "ettaru"],
+    PARCELS: ["biċċa art", "biċċiet art", "biċċa art"],
+    OFFERS: ["offerta", "offerti", "offerta"],
+    PROPERTIES: ["proprjetà", "proprjetajiet", "proprjetà"],
+    HOLDINGS: ["impriża", "impriżi", "impriża"],
+    PEOPLE: ["persuna", "persuni", "persuna"],
+    HOURS: ["siegħa", "sigħat", "siegħa"],
+  },
   lt: {
     EUR: ["euras", "eurai", "eurų"],
     HECTARES: ["hektaras", "hektarai", "hektarų"],
@@ -2550,6 +2672,7 @@ const LANGUAGE_NAMES = {
     bg: "Bulgarian",
     lv: "Latvian",
     lt: "Lithuanian",
+    mt: "Maltese",
   },
   es: {
     ro: "rumano",
@@ -2576,6 +2699,7 @@ const LANGUAGE_NAMES = {
     bg: "búlgaro",
     lv: "letón",
     lt: "lituano",
+    mt: "maltés",
   },
   pt: {
     ro: "romeno",
@@ -2602,6 +2726,7 @@ const LANGUAGE_NAMES = {
     bg: "búlgaro",
     lv: "letão",
     lt: "lituano",
+    mt: "maltês",
   },
   it: {
     ro: "rumeno",
@@ -2628,6 +2753,7 @@ const LANGUAGE_NAMES = {
     bg: "bulgaro",
     lv: "lettone",
     lt: "lituano",
+    mt: "maltese",
   },
   nl: {
     ro: "Roemeens",
@@ -2654,6 +2780,7 @@ const LANGUAGE_NAMES = {
     bg: "Bulgaars",
     lv: "Lets",
     lt: "Litouws",
+    mt: "Maltees",
   },
   de: {
     ro: "Rumänisch",
@@ -2680,6 +2807,7 @@ const LANGUAGE_NAMES = {
     bg: "Bulgarisch",
     lv: "Lettisch",
     lt: "Litauisch",
+    mt: "Maltesisch",
   },
   fr: {
     ro: "roumain",
@@ -2706,6 +2834,7 @@ const LANGUAGE_NAMES = {
     bg: "bulgare",
     lv: "letton",
     lt: "lituanien",
+    mt: "maltais",
   },
   pl: {
     ro: "rumuński",
@@ -2732,6 +2861,7 @@ const LANGUAGE_NAMES = {
     bg: "bułgarski",
     lv: "łotewski",
     lt: "litewski",
+    mt: "maltański",
   },
   fi: {
     ro: "romania",
@@ -2758,6 +2888,7 @@ const LANGUAGE_NAMES = {
     bg: "bulgaria",
     lv: "latvia",
     lt: "liettua",
+    mt: "malta",
   },
   el: {
     ro: "ρουμανικά",
@@ -2784,6 +2915,7 @@ const LANGUAGE_NAMES = {
     bg: "βουλγαρικά",
     lv: "λετονικά",
     lt: "λιθουανικά",
+    mt: "μαλτέζικα",
   },
   hr: {
     ro: "rumunjski",
@@ -2810,6 +2942,7 @@ const LANGUAGE_NAMES = {
     bg: "bugarski",
     lv: "latvijski",
     lt: "litavski",
+    mt: "malteški",
   },
   sv: {
     ro: "rumänska",
@@ -2836,6 +2969,7 @@ const LANGUAGE_NAMES = {
     bg: "bulgariska",
     lv: "lettiska",
     lt: "litauiska",
+    mt: "maltesiska",
   },
   da: {
     ro: "rumænsk",
@@ -2862,6 +2996,7 @@ const LANGUAGE_NAMES = {
     bg: "bulgarsk",
     lv: "lettisk",
     lt: "litauisk",
+    mt: "maltesisk",
   },
   et: {
     ro: "rumeenia",
@@ -2888,6 +3023,7 @@ const LANGUAGE_NAMES = {
     bg: "bulgaaria",
     lv: "läti",
     lt: "leedu",
+    mt: "malta",
   },
   bg: {
     ro: "румънски",
@@ -2914,6 +3050,7 @@ const LANGUAGE_NAMES = {
     bg: "български",
     lv: "латвийски",
     lt: "литовски",
+    mt: "малтийски",
   },
   ro: {
     ro: "română",
@@ -2940,6 +3077,7 @@ const LANGUAGE_NAMES = {
     bg: "bulgară",
     lv: "letonă",
     lt: "lituaniană",
+    mt: "malteză",
   },
   sl: {
     ro: "Romunščina",
@@ -2966,6 +3104,7 @@ const LANGUAGE_NAMES = {
     bg: "bolgarščina",
     lv: "latvijščina",
     lt: "litovščina",
+    mt: "malteščina",
   },
   lv: {
     lv: "latviešu",
@@ -2992,6 +3131,7 @@ const LANGUAGE_NAMES = {
     et: "igauņu",
     bg: "bulgāru",
     lt: "lietuviešu",
+    mt: "maltiešu",
   },
   lt: {
     lt: "lietuvių",
@@ -3018,6 +3158,34 @@ const LANGUAGE_NAMES = {
     da: "danų",
     et: "estų",
     bg: "bulgarų",
+    mt: "maltiečių",
+  },
+  mt: {
+    mt: "Malti",
+    lt: "Litwan",
+    lv: "Latvjan",
+    ro: "Rumen",
+    hu: "Ungeriż",
+    ca: "Katalan",
+    de: "Ġermaniż",
+    en: "Ingliż",
+    es: "Spanjol",
+    eu: "Bask",
+    fr: "Franċiż",
+    gl: "Galizjan",
+    it: "Taljan",
+    nl: "Olandiż",
+    pt: "Portugiż",
+    el: "Grieg",
+    pl: "Pollakk",
+    hr: "Kroat",
+    ga: "Irlandiż",
+    fi: "Finlandiż",
+    sv: "Svediż",
+    sl: "Sloven",
+    da: "Daniż",
+    et: "Estonjan",
+    bg: "Bulgaru",
   },
 } as const satisfies Record<Language, Record<string, string>>;
 

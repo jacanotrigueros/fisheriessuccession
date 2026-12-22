@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "COUNTRY",
+    "country": "MT"
+  },
+  "language": "mt",
+  "updatedOn": "2026-12-22",
+  "context": [
+    "Iddistingwi s-sjieda tal-bastiment, ir-reġistrazzjoni, il-liċenzja tas-sajd u l-permess tal-irmiġġ.",
+    "Il-permess tal-akkwakultura mhuwiex il-permess ambjentali."
+  ],
+  "portals": [
+    {
+      "name": "legislation.mt",
+      "url": "https://legislation.mt/",
+      "what": "Il-liġijiet ta’ Malta."
+    }
+  ],
+  "openData": [],
+  "queries": [
+    {
+      "id": "mt-vessel",
+      "query": "Malta sajd kummerċjali bastiment bidla ta’ sid liċenzja",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "mt-aquaculture",
+      "query": "Malta akkwakultura permess trasferiment",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "mt-support",
+      "query": "Malta għajnuna sajd akkwakultura imprendituri żgħażagħ",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "mt-inland",
+      "query": "Malta sajjieda taħriġ parir suċċessjoni",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "mt-permess-akkwakultura-trasferiment-sors",
+      "name": "Trasferiment ta’ permess għall-akkwakultura",
+      "url": "https://legislation.mt/eli/cap/425/mlt",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "It-test tal-liġi nqara fil-browser u l-iskeda hija bbażata fuqu.",
+      "foundBy": "mt-aquaculture",
+      "checkedOn": "2026-12-22",
+      "resourceId": "mt-permess-akkwakultura-trasferiment"
+    },
+    {
+      "id": "mt-licenzja-sajd-trasferiment-familja-sors",
+      "name": "Trasferiment tal-liċenzja tas-sajd lil axxendent jew dixxendent",
+      "url": "https://legislation.mt/eli/sl/425.7/mlt",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "It-test tal-liġi nqara fil-browser u l-iskeda hija bbażata fuqu.",
+      "foundBy": "mt-vessel",
+      "checkedOn": "2026-12-22",
+      "resourceId": "mt-licenzja-sajd-trasferiment-familja"
+    },
+    {
+      "id": "mt-registru-bastimenti-sajd-sors",
+      "name": "Reġistru tal-bastimenti tas-sajd lokali",
+      "url": "https://legislation.mt/eli/cap/425/mlt",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "It-test tal-liġi nqara fil-browser u l-iskeda hija bbażata fuqu.",
+      "foundBy": "mt-vessel",
+      "checkedOn": "2026-12-22",
+      "resourceId": "mt-registru-bastimenti-sajd"
+    }
+  ],
+  "expectedInstruments": [
+    {
+      "id": "mt-expected-1",
+      "name": "Wirt tal-liċenzja",
+      "lookFor": "Ir-regoli dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.",
+      "kinds": ["POLICY"]
+    },
+    {
+      "id": "mt-expected-2",
+      "name": "Għajnuna għal min jibda",
+      "lookFor": "Sejħiet għall-ewwel bastiment u għal sajjieda żgħażagħ, miftuħa jew magħluqa (fondi.eu).",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "mt-expected-3",
+      "name": "Parir dwar is-suċċessjoni",
+      "lookFor": "Servizz ta’ parir jew netwerk għal min jieħu f’idejh jew jgħaddi attività.",
+      "kinds": ["ADVICE", "NETWORK"]
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-22",
+      "by": "CLAUDE (claude-sonnet-5-6)",
+      "summary": "L-ewwel reviżjoni: il-Kap. 425 u l-L.S. 425.07 nqraw fuq legislation.mt."
+    }
+  ]
+}
