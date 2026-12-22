@@ -6,6 +6,7 @@
  */
 import { Icon } from "astro-icon/components";
 import indicators from "../../../data/insights/european-aquatic-2024.json";
+import { currentEdition } from "../lib/corpus.ts";
 import { ICON } from "../lib/icons.ts";
 import Fold from "./Fold.astro";
 
@@ -56,9 +57,9 @@ const columns = [
 const europe = memberStates.europe;
 /** A member state this site covers links to its own page; the others are plain names. */
 const covered = new Set(
-  Object.keys(import.meta.glob("../../../data/editions/2026/countries/*.json")).map((file) =>
-    file.replace(/^.*\/(\w+)\.json$/u, "$1").toUpperCase(),
-  ),
+  Object.keys(import.meta.glob("../../../data/editions/*/countries/*.json"))
+    .filter((file) => file.includes(`/editions/${currentEdition}/countries/`))
+    .map((file) => file.replace(/^.*\/(\w+)\.json$/u, "$1").toUpperCase()),
 );
 const noValue = (label: string) => `<span aria-hidden="true">—</span><span class="sr-only">${label}</span>`;
 ---

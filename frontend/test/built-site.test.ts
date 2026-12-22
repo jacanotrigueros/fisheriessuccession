@@ -10,6 +10,7 @@ import { goatCounterEndpoint } from "../goatcounter.config.mjs";
 import { reportEndpoint } from "../reporting.config.mjs";
 import { siteUrl } from "../site.config.mjs";
 import { recordSlug, regionSlug, searchPath, SEARCH_SLUGS } from "../public/search-scope.js";
+import { CURRENT_EDITION } from "../../src/editions.ts";
 import { publicJurisdictions, published } from "./public-corpus.ts";
 import { words } from "../src/lib/words.ts";
 
@@ -259,9 +260,7 @@ test("the complete, localized footer is shared by every built page", () => {
  * every quote was found again on the official page.
  */
 test("a record shows its plan code and the act it rests on, labelled in the page's language", () => {
-  const editions = readdirSync(path.join(REPOSITORY, "data", "editions"))
-    .toSorted()
-    .toReversed();
+  const editions = [CURRENT_EDITION];
   const files = readdirSync(path.join(REPOSITORY, "data", "editions", editions[0]!), { recursive: true, encoding: "utf8" })
     .filter((file) => file.endsWith(".json"))
     .map(
@@ -297,9 +296,7 @@ test("a record shows its plan code and the act it rests on, labelled in the page
 });
 
 test("a measure and the records that apply it link to each other, so neither page stands alone", () => {
-  const editions = readdirSync(path.join(REPOSITORY, "data", "editions"))
-    .toSorted()
-    .toReversed();
+  const editions = [CURRENT_EDITION];
   const links = readdirSync(path.join(REPOSITORY, "data", "editions", editions[0]!), { recursive: true, encoding: "utf8" })
     .filter((file) => file.endsWith(".json"))
     .flatMap((file) => {

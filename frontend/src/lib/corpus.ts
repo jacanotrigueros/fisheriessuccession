@@ -31,7 +31,7 @@ import { publicSnapshots } from "./publication.ts";
 const fromRepository = <T>(file: string): Promise<T> =>
   import(/* @vite-ignore */ pathToFileURL(path.join(__REPOSITORY_ROOT__, file)).href) as Promise<T>;
 
-const { loadSnapshots } = await fromRepository<typeof import("../../../src/editions.ts")>("src/editions.ts");
+const { CURRENT_EDITION, loadSnapshots } = await fromRepository<typeof import("../../../src/editions.ts")>("src/editions.ts");
 const { loadTerritories } = await fromRepository<typeof import("../../../src/territories.ts")>("src/territories.ts");
 const {
   ancestorLayers,
@@ -61,8 +61,15 @@ const all: Territory[] = publicSnapshots(loaded.snapshots).map(({ file, data }) 
 /** The editions this repository holds, newest first, read from the paths rather than from a list. */
 export const editions: string[] = [...new Set(all.map(({ file }) => file.slice(0, 4)))].toSorted().toReversed();
 
-/** The edition the site publishes as current, which is simply the newest one there is. */
-export const currentEdition: string = editions[0] ?? "";
+/**
+ * The edition the site publishes as current: the one `src/editions.ts` declares, not the newest folder,
+ * so an edition being written ahead of its publication cannot replace the site (decisions/101). A
+ * declaration with no files behind it stops the build rather than publishing an empty site.
+ */
+export const currentEdition: string = CURRENT_EDITION;
+if (!editions.includes(currentEdition)) {
+  throw new Error(`the declared current edition ${currentEdition} has no public files under data/editions/`);
+}
 
 export const territoriesOf = (edition = currentEdition): Territory[] => all.filter(({ file }) => file.startsWith(`${edition}/`));
 
