@@ -5,6 +5,7 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 
 ## Unreleased
 
+- Let readers leave an optional contact email on the shared report form so that the maintainer can reply or ask for clarification.
 - Add Denmark, with Danish: five national records on the fishing licence at a change of owner, quota transfer,
   the ship register, loan quotas for first-time established fishers and aquaculture approval, read on 22 December 2026.
 - Slovenian: the interface phrases that named a place with "na območju »…«" now read naturally for the country
