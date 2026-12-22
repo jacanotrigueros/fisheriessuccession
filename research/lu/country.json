@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "COUNTRY",
+    "country": "LU"
+  },
+  "language": "fr",
+  "updatedOn": "2026-12-22",
+  "context": [
+    "Pays sans littoral : ni pêche maritime ni flotte de pêche.",
+    "La pêche de loisir est hors champ. Les aides agricoles ne s’appliquent pas à l’aquaculture sauf si le texte la nomme.",
+    "Le portail data.legilux.public.lu met les textes à disposition sous licence CC BY 4.0. Les conditions de Guichet.lu et d’emwelt.lu ne permettent pas la reproduction ; ces sites ne sont pas cités."
+  ],
+  "portals": [
+    {
+      "name": "Legilux",
+      "url": "https://legilux.public.lu/",
+      "what": "Journal officiel du Grand-Duché de Luxembourg."
+    }
+  ],
+  "openData": [],
+  "queries": [
+    {
+      "id": "lu-vessel",
+      "query": "Luxembourg pêche professionnelle eaux intérieures reprise",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "lu-aquaculture",
+      "query": "Luxembourg pisciculture autorisation reprise d’exploitation",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "lu-support",
+      "query": "Luxembourg aide aquaculture nouveaux aquaculteurs",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "lu-inland",
+      "query": "Luxembourg aquaculture formation conseil",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "lu-aide-aquaculture-recirculation-texte",
+      "name": "Aide à l’aquaculture en circuit fermé",
+      "url": "https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2023/08/02/a489/consolide/20261128/fr/html/eli-etat-leg-loi-2023-08-02-a489-consolide-20261128-fr-html.html",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "reason": "Le texte officiel a été lu dans un navigateur et la fiche s’appuie sur lui.",
+      "foundBy": "lu-support",
+      "checkedOn": "2026-12-22",
+      "resourceId": "lu-aide-aquaculture-recirculation"
+    },
+    {
+      "id": "lu-pisciculture-etablissement-classe-texte",
+      "name": "Pisciculture et réglementation des établissements classés",
+      "url": "https://data.legilux.public.lu/filestore/eli/etat/leg/rgd/2019/03/07/a166/jo/fr/html/eli-etat-leg-rgd-2019-03-07-a166-jo-fr-html.html",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Le texte officiel a été lu dans un navigateur et la fiche s’appuie sur lui.",
+      "foundBy": "lu-aquaculture",
+      "checkedOn": "2026-12-22",
+      "resourceId": "lu-pisciculture-etablissement-classe"
+    },
+    {
+      "id": "lu-autorisation-eau-aquaculture-texte",
+      "name": "Autorisation de prélèvement et de déversement d’eau",
+      "url": "https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2008/12/19/n17/consolide/20260101/fr/html/eli-etat-leg-loi-2008-12-19-n17-consolide-20260101-fr-html.html",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Le texte officiel a été lu dans un navigateur et la fiche s’appuie sur lui.",
+      "foundBy": "lu-aquaculture",
+      "checkedOn": "2026-12-22",
+      "resourceId": "lu-autorisation-eau-aquaculture"
+    }
+  ],
+  "expectedInstruments": [
+    {
+      "id": "lu-expected-1",
+      "name": "Changement d’exploitant",
+      "lookFor": "Règle sur le sort des autorisations quand une exploitation aquacole change de mains.",
+      "kinds": ["POLICY"]
+    },
+    {
+      "id": "lu-expected-2",
+      "name": "Règlement d’exécution de l’aide",
+      "lookFor": "Conditions et demande de l’aide à l’aquaculture prévue par la loi du 2 août 2023.",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "lu-expected-3",
+      "name": "Pêche professionnelle",
+      "lookFor": "Existence et transmission d’un droit de pêche professionnelle dans les eaux intérieures.",
+      "kinds": ["POLICY"]
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-22",
+      "by": "CLAUDE (claude-sonnet-5-6)",
+      "summary": "Première revue des actes officiels sur l’aquaculture."
+    }
+  ]
+}

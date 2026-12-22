@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "LU",
+    "region": "echternach"
+  },
+  "language": "fr",
+  "updatedOn": "2026-12-22",
+  "context": ["Le canton est une unité géographique de recherche. La compétence de l’autorité se vérifie dans les sources."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "lu-echternach-vessel",
+      "query": "Echternach pêche professionnelle eaux intérieures reprise",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "lu-echternach-aquaculture",
+      "query": "Echternach pisciculture autorisation reprise d’exploitation",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "lu-echternach-support",
+      "query": "Echternach aide aquaculture nouveaux aquaculteurs",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "lu-echternach-inland",
+      "query": "Echternach aquaculture formation conseil",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-22",
+      "by": "CLAUDE",
+      "summary": "Structure géographique et requêtes préparées. Aucune source propre à ce canton n’a été lue."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "LU",
+    "region": "redange"
+  },
+  "language": "fr",
+  "updatedOn": "2026-12-22",
+  "context": ["Le canton est une unité géographique de recherche. La compétence de l’autorité se vérifie dans les sources."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "lu-redange-vessel",
+      "query": "Redange pêche professionnelle eaux intérieures reprise",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "lu-redange-aquaculture",
+      "query": "Redange pisciculture autorisation reprise d’exploitation",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "lu-redange-support",
+      "query": "Redange aide aquaculture nouveaux aquaculteurs",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "lu-redange-inland",
+      "query": "Redange aquaculture formation conseil",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-22",
+      "by": "CLAUDE",
+      "summary": "Structure géographique et requêtes préparées. Aucune source propre à ce canton n’a été lue."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "LU",
+    "region": "vianden"
+  },
+  "language": "fr",
+  "updatedOn": "2026-12-22",
+  "context": ["Le canton est une unité géographique de recherche. La compétence de l’autorité se vérifie dans les sources."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "lu-vianden-vessel",
+      "query": "Vianden pêche professionnelle eaux intérieures reprise",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "lu-vianden-aquaculture",
+      "query": "Vianden pisciculture autorisation reprise d’exploitation",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "lu-vianden-support",
+      "query": "Vianden aide aquaculture nouveaux aquaculteurs",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "lu-vianden-inland",
+      "query": "Vianden aquaculture formation conseil",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-22",
+      "by": "CLAUDE",
+      "summary": "Structure géographique et requêtes préparées. Aucune source propre à ce canton n’a été lue."
+    }
+  ]
+}
