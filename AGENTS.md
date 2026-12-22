@@ -32,7 +32,8 @@ A country enters the catalogue, `research/` and the edition together, when it ha
 - Quotes stay in their source's language (Galician for Xunta pages) and stay short; facts are written
   in the edition's own words.
 - No prices, eligibility verdicts, advice, case handling, matching, vessel or job listings, and no
-  personal data.
+  personal data in published records. The report form may accept a voluntary reply email, only for
+  replying to or clarifying the report; never publish it or send it to analytics.
 
 ## Site rules
 
