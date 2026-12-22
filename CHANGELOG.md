@@ -5,6 +5,9 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 
 ## Unreleased
 
+- Add Romania, with Romanian, its forty-one counties and Bucharest: four national records on the commercial fishing
+  licence when a vessel changes owner, the fishing vessel file, the commercial fishing permit and the aquaculture
+  licence when its holder changes, read on 22 December 2026.
 - Add Bulgaria, with Bulgarian and its twenty-eight provinces: four national records on registering a fishing
   vessel, the right to use a fish resource, aquaculture registration and the commercial fishing certificate, read
   on 22 December 2026.

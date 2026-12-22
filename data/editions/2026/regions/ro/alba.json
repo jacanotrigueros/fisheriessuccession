@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "regional-snapshot",
+  "edition": "2026",
+  "country": "RO",
+  "region": "alba",
+  "officialName": "Județul Alba",
+  "published": "2026-12-22",
+  "summary": "Sursele pentru acest teritoriu nu au fost încă citite (Județul Alba). Consultați informațiile naționale pentru România.",
+  "coverage": {
+    "status": "NOT_STARTED",
+    "note": "Nu s-a făcut nicio căutare pentru acest teritoriu.",
+    "methods": []
+  },
+  "metadata": {
+    "language": "ro",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "catalogue",
+        "tool": "OTHER",
+        "model": "Territorial catalogue",
+        "promptVersion": "1.0.0"
+      }
+    ]
+  },
+  "resources": [],
+  "news": [],
+  "limitations": []
+}

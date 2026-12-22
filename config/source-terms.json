@@ -1282,6 +1282,31 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "anpa.ro",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.anpa.ro/?page_id=329",
+      "readOn": "2026-12-22",
+      "finding": "The fisheries agency's footer carries a bare copyright line and no terms page is linked; it states no terms on reuse.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "legislatie.just.ro",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://legislatie.just.ro/Public/Termeni",
+      "readOn": "2026-12-22",
+      "finding": "The portal's terms say official legislative texts have no copyright protection under Law no. 8/1996 and that legal texts may be reused; consolidated versions are unofficial.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      },
+      "quote": "textele oficiale de natură legislativă nu beneficiază de protecţia legală a dreptului de autor"
     }
   ]
 }

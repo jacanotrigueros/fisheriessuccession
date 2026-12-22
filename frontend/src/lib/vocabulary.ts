@@ -201,6 +201,17 @@ export const kindBlurb = vocabulary<Resource["kind"]>({
     OFFICIAL_PORTAL: "Официални портали, които събират информация и процедури.",
     OTHER: "Други източници за приемствеността в риболова и аквакултурите.",
   },
+  ro: {
+    FINANCIAL_SUPPORT: "Ajutoare, prime și împrumuturi pentru finanțarea pescuitului comercial și a acvaculturii.",
+    LAND_BANK: "Registre și liste.",
+    SUCCESSION_SERVICE: "Servicii care explică procedurile de transfer în pescuit și acvacultură.",
+    TRAINING: "Cursuri și formare care oferă o calificare cerută.",
+    ADVICE: "Informații și contacte pentru cine vrea să înceapă sau să preia o activitate de pescuit ori de acvacultură.",
+    NETWORK: "Rețele și acorduri locale pentru schimbul de generații.",
+    POLICY: "Reguli și strategii oficiale privind schimbul de generații.",
+    OFFICIAL_PORTAL: "Portaluri oficiale care reunesc informații și proceduri.",
+    OTHER: "Alte surse despre schimbul de generații în pescuit și acvacultură.",
+  },
   sl: {
     FINANCIAL_SUPPORT: "Nepovratna sredstva, premije in posojila za financiranje ribiške dejavnosti.",
     LAND_BANK: "Registri in evidence.",
@@ -380,6 +391,17 @@ export const kindLabel = vocabulary<Resource["kind"]>({
     NETWORK: "Мрежа",
     OTHER: "Друго",
   },
+  ro: {
+    LAND_BANK: "Registru sau listă",
+    SUCCESSION_SERVICE: "Serviciu de sprijin pentru succesiune",
+    FINANCIAL_SUPPORT: "Sprijin financiar",
+    TRAINING: "Formare",
+    ADVICE: "Consiliere",
+    OFFICIAL_PORTAL: "Portal oficial",
+    POLICY: "Reguli",
+    NETWORK: "Rețea",
+    OTHER: "Altele",
+  },
   sl: {
     LAND_BANK: "Register ali evidenca",
     SUCCESSION_SERVICE: "Storitev za nasledstvo",
@@ -503,6 +525,13 @@ export const stateLabel = vocabulary<Resource["status"]>({
     DISCONTINUED: "Прекратено",
     UNKNOWN: "Непотвърден статус",
   },
+  ro: {
+    ACTIVE: "Sursă activă",
+    ANNOUNCED_NOT_OPERATING: "Anunțată, încă nefuncțională",
+    HISTORICAL: "Sursă istorică",
+    DISCONTINUED: "Încetat",
+    UNKNOWN: "Statut neconfirmat",
+  },
   sl: {
     ACTIVE: "Aktiven vir",
     ANNOUNCED_NOT_OPERATING: "Napovedan vir, ki še ne deluje",
@@ -619,6 +648,13 @@ export const reachLabel = vocabulary<Scope["level"]>({
     SUBREGIONAL: "Подрегионално",
     LOCAL: "Местно",
   },
+  ro: {
+    EU: "Uniunea Europeană",
+    NATIONAL: "Național",
+    REGIONAL: "Regional",
+    SUBREGIONAL: "Subregional",
+    LOCAL: "Local",
+  },
   sl: {
     EU: "Evropska unija",
     NATIONAL: "Državna",
@@ -704,6 +740,11 @@ export const coverageLabel = vocabulary<EditionSnapshot["coverage"]["status"]>({
     NOT_STARTED: "Още не е проучено",
     PARTIAL: "Не всички източници са проверени",
     SEARCHED: "Извършено документирано търсене",
+  },
+  ro: {
+    NOT_STARTED: "Încă necercetat",
+    PARTIAL: "Nu toate sursele au fost verificate",
+    SEARCHED: "Căutare documentată efectuată",
   },
   sl: {
     NOT_STARTED: "Še ni raziskano",
@@ -819,6 +860,13 @@ export const operatorTypeLabel = vocabulary<Resource["operatorType"]>({
     MIXED: "Публични и частни участници",
     UNKNOWN: "Източниците не посочват",
   },
+  ro: {
+    PUBLIC: "Instituție publică",
+    NONPROFIT: "Organizație nonprofit",
+    PRIVATE: "Societate privată",
+    MIXED: "Participanți publici și privați",
+    UNKNOWN: "Sursele nu precizează",
+  },
   sl: {
     PUBLIC: "Javni organ",
     NONPROFIT: "Nepridobitna organizacija",
@@ -918,6 +966,12 @@ export const costLabel = vocabulary<NonNullable<Resource["accessCostType"]>>({
     FEE_REQUIRED: "Изисква се такса",
     NOT_APPLICABLE: "Не се прилага",
     UNKNOWN: "Не е документирано",
+  },
+  ro: {
+    FREE: "Gratuit",
+    FEE_REQUIRED: "Se percepe o taxă",
+    NOT_APPLICABLE: "Nu se aplică",
+    UNKNOWN: "Nedocumentat",
   },
   sl: {
     FREE: "Brezplačno",
@@ -1032,6 +1086,13 @@ export const instrumentLabel = vocabulary<NonNullable<Resource["instrumentType"]
     GUARANTEE: "Гаранция",
     INTEREST_SUBSIDY: "Лихвена субсидия",
     OTHER: "Друго",
+  },
+  ro: {
+    GRANT: "Ajutor nerambursabil",
+    LOAN: "Împrumut",
+    GUARANTEE: "Garanție",
+    INTEREST_SUBSIDY: "Subvenție pentru dobândă",
+    OTHER: "Altele",
   },
   sl: {
     GRANT: "Nepovratna sredstva",
@@ -1163,6 +1224,14 @@ export const purposeLabel = vocabulary<NonNullable<Resource["purposes"]>[number]
     RETIREMENT_SUCCESSION: "Пенсиониране и приемственост",
     OTHER: "Друго",
   },
+  ro: {
+    FIRST_ESTABLISHMENT: "Începerea activității",
+    INVESTMENT: "Investiție",
+    LAND_ACQUISITION: "Dobândire de bunuri",
+    TRANSFER: "Transfer",
+    RETIREMENT_SUCCESSION: "Pensionare și succesiune",
+    OTHER: "Altele",
+  },
   sl: {
     FIRST_ESTABLISHMENT: "Prvi začetek dejavnosti",
     INVESTMENT: "Naložba",
@@ -1233,6 +1302,10 @@ export const assetLabel = vocabulary<NonNullable<Resource["assetTypes"]>[number]
   bg: {
     PLOTS: "Имоти",
     WHOLE_HOLDINGS: "Цели стопанства",
+  },
+  ro: {
+    PLOTS: "Terenuri",
+    WHOLE_HOLDINGS: "Exploatații întregi",
   },
   sl: {
     PLOTS: "Parcele",
@@ -1315,6 +1388,11 @@ export const sectorLabel = vocabulary<NonNullable<Resource["sectors"]>[number]>(
     AGRICULTURE: "Земеделие",
     LIVESTOCK: "Животновъдство",
     FORESTRY: "Горско стопанство",
+  },
+  ro: {
+    AGRICULTURE: "Agricultură",
+    LIVESTOCK: "Creșterea animalelor",
+    FORESTRY: "Silvicultură",
   },
   sl: {
     AGRICULTURE: "Kmetijstvo",
@@ -1413,6 +1491,12 @@ export const formatLabel = vocabulary<NonNullable<Resource["trainingFormats"]>[n
     ONLINE: "Онлайн",
     HYBRID: "Смесена форма",
     OTHER: "Друго",
+  },
+  ro: {
+    IN_PERSON: "Cu prezență fizică",
+    ONLINE: "Online",
+    HYBRID: "Mixt",
+    OTHER: "Altele",
   },
   sl: {
     IN_PERSON: "V živo",
@@ -1567,6 +1651,15 @@ export const profileLabel = vocabulary<NonNullable<Resource["targetProfiles"]>[n
     LAND_SEEKER: "Търсещ имущество",
     GENERAL: "Всички",
   },
+  ro: {
+    YOUNG_FARMER: "Tânăr întreprinzător",
+    NEW_ENTRANT: "Întreprinzător nou sau viitor",
+    SUCCESSOR: "Succesor",
+    TRANSFEROR: "Cedent",
+    LANDOWNER: "Proprietar",
+    LAND_SEEKER: "Persoană care caută bunuri",
+    GENERAL: "Toți",
+  },
   sl: {
     YOUNG_FARMER: "Mladi poklicni izvajalec dejavnosti",
     NEW_ENTRANT: "Novi ali bodoči poklicni izvajalec dejavnosti",
@@ -1615,6 +1708,7 @@ const anyoneElse = vocabulary<"else">({
   da: { else: "alle andre" },
   et: { else: "kõik teised" },
   bg: { else: "всички останали" },
+  ro: { else: "toți ceilalți" },
   sl: { else: "vsi drugi" },
 });
 
@@ -1729,6 +1823,12 @@ export const callStateLabel = vocabulary<Call["state"]>({
     CLOSED: "Затворена",
     NOT_PUBLISHED: "Не е публикувана",
   },
+  ro: {
+    UPCOMING: "Urmează",
+    OPEN: "Deschis",
+    CLOSED: "Închis",
+    NOT_PUBLISHED: "Nepublicat",
+  },
   sl: {
     UPCOMING: "Prihajajoči",
     OPEN: "Odprt",
@@ -1803,6 +1903,7 @@ export const channelLabel = vocabulary<ContactPoint["channel"]>({
   da: { EMAIL: "E-mail", PHONE: "Telefon", FORM: "Formular", OFFICE: "Kontor" },
   et: { EMAIL: "E-post", PHONE: "Telefon", FORM: "Vorm", OFFICE: "Kontor" },
   bg: { EMAIL: "Имейл", PHONE: "Телефон", FORM: "Формуляр", OFFICE: "Офис" },
+  ro: { EMAIL: "E-mail", PHONE: "Telefon", FORM: "Formular", OFFICE: "Birou" },
   sl: { EMAIL: "E-pošta", PHONE: "Telefon", FORM: "Obrazec", OFFICE: "Pisarna" },
 });
 
@@ -1973,6 +2074,17 @@ export const newsTypeLabel = vocabulary<NewsItem["type"]>({
     FIGURE: "Публикувана стойност",
     OTHER: "Събитие",
   },
+  ro: {
+    ANNOUNCEMENT: "Anunț",
+    LAUNCH: "Lansare",
+    CALL_OPENED: "Începerea depunerii cererilor",
+    CALL_CLOSED: "Încheierea perioadei de depunere a cererilor",
+    LAW_OR_REGULATION: "Act normativ publicat",
+    CHANGE: "Modificare",
+    DISCONTINUATION: "Încetare",
+    FIGURE: "Cifră publicată",
+    OTHER: "Eveniment",
+  },
   sl: {
     ANNOUNCEMENT: "Napovedano",
     LAUNCH: "Začetek delovanja",
@@ -2136,6 +2248,16 @@ const UNITS = countedVocabulary<Metric["unit"]>({
     HOLDINGS: ["стопанство", "стопанства"],
     PEOPLE: ["човек", "души"],
     HOURS: ["час", "часа"],
+  },
+  ro: {
+    EUR: ["euro", "euro"],
+    HECTARES: ["hectar", "hectare"],
+    PARCELS: ["parcelă", "parcele"],
+    OFFERS: ["ofertă", "oferte"],
+    PROPERTIES: ["proprietate", "proprietăți"],
+    HOLDINGS: ["exploatație", "exploatații"],
+    PEOPLE: ["persoană", "persoane"],
+    HOURS: ["oră", "ore"],
   },
   sl: {
     EUR: ["evro", "evra", "evri", "evrov"],
@@ -2518,6 +2640,30 @@ const LANGUAGE_NAMES = {
     da: "датски",
     et: "естонски",
     bg: "български",
+  },
+  ro: {
+    ro: "română",
+    hu: "maghiară",
+    ca: "catalană",
+    de: "germană",
+    en: "engleză",
+    es: "spaniolă",
+    eu: "bască",
+    fr: "franceză",
+    gl: "galiciană",
+    it: "italiană",
+    nl: "neerlandeză",
+    pt: "portugheză",
+    el: "greacă",
+    pl: "poloneză",
+    hr: "croată",
+    ga: "irlandeză",
+    fi: "finlandeză",
+    sv: "suedeză",
+    sl: "slovenă",
+    da: "daneză",
+    et: "estonă",
+    bg: "bulgară",
   },
   sl: {
     ro: "Romunščina",

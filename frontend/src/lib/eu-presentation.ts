@@ -60,6 +60,11 @@ const CARDS: Record<string, { name: string; offers: string }> = {
     offers:
       "Регламент на ЕС позволява финансиране на първото придобиване на риболовен кораб или на част от него. Помощта може да се предоставя чрез национални или регионални покани там, където това правило се прилага.",
   },
+  ro: {
+    name: "Sprijin UE pentru prima navă de pescuit",
+    offers:
+      "Un regulament al UE permite finanțarea primei achiziții a unei nave de pescuit sau a unei părți din ea. Sprijinul poate fi acordat prin apeluri naționale sau regionale acolo unde această regulă este aplicată.",
+  },
   sv: {
     name: "EU-stöd för det första förvärvet av ett fiskefartyg",
     offers:

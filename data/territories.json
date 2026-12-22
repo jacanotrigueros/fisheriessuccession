@@ -3545,6 +3545,326 @@
           "parentHub": "bulgaria"
         }
       ]
+    },
+    "RO": {
+      "name": "România",
+      "lang": "ro",
+      "locale": "ro-RO",
+      "hubLabel": "Țară",
+      "leafLevel": "județ",
+      "leafLabel": "Județe",
+      "sources": [
+        {
+          "url": "https://www.prefectura.mai.gov.ro/",
+          "authority": "Portalul instituțiilor prefectului",
+          "purpose": "Lista județelor și a municipiului București."
+        }
+      ],
+      "rationale": "Județul este nivelul de căutare. Pescuitul se administrează național, deci există un singur grup pentru toată țara.",
+      "hubs": [
+        {
+          "slug": "romania",
+          "name": "România",
+          "members": [
+            "alba",
+            "arad",
+            "arges",
+            "bacau",
+            "bihor",
+            "bistrita-nasaud",
+            "botosani",
+            "braila",
+            "brasov",
+            "bucuresti",
+            "buzau",
+            "calarasi",
+            "caras-severin",
+            "cluj",
+            "constanta",
+            "covasna",
+            "dambovita",
+            "dolj",
+            "galati",
+            "giurgiu",
+            "gorj",
+            "harghita",
+            "hunedoara",
+            "ialomita",
+            "iasi",
+            "ilfov",
+            "maramures",
+            "mehedinti",
+            "mures",
+            "neamt",
+            "olt",
+            "prahova",
+            "salaj",
+            "satu-mare",
+            "sibiu",
+            "suceava",
+            "teleorman",
+            "timis",
+            "tulcea",
+            "valcea",
+            "vaslui",
+            "vrancea"
+          ]
+        }
+      ],
+      "regions": [
+        {
+          "slug": "alba",
+          "name": "Județul Alba",
+          "inPhrase": "în județul Alba",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "arad",
+          "name": "Județul Arad",
+          "inPhrase": "în județul Arad",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "arges",
+          "name": "Județul Argeș",
+          "inPhrase": "în județul Argeș",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "bacau",
+          "name": "Județul Bacău",
+          "inPhrase": "în județul Bacău",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "bihor",
+          "name": "Județul Bihor",
+          "inPhrase": "în județul Bihor",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "bistrita-nasaud",
+          "name": "Județul Bistrița-Năsăud",
+          "inPhrase": "în județul Bistrița-Năsăud",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "botosani",
+          "name": "Județul Botoșani",
+          "inPhrase": "în județul Botoșani",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "braila",
+          "name": "Județul Brăila",
+          "inPhrase": "în județul Brăila",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "brasov",
+          "name": "Județul Brașov",
+          "inPhrase": "în județul Brașov",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "bucuresti",
+          "name": "Municipiul București",
+          "inPhrase": "în București",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "buzau",
+          "name": "Județul Buzău",
+          "inPhrase": "în județul Buzău",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "calarasi",
+          "name": "Județul Călărași",
+          "inPhrase": "în județul Călărași",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "caras-severin",
+          "name": "Județul Caraș-Severin",
+          "inPhrase": "în județul Caraș-Severin",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "cluj",
+          "name": "Județul Cluj",
+          "inPhrase": "în județul Cluj",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "constanta",
+          "name": "Județul Constanța",
+          "inPhrase": "în județul Constanța",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "covasna",
+          "name": "Județul Covasna",
+          "inPhrase": "în județul Covasna",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "dambovita",
+          "name": "Județul Dâmbovița",
+          "inPhrase": "în județul Dâmbovița",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "dolj",
+          "name": "Județul Dolj",
+          "inPhrase": "în județul Dolj",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "galati",
+          "name": "Județul Galați",
+          "inPhrase": "în județul Galați",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "giurgiu",
+          "name": "Județul Giurgiu",
+          "inPhrase": "în județul Giurgiu",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "gorj",
+          "name": "Județul Gorj",
+          "inPhrase": "în județul Gorj",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "harghita",
+          "name": "Județul Harghita",
+          "inPhrase": "în județul Harghita",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "hunedoara",
+          "name": "Județul Hunedoara",
+          "inPhrase": "în județul Hunedoara",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "ialomita",
+          "name": "Județul Ialomița",
+          "inPhrase": "în județul Ialomița",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "iasi",
+          "name": "Județul Iași",
+          "inPhrase": "în județul Iași",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "ilfov",
+          "name": "Județul Ilfov",
+          "inPhrase": "în județul Ilfov",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "maramures",
+          "name": "Județul Maramureș",
+          "inPhrase": "în județul Maramureș",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "mehedinti",
+          "name": "Județul Mehedinți",
+          "inPhrase": "în județul Mehedinți",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "mures",
+          "name": "Județul Mureș",
+          "inPhrase": "în județul Mureș",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "neamt",
+          "name": "Județul Neamț",
+          "inPhrase": "în județul Neamț",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "olt",
+          "name": "Județul Olt",
+          "inPhrase": "în județul Olt",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "prahova",
+          "name": "Județul Prahova",
+          "inPhrase": "în județul Prahova",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "salaj",
+          "name": "Județul Sălaj",
+          "inPhrase": "în județul Sălaj",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "satu-mare",
+          "name": "Județul Satu Mare",
+          "inPhrase": "în județul Satu Mare",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "sibiu",
+          "name": "Județul Sibiu",
+          "inPhrase": "în județul Sibiu",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "suceava",
+          "name": "Județul Suceava",
+          "inPhrase": "în județul Suceava",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "teleorman",
+          "name": "Județul Teleorman",
+          "inPhrase": "în județul Teleorman",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "timis",
+          "name": "Județul Timiș",
+          "inPhrase": "în județul Timiș",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "tulcea",
+          "name": "Județul Tulcea",
+          "inPhrase": "în județul Tulcea",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "valcea",
+          "name": "Județul Vâlcea",
+          "inPhrase": "în județul Vâlcea",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "vaslui",
+          "name": "Județul Vaslui",
+          "inPhrase": "în județul Vaslui",
+          "parentHub": "romania"
+        },
+        {
+          "slug": "vrancea",
+          "name": "Județul Vrancea",
+          "inPhrase": "în județul Vrancea",
+          "parentHub": "romania"
+        }
+      ]
     }
   }
 }
