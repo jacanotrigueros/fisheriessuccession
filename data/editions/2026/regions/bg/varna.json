@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "regional-snapshot",
+  "edition": "2026",
+  "country": "BG",
+  "region": "varna",
+  "officialName": "Област Варна",
+  "published": "2026-12-22",
+  "summary": "Източниците за тази област още не са прочетени (Област Варна). Вижте националните записи за България.",
+  "coverage": {
+    "status": "NOT_STARTED",
+    "note": "За областта не е извършено търсене.",
+    "methods": []
+  },
+  "metadata": {
+    "language": "bg",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "catalogue",
+        "tool": "OTHER",
+        "model": "Territorial catalogue",
+        "promptVersion": "1.0.0"
+      }
+    ]
+  },
+  "resources": [],
+  "news": [],
+  "limitations": []
+}

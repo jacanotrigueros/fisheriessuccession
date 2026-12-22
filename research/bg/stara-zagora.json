@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "BG",
+    "region": "stara-zagora"
+  },
+  "language": "bg",
+  "updatedOn": "2026-12-22",
+  "context": ["Областта е географска единица за търсене. Компетентността на институцията се проверява в източниците."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "bg-stara-zagora-vessel",
+      "query": "Област Стара Загора стопански риболов кораб смяна на собственик разрешително прехвърляне",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "bg-stara-zagora-aquaculture",
+      "query": "Област Стара Загора аквакултури рибовъдно стопанство регистрация нов собственик",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "bg-stara-zagora-support",
+      "query": "Област Стара Загора помощ рибарство аквакултури млад рибар започване на дейност",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "bg-stara-zagora-inland",
+      "query": "Област Стара Загора вътрешен риболов язовир права обучение консултация",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-22",
+      "by": "CLAUDE",
+      "summary": "Подготвени са географската структура и заявките за търсене. Източници за областта не са прочетени."
+    }
+  ]
+}

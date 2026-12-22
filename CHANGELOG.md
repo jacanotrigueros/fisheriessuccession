@@ -5,6 +5,9 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 
 ## Unreleased
 
+- Add Bulgaria, with Bulgarian and its twenty-eight provinces: four national records on registering a fishing
+  vessel, the right to use a fish resource, aquaculture registration and the commercial fishing certificate, read
+  on 22 December 2026.
 - Add Estonia, with Estonian and its fifteen counties: four national records on transferring historical fishing
   rights, the fishing vessel register, commercial fishing permits and the aquaculture activity licence, read on
   22 December 2026.

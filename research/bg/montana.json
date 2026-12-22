@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "BG",
+    "region": "montana"
+  },
+  "language": "bg",
+  "updatedOn": "2026-12-22",
+  "context": ["Областта е географска единица за търсене. Компетентността на институцията се проверява в източниците."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "bg-montana-vessel",
+      "query": "Област Монтана стопански риболов кораб смяна на собственик разрешително прехвърляне",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "bg-montana-aquaculture",
+      "query": "Област Монтана аквакултури рибовъдно стопанство регистрация нов собственик",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "bg-montana-support",
+      "query": "Област Монтана помощ рибарство аквакултури млад рибар започване на дейност",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "bg-montana-inland",
+      "query": "Област Монтана вътрешен риболов язовир права обучение консултация",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-22",
+      "by": "CLAUDE",
+      "summary": "Подготвени са географската структура и заявките за търсене. Източници за областта не са прочетени."
+    }
+  ]
+}
