@@ -12,6 +12,8 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 - Add 22 Spanish, three Dutch and three Italian records, read on 22 December 2026, and correct the wording of
   others against their sources.
 - Country pages no longer have a header button to choose a territory.
+- Search no longer returns records for a word that only shares its first letters with what they say.
+- Search: a country's name, in any of the site's languages, now finds that country's records ("Sweden", "Spanien").
 
 ## 1.9.0 — 2026-12-22
 
