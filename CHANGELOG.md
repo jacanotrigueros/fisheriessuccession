@@ -3,6 +3,10 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
+## Unreleased
+
+- Fix the European page on narrow phones: the member states table no longer lets the whole page scroll sideways.
+
 ## 1.8.0 — 2026-12-22
 
 - The edition now holds 89 records, up from 75.
