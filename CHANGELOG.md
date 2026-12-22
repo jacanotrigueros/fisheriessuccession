@@ -3,8 +3,9 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
-## Unreleased
+## 1.8.0 — 2026-12-22
 
+- The edition now holds 89 records, up from 75.
 - Galicia: three records for somebody taking over, on the vessel's exploitation permit when the owner
   changes, handing over a mussel raft concession and the on-foot shellfishing permit.
 - Spain: two national records for somebody taking over a fishing vessel, on reporting the change of owner
