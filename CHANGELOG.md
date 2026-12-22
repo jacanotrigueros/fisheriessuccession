@@ -24,6 +24,9 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 - Add `npm run report:readiness -- 2027`, which counts per territory file what the earlier edition holds, what
   carries a call, a figure or news, which calls were live, which records leave a reader question open and what the
   new edition has written.
+- Search: a few everyday words ("piscifactoría", "mejillonera") now find the records they describe.
+- Search results word a record's state instead of showing its code, and excerpts leave out source boilerplate.
+- The about pages count the countries from the data instead of a written figure.
 
 ## 1.9.0 — 2026-12-22
 
