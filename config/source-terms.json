@@ -1147,6 +1147,104 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "aragon.es",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://www.aragon.es/-/portal-de-servicios-del-gobierno-de-aragon-aviso-legal",
+      "readOn": "2026-12-22",
+      "quote": "Se autoriza el uso personal de los contenidos que no podrán utilizarse en ningún caso con fines comerciales.",
+      "finding": "The notice allows personal use only and asks for prior authorisation before another site links to the portal, while the page footer names CC BY 4.0. The two contradict each other, so this project neither quotes nor links it.",
+      "route": "Ask the Gobierno de Aragón for permission to link and quote the procedure page. Until it answers, records stay in the brief.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "NOT_PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "ondernemersplein.overheid.nl",
+      "ground": "TERMS",
+      "termsUrl": "https://ondernemersplein.overheid.nl/disclaimer/",
+      "quote": "Informatie waarin een hyperlink naar de betreffende content op Ondernemersplein is opgenomen, mag wel openbaar gemaakt worden dan wel worden verspreid zonder voorafgaande toestemming",
+      "readOn": "2026-12-22",
+      "finding": "Copying is reserved, except for information published with a hyperlink to the content on Ondernemersplein.",
+      "route": "Every record that quotes a page links to that same page.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "wetten.overheid.nl",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://wetten.overheid.nl/BWBR0001886",
+      "quote": "Er bestaat geen auteursrecht op wetten, besluiten en verordeningen, door de openbare macht uitgevaardigd",
+      "readOn": "2026-12-22",
+      "finding": "The host publishes legislation, which article 11 of the Auteurswet places outside copyright.",
+      "route": "Cite the article of the law.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "kadaster.nl",
+      "ground": "TERMS",
+      "termsUrl": "https://www.kadaster.nl/disclaimer",
+      "quote": "Het is niet toegestaan zonder voorafgaande schriftelijke toestemming van het Kadaster de informatie en/of de huisstijl te kopiëren, te vermenigvuldigen, te openbaren, te bewerken of door te leveren anders dan voor persoonlijk, niet-commercieel gebruik.",
+      "readOn": "2026-12-22",
+      "finding": "Publishing or adapting the site's information is reserved to written permission.",
+      "route": "The founder asks the Kadaster for permission, or the rule is read in the legislation.",
+      "uses": {
+        "quote": "NOT_PERMITTED",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "normattiva.it",
+      "ground": "TERMS",
+      "termsUrl": "https://www.normattiva.it/staticPage/legal",
+      "quote": "La riproduzione dei testi forniti nel formato elettronico è consentita purchè venga menzionata la fonte, il carattere non autentico e gratuito.",
+      "readOn": "2026-12-22",
+      "finding": "Reproduction is permitted when the source is named and the text is said to be unofficial and free of charge.",
+      "route": "Every source title names Normattiva and says the text is unofficial and free.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "ilent.nl",
+      "ground": "TERMS",
+      "termsUrl": "https://www.ilent.nl/service/copyright",
+      "quote": "Voor deze website geldt de Creative Commons zero-verklaring (CC0 1.0).",
+      "readOn": "2026-12-22",
+      "finding": "Texts are released under CC0 unless a text says it is protected.",
+      "route": "Short quotes and links; nothing suggests the government endorses the site.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "gazzettaufficiale.it",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633~art5",
+      "quote": "Le disposizioni di questa legge non si applicano ai testi degli atti ufficiali dello stato e delle Amministrazioni pubbliche, sia italiane che straniere.",
+      "readOn": "2026-12-22",
+      "finding": "Copyright does not apply to the texts of official acts of the State.",
+      "route": "Short quotes from published official acts, with a link.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

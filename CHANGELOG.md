@@ -3,6 +3,16 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
+## Unreleased
+
+- Spain: the single page for leaving fishing gives way to one page per activity (taking over a fishing vessel, a
+  shellfish gathering permit, a mussel raft or a fish farm, and retiring with a vessel) and one on fishing quotas.
+  `/es/dejar-la-pesca/` is removed.
+- The Netherlands, in Dutch, and Italy, in Italian, have pages on taking over a vessel, a business or a concession.
+- Add 22 Spanish, three Dutch and three Italian records, read on 22 December 2026, and correct the wording of
+  others against their sources.
+- Country pages no longer have a header button to choose a territory.
+
 ## 1.9.0 — 2026-12-22
 
 - Let readers leave an optional contact email on the shared report form so that the maintainer can reply or ask for clarification.

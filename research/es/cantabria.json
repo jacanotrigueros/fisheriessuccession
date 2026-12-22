@@ -6,7 +6,7 @@
     "region": "cantabria"
   },
   "language": "es",
-  "updatedOn": "2026-12-04",
+  "updatedOn": "2026-12-22",
   "context": [
     "La división territorial de Cantabria sirve para investigar recursos específicos y no supone que exista una ayuda o un permiso transferible.",
     "Los permisos de buque, las autorizaciones acuícolas y la propiedad del negocio son cuestiones diferentes: no se presume la transferencia automática de ninguno."
@@ -41,6 +41,17 @@
       "foundBy": "es-cantabria-acuicultura",
       "checkedOn": "2026-12-04",
       "resourceId": "cantabria-cambio-titular-acuicultura"
+    },
+    {
+      "id": "lead-cantabria-licencia-marisqueo-pie",
+      "name": "Licencia de marisqueo a pie",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-8105",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "resourceId": "cantabria-licencia-marisqueo-pie",
+      "reason": "Norma leída en el texto consolidado del BOE, cuyas condiciones permiten citar y enlazar.",
+      "foundBy": "es-cantabria-pesca",
+      "checkedOn": "2026-12-22"
     }
   ],
   "log": [

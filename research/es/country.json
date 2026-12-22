@@ -5,7 +5,7 @@
     "country": "ES"
   },
   "language": "es",
-  "updatedOn": "2026-12-15",
+  "updatedOn": "2026-12-22",
   "context": [
     "Los títulos profesionales para trabajar a bordo los regula el Estado; los trámites sobre el barco y su permiso de explotación y las ayudas a la primera compra son autonómicos.",
     "La propiedad del barco, el permiso de explotación, el traslado de un permiso a otro barco, los derechos de flota y las ayudas con plazo son cosas distintas: nunca se supone que la transmisión de una arrastre a las demás.",
@@ -210,6 +210,182 @@
       "reason": "Los artículos 53 y 54 tratan la transferencia entre vivos y la sede habla de compraventa. Falta una fuente que diga cómo se anota la adquisición por herencia.",
       "foundBy": "es-cambio-titular-buque",
       "checkedOn": "2026-12-15"
+    },
+    {
+      "id": "lead-es-cuota-asignada-por-barco",
+      "name": "Resolución de censo y posibilidades de pesca por barco",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-2816",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "resourceId": "es-cuota-asignada-por-barco",
+      "reason": "Resolución leída en el BOE junto con el artículo 7.4 del Real Decreto 1017/2026.",
+      "foundBy": "es-titulos-pesca",
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "lead-es-gestcuotas",
+      "name": "Control de cuota: Gestcuotas",
+      "url": "https://www.mapa.gob.es/es/pesca/temas/control-cuota",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "resourceId": "es-gestcuotas",
+      "reason": "Página oficial leída entera; su aviso legal permite reutilizar citando la fuente.",
+      "foundBy": "es-titulos-pesca",
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "lead-es-cierre-pesquerias",
+      "name": "Aperturas y cierres de pesquerías",
+      "url": "https://www.mapa.gob.es/es/pesca/temas/control-inspeccion-lucha-pesca-ilegal/aperturasycierres",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "resourceId": "es-cierre-pesquerias",
+      "reason": "Página oficial leída, contrastada con el artículo 17 del Real Decreto 1017/2026.",
+      "foundBy": "es-titulos-pesca",
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "lead-es-transmision-temporal-posibilidades",
+      "name": "Transmisión temporal de posibilidades de pesca",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24307#a8",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "resourceId": "es-transmision-temporal-posibilidades",
+      "reason": "Artículos 8 y 9 leídos en el BOE.",
+      "foundBy": "es-titulos-pesca",
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "lead-es-censos-de-flota",
+      "name": "Censos de la flota pesquera en la Ley 5/2023",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-7052",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "resourceId": "es-censos-de-flota",
+      "reason": "Artículos 10 y 11 leídos en el BOE, cuyas condiciones permiten citar y enlazar.",
+      "foundBy": "es-titulos-pesca",
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "lead-es-cambio-puerto-base",
+      "name": "Cambio de puerto base de un barco de pesca",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-23044#a3-2",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "resourceId": "es-cambio-puerto-base",
+      "reason": "Artículos 30 y 31 del Real Decreto 1044/2022 y 68 de la Ley 3/2001 leídos en el BOE.",
+      "foundBy": "es-titulos-pesca",
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "lead-es-inscripcion-propiedad-buque",
+      "name": "Inscribir quién es el dueño de un barco",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-7877",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "resourceId": "es-inscripcion-propiedad-buque",
+      "reason": "Norma leída en el texto consolidado del BOE, cuyas condiciones permiten citar y enlazar.",
+      "foundBy": "es-titulos-pesca",
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "lead-es-baja-flota-inactividad",
+      "name": "Barco parado: baja provisional y definitiva",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-23044",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "resourceId": "es-baja-flota-inactividad",
+      "reason": "Norma leída en el texto consolidado del BOE, cuyas condiciones permiten citar y enlazar.",
+      "foundBy": "es-titulos-pesca",
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "lead-es-paralizacion-definitiva-ayuda",
+      "name": "Ayuda por retirar un barco para siempre",
+      "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32021R1139",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "resourceId": "es-paralizacion-definitiva-ayuda",
+      "reason": "Reglamento leído en EUR-Lex, cuyas condiciones permiten reutilizarlo. Sustituye al Real Decreto 1173/2015, que regulaba el periodo del fondo anterior.",
+      "foundBy": "es-titulos-pesca",
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "lead-es-cambio-de-censo",
+      "name": "Cambiar un barco de censo o de modalidad",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-10675",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "resourceId": "es-cambio-de-censo",
+      "reason": "Norma leída en el texto consolidado del BOE, cuyas condiciones permiten citar y enlazar.",
+      "foundBy": "es-titulos-pesca",
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "lead-es-entrada-pesqueria-reserva",
+      "name": "Entrar en una pesquería sin actividad anterior",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-7052",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "resourceId": "es-entrada-pesqueria-reserva",
+      "reason": "Norma leída en el texto consolidado del BOE, cuyas condiciones permiten citar y enlazar.",
+      "foundBy": "es-titulos-pesca",
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "lead-es-jubilacion-regimen-mar",
+      "name": "Jubilarse antes en el Régimen del Mar",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-18478",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "resourceId": "es-jubilacion-regimen-mar",
+      "reason": "Norma leída en el texto consolidado del BOE, cuyas condiciones permiten citar y enlazar.",
+      "foundBy": "es-titulos-pesca",
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "lead-es-transferencia-concesion-aguas",
+      "name": "Piscifactoría: cambiar el titular de la concesión de agua",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10638",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "resourceId": "es-transferencia-concesion-aguas",
+      "reason": "Norma leída en el texto consolidado del BOE, cuyas condiciones permiten citar y enlazar.",
+      "foundBy": "es-titulos-pesca",
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "lead-es-registro-explotacion-acuicola",
+      "name": "Piscifactoría: comunicar cambios al registro de explotaciones",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-6426",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "resourceId": "es-registro-explotacion-acuicola",
+      "reason": "Norma leída en el texto consolidado del BOE, cuyas condiciones permiten citar y enlazar.",
+      "foundBy": "es-titulos-pesca",
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "lead-es-posibilidades-no-utilizadas",
+      "name": "Cuota sin usar: cuándo se pierde",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24307",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "resourceId": "es-posibilidades-no-utilizadas",
+      "reason": "Norma leída en el texto consolidado del BOE, cuyas condiciones permiten citar y enlazar.",
+      "foundBy": "es-titulos-pesca",
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "lead-es-cuota-unida-al-barco",
+      "name": "Cuota y herencia: la cuota va unida a un barco",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-7052",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "resourceId": "es-cuota-unida-al-barco",
+      "reason": "Norma leída en el texto consolidado del BOE, cuyas condiciones permiten citar y enlazar.",
+      "foundBy": "es-titulos-pesca",
+      "checkedOn": "2026-12-22"
     }
   ],
   "log": [
