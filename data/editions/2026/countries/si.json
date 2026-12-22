@@ -5,7 +5,7 @@
   "country": "SI",
   "officialName": "Slovenija",
   "published": "2026-12-15",
-  "summary": "Tukaj najdete pravila o prenosu vodnega dovoljenja ob prevzemu ali dedovanju in odprt javni razpis za naložbe v akvakulturo.",
+  "summary": "Tukaj najdete pravila o prenosu vodnega dovoljenja ob prevzemu ali dedovanju ter informacije o javnem razpisu za naložbe v akvakulturo.",
   "coverage": {
     "status": "PARTIAL",
     "note": "Dne 15. decembra 2026 sta bili prebrani strani GOV.SI o prenosu vodnega dovoljenja in o javnem razpisu ESPRA. Dovoljenja za gospodarski ribolov, koncesije, usposabljanje in regionalne podpore še niso dokumentirani.",
@@ -13,6 +13,10 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://www.gov.si/podrocja/kmetijstvo-gozdarstvo-in-prehrana/"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.gov.si/assets/ministrstva/MKGP/JAVNI-RAZPISI/2025/JR_konkurencna-flota-P-ESPRA-21-27/1JR_Konkurencna_flota.pdf"
       }
     ]
   },
@@ -120,7 +124,9 @@
     }
   ],
   "news": [],
-  "limitations": [],
+  "limitations": [
+    "V prvem javnem razpisu za aktivnost »Konkurenčna in energetsko bolj učinkovita flota« je nakup ribiških plovil naveden med neupravičenimi stroški. Druge možnosti podpore za prvo pridobitev ribiškega plovila še niso preverjene."
+  ],
   "countryContext": {
     "consultedOn": "2026-12-15",
     "fleet": {
@@ -139,5 +145,6 @@
         "flag": "IMPUTED"
       }
     }
-  }
+  },
+  "metaTitle": "Slovenija: vodno dovoljenje in podpora za akvakulturo"
 }

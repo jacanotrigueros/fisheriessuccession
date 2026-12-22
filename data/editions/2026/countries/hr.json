@@ -120,7 +120,7 @@
       "generatorId": "claude-hr",
       "name": "Prijenos povlastice za gospodarski ribolov na moru",
       "metaTitle": "Hrvatska: prijenos povlastice za gospodarski ribolov na moru",
-      "metaDescription": "Kako povlastica za gospodarski ribolov na moru prelazi na novog vlasnika kad se ribarsko plovilo proda, daruje ili naslijedi.",
+      "metaDescription": "Kako se na zahtjev prenosi povlastica za gospodarski ribolov na moru kad se ribarsko plovilo proda, daruje ili naslijedi.",
       "kind": "SUCCESSION_SERVICE",
       "status": "ACTIVE",
       "scope": {
@@ -128,7 +128,7 @@
       },
       "operator": "Ministarstvo poljoprivrede, šumarstva i ribarstva",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Pravilnik dopušta prijenos povlastice u cijelosti na novog vlasnika kad se plovilo s povlasticom kupi, daruje ili naslijedi. Novi vlasnik zadržava prava na iste ribolovne alate i ribolovne zone.",
+      "whatItOffers": "Pravilnik dopušta prijenos povlastice u cijelosti na novog vlasnika kad se plovilo s povlasticom kupi, daruje ili naslijedi. Prijenos nije automatski: povlastica bivšeg vlasnika ukida se na njegov zahtjev, a novom vlasniku izdaje se na njegov zahtjev, s pravima na iste ribolovne alate i ribolovne zone.",
       "whoCanUseIt": "Novi vlasnik ribarskog plovila s povlasticom nakon kupoprodaje, darovanja ili nasljeđivanja, i bivši vlasnik koji plovilo prenosi.",
       "howToAccess": "Prijenos se provodi na zahtjev: povlastica izdana bivšem vlasniku ukida se na njegov zahtjev, a novom vlasniku istog plovila izdaje se povlastica na njegov zahtjev.",
       "accessUrl": "https://narodne-novine.nn.hr/clanci/sluzbeni/2017_11_116_2682.html",

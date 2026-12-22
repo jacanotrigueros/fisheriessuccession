@@ -100,7 +100,7 @@
       },
       "operator": "Ministerio de Agricultura, Pesca y Alimentación",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Autoriza a un armador a la pesca marítima con un barco concreto de la lista 3ª. La licencia va unida al barco y no se puede transmitir por separado.",
+      "whatItOffers": "Autoriza a un armador a la pesca marítima con un barco concreto de la lista 3ª. La licencia va unida al barco y no se puede transmitir por separado. Si cambia el armador, el nuevo tiene que comunicarlo al Ministerio.",
       "whoCanUseIt": "Armadores de barcos de la lista 3ª que estén de alta en la Sección 1 del Registro General de la Flota Pesquera.",
       "howToAccess": "El Ministerio expide la primera licencia al registrar el barco. El nuevo armador tiene que comunicar el cambio al Ministerio.",
       "accessUrl": "https://www.mapa.gob.es/es/pesca/temas/control-inspeccion-lucha-pesca-ilegal/licencias-autorizaciones-permisos-pesca",
