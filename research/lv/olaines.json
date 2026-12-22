@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "LV",
+    "region": "olaines"
+  },
+  "language": "lv",
+  "updatedOn": "2026-12-22",
+  "context": ["Teritorija ir ģeogrāfiska meklēšanas vienība. Iestādes kompetenci pārbauda avotos."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "lv-olaines-vessel",
+      "query": "Olaines novads komerciālā zveja kuģis īpašnieka maiņa licence",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "lv-olaines-aquaculture",
+      "query": "Olaines novads zivju audzētava atļauja īpašnieka maiņa",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "lv-olaines-support",
+      "query": "Olaines novads atbalsts zvejniecība akvakultūra jaunie uzņēmēji",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "lv-olaines-inland",
+      "query": "Olaines novads zveja iekšējos ūdeņos tiesību noma apmācība konsultācija",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-22",
+      "by": "CLAUDE",
+      "summary": "Sagatavota ģeogrāfiskā struktūra un meklēšanas vaicājumi. Šīs teritorijas avoti nav lasīti."
+    }
+  ]
+}

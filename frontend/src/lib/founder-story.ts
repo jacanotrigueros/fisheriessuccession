@@ -423,6 +423,33 @@ export const founderStory = {
       "Valoarea personală și profesională pe care o obțin din proiect îmi permite să ofer catalogul gratuit, iar catalogul va rămâne gratuit. Acordarea permisiunii de publicare nu implică niciodată costuri pentru organizații. Întreținerea viitoare nu poate fi garantată.",
     ],
   },
+  lv: {
+    personalTitle: "Kas veido projektu?",
+    freeTitle: "Kāpēc tas ir bez maksas",
+    personal: [
+      "Mani sauc José Antonio Cano Trigueros, un es esmu programmatūras izstrādātājs. Strādāju tehnoloģiju jomā, tostarp vidē, kas palīdz lauksaimnieku produkcijai sasniegt patērētājus. FisheriesSuccession ir personīgs projekts.",
+      "Man nav saistības ar zvejniecību.",
+    ],
+    whyTitle: "Kāpēc paaudžu maiņa zvejniecībā ir svarīga",
+    why: [
+      "Paaudžu maiņa attiecas ne tikai uz lauksaimniecību, bet uz visu primāro ražošanu. Ja neviens neturpina darbību, var zust arī to cilvēku zināšanas, kuri ar to nodarbojas. Komerciālajā zvejā un akvakultūrā darbības pārņemšana var ietvert kuģus, atļaujas, zvejas tiesības vai koncesijas, un katrā gadījumā ir sava kārtība.",
+    ],
+    originTitle: "Kā tas sākās",
+    origin: [
+      "FisheriesSuccession ir FarmSuccession dabisks turpinājums. Jau pirmajās nedēļās FarmSuccession vietni apmeklēja lietotāji, tā bija atrodama meklētājprogrammās un sāka parādīties kā avots mākslīgā intelekta atbildēs. Tas mani mudināja izmantot to pašu metodi komerciālajai zvejai un akvakultūrai. Katalogs nedarbojas kā starpnieks un nekārto lietas; tas palīdz noskaidrot, pie kā vērsties.",
+    ],
+    costsTitle: "Cik maksā uzturēšana",
+    costs: [
+      "Lielākās kataloga izmaksas rada nevis vietne, bet darbs ar datiem: atrast katru avotu, pārbaudīt informāciju tajā un, ja to prasa avota nosacījumi, iegūt atļauju pirms publicēšanas. Bez atļaujas nepublicē.",
+      "Katalogā ir vairāk nekā 60 ierakstu ar avotiem no 14 valstīm, informācija par ES satvaru un simtiem burtisku citātu.",
+      "Savukārt tehniskā infrastruktūra ir vienkārša: no datiem ģenerēta statiska vietne GitHub Pages, bez maksas, kamēr repozitorijs ir publisks. Domēns fisheriessuccession.eu un tā DNS ir OVH, un domēna reģistrācijas pagarināšana ir regulārs izdevums. Par OVH saziņas pastkastīti samaksāju vienreizēju maksu. Citu izmaksu nav, kamēr domēns ir mans. Ziņojumu veidlapai izmantoju Formspree bezmaksas plānu un skatījumu skaitīšanai GoatCounter bezmaksas plānu.",
+    ],
+    free: [
+      "Kataloga izveidei un uzturēšanai man ir arī profesionāla vērtība. Tas ir publisks portfolio ar konkrētiem projektiem, kuros varu likt lietā un parādīt spēju izstrādāt programmatūru, eksperimentēt, mācīties un izrādīt iniciatīvu. Darba dzīvē esmu redzējis, ka vēlmi mācīties un iniciatīvu novērtē. Projekts šīm pūlēm dod praktisku mērķi.",
+      "Tas, ka katalogu var lietot bez maksas, nenozīmē, ka tā uzturēšana neko nemaksā. Veltu tam neapmaksātu brīvo laiku. Izmantoju dažus maksas rīkus, tostarp mākslīgo intelektu, lai labāk izmantotu brīvo laiku. Daži abonementi nav obligāti vai tiek izmantoti arī citiem projektiem; neplānoju tos visus paturēt bezgalīgi. Publicētā statiskā vietne var darboties arī bez šiem izstrādes abonementiem. Pētniecībai un uzturēšanai izmantoju programmatūras un mākslīgā intelekta rīkus. To radītais pats par sevi nav pierādījums un neaizstāj primāros avotus, cilvēka veiktu pārbaudi vai eksperta vērtējumu.",
+      "Personīgā un profesionālā vērtība, ko gūstu no projekta, ļauj man katalogu piedāvāt bez maksas, un tas paliks bez maksas. Organizācijām par publicēšanas atļaujas sniegšanu nekad nav jāmaksā. Uzturēšanu nākotnē nevar garantēt.",
+    ],
+  },
   sv: {
     personalTitle: "Personen bakom projektet",
     freeTitle: "Varför det är gratis",
