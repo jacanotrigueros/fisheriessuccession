@@ -1,6 +1,6 @@
 # FisheriesSuccession — research one territory
 
-Prompt version: 1.1.0
+Prompt version: 1.2.0
 
 You are researching **{{territoryName}}** ({{territoryLabel}}) for the **{{edition}}**
 edition of FisheriesSuccession. Today is {{today}}. The result is two JSON files that
@@ -71,6 +71,26 @@ reason in the brief.
 
 Run `npm run validate` and `npm run check:territory -- {{edition}} {{territorySpec}}`.
 Report sources you could not read.
+
+## 5. Re-reading, and the questions a reader brings
+
+An edition is a new reading of every page, not the previous edition with the year
+changed. When the context below holds a previous edition file, it tells you which
+instruments to look for again and which ids they keep; it is never a source.
+
+- Open each cited page again today. Date every source with the day you read it and
+  quote it again from the page. Carry over no date, amount, call state, contact or
+  quote you did not find there today.
+- Keep the `id` of every record whose instrument still exists. A record whose page
+  is gone, or no longer describes the instrument, stays with status `DISCONTINUED`
+  or `HISTORICAL`; it is never deleted, and a page already recorded is never given
+  a second id.
+- From the 2027 edition on, a record goes out only when it answers every question a
+  reader of its kind brings, each from a source or recorded in `notPublished` with
+  the source that is silent: who can use it, how to access it, and, by kind, the
+  amount per beneficiary, the call dates, a contact channel, what access costs, the
+  training format, the land handled. `npm run validate` lists any question still
+  open. A source that does not say is `notPublished`, never an answer of "no".
 
 ## Example record
 

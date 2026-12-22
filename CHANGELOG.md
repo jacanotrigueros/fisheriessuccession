@@ -8,12 +8,43 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 - Add Estonia, with Estonian and its fifteen counties: four national records on transferring historical fishing
   rights, the fishing vessel register, commercial fishing permits and the aquaculture activity licence, read on
   22 December 2026.
+
+## 1.10.0 — 2026-12-22
+
+- Spain: the single page for leaving fishing gives way to one page per activity (taking over a fishing vessel, a
+  shellfish gathering permit, a mussel raft or a fish farm, and retiring with a vessel) and one on fishing quotas.
+  `/es/dejar-la-pesca/` is removed.
+- The Netherlands, in Dutch, and Italy, in Italian, have pages on taking over a vessel, a business or a concession.
+- Add 22 Spanish, three Dutch and three Italian records, read on 22 December 2026, and correct the wording of
+  others against their sources.
+- Country pages no longer have a header button to choose a territory.
+- Search no longer returns records for a word that only shares its first letters with what they say.
+- Search: a country's name, in any of the site's languages, now finds that country's records ("Sweden", "Spanien").
+- Prepare the 2027 edition without changing what the site shows: the edition it publishes is now declared, not the
+  newest folder, so 2027 can be written on `develop` beside a complete 2026 (`decisions/101`). No record changes.
+- Research prompt 1.2.0: a pass for a new year starts from the previous edition's file, marked as something to
+  re-read and not to copy, keeps the ids, and is told the reader questions every 2027 record must answer or say its
+  source is silent on. `npm run prompt` carries that file into the prompt.
+- `npm run validate` no longer reports a territory's records as lost while the newer edition has not yet written that
+  territory; a territory that is written and drops a record is still reported.
+- Add `npm run report:readiness -- 2027`, which counts per territory file what the earlier edition holds, what
+  carries a call, a figure or news, which calls were live, which records leave a reader question open and what the
+  new edition has written.
+- Search: a few everyday words ("piscifactoría", "mejillonera") now find the records they describe.
+- Search results word a record's state instead of showing its code, and excerpts leave out source boilerplate.
+- The about pages count the countries from the data instead of a written figure.
+
+## 1.9.0 — 2026-12-22
+
 - Let readers leave an optional contact email on the shared report form so that the maintainer can reply or ask for clarification.
 - Add Denmark, with Danish: five national records on the fishing licence at a change of owner, quota transfer,
   the ship register, loan quotas for first-time established fishers and aquaculture approval, read on 22 December 2026.
 - Slovenian: the interface phrases that named a place with "na območju »…«" now read naturally for the country
   and for a region.
 - Fix the European page on narrow phones: the member states table no longer lets the whole page scroll sideways.
+- Spain has a page for somebody leaving fishing or aquaculture (`/es/dejar-la-pesca/`): what changes hands, the
+  boat, its operator, the licence, the fishing opportunities and the regional permits, each as the record that
+  says who decides it, and what the page does not cover.
 
 ## 1.8.0 — 2026-12-22
 

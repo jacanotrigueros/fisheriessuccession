@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { test } from "node:test";
-import { LANGUAGES } from "../src/lib/language.ts";
+import { countryNameIn, LANGUAGES } from "../src/lib/language.ts";
 
 import { decodeHTML } from "entities";
 
@@ -10,6 +10,7 @@ import { goatCounterEndpoint } from "../goatcounter.config.mjs";
 import { reportEndpoint } from "../reporting.config.mjs";
 import { siteUrl } from "../site.config.mjs";
 import { recordSlug, regionSlug, searchPath, SEARCH_SLUGS } from "../public/search-scope.js";
+import { CURRENT_EDITION } from "../../src/editions.ts";
 import { publicJurisdictions, published } from "./public-corpus.ts";
 import { words } from "../src/lib/words.ts";
 
@@ -157,6 +158,10 @@ test("every link inside the site reaches a page the build produced", () => {
       });
     })(PUBLIC),
   );
+  // The open data files are written by their own build step (scripts/export-data.ts), not by a page.
+  for (const name of readdirSync(path.join(DIST, "data"), { recursive: true, encoding: "utf8" })) {
+    if (name.endsWith(".json")) assets.add(`/data/${name.split(path.sep).join("/")}`);
+  }
   for (const { file, html } of pages) {
     for (const [, link] of html.matchAll(/<a\b[^>]*\bhref\s*=\s*["'](\/[^"'#]*)/giu)) {
       // A query narrows what a page shows; it does not name a different page.
@@ -259,9 +264,7 @@ test("the complete, localized footer is shared by every built page", () => {
  * every quote was found again on the official page.
  */
 test("a record shows its plan code and the act it rests on, labelled in the page's language", () => {
-  const editions = readdirSync(path.join(REPOSITORY, "data", "editions"))
-    .toSorted()
-    .toReversed();
+  const editions = [CURRENT_EDITION];
   const files = readdirSync(path.join(REPOSITORY, "data", "editions", editions[0]!), { recursive: true, encoding: "utf8" })
     .filter((file) => file.endsWith(".json"))
     .map(
@@ -297,9 +300,7 @@ test("a record shows its plan code and the act it rests on, labelled in the page
 });
 
 test("a measure and the records that apply it link to each other, so neither page stands alone", () => {
-  const editions = readdirSync(path.join(REPOSITORY, "data", "editions"))
-    .toSorted()
-    .toReversed();
+  const editions = [CURRENT_EDITION];
   const links = readdirSync(path.join(REPOSITORY, "data", "editions", editions[0]!), { recursive: true, encoding: "utf8" })
     .filter((file) => file.endsWith(".json"))
     .flatMap((file) => {
@@ -321,6 +322,20 @@ test("a measure and the records that apply it link to each other, so neither pag
   }
 });
 
+/** Listed by hand: a new page under a country is added here, on purpose. */
+const HANDOVER_SLUGS: Record<string, string[]> = {
+  ES: [
+    "cuotas-de-pesca",
+    "traspasar-un-barco-de-pesca",
+    "traspasar-permiso-de-marisqueo",
+    "traspasar-una-batea",
+    "traspasar-una-piscifactoria",
+    "jubilarse-y-retirar-un-barco",
+  ],
+  IT: ["comprare-o-ereditare-un-peschereccio", "subingresso-concessione-acquacoltura"],
+  NL: ["vissersschip-overnemen", "binnenvisserij-overnemen", "aquacultuurbedrijf-overnemen"],
+};
+
 /**
  * Two namespaces that must not become one.
  *
@@ -336,7 +351,9 @@ test("a territory never shares a namespace with a page of the site", () => {
 
   for (const [iso, { lang }] of countries) {
     const text = words(lang);
-    const own = new Set([text.aboutSlug, text.reportSlug, SEARCH_SLUGS[iso] ?? "", regionSlug(iso), recordSlug(iso)]);
+    // The pages on handing a business over, where a country has them, written in its language.
+    const written = HANDOVER_SLUGS[iso] ?? [];
+    const own = new Set([text.aboutSlug, text.reportSlug, SEARCH_SLUGS[iso] ?? "", regionSlug(iso), recordSlug(iso), ...written]);
     const published = new Set(
       pages
         .map(({ file }) => file.split(path.sep))
@@ -683,7 +700,8 @@ test("a European record leads to every country, and only a European record's tra
 /**
  * A European record is English and applies everywhere, so its kind, audience and "European Union" are given
  * to the search index in every language the site writes, as an attribute nothing on the page displays.
- * A national record is already written in its readers' language and carries none.
+ * A national record is written in its readers' language and carries none of that vocabulary, only its
+ * country's name in every language, so that a search for "Sweden" finds the Swedish records.
  */
 test("a European record can be searched for in every language, through the site's own vocabulary only", () => {
   const european = pages.filter(({ file }) => file.startsWith(`resources${path.sep}`));
@@ -701,6 +719,8 @@ test("a European record can be searched for in every language, through the site'
     // A national or regional record may carry the territory's other official names (Hargita megye for
     // Harghita), so a reader searching in a minority language finds it; never the European vocabulary.
     const terms = /data-terms="([^"]*)"/u.exec(html)?.[1] ?? "";
+    const country = /data-pagefind-meta="country:([A-Z]{2})"/u.exec(html)?.[1] ?? "";
+    if (country !== "EU") assert.ok(terms.includes(countryNameIn(country, "en")));
     for (const language of LANGUAGES) {
       assert.ok(!terms.includes(words(language).euName), `${file} is written in its readers' language and needs no translated terms`);
     }

@@ -6,7 +6,7 @@
     "region": "galicia"
   },
   "language": "es",
-  "updatedOn": "2026-12-15",
+  "updatedOn": "2026-12-22",
   "context": [
     "El camino de quien compra un barco de pesca que ya trabaja en Galicia pasa por la Consellería do Mar: la transmisión del permiso de explotación junto con el barco (PE401E), el traslado de un permiso a otro barco, que es otro mecanismo (PE401C), la ayuda a la primera adquisición (PE119A) y la formación para los títulos.",
     "Las fichas de la sede electrónica están en gallego; se citan en gallego.",
@@ -100,7 +100,7 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-805",
       "kind": "POLICY",
       "status": "ADMITTED",
-      "reason": "Artículos 61 y 63 leídos en el BOE y procedimiento en la Orden de 15 de junio de 1999, leída en el DOG. No se usa ninguna página de sede.xunta.gal.",
+      "reason": "Artículos 61 y 63 leídos en el BOE y procedimiento en la Orden de 15 de junio de 1999, leída en el DOG. No se usa ninguna página de sede.xunta.gal. Vigencia comprobada el 22 de diciembre de 2026: una resolución publicada en el DOG el 29 de octubre de 2026 autoriza una transmisión conforme a esta orden y al Decreto 406/1996. La corrección de errores del DOG de 3 de agosto de 1999 cambia «batea» por «vivero».",
       "foundBy": "es-galicia-acuicultura-concesiones",
       "checkedOn": "2026-12-15",
       "resourceId": "galicia-transmision-bateas"
@@ -159,6 +159,11 @@
       "date": "2026-12-15",
       "by": "CLAUDE (Claude Code)",
       "summary": "Admitidas tres fichas sobre el relevo (permiso del barco, bateas y marisqueo a pie) a partir de la ley en el BOE y de órdenes del DOG leídas en navegador."
+    },
+    {
+      "date": "2026-12-22",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Comprobadas en navegador las dos dudas de la PR 54: la orden de bateas de 1999 se sigue aplicando (resolución del DOG de octubre de 2026) y las citas del artículo 18 coinciden con el texto consolidado de la Ley 11/2008 en el BOE (última actualización 29/12/2023). La ficha del permiso se apoya en la ley, no sustituye el trámite de la sede."
     }
   ]
 }

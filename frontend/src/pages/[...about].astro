@@ -152,7 +152,7 @@ const sections = [
           {story.costsTitle}
         </h2>
         {story.costs.map((paragraph) => (
-          <p class="mt-3">{paragraph}</p>
+          <p class="mt-3">{paragraph.replace("{countries}", String(countryTerritories().length))}</p>
         ))}
       </section>
 

@@ -8,6 +8,7 @@ import { existsSync, readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { test } from "node:test";
 
+import { CURRENT_EDITION } from "../../src/editions.ts";
 import { archivedAddress, archivePage, leftOut } from "../scripts/archive.ts";
 
 const FRONTEND = path.join(import.meta.dirname, "..");
@@ -82,14 +83,28 @@ test("archives.json lists only editions older than the current one, each with th
   const { archives } = JSON.parse(readFileSync(path.join(FRONTEND, "archives.json"), "utf8")) as {
     archives: Array<{ edition: string; tag: string }>;
   };
-  const current =
-    readdirSync(path.join(FRONTEND, "..", "data", "editions"))
-      .toSorted()
-      .at(-1) ?? "";
+  const current = CURRENT_EDITION;
   for (const { edition, tag } of archives) {
     assert.match(edition, /^\d{4}$/u, `${edition}: an edition is a year`);
     assert.ok(edition < current, `${edition}: the current edition (${current}) is published at the site's own addresses, not archived`);
     assert.match(tag, /^v\d+\.\d+\.\d+$/u, `${edition}: an archive is rebuilt from a release tag, not from a branch that moves`);
   }
   assert.equal(new Set(archives.map(({ edition }) => edition)).size, archives.length, "an edition archived twice");
+});
+
+test("an edition the site no longer shows is archived, so moving to the next year cannot lose the last one", () => {
+  // oxlint-disable-next-line typescript/no-unsafe-type-assertion -- the repository's own file, checked right here
+  const { archives } = JSON.parse(readFileSync(path.join(FRONTEND, "archives.json"), "utf8")) as {
+    archives: Array<{ edition: string }>;
+  };
+  const archived = new Set(archives.map(({ edition }) => edition));
+  const retired = readdirSync(path.join(FRONTEND, "..", "data", "editions"))
+    .filter((name) => /^[0-9]{4}$/u.test(name) && name < CURRENT_EDITION)
+    .toSorted();
+  for (const edition of retired) {
+    assert.ok(
+      archived.has(edition),
+      `${edition} is older than the current edition (${CURRENT_EDITION}) and is not in frontend/archives.json: list it with the last release tag that published it (decisions/038), or the site stops serving it`,
+    );
+  }
 });

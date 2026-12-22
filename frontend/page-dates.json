@@ -1,62 +1,106 @@
 {
   "/about/": {
     "date": "2026-12-22",
-    "text": "855c23dac9afc81a"
+    "text": "07ce661682396704"
   },
   "/de/projekt/": {
     "date": "2026-12-22",
-    "text": "97789bf9aac81ad7"
+    "text": "e79f30b2b1211559"
   },
   "/dk/om/": {
     "date": "2026-12-22",
-    "text": "137b92b27f165a6d"
+    "text": "f02f3b79ca73c3cd"
   },
   "/ee/projektist/": {
     "date": "2026-12-22",
     "text": "04bfe6f5ae40cc23"
   },
+  "/es/cuotas-de-pesca/": {
+    "date": "2026-12-22",
+    "text": "393fb8d8671ceeba"
+  },
+  "/es/jubilarse-y-retirar-un-barco/": {
+    "date": "2026-12-22",
+    "text": "f4fa262305bdf159"
+  },
   "/es/proyecto/": {
     "date": "2026-12-22",
-    "text": "203c1d1f338ae798"
+    "text": "c4f723110d41e049"
+  },
+  "/es/traspasar-permiso-de-marisqueo/": {
+    "date": "2026-12-22",
+    "text": "af401ff2d3d9060f"
+  },
+  "/es/traspasar-un-barco-de-pesca/": {
+    "date": "2026-12-22",
+    "text": "8ebff9926521061b"
+  },
+  "/es/traspasar-una-batea/": {
+    "date": "2026-12-22",
+    "text": "6c9fc5d63611fe51"
+  },
+  "/es/traspasar-una-piscifactoria/": {
+    "date": "2026-12-22",
+    "text": "65260bd46d13690b"
   },
   "/fi/tietoa/": {
     "date": "2026-12-22",
-    "text": "1b23e1e892ba26f6"
+    "text": "da3dc0972c4e84dc"
   },
   "/fr/a-propos/": {
     "date": "2026-12-22",
-    "text": "2fe891957f29ffad"
+    "text": "c838399b9885bf9b"
   },
   "/gr/sxetika/": {
     "date": "2026-12-22",
-    "text": "b579ff194e34e0bc"
+    "text": "9201b047b2ebe9c5"
   },
   "/hr/o-projektu/": {
     "date": "2026-12-22",
-    "text": "340538b1c58ef30a"
+    "text": "012723cb84c0ae91"
+  },
+  "/it/comprare-o-ereditare-un-peschereccio/": {
+    "date": "2026-12-22",
+    "text": "6a1572ed8051f3d6"
   },
   "/it/progetto/": {
     "date": "2026-12-22",
-    "text": "5a4b2cc3a220d20d"
+    "text": "69db27f89ef1704a"
+  },
+  "/it/subingresso-concessione-acquacoltura/": {
+    "date": "2026-12-22",
+    "text": "b0753aa8476ca475"
+  },
+  "/nl/aquacultuurbedrijf-overnemen/": {
+    "date": "2026-12-22",
+    "text": "937f1d55e553c292"
+  },
+  "/nl/binnenvisserij-overnemen/": {
+    "date": "2026-12-22",
+    "text": "4032753b1eded015"
   },
   "/nl/over/": {
     "date": "2026-12-22",
-    "text": "e2f47b9d9ebad460"
+    "text": "de3c9388ecaf9bba"
+  },
+  "/nl/vissersschip-overnemen/": {
+    "date": "2026-12-22",
+    "text": "7a19c5baedea47fb"
   },
   "/pl/o-projekcie/": {
     "date": "2026-12-22",
-    "text": "f98679940e3af8d1"
+    "text": "27692f57ed1ab21a"
   },
   "/pt/sobre/": {
     "date": "2026-12-22",
-    "text": "95e1e433412114a2"
+    "text": "63b0cb88f4e254f4"
   },
   "/se/om/": {
     "date": "2026-12-22",
-    "text": "955e011b17a5f28e"
+    "text": "3767450b00f6cd4f"
   },
   "/si/o-projektu/": {
     "date": "2026-12-22",
-    "text": "4bcfd912afd2de39"
+    "text": "23d673de4280f57e"
   }
 }

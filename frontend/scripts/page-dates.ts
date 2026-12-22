@@ -1,5 +1,5 @@
 /**
- * The day the words of each page written by hand (about, history) last changed, for the sitemap's `lastmod`.
+ * The day the words of each page written by hand (about, history, leaving fishing) last changed, for the sitemap's `lastmod`.
  *
  * No territory file dates these pages, and a sitemap date must be one somebody stated, never the day of a
  * build (decisions/053). So `page-dates.json` states it beside a fingerprint of the words it dates. When the words change,
@@ -31,10 +31,7 @@ export function fingerprint(html: string): string {
 }
 
 /** The sections only a hand-written page has: the about page's, and the history page's. */
-const MARKS = [
-  ['id="costs"', 'id="licence"'],
-  ['id="partners"', 'id="current-site"'],
-];
+const MARKS = [['id="costs"', 'id="licence"'], ['id="partners"', 'id="current-site"'], ["data-handover-page"]];
 
 /** Every built about or history page that is its own original and may be indexed, with the fingerprint of its words. */
 export function writtenPages(dir: string = DIST): Map<string, string> {

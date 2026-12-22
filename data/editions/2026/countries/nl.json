@@ -4,11 +4,11 @@
   "edition": "2026",
   "country": "NL",
   "officialName": "Nederland",
-  "published": "2026-12-05",
+  "published": "2026-12-22",
   "summary": "Bekijk bij RVO hoe u een vissersvaartuig registreert, een vismachtiging aanvraagt of visrechten overdraagt. De NVWA beschrijft welke stappen u zet bij de start of overname van een aquacultuurbedrijf.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Op 5 december 2026 zijn de gepubliceerde procedures van RVO en de NVWA geraadpleegd. Provinciale vergunningen, omgevingsvergunningen en openstelling van subsidies zijn voor deze editie niet vastgesteld.",
+    "note": "Op 5 december 2026 zijn de gepubliceerde procedures van RVO en de NVWA geraadpleegd. Provinciale vergunningen, omgevingsvergunningen en openstelling van subsidies zijn voor deze editie niet vastgesteld. Op 22 december 2026 zijn ook de Visserijwet 1963 en pagina’s van Ondernemersplein en de ILT gelezen.",
     "methods": [
       {
         "method": "WEB_SEARCH",
@@ -21,6 +21,10 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://www.nvwa.nl/"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://wetten.overheid.nl/"
       }
     ]
   },
@@ -33,6 +37,13 @@
         "tool": "CHATGPT",
         "model": "GPT-6",
         "processedAt": "2026-12-05",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-2026-12-22",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-22",
         "promptVersion": "1.1.0"
       }
     ]
@@ -53,7 +64,7 @@
       "operatorType": "PUBLIC",
       "whatItOffers": "Bij RVO schrijft u uw vissersvaartuig in het Nederlands Register van Vissersvaartuigen in. Wisselt het vaartuig van eigenaar? Dan wijzigt u de registratie.",
       "whoCanUseIt": "Eigenaren die hun vaartuig willen inschrijven of de registratie na een eigenaarswissel willen aanpassen.",
-      "howToAccess": "Vraag de inschrijving of wijziging aan bij RVO voordat u gaat vissen. Stuur de bijlagen mee, zoals een koopakte, transportakte of bewijs van inschrijving in het kadaster.",
+      "howToAccess": "Vraag de inschrijving of wijziging aan bij RVO voordat u gaat vissen. Met de registratie vraagt u ook een visvergunning aan. Als eigendomsbewijs dient bijvoorbeeld een koopakte, akte van transport of inschrijving in het kadaster.",
       "accessUrl": "https://www.rvo.nl/onderwerpen/vissersvaartuigen/registratie",
       "targetProfiles": ["NEW_ENTRANT", "SUCCESSOR", "TRANSFEROR"],
       "languages": ["nl"],
@@ -62,7 +73,7 @@
         {
           "url": "https://www.rvo.nl/onderwerpen/vissersvaartuigen/registratie",
           "title": "Registratie vissersvaartuig",
-          "consultedOn": "2026-12-05",
+          "consultedOn": "2026-12-22",
           "quotes": [
             "U schrijft uw vaartuig in in het Nederlands Register van Vissersvaartuigen.",
             "Een registratie aanpassen of opheffen doet u ook bij ons.",
@@ -70,7 +81,8 @@
             "Dit is een bewijs van inschrijving in kadaster, koopakte of akte van transport.",
             "Naast de visvergunning heeft u misschien nog andere vergunningen of machtigingen nodig.",
             "U doet dit voordat u ermee gaat vissen.",
-            "U stuurt een aantal bijlagen mee met uw aanvraag."
+            "U stuurt een aantal bijlagen mee met uw aanvraag.",
+            "Met het registreren van uw vissersvaartuig vraagt u een visvergunning aan."
           ]
         }
       ]
@@ -94,7 +106,7 @@
       "accessUrl": "https://www.rvo.nl/onderwerpen/vismachtigingen-zeevisserij",
       "targetProfiles": ["GENERAL"],
       "languages": ["nl"],
-      "notes": "Een vismachtiging staat op naam van de visser en geldt voor het vermelde vaartuig. Overdracht aan een andere visser is niet mogelijk. RVO beslist uiterlijk binnen acht weken over een wijziging of intrekking.",
+      "notes": "Een vismachtiging is niet hetzelfde als de visvergunning: ze staat op naam van de visser en geldt voor het vermelde vaartuig. Overdracht aan een andere visser is niet mogelijk. RVO beslist uiterlijk binnen acht weken over een wijziging of intrekking.",
       "sources": [
         {
           "url": "https://www.rvo.nl/onderwerpen/vismachtigingen-zeevisserij",
@@ -127,16 +139,16 @@
       "operatorType": "PUBLIC",
       "whatItOffers": "RVO legt uit hoe u het vangstcontingent van uw vaartuig kunt reserveren, overdragen of overschrijven.",
       "whoCanUseIt": "Ondernemers met een vangstcontingent die iets aan hun contingent willen veranderen.",
-      "howToAccess": "Gebruik het aanvraagformulier voor contingenttransacties. Voor huur of verhuur verwijst RVO naar uw producentenorganisatie of groep.",
+      "howToAccess": "Gebruik het aanvraagformulier voor contingenttransacties. Huur en verhuur regelt u via uw producentenorganisatie of groep als u daar lid van bent. Anders geeft u de wijziging vóór 1 maart van het kalenderjaar door aan RVO.",
       "accessUrl": "https://www.rvo.nl/onderwerpen/contingenten",
       "targetProfiles": ["SUCCESSOR", "TRANSFEROR"],
       "languages": ["nl"],
-      "notes": "Bij overdracht aan een vaartuig van een andere ondernemer verliest de oorspronkelijke ondernemer het contingenthouderschap. Voor reserveren en overschrijven gelden afzonderlijke situaties.",
+      "notes": "Bij overdracht aan een vaartuig van een andere ondernemer neemt die het contingent over en bent u niet meer de contingenthouder. Reserveert u het contingent, dan blijft u contingenthouder.",
       "sources": [
         {
           "url": "https://www.rvo.nl/onderwerpen/contingenten",
           "title": "Contingenten",
-          "consultedOn": "2026-12-05",
+          "consultedOn": "2026-12-22",
           "quotes": [
             "Een contingent en een toegestane vangsthoeveelheid zijn gekoppeld aan een vaartuig.",
             "Een aanpassing van uw contingent heet een contingenttransactie.",
@@ -145,7 +157,9 @@
             "U regelt de huur en verhuur van uw contingent via hen.",
             "Formulier aanvraag contingenttransacties",
             "Die vraagt u aan met het formulier onderaan deze paragraaf.",
-            "Deze neemt uw contingent over."
+            "Deze neemt uw contingent over.",
+            "U blijft dan contingenthouder.",
+            "Bent u geen lid van een PO of groep? Geef dan voor 1 maart van het kalenderjaar uw wijzigingen aan ons door."
           ]
         }
       ]
@@ -164,8 +178,8 @@
       "operator": "Rijksdienst voor Ondernemend Nederland",
       "operatorType": "PUBLIC",
       "whatItOffers": "Met deze aanvraag registreert u zich als beroepsvisser om met beroepsvistuigen te vissen. De registratie geldt twee jaar.",
-      "whoCanUseIt": "Mensen die beroepsvisser willen worden, de afgelopen twee jaar niet beroepsmatig hebben gevist en aan de voorwaarden van RVO voldoen.",
-      "howToAccess": "Start de registratie op de RVO-pagina en voeg een assurance-rapport en een bedrijfsplan toe. Daarmee toont u onder meer aan dat u over minstens 250 hectare viswater beschikt.",
+      "whoCanUseIt": "De registratie is bedoeld voor wie beroepsvisser wil worden, de afgelopen twee jaar niet beroepsmatig heeft gevist en aan de voorwaarden van RVO voldoet.",
+      "howToAccess": "Vraag uw registratie aan bij RVO met een assurance-rapport en een bedrijfsplan. Daarmee toont u onder meer aan dat u over minstens 250 hectare viswater beschikt en dat u aan de inkomensvoorwaarde voor visserij zult voldoen.",
       "accessUrl": "https://www.rvo.nl/onderwerpen/registratie-beroepsvisser-binnenwateren/nieuw",
       "targetProfiles": ["NEW_ENTRANT"],
       "languages": ["nl"],
@@ -202,27 +216,28 @@
       },
       "operator": "Rijksdienst voor Ondernemend Nederland",
       "operatorType": "PUBLIC",
-      "whatItOffers": "RVO legt uit hoe u een visrecht op staatswater huurt en hoe u het huurcontract aan een andere ondernemer overdraagt.",
+      "whatItOffers": "Een huurovereenkomst voor visrecht op staatswater kunt u aan een andere ondernemer overdragen. RVO legt ook uit hoe u zo’n visrecht huurt.",
       "whoCanUseIt": "Beroepsvissers die visrecht op staatswater willen aanvragen of hun huurcontract willen overdragen.",
       "howToAccess": "Vraag een huurcontract aan bij RVO en stuur een kaartje mee waarop het water staat. Volg voor overdracht de stappen op de RVO-pagina.",
       "accessUrl": "https://www.rvo.nl/onderwerpen/visrecht-binnenwateren",
       "targetProfiles": ["NEW_ENTRANT", "SUCCESSOR", "TRANSFEROR"],
       "languages": ["nl"],
-      "notes": "Voor gebruik van een gehuurd staatsvisrecht door een ander gelden voorwaarden, waaronder schriftelijke toestemming en goedkeuring van de Kamer voor de Binnenvisserij.",
+      "notes": "Laat u een ander uw gehuurde visrecht gebruiken zonder het over te dragen, dan zijn uw schriftelijke toestemming, een bepaling in de huurovereenkomst die dat toestaat en goedkeuring van de Kamer voor de Binnenvisserij nodig.",
       "sources": [
         {
           "url": "https://www.rvo.nl/onderwerpen/visrecht-binnenwateren",
           "title": "Visrecht op de binnenwateren",
-          "consultedOn": "2026-12-05",
+          "consultedOn": "2026-12-22",
           "quotes": [
             "Beroepsvissers mogen vissen als zij visrecht op het water hebben.",
             "Wilt u een visrecht aanvragen op een staatswater? U vraagt hiervoor een huurovereenkomst bij ons aan.",
             "Beroepsvissers mogen visrecht op aal aanvragen.",
-            "Stuur uw verzoek naar vr@rvo.nl. U stuurt een kaartje met de ligging van het water mee.",
+            "U stuurt een kaartje met de ligging van het water mee.",
             "Ook mag u uw huurovereenkomst overdragen aan een andere ondernemer.",
             "u schriftelijk toestemming geeft;",
             "en u goedkeuring heeft van de Kamer voor de Binnenvisserij.",
-            "Dit regelt u bij de eigenaar zelf."
+            "Dit regelt u bij de eigenaar zelf.",
+            "er in uw huurovereenkomst staat dat iemand anders het visrecht mag gebruiken;"
           ]
         }
       ]
@@ -240,7 +255,7 @@
       },
       "operator": "Rijksdienst voor Ondernemend Nederland",
       "operatorType": "PUBLIC",
-      "whatItOffers": "RVO legt uit hoe u een bestaande beroepsvisvergunning aan een andere ondernemer overdraagt. RVO geeft geen nieuwe vergunningen meer uit.",
+      "whatItOffers": "Een bestaande beroepsvisvergunning voor het IJsselmeergebied kan aan een andere ondernemer worden overgedragen. RVO geeft geen nieuwe vergunningen meer uit.",
       "whoCanUseIt": "Ondernemers met een beroepsvisvergunning voor het IJsselmeer, Markermeer of IJmeer.",
       "howToAccess": "Gebruik het wijzigingsformulier dat RVO op deze pagina noemt. De vergunning vermeldt de houder en het vaartuig.",
       "accessUrl": "https://www.rvo.nl/onderwerpen/beroepsvisserij-ijsselmeer",
@@ -282,7 +297,7 @@
       "accessUrl": "https://www.rvo.nl/onderwerpen/vaste-vistuigen",
       "targetProfiles": ["SUCCESSOR", "TRANSFEROR"],
       "languages": ["nl"],
-      "notes": "Dit is een landelijk RVO-loket. RVO noemt voor visvakken in de Westerschelde een afzonderlijk vergunningvereiste.",
+      "notes": "Dit is een landelijk RVO-loket. Voor overdracht van een vergunning voor zegen of staand want moet de nieuwe eigenaar een standaardvergunning voor hetzelfde gebied hebben. RVO noemt voor visvakken in de Westerschelde een afzonderlijk vergunningvereiste.",
       "sources": [
         {
           "url": "https://www.rvo.nl/onderwerpen/vaste-vistuigen",
@@ -313,18 +328,18 @@
       },
       "operator": "Rijksdienst voor Ondernemend Nederland",
       "operatorType": "PUBLIC",
-      "whatItOffers": "RVO legt uit hoe u bestaande vergunningen en huurcontracten voor schelpdieren kunt wijzigen of overdragen, bijvoorbeeld voor mosselkweek.",
+      "whatItOffers": "Huurovereenkomsten voor mosselpercelen en oesterpercelen en een vergunning voor mosselen mag u aan een andere ondernemer overdragen.",
       "whoCanUseIt": "Ondernemers met een bestaande vergunning of huurovereenkomst voor schelpdieren.",
       "howToAccess": "Gebruik het wijzigingsformulier op de RVO-pagina. Kijk bij uw type vergunning of contract welke wijziging of overdracht mogelijk is.",
       "accessUrl": "https://www.rvo.nl/onderwerpen/vissen-op-schelpdieren",
       "targetProfiles": ["SUCCESSOR", "TRANSFEROR"],
       "languages": ["nl"],
-      "notes": "Dit is een landelijk RVO-loket. De beschreven mosselpercelen liggen onder meer in de Waddenzee en de Oosterschelde. Controleer per recht of overdracht is toegestaan.",
+      "notes": "Dit is een landelijk RVO-loket. Niet elk schelpdierrecht mag worden overgedragen. Controleer per recht of overdracht is toegestaan.",
       "sources": [
         {
           "url": "https://www.rvo.nl/onderwerpen/vissen-op-schelpdieren",
           "title": "Vissen op schelpdieren",
-          "consultedOn": "2026-12-05",
+          "consultedOn": "2026-12-22",
           "quotes": [
             "U heeft een vergunning of huurovereenkomst nodig om op schelpdieren te vissen.",
             "Wilt u uw vergunning of huurovereenkomst wijzigen of overdragen? U regelt dit met het formulier Aangifte van wijziging vergunning, schriftelijke toestemmingen en huurovereenkomsten visserij.",
@@ -334,7 +349,9 @@
             "Heeft u een vergunning voor een MZI? Dan mag u uw vergunning overdragen aan een andere ondernemer.",
             "U mag deze niet overdragen.",
             "Dan mag u die overdragen aan een andere ondernemer.",
-            "Gebruik hiervoor het formulier bovenaan de pagina."
+            "Gebruik hiervoor het formulier bovenaan de pagina.",
+            "U mag uw huurovereenkomst overdragen aan een andere ondernemer.",
+            "Huurovereenkomst oesterpercelen overdragen"
           ]
         }
       ]
@@ -352,7 +369,7 @@
       },
       "operator": "Nederlandse Voedsel- en Warenautoriteit",
       "operatorType": "PUBLIC",
-      "whatItOffers": "De NVWA legt uit wanneer uw aquacultuurbedrijf een erkenning of registratie nodig heeft. Soms is registratie voldoende.",
+      "whatItOffers": "Een aquacultuurbedrijf heeft waarschijnlijk een erkenning van de NVWA nodig; soms is registratie voldoende. Is een erkenning nodig, dan mag u zonder die erkenning niet starten.",
       "whoCanUseIt": "Exploitanten van aquacultuurbedrijven die waterdieren houden of verplaatsen.",
       "howToAccess": "Begin uw erkenningsaanvraag met het formulier op de NVWA-pagina. De NVWA bezoekt uw bedrijf na de aanvraag.",
       "accessUrl": "https://www.nvwa.nl/onderwerpen/dier/aquacultuur/erkenning-of-registratie-aanvragen-voor-uw-aquacultuurinrichting",
@@ -400,23 +417,25 @@
       "operatorType": "PUBLIC",
       "whatItOffers": "De NVWA beschrijft wat de oude en de nieuwe exploitant moeten regelen bij een bedrijfsovername.",
       "whoCanUseIt": "Ondernemers die een bedrijf met NVWA-erkenningen, registraties of vergunningen overnemen of overdragen.",
-      "howToAccess": "De oude exploitant regelt de intrekking en de nieuwe vraagt zelf de documenten aan. Gaat het bedrijf tijdens de overname door? Dien beide bij voorkeur tegelijk in.",
+      "howToAccess": "Stopt de activiteit tijdens de overname, dan trekt de oude exploitant eerst zijn erkenningen en registraties in en vraagt de nieuwe exploitant ze daarna aan. Gaat de activiteit door, dan dienen beiden bij voorkeur tegelijk in, en blijven die van de oude exploitant gelden totdat de aanvraag van de nieuwe is goedgekeurd.",
       "accessUrl": "https://www.nvwa.nl/onderwerpen/zaken-regelen/erkenningen-registraties-en-vergunningen/een-wijziging-doorgeven",
       "targetProfiles": ["SUCCESSOR", "TRANSFEROR"],
       "languages": ["nl"],
-      "notes": "Erkenningen en registraties zijn niet rechtstreeks van het ene bedrijf op het andere over te zetten. De procedure is algemeen en moet voor aquacultuur samen met de specifieke erkennings- en registratievoorwaarden worden gelezen.",
+      "notes": "Erkenningen en registraties zijn niet op naam van een ander bedrijf over te zetten. De procedure is algemeen en moet voor aquacultuur samen met de specifieke erkennings- en registratievoorwaarden worden gelezen.",
       "sources": [
         {
           "url": "https://www.nvwa.nl/onderwerpen/zaken-regelen/erkenningen-registraties-en-vergunningen/een-wijziging-doorgeven",
           "title": "Wijzigen van een bestaande erkenning, registratie of vergunning",
-          "consultedOn": "2026-12-05",
+          "consultedOn": "2026-12-22",
           "quotes": [
             "Wordt uw bedrijf overgenomen door een ander bedrijf? Of neemt u zelf een ander bedrijf over?",
             "Het is niet mogelijk om de erkenningen, registraties en vergunningen van het ene bedrijf over te zetten op naam van een ander bedrijf.",
             "Daarom moeten bij een bedrijfsovername zowel de oude als de nieuwe exploitant iets bij ons regelen.",
             "Daarna vraagt de nieuwe exploitant erkenningen, registraties en vergunningen aan.",
             "Blijven de activiteiten in het bedrijf doorgaan tijdens de overname? Dan moeten de nieuwe en oude exploitant bij voorkeur gelijktijdig hun aanvraag en intrekking indienen.",
-            "Dit is afhankelijk van eventuele activiteiten tijdens de overname."
+            "Dit is afhankelijk van eventuele activiteiten tijdens de overname.",
+            "Dan trekt de oude exploitant eerst zijn erkenningen, registraties en vergunningen in, met ingang van de datum waarop de activiteiten eindigen.",
+            "Wij weten dan dat de erkenningen, registraties en vergunningen van de oude exploitant moeten blijven gelden totdat de aanvraag van de nieuwe exploitant positief is afgehandeld."
           ]
         }
       ]
@@ -434,9 +453,9 @@
       },
       "operator": "Rijksdienst voor Ondernemend Nederland",
       "operatorType": "PUBLIC",
-      "whatItOffers": "RVO legt uit welke voorwaarden gelden bij overname van een garnalenvergunning en welk formulier u gebruikt voor wijzigingen.",
+      "whatItOffers": "RVO geeft geen nieuwe garnalenvergunningen meer uit. Wie er een wil, moet die van een andere ondernemer overnemen, en dat kan als aan de voorwaarden van RVO is voldaan.",
       "whoCanUseIt": "Ondernemers die een garnalenvergunning willen overnemen of wijzigen.",
-      "howToAccess": "Controleer of uw vaartuig is geregistreerd en of het motorvermogen aan de voorwaarde voldoet. Neem voor overname contact op met RVO en gebruik voor wijzigingen het formulier op de pagina.",
+      "howToAccess": "Uw vaartuig moet geregistreerd zijn, u hebt een erkenning fabrieksvaartuig van de NVWA nodig en het motorvermogen moet aan de voorwaarde voldoen. Neem voor overname contact op met RVO en gebruik voor wijzigingen het formulier op de pagina.",
       "accessUrl": "https://www.rvo.nl/onderwerpen/overzicht-garnalenvissers/documenten",
       "targetProfiles": ["SUCCESSOR", "TRANSFEROR"],
       "languages": ["nl"],
@@ -445,13 +464,120 @@
         {
           "url": "https://www.rvo.nl/onderwerpen/overzicht-garnalenvissers/documenten",
           "title": "Garnalenvisserij: welke documenten heeft u nodig?",
-          "consultedOn": "2026-12-05",
+          "consultedOn": "2026-12-22",
           "quotes": [
             "Uw vaartuig is ingeschreven in het Nederlands Register voor Vissersvaartuigen.",
             "Het vermogen van uw vaartuig mag niet hoger zijn dan het vermogen van het vaartuig waarvan u de vergunning overneemt.",
             "Voldoet u aan de voorwaarden? Stuur een e-mail naar vr@rvo.nl.",
             "U regelt dit met het formulier Aangifte van wijziging vergunning, schriftelijke toestemmingen en huurovereenkomsten visserij.",
-            "De garnalenvergunning hoort bij uw vaartuig."
+            "De garnalenvergunning hoort bij uw vaartuig.",
+            "Er worden geen nieuwe garnalenvergunningen meer uitgegeven.",
+            "U heeft een Erkenning fabrieksvaartuig."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nl-ilt-certificaten-bij-overname",
+      "generatorId": "claude-2026-12-22",
+      "name": "Certificaten aanvragen bij overname van een vissersvaartuig",
+      "metaTitle": "Certificaten bij overname van een vissersschip",
+      "metaDescription": "Neemt u een vissersvaartuig over? Dan vraagt u bij de ILT certificaten aan met een apart formulier.",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Inspectie Leefomgeving en Transport",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Neemt u een zeevissersvaartuig over dat al onder toezicht van de ILT staat, dan moet het nieuwe certificaten hebben. Als nieuwe eigenaar vraagt u die bij de ILT aan.",
+      "whoCanUseIt": "De nieuwe eigenaar van een zeevissersvaartuig, of een gemachtigde tussenpersoon.",
+      "howToAccess": "Laat eerst de meetbrief aanpassen en schrijf het vaartuig in bij RVO. Vraag de certificaten daarna aan met het formulier van de ILT.",
+      "accessUrl": "https://www.ilent.nl/onderwerpen/scheepvaart-algemeen/visserij/overname-zeevissersvaartuig",
+      "targetProfiles": ["SUCCESSOR"],
+      "languages": ["nl"],
+      "notes": "Soms zijn ook aansprakelijkheidscertificaten nodig. Certificaten zijn geen visvergunning.",
+      "sources": [
+        {
+          "url": "https://www.ilent.nl/onderwerpen/scheepvaart-algemeen/visserij/overname-zeevissersvaartuig",
+          "title": "Certificaten voor een zeevissersvaartuig bij overname – ILT",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Neemt u een zeevissersvaartuig over dat al onder toezicht staat van de Inspectie Leefomgeving en Transport (ILT)? Dat vaartuig moet nieuwe certificaten hebben.",
+            "De meetbrief laten aanpassen.",
+            "Als nieuwe eigenaar vraagt u deze certificaten aan bij de ILT.",
+            "Aansprakelijkheidscertificaten aanvragen als die nodig zijn."
+          ]
+        },
+        {
+          "url": "https://ondernemersplein.overheid.nl/wetten-en-regels/vissersvaartuig-registreren/",
+          "title": "Vissersvaartuig registreren en gebruiken",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Als u een vissersvaartuig overneemt, vult u bij ILT het formulier Aanvraag certificaten vissersvaartuig bij overname in."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nl-visrecht-huur-bij-overlijden",
+      "generatorId": "claude-2026-12-22",
+      "name": "Gehuurd visrecht als de huurder overlijdt",
+      "metaTitle": "Visrecht en overlijden van de huurder",
+      "metaDescription": "De huur van visrecht op de binnenwateren loopt na overlijden tijdelijk door met de erfgenamen.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Kamer voor de Binnenvisserij",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Overlijdt de huurder van visrecht, dan loopt de huurovereenkomst door met de gezamenlijke erfgenamen tot het einde van het eerstvolgende huurjaar, tenzij ze om een andere reden eerder eindigt. Is de nalatenschap wettelijk verdeeld, dan loopt ze die periode door met de echtgenoot of geregistreerde partner.",
+      "whoCanUseIt": "Erfgenamen, echtgenoot of geregistreerde partner van een overleden huurder van visrecht.",
+      "howToAccess": "De regel staat in de Visserijwet.",
+      "accessUrl": "https://wetten.overheid.nl/BWBR0002416",
+      "languages": ["nl"],
+      "notes": "Deze regel geldt niet voor de visserij in het IJsselmeer en in enkele andere wateren.",
+      "sources": [
+        {
+          "url": "https://wetten.overheid.nl/BWBR0002416",
+          "title": "Visserijwet 1963, artikelen 24 en 34",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Na het overlijden van de huurder loopt de overeenkomst met de gezamenlijke erfgenamen door tot het einde van het eerstvolgende huurjaar",
+            "De bepalingen van deze paragraaf gelden niet voor de visserij in het IJsselmeer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nl-visrecht-verlenging-pensioenleeftijd",
+      "generatorId": "claude-2026-12-22",
+      "name": "Gehuurd visrecht verlengen rond de AOW-leeftijd",
+      "metaTitle": "Visrecht verlengen rond de AOW-leeftijd",
+      "metaDescription": "Wanneer de Kamer voor de Binnenvisserij de verlenging van gehuurd visrecht afwijst vanwege de AOW-leeftijd.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Kamer voor de Binnenvisserij",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Biedt de verhuurder een nieuwe overeenkomst aan die de huurder niet aanvaardt, wil de verhuurder niet doorgaan of is de huur niet voor zes jaar aangegaan, dan kan de huurder de Kamer vragen de lopende overeenkomst te verlengen. De Kamer wijst dat af als de verhuurder niet wil doorgaan omdat de huurder vóór het einde van de lopende overeenkomst de AOW-leeftijd heeft bereikt of zal bereiken. Het verzoek moet ten minste een half jaar vóór het einde van de lopende overeenkomst worden gedaan.",
+      "whoCanUseIt": "Huurders van visrecht op de binnenwateren met een overeenkomst van meer dan een jaar.",
+      "howToAccess": "Doe het verzoek ten minste een half jaar vóór het einde van de lopende overeenkomst.",
+      "accessUrl": "https://wetten.overheid.nl/BWBR0002416",
+      "languages": ["nl"],
+      "notes": "Deze regeling geldt niet voor huurovereenkomsten van maximaal één jaar en evenmin voor de visserij in het IJsselmeer en bepaalde andere wateren.",
+      "sources": [
+        {
+          "url": "https://wetten.overheid.nl/BWBR0002416",
+          "title": "Visserijwet 1963, artikelen 24 en 33",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "kan de huurder de Kamer verzoeken de lopende overeenkomst te verlengen",
+            "De Kamer wijst het verzoek in ieder geval af indien de verhuurder de overeenkomst niet wil voortzetten",
+            "Dit verzoek wordt ten minste een half jaar vóór het einde van de lopende overeenkomst gedaan."
           ]
         }
       ]

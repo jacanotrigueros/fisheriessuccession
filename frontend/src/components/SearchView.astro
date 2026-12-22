@@ -24,7 +24,7 @@ import Breadcrumbs from "./Breadcrumbs.astro";
 import ResourceCard from "./ResourceCard.astro";
 import type { Resource, Territory } from "../lib/corpus.ts";
 import { ICON, kindIcon, statusIcon } from "../lib/icons.ts";
-import { callStateLabel } from "../lib/vocabulary.ts";
+import { callStateLabel, stateLabel } from "../lib/vocabulary.ts";
 import { counted, words } from "../lib/words.ts";
 import { searchPath } from "../../public/search-scope.js";
 
@@ -95,6 +95,7 @@ const labels = {
       facets.map((facet) => [facet.name, Object.fromEntries(facet.options.map((option) => [option.value, option.label]))]),
     ),
     openCalls: { OPEN: text.openCallsOnly },
+    status: Object.fromEntries(statuses.map((status) => [status, stateLabel(status, language)])),
   },
 };
 const strings = {

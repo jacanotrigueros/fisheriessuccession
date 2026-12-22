@@ -2,6 +2,8 @@ import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
 import { test } from "node:test";
 
+import { CURRENT_EDITION } from "../../src/editions.ts";
+
 const root = new URL("../../", import.meta.url);
 const read = (file: string): string => readFileSync(new URL(file, root), "utf8");
 
@@ -55,7 +57,7 @@ test("the EU comparison lists every member state, not a top five", () => {
 });
 
 test("a country banner and the EU table show the same share of fishers", () => {
-  const dir = new URL("data/editions/2026/countries/", root);
+  const dir = new URL(`data/editions/${CURRENT_EDITION}/countries/`, root);
   let compared = 0;
   for (const file of readdirSync(dir).filter((name) => name.endsWith(".json"))) {
     const data = JSON.parse(readFileSync(new URL(file, dir), "utf8")) as {

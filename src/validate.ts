@@ -13,7 +13,7 @@
  * It says how many files it checked, so a run over nothing cannot read as a clean run.
  */
 import { checkBrief, listBriefFiles, loadBriefs, RESEARCH_DIR } from "./briefs.ts";
-import { continuityWarnings, diffEditions } from "./diff.ts";
+import { continuityWarnings, diffEditions, writtenIn } from "./diff.ts";
 import { editionOf, EDITIONS_DIR, listEditionFiles, loadSnapshots, type LoadedSnapshot } from "./editions.ts";
 import { damageInFile, damageInTree, type JsonDamage } from "./json-damage.ts";
 import { isEntryPoint, runMain } from "./paths.ts";
@@ -102,10 +102,11 @@ export function validateEditions(
     reviews.push(...report.reviews);
 
     // What a reader of two editions can no longer follow. A warning, because only a person can say
-    // whether a record ended or was renamed by mistake.
+    // whether a record ended or was renamed by mistake. Only the territories the newer edition has
+    // written are compared: a half-written edition has not lost the records it has not reached yet.
     const earlier = years[position - 1];
     if (earlier !== undefined) {
-      warnings.push(...continuityWarnings(diffEditions(earlier, byEdition.get(earlier) ?? [], year, group)));
+      warnings.push(...continuityWarnings(diffEditions(earlier, writtenIn(byEdition.get(earlier) ?? [], group), year, group)));
     }
   }
 

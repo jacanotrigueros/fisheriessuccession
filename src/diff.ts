@@ -10,7 +10,7 @@
  * resource that simply vanishes instead of being kept as DISCONTINUED or HISTORICAL, and the same page
  * coming back under a new id. Both destroy the only thing that makes a series of editions a series.
  */
-import { loadSnapshots, type LoadedSnapshot } from "./editions.ts";
+import { insideEdition, loadSnapshots, type LoadedSnapshot } from "./editions.ts";
 import { isEntryPoint, runMain } from "./paths.ts";
 import type { Metric, Resource } from "./types/edition.ts";
 import { canonicalPage } from "./urls.ts";
@@ -63,6 +63,19 @@ function describeChanges(before: Resource, after: Resource): string[] {
     if (!currentCalls.has(name)) changes.push(`call "${name}" is no longer listed`);
   }
   return changes;
+}
+
+/**
+ * The files of the older edition that the newer one has written, which are the only ones the newer one
+ * can be said to have dropped records from.
+ *
+ * An edition is written territory by territory over weeks. Until a territory's file exists, its records
+ * have not vanished: nobody has yet read them again. Comparing the whole older edition against a half-written
+ * one would report every unwritten territory as a loss and bury the one that is real.
+ */
+export function writtenIn(previous: readonly LoadedSnapshot[], current: readonly LoadedSnapshot[]): LoadedSnapshot[] {
+  const written = new Set(current.map(({ file }) => insideEdition(file)));
+  return previous.filter(({ file }) => written.has(insideEdition(file)));
 }
 
 export function diffEditions(
