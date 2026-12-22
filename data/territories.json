@@ -5251,6 +5251,70 @@
           "parentHub": "nord"
         }
       ]
+    },
+    "CY": {
+      "name": "Κύπρος",
+      "lang": "el",
+      "locale": "el-CY",
+      "hubLabel": "Περιοχές",
+      "leafLevel": "district-unit",
+      "leafLabel": "Επαρχιακές Μονάδες",
+      "sources": [
+        {
+          "url": "https://www.gov.cy/moa-dfmr/contact/",
+          "authority": "Τμήμα Αλιείας και Θαλασσίων Ερευνών",
+          "purpose": "Οι Επαρχιακές Μονάδες του Τμήματος."
+        }
+      ],
+      "rationale": "Ακολουθούνται οι Επαρχιακές Μονάδες του Τμήματος Αλιείας και Θαλασσίων Ερευνών ως μονάδες έρευνας, όχι η διοικητική διαίρεση της χώρας. Οι άδειες ρυθμίζονται από εθνικούς νόμους.",
+      "hubs": [
+        {
+          "slug": "lemesos",
+          "name": "Λεμεσός",
+          "members": ["lemesos"]
+        },
+        {
+          "slug": "larnaka",
+          "name": "Λάρνακα",
+          "members": ["larnaka"]
+        },
+        {
+          "slug": "pafos",
+          "name": "Πάφος",
+          "members": ["pafos"]
+        },
+        {
+          "slug": "paralimni",
+          "name": "Παραλίμνι",
+          "members": ["paralimni"]
+        }
+      ],
+      "regions": [
+        {
+          "slug": "lemesos",
+          "name": "Λεμεσός",
+          "inPhrase": "στην Επαρχιακή Μονάδα Λεμεσού",
+          "parentHub": "lemesos"
+        },
+        {
+          "slug": "larnaka",
+          "name": "Λάρνακα",
+          "inPhrase": "στην Επαρχιακή Μονάδα Λάρνακας",
+          "parentHub": "larnaka"
+        },
+        {
+          "slug": "pafos",
+          "name": "Πάφος",
+          "inPhrase": "στην Επαρχιακή Μονάδα Πάφου",
+          "parentHub": "pafos"
+        },
+        {
+          "slug": "paralimni",
+          "name": "Παραλίμνι",
+          "inPhrase": "στην Επαρχιακή Μονάδα Παραλιμνίου",
+          "parentHub": "paralimni"
+        }
+      ]
     }
   }
 }

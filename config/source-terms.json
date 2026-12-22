@@ -1357,6 +1357,19 @@
         "link": "PERMITTED",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "gov.cy",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.gov.cy/moa-dfmr/",
+      "readOn": "2026-12-22",
+      "quote": "© Republic of Cyprus, 2026",
+      "finding": "The footers of gov.cy and of the Department of Fisheries link only to privacy, cookies, accessibility and the assistant policy: no terms of use were found. The one notice is a general copyright line, which neither grants nor reserves quoting or linking in particular.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
