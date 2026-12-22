@@ -3,7 +3,7 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
-## Unreleased
+## 1.10.0 — 2026-12-22
 
 - Spain: the single page for leaving fishing gives way to one page per activity (taking over a fishing vessel, a
   shellfish gathering permit, a mussel raft or a fish farm, and retiring with a vessel) and one on fishing quotas.
