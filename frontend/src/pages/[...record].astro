@@ -65,6 +65,7 @@ import { codesInBrackets, recordSubdivisions, titleWithCodes } from "../lib/subd
 import { flagOf, ICON, PRACTICAL_ICON } from "../lib/icons.ts";
 import { euCardIn } from "../lib/eu-presentation.ts";
 import { countryNameIn, dateIn } from "../lib/language.ts";
+import { SEARCH_ALIASES } from "../lib/search-aliases.ts";
 import {
   assetLabel,
   channelLabel,
@@ -430,6 +431,7 @@ const searchTerms = isEuropean
       ...new Set([
         ...searchLanguages.map((other) => countryNameIn("country" in territory.layer ? territory.layer.country : "", other)),
         ...territorySearchNames(territory.layer, territories),
+        ...(SEARCH_ALIASES[resource.id] ?? []),
       ]),
     ].join(" · ");
 const trail = [
