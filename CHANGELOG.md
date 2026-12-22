@@ -3,6 +3,11 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
+## Unreleased
+
+- Search no longer returns records for a word that only shares its first letters with what they say.
+- Search: a country's name, in any of the site's languages, now finds that country's records ("Sweden", "Spanien").
+
 ## 1.9.0 — 2026-12-22
 
 - Let readers leave an optional contact email on the shared report form so that the maintainer can reply or ask for clarification.
