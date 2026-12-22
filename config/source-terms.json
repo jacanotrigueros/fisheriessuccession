@@ -2,6 +2,19 @@
   "purpose": "Readings of source reuse terms. Restricted sources are kept in the research brief until the documented permission allows publication.",
   "sources": [
     {
+      "host": "sede.transportes.gob.es",
+      "ground": "TERMS",
+      "termsUrl": "https://sede.transportes.gob.es/aviso-legal",
+      "readOn": "2026-12-15",
+      "quote": "La información disponible en este sitio web, salvo indicación expresa en contrario, es susceptible de reutilización",
+      "finding": "The notice permits commercial and non-commercial reuse provided the meaning is not distorted, the source is cited and the date of last update is mentioned. The procedure page read shows no usable update date, so records carry the date they were read.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
       "host": "sede.xunta.gal",
       "ground": "TERMS",
       "termsUrl": "https://sede.xunta.gal/aviso-legal",

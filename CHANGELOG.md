@@ -5,8 +5,10 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 
 ## Unreleased
 
+- Spain: two national records for somebody taking over a fishing vessel, on reporting the change of owner
+  within three months and the change of operator. The coverage note now counts eight regions, not seven.
 - Fix wording found in a site review: no call is called open on the Slovenian page, the Croatian and Spanish
-  licence cards name the step with the authority, Spain no longer states a count of communities, the European
+  licence cards name the step with the authority, the European
   first-vessel card reads in each country's language and the country menu's second names are 16 px.
 - Record on the Swedish and Slovenian pages what was found about first-vessel support.
 - Add Sweden, with Swedish and its twenty-one counties: seven national records on the fishing licence, vessel
