@@ -1,0 +1,165 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "COUNTRY",
+    "country": "SE"
+  },
+  "language": "sv",
+  "updatedOn": "2026-12-15",
+  "context": [
+    "Håll isär fartygets ägare, fiskelicensinnehavaren, fisketillståndet, fiskerättigheterna och de årliga fiskemöjligheterna. Havs- och vattenmyndigheten prövar licens och överlåtelser; Transportstyrelsen för fartygsregistret.",
+    "Fiske i insjöar och på enskilt vatten följer egna regler. Ett fiskearrende är ett avtal med fastighetsägaren och ersätter inte myndighetens licens."
+  ],
+  "portals": [
+    {
+      "name": "Havs- och vattenmyndigheten",
+      "url": "https://www.havochvatten.se/fiske-och-handel.html",
+      "what": "Licenser, tillstånd och föreskrifter för yrkesfisket."
+    },
+    {
+      "name": "Jordbruksverket",
+      "url": "https://jordbruksverket.se/stod/fiske-och-vattenbruk",
+      "what": "Stöd till fiske och vattenbruk."
+    }
+  ],
+  "openData": [],
+  "queries": [
+    {
+      "id": "se-vessel",
+      "query": "Sverige yrkesfiske fiskebåt ägarbyte generationsskifte fiskelicens",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "se-aquaculture",
+      "query": "Sverige vattenbruk fiskodling tillstånd överlåtelse ny ägare",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "se-support",
+      "query": "Sverige havs- fiskeri- och vattenbruksprogrammet startstöd yrkesfiskare investeringsstöd",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "se-inland",
+      "query": "Sverige insjöfiske yrkesfiske fiskearrende fiskerätt utbildning rådgivning",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "se-fiskelicens-havet-kalla",
+      "name": "Fiskelicens för yrkesfiske i havet",
+      "url": "https://www.havochvatten.se/fiske-och-handel/licenser-och-fisketillstand/fiskelicens-for-yrkesfiskare.html",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Sidan lästes i webbläsare och posten bygger på dess ordalydelse.",
+      "foundBy": "se-vessel",
+      "checkedOn": "2026-12-15",
+      "resourceId": "se-fiskelicens-havet"
+    },
+    {
+      "id": "se-byte-av-licensinnehavare-kalla",
+      "name": "Byte av fiskelicensinnehavare inom fiskeföretaget",
+      "url": "https://www.havochvatten.se/download/18.3c1eaf67196b5d3de369ebcd/1747640117396/HVMFS%202014.19%20-%20keu%2020250601.pdf",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Sidan lästes i webbläsare och posten bygger på dess ordalydelse.",
+      "foundBy": "se-vessel",
+      "checkedOn": "2026-12-15",
+      "resourceId": "se-byte-av-licensinnehavare"
+    },
+    {
+      "id": "se-agarbyte-fiskebat-kalla",
+      "name": "Anmälan av ägarbyte för fiskebåt",
+      "url": "https://www.transportstyrelsen.se/sv/sjofart/fartyg/fartygsregistret/bat/fiskebat/anmal-agarbyte-forvarv/",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Sidan lästes i webbläsare och posten bygger på dess ordalydelse.",
+      "foundBy": "se-vessel",
+      "checkedOn": "2026-12-15",
+      "resourceId": "se-agarbyte-fiskebat"
+    },
+    {
+      "id": "se-overlatelse-fiskemojligheter-kalla",
+      "name": "Överlåtelse av fiskerättigheter och fiskemöjligheter",
+      "url": "https://www.havochvatten.se/fiske-och-handel/licenser-och-fisketillstand/fisketillstand/arliga-demersala-fiskemojligheter.html",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Sidan lästes i webbläsare och posten bygger på dess ordalydelse.",
+      "foundBy": "se-vessel",
+      "checkedOn": "2026-12-15",
+      "resourceId": "se-overlatelse-fiskemojligheter"
+    },
+    {
+      "id": "se-fiskearrende-overgang-kalla",
+      "name": "Fiskearrende för yrkesfiske vid överlåtelse eller dödsfall",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1957390-om-fiskearrenden_sfs-1957-390/",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Sidan lästes i webbläsare och posten bygger på dess ordalydelse.",
+      "foundBy": "se-inland",
+      "checkedOn": "2026-12-15",
+      "resourceId": "se-fiskearrende-overgang"
+    },
+    {
+      "id": "se-personlig-fiskelicens-kalla",
+      "name": "Personlig fiskelicens för yrkesfiske",
+      "url": "https://www.havochvatten.se/fiske-och-handel/licenser-och-fisketillstand/personlig-fiskelicens.html",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Sidan lästes i webbläsare och posten bygger på dess ordalydelse.",
+      "foundBy": "se-inland",
+      "checkedOn": "2026-12-15",
+      "resourceId": "se-personlig-fiskelicens"
+    },
+    {
+      "id": "se-startstod-vattenbruk-kalla",
+      "name": "Startstöd för vattenbruk",
+      "url": "https://jordbruksverket.se/stod/fiske-och-vattenbruk/hallbara-vattenbruk/startstod",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "reason": "Sidan lästes i webbläsare och posten bygger på dess ordalydelse.",
+      "foundBy": "se-support",
+      "checkedOn": "2026-12-15",
+      "resourceId": "se-startstod-vattenbruk"
+    }
+  ],
+  "expectedInstruments": [
+    {
+      "id": "se-expected-1",
+      "name": "Byte av innehavare eller ägare",
+      "lookFor": "Regler och blanketter för hur licens, tillstånd eller registrering går till en ny innehavare.",
+      "kinds": ["POLICY"]
+    },
+    {
+      "id": "se-expected-2",
+      "name": "Startstöd för nya i yrket",
+      "lookFor": "Stöd till unga eller nya fiskare och vattenbrukare, med öppna eller stängda omgångar.",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "se-expected-3",
+      "name": "Yrkesutbildning",
+      "lookFor": "Utbildningar och behörigheter för yrkesfiske och vattenbruk.",
+      "kinds": ["TRAINING"]
+    },
+    {
+      "id": "se-expected-4",
+      "name": "Rådgivning vid generationsskifte",
+      "lookFor": "Rådgivning eller nätverk för den som ska ta över eller lämna ett fiske- eller vattenbruksföretag.",
+      "kinds": ["ADVICE", "SUCCESSION_SERVICE"]
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-15",
+      "by": "CLAUDE",
+      "summary": "Första passet: officiella sidor om licens, licensbyte, ägarbyte av båt, överlåtelser, fiskearrende, personlig licens och startstöd lästa i webbläsare. Utbildning, rådgivning, vattenbrukstillstånd och länsnivån återstår."
+    },
+    {
+      "date": "2026-12-15",
+      "by": "CLAUDE (claude-sonnet-5-5)",
+      "summary": "Sökte stöd till ett första fiskefartyg: förordning (2022:1461), https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-20221461-om-stod-fran-europeiska_sfs-2022-1461/ , anger inget sådant stöd. Noterat som begränsning."
+    }
+  ]
+}

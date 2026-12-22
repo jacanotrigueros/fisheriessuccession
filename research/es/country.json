@@ -5,7 +5,7 @@
     "country": "ES"
   },
   "language": "es",
-  "updatedOn": "2026-12-04",
+  "updatedOn": "2026-12-15",
   "context": [
     "Los títulos profesionales para trabajar a bordo los regula el Estado; los trámites sobre el barco y su permiso de explotación y las ayudas a la primera compra son autonómicos.",
     "La propiedad del barco, el permiso de explotación, el traslado de un permiso a otro barco, los derechos de flota y las ayudas con plazo son cosas distintas: nunca se supone que la transmisión de una arrastre a las demás.",
@@ -59,6 +59,11 @@
       "id": "es-region-fempa-acuicultura",
       "kinds": ["FINANCIAL_SUPPORT", "OFFICIAL_PORTAL"],
       "query": "{region} convocatoria FEMPA 2026 pesca profesional acuicultura primera instalación transferencia"
+    },
+    {
+      "id": "es-cambio-titular-buque",
+      "kinds": ["POLICY"],
+      "query": "cambio de titularidad buque pesquero compraventa herencia Capitanía Marítima cambio de armador"
     }
   ],
   "leads": [
@@ -173,6 +178,38 @@
       "reason": "Página oficial leída entera; su aviso legal permite reutilizar citando la fuente.",
       "foundBy": "es-fempa-primera-compra-2026",
       "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "lead-es-cambio-propietario-buque",
+      "name": "Comunicar el cambio de propietario de un barco",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-19704",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "resourceId": "es-cambio-propietario-buque",
+      "reason": "Artículos 53 y 54 leídos en el BOE y trámite leído en la sede de Transportes, cuyo aviso legal permite reutilizar citando la fuente.",
+      "foundBy": "es-cambio-titular-buque",
+      "checkedOn": "2026-12-15"
+    },
+    {
+      "id": "lead-es-cambio-armador-buque",
+      "name": "Cambio de armador de un barco de pesca",
+      "url": "https://sede.mapa.gob.es/portal/site/seMAPA/ficha-procedimiento?procedure_suborg_responsable=28&procedure_etiqueta_pdu=null&procedure_id=873&by=type",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "resourceId": "es-cambio-armador-buque",
+      "reason": "Ficha del procedimiento leída en la sede del MAPA, contrastada con el Real Decreto 1044/2022 y la Ley 5/2023. No se leyeron el PDF de información detallada ni el formulario.",
+      "foundBy": "es-cambio-titular-buque",
+      "checkedOn": "2026-12-15"
+    },
+    {
+      "id": "lead-es-herencia-buque",
+      "name": "Transmisión de un barco de pesca por herencia",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-19704",
+      "kind": "POLICY",
+      "status": "TO_CHECK",
+      "reason": "Los artículos 53 y 54 tratan la transferencia entre vivos y la sede habla de compraventa. Falta una fuente que diga cómo se anota la adquisición por herencia.",
+      "foundBy": "es-cambio-titular-buque",
+      "checkedOn": "2026-12-15"
     }
   ],
   "log": [
@@ -200,6 +237,11 @@
       "date": "2026-12-04",
       "by": "CLAUDE (Claude Code)",
       "summary": "Admitido el traspaso de posibilidades de pesca y actualizada la ficha de títulos al texto consolidado."
+    },
+    {
+      "date": "2026-12-15",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Admitidos el cambio de propietario y el cambio de armador de un barco, leídos en navegador; corregido el número de comunidades con fichas."
     }
   ]
 }

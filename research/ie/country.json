@@ -5,7 +5,7 @@
     "country": "IE"
   },
   "language": "en",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-15",
   "context": [
     "Professional sea and inland capture fisheries and aquaculture. Vessel ownership, registration, licensing, capacity, aquaculture and foreshore consents must be checked separately.",
     "The 26 geographic counties are research locations within three NUTS 2 groups, not local authority or fisheries licensing boundaries. National procedures, sea areas, harbour jurisdictions and FLAG territories must be checked independently. Northern Ireland is outside this EU jurisdiction."
@@ -212,8 +212,8 @@
       "url": "https://www.fisheriesireland.ie/our-services/public-services/oyster-dredge-licences",
       "kind": "OFFICIAL_PORTAL",
       "status": "ADMITTED",
-      "reason": "Checked the procedure, the fee and the 2026 deadline on the Inland Fisheries Ireland page. Reproduction for non-commercial use is permitted with the source acknowledged.",
-      "checkedOn": "2026-12-05",
+      "reason": "Checked the procedure, the fee and the 2027 deadline on the Inland Fisheries Ireland page, and the register condition in its 2027 procedure document. Reproduction for non-commercial use is permitted with the source acknowledged.",
+      "checkedOn": "2026-12-15",
       "resourceId": "ie-oyster-dredge-licence-applications"
     }
   ],
@@ -263,6 +263,11 @@
       "date": "2026-12-05",
       "by": "RESEARCHER",
       "summary": "Admitted one national procedure: oyster dredge licence applications to Inland Fisheries Ireland."
+    },
+    {
+      "date": "2026-12-15",
+      "by": "RESEARCHER",
+      "summary": "The oyster dredge page had moved to the 2027 season: deadline 18 December 2026. Updated the record from the page and the 2027 procedure document."
     }
   ]
 }

@@ -2806,6 +2806,361 @@
           "nutsCode": "HR065"
         }
       ]
+    },
+    "SE": {
+      "name": "Sverige",
+      "lang": "sv",
+      "locale": "sv-SE",
+      "hubLabel": "Riksområde",
+      "leafLevel": "län",
+      "leafLabel": "Län",
+      "sources": [
+        {
+          "url": "https://www.scb.se/hitta-statistik/regional-statistik-och-kartor/regionala-indelningar/lan-och-kommuner/lan-och-kommuner-i-kodnummerordning/",
+          "authority": "SCB (Statistiska centralbyrån)",
+          "purpose": "Förteckning över län i kodnummerordning."
+        },
+        {
+          "url": "https://www.scb.se/contentassets/4e32573a1c8f46d1a5ca29e381fb462f/nuts_1_2_3_20080101.pdf",
+          "authority": "SCB (Statistiska centralbyrån)",
+          "purpose": "Länens indelning i riksområden (NUTS 2)."
+        }
+      ],
+      "rationale": "Länen är söknivån, eftersom länsstyrelserna finns där; de grupperas efter de åtta riksområdena i NUTS 2.",
+      "hubs": [
+        {
+          "slug": "stockholm",
+          "name": "Stockholm",
+          "members": ["stockholm"]
+        },
+        {
+          "slug": "ostra-mellansverige",
+          "name": "Östra Mellansverige",
+          "members": ["uppsala", "sodermanland", "ostergotland", "orebro", "vastmanland"]
+        },
+        {
+          "slug": "smaland-med-oarna",
+          "name": "Småland med öarna",
+          "members": ["jonkoping", "kronoberg", "kalmar", "gotland"]
+        },
+        {
+          "slug": "sydsverige",
+          "name": "Sydsverige",
+          "members": ["blekinge", "skane"]
+        },
+        {
+          "slug": "vastsverige",
+          "name": "Västsverige",
+          "members": ["halland", "vastra-gotaland"]
+        },
+        {
+          "slug": "norra-mellansverige",
+          "name": "Norra Mellansverige",
+          "members": ["varmland", "dalarna", "gavleborg"]
+        },
+        {
+          "slug": "mellersta-norrland",
+          "name": "Mellersta Norrland",
+          "members": ["vasternorrland", "jamtland"]
+        },
+        {
+          "slug": "ovre-norrland",
+          "name": "Övre Norrland",
+          "members": ["vasterbotten", "norrbotten"]
+        }
+      ],
+      "regions": [
+        {
+          "slug": "stockholm",
+          "name": "Stockholms län",
+          "inPhrase": "i Stockholms län",
+          "parentHub": "stockholm"
+        },
+        {
+          "slug": "uppsala",
+          "name": "Uppsala län",
+          "inPhrase": "i Uppsala län",
+          "parentHub": "ostra-mellansverige"
+        },
+        {
+          "slug": "sodermanland",
+          "name": "Södermanlands län",
+          "inPhrase": "i Södermanlands län",
+          "parentHub": "ostra-mellansverige"
+        },
+        {
+          "slug": "ostergotland",
+          "name": "Östergötlands län",
+          "inPhrase": "i Östergötlands län",
+          "parentHub": "ostra-mellansverige"
+        },
+        {
+          "slug": "jonkoping",
+          "name": "Jönköpings län",
+          "inPhrase": "i Jönköpings län",
+          "parentHub": "smaland-med-oarna"
+        },
+        {
+          "slug": "kronoberg",
+          "name": "Kronobergs län",
+          "inPhrase": "i Kronobergs län",
+          "parentHub": "smaland-med-oarna"
+        },
+        {
+          "slug": "kalmar",
+          "name": "Kalmar län",
+          "inPhrase": "i Kalmar län",
+          "parentHub": "smaland-med-oarna"
+        },
+        {
+          "slug": "gotland",
+          "name": "Gotlands län",
+          "inPhrase": "i Gotlands län",
+          "parentHub": "smaland-med-oarna"
+        },
+        {
+          "slug": "blekinge",
+          "name": "Blekinge län",
+          "inPhrase": "i Blekinge län",
+          "parentHub": "sydsverige"
+        },
+        {
+          "slug": "skane",
+          "name": "Skåne län",
+          "inPhrase": "i Skåne län",
+          "parentHub": "sydsverige"
+        },
+        {
+          "slug": "halland",
+          "name": "Hallands län",
+          "inPhrase": "i Hallands län",
+          "parentHub": "vastsverige"
+        },
+        {
+          "slug": "vastra-gotaland",
+          "name": "Västra Götalands län",
+          "inPhrase": "i Västra Götalands län",
+          "parentHub": "vastsverige"
+        },
+        {
+          "slug": "varmland",
+          "name": "Värmlands län",
+          "inPhrase": "i Värmlands län",
+          "parentHub": "norra-mellansverige"
+        },
+        {
+          "slug": "orebro",
+          "name": "Örebro län",
+          "inPhrase": "i Örebro län",
+          "parentHub": "ostra-mellansverige"
+        },
+        {
+          "slug": "vastmanland",
+          "name": "Västmanlands län",
+          "inPhrase": "i Västmanlands län",
+          "parentHub": "ostra-mellansverige"
+        },
+        {
+          "slug": "dalarna",
+          "name": "Dalarnas län",
+          "inPhrase": "i Dalarnas län",
+          "parentHub": "norra-mellansverige"
+        },
+        {
+          "slug": "gavleborg",
+          "name": "Gävleborgs län",
+          "inPhrase": "i Gävleborgs län",
+          "parentHub": "norra-mellansverige"
+        },
+        {
+          "slug": "vasternorrland",
+          "name": "Västernorrlands län",
+          "inPhrase": "i Västernorrlands län",
+          "parentHub": "mellersta-norrland"
+        },
+        {
+          "slug": "jamtland",
+          "name": "Jämtlands län",
+          "inPhrase": "i Jämtlands län",
+          "parentHub": "mellersta-norrland"
+        },
+        {
+          "slug": "vasterbotten",
+          "name": "Västerbottens län",
+          "inPhrase": "i Västerbottens län",
+          "parentHub": "ovre-norrland"
+        },
+        {
+          "slug": "norrbotten",
+          "name": "Norrbottens län",
+          "inPhrase": "i Norrbottens län",
+          "parentHub": "ovre-norrland"
+        }
+      ]
+    },
+    "SI": {
+      "name": "Slovenija",
+      "lang": "sl",
+      "locale": "sl-SI",
+      "hubLabel": "Statistične regije",
+      "leafLevel": "statistična regija",
+      "leafLabel": "Statistične regije",
+      "sources": [
+        {
+          "url": "https://ec.europa.eu/eurostat/web/nuts/correspondence-tables",
+          "authority": "Eurostat",
+          "purpose": "Seznam dvanajstih statističnih regij in kod NUTS 3"
+        }
+      ],
+      "rationale": "Dvanajst statističnih regij služi kot geografski okvir raziskave poklicnega ribištva in akvakulture. Pristojnost za dovoljenja, pravice in podpore je treba preveriti posebej za vsak vir.",
+      "hubs": [
+        {
+          "slug": "pomurska",
+          "name": "Pomurska regija",
+          "members": ["pomurska"]
+        },
+        {
+          "slug": "podravska",
+          "name": "Podravska regija",
+          "members": ["podravska"]
+        },
+        {
+          "slug": "koroska",
+          "name": "Koroška regija",
+          "members": ["koroska"]
+        },
+        {
+          "slug": "savinjska",
+          "name": "Savinjska regija",
+          "members": ["savinjska"]
+        },
+        {
+          "slug": "zasavska",
+          "name": "Zasavska regija",
+          "members": ["zasavska"]
+        },
+        {
+          "slug": "posavska",
+          "name": "Posavska regija",
+          "members": ["posavska"]
+        },
+        {
+          "slug": "jugovzhodna-slovenija",
+          "name": "Jugovzhodna Slovenija",
+          "members": ["jugovzhodna-slovenija"]
+        },
+        {
+          "slug": "primorsko-notranjska",
+          "name": "Primorsko-notranjska regija",
+          "members": ["primorsko-notranjska"]
+        },
+        {
+          "slug": "osrednjeslovenska",
+          "name": "Osrednjeslovenska regija",
+          "members": ["osrednjeslovenska"]
+        },
+        {
+          "slug": "gorenjska",
+          "name": "Gorenjska regija",
+          "members": ["gorenjska"]
+        },
+        {
+          "slug": "goriska",
+          "name": "Goriška regija",
+          "members": ["goriska"]
+        },
+        {
+          "slug": "obalno-kraska",
+          "name": "Obalno-kraška regija",
+          "members": ["obalno-kraska"]
+        }
+      ],
+      "regions": [
+        {
+          "slug": "pomurska",
+          "name": "Pomurska regija",
+          "inPhrase": "v Pomurski regiji",
+          "parentHub": "pomurska",
+          "nutsCode": "SI031"
+        },
+        {
+          "slug": "podravska",
+          "name": "Podravska regija",
+          "inPhrase": "v Podravski regiji",
+          "parentHub": "podravska",
+          "nutsCode": "SI032"
+        },
+        {
+          "slug": "koroska",
+          "name": "Koroška regija",
+          "inPhrase": "v Koroški regiji",
+          "parentHub": "koroska",
+          "nutsCode": "SI033"
+        },
+        {
+          "slug": "savinjska",
+          "name": "Savinjska regija",
+          "inPhrase": "v Savinjski regiji",
+          "parentHub": "savinjska",
+          "nutsCode": "SI034"
+        },
+        {
+          "slug": "zasavska",
+          "name": "Zasavska regija",
+          "inPhrase": "v Zasavski regiji",
+          "parentHub": "zasavska",
+          "nutsCode": "SI035"
+        },
+        {
+          "slug": "posavska",
+          "name": "Posavska regija",
+          "inPhrase": "v Posavski regiji",
+          "parentHub": "posavska",
+          "nutsCode": "SI036"
+        },
+        {
+          "slug": "jugovzhodna-slovenija",
+          "name": "Jugovzhodna Slovenija",
+          "inPhrase": "v jugovzhodni Sloveniji",
+          "parentHub": "jugovzhodna-slovenija",
+          "nutsCode": "SI037"
+        },
+        {
+          "slug": "primorsko-notranjska",
+          "name": "Primorsko-notranjska regija",
+          "inPhrase": "v Primorsko-notranjski regiji",
+          "parentHub": "primorsko-notranjska",
+          "nutsCode": "SI038"
+        },
+        {
+          "slug": "osrednjeslovenska",
+          "name": "Osrednjeslovenska regija",
+          "inPhrase": "v Osrednjeslovenski regiji",
+          "parentHub": "osrednjeslovenska",
+          "nutsCode": "SI041"
+        },
+        {
+          "slug": "gorenjska",
+          "name": "Gorenjska regija",
+          "inPhrase": "v Gorenjski regiji",
+          "parentHub": "gorenjska",
+          "nutsCode": "SI042"
+        },
+        {
+          "slug": "goriska",
+          "name": "Goriška regija",
+          "inPhrase": "v Goriški regiji",
+          "parentHub": "goriska",
+          "nutsCode": "SI043"
+        },
+        {
+          "slug": "obalno-kraska",
+          "name": "Obalno-kraška regija",
+          "inPhrase": "v Obalno-kraški regiji",
+          "parentHub": "obalno-kraska",
+          "nutsCode": "SI044"
+        }
+      ]
     }
   }
 }

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "COUNTRY",
+    "country": "SI"
+  },
+  "language": "sl",
+  "updatedOn": "2026-12-15",
+  "context": [
+    "Dne 15. decembra 2026 sta bili prebrani strani GOV.SI o prenosu vodnega dovoljenja in o javnem razpisu ESPRA. Dovoljenja za gospodarski ribolov, koncesije, usposabljanje in regionalne podpore še niso dokumentirani."
+  ],
+  "portals": [
+    {
+      "name": "GOV.SI: kmetijstvo, gozdarstvo in prehrana",
+      "url": "https://www.gov.si/podrocja/kmetijstvo-gozdarstvo-in-prehrana/",
+      "what": "Državne storitve in javni razpisi."
+    }
+  ],
+  "openData": [],
+  "queries": [
+    {
+      "id": "si-national-1",
+      "kinds": ["POLICY", "FINANCIAL_SUPPORT"],
+      "query": "Slovenija gospodarski ribolov dovoljenje prenos"
+    }
+  ],
+  "leads": [
+    {
+      "id": "lead-si-prenos-vodnega-dovoljenja",
+      "name": "Prenos vodnega dovoljenja ob prevzemu ali dedovanju",
+      "url": "https://www.gov.si/zbirke/storitve/prenos-vodne-pravice/",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "foundBy": "si-national-1",
+      "checkedOn": "2026-12-15",
+      "resourceId": "si-prenos-vodnega-dovoljenja"
+    },
+    {
+      "id": "lead-si-espra-akvakultura-nalozbe-male-vrednosti",
+      "name": "Javni razpis za naložbe male vrednosti v akvakulturi (ESPRA)",
+      "url": "https://www.gov.si/zbirke/javne-objave/prvi-javni-razpis-za-aktivnost-konkurencna-in-trajnostna-akvakultura-nalozbe-male-vrednosti-iz-p-espra-2021-2027",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "foundBy": "si-national-1",
+      "checkedOn": "2026-12-15",
+      "resourceId": "si-espra-akvakultura-nalozbe-male-vrednosti"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-15",
+      "by": "CLAUDE (claude-sonnet-5-5)",
+      "summary": "Dva nacionalna vira sta bila prebrana v brskalniku in sprejeta. Druge najdbe čakajo na preverjanje."
+    },
+    {
+      "date": "2026-12-15",
+      "by": "CLAUDE (claude-sonnet-5-5)",
+      "summary": "Iskanje podpore za prvo pridobitev ribiškega plovila: javni razpis za floto, https://www.gov.si/assets/ministrstva/MKGP/JAVNI-RAZPISI/2025/JR_konkurencna-flota-P-ESPRA-21-27/1JR_Konkurencna_flota.pdf , točka IX, nakup plovil izključuje. Uredba na uradni-list.si se ni odprla (napaka potrdila)."
+    }
+  ]
+}

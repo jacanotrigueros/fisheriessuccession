@@ -108,7 +108,7 @@ const searchHref = search ?? searchPath("/", countryOf(here?.href ?? "/"));
                     <span class="flex flex-col py-1 leading-tight">
                       {place.label}
                       {place.own && (
-                        <span lang={place.ownLanguage} class="meta font-normal">
+                        <span lang={place.ownLanguage} class="text-control text-muted font-normal">
                           {place.own}
                         </span>
                       )}

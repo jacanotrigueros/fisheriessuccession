@@ -187,3 +187,10 @@ test("the result range never puts a counted noun after a preposition that change
   assert.equal(range("pl"), "1–20 z 26 wyników", "Polish «z» takes the genitive plural for every total above one page");
   assert.equal(range("hr"), "Rezultati 1–20 od 26", "Croatian «od» takes the genitive: «od 21 rezultat» would be wrong");
 });
+
+test("slovene takes one of four forms after a number", () => {
+  assert.deepEqual(
+    [1, 2, 3, 5].map((count) => formIndex(count, "sl", 4)),
+    [0, 1, 2, 3],
+  );
+});

@@ -1,0 +1,150 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "country-snapshot",
+  "edition": "2026",
+  "country": "SI",
+  "officialName": "Slovenija",
+  "published": "2026-12-15",
+  "summary": "Tukaj najdete pravila o prenosu vodnega dovoljenja ob prevzemu ali dedovanju ter informacije o javnem razpisu za naložbe v akvakulturo.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "Dne 15. decembra 2026 sta bili prebrani strani GOV.SI o prenosu vodnega dovoljenja in o javnem razpisu ESPRA. Dovoljenja za gospodarski ribolov, koncesije, usposabljanje in regionalne podpore še niso dokumentirani.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.gov.si/podrocja/kmetijstvo-gozdarstvo-in-prehrana/"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.gov.si/assets/ministrstva/MKGP/JAVNI-RAZPISI/2025/JR_konkurencna-flota-P-ESPRA-21-27/1JR_Konkurencna_flota.pdf"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "sl",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "claude-si",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.5",
+        "processedAt": "2026-12-15",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "si-prenos-vodnega-dovoljenja",
+      "generatorId": "claude-si",
+      "name": "Prenos vodnega dovoljenja ob prevzemu ali dedovanju",
+      "metaTitle": "Slovenija: prenos vodnega dovoljenja ob prevzemu",
+      "metaDescription": "Kdaj se vodno dovoljenje prenese na novega lastnika ali dediča, kakšen je rok po smrti imetnika, kateri dokumenti so potrebni in koliko stane.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Direkcija Republike Slovenije za vode",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Vodno dovoljenje je mogoče v celoti ali delno prenesti na drugo fizično ali pravno osebo, ki izpolnjuje pogoje za njegovo pridobitev. Po smrti imetnika je mogoče v enem letu predlagati začasno imetništvo.",
+      "whoCanUseIt": "Fizične ali pravne osebe, ki so pridobile v posest objekte in naprave, s katerimi se izvaja vodna pravica, tudi po dedovanju.",
+      "howToAccess": "Vlogo na objavljenem obrazcu z dokazili vložite pri Direkciji RS za vode po pošti ali osebno. Če je od smrti imetnika minilo več kot eno leto, je potrebna nova vloga za pridobitev dovoljenja.",
+      "accessUrl": "https://www.gov.si/zbirke/storitve/prenos-vodne-pravice/",
+      "targetProfiles": ["SUCCESSOR"],
+      "languages": ["sl"],
+      "calls": [],
+      "legalBasis": [
+        {
+          "title": "Zakon o vodah (ZV-1)",
+          "sourceUrl": "https://www.gov.si/zbirke/storitve/prenos-vodne-pravice/"
+        }
+      ],
+      "notes": "Stran velja za vodna dovoljenja na splošno in ribogojstva posebej ne omenja. Vodno dovoljenje ni dovoljenje za opravljanje ribogojske dejavnosti.",
+      "sources": [
+        {
+          "url": "https://www.gov.si/zbirke/storitve/prenos-vodne-pravice/",
+          "title": "Vloga za prenos vodnega dovoljenja | GOV.SI",
+          "consultedOn": "2026-12-15",
+          "quotes": [
+            "Vodno dovoljenje se lahko v celoti ali deloma prenese na drugo fizično ali pravno osebo, ki izpolnjuje pogoje in merila, predpisana za njegovo pridobitev.",
+            "če je pridobila v posest objekte in naprave, s katerimi se izvaja vodna pravica.",
+            "v enem letu od njegove smrti predlaga ministrstvu, da izda odločbo, s katero jo določi za začasnega imetnika vodne pravice.",
+            "Če je od smrti imetnika vodne pravice preteklo več kot eno leto, je treba podati novo vlogo",
+            "Stroški postopka: 22,60 EUR",
+            "Zakon o vodah (ZV-1)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "si-espra-akvakultura-nalozbe-male-vrednosti",
+      "generatorId": "claude-si",
+      "name": "Javni razpis za naložbe male vrednosti v akvakulturi (ESPRA)",
+      "metaTitle": "Slovenija: razpis za naložbe v akvakulturo ESPRA",
+      "metaDescription": "Javni razpis ESPRA za naložbe male vrednosti v opremo za akvakulturo: vloge od 22. aprila 2025, rok 30. avgusta 2029 oziroma do porabe sredstev.",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Agencija Republike Slovenije za kmetijske trge in razvoj podeželja",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Nepovratna sredstva za naložbe v opremo za izvajanje in posodobitev dejavnosti akvakulture. Razpisanih je 575.000 evrov.",
+      "whoCanUseIt": "Objavljena stran ne navaja upravičencev; določa jih razpisna dokumentacija.",
+      "howToAccess": "Prijavni obrazec vnesite v elektronski sistem in vložite vlogo na javni razpis. Vloge se sprejemajo do porabe sredstev oziroma objave o zaprtju, najpozneje do 30. avgusta 2029.",
+      "accessUrl": "https://www.gov.si/zbirke/javne-objave/prvi-javni-razpis-za-aktivnost-konkurencna-in-trajnostna-akvakultura-nalozbe-male-vrednosti-iz-p-espra-2021-2027",
+      "instrumentType": "GRANT",
+      "purposes": ["INVESTMENT"],
+      "targetProfiles": ["GENERAL"],
+      "languages": ["sl"],
+      "calls": [
+        {
+          "name": "Prvi javni razpis",
+          "state": "OPEN",
+          "opens": "2025-04-22",
+          "closes": "2029-08-30",
+          "sourceUrl": "https://www.gov.si/zbirke/javne-objave/prvi-javni-razpis-za-aktivnost-konkurencna-in-trajnostna-akvakultura-nalozbe-male-vrednosti-iz-p-espra-2021-2027"
+        }
+      ],
+      "notes": "Sredstva se lahko porabijo pred končnim rokom. Stran ne pravi, da razpis velja za nove vstopnike.",
+      "sources": [
+        {
+          "url": "https://www.gov.si/zbirke/javne-objave/prvi-javni-razpis-za-aktivnost-konkurencna-in-trajnostna-akvakultura-nalozbe-male-vrednosti-iz-p-espra-2021-2027",
+          "title": "Prvi javni razpis za aktivnost ''Konkurenčna in trajnostna akvakultura - naložbe male vrednosti'' iz P ESPRA 2021-2027 | GOV.SI",
+          "consultedOn": "2026-12-15",
+          "quotes": [
+            "naložbe v opremo za izvajanje in posodobitev dejavnosti akvakulture.",
+            "poteka od 22. aprila 2025 do porabe sredstev oz. objave o zaprtju javnega razpisa.",
+            "Višina razpisanih nepovratnih sredstev znaša 575.000 evrov.",
+            "30. 8. 2029 do 23.59"
+          ]
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "limitations": [
+    "V prvem javnem razpisu za aktivnost »Konkurenčna in energetsko bolj učinkovita flota« je nakup ribiških plovil naveden med neupravičenimi stroški. Druge možnosti podpore za prvo pridobitev ribiškega plovila še niso preverjene."
+  ],
+  "countryContext": {
+    "consultedOn": "2026-12-15",
+    "fleet": {
+      "year": 2025,
+      "vessels": 133,
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_fleet_alt?lang=en&time=2025&unit=NR&tonnage=TOTAL&length=TOTAL&age=TOTAL&geo=SI"
+    },
+    "aquaculture": {
+      "year": 2024,
+      "tonnes": 987,
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_aq2a?lang=en&time=2024&unit=TLW&fishreg=0&species=F00&aquaenv=TOTAL&aquameth=TOTAL&geo=SI",
+      "europe": {
+        "year": 2024,
+        "tonnes": 1009334,
+        "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_aq2a?lang=en&time=2024&unit=TLW&fishreg=0&species=F00&aquaenv=TOTAL&aquameth=TOTAL&geo=EU27_2020",
+        "flag": "IMPUTED"
+      }
+    }
+  },
+  "metaTitle": "Slovenija: vodno dovoljenje in podpora za akvakulturo"
+}

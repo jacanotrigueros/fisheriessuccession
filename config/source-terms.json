@@ -2,6 +2,19 @@
   "purpose": "Readings of source reuse terms. Restricted sources are kept in the research brief until the documented permission allows publication.",
   "sources": [
     {
+      "host": "sede.transportes.gob.es",
+      "ground": "TERMS",
+      "termsUrl": "https://sede.transportes.gob.es/aviso-legal",
+      "readOn": "2026-12-15",
+      "quote": "La información disponible en este sitio web, salvo indicación expresa en contrario, es susceptible de reutilización",
+      "finding": "The notice permits commercial and non-commercial reuse provided the meaning is not distorted, the source is cited and the date of last update is mentioned. The procedure page read shows no usable update date, so records carry the date they were read.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
       "host": "sede.xunta.gal",
       "ground": "TERMS",
       "termsUrl": "https://sede.xunta.gal/aviso-legal",
@@ -954,6 +967,136 @@
         "quote": "UNKNOWN",
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "havochvatten.se",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.havochvatten.se/om-oss-kontakt-och-karriar/om-havs--och-vattenmyndigheten/grafisk-profil-och-logo/om-havs--och-vattenmyndighetens-profil.html",
+      "readOn": "2026-12-15",
+      "quote": "Citera gärna texter från Havs- och vattenmyndigheten, men var noga med att alltid uppge källan.",
+      "finding": "The notice invites quotation with the source named and says statutes, ordinances, decisions and opinions are not protected by copyright. It does not address links to its pages and reserves neither use, so both stay unknown here.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "jordbruksverket.se",
+      "ground": "TERMS",
+      "termsUrl": "https://jordbruksverket.se/om-webbplatsen/upphovsratt",
+      "readOn": "2026-12-15",
+      "quote": "Om du vill använda texter från webbplatsen ska du alltid ange Jordbruksverket som källa.",
+      "finding": "Texts may be used with Jordbruksverket named as the source, and links are welcomed, without its logo and without framing. The notice recommends linking rather than copying.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "riksdagen.se",
+      "ground": "TERMS",
+      "termsUrl": "https://www.riksdagen.se/sv/dokument-och-lagar/riksdagens-oppna-data/",
+      "readOn": "2026-12-15",
+      "quote": "Öppna data får användas fritt utan avgifter eller licenser. Ange dock alltid Sveriges riksdag som källa.",
+      "finding": "Open data, statutes included, may be used freely with the Riksdag named as the source. Its linking policy asks for a plain hypertext link, without the logo and without framing.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "scb.se",
+      "ground": "TERMS",
+      "termsUrl": "https://www.scb.se/om-scb/om-scb.se-och-anvandningsvillkor/",
+      "readOn": "2026-12-15",
+      "quote": "För allt övrigt material på SCB:s webbplats används licensen Creative Commons Erkännande 4.0 Internationell (CC BY).",
+      "finding": "Text and tables are under CC BY 4.0 and open statistical data under CC0; SCB is named as the source. Photographs are excluded.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "transportstyrelsen.se",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.transportstyrelsen.se/sv/om-oss/om-webbplatsen/",
+      "readOn": "2026-12-15",
+      "finding": "The page about the site, the privacy page and the footer were read: none grants or reserves quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "gov.si",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.gov.si/o-spletnem-mestu/",
+      "readOn": "2026-12-15",
+      "finding": "No reuse notice was found on the about page or in the footer of the pages read.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "ktn.lko.at",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://ktn.lko.at/impressum+2400+2121838",
+      "readOn": "2026-12-15",
+      "finding": "The imprint limits the information to personal use, forbids further use and passing it on without the organisation's consent, and asks for written consent to take over texts («Ebenso bedarf eine Übernahme von Texten der schriftlichen Zustimmung»). Hyperlinks are welcome when they open in a new window. No permission for quoting or linking is on record; the publish gate keeps it out.",
+      "route": "A permission from the operator covering own descriptions, a link and short attributed quotes in the public data files, or a published notice that grants them, would allow its records.",
+      "uses": {
+        "quote": "NOT_PERMITTED",
+        "link": "UNKNOWN",
+        "extract": "NOT_PERMITTED"
+      }
+    },
+    {
+      "host": "stmk.lko.at",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://stmk.lko.at/impressum+2400+2121827",
+      "readOn": "2026-12-15",
+      "finding": "The imprint limits the information to personal use, forbids further use and passing it on without the organisation's consent, and asks for written consent to take over texts («Ebenso bedarf eine Übernahme von Texten der schriftlichen Zustimmung»). Hyperlinks are welcome when they open in a new window. No permission for quoting or linking is on record; the publish gate keeps it out.",
+      "route": "A permission from the operator covering own descriptions, a link and short attributed quotes in the public data files, or a published notice that grants them, would allow its records.",
+      "uses": {
+        "quote": "NOT_PERMITTED",
+        "link": "UNKNOWN",
+        "extract": "NOT_PERMITTED"
+      }
+    },
+    {
+      "host": "wien.lko.at",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://wien.lko.at/impressum+2400+2121834",
+      "readOn": "2026-12-15",
+      "finding": "The imprint limits the information to personal use, forbids further use and passing it on without the organisation's consent, and asks for written consent to take over texts («Ebenso bedarf eine Übernahme von Texten der schriftlichen Zustimmung»). Hyperlinks are welcome when they open in a new window. No permission for quoting or linking is on record; the publish gate keeps it out.",
+      "route": "A permission from the operator covering own descriptions, a link and short attributed quotes in the public data files, or a published notice that grants them, would allow its records.",
+      "uses": {
+        "quote": "NOT_PERMITTED",
+        "link": "UNKNOWN",
+        "extract": "NOT_PERMITTED"
+      }
+    },
+    {
+      "host": "fishhealth.ie",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://www.fishhealth.ie/fhu/terms-use",
+      "readOn": "2026-12-15",
+      "finding": "Section 16.1 of the terms of use reserves all rights: «you will not copy, reproduce, alter, modify, or create derivative works from the Website». No permission for quoting or linking is on record; the publish gate keeps it out.",
+      "route": "A permission from the operator covering own descriptions, a link and short attributed quotes in the public data files, or a published notice that grants them, would allow its records.",
+      "uses": {
+        "quote": "NOT_PERMITTED",
+        "link": "UNKNOWN",
+        "extract": "NOT_PERMITTED"
       }
     }
   ]

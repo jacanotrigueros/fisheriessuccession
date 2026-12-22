@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "regional-snapshot",
+  "edition": "2026",
+  "country": "SE",
+  "region": "kalmar",
+  "officialName": "Kalmar län",
+  "published": "2026-12-15",
+  "summary": "Inga regionala källor för Kalmar län har lästs ännu. Se de nationella posterna för Sverige.",
+  "coverage": {
+    "status": "NOT_STARTED",
+    "note": "Ingen sökning är genomförd för länet.",
+    "methods": []
+  },
+  "metadata": {
+    "language": "sv",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "catalogue",
+        "tool": "OTHER",
+        "model": "Territorial catalogue",
+        "promptVersion": "1.0.0"
+      }
+    ]
+  },
+  "resources": [],
+  "news": [],
+  "limitations": []
+}
