@@ -1332,6 +1332,18 @@
         "link": "PERMITTED",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "legislation.mt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://legislation.mt/Home/PrivacyPolicy",
+      "readOn": "2026-12-22",
+      "finding": "The site's footer links a privacy, a cookie and an accessibility statement and carries a copyright line of the Office of the State Advocate; no terms of use or reuse conditions are published there.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

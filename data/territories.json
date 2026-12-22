@@ -4631,6 +4631,514 @@
           "parentHub": "lietuva"
         }
       ]
+    },
+    "MT": {
+      "name": "Malta",
+      "lang": "mt",
+      "locale": "mt-MT",
+      "hubLabel": "Gżira",
+      "leafLevel": "lokalità",
+      "leafLabel": "Lokalitajiet",
+      "sources": [
+        {
+          "url": "https://legislation.mt/eli/cap/363/mlt",
+          "authority": "legislation.mt",
+          "purpose": "Il-lista tal-lokalitajiet (It-Tieni Skeda)."
+        }
+      ],
+      "rationale": "Il-lokalità tal-kunsill lokali hija l-livell tat-tiftix. Il-lokalitajiet huma miġburin skont il-gżira.",
+      "hubs": [
+        {
+          "slug": "gzira-ta-malta",
+          "name": "Malta",
+          "members": [
+            "il-belt-valletta",
+            "l-imdina",
+            "il-birgu",
+            "l-isla",
+            "bormla",
+            "hal-qormi",
+            "haz-zebbug",
+            "haz-zabbar",
+            "is-siggiewi",
+            "iz-zejtun",
+            "h-attard",
+            "hal-balzan",
+            "birkirkara",
+            "birzebbuga",
+            "had-dingli",
+            "il-fgura",
+            "floriana",
+            "il-gudja",
+            "il-gzira",
+            "hal-gharghur",
+            "hal-ghaxaq",
+            "il-hamrun",
+            "l-iklin",
+            "il-kalkara",
+            "hal-kirkop",
+            "hal-lija",
+            "hal-luqa",
+            "il-marsa",
+            "marsaskala",
+            "marsaxlokk",
+            "il-mellieha",
+            "l-imgarr",
+            "il-mosta",
+            "l-imqabba",
+            "l-imsida",
+            "in-naxxar",
+            "paola",
+            "pembroke",
+            "tal-pieta",
+            "il-qrendi",
+            "ir-rabat",
+            "hal-safi",
+            "san-giljan",
+            "san-gwann",
+            "san-pawl-il-bahar",
+            "santa-lucija",
+            "santa-venera",
+            "tas-sliema",
+            "is-swieqi",
+            "ta-xbiex",
+            "hal-tarxien",
+            "ix-xghajra",
+            "iz-zurrieq",
+            "l-imtarfa"
+          ]
+        },
+        {
+          "slug": "ghawdex",
+          "name": "Għawdex",
+          "members": [
+            "ir-rabat-ghawdex",
+            "il-fontana",
+            "ghajnsielem",
+            "l-gharb",
+            "l-ghasri",
+            "ta-kercem",
+            "il-munxar",
+            "in-nadur",
+            "il-qala",
+            "san-lawrenz",
+            "ta-sannat",
+            "ix-xaghra",
+            "ix-xewkija",
+            "iz-zebbug"
+          ]
+        }
+      ],
+      "regions": [
+        {
+          "slug": "il-belt-valletta",
+          "name": "Il-Belt Valletta",
+          "inPhrase": "fil-Belt Valletta",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "l-imdina",
+          "name": "L-Imdina",
+          "inPhrase": "fl-Imdina",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "il-birgu",
+          "name": "Il-Birgu",
+          "inPhrase": "fil-Birgu",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "l-isla",
+          "name": "L-Isla",
+          "inPhrase": "fl-Isla",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "bormla",
+          "name": "Bormla",
+          "inPhrase": "f’Bormla",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "hal-qormi",
+          "name": "Ħal Qormi",
+          "inPhrase": "f’Ħal Qormi",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "haz-zebbug",
+          "name": "Ħaż-Żebbuġ",
+          "inPhrase": "f’Ħaż-Żebbuġ",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "haz-zabbar",
+          "name": "Ħaż-Żabbar",
+          "inPhrase": "f’Ħaż-Żabbar",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "is-siggiewi",
+          "name": "Is-Siġġiewi",
+          "inPhrase": "fis-Siġġiewi",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "iz-zejtun",
+          "name": "Iż-Żejtun",
+          "inPhrase": "fiż-Żejtun",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "ir-rabat-ghawdex",
+          "name": "Ir-Rabat, Għawdex",
+          "inPhrase": "fir-Rabat, Għawdex",
+          "parentHub": "ghawdex"
+        },
+        {
+          "slug": "h-attard",
+          "name": "Ħ’Attard",
+          "inPhrase": "f’Ħ’Attard",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "hal-balzan",
+          "name": "Ħal Balzan",
+          "inPhrase": "f’Ħal Balzan",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "birkirkara",
+          "name": "Birkirkara",
+          "inPhrase": "f’Birkirkara",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "birzebbuga",
+          "name": "Birżebbuġa",
+          "inPhrase": "f’Birżebbuġa",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "had-dingli",
+          "name": "Ħad-Dingli",
+          "inPhrase": "f’Ħad-Dingli",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "il-fgura",
+          "name": "Il-Fgura",
+          "inPhrase": "fil-Fgura",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "floriana",
+          "name": "Floriana",
+          "inPhrase": "f’Floriana",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "il-fontana",
+          "name": "Il-Fontana",
+          "inPhrase": "fil-Fontana",
+          "parentHub": "ghawdex"
+        },
+        {
+          "slug": "il-gudja",
+          "name": "Il-Gudja",
+          "inPhrase": "fil-Gudja",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "il-gzira",
+          "name": "Il-Gżira",
+          "inPhrase": "fil-Gżira",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "ghajnsielem",
+          "name": "Għajnsielem",
+          "inPhrase": "f’Għajnsielem",
+          "parentHub": "ghawdex"
+        },
+        {
+          "slug": "l-gharb",
+          "name": "L-Għarb",
+          "inPhrase": "fl-Għarb",
+          "parentHub": "ghawdex"
+        },
+        {
+          "slug": "hal-gharghur",
+          "name": "Ħal Għargħur",
+          "inPhrase": "f’Ħal Għargħur",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "l-ghasri",
+          "name": "L-Għasri",
+          "inPhrase": "fl-Għasri",
+          "parentHub": "ghawdex"
+        },
+        {
+          "slug": "hal-ghaxaq",
+          "name": "Ħal Għaxaq",
+          "inPhrase": "f’Ħal Għaxaq",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "il-hamrun",
+          "name": "Il-Ħamrun",
+          "inPhrase": "fil-Ħamrun",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "l-iklin",
+          "name": "L-Iklin",
+          "inPhrase": "fl-Iklin",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "il-kalkara",
+          "name": "Il-Kalkara",
+          "inPhrase": "fil-Kalkara",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "ta-kercem",
+          "name": "Ta’ Kerċem",
+          "inPhrase": "f’Ta’ Kerċem",
+          "parentHub": "ghawdex"
+        },
+        {
+          "slug": "hal-kirkop",
+          "name": "Ħal Kirkop",
+          "inPhrase": "f’Ħal Kirkop",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "hal-lija",
+          "name": "Ħal Lija",
+          "inPhrase": "f’Ħal Lija",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "hal-luqa",
+          "name": "Ħal Luqa",
+          "inPhrase": "f’Ħal Luqa",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "il-marsa",
+          "name": "Il-Marsa",
+          "inPhrase": "fil-Marsa",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "marsaskala",
+          "name": "Marsaskala",
+          "inPhrase": "f’Marsaskala",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "marsaxlokk",
+          "name": "Marsaxlokk",
+          "inPhrase": "f’Marsaxlokk",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "il-mellieha",
+          "name": "Il-Mellieħa",
+          "inPhrase": "fil-Mellieħa",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "l-imgarr",
+          "name": "L-Imġarr",
+          "inPhrase": "fl-Imġarr",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "il-mosta",
+          "name": "Il-Mosta",
+          "inPhrase": "fil-Mosta",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "l-imqabba",
+          "name": "L-Imqabba",
+          "inPhrase": "fl-Imqabba",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "l-imsida",
+          "name": "L-Imsida",
+          "inPhrase": "fl-Imsida",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "il-munxar",
+          "name": "Il-Munxar",
+          "inPhrase": "fil-Munxar",
+          "parentHub": "ghawdex"
+        },
+        {
+          "slug": "in-nadur",
+          "name": "In-Nadur",
+          "inPhrase": "fin-Nadur",
+          "parentHub": "ghawdex"
+        },
+        {
+          "slug": "in-naxxar",
+          "name": "In-Naxxar",
+          "inPhrase": "fin-Naxxar",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "paola",
+          "name": "Paola",
+          "inPhrase": "f’Paola",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "pembroke",
+          "name": "Pembroke",
+          "inPhrase": "f’Pembroke",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "tal-pieta",
+          "name": "Tal-Pietà",
+          "inPhrase": "fil-Pietà",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "il-qala",
+          "name": "Il-Qala",
+          "inPhrase": "fil-Qala",
+          "parentHub": "ghawdex"
+        },
+        {
+          "slug": "il-qrendi",
+          "name": "Il-Qrendi",
+          "inPhrase": "fil-Qrendi",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "ir-rabat",
+          "name": "Ir-Rabat",
+          "inPhrase": "fir-Rabat",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "hal-safi",
+          "name": "Ħal Safi",
+          "inPhrase": "f’Ħal Safi",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "san-giljan",
+          "name": "San Ġiljan",
+          "inPhrase": "f’San Ġiljan",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "san-gwann",
+          "name": "San Ġwann",
+          "inPhrase": "f’San Ġwann",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "san-lawrenz",
+          "name": "San Lawrenz",
+          "inPhrase": "f’San Lawrenz",
+          "parentHub": "ghawdex"
+        },
+        {
+          "slug": "san-pawl-il-bahar",
+          "name": "San Pawl il-Baħar",
+          "inPhrase": "f’San Pawl il-Baħar",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "ta-sannat",
+          "name": "Ta’ Sannat",
+          "inPhrase": "f’Ta’ Sannat",
+          "parentHub": "ghawdex"
+        },
+        {
+          "slug": "santa-lucija",
+          "name": "Santa Luċija",
+          "inPhrase": "f’Santa Luċija",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "santa-venera",
+          "name": "Santa Venera",
+          "inPhrase": "f’Santa Venera",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "tas-sliema",
+          "name": "Tas-Sliema",
+          "inPhrase": "f’Tas-Sliema",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "is-swieqi",
+          "name": "Is-Swieqi",
+          "inPhrase": "fis-Swieqi",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "ta-xbiex",
+          "name": "Ta’ Xbiex",
+          "inPhrase": "f’Ta’ Xbiex",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "hal-tarxien",
+          "name": "Ħal Tarxien",
+          "inPhrase": "f’Ħal Tarxien",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "ix-xaghra",
+          "name": "Ix-Xagħra",
+          "inPhrase": "fix-Xagħra",
+          "parentHub": "ghawdex"
+        },
+        {
+          "slug": "ix-xewkija",
+          "name": "Ix-Xewkija",
+          "inPhrase": "fix-Xewkija",
+          "parentHub": "ghawdex"
+        },
+        {
+          "slug": "ix-xghajra",
+          "name": "Ix-Xgħajra",
+          "inPhrase": "fix-Xgħajra",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "iz-zebbug",
+          "name": "Iż-Żebbuġ",
+          "inPhrase": "fiż-Żebbuġ",
+          "parentHub": "ghawdex"
+        },
+        {
+          "slug": "iz-zurrieq",
+          "name": "Iż-Żurrieq",
+          "inPhrase": "fiż-Żurrieq",
+          "parentHub": "gzira-ta-malta"
+        },
+        {
+          "slug": "l-imtarfa",
+          "name": "L-Imtarfa",
+          "inPhrase": "fl-Imtarfa",
+          "parentHub": "gzira-ta-malta"
+        }
+      ]
     }
   }
 }

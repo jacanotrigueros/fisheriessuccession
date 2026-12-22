@@ -5,6 +5,9 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 
 ## Unreleased
 
+- Add Malta, with Maltese and its sixty-eight localities: three national records on transferring an aquaculture
+  permit, passing a fishing licence to a parent or child and registering a local fishing vessel, read on
+  22 December 2026.
 - Add Lithuania, with Lithuanian and its sixty municipalities: four national records on fishing capacity when a
   vessel changes owner, transferring sea fishing rights, transferring an inland quota and the ownership of farmed
   fish, read on 22 December 2026.

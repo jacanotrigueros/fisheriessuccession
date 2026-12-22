@@ -75,6 +75,11 @@ const CARDS: Record<string, { name: string; offers: string }> = {
     offers:
       "ES reglamentas leidžia finansuoti pirmą kartą įsigyjamą žvejybos laivą ar jo dalį. Ten, kur ši taisyklė taikoma, parama gali būti skiriama pagal šalies ar regiono kvietimus teikti paraiškas.",
   },
+  mt: {
+    name: "Għajnuna tal-UE għall-ewwel bastiment tas-sajd",
+    offers:
+      "Ir-regolament tal-UE jippermetti li jiġi ffinanzjat l-ewwel akkwist ta’ bastiment tas-sajd jew ta’ parti minnu. L-għajnuna tista’ tingħata permezz ta’ sejħiet nazzjonali jew reġjonali fejn din ir-regola tiġi applikata.",
+  },
   sv: {
     name: "EU-stöd för det första förvärvet av ett fiskefartyg",
     offers:

@@ -26,6 +26,7 @@ export const LANGUAGE_NAMES: Record<string, string> = {
   ro: "Romanian",
   lv: "Latvian",
   lt: "Lithuanian",
+  mt: "Maltese",
   el: "Greek",
   pl: "Polish",
   hu: "Hungarian",
@@ -105,6 +106,7 @@ const OWN_ONLY: Record<string, ReadonlySet<string>> = {
   ),
   lv: words("un ir ar par no uz kas lai vai ka to tā tas šis šī kur kad bet arī pēc pie līdz var nav tiek tās tiem savu viņa"),
   lt: words("ir yra kad iš į kaip šis ši jų prie nuo už apie dėl pagal būti gali arba kurie taip"),
+  mt: words("il tal fil għal li ta u jew ma dan din huwa hija mill bil lill kull meta jekk biss"),
   nl: words("de en van in is op te die met of als er aan om tot dan door zo dit nu wat wie kan moet zal"),
 };
 

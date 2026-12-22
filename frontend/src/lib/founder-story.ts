@@ -477,6 +477,33 @@ export const founderStory = {
       "Asmeninė ir profesinė vertė, kurią gaunu iš projekto, leidžia katalogą siūlyti nemokamai, ir jis liks nemokamas. Suteikti leidimą skelbti organizacijoms nieko nekainuoja. Priežiūros ateityje garantuoti negalima.",
     ],
   },
+  mt: {
+    personalTitle: "Il-persuna wara l-proġett",
+    freeTitle: "Għaliex huwa bla ħlas",
+    personal: [
+      "Jisimni José Antonio Cano Trigueros u niżviluppa s-software. Naħdem fit-teknoloġija, fost l-oħrajn f’ambjent li jgħin biex il-prodotti tal-bdiewa jaslu għand il-konsumaturi. FisheriesSuccession huwa proġett personali.",
+      "M’għandi l-ebda rabta mas-sajd.",
+    ],
+    whyTitle: "Għaliex is-suċċessjoni fis-sajd hija importanti",
+    why: [
+      "Is-suċċessjoni ma tikkonċernax biss l-agrikoltura, iżda l-produzzjoni primarja kollha. Jekk ħadd ma jkompli l-attività, jista’ jintilef ukoll l-għarfien ta’ min jagħmilha. Fis-sajd kummerċjali u fl-akkwakultura, meta xi ħadd jieħu attività f’idejh, dan jista’ jinvolvi bastimenti, permessi, drittijiet tas-sajd jew konċessjonijiet, u kull wieħed għandu l-proċedura tiegħu.",
+    ],
+    originTitle: "Kif beda",
+    origin: [
+      "FisheriesSuccession huwa t-tkomplija naturali ta’ FarmSuccession. Fl-ewwel ġimgħat, FarmSuccession kellu viżitaturi, seta’ jinstab permezz tal-magni tat-tiftix u beda jidher bħala sors fit-tweġibiet tal-intelliġenza artifiċjali. Dan ħeġġiġni nuża l-istess metodu għas-sajd kummerċjali u għall-akkwakultura. Il-katalgu mhux intermedjarju u ma jieħux ħsieb il-każijiet; jgħinek issir taf ma’ min għandek titkellem.",
+    ],
+    costsTitle: "Kemm jiswa biex jinżamm",
+    costs: [
+      "Il-parti għalja tal-katalgu mhix is-sit, iżda x-xogħol fuq id-dejta: li ssib kull sors, tiċċekkja l-informazzjoni fih u, jekk il-kundizzjonijiet tas-sors jitolbuh, tikseb permess qabel tippubblika. Mingħajr permess ma jiġix ippubblikat.",
+      "Il-katalgu fih aktar minn 60 skeda b’sorsi minn 14-il pajjiż, informazzjoni dwar il-qafas tal-UE u mijiet ta’ kwotazzjonijiet kelma b’kelma.",
+      "Wara dan ix-xogħol, l-infrastruttura hija sempliċi: sit statiku ġġenerat mid-dejta fuq GitHub Pages, bla ħlas sakemm ir-repożitorju jkun pubbliku. Id-dominju fisheriessuccession.eu u d-DNS tiegħu huma ma’ OVH, u t-tiġdid tad-dominju huwa spiża regolari. Għall-kaxxa tal-email ta’ OVH għall-kuntatt ħallast darba biss. M’hemmx spejjeż oħra sakemm id-dominju jkun tiegħi. Għall-formola tar-rapporti nuża l-pjan b’xejn ta’ Formspree, u għall-għadd taż-żjarat il-pjan b’xejn ta’ GoatCounter.",
+    ],
+    free: [
+      "Il-ħolqien u ż-żamma tal-katalgu għandhom valur professjonali għalija wkoll. Huwa portafoll pubbliku bi proġetti konkreti li fihom nista’ nuża u nuri l-ħila li niżviluppa s-software, nesperimenta, nitgħallem u nieħu l-inizjattiva. Fil-ħajja tax-xogħol rajt li r-rieda li titgħallem u l-inizjattiva huma apprezzati. Il-proġett jagħti skop prattiku lil dawn l-isforzi.",
+      "Il-fatt li l-katalgu jista’ jintuża bla ħlas ma jfissirx li ma jiswa xejn biex jinżamm. Nagħtih il-ħin liberu tiegħi mingħajr ħlas. Nuża xi għodod bi ħlas, inkluża l-intelliġenza artifiċjali, biex nisfrutta aħjar il-ħin liberu. Xi abbonamenti mhumiex meħtieġa jew jintużaw ukoll għal proġetti oħra; ma nippjanax li nżommhom kollha għal dejjem. Is-sit statiku ppubblikat jista’ jaħdem ukoll mingħajr dawn l-abbonamenti. Għar-riċerka u għaż-żamma nuża għodod tas-software u tal-intelliġenza artifiċjali. Dak li jipproduċu mhux prova minnu nnifsu u ma jiħux post is-sorsi primarji, il-verifika minn persuna jew il-ġudizzju ta’ espert.",
+      "Il-valur personali u professjonali li nikseb mill-proġett jippermettili noffri l-katalgu bla ħlas, u se jibqa’ bla ħlas. L-organizzazzjonijiet qatt ma jħallsu biex jagħtu permess għall-pubblikazzjoni. Iż-żamma fil-ġejjieni ma tistax tiġi garantita.",
+    ],
+  },
   sv: {
     personalTitle: "Personen bakom projektet",
     freeTitle: "Varför det är gratis",

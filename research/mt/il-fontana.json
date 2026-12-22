@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "MT",
+    "region": "il-fontana"
+  },
+  "language": "mt",
+  "updatedOn": "2026-12-22",
+  "context": ["It-territorju huwa unità ġeografika tat-tiftix. Il-kompetenza tal-awtorità tiġi ċċekkjata fis-sorsi."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "mt-il-fontana-vessel",
+      "query": "Il-Fontana sajd kummerċjali bastiment bidla ta’ sid liċenzja",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "mt-il-fontana-aquaculture",
+      "query": "Il-Fontana akkwakultura permess trasferiment",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "mt-il-fontana-support",
+      "query": "Il-Fontana għajnuna sajd akkwakultura imprendituri żgħażagħ",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "mt-il-fontana-inland",
+      "query": "Il-Fontana sajjieda taħriġ parir suċċessjoni",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-22",
+      "by": "CLAUDE",
+      "summary": "Tħejjiet l-istruttura ġeografika u l-mistoqsijiet tat-tiftix. Is-sorsi ta’ dan it-territorju ma nqrawx."
+    }
+  ]
+}
