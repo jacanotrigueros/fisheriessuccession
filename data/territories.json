@@ -3865,6 +3865,326 @@
           "parentHub": "romania"
         }
       ]
+    },
+    "LV": {
+      "name": "Latvija",
+      "lang": "lv",
+      "locale": "lv-LV",
+      "hubLabel": "Valsts",
+      "leafLevel": "pašvaldība",
+      "leafLabel": "Novadi un valstspilsētas",
+      "sources": [
+        {
+          "url": "https://likumi.lv/ta/id/315654-administrativo-teritoriju-un-apdzivoto-vietu-likums",
+          "authority": "likumi.lv",
+          "purpose": "Valstspilsētu un novadu saraksts."
+        }
+      ],
+      "rationale": "Pašvaldība ir meklēšanas līmenis. Zvejniecību pārvalda valsts un pašvaldības, tāpēc visai valstij ir viena grupa.",
+      "hubs": [
+        {
+          "slug": "latvija",
+          "name": "Latvija",
+          "members": [
+            "daugavpils",
+            "jelgava",
+            "jurmala",
+            "liepaja",
+            "rezekne",
+            "riga",
+            "ventspils",
+            "aizkraukles",
+            "aluksnes",
+            "augsdaugavas",
+            "adazu",
+            "balvu",
+            "bauskas",
+            "cesu",
+            "dienvidkurzemes",
+            "dobeles",
+            "gulbenes",
+            "jelgavas",
+            "jekabpils",
+            "kraslavas",
+            "kuldigas",
+            "kekavas",
+            "limbazu",
+            "livanu",
+            "ludzas",
+            "madonas",
+            "marupes",
+            "ogres",
+            "olaines",
+            "preilu",
+            "rezeknes",
+            "ropazu",
+            "salaspils",
+            "saldus",
+            "saulkrastu",
+            "siguldas",
+            "smiltenes",
+            "talsu",
+            "tukuma",
+            "valkas",
+            "valmieras",
+            "ventspils-novads"
+          ]
+        }
+      ],
+      "regions": [
+        {
+          "slug": "daugavpils",
+          "name": "Daugavpils",
+          "inPhrase": "Daugavpilī",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "jelgava",
+          "name": "Jelgava",
+          "inPhrase": "Jelgavā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "jurmala",
+          "name": "Jūrmala",
+          "inPhrase": "Jūrmalā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "liepaja",
+          "name": "Liepāja",
+          "inPhrase": "Liepājā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "rezekne",
+          "name": "Rēzekne",
+          "inPhrase": "Rēzeknē",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "riga",
+          "name": "Rīga",
+          "inPhrase": "Rīgā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "ventspils",
+          "name": "Ventspils",
+          "inPhrase": "Ventspilī",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "aizkraukles",
+          "name": "Aizkraukles novads",
+          "inPhrase": "Aizkraukles novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "aluksnes",
+          "name": "Alūksnes novads",
+          "inPhrase": "Alūksnes novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "augsdaugavas",
+          "name": "Augšdaugavas novads",
+          "inPhrase": "Augšdaugavas novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "adazu",
+          "name": "Ādažu novads",
+          "inPhrase": "Ādažu novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "balvu",
+          "name": "Balvu novads",
+          "inPhrase": "Balvu novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "bauskas",
+          "name": "Bauskas novads",
+          "inPhrase": "Bauskas novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "cesu",
+          "name": "Cēsu novads",
+          "inPhrase": "Cēsu novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "dienvidkurzemes",
+          "name": "Dienvidkurzemes novads",
+          "inPhrase": "Dienvidkurzemes novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "dobeles",
+          "name": "Dobeles novads",
+          "inPhrase": "Dobeles novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "gulbenes",
+          "name": "Gulbenes novads",
+          "inPhrase": "Gulbenes novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "jelgavas",
+          "name": "Jelgavas novads",
+          "inPhrase": "Jelgavas novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "jekabpils",
+          "name": "Jēkabpils novads",
+          "inPhrase": "Jēkabpils novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "kraslavas",
+          "name": "Krāslavas novads",
+          "inPhrase": "Krāslavas novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "kuldigas",
+          "name": "Kuldīgas novads",
+          "inPhrase": "Kuldīgas novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "kekavas",
+          "name": "Ķekavas novads",
+          "inPhrase": "Ķekavas novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "limbazu",
+          "name": "Limbažu novads",
+          "inPhrase": "Limbažu novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "livanu",
+          "name": "Līvānu novads",
+          "inPhrase": "Līvānu novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "ludzas",
+          "name": "Ludzas novads",
+          "inPhrase": "Ludzas novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "madonas",
+          "name": "Madonas novads",
+          "inPhrase": "Madonas novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "marupes",
+          "name": "Mārupes novads",
+          "inPhrase": "Mārupes novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "ogres",
+          "name": "Ogres novads",
+          "inPhrase": "Ogres novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "olaines",
+          "name": "Olaines novads",
+          "inPhrase": "Olaines novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "preilu",
+          "name": "Preiļu novads",
+          "inPhrase": "Preiļu novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "rezeknes",
+          "name": "Rēzeknes novads",
+          "inPhrase": "Rēzeknes novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "ropazu",
+          "name": "Ropažu novads",
+          "inPhrase": "Ropažu novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "salaspils",
+          "name": "Salaspils novads",
+          "inPhrase": "Salaspils novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "saldus",
+          "name": "Saldus novads",
+          "inPhrase": "Saldus novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "saulkrastu",
+          "name": "Saulkrastu novads",
+          "inPhrase": "Saulkrastu novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "siguldas",
+          "name": "Siguldas novads",
+          "inPhrase": "Siguldas novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "smiltenes",
+          "name": "Smiltenes novads",
+          "inPhrase": "Smiltenes novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "talsu",
+          "name": "Talsu novads",
+          "inPhrase": "Talsu novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "tukuma",
+          "name": "Tukuma novads",
+          "inPhrase": "Tukuma novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "valkas",
+          "name": "Valkas novads",
+          "inPhrase": "Valkas novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "valmieras",
+          "name": "Valmieras novads",
+          "inPhrase": "Valmieras novadā",
+          "parentHub": "latvija"
+        },
+        {
+          "slug": "ventspils-novads",
+          "name": "Ventspils novads",
+          "inPhrase": "Ventspils novadā",
+          "parentHub": "latvija"
+        }
+      ]
     }
   }
 }

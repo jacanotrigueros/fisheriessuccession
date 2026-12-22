@@ -5,6 +5,9 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 
 ## Unreleased
 
+- Add Latvia, with Latvian, its seven state cities and thirty-five municipalities: three national records on leased
+  fishing rights, re-registering a commercial fishing licence and the municipal permit to farm fish, read on
+  22 December 2026.
 - Add Romania, with Romanian, its forty-one counties and Bucharest: four national records on the commercial fishing
   licence when a vessel changes owner, the fishing vessel file, the commercial fishing permit and the aquaculture
   licence when its holder changes, read on 22 December 2026.

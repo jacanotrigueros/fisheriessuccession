@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "country-snapshot",
+  "edition": "2026",
+  "country": "LV",
+  "officialName": "Latvija",
+  "published": "2026-12-22",
+  "summary": "Šeit atradīsiet informāciju no oficiāliem avotiem par iznomātajām zvejas tiesībām, zvejas licences pārreģistrāciju un pašvaldības atļauju zivju audzēšanai.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "2026. gada 22. decembrī portālā likumi.lv lasīts Zvejniecības likums un divi Ministru kabineta noteikumi. Nav dokumentēta informācija par atbalstu, kvotu nodošanu, kuģu reģistrāciju un konsultācijām.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://likumi.lv/ta/id/34871-zvejniecibas-likums"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://likumi.lv/ta/id/196472-noteikumi-par-rupnieciskas-zvejas-tiesibu-nomu-un-zvejas-tiesibu-izmantosanas-kartibu"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://likumi.lv/ta/id/197452"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "lv",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "claude-lv",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-22",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "lv-zvejas-tiesibu-noma",
+      "generatorId": "claude-lv",
+      "name": "Iznomātās rūpnieciskās zvejas tiesības un to nodošana",
+      "metaTitle": "Zvejas tiesību nodošana Latvijā",
+      "metaDescription": "Iznomātās rūpnieciskās zvejas tiesības Latvijā nedrīkst iznomāt tālāk vai nodot citām personām.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Zemkopības ministrija un pašvaldības",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Likumā un Ministru kabineta noteikumos paredzētais aizliegums nodot iznomātās zvejas tiesības citām personām.",
+      "whoCanUseIt": "Zvejas tiesību nomnieki un tie, kas vēlas pārņemt zvejas darbību.",
+      "howToAccess": "Izlasiet noteikumus un jautājiet iznomātājam, kā pieteikties nomas līguma noslēgšanai savā vārdā.",
+      "accessUrl": "https://likumi.lv/ta/id/34871-zvejniecibas-likums",
+      "languages": ["lv"],
+      "calls": [],
+      "notes": "Iegādājoties uzņēmumu, kuģi vai rīkus, iznomātās zvejas tiesības pašas par sevi nepāriet ieguvējam.",
+      "sources": [
+        {
+          "url": "https://likumi.lv/ta/id/34871-zvejniecibas-likums",
+          "title": "Zvejniecības likums - likumi.lv",
+          "consultedOn": "2026-12-22",
+          "quotes": ["Iznomātās zvejas tiesības nedrīkst nodot tālāk citām juridiskajām un fiziskajām personām."]
+        },
+        {
+          "url": "https://likumi.lv/ta/id/196472-noteikumi-par-rupnieciskas-zvejas-tiesibu-nomu-un-zvejas-tiesibu-izmantosanas-kartibu",
+          "title": "Noteikumi par rūpnieciskās zvejas tiesību nomu un zvejas tiesību izmantošanas kārtību (MK noteikumi Nr. 918) - likumi.lv",
+          "consultedOn": "2026-12-22",
+          "quotes": ["Iznomāto rūpnieciskās zvejas tiesību tālāka iznomāšana vai nodošana izmantošanai trešajām personām ir aizliegta."]
+        }
+      ]
+    },
+    {
+      "id": "lv-zvejas-licences-pargistracija",
+      "generatorId": "claude-lv",
+      "name": "Speciālā atļauja (licence) komercdarbībai zvejniecībā un tās pārreģistrācija",
+      "metaTitle": "Zvejas licences pārreģistrācija Latvijā",
+      "metaDescription": "Ja mainās licences īpašnieka nosaukums vai juridiskais statuss, jāiesniedz pārreģistrācijas iesniegums.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Zemkopības ministrija un pašvaldības",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Kārtība, kādā izsniedz un pārreģistrē speciālo atļauju (licenci) komercdarbībai zvejniecībā.",
+      "whoCanUseIt": "Atļaujas (licences) īpašnieki un pretendenti uz to.",
+      "howToAccess": "Atkarībā no attiecīgajiem ūdeņiem iesniedziet iesniegumu Zemkopības ministrijā vai attiecīgajā pašvaldībā.",
+      "accessUrl": "https://likumi.lv/ta/id/197452",
+      "languages": ["lv"],
+      "calls": [],
+      "notes": "Pārreģistrācija nenozīmē, ka licenci var nodot citai personai.",
+      "sources": [
+        {
+          "url": "https://likumi.lv/ta/id/197452",
+          "title": "Kārtība, kādā izsniedz speciālo atļauju (licenci) komercdarbībai zvejniecībā (MK noteikumi Nr. 1015) - likumi.lv",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Ja mainās atļaujas (licences) īpašnieka nosaukums vai juridiskais statuss, atļaujas (licences) īpašnieks 10 darbdienu laikā pēc minēto nosacījumu iestāšanās iesniedz Zemkopības ministrijā vai attiecīgajā pašvaldībā pārreģistrācijas iesniegumu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lv-zivju-audzesanas-atlauja",
+      "generatorId": "claude-lv",
+      "name": "Pašvaldības atļauja zivju audzēšanai",
+      "metaTitle": "Atļauja zivju audzēšanai Latvijā",
+      "metaDescription": "Specializētai zivju audzēšanai Latvijas ūdeņos vajadzīga attiecīgās pašvaldības atļauja.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Pašvaldības",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Likumā noteiktā prasība saņemt pašvaldības atļauju zivju audzēšanai un ūdensaugu kultivēšanai.",
+      "whoCanUseIt": "Tie, kas audzē vai plāno audzēt zivis, arī pārņemot esošu audzētavu.",
+      "howToAccess": "Vērsieties pašvaldībā, kuras teritorijā ir ūdeņi.",
+      "accessUrl": "https://likumi.lv/ta/id/34871-zvejniecibas-likums",
+      "languages": ["lv"],
+      "calls": [],
+      "notes": "Lasītajos avotos nav teikts, vai atļauja pāriet jaunam īpašniekam.",
+      "sources": [
+        {
+          "url": "https://likumi.lv/ta/id/34871-zvejniecibas-likums",
+          "title": "Zvejniecības likums - likumi.lv",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Specializētai zivju audzēšanai un ūdensaugu kultivēšanai Latvijas Republikas ūdeņos (neatkarīgi no īpašuma veida) nepieciešama attiecīgās pašvaldības atļauja"
+          ]
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "limitations": [
+    "Zvejas kvotu nodošana un kuģa īpašnieka maiņa nav dokumentētas.",
+    "Atbalsts pirmā zvejas kuģa iegādei vai jauniem zvejniekiem nav dokumentēts. Citi atbalsta veidi nav pārbaudīti.",
+    "Akvakultūras atļaujas nodošana un ūdens lietošanas atļaujas nav dokumentētas."
+  ],
+  "metaTitle": "Latvija: zvejniecības vai zivju audzētavas pārņemšana",
+  "metaDescription": "Informācija no oficiāliem avotiem par zvejas tiesību nomu, licences pārreģistrāciju un atļauju zivju audzēšanai Latvijā.",
+  "countryContext": {
+    "consultedOn": "2026-12-22",
+    "fleet": {
+      "year": 2025,
+      "vessels": 671,
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_fleet_alt?lang=en&time=2025&unit=NR&tonnage=TOTAL&length=TOTAL&age=TOTAL&geo=LV"
+    },
+    "aquaculture": {
+      "year": 2024,
+      "tonnes": 746,
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_aq2a?lang=en&time=2024&unit=TLW&fishreg=0&species=F00&aquaenv=TOTAL&aquameth=TOTAL&geo=LV",
+      "europe": {
+        "year": 2024,
+        "tonnes": 1009334,
+        "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_aq2a?lang=en&time=2024&unit=TLW&fishreg=0&species=F00&aquaenv=TOTAL&aquameth=TOTAL&geo=EU27_2020",
+        "flag": "IMPUTED"
+      }
+    }
+  }
+}

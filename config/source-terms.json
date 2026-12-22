@@ -1307,6 +1307,18 @@
         "extract": "UNKNOWN"
       },
       "quote": "textele oficiale de natură legislativă nu beneficiază de protecţia legală a dreptului de autor"
+    },
+    {
+      "host": "likumi.lv",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://likumi.lv/par-mums/portala-lietosanas-noteikumi",
+      "readOn": "2026-12-22",
+      "finding": "The portal's terms of use give free access to the published information and state nothing on reuse; the footer carries a bare copyright line of the official publisher.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
