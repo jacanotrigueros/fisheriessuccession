@@ -17,6 +17,7 @@ const LOCALES = {
   sv: "sv-SE",
   sl: "sl-SI",
   da: "da-DK",
+  et: "et-EE",
 };
 
 /**

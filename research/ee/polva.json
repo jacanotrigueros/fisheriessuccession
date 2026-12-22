@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "EE",
+    "region": "polva"
+  },
+  "language": "et",
+  "updatedOn": "2026-12-22",
+  "context": ["Maakond on geograafiline otsinguüksus. Asutuse pädevus tuleb kontrollida allikatest."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "ee-polva-vessel",
+      "query": "Põlva maakond kutseline kalapüük kalalaev omaniku vahetus püügiluba üleandmine",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "ee-polva-aquaculture",
+      "query": "Põlva maakond vesiviljelus kalakasvandus tegevusluba üleandmine uus omanik",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "ee-polva-support",
+      "query": "Põlva maakond kalanduse ja vesiviljeluse toetus noor kalur alustamine",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "ee-polva-inland",
+      "query": "Põlva maakond sisevete kalapüük püügiõigus koolitus nõustamine",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-22",
+      "by": "CLAUDE",
+      "summary": "Geograafiline struktuur ja otsingupäringud ette valmistatud. Maakonna allikaid pole loetud."
+    }
+  ]
+}

@@ -3,6 +3,12 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
+## Unreleased
+
+- Add Estonia, with Estonian and its fifteen counties: four national records on transferring historical fishing
+  rights, the fishing vessel register, commercial fishing permits and the aquaculture activity licence, read on
+  22 December 2026.
+
 ## 1.10.0 — 2026-12-22
 
 - Spain: the single page for leaving fishing gives way to one page per activity (taking over a fishing vessel, a

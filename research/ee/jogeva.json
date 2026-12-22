@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "EE",
+    "region": "jogeva"
+  },
+  "language": "et",
+  "updatedOn": "2026-12-22",
+  "context": ["Maakond on geograafiline otsinguüksus. Asutuse pädevus tuleb kontrollida allikatest."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "ee-jogeva-vessel",
+      "query": "Jõgeva maakond kutseline kalapüük kalalaev omaniku vahetus püügiluba üleandmine",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "ee-jogeva-aquaculture",
+      "query": "Jõgeva maakond vesiviljelus kalakasvandus tegevusluba üleandmine uus omanik",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "ee-jogeva-support",
+      "query": "Jõgeva maakond kalanduse ja vesiviljeluse toetus noor kalur alustamine",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "ee-jogeva-inland",
+      "query": "Jõgeva maakond sisevete kalapüük püügiõigus koolitus nõustamine",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-22",
+      "by": "CLAUDE",
+      "summary": "Geograafiline struktuur ja otsingupäringud ette valmistatud. Maakonna allikaid pole loetud."
+    }
+  ]
+}

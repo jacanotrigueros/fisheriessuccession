@@ -1,15 +1,19 @@
 {
   "/about/": {
     "date": "2026-12-22",
-    "text": "9cf250a68a1da354"
+    "text": "07ce661682396704"
   },
   "/de/projekt/": {
     "date": "2026-12-22",
-    "text": "cd0da3ad6cfd63b4"
+    "text": "e79f30b2b1211559"
   },
   "/dk/om/": {
     "date": "2026-12-22",
-    "text": "1c603f489fc3da6d"
+    "text": "f02f3b79ca73c3cd"
+  },
+  "/ee/projektist/": {
+    "date": "2026-12-22",
+    "text": "04bfe6f5ae40cc23"
   },
   "/es/cuotas-de-pesca/": {
     "date": "2026-12-22",
@@ -21,7 +25,7 @@
   },
   "/es/proyecto/": {
     "date": "2026-12-22",
-    "text": "fa9d80af49075eb1"
+    "text": "c4f723110d41e049"
   },
   "/es/traspasar-permiso-de-marisqueo/": {
     "date": "2026-12-22",
@@ -41,19 +45,19 @@
   },
   "/fi/tietoa/": {
     "date": "2026-12-22",
-    "text": "482805b581fca463"
+    "text": "da3dc0972c4e84dc"
   },
   "/fr/a-propos/": {
     "date": "2026-12-22",
-    "text": "e8430b5d0a8ec555"
+    "text": "c838399b9885bf9b"
   },
   "/gr/sxetika/": {
     "date": "2026-12-22",
-    "text": "c8d1aee511afafa9"
+    "text": "9201b047b2ebe9c5"
   },
   "/hr/o-projektu/": {
     "date": "2026-12-22",
-    "text": "a842cb668b021b38"
+    "text": "012723cb84c0ae91"
   },
   "/it/comprare-o-ereditare-un-peschereccio/": {
     "date": "2026-12-22",
@@ -61,7 +65,7 @@
   },
   "/it/progetto/": {
     "date": "2026-12-22",
-    "text": "c0341eda6ddffdcc"
+    "text": "69db27f89ef1704a"
   },
   "/it/subingresso-concessione-acquacoltura/": {
     "date": "2026-12-22",
@@ -77,7 +81,7 @@
   },
   "/nl/over/": {
     "date": "2026-12-22",
-    "text": "0fdfab35410102bf"
+    "text": "de3c9388ecaf9bba"
   },
   "/nl/vissersschip-overnemen/": {
     "date": "2026-12-22",
@@ -85,18 +89,18 @@
   },
   "/pl/o-projekcie/": {
     "date": "2026-12-22",
-    "text": "4f137aa6e8f27bfc"
+    "text": "27692f57ed1ab21a"
   },
   "/pt/sobre/": {
     "date": "2026-12-22",
-    "text": "538bbfa239fae012"
+    "text": "63b0cb88f4e254f4"
   },
   "/se/om/": {
     "date": "2026-12-22",
-    "text": "30015bf7c98dd62e"
+    "text": "3767450b00f6cd4f"
   },
   "/si/o-projektu/": {
     "date": "2026-12-22",
-    "text": "222c05df5d0286f4"
+    "text": "23d673de4280f57e"
   }
 }
