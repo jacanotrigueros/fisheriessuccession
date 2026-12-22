@@ -79,6 +79,11 @@ const water = [
   ]),
 ];
 const farm = [
+  ask("¿Cómo se traspasa un cultivo marino en Andalucía?", "andalucia-traspaso-cultivos-marinos", ["notes", "El traspaso solo vale"]),
+  ask("¿Se puede heredar un cultivo marino en la Región de Murcia?", "region-de-murcia-traspaso-cultivos-marinos", [
+    "howToAccess",
+    "En una herencia",
+  ]),
   ask("¿Cómo cambia de titular un establecimiento de acuicultura en Cantabria?", "cantabria-cambio-titular-acuicultura", [
     "howToAccess",
     "Si en un mes",
