@@ -336,7 +336,9 @@ test("a territory never shares a namespace with a page of the site", () => {
 
   for (const [iso, { lang }] of countries) {
     const text = words(lang);
-    const own = new Set([text.aboutSlug, text.reportSlug, SEARCH_SLUGS[iso] ?? "", regionSlug(iso), recordSlug(iso)]);
+    // Spain also has the page for somebody leaving fishing, written in Spanish only.
+    const written = iso === "ES" ? ["dejar-la-pesca"] : [];
+    const own = new Set([text.aboutSlug, text.reportSlug, SEARCH_SLUGS[iso] ?? "", regionSlug(iso), recordSlug(iso), ...written]);
     const published = new Set(
       pages
         .map(({ file }) => file.split(path.sep))

@@ -1,0 +1,108 @@
+---
+/**
+ * For somebody who is leaving fishing or aquaculture in Spain: what changes hands, one thing at a time, and
+ * who the record says decides it. Every fact on it is a record of the edition, shown as its own card; the
+ * page's own words only group them and say what they do not cover.
+ */
+import PageHeader from "../../components/PageHeader.astro";
+import ResourceList from "../../components/ResourceList.astro";
+import SiteLayout from "../../layouts/SiteLayout.astro";
+import { countryTerritories, regionsOf } from "../../lib/corpus.ts";
+import { words } from "../../lib/words.ts";
+
+const spain = countryTerritories().find(({ data }) => data.schemaId === "country-snapshot" && data.country === "ES");
+if (!spain) throw new Error("the edition holds no Spain file");
+const territories = [spain, ...regionsOf("ES")];
+
+/** Cards in the order given; an id the edition no longer holds fails the build instead of leaving a gap. */
+const cards = (...ids: string[]) =>
+  ids.map((id) => {
+    for (const recordedIn of territories) {
+      const resource = recordedIn.data.resources.find((candidate) => candidate.id === id);
+      if (resource) return { resource, recordedIn };
+    }
+    throw new Error(`no Spanish record has the id ${id}`);
+  });
+
+const groups = [
+  {
+    id: "barco",
+    title: "El barco: propietario y armador",
+    lead: "Vender o regalar un barco y cambiar quién lo explota se comunican en trámites distintos y ante organismos distintos.",
+    items: cards("es-cambio-propietario-buque", "es-cambio-armador-buque"),
+  },
+  {
+    id: "licencia",
+    title: "La licencia y las posibilidades de pesca",
+    lead: "La licencia comunitaria va unida al barco y no se transmite por separado. Las posibilidades de pesca se pueden traspasar a otro barco del mismo censo con autorización.",
+    items: cards("es-licencia-comunitaria-pesca", "es-traspaso-posibilidades-pesca", "es-registro-flota-pesquera"),
+  },
+  {
+    id: "galicia",
+    title: "Permisos de Galicia",
+    lead: "Los permisos autonómicos se comprueban aparte de la licencia del Estado.",
+    items: cards("galicia-permiso-explotacion-cambio-barco", "galicia-permiso-marisqueo-pie", "galicia-transmision-bateas"),
+  },
+  {
+    id: "acuicultura",
+    title: "Si dejas una explotación de acuicultura",
+    lead: "El traspaso depende de la comunidad autónoma. Aquí están las que tienen ficha en esta edición.",
+    items: cards(
+      "andalucia-traspaso-cultivos-marinos",
+      "cantabria-cambio-titular-acuicultura",
+      "cataluna-cambio-titular-cultivos-acuicolas",
+      "comunidad-de-madrid-cambio-titular-acuicultura",
+      "region-de-murcia-traspaso-cultivos-marinos",
+    ),
+  },
+  {
+    id: "relevo",
+    title: "Dónde preguntar por el relevo",
+    lead: "El Ministerio tiene un secretariado de relevo generacional en la pesca y la acuicultura.",
+    items: cards("es-secretariado-relevo-pesca"),
+  },
+];
+
+const text = words("es");
+---
+
+<SiteLayout
+  title={`Dejar la pesca: vender el barco, licencia y cuota · ${text.siteName}`}
+  description="Qué se transmite al dejar la pesca o la acuicultura en España: barco, armador, licencia, cuota y permisos autonómicos, con las fuentes."
+  language="es"
+  current="/es/"
+>
+  <PageHeader
+    crumbs={[{ label: spain.data.officialName, href: "/es/" }]}
+    crumbsLabel={text.whereYouAre}
+    title="Quiero dejar la pesca: qué se transmite y quién lo decide"
+    lead="Vender el barco no es lo mismo que traspasar quién lo explota, sus posibilidades de pesca o un permiso autonómico. Cada cosa tiene su trámite."
+  >
+    <p class="mt-3 max-w-5xl font-bold">{text.notOfficial}</p>
+  </PageHeader>
+
+  <div class="wrap grid gap-10 py-10">
+    {groups.map((group) => (
+      <section aria-labelledby={group.id}>
+        <h2 id={group.id} class="scroll-mt-6 text-2xl font-bold">
+          {group.title}
+        </h2>
+        <p class="mt-3 max-w-5xl">{group.lead}</p>
+        <div class="mt-4">
+          <ResourceList items={group.items} language="es" />
+        </div>
+      </section>
+    ))}
+    <section aria-labelledby="sin-cubrir">
+      <h2 id="sin-cubrir" class="scroll-mt-6 text-2xl font-bold">
+        Lo que esta página no cubre
+      </h2>
+      <ul class="mt-3 list-disc space-y-1 ps-6">
+        <li>La herencia: las fuentes leídas no dicen cómo se comunica la transmisión de un barco heredado.</li>
+        <li>La paralización definitiva de un barco y sus ayudas: no se ha revisado.</li>
+        <li>Precios, impuestos y compradores: este sitio no los trata.</li>
+        <li>Los censos de flota y las comunidades sin ficha: siguen pendientes, lo que no significa que no tengan reglas.</li>
+      </ul>
+    </section>
+  </div>
+</SiteLayout>
