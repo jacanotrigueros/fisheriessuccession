@@ -34,6 +34,7 @@ export const LANGUAGES = [
   "bg",
   "ro",
   "lv",
+  "lt",
 ] as const;
 export type Language = (typeof LANGUAGES)[number];
 

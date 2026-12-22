@@ -4185,6 +4185,452 @@
           "parentHub": "latvija"
         }
       ]
+    },
+    "LT": {
+      "name": "Lietuva",
+      "lang": "lt",
+      "locale": "lt-LT",
+      "hubLabel": "Šalis",
+      "leafLevel": "savivaldybė",
+      "leafLabel": "Savivaldybės",
+      "sources": [
+        {
+          "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.5911/asr",
+          "authority": "e-seimas.lrs.lt",
+          "purpose": "Savivaldybių sąrašas."
+        }
+      ],
+      "rationale": "Savivaldybė yra paieškos lygmuo. Žuvininkystė reglamentuojama šalies lygmeniu, todėl visai šaliai yra viena grupė.",
+      "hubs": [
+        {
+          "slug": "lietuva",
+          "name": "Lietuva",
+          "members": [
+            "vilniaus-miestas",
+            "alytaus-miestas",
+            "kauno-miestas",
+            "klaipedos-miestas",
+            "palangos-miestas",
+            "panevezio-miestas",
+            "siauliu-miestas",
+            "birstono",
+            "druskininku",
+            "marijampoles",
+            "neringos",
+            "visagino",
+            "elektrenu",
+            "kalvarijos",
+            "kazlu-rudos",
+            "pagegiu",
+            "rietavo",
+            "akmenes-rajonas",
+            "alytaus-rajonas",
+            "anyksciu-rajonas",
+            "birzu-rajonas",
+            "ignalinos-rajonas",
+            "jonavos-rajonas",
+            "joniskio-rajonas",
+            "jurbarko-rajonas",
+            "kaisiadoriu-rajonas",
+            "kauno-rajonas",
+            "kedainiu-rajonas",
+            "kelmes-rajonas",
+            "klaipedos-rajonas",
+            "kretingos-rajonas",
+            "kupiskio-rajonas",
+            "lazdiju-rajonas",
+            "mazeikiu-rajonas",
+            "moletu-rajonas",
+            "pakruojo-rajonas",
+            "panevezio-rajonas",
+            "pasvalio-rajonas",
+            "plunges-rajonas",
+            "prienu-rajonas",
+            "radviliskio-rajonas",
+            "raseiniu-rajonas",
+            "rokiskio-rajonas",
+            "skuodo-rajonas",
+            "sakiu-rajonas",
+            "salcininku-rajonas",
+            "siauliu-rajonas",
+            "silales-rajonas",
+            "silutes-rajonas",
+            "sirvintu-rajonas",
+            "svencioniu-rajonas",
+            "taurages-rajonas",
+            "telsiu-rajonas",
+            "traku-rajonas",
+            "ukmerges-rajonas",
+            "utenos-rajonas",
+            "varenos-rajonas",
+            "vilkaviskio-rajonas",
+            "vilniaus-rajonas",
+            "zarasu-rajonas"
+          ]
+        }
+      ],
+      "regions": [
+        {
+          "slug": "vilniaus-miestas",
+          "name": "Vilniaus miesto savivaldybė",
+          "inPhrase": "Vilniaus miesto savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "alytaus-miestas",
+          "name": "Alytaus miesto savivaldybė",
+          "inPhrase": "Alytaus miesto savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "kauno-miestas",
+          "name": "Kauno miesto savivaldybė",
+          "inPhrase": "Kauno miesto savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "klaipedos-miestas",
+          "name": "Klaipėdos miesto savivaldybė",
+          "inPhrase": "Klaipėdos miesto savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "palangos-miestas",
+          "name": "Palangos miesto savivaldybė",
+          "inPhrase": "Palangos miesto savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "panevezio-miestas",
+          "name": "Panevėžio miesto savivaldybė",
+          "inPhrase": "Panevėžio miesto savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "siauliu-miestas",
+          "name": "Šiaulių miesto savivaldybė",
+          "inPhrase": "Šiaulių miesto savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "birstono",
+          "name": "Birštono savivaldybė",
+          "inPhrase": "Birštono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "druskininku",
+          "name": "Druskininkų savivaldybė",
+          "inPhrase": "Druskininkų savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "marijampoles",
+          "name": "Marijampolės savivaldybė",
+          "inPhrase": "Marijampolės savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "neringos",
+          "name": "Neringos savivaldybė",
+          "inPhrase": "Neringos savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "visagino",
+          "name": "Visagino savivaldybė",
+          "inPhrase": "Visagino savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "elektrenu",
+          "name": "Elektrėnų savivaldybė",
+          "inPhrase": "Elektrėnų savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "kalvarijos",
+          "name": "Kalvarijos savivaldybė",
+          "inPhrase": "Kalvarijos savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "kazlu-rudos",
+          "name": "Kazlų Rūdos savivaldybė",
+          "inPhrase": "Kazlų Rūdos savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "pagegiu",
+          "name": "Pagėgių savivaldybė",
+          "inPhrase": "Pagėgių savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "rietavo",
+          "name": "Rietavo savivaldybė",
+          "inPhrase": "Rietavo savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "akmenes-rajonas",
+          "name": "Akmenės rajono savivaldybė",
+          "inPhrase": "Akmenės rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "alytaus-rajonas",
+          "name": "Alytaus rajono savivaldybė",
+          "inPhrase": "Alytaus rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "anyksciu-rajonas",
+          "name": "Anykščių rajono savivaldybė",
+          "inPhrase": "Anykščių rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "birzu-rajonas",
+          "name": "Biržų rajono savivaldybė",
+          "inPhrase": "Biržų rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "ignalinos-rajonas",
+          "name": "Ignalinos rajono savivaldybė",
+          "inPhrase": "Ignalinos rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "jonavos-rajonas",
+          "name": "Jonavos rajono savivaldybė",
+          "inPhrase": "Jonavos rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "joniskio-rajonas",
+          "name": "Joniškio rajono savivaldybė",
+          "inPhrase": "Joniškio rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "jurbarko-rajonas",
+          "name": "Jurbarko rajono savivaldybė",
+          "inPhrase": "Jurbarko rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "kaisiadoriu-rajonas",
+          "name": "Kaišiadorių rajono savivaldybė",
+          "inPhrase": "Kaišiadorių rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "kauno-rajonas",
+          "name": "Kauno rajono savivaldybė",
+          "inPhrase": "Kauno rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "kedainiu-rajonas",
+          "name": "Kėdainių rajono savivaldybė",
+          "inPhrase": "Kėdainių rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "kelmes-rajonas",
+          "name": "Kelmės rajono savivaldybė",
+          "inPhrase": "Kelmės rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "klaipedos-rajonas",
+          "name": "Klaipėdos rajono savivaldybė",
+          "inPhrase": "Klaipėdos rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "kretingos-rajonas",
+          "name": "Kretingos rajono savivaldybė",
+          "inPhrase": "Kretingos rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "kupiskio-rajonas",
+          "name": "Kupiškio rajono savivaldybė",
+          "inPhrase": "Kupiškio rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "lazdiju-rajonas",
+          "name": "Lazdijų rajono savivaldybė",
+          "inPhrase": "Lazdijų rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "mazeikiu-rajonas",
+          "name": "Mažeikių rajono savivaldybė",
+          "inPhrase": "Mažeikių rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "moletu-rajonas",
+          "name": "Molėtų rajono savivaldybė",
+          "inPhrase": "Molėtų rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "pakruojo-rajonas",
+          "name": "Pakruojo rajono savivaldybė",
+          "inPhrase": "Pakruojo rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "panevezio-rajonas",
+          "name": "Panevėžio rajono savivaldybė",
+          "inPhrase": "Panevėžio rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "pasvalio-rajonas",
+          "name": "Pasvalio rajono savivaldybė",
+          "inPhrase": "Pasvalio rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "plunges-rajonas",
+          "name": "Plungės rajono savivaldybė",
+          "inPhrase": "Plungės rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "prienu-rajonas",
+          "name": "Prienų rajono savivaldybė",
+          "inPhrase": "Prienų rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "radviliskio-rajonas",
+          "name": "Radviliškio rajono savivaldybė",
+          "inPhrase": "Radviliškio rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "raseiniu-rajonas",
+          "name": "Raseinių rajono savivaldybė",
+          "inPhrase": "Raseinių rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "rokiskio-rajonas",
+          "name": "Rokiškio rajono savivaldybė",
+          "inPhrase": "Rokiškio rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "skuodo-rajonas",
+          "name": "Skuodo rajono savivaldybė",
+          "inPhrase": "Skuodo rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "sakiu-rajonas",
+          "name": "Šakių rajono savivaldybė",
+          "inPhrase": "Šakių rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "salcininku-rajonas",
+          "name": "Šalčininkų rajono savivaldybė",
+          "inPhrase": "Šalčininkų rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "siauliu-rajonas",
+          "name": "Šiaulių rajono savivaldybė",
+          "inPhrase": "Šiaulių rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "silales-rajonas",
+          "name": "Šilalės rajono savivaldybė",
+          "inPhrase": "Šilalės rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "silutes-rajonas",
+          "name": "Šilutės rajono savivaldybė",
+          "inPhrase": "Šilutės rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "sirvintu-rajonas",
+          "name": "Širvintų rajono savivaldybė",
+          "inPhrase": "Širvintų rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "svencioniu-rajonas",
+          "name": "Švenčionių rajono savivaldybė",
+          "inPhrase": "Švenčionių rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "taurages-rajonas",
+          "name": "Tauragės rajono savivaldybė",
+          "inPhrase": "Tauragės rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "telsiu-rajonas",
+          "name": "Telšių rajono savivaldybė",
+          "inPhrase": "Telšių rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "traku-rajonas",
+          "name": "Trakų rajono savivaldybė",
+          "inPhrase": "Trakų rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "ukmerges-rajonas",
+          "name": "Ukmergės rajono savivaldybė",
+          "inPhrase": "Ukmergės rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "utenos-rajonas",
+          "name": "Utenos rajono savivaldybė",
+          "inPhrase": "Utenos rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "varenos-rajonas",
+          "name": "Varėnos rajono savivaldybė",
+          "inPhrase": "Varėnos rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "vilkaviskio-rajonas",
+          "name": "Vilkaviškio rajono savivaldybė",
+          "inPhrase": "Vilkaviškio rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "vilniaus-rajonas",
+          "name": "Vilniaus rajono savivaldybė",
+          "inPhrase": "Vilniaus rajono savivaldybėje",
+          "parentHub": "lietuva"
+        },
+        {
+          "slug": "zarasu-rajonas",
+          "name": "Zarasų rajono savivaldybė",
+          "inPhrase": "Zarasų rajono savivaldybėje",
+          "parentHub": "lietuva"
+        }
+      ]
     }
   }
 }

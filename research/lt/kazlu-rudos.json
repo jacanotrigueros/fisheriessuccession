@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "LT",
+    "region": "kazlu-rudos"
+  },
+  "language": "lt",
+  "updatedOn": "2026-12-22",
+  "context": ["Teritorija yra geografinis paieškos vienetas. Institucijos kompetencija tikrinama šaltiniuose."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "lt-kazlu-rudos-vessel",
+      "query": "Kazlų Rūdos savivaldybė verslinė žvejyba laivas savininko keitimas leidimas",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "lt-kazlu-rudos-aquaculture",
+      "query": "Kazlų Rūdos savivaldybė akvakultūros ūkis leidimas savininko keitimas",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "lt-kazlu-rudos-support",
+      "query": "Kazlų Rūdos savivaldybė parama žvejyba akvakultūra jauni verslininkai",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "lt-kazlu-rudos-inland",
+      "query": "Kazlų Rūdos savivaldybė žvejyba vidaus vandenyse kvota mokymai konsultacijos",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-22",
+      "by": "CLAUDE",
+      "summary": "Parengta geografinė struktūra ir paieškos užklausos. Šios teritorijos šaltiniai neskaityti."
+    }
+  ]
+}

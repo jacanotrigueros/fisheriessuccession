@@ -1,0 +1,186 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "country-snapshot",
+  "edition": "2026",
+  "country": "LT",
+  "officialName": "Lietuva",
+  "published": "2026-12-22",
+  "summary": "Čia rasite informaciją apie įstatymo nuostatas dėl žūklės laivo ir žvejybos teisių perleidimo bei žuvų nuosavybės akvakultūros ūkyje.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "2026 m. gruodžio 22 d. skaitytas Žuvininkystės įstatymas e-seimas.lrs.lt. Parama, leidimai vykdyti akvakultūros veiklą, ministro patvirtinti tvarkos aprašai ir konsultacijos nedokumentuoti.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.104591/asr"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "lt",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "claude-lt",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-22",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "lt-laivo-zvejybos-pajegumas",
+      "generatorId": "claude-lt",
+      "name": "Žvejybos pajėgumas perleidžiant žūklės laivą",
+      "metaTitle": "Žūklės laivo pardavimas Lietuvoje",
+      "metaDescription": "Įgyjant žūklės laivą, jo liudijime nurodytas žvejybos pajėgumas pereina kartu, jei sutartyje nenumatyta kitaip.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Lietuvos Respublikos Seimas (įstatymą taiko žuvininkystės institucijos)",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Įstatymo nuostata dėl laivo žvejybos pajėgumo pasikeitus laivo savininkui.",
+      "whoCanUseIt": "Asmenys, kurie perka, paveldi, kitaip įgyja arba perleidžia žūklės laivą.",
+      "howToAccess": "Prieš sandorį patikrinkite sutarties sąlygas ir pakeiskite laivo liudijimą atsakingoje institucijoje.",
+      "accessUrl": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.104591/asr",
+      "languages": ["lt"],
+      "calls": [],
+      "notes": "Žvejybos pajėgumas nėra tapatus žvejybos galimybėms ar leidimui žvejoti; pastarieji reglamentuojami atskirai. Nuo kitų metų pradžios įsigalioja nauja įstatymo redakcija; cituojama nuostata joje išlieka.",
+      "sources": [
+        {
+          "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.104591/asr",
+          "title": "Lietuvos Respublikos žuvininkystės įstatymas Nr. VIII-1756 - e-seimas.lrs.lt",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Kai fizinis ar juridinis asmuo ar kita organizacija įgyja nuosavybės teisę į Lietuvos Respublikos žūklės laivą, laikoma, kad nuosavybės teisė į šio žūklės laivo Lietuvos Respublikos žūklės laivo liudijime nurodytą žvejybos pajėgumą pereina kartu su Lietuvos Respublikos žūklės laivu, jeigu sutartyje nenumatyta ko kita."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-zvejybos-teisiu-juru-vandenyse-perleidimas",
+      "generatorId": "claude-lt",
+      "name": "Perleidžiamosios teisės jūrų vandenyse",
+      "metaTitle": "Žvejybos teisių jūroje perleidimas Lietuvoje",
+      "metaDescription": "Įstatymas leidžia perleisti teisę į žvejybos galimybes ir teisę naudoti priekrantės žvejybos įrankius, laikantis nustatytų sąlygų.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Lietuvos Respublikos Seimas (įstatymą taiko žuvininkystės institucijos)",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Įstatymo nuostatos, nustatančios, kada ūkio subjektas gali perleisti teisę į žvejybos galimybes ar teisę naudoti žvejybos įrankius.",
+      "whoCanUseIt": "Jūrų ir priekrantės žvejybos ūkio subjektai, turintys tokias teises, ir juos perimantys.",
+      "howToAccess": "Patikrinkite įstatyme nustatytas sąlygas ir kreipkitės į žemės ūkio ministro įgaliotą instituciją.",
+      "accessUrl": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.104591/asr",
+      "languages": ["lt"],
+      "calls": [],
+      "notes": "Įstatymas nustato atvejus, kai perleisti draudžiama. Vien laivo įsigijimas šių teisių nesuteikia. Nuo kitų metų pradžios įsigalioja nauja įstatymo redakcija; cituojama nuostata joje išlieka.",
+      "sources": [
+        {
+          "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.104591/asr",
+          "title": "Lietuvos Respublikos žuvininkystės įstatymas Nr. VIII-1756 - e-seimas.lrs.lt",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Ūkio subjektas gali perleisti teisę į žvejybos galimybes visam likusiam tokios teisės galiojimo laikotarpiui kitam ūkio subjektui, atitinkančiam šio įstatymo 21 straipsnio 11 dalyje nustatytas sąlygas.",
+            "Ūkio subjektas gali perleisti ar laikinai perduoti teisę naudoti žvejybos įrankius kitam ūkio subjektui, valdančiam Lietuvos Respublikos žūklės laivą, jeigu nebus viršytas žemės ūkio ministro nustatytas žvejybos pajėgumo ribojimas priekrantės žvejybos zonoje."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-vidaus-vandenu-zvejybos-kvotos-perleidimas",
+      "generatorId": "claude-lt",
+      "name": "Žvejybos kvotos perleidimas vidaus vandenyse",
+      "metaTitle": "Žvejybos kvotos perleidimas vidaus vandenyse",
+      "metaDescription": "Vidaus vandenų žvejybos kvotą ar jos dalį galima perleisti kitam ūkio subjektui ministro nustatyta tvarka.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Lietuvos Respublikos Seimas (įstatymą taiko žuvininkystės institucijos)",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Įstatymo nuostata dėl vidaus vandenų žvejybos kvotų perleidimo ir keitimosi jomis.",
+      "whoCanUseIt": "Vidaus vandenų verslinės žvejybos ūkio subjektai, turintys teisę į kvotą tame pačiame telkinyje.",
+      "howToAccess": "Perleidimo tvarką nustato žemės ūkio ministras; ją patikrinkite prieš sandorį.",
+      "accessUrl": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.104591/asr",
+      "languages": ["lt"],
+      "calls": [],
+      "notes": "Kvotos gavėjas turi turėti teisę į kvotą tame pačiame vandens telkinyje. Nuo kitų metų pradžios įsigalioja nauja įstatymo redakcija; cituojama nuostata joje išlieka.",
+      "sources": [
+        {
+          "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.104591/asr",
+          "title": "Lietuvos Respublikos žuvininkystės įstatymas Nr. VIII-1756 - e-seimas.lrs.lt",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Ūkio subjektas jam skirtą žvejybos kvotą, išreikštą didžiausiu galimu sugauti žuvų kiekiu, ar jos dalį gali žemės ūkio ministro nustatyta tvarka perleisti kitam ūkio subjektui, turinčiam teisę į žvejybos kvotą verslinei žvejybai tame pačiame vidaus vandens telkinyje, arba apsikeisti su juo žvejybos kvotomis."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-akvakulturos-zuvu-nuosavybe",
+      "generatorId": "claude-lt",
+      "name": "Nuosavybės teisė į akvakultūros tvenkiniuose auginamas žuvis",
+      "metaTitle": "Kam priklauso žuvys akvakultūros ūkyje",
+      "metaDescription": "Akvakultūros tvenkinių ir uždarųjų sistemų žuvys priklauso savininkams arba, perdavus teisę, valdytojams.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Lietuvos Respublikos Seimas (įstatymą taiko žuvininkystės institucijos)",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Įstatymo nuostata, nustatanti, kam nuosavybės teise priklauso auginamos žuvys.",
+      "whoCanUseIt": "Tie, kurie perima, perka ar valdo akvakultūros tvenkinius ar uždarąsias sistemas.",
+      "howToAccess": "Perimdami ūkį, sutartyje aptarkite, kam pereina nuosavybės teisė į žuvis.",
+      "accessUrl": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.104591/asr",
+      "languages": ["lt"],
+      "calls": [],
+      "notes": "Ši taisyklė nėra leidimas vykdyti veiklą; kokių leidimų reikia akvakultūrai, čia nedokumentuota. Nuo kitų metų pradžios įsigalioja nauja įstatymo redakcija; cituojama nuostata joje išlieka.",
+      "sources": [
+        {
+          "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.104591/asr",
+          "title": "Lietuvos Respublikos žuvininkystės įstatymas Nr. VIII-1756 - e-seimas.lrs.lt",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Akvakultūros tvenkinių ir uždarųjų akvakultūros sistemų žuvų ištekliai nuosavybės teise priklauso šių tvenkinių ar uždarųjų akvakultūros sistemų savininkams arba valdytojams, jeigu valdytojams savininkai perleido nuosavybės teisę į žuvų išteklius arba ji buvo įgyta kitais teisėtais būdais."
+          ]
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "limitations": [
+    "Teisių perleidimo tvarkos aprašai, mokesčiai ir ribojimai nedokumentuoti.",
+    "Parama pirmajam žvejybos laivui įsigyti ar parama jauniems žvejams nedokumentuota. Kitos paramos rūšys nepatikrintos.",
+    "Leidimai vykdyti akvakultūros veiklą ir naudoti vandenį nedokumentuoti."
+  ],
+  "metaTitle": "Lietuva: perimti žvejybos veiklą ar žuvininkystės ūkį",
+  "metaDescription": "Žūklės laivo, žvejybos teisių ir kvotų perleidimas Lietuvoje: oficialūs šaltiniai.",
+  "countryContext": {
+    "consultedOn": "2026-12-22",
+    "fleet": {
+      "year": 2025,
+      "vessels": 105,
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_fleet_alt?lang=en&time=2025&unit=NR&tonnage=TOTAL&length=TOTAL&age=TOTAL&geo=LT"
+    },
+    "aquaculture": {
+      "year": 2024,
+      "tonnes": 4055,
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_aq2a?lang=en&time=2024&unit=TLW&fishreg=0&species=F00&aquaenv=TOTAL&aquameth=TOTAL&geo=LT",
+      "europe": {
+        "year": 2024,
+        "tonnes": 1009334,
+        "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_aq2a?lang=en&time=2024&unit=TLW&fishreg=0&species=F00&aquaenv=TOTAL&aquameth=TOTAL&geo=EU27_2020",
+        "flag": "IMPUTED"
+      }
+    }
+  }
+}
