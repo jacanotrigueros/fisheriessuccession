@@ -5,6 +5,8 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 
 ## Unreleased
 
+- Search no longer returns records for a word that only shares its first letters with what they say.
+- Search: a country's name, in any of the site's languages, now finds that country's records ("Sweden", "Spanien").
 - Prepare the 2027 edition without changing what the site shows: the edition it publishes is now declared, not the
   newest folder, so 2027 can be written on `develop` beside a complete 2026 (`decisions/101`). No record changes.
 - Research prompt 1.2.0: a pass for a new year starts from the previous edition's file, marked as something to

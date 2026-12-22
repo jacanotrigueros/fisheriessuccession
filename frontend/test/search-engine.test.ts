@@ -49,6 +49,13 @@ test("an unknown word with matches only on untyped initials has no results or fa
   );
 });
 
+test("an unknown word that only shares its first letters with real ones has no results", async () => {
+  for (const term of ["Denqqq", "Gerxyzq"]) {
+    const { results } = await engine.query(term, {}, []);
+    assert.equal(results.length, 0, `"${term}" is not a word, so showing records for it would pass guesses off as matches`);
+  }
+});
+
 test("filtered results keep the engine's scores and order and count only the remaining matches", async () => {
   const hit = (id: string, score: number, raw_content: string, country: string) => ({
     id,

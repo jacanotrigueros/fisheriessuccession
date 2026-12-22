@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { test } from "node:test";
-import { LANGUAGES } from "../src/lib/language.ts";
+import { countryNameIn, LANGUAGES } from "../src/lib/language.ts";
 
 import { decodeHTML } from "entities";
 
@@ -686,7 +686,8 @@ test("a European record leads to every country, and only a European record's tra
 /**
  * A European record is English and applies everywhere, so its kind, audience and "European Union" are given
  * to the search index in every language the site writes, as an attribute nothing on the page displays.
- * A national record is already written in its readers' language and carries none.
+ * A national record is written in its readers' language and carries none of that vocabulary, only its
+ * country's name in every language, so that a search for "Sweden" finds the Swedish records.
  */
 test("a European record can be searched for in every language, through the site's own vocabulary only", () => {
   const european = pages.filter(({ file }) => file.startsWith(`resources${path.sep}`));
@@ -704,6 +705,8 @@ test("a European record can be searched for in every language, through the site'
     // A national or regional record may carry the territory's other official names (Hargita megye for
     // Harghita), so a reader searching in a minority language finds it; never the European vocabulary.
     const terms = /data-terms="([^"]*)"/u.exec(html)?.[1] ?? "";
+    const country = /data-pagefind-meta="country:([A-Z]{2})"/u.exec(html)?.[1] ?? "";
+    if (country !== "EU") assert.ok(terms.includes(countryNameIn(country, "en")));
     for (const language of LANGUAGES) {
       assert.ok(!terms.includes(words(language).euName), `${file} is written in its readers' language and needs no translated terms`);
     }
