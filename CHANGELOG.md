@@ -5,6 +5,8 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 
 ## Unreleased
 
+- Slovenian: the interface phrases that named a place with "na območju »…«" now read naturally for the country
+  and for a region.
 - Fix the European page on narrow phones: the member states table no longer lets the whole page scroll sideways.
 
 ## 1.8.0 — 2026-12-22
