@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "LT",
+    "region": "plunges-rajonas"
+  },
+  "language": "lt",
+  "updatedOn": "2026-12-22",
+  "context": ["Teritorija yra geografinis paieškos vienetas. Institucijos kompetencija tikrinama šaltiniuose."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "lt-plunges-rajonas-vessel",
+      "query": "Plungės rajono savivaldybė verslinė žvejyba laivas savininko keitimas leidimas",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "lt-plunges-rajonas-aquaculture",
+      "query": "Plungės rajono savivaldybė akvakultūros ūkis leidimas savininko keitimas",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "lt-plunges-rajonas-support",
+      "query": "Plungės rajono savivaldybė parama žvejyba akvakultūra jauni verslininkai",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "lt-plunges-rajonas-inland",
+      "query": "Plungės rajono savivaldybė žvejyba vidaus vandenyse kvota mokymai konsultacijos",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-22",
+      "by": "CLAUDE",
+      "summary": "Parengta geografinė struktūra ir paieškos užklausos. Šios teritorijos šaltiniai neskaityti."
+    }
+  ]
+}

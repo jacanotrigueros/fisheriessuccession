@@ -1319,6 +1319,19 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "e-seimas.lrs.lt",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.81676/asr",
+      "readOn": "2026-12-22",
+      "finding": "Article 5 of the Law on Copyright and Related Rights excludes legal acts and official documents of an administrative, legal or regulatory nature from copyright.",
+      "quote": "teisės aktai, oficialūs administracinio, teisinio ar norminio pobūdžio dokumentai (sprendimai, nuosprendžiai, nuostatai, normos, teritorijų planavimo ir kiti oficialūs dokumentai), taip pat jų oficialūs vertimai",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

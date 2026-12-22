@@ -20,6 +20,7 @@ const LOCALES = {
   et: "et-EE",
   bg: "bg-BG",
   lv: "lv-LV",
+  lt: "lt-LT",
 };
 
 /**
@@ -51,7 +52,7 @@ export const formIndex = (value, language, forms = 2) => {
   if (form === "one") return 0;
   // Slovene has four: 1 vir, 2 vira, 3 viri, 5 virov.
   if (forms > 3) return form === "two" ? 1 : form === "few" ? 2 : 3;
-  const third = form === "many" || (form === "other" && locale.startsWith("hr-"));
+  const third = form === "many" || (form === "other" && /^(hr|lt)-/.test(locale));
   return forms > 2 && third ? 2 : 1;
 };
 
@@ -59,7 +60,7 @@ export const formIndex = (value, language, forms = 2) => {
 export const numberIn = (value, language) => value.toLocaleString(localeOf(language), { maximumFractionDigits: 2 });
 
 /**
- * Two forms ([one, other]) for most languages; Polish and Croatian give three ([one, few, many]):
+ * Two forms ([one, other]) for most languages; Polish, Croatian and Lithuanian give three ([one, few, many]):
  * 1 gospodarstwo, 2 gospodarstwa, 5 gospodarstw; 1 gospodarstvo, 2 gospodarstva, 5 gospodarstava.
  * Polish fractions ("other") take the "few" form. Hungarian repeats one form: 5 gazdaság.
  * @param {number} value @param {readonly string[]} forms @param {string} language

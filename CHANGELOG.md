@@ -5,6 +5,9 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 
 ## Unreleased
 
+- Add Lithuania, with Lithuanian and its sixty municipalities: four national records on fishing capacity when a
+  vessel changes owner, transferring sea fishing rights, transferring an inland quota and the ownership of farmed
+  fish, read on 22 December 2026.
 - Add Latvia, with Latvian, its seven state cities and thirty-five municipalities: three national records on leased
   fishing rights, re-registering a commercial fishing licence and the municipal permit to farm fish, read on
   22 December 2026.

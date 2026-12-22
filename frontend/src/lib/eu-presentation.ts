@@ -70,6 +70,11 @@ const CARDS: Record<string, { name: string; offers: string }> = {
     offers:
       "ES regula ļauj finansēt pirmā zvejas kuģa vai tā daļas iegādi. Atbalstu var piešķirt valsts vai reģionālā līmeņa pieteikšanās kārtās tur, kur šo noteikumu piemēro.",
   },
+  lt: {
+    name: "ES parama pirmajam žvejybos laivui įsigyti",
+    offers:
+      "ES reglamentas leidžia finansuoti pirmą kartą įsigyjamą žvejybos laivą ar jo dalį. Ten, kur ši taisyklė taikoma, parama gali būti skiriama pagal šalies ar regiono kvietimus teikti paraiškas.",
+  },
   sv: {
     name: "EU-stöd för det första förvärvet av ett fiskefartyg",
     offers:

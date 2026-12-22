@@ -450,6 +450,33 @@ export const founderStory = {
       "Personīgā un profesionālā vērtība, ko gūstu no projekta, ļauj man katalogu piedāvāt bez maksas, un tas paliks bez maksas. Organizācijām par publicēšanas atļaujas sniegšanu nekad nav jāmaksā. Uzturēšanu nākotnē nevar garantēt.",
     ],
   },
+  lt: {
+    personalTitle: "Kas rengia projektą",
+    freeTitle: "Kodėl tai nemokama",
+    personal: [
+      "Esu José Antonio Cano Trigueros, programinės įrangos kūrėjas. Dirbu technologijų srityje, taip pat aplinkoje, kuri padeda ūkininkų produkcijai pasiekti vartotojus. FisheriesSuccession yra asmeninis projektas.",
+      "Su žvejyba nesu susijęs.",
+    ],
+    whyTitle: "Kodėl svarbi kartų kaita žvejyboje",
+    why: [
+      "Kartų kaita aktuali ne tik žemės ūkiui, bet ir visai pirminei gamybai. Jei niekas netęsia veiklos, gali dingti ir ja užsiimančių žmonių žinios. Perimant verslinės žvejybos ar akvakultūros veiklą, gali būti perimami laivai, leidimai, žvejybos teisės ar koncesijos. Kiekvienu atveju galioja sava tvarka.",
+    ],
+    originTitle: "Kaip viskas prasidėjo",
+    origin: [
+      "FisheriesSuccession yra natūralus FarmSuccession tęsinys. Jau pirmosiomis savaitėmis FarmSuccession sulaukė lankytojų, buvo randamas paieškos sistemose ir pradėtas nurodyti kaip šaltinis dirbtinio intelekto atsakymuose. Tai paskatino tą patį metodą pritaikyti verslinei žvejybai ir akvakultūrai. Katalogas netarpininkauja ir netvarko bylų; jis padeda sužinoti, į ką kreiptis.",
+    ],
+    costsTitle: "Kiek kainuoja katalogo priežiūra",
+    costs: [
+      "Brangiausia katalogo dalis yra ne svetainė, o darbas su duomenimis: surasti kiekvieną šaltinį, patikrinti jame esančią informaciją ir, jei to reikalauja šaltinio sąlygos, prieš skelbiant gauti leidimą. Be leidimo neskelbiama.",
+      "Kataloge yra daugiau nei 60 įrašų su šaltiniais iš 14 šalių, informacija apie ES sistemą ir šimtai pažodinių citatų.",
+      "Atlikus šį darbą, lieka paprasta techninė infrastruktūra: iš duomenų sugeneruota statinė svetainė priglobta GitHub Pages platformoje, kuria galima naudotis nemokamai, kol saugykla vieša. Domeną fisheriessuccession.eu ir jo DNS administruoju per OVH, o už domeno registracijos pratęsimą tenka reguliariai mokėti. Už susisiekti skirtą OVH el. pašto dėžutę sumokėjau vienkartinį mokestį. Kitų išlaidų nėra, kol domenas mano. Pranešimų formai naudoju nemokamą Formspree planą, o peržiūroms skaičiuoti — nemokamą GoatCounter planą.",
+    ],
+    free: [
+      "Katalogo kūrimas ir priežiūra man turi ir profesinę vertę. Tai viešas darbų aplankas su konkrečiais projektais, kuriuose galiu pritaikyti ir parodyti savo gebėjimus kurti programinę įrangą, eksperimentuoti, mokytis ir imtis iniciatyvos. Profesinėje veikloje įsitikinau, kad noras mokytis ir iniciatyva vertinami. Projektas šioms pastangoms suteikia praktinį tikslą.",
+      "Tai, kad katalogu galima naudotis nemokamai, nereiškia, kad jo priežiūra nieko nekainuoja. Skiriu jam savo laisvalaikį ir už šį darbą atlygio negaunu. Naudoju kai kuriuos mokamus įrankius, įskaitant dirbtinį intelektą, kad geriau išnaudočiau laisvą laiką. Kai kurios prenumeratos nėra būtinos arba naudojamos ir kitiems projektams; neketinu visų jų pratęsti neribotą laiką. Paskelbta statinė svetainė gali veikti ir be jos kūrimui naudojamų įrankių prenumeratų. Tyrimams ir priežiūrai naudoju programinės įrangos ir dirbtinio intelekto įrankius. Tai, ką jie sukuria, savaime nėra įrodymas ir nepakeičia pirminių šaltinių, žmogaus atliekamos patikros ar eksperto vertinimo.",
+      "Asmeninė ir profesinė vertė, kurią gaunu iš projekto, leidžia katalogą siūlyti nemokamai, ir jis liks nemokamas. Suteikti leidimą skelbti organizacijoms nieko nekainuoja. Priežiūros ateityje garantuoti negalima.",
+    ],
+  },
   sv: {
     personalTitle: "Personen bakom projektet",
     freeTitle: "Varför det är gratis",
