@@ -5,6 +5,7 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 
 ## Unreleased
 
+- Slovenian: the interface phrases that named a place with "na območju »…«" now read naturally for the country and for a region.
 - Galicia: three records for somebody taking over, on the vessel's exploitation permit when the owner
   changes, handing over a mussel raft concession and the on-foot shellfishing permit.
 - Spain: two national records for somebody taking over a fishing vessel, on reporting the change of owner
