@@ -6,7 +6,20 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 ## Unreleased
 
 - Let readers leave an optional contact email on the shared report form so that the maintainer can reply or ask for clarification.
+- Slovenian: the interface phrases that named a place with "na območju »…«" now read naturally for the country
+  and for a region.
 
+## 1.8.0 — 2026-12-22
+
+- The edition now holds 89 records, up from 75.
+- Galicia: three records for somebody taking over, on the vessel's exploitation permit when the owner
+  changes, handing over a mussel raft concession and the on-foot shellfishing permit.
+- Spain: two national records for somebody taking over a fishing vessel, on reporting the change of owner
+  within three months and the change of operator. The coverage note now counts eight regions, not seven.
+- Fix wording found in a site review: no call is called open on the Slovenian page, the Croatian and Spanish
+  licence cards name the step with the authority, the European
+  first-vessel card reads in each country's language and the country menu's second names are 16 px.
+- Record on the Swedish and Slovenian pages what was found about first-vessel support.
 - Add Sweden, with Swedish and its twenty-one counties: seven national records on the fishing licence, vessel
   ownership, fishing opportunities, fishing leases and aquaculture start-up aid, read on 15 December 2026.
 - Add Slovenia, with Slovenian and its twelve statistical regions: the water permit transfer and an aquaculture

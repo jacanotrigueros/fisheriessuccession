@@ -4,11 +4,11 @@
   "edition": "2026",
   "country": "ES",
   "officialName": "España",
-  "published": "2026-12-04",
-  "summary": "Esta edición recoge la licencia de pesca y el registro de barcos del Estado, el traspaso de posibilidades de pesca, los títulos profesionales y el secretariado de relevo generacional. Siete comunidades tienen fichas propias.",
+  "published": "2026-12-15",
+  "summary": "Esta edición recoge la licencia de pesca y el registro de barcos del Estado, el cambio de propietario y de armador de un barco, el traspaso de posibilidades de pesca, los títulos profesionales y el secretariado de relevo generacional. Ocho comunidades tienen fichas propias.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "El 4 de diciembre de 2026 se leyeron las páginas del Ministerio sobre licencias, registro de la flota y relevo generacional, y en el BOE los textos sobre títulos profesionales y posibilidades de pesca. No se revisaron los censos de flota.",
+    "note": "El 4 de diciembre de 2026 se leyeron las páginas del Ministerio sobre licencias, registro de la flota y relevo generacional, y en el BOE los textos sobre títulos profesionales y posibilidades de pesca. El 15 de diciembre se leyeron las normas y las sedes sobre el cambio de propietario y de armador. No se revisaron los censos de flota ni la transmisión de un barco por herencia.",
     "methods": [
       {
         "method": "WEB_SEARCH",
@@ -25,6 +25,14 @@
       {
         "method": "OFFICIAL_GAZETTE",
         "detail": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24307"
+      },
+      {
+        "method": "OFFICIAL_GAZETTE",
+        "detail": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-19704"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://sede.mapa.gob.es/portal/site/seMAPA/ficha-procedimiento?procedure_suborg_responsable=28&procedure_etiqueta_pdu=null&procedure_id=873&by=type"
       }
     ]
   },
@@ -37,6 +45,13 @@
         "tool": "CLAUDE",
         "model": "claude-opus-5-5",
         "processedAt": "2026-12-04",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-2026-12",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.5",
+        "processedAt": "2026-12-15",
         "promptVersion": "1.1.0"
       }
     ]
@@ -85,7 +100,7 @@
       },
       "operator": "Ministerio de Agricultura, Pesca y Alimentación",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Autoriza a un armador a la pesca marítima con un barco concreto de la lista 3ª. La licencia va unida al barco y no se puede transmitir por separado.",
+      "whatItOffers": "Autoriza a un armador a la pesca marítima con un barco concreto de la lista 3ª. La licencia va unida al barco y no se puede transmitir por separado. Si cambia el armador, el nuevo tiene que comunicarlo al Ministerio.",
       "whoCanUseIt": "Armadores de barcos de la lista 3ª que estén de alta en la Sección 1 del Registro General de la Flota Pesquera.",
       "howToAccess": "El Ministerio expide la primera licencia al registrar el barco. El nuevo armador tiene que comunicar el cambio al Ministerio.",
       "accessUrl": "https://www.mapa.gob.es/es/pesca/temas/control-inspeccion-lucha-pesca-ilegal/licencias-autorizaciones-permisos-pesca",
@@ -106,6 +121,92 @@
         }
       ],
       "metaTitle": "Licencia de pesca profesional de un barco en España"
+    },
+    {
+      "id": "es-cambio-propietario-buque",
+      "generatorId": "claude-2026-12",
+      "name": "Comunicar el cambio de propietario de un barco",
+      "metaTitle": "Cambio de propietario de un barco de pesca en España",
+      "metaDescription": "Plazo para que quien compra o recibe un barco comunique el cambio de propiedad a Marina Mercante.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministerio de Transportes y Movilidad Sostenible",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Fija que la transferencia de la propiedad de un barco entre vivos, pagando o gratis, se comunique a Marina Mercante. Quien adquiere tiene un máximo de tres meses desde la firma de la escritura o del contrato de compraventa.",
+      "whoCanUseIt": "Quien adquiere un barco entre vivos. Las fuentes leídas no dicen cómo se hace en una herencia.",
+      "howToAccess": "La sede electrónica del Ministerio de Transportes ofrece el trámite de anotación de transferencia de propiedad. El reglamento pide una copia autorizada de la escritura.",
+      "accessUrl": "https://sede.transportes.gob.es/areas-actividad/marina-mercantemaritimo/registro-buques/buques-servicio/otros-tramites-relativas-datos-registrales",
+      "notes": "Es un trámite distinto del cambio de armador y de los permisos que dependan de la comunidad autónoma.",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-19704",
+          "title": "Real Decreto 1027/1989, sobre abanderamiento, matriculación de buques y registro marítimo",
+          "consultedOn": "2026-12-15",
+          "quotes": [
+            "la transferencia ínter vivos a título oneroso o lucrativo, de la propiedad de un buque",
+            "será necesaria notificación a la Dirección General de la Marina Mercante",
+            "deberán ser comunicadas por el adquirente, aportando, dentro del plazo máximo de tres meses, contados desde la fecha en que se firmó la escritura, una copia autorizada de la misma"
+          ]
+        },
+        {
+          "url": "https://sede.transportes.gob.es/areas-actividad/marina-mercantemaritimo/registro-buques/buques-servicio/otros-tramites-relativas-datos-registrales",
+          "title": "Sede del Ministerio de Transportes: otros trámites de datos registrales de buques en servicio",
+          "consultedOn": "2026-12-15",
+          "quotes": [
+            "La solicitud de anotación de transferencia de propiedad deberá ser comunicada por el adquirente dentro del plazo máximo de tres meses, contado desde la fecha en que se firmó la escritura o contrato de compraventa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-cambio-armador-buque",
+      "generatorId": "claude-2026-12",
+      "name": "Cambio de armador de un barco de pesca",
+      "metaTitle": "Cambio de armador de un barco de pesca en España",
+      "metaDescription": "Cómo se comunica al Ministerio quién explota un barco de pesca de la lista 3ª y en qué plazo resuelve.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministerio de Agricultura, Pesca y Alimentación",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Comunica quién explota un barco de pesca y actualiza los datos del armador o del propietario. Quien figura como propietario en el Registro de Flota es también el armador, salvo que la hoja de asiento recoja una cesión de uso o explotación.",
+      "whoCanUseIt": "Barcos de la lista 3ª. El procedimiento pide que la cesión de uso esté anotada en la hoja de asiento. Para los de la lista 4ª hay que dirigirse a la comunidad autónoma del puerto base.",
+      "howToAccess": "Se solicita de forma electrónica en la sede del Ministerio. El plazo de resolución es de tres meses y el procedimiento indica que el silencio produce caducidad.",
+      "accessUrl": "https://sede.mapa.gob.es/portal/site/seMAPA/ficha-procedimiento?procedure_suborg_responsable=28&procedure_etiqueta_pdu=null&procedure_id=873&by=type",
+      "notes": "Es un trámite distinto de la anotación de la propiedad del barco en Marina Mercante.",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://sede.mapa.gob.es/portal/site/seMAPA/ficha-procedimiento?procedure_suborg_responsable=28&procedure_etiqueta_pdu=null&procedure_id=873&by=type",
+          "title": "Sede del MAPA: cambio de armador y actualización de datos del armador o propietario",
+          "consultedOn": "2026-12-15",
+          "quotes": [
+            "Solicitud de cambio de armador/a de un buque de pesca de lista 3ª",
+            "Que la cesión de uso esté anotada en la hoja de asiento.",
+            "con efecto del silencio Caducidad"
+          ]
+        },
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-23044",
+          "title": "Real Decreto 1044/2022, de ordenación de la flota pesquera",
+          "consultedOn": "2026-12-15",
+          "quotes": [
+            "tendrán asimismo la condición de armador o armadores de este, salvo que en la hoja de asiento figure una cesión de uso o explotación"
+          ]
+        },
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-7052",
+          "title": "Ley 5/2023, de pesca sostenible e investigación pesquera",
+          "consultedOn": "2026-12-15",
+          "quotes": ["En caso de cambio de armador, el nuevo armador deberá comunicarlo al Ministerio de Agricultura, Pesca y Alimentación"]
+        }
+      ]
     },
     {
       "id": "es-registro-flota-pesquera",
@@ -208,7 +309,7 @@
   ],
   "news": [],
   "limitations": [
-    "Siete comunidades tienen recursos propios en esta edición; el resto siguen pendientes.",
+    "Ocho comunidades tienen recursos propios en esta edición; el resto siguen pendientes.",
     "No se han revisado los censos de flota."
   ],
   "metaTitle": "Pesca profesional en España: ayudas, permisos y títulos",
