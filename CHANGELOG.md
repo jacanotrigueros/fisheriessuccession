@@ -3,7 +3,7 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
-## Unreleased
+## 1.9.0 — 2026-12-22
 
 - Let readers leave an optional contact email on the shared report form so that the maintainer can reply or ask for clarification.
 - Add Denmark, with Danish: five national records on the fishing licence at a change of owner, quota transfer,
