@@ -165,3 +165,42 @@ test("with no data yet, the example says so instead of inventing one", () => {
     /No example is available yet; follow the schema and the rules above\./u,
   );
 });
+
+/** The same fictional territory as the 2026 file, with its older year, so a 2027 pass has something to re-read. */
+const promptFor2027 = (territory: string, dirs: PromptDirs, mode?: "full" | "compact"): string =>
+  buildPrompt({ edition: "2027", territory, today: "2027-01-12", mode }, territories, dirs).text;
+
+test("a pass for a new year carries the last edition's file, as something to re-read and not to copy", () => {
+  const text = promptFor2027("xa/north-isle", dirsWith());
+  assert.match(text, /### Previous edition file \(data\/editions\/2026\/regions\/xa\/north-isle\.json\), to re-read and not to copy/u);
+  assert.match(text, /This is what the 2026 pass found: 1 record\(s\)/u);
+  assert.match(text, /Keep the `id` of every record whose instrument still exists/u);
+  assert.match(text, /Copy no date, amount, call state, contact or quote from 2026/u);
+  assert.match(text, /No file yet for 2027\. Write it\./u, "the file to write is still said not to exist");
+  assert.match(text, /"id": "north-isle-land-bank"/u, "the earlier file is there whole, so the ids can be kept");
+});
+
+test("the earlier file comes with the compact prompt too, because it is what this pass changes", () => {
+  assert.match(promptFor2027("xa/north-isle", dirsWith(), "compact"), /### Previous edition file \(data\/editions\/2026\//u);
+});
+
+test("a pass for the edition that already has its earlier file asks for nothing from an older one", () => {
+  assert.doesNotMatch(promptFor("xa/north-isle"), /Previous edition file/u, "there is no edition before 2026 here");
+});
+
+test("a territory the last edition recorded nothing for gets no previous file to re-read", () => {
+  const dirs = dirsWith();
+  write(dirs.editions, FAKE_EDITION_FILE, fakeEdition({ resources: [] }));
+  assert.doesNotMatch(promptFor2027("xa/north-isle", dirs), /Previous edition file/u, "an empty file has nothing to re-read");
+});
+
+test("a layer above that has not had its pass yet is listed with what the last edition held there", () => {
+  const dirs = dirsWith();
+  const text = promptFor2027("xa/north-isle", dirs);
+  assert.match(text, /- countries\/xa\.json: not written yet for 2027/u);
+  assert.match(
+    text,
+    /2026 listed `terra-nostra-establishment-aid` — Establishment aid — https:\/\/example\.test\/establishment-aid/u,
+    "the region's pass has to know what the country probably holds, or it writes the same record again",
+  );
+});

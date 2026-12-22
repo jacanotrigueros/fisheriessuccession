@@ -25,6 +25,7 @@
     "report": "node scripts/report.ts",
     "report:check": "node scripts/report.ts --check",
     "report:sources": "node scripts/report-sources.ts",
+    "report:readiness": "node scripts/report-readiness.ts",
     "prompt": "node src/prompt.ts",
     "ingest": "node src/ingest.ts",
     "diff": "node src/diff.ts",

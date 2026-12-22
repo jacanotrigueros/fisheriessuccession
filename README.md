@@ -17,7 +17,7 @@ npm run check --prefix frontend
 npm run dev --prefix frontend
 ```
 
-Edition files are in `data/editions/`. Their evidence and unresolved leads are in `research/`. Source reuse terms are in `config/source-terms.json`. Use `npm run prompt -- 2026 es/galicia` to generate a research brief with the current schemas and context. Use `npm run report` to regenerate the research findings after editing the edition.
+Edition files are in `data/editions/`. Their evidence and unresolved leads are in `research/`. Source reuse terms are in `config/source-terms.json`. Use `npm run prompt -- 2026 es/galicia` to generate a research brief with the current schemas and context. Use `npm run report` to regenerate the research findings after editing the edition. The edition the site shows is declared in `src/editions.ts`; a newer folder is an edition in preparation, and `npm run report:readiness -- 2027` says how far it has got. [Planning the 2027 edition](docs/edition-2027.md) says how it is prepared and published.
 
 The Astro build writes into `frontend/dist/`. The site is published by hand from `master`, following [deployment](docs/deployment.md). The public address is contact@fisheriessuccession.eu, and [PRIVACY.md](PRIVACY.md) says what the site measures.
 
