@@ -11,6 +11,9 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 - Slovenian: the interface phrases that named a place with "na območju »…«" now read naturally for the country
   and for a region.
 - Fix the European page on narrow phones: the member states table no longer lets the whole page scroll sideways.
+- Spain has a page for somebody leaving fishing or aquaculture (`/es/dejar-la-pesca/`): what changes hands, the
+  boat, its operator, the licence, the fishing opportunities and the regional permits, each as the record that
+  says who decides it, and what the page does not cover.
 
 ## 1.8.0 — 2026-12-22
 
