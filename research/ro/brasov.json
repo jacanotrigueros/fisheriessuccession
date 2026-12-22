@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "RO",
+    "region": "brasov"
+  },
+  "language": "ro",
+  "updatedOn": "2026-12-22",
+  "context": ["Județul este o unitate geografică de căutare. Competența instituției se verifică în surse."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "ro-brasov-vessel",
+      "query": "Județul Brașov pescuit comercial navă schimbare proprietar licență",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "ro-brasov-aquaculture",
+      "query": "Județul Brașov fermă de acvacultură licență schimbare proprietar",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "ro-brasov-support",
+      "query": "Județul Brașov sprijin pescuit acvacultură tineri începere activitate",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "ro-brasov-inland",
+      "query": "Județul Brașov pescuit comercial ape interioare permis curs consultanță",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-22",
+      "by": "CLAUDE",
+      "summary": "Au fost pregătite structura geografică și interogările. Nu au fost citite surse pentru acest teritoriu."
+    }
+  ]
+}

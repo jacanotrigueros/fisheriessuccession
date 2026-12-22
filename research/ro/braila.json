@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "RO",
+    "region": "braila"
+  },
+  "language": "ro",
+  "updatedOn": "2026-12-22",
+  "context": ["Județul este o unitate geografică de căutare. Competența instituției se verifică în surse."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "ro-braila-vessel",
+      "query": "Județul Brăila pescuit comercial navă schimbare proprietar licență",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "ro-braila-aquaculture",
+      "query": "Județul Brăila fermă de acvacultură licență schimbare proprietar",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "ro-braila-support",
+      "query": "Județul Brăila sprijin pescuit acvacultură tineri începere activitate",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "ro-braila-inland",
+      "query": "Județul Brăila pescuit comercial ape interioare permis curs consultanță",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-22",
+      "by": "CLAUDE",
+      "summary": "Au fost pregătite structura geografică și interogările. Nu au fost citite surse pentru acest teritoriu."
+    }
+  ]
+}

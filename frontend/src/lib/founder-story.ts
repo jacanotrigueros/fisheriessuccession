@@ -396,6 +396,33 @@ export const founderStory = {
       "Личната и професионалната стойност, която получавам от проекта, ми позволява да предлагам каталога безплатно и той ще остане безплатен. Даването на разрешение за публикуване никога не струва нищо на организациите. Бъдещата поддръжка не може да бъде гарантирана.",
     ],
   },
+  ro: {
+    personalTitle: "Persoana din spatele proiectului",
+    freeTitle: "De ce este gratuit",
+    personal: [
+      "Mă numesc José Antonio Cano Trigueros și sunt dezvoltator de software. Lucrez în tehnologie, inclusiv într-un mediu care apropie produsele fermierilor de consumatori. FisheriesSuccession este un proiect personal.",
+      "Nu am nicio legătură cu pescuitul.",
+    ],
+    whyTitle: "De ce contează schimbul de generații în pescuit",
+    why: [
+      "Schimbul de generații nu privește doar agricultura, ci întreaga producție primară. Dacă nimeni nu duce activitatea mai departe, se pot pierde și cunoștințele celor care o practică. În pescuitul comercial și în acvacultură, preluarea poate implica nave, autorizații, drepturi de pescuit sau concesiuni, fiecare cu propria procedură.",
+    ],
+    originTitle: "Cum a început",
+    origin: [
+      "FisheriesSuccession este continuarea firească a FarmSuccession. În primele săptămâni, FarmSuccession a primit vizite, a putut fi găsit în motoarele de căutare și a început să fie indicat ca sursă în răspunsuri ale inteligenței artificiale. Asta m-a încurajat să folosesc aceeași metodă pentru pescuitul comercial și acvacultură. Catalogul nu intermediază și nu instrumentează dosare; te ajută să afli cui să te adresezi.",
+    ],
+    costsTitle: "Cât costă întreținerea",
+    costs: [
+      "Partea scumpă a catalogului nu este site-ul, ci munca cu datele: găsirea fiecărei surse, verificarea informațiilor în sursa respectivă și, când condițiile acesteia o cer, obținerea permisiunii înainte de publicare. Fără permisiune nu se publică.",
+      "Catalogul are peste 60 de înregistrări cu surse din 14 țări, informații despre cadrul UE și sute de citate textuale.",
+      "După această muncă, infrastructura este simplă: un site static generat din date, pe GitHub Pages, gratuit cât timp depozitul este public. Domeniul fisheriessuccession.eu și DNS-ul lui sunt la OVH, iar reînnoirea domeniului este o cheltuială recurentă. Pentru căsuța de contact de la OVH am plătit o taxă unică. Nu implică alte costuri cât timp domeniul este al meu. Folosesc planul gratuit Formspree pentru formularul de semnalare și planul gratuit GoatCounter pentru numărarea vizualizărilor.",
+    ],
+    free: [
+      "Crearea și întreținerea catalogului au pentru mine și o valoare profesională. Este un portofoliu public cu proiecte concrete, în care îmi pot pune în practică și demonstra capacitatea de a dezvolta software, de a experimenta, de a învăța și de a avea inițiativă. În viața profesională am văzut că dorința de a învăța și inițiativa sunt apreciate. Proiectul dă acestui efort un scop practic.",
+      "Faptul că folosirea catalogului este gratuită nu înseamnă că întreținerea lui nu costă nimic. Îi dedic timp liber neplătit. Folosesc câteva instrumente plătite, inclusiv inteligență artificială, pentru a folosi mai bine timpul liber. Unele abonamente sunt opționale sau sunt folosite și pentru alte proiecte; nu intenționez să le păstrez pe toate la nesfârșit. Site-ul static publicat poate funcționa și fără aceste abonamente de dezvoltare. Folosesc instrumente software și de inteligență artificială pentru cercetare și întreținere. Ce produc ele nu este în sine o dovadă și nu înlocuiește sursele primare, verificarea umană sau judecata unui expert.",
+      "Valoarea personală și profesională pe care o obțin din proiect îmi permite să ofer catalogul gratuit, iar catalogul va rămâne gratuit. Acordarea permisiunii de publicare nu implică niciodată costuri pentru organizații. Întreținerea viitoare nu poate fi garantată.",
+    ],
+  },
   sv: {
     personalTitle: "Personen bakom projektet",
     freeTitle: "Varför det är gratis",

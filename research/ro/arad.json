@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "RO",
+    "region": "arad"
+  },
+  "language": "ro",
+  "updatedOn": "2026-12-22",
+  "context": ["Județul este o unitate geografică de căutare. Competența instituției se verifică în surse."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "ro-arad-vessel",
+      "query": "Județul Arad pescuit comercial navă schimbare proprietar licență",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "ro-arad-aquaculture",
+      "query": "Județul Arad fermă de acvacultură licență schimbare proprietar",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "ro-arad-support",
+      "query": "Județul Arad sprijin pescuit acvacultură tineri începere activitate",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "ro-arad-inland",
+      "query": "Județul Arad pescuit comercial ape interioare permis curs consultanță",
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-22",
+      "by": "CLAUDE",
+      "summary": "Au fost pregătite structura geografică și interogările. Nu au fost citite surse pentru acest teritoriu."
+    }
+  ]
+}
