@@ -186,3 +186,12 @@ test("every everyday word given to a record finds that record", async () => {
     }
   }
 });
+
+test("a national search drops the European rule whose source leaves that country out", async () => {
+  const addresses = async (country: string) => {
+    const { results } = await engine.query("", { country: [country, "EU"], except: [country] }, []);
+    return Promise.all(results.map(async (hit: { data: () => Promise<{ url: string }> }) => (await hit.data()).url));
+  };
+  assert.ok(!(await addresses("LU")).some((url) => url.includes("eu-emfaf-first-vessel-acquisition")));
+  assert.ok((await addresses("LV")).some((url) => url.includes("eu-emfaf-first-vessel-acquisition")));
+});
