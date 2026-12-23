@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "CZ",
+    "region": "olomoucky"
+  },
+  "language": "cs",
+  "updatedOn": "2026-12-23",
+  "context": ["Kraje jsou zkoumanými jednotkami; pravidla jsou dána celostátním zákonem."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "cz-olomoucky-vessel",
+      "query": "Olomoucký kraj převod povolení výkonu rybářského práva rybník",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "cz-olomoucky-aquaculture",
+      "query": "Olomoucký kraj koupě rybníka akvakultura chovatel",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "cz-olomoucky-support",
+      "query": "Olomoucký kraj dotace začínající rybníkář",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "cz-olomoucky-training",
+      "query": "Olomoucký kraj rybářství školení poradenství",
+      "kinds": ["TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-23",
+      "by": "CLAUDE",
+      "summary": "Připravena geografická struktura a dotazy. Žádný místní zdroj nebyl čten."
+    }
+  ]
+}

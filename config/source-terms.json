@@ -1370,6 +1370,123 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "codex.vlaanderen.be",
+      "ground": "TERMS",
+      "termsUrl": "https://www.vlaanderen.be/over-vlaanderenbe/disclaimer",
+      "readOn": "2026-12-23",
+      "quote": "U bent steeds vrij de informatie op deze webpagina zonder verdere voorwaarden te hergebruiken",
+      "finding": "The Flemish government states that the information may be reused without further conditions under article II.55 of the Bestuursdecreet; the notice was read on vlaanderen.be, and the Codex is a service of the same government.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "ejustice.just.fgov.be",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.ejustice.just.fgov.be/cgi/article_body.pl?language=nl&caller=summary&pub_date=23-09-20&numac=2023043124",
+      "readOn": "2026-12-23",
+      "quote": "Besluit van de Vlaamse Regering tot vaststelling van de werking en het beheer",
+      "finding": "The Belgian official gazette publishes the official act. No terms page was read for this reading, so no use is recorded as granted or reserved.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "vlaio.be",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.vlaio.be/nl/content/disclaimer",
+      "readOn": "2026-12-23",
+      "quote": "Met uitzondering van de informatie beschikbaar op zijn website, maakt VLAIO voorbehoud voor de reproductie van zijn werken met het oog op tekst- en datamining.",
+      "finding": "The disclaimer reserves text and data mining for VLAIO's works other than the information on its website; it states no other rule on quoting or linking.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "e-sbirka.gov.cz",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://e-sbirka.gov.cz/sb/2004/99",
+      "readOn": "2026-12-23",
+      "quote": "Zákon o rybníkářství, výkonu rybářského práva, rybářské stráži",
+      "finding": "The official collection of laws of the Czech Republic. No terms page was found on the reading, so no use is recorded as granted or reserved.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "mze.gov.cz",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://mze.gov.cz/public/portal/mze/dotace/operacni-program-rybarstvi-na-obdobi-2021-2027/aktivity/x2-1-2-investice-do-akvakultury",
+      "readOn": "2026-12-23",
+      "quote": "Informace jsou poskytovány v souladu se zákonem č. 106/1999 Sb., o svobodném přístupu k informacím.",
+      "finding": "The footer refers to the freedom of information act; no terms on reuse were found.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "njt.jog.gov.hu",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://njt.jog.gov.hu/jogszabaly/2013-102-00-00",
+      "readOn": "2026-12-23",
+      "quote": "Nemzeti Jogszabálytár",
+      "finding": "The national collection of legislation. No terms page was read for this reading, so no use is recorded as granted or reserved.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "palyazat.gov.hu",
+      "ground": "TERMS",
+      "termsUrl": "https://www.palyazat.gov.hu/jogi-nyilatkozat",
+      "readOn": "2026-12-23",
+      "quote": "szabadon felhasználható, idézhető és többszörözhető",
+      "finding": "The legal notice speaks of the site's audio and visual content as free to use, quote and copy when the use is not commercial and the source is named; the site's structure, form and content are declared protected.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "static.slov-lex.sk",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://static.slov-lex.sk/static/SK/ZZ/2018/216/20220101.html",
+      "readOn": "2026-12-23",
+      "quote": "Zbierka zákonov Slovenskej republiky",
+      "finding": "The Slovak collection of laws, static version. No terms page was read, so no use is recorded as granted or reserved.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "mpsr.sk",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.mpsr.sk/aktualne/europska-komisia-schvalila-program-rybne-hospodarstvo-sr-2021-2027/18613/",
+      "readOn": "2026-12-23",
+      "quote": "Copyright © 1998 - 2026",
+      "finding": "The footer carries a general copyright line and no terms of use were found; it neither grants nor reserves quoting or linking in particular.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

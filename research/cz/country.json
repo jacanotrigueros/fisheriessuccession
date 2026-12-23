@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "COUNTRY",
+    "country": "CZ"
+  },
+  "language": "cs",
+  "updatedOn": "2026-12-23",
+  "context": ["Sportovní rybolov je mimo rozsah."],
+  "portals": [
+    {
+      "name": "Ministerstvo zemědělství",
+      "url": "https://mze.gov.cz/public/portal/mze/dotace/operacni-program-rybarstvi-na-obdobi-2021-2027/aktivity/x2-1-2-investice-do-akvakultury",
+      "what": "Výzvy a pravidla OP Rybářství."
+    }
+  ],
+  "openData": [],
+  "queries": [
+    {
+      "id": "cz-vessel",
+      "query": "Česko převod povolení výkonu rybářského práva rybník",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "cz-aquaculture",
+      "query": "Česko koupě rybníka akvakultura chovatel",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "cz-support",
+      "query": "Česko dotace začínající rybníkář",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "cz-training",
+      "query": "Česko rybářství školení poradenství",
+      "kinds": ["TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "cz-povoleni-vykonu-rybarskeho-prava-lead",
+      "name": "Povolení výkonu rybářského práva v rybářském revíru",
+      "url": "https://e-sbirka.gov.cz/sb/2004/99",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "První čtení zákona o rybářství a stránky OP Rybářství.",
+      "foundBy": "cz-vessel",
+      "checkedOn": "2026-12-23",
+      "resourceId": "cz-povoleni-vykonu-rybarskeho-prava"
+    },
+    {
+      "id": "cz-rybnikarstvi-vlastnik-nebo-najemce-lead",
+      "name": "Rybníkářství: kdo smí hospodařit na rybníku",
+      "url": "https://e-sbirka.gov.cz/sb/2004/99",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "První čtení zákona o rybářství a stránky OP Rybářství.",
+      "foundBy": "cz-vessel",
+      "checkedOn": "2026-12-23",
+      "resourceId": "cz-rybnikarstvi-vlastnik-nebo-najemce"
+    },
+    {
+      "id": "cz-oprybarstvi-investice-do-akvakultury-lead",
+      "name": "OP Rybářství: investice do akvakultury",
+      "url": "https://mze.gov.cz/public/portal/mze/dotace/operacni-program-rybarstvi-na-obdobi-2021-2027/aktivity/x2-1-2-investice-do-akvakultury",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "reason": "První čtení zákona o rybářství a stránky OP Rybářství.",
+      "foundBy": "cz-vessel",
+      "checkedOn": "2026-12-23",
+      "resourceId": "cz-oprybarstvi-investice-do-akvakultury"
+    }
+  ],
+  "expectedInstruments": [
+    {
+      "id": "cz-expected-1",
+      "name": "Dědění",
+      "lookFor": "Pravidlo pro povolení při dědění nebo převodu podniku.",
+      "kinds": ["POLICY"]
+    },
+    {
+      "id": "cz-expected-2",
+      "name": "Veterinární registrace",
+      "lookFor": "Registrace chovu ryb a její převod na nového chovatele.",
+      "kinds": ["POLICY"]
+    },
+    {
+      "id": "cz-expected-3",
+      "name": "Vzdělávání",
+      "lookFor": "Odborné vzdělávání pro rybníkáře.",
+      "kinds": ["TRAINING"]
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-23",
+      "by": "CLAUDE (claude-sonnet-5-6)",
+      "summary": "První čtení zákona o rybářství a stránky OP Rybářství."
+    }
+  ]
+}

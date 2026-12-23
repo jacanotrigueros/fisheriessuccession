@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "SK",
+    "region": "zilinsky"
+  },
+  "language": "sk",
+  "updatedOn": "2026-12-23",
+  "context": ["Samosprávne kraje sú jednotkami výskumu; pravidlá určuje celoštátny zákon."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "sk-zilinsky-vessel",
+      "query": "Žilinský kraj prevod rybárskeho práva chov rýb",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "sk-zilinsky-aquaculture",
+      "query": "Žilinský kraj prevzatie rybej farmy povolenie",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "sk-zilinsky-support",
+      "query": "Žilinský kraj podpora začínajúci chovateľ rýb akvakultúra",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "sk-zilinsky-training",
+      "query": "Žilinský kraj rybárstvo vzdelávanie poradenstvo",
+      "kinds": ["TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-23",
+      "by": "CLAUDE",
+      "summary": "Pripravená geografická štruktúra a dopyty. Miestny zdroj nebol čítaný."
+    }
+  ]
+}

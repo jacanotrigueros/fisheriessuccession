@@ -504,6 +504,87 @@ export const founderStory = {
       "Il-valur personali u professjonali li nikseb mill-proġett jippermettili noffri l-katalgu bla ħlas, u se jibqa’ bla ħlas. L-organizzazzjonijiet qatt ma jħallsu biex jagħtu permess għall-pubblikazzjoni. Iż-żamma fil-ġejjieni ma tistax tiġi garantita.",
     ],
   },
+  cs: {
+    personalTitle: "Člověk za projektem",
+    freeTitle: "Proč je to zdarma",
+    personal: [
+      "Jmenuji se José Antonio Cano Trigueros a jsem softwarový vývojář. Pracuji v technologiích, mimo jiné v prostředí, které propojuje produkty zemědělců se spotřebiteli. FisheriesSuccession je osobní projekt.",
+      "S rybolovem nemám žádné spojení.",
+    ],
+    whyTitle: "Proč na generační obměně v rybolovu záleží",
+    why: [
+      "Generační obměna není jen otázkou zemědělství, ale celé prvovýroby. Pokud v činnosti nikdo nepokračuje, mohou zaniknout i znalosti lidí, kteří ji vykonávají. V rybolovu a akvakultuře může převzetí zahrnovat plavidla, povolení, rybářská práva nebo koncese, přičemž pro každý z těchto případů platí vlastní postup.",
+    ],
+    originTitle: "Jak to začalo",
+    origin: [
+      "FisheriesSuccession přirozeně navazuje na FarmSuccession. Během prvních týdnů měl FarmSuccession návštěvy, objevoval se ve vyhledávačích a začal být uváděn jako zdroj v odpovědích umělé inteligence. To mě povzbudilo použít stejný postup i pro rybolov a akvakulturu. Katalog nezprostředkovává ani nevyřizuje žádosti; pomáhá zjistit, na koho se obrátit.",
+    ],
+    costsTitle: "Kolik stojí údržba",
+    costs: [
+      "Drahá na katalogu není webová stránka, ale práce s údaji: najít každý pramen, ověřit záznam podle něj a tam, kde to jeho podmínky vyžadují, získat svolení před zveřejněním. Bez svolení se nezveřejňuje.",
+      "Katalog obsahuje více než 60 doložených záznamů ze 14 států, informace o rámci EU a stovky doslovných citací.",
+      "Když je tato práce hotová, je infrastruktura jednoduchá: statický web vytvořený z údajů na GitHub Pages, který je zdarma, dokud je repozitář veřejný. Doména fisheriessuccession.eu a její DNS jsou u OVH a obnova domény je opakovaný náklad. Za kontaktní e-mailovou schránku u OVH jsem zaplatil jednorázově; žádné další náklady nevznikají, dokud je doména moje. Pro formulář hlášení používám bezplatný tarif Formspree a pro počítání zobrazení bezplatný tarif GoatCounter.",
+    ],
+    free: [
+      "Vytváření a údržba katalogu mají pro mne i profesní hodnotu. Je to veřejné portfolio s konkrétními projekty, na kterých mohu uplatňovat a ukazovat dovednosti ve vývoji softwaru, experimentování, učení a iniciativu. V práci jsem viděl, že ochota učit se a iniciativa se cení. Projekt dává tomuto úsilí praktický smysl.",
+      "To, že je používání katalogu zdarma, neznamená, že jeho údržba nic nestojí. Věnuji mu neplacený volný čas. Používám některé placené nástroje včetně umělé inteligence, abych svůj volný čas lépe využil. Některá předplatná jsou volitelná nebo sdílená s jinými projekty a nehodlám je všechna držet donekonečna. Zveřejněný statický web může fungovat i bez těchto vývojových předplatných. Při výzkumu a údržbě používám softwarové nástroje a nástroje umělé inteligence. Jejich výstupy samy o sobě nejsou důkazem a nenahrazují primární prameny, lidskou kontrolu ani odborný úsudek.",
+      "Osobní a profesní hodnota, kterou z projektu mám, mi umožňuje nabízet katalog zdarma. Katalog zůstane zdarma. Udělit svolení ke zveřejnění nestojí organizace nikdy nic. Budoucí údržbu nelze zaručit.",
+    ],
+  },
+  sk: {
+    personalTitle: "Človek za projektom",
+    freeTitle: "Prečo je to zadarmo",
+    personal: [
+      "Volám sa José Antonio Cano Trigueros a som softvérový vývojár. Pracujem v technológiách, okrem iného v prostredí, ktoré prepája poľnohospodárov so spotrebiteľmi. FisheriesSuccession je osobný projekt.",
+      "Nemám žiadne väzby na odvetvie rybolovu.",
+    ],
+    whyTitle: "Prečo na generačnej výmene v rybolove záleží",
+    why: [
+      "Generačná výmena nie je len otázkou poľnohospodárstva, ale celej prvovýroby. Ak v činnosti nikto nepokračuje, môžu zaniknúť aj znalosti ľudí, ktorí ju vykonávajú. V rybolove a akvakultúre môže prevzatie zahŕňať plavidlá, povolenia, rybárske práva alebo koncesie, pričom pre každú z týchto položiek platí vlastný postup.",
+    ],
+    originTitle: "Ako sa to začalo",
+    origin: [
+      "FisheriesSuccession prirodzene nadväzuje na FarmSuccession. Počas prvých týždňov mal FarmSuccession návštevy, objavoval sa vo vyhľadávačoch a začal sa uvádzať ako zdroj v odpovediach umelej inteligencie. To ma povzbudilo použiť rovnaký postup aj pre rybolov a akvakultúru. Katalóg nesprostredkúva ani nevybavuje žiadosti; pomáha zistiť, na koho sa obrátiť.",
+    ],
+    costsTitle: "Koľko stojí údržba",
+    costs: [
+      "Nákladná nie je samotná webová stránka katalógu, ale práca s údajmi: nájsť každý prameň, overiť záznam podľa neho a tam, kde to jeho podmienky vyžadujú, získať povolenie pred zverejnením. Ak sa povolenie vyžaduje, bez neho sa záznam nezverejní.",
+      "Katalóg obsahuje viac ako 60 doložených záznamov zo 14 štátov, informácie o rámci EÚ a stovky doslovných citátov.",
+      "Keď je táto práca hotová, infraštruktúra je jednoduchá: statický web vytvorený z údajov na GitHub Pages, ktorý je zadarmo, kým je repozitár verejný. Doména fisheriessuccession.eu a jej DNS sú u OVH a obnova domény je opakovaný náklad. Za kontaktnú e-mailovú schránku u OVH som zaplatil jednorazovo; nemám s ňou ďalšie náklady, kým je doména moja. Na formulár hlásení používam bezplatný program Formspree a na počítanie zobrazení bezplatný program GoatCounter.",
+    ],
+    free: [
+      "Vytváranie a údržba katalógu majú pre mňa aj profesijnú hodnotu. Je to verejné portfólio s konkrétnymi projektmi, na ktorých môžem uplatňovať a preukazovať svoje zručnosti vo vývoji softvéru, schopnosť experimentovať a učiť sa, ako aj vlastnú iniciatívu. V práci som videl, že ochota učiť sa a iniciatíva sa cenia. Projekt dáva tomuto úsiliu praktický zmysel.",
+      "To, že používanie katalógu je zadarmo, neznamená, že jeho údržba nič nestojí. Venujem mu neplatený voľný čas. Používam niektoré platené nástroje vrátane umelej inteligencie, aby som svoj voľný čas lepšie využil. Niektoré predplatné sú voliteľné alebo spoločné s inými projektmi a nemienim ich všetky držať donekonečna. Zverejnený statický web môže fungovať aj bez týchto vývojových predplatných. Pri výskume a údržbe používam softvérové nástroje a nástroje umelej inteligencie. Ich výstupy samy osebe nie sú dôkazom a nenahrádzajú primárne pramene, ľudskú kontrolu ani odborný úsudok.",
+      "Osobná a profesijná hodnota, ktorú z projektu mám, mi umožňuje ponúkať katalóg zadarmo. Katalóg zostane zadarmo. Udeliť povolenie na zverejnenie nestojí organizácie nikdy nič. Budúcu údržbu nemožno zaručiť.",
+    ],
+  },
+  hu: {
+    personalTitle: "A projekt mögött álló ember",
+    freeTitle: "Miért ingyenes",
+    personal: [
+      "José Antonio Cano Trigueros vagyok, szoftverfejlesztő. Technológiai területen dolgozom, többek között olyan környezetben, amely a gazdálkodók termékeit köti össze a fogyasztókkal. A FisheriesSuccession személyes projekt.",
+      "A halászathoz nincs kötődésem.",
+    ],
+    whyTitle: "Miért fontos az utánpótlás a halászatban",
+    why: [
+      "Az utánpótlás nemcsak a mezőgazdaság, hanem az egész elsődleges termelés kérdése. Ha senki nem folytatja a tevékenységet, az azt végzők tudása is elveszhet. A halászatban és az akvakultúrában az átvétel hajókat, engedélyeket, halászati jogokat vagy koncessziókat érinthet, amelyekre külön eljárások vonatkozhatnak.",
+    ],
+    originTitle: "Hogyan kezdődött",
+    origin: [
+      "A FisheriesSuccession a FarmSuccession természetes folytatása. Az első hetekben a FarmSuccessionnak már voltak látogatói, megjelent a keresőkben, és mesterséges intelligencia válaszaiban is forrásként kezdték említeni. Ez bátorított arra, hogy ugyanezt a módszert a halászatra és az akvakultúrára is alkalmazzam. A katalógus nem közvetít és nem intéz ügyeket; abban segít, hogy megtalálja, kihez fordulhat.",
+    ],
+    costsTitle: "Mennyibe kerül a fenntartás",
+    costs: [
+      "A katalógusban nem a weboldal drága, hanem az adatokkal végzett munka: minden forrás felkutatása, a tétel ellenőrzése, és ahol a forrás feltételei megkívánják, engedély kérése a közzététel előtt. Engedély nélkül nem tesszük közzé.",
+      "A katalógus 14 ország több mint 60 forrással alátámasztott tételét, az uniós keretről szóló információkat és több száz szó szerinti idézetet tartalmaz.",
+      "Ha ez a munka elkészült, az infrastruktúra egyszerű: az adatokból előállított statikus webhely a GitHub Pages szolgáltatáson, amely ingyenes, amíg a tároló nyilvános. A fisheriessuccession.eu domainnév és a hozzá tartozó DNS-szolgáltatás az OVH-nál van, és a domain megújítása visszatérő költség. A kapcsolattartó postafiókért az OVH-nál egyszeri díjat fizettem; amíg a domain az enyém, nem kerül többe. A bejelentő űrlaphoz a Formspree, a megtekintések számlálásához a GoatCounter ingyenes csomagját használom.",
+    ],
+    free: [
+      "A katalógus építése és karbantartása számomra szakmai értékkel is bír. Konkrét projekteket tartalmazó nyilvános portfólió, amelyben alkalmazhatom és megmutathatom szoftverfejlesztési, kísérletezési, tanulási képességeimet és kezdeményezőkészségemet. A munkámban azt láttam, hogy a tanulni akarást és a kezdeményezést megbecsülik. A projekt gyakorlati célt ad ennek az erőfeszítésnek.",
+      "Attól, hogy a katalógus használata ingyenes, a fenntartása még kerül valamibe. Fizetetlen szabadidőt fordítok rá. Néhány fizetős eszközt is használok, köztük mesterséges intelligenciát, hogy jobban kihasználjam a szabadidőmet. Egyes előfizetések nem kötelezők vagy más projektekkel közösek, és nem szándékozom mindet korlátlan ideig megtartani. A közzétett statikus webhely ezek nélkül a fejlesztői előfizetések nélkül is működhet. A kutatásban és a karbantartásban szoftvereszközöket és mesterséges intelligenciát használok. Ezek eredménye önmagában nem bizonyíték, és nem helyettesíti az elsődleges forrásokat, az emberi ellenőrzést vagy a szakértői megítélést.",
+      "A projektből származó személyes és szakmai érték lehetővé teszi, hogy a katalógust ingyen kínáljam, és ingyenes marad. A közzétételi engedély megadása a szervezeteknek soha nem kerül semmibe. A jövőbeli karbantartás nem garantálható.",
+    ],
+  },
   sv: {
     personalTitle: "Personen bakom projektet",
     freeTitle: "Varför det är gratis",

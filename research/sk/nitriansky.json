@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "SK",
+    "region": "nitriansky"
+  },
+  "language": "sk",
+  "updatedOn": "2026-12-23",
+  "context": ["Samosprávne kraje sú jednotkami výskumu; pravidlá určuje celoštátny zákon."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "sk-nitriansky-vessel",
+      "query": "Nitriansky kraj prevod rybárskeho práva chov rýb",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "sk-nitriansky-aquaculture",
+      "query": "Nitriansky kraj prevzatie rybej farmy povolenie",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "sk-nitriansky-support",
+      "query": "Nitriansky kraj podpora začínajúci chovateľ rýb akvakultúra",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "sk-nitriansky-training",
+      "query": "Nitriansky kraj rybárstvo vzdelávanie poradenstvo",
+      "kinds": ["TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-23",
+      "by": "CLAUDE",
+      "summary": "Pripravená geografická štruktúra a dopyty. Miestny zdroj nebol čítaný."
+    }
+  ]
+}

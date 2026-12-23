@@ -4,7 +4,7 @@
   "edition": "2026",
   "country": "LV",
   "officialName": "Latvija",
-  "published": "2026-12-22",
+  "published": "2026-12-23",
   "summary": "Šeit atradīsiet informāciju no oficiāliem avotiem par iznomātajām zvejas tiesībām, zvejas licences pārreģistrāciju, atbalstu pirmā zvejas kuģa iegādei un pašvaldības atļauju zivju audzēšanai.",
   "coverage": {
     "status": "PARTIAL",
@@ -140,7 +140,7 @@
       "generatorId": "claude-lv",
       "name": "Atbalsts pirmā zvejas kuģa iegādei",
       "metaTitle": "Pirmā zvejas kuģa iegāde: atbalsts Latvijā",
-      "metaDescription": "EJZAF atbalsts pirmā, lietota zvejas kuģa iegādei Latvijā: galvenie noteikumu nosacījumi un saikne ar ES regulas 17. pantu.",
+      "metaDescription": "EJZAF atbalsts lietota zvejas kuģa pirmajai iegādei Latvijā: galvenie nosacījumi un saistība ar regulas (ES) 2021/1139 17. pantu.",
       "kind": "FINANCIAL_SUPPORT",
       "status": "ACTIVE",
       "scope": {
@@ -149,8 +149,8 @@
       "operator": "Lauku atbalsta dienests",
       "operatorType": "PUBLIC",
       "whatItOffers": "Ministru kabineta noteikumos paredzēts Eiropas Jūrlietu, zvejniecības un akvakultūras fonda atbalsts ar stacionāru dzinēju aprīkota zvejas kuģa pirmajai iegādei. Publiskā finansējuma apmērs ir 40 procentu no attiecināmajām izmaksām.",
-      "whoCanUseIt": "Pretendenti, kas atbilst regulas (ES) 2021/1139 17. panta 2. punkta a un b apakšpunkta prasībām vai 3. punktam. Kuģim jābūt lietotam, garākam par 12 metriem un ne garākam par 24 metriem, un noteikumi prasa arī Zemkopības ministrijas saskaņojumu kuģa iegādei.",
-      "howToAccess": "Projekta iesniegumu iesniedz Lauku atbalsta dienestam, kad ir izsludināta kārta. Pirms kuģa iegādes pajautājiet dienestam, vai kārta ir atvērta un kādi nosacījumi tajā jāizpilda.",
+      "whoCanUseIt": "Pretendenti, kas atbilst regulas (ES) 2021/1139 17. panta 2. punkta a) un b) apakšpunktā noteiktajām prasībām vai 3. punkta prasībām. Kuģim jābūt lietotam, un tā garumam jāpārsniedz 12 metri, bet tas nedrīkst pārsniegt 24 metrus. Nepieciešams arī spēkā esošs Zemkopības ministrijas saskaņojums par zvejas kuģa iegādi.",
+      "howToAccess": "Projekta iesniegumu iesniedz Lauku atbalsta dienesta elektroniskajā pieteikšanās sistēmā. Pirms kuģa iegādes pajautājiet dienestam, vai pieteikšanās kārta ir atvērta un kādi nosacījumi tajā jāizpilda.",
       "accessUrl": "https://likumi.lv/ta/id/341801-valsts-un-eiropas-savienibas-atbalsta-pieskirsanas-kartiba-pasakumos-zvejas-flotes-modernizacija-un-zvejas-kuga-pirma-iegade",
       "instrumentType": "GRANT",
       "purposes": ["FIRST_ESTABLISHMENT", "INVESTMENT"],
@@ -175,14 +175,15 @@
         {
           "url": "https://likumi.lv/ta/id/341801-valsts-un-eiropas-savienibas-atbalsta-pieskirsanas-kartiba-pasakumos-zvejas-flotes-modernizacija-un-zvejas-kuga-pirma-iegade",
           "title": "MK noteikumi Nr. 238 (zvejas flotes modernizācija un pirmā zvejas kuģa iegāde) - likumi.lv",
-          "consultedOn": "2026-12-22",
+          "consultedOn": "2026-12-23",
           "quotes": [
             "Ministru kabineta noteikumi Nr. 238",
             "Saskaņā ar regulas 2021/1139 17. pantu atbalstu 2. pasākumā piešķir ar stacionāru dzinēju aprīkota zvejas kuģa pirmajai iegādei",
             "17. panta 2. punkta \"a\" un \"b\" apakšpunkta prasībām vai 3. punktam",
             "atbalsta pretendents iegādājas tikai lietotu zvejas kuģi, kura garums ir lielāks par 12 metriem, bet nepārsniedz 24 metrus",
             "ir spēkā esošs Zemkopības ministrijas saskaņojums par zvejas kuģa iegādi",
-            "Publiskā finansējuma apmērs 2. pasākumā ir 40 procentu no attiecināmajām izmaksām"
+            "Publiskā finansējuma apmērs 2. pasākumā ir 40 procentu no attiecināmajām izmaksām",
+            "Lauku atbalsta dienesta elektroniskajā pieteikšanās sistēmā iesniedz"
           ]
         }
       ]
