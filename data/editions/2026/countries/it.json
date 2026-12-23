@@ -4,11 +4,11 @@
   "edition": "2026",
   "country": "IT",
   "officialName": "Italia",
-  "published": "2026-12-22",
+  "published": "2026-12-23",
   "summary": "Consulta la procedura del MASAF per chiedere o rinnovare una licenza di pesca professionale in mare e per chiedere il nulla osta prima di acquistare un peschereccio senza licenza.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "La ricerca del 5 dicembre 2026 ha verificato la pagina ministeriale sulle licenze e le relative condizioni di riutilizzo. Restano da verificare il cambio di titolare di una licenza, la pesca professionale nelle acque interne e il subentro negli impianti di acquacoltura nelle acque interne. Il 22 dicembre 2026 sono stati letti su Normattiva gli articoli del Codice della navigazione su armatore, trascrizione e concessioni. Lo stesso giorno è stata letta nella Gazzetta Ufficiale una circolare ministeriale del 2012 sulle licenze di pesca; non è stato verificato se istruzioni successive l’abbiano modificata.",
+    "note": "La ricerca del 5 dicembre 2026 ha verificato la pagina ministeriale sulle licenze e le relative condizioni di riutilizzo. Restano da verificare il cambio di titolare di una licenza, la pesca professionale nelle acque interne e il subentro negli impianti di acquacoltura nelle acque interne. Il 22 dicembre 2026 sono stati letti su Normattiva gli articoli del Codice della navigazione su armatore, trascrizione e concessioni. Lo stesso giorno è stata letta nella Gazzetta Ufficiale una circolare ministeriale del 2012 sulle licenze di pesca; non è stato verificato se istruzioni successive l’abbiano modificata. Il 23 dicembre 2026 sono stati letti l’articolo 6 del decreto ministeriale del 26 luglio 1995 e il decreto del 2000 che ne ha soppresso la lettera d); non esiste un testo consolidato.",
     "methods": [
       {
         "method": "WEB_SEARCH",
@@ -68,7 +68,7 @@
       "targetProfiles": ["GENERAL"],
       "languages": ["it"],
       "calls": [],
-      "notes": "La scheda è nazionale perché la procedura fa capo al MASAF. La pagina indica che la licenza dura otto anni ed è rinnovabile su richiesta. Secondo una circolare ministeriale del 2012, se cambiano i dati riportati nella licenza, salvo gli errori materiali, occorre chiederne la variazione con il Modello B.",
+      "notes": "La scheda è nazionale perché la procedura fa capo al MASAF. La pagina indica che la licenza dura otto anni ed è rinnovabile su richiesta. Secondo una circolare ministeriale del 2012, se cambiano i dati riportati nella licenza, salvo gli errori materiali, occorre chiederne la variazione con il Modello B. Il decreto ministeriale del 26 luglio 1995 prevede che la licenza sia sostituita se muore il titolare persona fisica o se variano i dati del suo modello di domanda, che nel testo del 1995 comprendono il proprietario. Se muore il titolare, gli eredi devono comunicarlo al Ministero entro centottanta giorni, altrimenti la licenza cessa di avere validità. Per le variazioni dei dati il termine è di centoventi giorni dal perfezionamento delle procedure; il modello di domanda è stato sostituito nel 2012 e quello nuovo non è stato letto.",
       "sources": [
         {
           "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/3402",
@@ -97,6 +97,33 @@
             "per qualunque modifica dei dati contenuti riportati nella licenza di pesca",
             "e' necessaria la richiesta di variazione della licenza stessa attraverso la compilazione di una nuova istanza redatta in conformita' al Modello B"
           ]
+        },
+        {
+          "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticoloDefault/originario?atto.dataPubblicazioneGazzetta=1995-08-31&atto.codiceRedazionale=095A5059&atto.tipoProvvedimento=DECRETO",
+          "title": "Decreto ministeriale 26 luglio 1995 sulle licenze di pesca – Gazzetta Ufficiale",
+          "consultedOn": "2026-12-23",
+          "quotes": [
+            "La licenza cessa di avere validita' per:",
+            "omessa comunicazione al Ministero degli eventi previsti al comma 5",
+            "nel termine di centottanta giorni dal verificarsi dell'evento di cui alla lettera a) da parte degli eredi",
+            "di centoventi giorni dal perfezionamento delle procedure",
+            "La licenza e' sostituita in caso di:",
+            "morte dell'interessato, se persona fisica;",
+            "variazione degli elementi indicati nell'allegato B di cui all'art. 4.",
+            "Nome, cognome ed indirizzo del proprietario/i"
+          ]
+        },
+        {
+          "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticoloDefault/originario?atto.dataPubblicazioneGazzetta=2000-03-30&atto.codiceRedazionale=000A3603&atto.tipoProvvedimento=DECRETO",
+          "title": "Decreto ministeriale 12 gennaio 2000, modifiche al decreto sulle licenze – Gazzetta Ufficiale",
+          "consultedOn": "2026-12-23",
+          "quotes": ["L'art. 6, punto 1, lettera d), del decreto ministeriale 26 luglio 1995 e' soppresso."]
+        },
+        {
+          "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2012-05-25&atto.codiceRedazionale=12A05951",
+          "title": "Decreto ministeriale 26 gennaio 2012 sulle licenze di pesca – Gazzetta Ufficiale",
+          "consultedOn": "2026-12-23",
+          "quotes": ["l'istanza redatta in conformita' al modello allegato al presente decreto (allegato B)"]
         }
       ],
       "generatorId": "chatgpt-it"
