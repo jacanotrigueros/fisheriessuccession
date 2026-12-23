@@ -3,7 +3,7 @@
   "schemaVersion": "1.0.0",
   "edition": "2026",
   "officialName": "European Union",
-  "published": "2026-12-06",
+  "published": "2026-12-23",
   "summary": "The EU sets the common rule that allows public support for a fisher’s first acquisition of a fishing vessel, in the regulation of the European Maritime, Fisheries and Aquaculture Fund. Applications are not made to the EU: support is granted through national or regional calls that apply it.",
   "coverage": {
     "status": "PARTIAL",
@@ -36,7 +36,8 @@
       "kind": "POLICY",
       "status": "ACTIVE",
       "scope": {
-        "level": "EU"
+        "level": "EU",
+        "except": ["LU"]
       },
       "operator": "European Union",
       "operatorType": "PUBLIC",
@@ -55,9 +56,19 @@
             "hayan trabajado al menos cinco años como pescador o hayan adquirido una cualificación adecuada.",
             "In force: This act has been changed."
           ]
+        },
+        {
+          "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2021-80950",
+          "title": "Reglamento (UE) 2021/1139, anexo V",
+          "consultedOn": "2026-12-23",
+          "quotes": ["LU - - - - - - - -"],
+          "verification": {
+            "checkedOn": "2026-12-23",
+            "method": "FETCH"
+          }
         }
       ],
-      "notes": "EUR-Lex shows the regulation in force. Whether a call is open is always a national or regional question; the resources that apply this article are listed on this page.",
+      "notes": "EUR-Lex shows the regulation in force. Whether a call is open is always a national or regional question; the resources that apply this article are listed on this page. Annex V gives Luxembourg no allocation under the fund, so this record is not shown for Luxembourg.",
       "metaTitle": "EU rules on funding your first fishing vessel",
       "metaDescription": "The EU rule that allows public support to buy a first fishing vessel. Applications go through national or regional calls."
     }
