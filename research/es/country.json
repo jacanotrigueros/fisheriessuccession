@@ -5,7 +5,7 @@
     "country": "ES"
   },
   "language": "es",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-23",
   "context": [
     "Los títulos profesionales para trabajar a bordo los regula el Estado; los trámites sobre el barco y su permiso de explotación y las ayudas a la primera compra son autonómicos.",
     "La propiedad del barco, el permiso de explotación, el traslado de un permiso a otro barco, los derechos de flota y las ayudas con plazo son cosas distintas: nunca se supone que la transmisión de una arrastre a las demás.",
@@ -186,9 +186,9 @@
       "kind": "POLICY",
       "status": "ADMITTED",
       "resourceId": "es-cambio-propietario-buque",
-      "reason": "Artículos 53 y 54 leídos en el BOE y trámite leído en la sede de Transportes, cuyo aviso legal permite reutilizar citando la fuente.",
+      "reason": "Artículos 53 y 54 leídos en el BOE y trámite leído en la sede de Transportes, cuyo aviso legal permite reutilizar citando la fuente. El 23 de diciembre se leyó el artículo 57: la anotación definitiva pide la certificación de la inscripción registral. El artículo 55 remite a un registro de empresas de 1989 y no se ha incorporado. El mismo día se leyeron la disposición final primera del Real Decreto 638/2007, que actualiza la referencia a la Jefatura Provincial, y el artículo 63 de la Ley 14/2014.",
       "foundBy": "es-cambio-titular-buque",
-      "checkedOn": "2026-12-15"
+      "checkedOn": "2026-12-23"
     },
     {
       "id": "lead-es-cambio-armador-buque",
@@ -197,9 +197,9 @@
       "kind": "POLICY",
       "status": "ADMITTED",
       "resourceId": "es-cambio-armador-buque",
-      "reason": "Ficha del procedimiento leída en la sede del MAPA, contrastada con el Real Decreto 1044/2022 y la Ley 5/2023. No se leyeron el PDF de información detallada ni el formulario.",
+      "reason": "Ficha del procedimiento leída en la sede del MAPA, contrastada con el Real Decreto 1044/2022 y la Ley 5/2023. No se leyeron el PDF de información detallada ni el formulario. Releída el 23 de diciembre: la sede pide el formulario electrónico y el anexo de representación cuando no hay poder acreditado.",
       "foundBy": "es-cambio-titular-buque",
-      "checkedOn": "2026-12-15"
+      "checkedOn": "2026-12-23"
     },
     {
       "id": "lead-es-herencia-buque",
@@ -273,9 +273,9 @@
       "kind": "POLICY",
       "status": "ADMITTED",
       "resourceId": "es-cambio-puerto-base",
-      "reason": "Artículos 30 y 31 del Real Decreto 1044/2022 y 68 de la Ley 3/2001 leídos en el BOE.",
+      "reason": "Artículos 30 y 31 del Real Decreto 1044/2022 y 68 de la Ley 3/2001 leídos en el BOE. El 23 de diciembre se releyó: el plazo de seis meses es el de la excepción al requisito de desembarques.",
       "foundBy": "es-titulos-pesca",
-      "checkedOn": "2026-12-22"
+      "checkedOn": "2026-12-23"
     },
     {
       "id": "lead-es-inscripcion-propiedad-buque",
@@ -378,14 +378,14 @@
     },
     {
       "id": "lead-es-cuota-unida-al-barco",
-      "name": "Cuota y herencia: la cuota va unida a un barco",
+      "name": "Cuota y herencia de un barco de pesca",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-7052",
       "kind": "POLICY",
       "status": "ADMITTED",
       "resourceId": "es-cuota-unida-al-barco",
-      "reason": "Norma leída en el texto consolidado del BOE, cuyas condiciones permiten citar y enlazar.",
+      "reason": "Norma leída en el texto consolidado del BOE, cuyas condiciones permiten citar y enlazar. El 23 de diciembre se releyeron los artículos 32 y 33: hay asignaciones por barco y por grupos de barcos.",
       "foundBy": "es-titulos-pesca",
-      "checkedOn": "2026-12-22"
+      "checkedOn": "2026-12-23"
     }
   ],
   "log": [

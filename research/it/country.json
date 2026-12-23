@@ -5,7 +5,7 @@
     "country": "IT"
   },
   "language": "it",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-23",
   "context": [
     "Il catalogo geografico regionale è un punto di partenza per la ricerca, non una prova di competenza amministrativa nella pesca professionale o nell'acquacoltura.",
     "L'acquisto di un peschereccio, la voltura di una licenza e il trasferimento di un impianto di acquacoltura richiedono verifiche indipendenti presso le autorità competenti."
@@ -107,6 +107,16 @@
       "foundBy": "it-vessel-succession",
       "checkedOn": "2026-12-22",
       "resourceId": "it-subingresso-concessione-demaniale"
+    },
+    {
+      "id": "it-decreto-licenze-1995",
+      "name": "Decreto ministeriale 26 luglio 1995, articolo 6 sulla validità della licenza",
+      "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=095A5059&art.idArticolo=6&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1995-08-31&art.progressivo=0",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Testo originale letto nella Gazzetta Ufficiale il 23 dicembre 2026. Il decreto del 12 gennaio 2000 sopprime la lettera d) del comma 1; non è stata trovata la soppressione della lettera e) né del comma 5.",
+      "checkedOn": "2026-12-23",
+      "resourceId": "it-licenze-pesca-professionale"
     }
   ],
   "expectedInstruments": [

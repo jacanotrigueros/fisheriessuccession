@@ -1,5 +1,6 @@
 ---
 /** One activity somebody leaves or takes over, as short questions (lib/handover.ts and lib/guides/). */
+import Overview from "../../components/Overview.astro";
 import PageHeader from "../../components/PageHeader.astro";
 import PageIndex from "../../components/PageIndex.astro";
 import Questions from "../../components/Questions.astro";
@@ -42,6 +43,7 @@ const related = page.related.map((slug) => {
   {sections.length > 0 && <PageIndex sections={sections} language={language} />}
 
   <div class="wrap grid gap-8 py-10" data-handover-page>
+    {page.overview && <Overview overview={page.overview} />}
     {page.groups.map(({ id, title, items, byRegion }) =>
       title ? (
         <section aria-labelledby={id}>

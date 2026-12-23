@@ -10,6 +10,17 @@ export type Item = { question: string; resource: Resource; recordedIn: Territory
 /** A stretch of a page under one heading; a page with a single unnamed stretch puts each question at its top level. */
 export type Group = { id: string; title?: string; items: Item[]; byRegion?: boolean };
 
+/** A thing that changes hands: what it takes, in a few words and in a sentence, and the records that say so. */
+export type Row = { what: string; needs: string; detail: string; records: Item[] };
+
+export type Overview = {
+  title: string;
+  columns: [string, string, string];
+  rows: Row[];
+  afterTable: string;
+  order: { title: string; steps: { text: string; record: Item }[]; rest: string };
+};
+
 export type Page = {
   slug: string;
   /** What a link to the page says, wherever it is linked from, and the few words under it on the country page. */
@@ -21,6 +32,7 @@ export type Page = {
   description: string;
   lead: string;
   groups: Group[];
+  overview?: Overview;
   /** The pages about the same thing, the only ones this page ends on; the country page lists them all. */
   related: string[];
   pending: string[];
@@ -68,22 +80,29 @@ export function reader(country: string) {
   const regions = regionsOf(country);
   const territories = [territory, ...regions];
 
+  /** One sentence of a field, named by how it starts, so that a record rewritten without it fails the build. */
+  function sentenceOf(resource: Resource, [field, start]: [Field, string]) {
+    const sentence = (resource[field] ?? "").split(/(?<=\.)\s+(?=\p{Lu})/u).find((candidate) => candidate.startsWith(start));
+    if (!sentence) throw new Error(`${resource.id}: no sentence of ${field} starts with «${start}»`);
+    return sentence;
+  }
+
   /**
-   * A question and the record that answers it, with what the record offers unless another field answers it. A
-   * warning is one sentence of another field, named by how it starts, so that a record rewritten without it
-   * fails the build instead of losing it in silence.
+   * A question and the record that answers it, with what the record offers unless another field, or one
+   * sentence of a field, answers it. A warning is one sentence of another field.
    */
-  function ask(question: string, id: string, warning?: [Field, string], from: "whatItOffers" | Field = "whatItOffers"): Item {
+  function ask(
+    question: string,
+    id: string,
+    warning?: [Field, string],
+    from: "whatItOffers" | Field | [Field, string] = "whatItOffers",
+  ): Item {
     for (const recordedIn of territories) {
       const resource = recordedIn.data.resources.find((candidate) => candidate.id === id);
       if (!resource) continue;
-      const answer = resource[from];
-      if (!answer) throw new Error(`${id}: it has no ${from}`);
-      if (!warning) return { question, resource, recordedIn, answer, warning: undefined };
-      const [field, start] = warning;
-      const sentence = (resource[field] ?? "").split(/(?<=\.)\s+(?=\p{Lu})/u).find((candidate) => candidate.startsWith(start));
-      if (!sentence) throw new Error(`${id}: no sentence of ${field} starts with «${start}»`);
-      return { question, resource, recordedIn, answer, warning: sentence };
+      const answer = typeof from === "string" ? resource[from] : sentenceOf(resource, from);
+      if (!answer) throw new Error(`${id}: it has no ${String(from)}`);
+      return { question, resource, recordedIn, answer, warning: warning && sentenceOf(resource, warning) };
     }
     throw new Error(`no ${country} record has the id ${id}`);
   }

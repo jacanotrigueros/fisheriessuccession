@@ -5,7 +5,7 @@
     "country": "HR"
   },
   "language": "hr",
-  "updatedOn": "2026-12-06",
+  "updatedOn": "2026-12-23",
   "context": [
     "Županije i Grad Zagreb služe kao zemljopisni okvir za istraživanje, ali ne dokazuju nadležnost za dozvole ni postojanje potpore za nasljeđivanje."
   ],
@@ -100,9 +100,9 @@
       "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2017_11_116_2682.html",
       "kind": "SUCCESSION_SERVICE",
       "status": "ADMITTED",
-      "reason": "Članak 8. pročitan 6. prosinca 2026.; izmjene NN 29/18, 75/18 i 38/19 mijenjaju članke 10. i 10.a, a ne članak 8.",
+      "reason": "Članci 2., 4. i 8. pročitani 23. prosinca 2026.; izmjene NN 29/18, 75/18 i 38/19 mijenjaju članke 10., 10.a i 13., a ne te članke.",
       "foundBy": "hr-national-2",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-23",
       "resourceId": "hr-prijenos-povlastice-gospodarski-ribolov-more"
     },
     {
@@ -135,6 +135,26 @@
       "reason": "Članci 4.–5. ograničavaju gospodarski ribolov na određene zone Save i Dunava u četiri županije: Sisačko-moslavačka, Brodsko-posavska, Vukovarsko-srijemska i Osječko-baranjska. Provjeriti izmjene i slobodne povlastice. Bez dupliciranja nacionalnog izvora.",
       "foundBy": "hr-national-2",
       "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "hr-marine-fisheries-act",
+      "name": "Zakon o morskom ribarstvu (NN 62/17)",
+      "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2017_06_62_1429.html",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "reason": "Pročitani članci 17. i 23.: prijenos s plovilom i neprenosivost povlastice za mali obalni ribolov.",
+      "checkedOn": "2026-12-23",
+      "resourceId": "hr-prijenos-povlastice-gospodarski-ribolov-more"
+    },
+    {
+      "id": "hr-marine-fisheries-act-2019",
+      "name": "Zakon o izmjenama i dopunama Zakona o morskom ribarstvu (NN 14/19)",
+      "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2019_02_14_282.html",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "reason": "Pročitan novi članak 18.: pohrana povlastice kad umre vlasnik plovila. Izmjene NN 30/23 i 14/24 ne mijenjaju tu alineju.",
+      "checkedOn": "2026-12-23",
+      "resourceId": "hr-prijenos-povlastice-gospodarski-ribolov-more"
     }
   ],
   "expectedInstruments": [
