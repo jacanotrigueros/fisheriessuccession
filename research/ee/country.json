@@ -122,6 +122,11 @@
       "date": "2026-12-22",
       "by": "CLAUDE (claude-sonnet-5-6)",
       "summary": "Esimene läbivaatus: kalapüügiseaduse § 60 ja PTA lehed kalalaevade registri, püügilubade ja vesiviljeluse kohta loeti veebilehitsejas. Keskkonnaameti lubade üleandmist ja PRIA toetusi ei ole loetud."
+    },
+    {
+      "date": "2026-12-22",
+      "by": "CLAUDE (claude-sonnet-5-6)",
+      "summary": "Euroopa Parlamendi 2024. aasta uuringu tabel 5 (https://www.europarl.europa.eu/RegData/etudes/STUD/2024/759324/IPOL_STU(2024)759324_EN.pdf) näitab Eesti EMKVF programmis artiklite 17 ja 19 eelarveks nulli. Riiklikku esimese kalalaeva toetust ei leitud."
     }
   ]
 }

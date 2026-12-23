@@ -73,6 +73,17 @@
       "foundBy": "lv-aquaculture",
       "checkedOn": "2026-12-22",
       "resourceId": "lv-zivju-audzesanas-atlauja"
+    },
+    {
+      "id": "lv-zvejas-kuga-pirma-iegade-avots",
+      "name": "Atbalsts pirmā zvejas kuģa iegādei",
+      "url": "https://likumi.lv/ta/id/341801-valsts-un-eiropas-savienibas-atbalsta-pieskirsanas-kartiba-pasakumos-zvejas-flotes-modernizacija-un-zvejas-kuga-pirma-iegade",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "reason": "Tiesību akta teksts lasīts pārlūkā, un ieraksts balstīts uz to.",
+      "foundBy": "lv-support",
+      "checkedOn": "2026-12-22",
+      "resourceId": "lv-zvejas-kuga-pirma-iegade"
     }
   ],
   "expectedInstruments": [
@@ -100,6 +111,11 @@
       "date": "2026-12-22",
       "by": "CLAUDE (claude-sonnet-5-6)",
       "summary": "Pirmā caurskatīšana: Zvejniecības likums un MK noteikumi Nr. 918 un Nr. 1015 lasīti portālā likumi.lv. Zemkopības ministrijas pakalpojuma lapa tikai norāda uz noteikumiem un nav citēta."
+    },
+    {
+      "date": "2026-12-22",
+      "by": "CLAUDE (claude-sonnet-5-6)",
+      "summary": "Pievienots ieraksts par pirmā zvejas kuģa iegādi (MK noteikumi Nr. 238), kas piemēro regulas 2021/1139 17. pantu. Lauku atbalsta dienesta lapa lasīta, bet nav citēta, jo tur visas tiesības ir aizsargātas."
     }
   ]
 }
