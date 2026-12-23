@@ -161,7 +161,11 @@
           "quotes": [
             "Chi assume l'esercizio di una nave deve preventivamente fare dichiarazione di armatore all'ufficio di iscrizione della nave o del galleggiante.",
             "se l'armatore non vi provvede, la dichiarazione può essere fatta dal proprietario"
-          ]
+          ],
+          "verification": {
+            "checkedOn": "2026-12-23",
+            "method": "BROWSER"
+          }
         }
       ]
     },
@@ -194,7 +198,11 @@
             "gli atti costitutivi, traslativi o estintivi di proprietà o di altri diritti reali su navi sono resi pubblici",
             "quando concernono navi minori o galleggianti, o loro carati, mediante trascrizione nei rispettivi registri di iscrizione",
             "mediante trascrizione nella matricola ed annotazioni sull'atto di nazionalità"
-          ]
+          ],
+          "verification": {
+            "checkedOn": "2026-12-23",
+            "method": "BROWSER"
+          }
         },
         {
           "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-30;327:1~art251",
@@ -203,7 +211,11 @@
           "quotes": [
             "La pubblicità deve essere richiesta all'ufficio d'iscrizione della nave o del galleggiante.",
             "la pubblicità può essere richiesta all'ufficio marittimo o consolare del porto nel quale la nave si trova"
-          ]
+          ],
+          "verification": {
+            "checkedOn": "2026-12-23",
+            "method": "BROWSER"
+          }
         },
         {
           "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-30;327:1~art254",
@@ -212,7 +224,11 @@
           "quotes": [
             "Chi domanda la pubblicità di un acquisto a causa di morte deve consegnare all'ufficio competente i documenti",
             "deve consegnare all'ufficio competente i documenti rispettivamente richiesti dagli articoli 2660, 2661, 2662 del codice civile"
-          ]
+          ],
+          "verification": {
+            "checkedOn": "2026-12-23",
+            "method": "BROWSER"
+          }
         }
       ]
     },
@@ -246,7 +262,11 @@
             "quando il concessionario intende sostituire altri nel godimento della concessione deve chiedere l'autorizzazione dell'autorità concedente",
             "non può subentrare nella concessione senza l'autorizzazione dell'autorità concedente",
             "Se, per ragioni attinenti all'idoneità tecnica od economica degli eredi, l'amministrazione non ritiene opportuno confermare la concessione, si applicano le norme relative alla revoca."
-          ]
+          ],
+          "verification": {
+            "checkedOn": "2026-12-23",
+            "method": "BROWSER"
+          }
         }
       ]
     }

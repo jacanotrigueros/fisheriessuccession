@@ -6,9 +6,9 @@
     "region": "nouvelle-aquitaine"
   },
   "language": "fr",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-23",
   "context": [
-    "La recherche dans la région Nouvelle-Aquitaine ne prouve pas encore l'existence d'un service régional de transmission d'activité."
+    "Aide régionale à l’installation en conchyliculture documentée ; aucun service régional de transmission d’activité n’est établi."
   ],
   "portals": [],
   "openData": [],
@@ -39,6 +39,16 @@
       "reason": "La page régionale n’a pas pu être chargée le 5 décembre 2026. Relire la fiche officielle dans un navigateur avant toute admission.",
       "foundBy": "fr-nouvelle-aquitaine-aqua",
       "checkedOn": "2026-12-05"
+    },
+    {
+      "id": "fr-na-conchyliculture-installation",
+      "name": "FEAMPA - Installation en conchyliculture",
+      "url": "https://les-aides.nouvelle-aquitaine.fr/economie-et-emploi/feampa-installation-en-conchyliculture",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "foundBy": "fr-nouvelle-aquitaine-aqua",
+      "checkedOn": "2026-12-23",
+      "resourceId": "nouvelle-aquitaine-feampa-installation-conchyliculture"
     }
   ],
   "log": [
@@ -56,6 +66,11 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "La fiche de l’aide à l’installation aquacole reste à vérifier. Aucune fiche régionale n’a été admise."
+    },
+    {
+      "date": "2026-12-23",
+      "by": "CLAUDE (claude-opus-5-6)",
+      "summary": "Fiche régionale de l’aide à l’installation en conchyliculture lue dans un navigateur et admise. Les mentions légales autorisent la reproduction partielle des textes avec la mention « Région Nouvelle-Aquitaine »."
     }
   ]
 }

@@ -1487,6 +1487,33 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "les-aides.nouvelle-aquitaine.fr",
+      "ground": "TERMS",
+      "termsUrl": "https://les-aides.nouvelle-aquitaine.fr/mentions-legales",
+      "readOn": "2026-12-23",
+      "quote": "Toute reproduction, intégrale ou partielle, des textes publiés dans le site n’est pas soumise à une autorisation préalable",
+      "finding": "Partial reproduction of texts and deep links need no prior agreement; both must carry the mention « Région Nouvelle-Aquitaine ». Images, texts marked «Usage réservé» and database extraction are excluded.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "NOT_PERMITTED"
+      }
+    },
+    {
+      "host": "gov.ie",
+      "ground": "TERMS",
+      "termsUrl": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/publications/re-use-of-public-sector-information/",
+      "readOn": "2026-12-23",
+      "quote": "You may re-use the information on this website free of charge in any format.",
+      "finding": "The notice is the one of the Department of Agriculture, Food and the Marine and places its information under CC BY 4.0, with the source acknowledged and modifications identified. It answers only for pages of that Department; pages of other departments on the same host need their own reading.",
+      "route": "Name the Department as the source of each record.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "PERMITTED"
+      }
     }
   ]
 }
