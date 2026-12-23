@@ -196,7 +196,11 @@ export function effectiveFilters(selected, scopeCountry, inherits = []) {
   /** @type {Selected} */
   const filters = {};
   for (const facet of facetsOf(scopeCountry)) if (selected[facet]?.length) filters[facet] = [...selected[facet]];
-  if (scopeCountry) filters.country = [scopeCountry, ...inherits.filter((code) => code !== scopeCountry)];
+  if (scopeCountry) {
+    filters.country = [scopeCountry, ...inherits.filter((code) => code !== scopeCountry)];
+    // An inherited record whose source leaves this country out: the index is told to drop it, not to add it.
+    filters.except = [scopeCountry];
+  }
   return filters;
 }
 
