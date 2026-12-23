@@ -4,11 +4,11 @@
   "edition": "2026",
   "country": "DK",
   "officialName": "Danmark",
-  "published": "2026-12-22",
+  "published": "2026-12-23",
   "summary": "Her finder du oplysninger fra officielle kilder om fiskerilicens ved ejerskifte, overdragelse af kvoter, registrering af ejerskifte, lånekvoter til førstegangsetablerede og godkendelse af akvakulturvirksomheder.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "22. december 2026 blev fiskeriloven, reguleringsbekendtgørelserne og sider fra Miljøstyrelsen, Søfartsstyrelsen og Fødevarestyrelsen læst. Uddannelse, rådgivning, støtte og overdragelse af akvakulturtilladelser er ikke dokumenteret endnu.",
+    "note": "22. december 2026 blev fiskeriloven, reguleringsbekendtgørelserne og sider fra Miljøstyrelsen, Søfartsstyrelsen og Fødevarestyrelsen læst. Uddannelse, rådgivning, støtte og overdragelse af akvakulturtilladelser er ikke dokumenteret endnu. 23. december 2026 blev fiskerilovens regler om arv og bekendtgørelsen om fartøjer læst.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
@@ -33,6 +33,10 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://www.foedevarestyrelsen.dk/dyr/autorisation-godkendelse-registrering-og-tilladelse/registrering-og-godkendelse/godkendelse-af-akvakulturvirksomheder"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.retsinformation.dk/eli/lta/2023/870"
       }
     ]
   },
@@ -55,7 +59,7 @@
       "generatorId": "claude-dk",
       "name": "Fiskerilicens, når et fartøj skifter ejer",
       "metaTitle": "Fiskerilicens ved ejerskifte af fiskefartøj",
-      "metaDescription": "Hvad fiskeriloven siger om fiskerilicensen, når et fiskefartøj skifter ejer, og hvem der kan få licens til et fartøj.",
+      "metaDescription": "Fiskerilicensen, når et fiskefartøj skifter ejer: hvem der kan få licens, fristen for at melde ejerskiftet og reglerne ved arv.",
       "kind": "POLICY",
       "status": "ACTIVE",
       "scope": {
@@ -63,9 +67,9 @@
       },
       "operator": "Miljøstyrelsen",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Fiskeriloven fastsætter, hvilke krav ejerne af et fartøj skal opfylde, for at fartøjet kan få fiskerilicens, og at licensen bortfalder ved ejerskifte, hvis de nye ejere ikke opfylder betingelserne.",
+      "whatItOffers": "Fiskeriloven fastsætter, hvilke krav ejerne af et fartøj skal opfylde, for at fartøjet kan få fiskerilicens, og at licensen bortfalder ved ejerskifte, hvis de nye ejere ikke opfylder betingelserne. Ved arv eller overtagelse af uskiftet bo kan ministeren give en undtagelse. Ved arv eller uskiftet bo kan ægtefæller, samlevende eller børn desuden få tilladelse til at fortsætte fiskeriet, selv om de ikke opfylder betingelserne for at blive registreret som fisker.",
       "whoCanUseIt": "Ejere og kommende ejere af fartøjer til erhvervsmæssigt fiskeri.",
-      "howToAccess": "Læs lovteksten, og kontakt Miljøstyrelsen, før et fartøj overdrages.",
+      "howToAccess": "Læs lovteksten, og kontakt Miljøstyrelsen, før et fartøj overdrages. Meddelelsen om ejerskifte, med dokumentation og fartøjsregisterskema, skal være fremme senest 30 dage fra overtagelsen; bekendtgørelsen nævner Fiskeristyrelsen som modtager.",
       "accessUrl": "https://www.retsinformation.dk/eli/lta/2023/205",
       "languages": ["da"],
       "calls": [],
@@ -73,11 +77,22 @@
       "sources": [
         {
           "url": "https://www.retsinformation.dk/eli/lta/2023/205",
-          "title": "Bekendtgørelse af lov om fiskeri og fiskeopdræt (fiskeriloven), § 39",
-          "consultedOn": "2026-12-22",
+          "title": "Bekendtgørelse af lov om fiskeri og fiskeopdræt (fiskeriloven), §§ 22 og 39",
+          "consultedOn": "2026-12-23",
           "quotes": [
             "kan kun udstedes for fartøjer, der for 2/3’s vedkommende ejes af personer, der er registreret som berettigede til at drive erhvervs- eller bierhvervsfiskeri",
-            "Hvis et fartøj skifter ejer, bortfalder fiskerilicensen til at anvende fartøjet til erhvervsmæssigt fiskeri, hvis de nye ejere ikke opfylder betingelserne i stk. 1."
+            "Hvis et fartøj skifter ejer, bortfalder fiskerilicensen til at anvende fartøjet til erhvervsmæssigt fiskeri, hvis de nye ejere ikke opfylder betingelserne i stk. 1.",
+            "Ministeren kan endvidere meddele undtagelse, hvis ejerskiftet sker ved arv eller overtagelse af uskiftet bo.",
+            "at ægtefæller, samlevende eller børn ved arv eller ved hensidden i uskiftet bo, kan fortsætte fiskeriet, uanset at betingelserne i §§ 14 og 17"
+          ]
+        },
+        {
+          "url": "https://www.retsinformation.dk/eli/lta/2023/870",
+          "title": "Bekendtgørelse om fartøjer, der anvendes til erhvervsmæssigt fiskeri i saltvand, § 4",
+          "consultedOn": "2026-12-23",
+          "quotes": [
+            "medsendes dokumentation for ejerskiftet til Fiskeristyrelsen og fartøjsregisterskema",
+            "Meddelelse om ejerskifte, jf. stk. 1, skal være Fiskeristyrelsen i hænde senest 30 dage fra overtagelsestidspunktet."
           ]
         }
       ]

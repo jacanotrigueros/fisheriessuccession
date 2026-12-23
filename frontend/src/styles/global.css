@@ -248,3 +248,8 @@ main > section.band:nth-last-of-type(even) {
 main > nav.page-index:has(+ section.band:nth-last-of-type(odd)) {
   background: var(--color-card);
 }
+
+/* Metadata inside something a reader operates is functional text, not metadata. */
+:is(a, button, label, summary) :is(.meta, .tag, .text-meta) {
+  font-size: 1rem;
+}

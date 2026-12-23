@@ -4,11 +4,11 @@
   "edition": "2026",
   "country": "NL",
   "officialName": "Nederland",
-  "published": "2026-12-22",
+  "published": "2026-12-23",
   "summary": "Bekijk bij RVO hoe u een vissersvaartuig registreert, een vismachtiging aanvraagt of visrechten overdraagt. De NVWA beschrijft welke stappen u zet bij de start of overname van een aquacultuurbedrijf.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Op 5 december 2026 zijn de gepubliceerde procedures van RVO en de NVWA geraadpleegd. Provinciale vergunningen, omgevingsvergunningen en openstelling van subsidies zijn voor deze editie niet vastgesteld. Op 22 december 2026 zijn ook de Visserijwet 1963 en pagina’s van Ondernemersplein en de ILT gelezen.",
+    "note": "Op 5 december 2026 zijn de gepubliceerde procedures van RVO en de NVWA geraadpleegd. Provinciale vergunningen, omgevingsvergunningen en openstelling van subsidies zijn voor deze editie niet vastgesteld. Op 22 december 2026 zijn ook de Visserijwet 1963 en pagina’s van Ondernemersplein en de ILT gelezen. Op 23 december 2026 is ook het Besluit registratie vissersvaartuigen 1998 gelezen.",
     "methods": [
       {
         "method": "WEB_SEARCH",
@@ -64,7 +64,7 @@
       "operatorType": "PUBLIC",
       "whatItOffers": "Bij RVO schrijft u uw vissersvaartuig in het Nederlands Register van Vissersvaartuigen in. Wisselt het vaartuig van eigenaar? Dan wijzigt u de registratie.",
       "whoCanUseIt": "Eigenaren die hun vaartuig willen inschrijven of de registratie na een eigenaarswissel willen aanpassen.",
-      "howToAccess": "Vraag de inschrijving of wijziging aan bij RVO voordat u gaat vissen. Met de registratie vraagt u ook een visvergunning aan. Als eigendomsbewijs dient bijvoorbeeld een koopakte, akte van transport of inschrijving in het kadaster.",
+      "howToAccess": "Vraag de inschrijving of wijziging aan bij RVO voordat u gaat vissen. De eigenaar meldt elke verandering van de geregistreerde gegevens, ook over de eigendom, uiterlijk zes weken nadat die heeft plaatsgevonden. Met de registratie vraagt u ook een visvergunning aan. Als eigendomsbewijs dient bijvoorbeeld een koopakte, akte van transport of inschrijving in het kadaster.",
       "accessUrl": "https://www.rvo.nl/onderwerpen/vissersvaartuigen/registratie",
       "targetProfiles": ["NEW_ENTRANT", "SUCCESSOR", "TRANSFEROR"],
       "languages": ["nl"],
@@ -84,6 +84,21 @@
             "U stuurt een aantal bijlagen mee met uw aanvraag.",
             "Met het registreren van uw vissersvaartuig vraagt u een visvergunning aan."
           ]
+        },
+        {
+          "url": "https://wetten.overheid.nl/BWBR0009353/2018-01-01/0",
+          "title": "Besluit registratie vissersvaartuigen 1998 – wetten.overheid.nl",
+          "consultedOn": "2026-12-23",
+          "quotes": [
+            "de overige gegevens, bedoeld in artikel 24 van Verordening (EU) nr. 1380/2013",
+            "mededeling van elke andere verandering ten aanzien van de gegevens, bedoeld in artikel 4, uiterlijk zes weken nadat de desbetreffende verandering heeft plaatsgevonden."
+          ]
+        },
+        {
+          "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:32013R1380",
+          "title": "Verordening (EU) nr. 1380/2013, artikel 24 – EUR-Lex",
+          "consultedOn": "2026-12-23",
+          "quotes": ["de gegevens betreffende de eigendom, de kenmerken van het vaartuig en het vistuig"]
         }
       ]
     },
@@ -196,8 +211,6 @@
             "U stuurt ons een bedrijfsplan. Hierin laat u zien dat u binnen 2 jaar minstens € 8.500 bruto per jaar gaat verdienen door visserij.",
             "U heeft de afgelopen 2 jaar niet voor uw beroep gevist.",
             "U regelt uw registratie via de knop hieronder. Stuur de bijlagen mee.",
-            "Dan moet u zich laten registeren als beroepsvisser.",
-            "U regelt uw registratie via de knop hieronder.",
             "Met een assurance-rapport en een bedrijfsplan laat u zien dat u hieraan voldoet."
           ]
         }
@@ -227,7 +240,7 @@
         {
           "url": "https://www.rvo.nl/onderwerpen/visrecht-binnenwateren",
           "title": "Visrecht op de binnenwateren",
-          "consultedOn": "2026-12-22",
+          "consultedOn": "2026-12-23",
           "quotes": [
             "Beroepsvissers mogen vissen als zij visrecht op het water hebben.",
             "Wilt u een visrecht aanvragen op een staatswater? U vraagt hiervoor een huurovereenkomst bij ons aan.",
@@ -235,7 +248,7 @@
             "U stuurt een kaartje met de ligging van het water mee.",
             "Ook mag u uw huurovereenkomst overdragen aan een andere ondernemer.",
             "u schriftelijk toestemming geeft;",
-            "en u goedkeuring heeft van de Kamer voor de Binnenvisserij.",
+            "Dan heeft u goedkeuring nodig van de Kamer voor de Binnenvisserij.",
             "Dit regelt u bij de eigenaar zelf.",
             "er in uw huurovereenkomst staat dat iemand anders het visrecht mag gebruiken;"
           ]

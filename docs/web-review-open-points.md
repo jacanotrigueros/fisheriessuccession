@@ -1,35 +1,45 @@
 # Open points from the web reviews of 22 December 2026
 
-The published site was reviewed at 1.9.0 and 1.10.0, by ChatGPT and by hand. The confirmed failures of the
-1.10.0 review were fixed in pull request 88, released in 1.11.0 and searched for on the 229 live pages on
-23 December 2026. The quotes added with those fixes were matched against the BOE and EUR-Lex pages the same
-day.
+The points left open by those reviews, and how each was closed on 23 December 2026. Sources were read that
+day; ChatGPT (6.2 Sol Media) gave a second opinion on the first eight.
 
-Nothing below is verified. None of it may be changed in a record without reading the source first.
+## Decided
 
-## To verify
+| Point                                  | Decision                                                                                                                                                          |
+| -------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Water concession                       | Changed: the deadlines say they run from the change of holder (RD 849/1986, article 146).                                                                         |
+| Retirement                             | Changed: uses the law's "situación de no alta" (Ley 47/2015).                                                                                                     |
+| Catalonia, change of holder            | Changed: the record cites the two pages of the procedure and states the six months to ask for the change once it is authorised, which it did not mention.         |
+| Netherlands, new fisher                | Changed: two quotes that repeated part of another are gone.                                                                                                       |
+| Search and the activity pages          | Not changed. The search counts and filters records; an activity page is not one. Both are reached from the home and country pages. ChatGPT advised indexing them. |
+| "the record is included automatically" | Removed: it is only true when a script runs.                                                                                                                      |
+| "open until" in search results         | Changed to the documented application deadline.                                                                                                                   |
+| 15 px text                             | Metadata inside a link, button, label or summary is now 16 px. Other metadata stays at 15 px.                                                                     |
+| Home page hint on handing over         | Changed: it names the subjects instead of telling the reader what to do.                                                                                          |
+| Denmark listing itself                 | Changed: a country searched as one unit no longer lists itself as an area.                                                                                        |
 
-| Point                          | What is in doubt                                                                       | What would settle it                                  |
-| ------------------------------ | -------------------------------------------------------------------------------------- | ----------------------------------------------------- |
-| Water concession               | Whether the answer must say that the deadlines run from the change of holder           | RD 849/1986, article 146                              |
-| Retirement                     | "sin estar de alta" against the law's "situación de no alta"                           | Ley 47/2015                                           |
-| Catalonia, aquaculture         | The official link is titled as an extension or modification, not as a change of holder | The Generalitat's procedure page                      |
-| Netherlands, new fisher        | Repeated quotes in the record                                                          | The record against its sources                        |
-| Search                         | At 1.10.0, "piscifactoría" and "mejillonera" did not lead to the activity pages        | Repeating both searches; the search changed in 1.11.0 |
-| Report form without JavaScript | It may announce that the record is included automatically when it is not (ChatGPT)     | Sending the form with JavaScript off                  |
+## Sources
 
-## To decide
+`check:sources` on 2026 matched 148 of 177 cited pages, failed 13 and could not read 16.
 
-- The date filter shows "open until Dec 31, 2027" (also noted on 16 December).
-- Some metadata and counters are 15 px; the site rule asks for 16 px in functional text.
-- The home page hint "Check the transfer and the permits before you buy." may read as advice (ChatGPT).
-- The Danish country page lists Denmark itself under areas without documented local resources. A test
-  requires a link to every territory there.
+- Seven of the failures were the tool's: the quotes are on the page in a browser.
+- Five were Italian links that opened article 1 of the decree instead of the article of the code. The quotes
+  were right; the links are fixed.
+- One was real: the Brandenburg training page had reworded its text. The record now quotes it as it reads.
+- Eight of the unread pages were read in a browser and hold their quotes.
+- Not read again: five pages of `gov.cy`, `anpa.ro`, `legislatie.just.ro` and `vlaio.be`, which refuse
+  automated readers. They keep the date on which they were read.
 
-## Not reviewed
+## Layout and keyboard
 
-- Record quotes and claims written before 22 December against their sources.
-- The sources of the Dutch and Italian activity pages, except as noted above.
-- Countries and records added after 1.10.0.
-- Screen reader, keyboard, 400 % zoom, sending the report form and search results on a phone.
-- Layout at 1.11.0: the check of 23 December searched the text only.
+On the 250 pages of the corrected build, at 320 px: no horizontal overflow, no forced tab order, no control
+without a name, and no text under 16 px inside a control.
+
+## Not done
+
+These need a person, or a task of their own.
+
+- Reading the site with a screen reader.
+- Sending the report form: it would send a real message.
+- Checking that every statement of every record follows from its quotes. The quotes were checked; the
+  statements were only reviewed for the Spanish activity pages and the records named above.

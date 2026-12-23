@@ -26,7 +26,7 @@
         "id": "claude-2026-12",
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.5",
-        "processedAt": "2026-12-14",
+        "processedAt": "2026-12-23",
         "promptVersion": "1.1.0"
       }
     ]
@@ -58,12 +58,11 @@
           "quotes": [
             "In Brandenburg erfolgt die Ausbildung nur in der Fachrichtung Aquakultur und Binnenfischerei.",
             "Die Ausbildung in der Fachrichtung Küstenfischerei und kleine Hochseefischerei kann in Mecklenburg-Vorpommern und Schleswig-Holstein absolviert werden.",
-            "Abschließen eines Berufsausbildungsvertrages",
-            "die Sie während der 3-jährigen Ausbildung benötigen"
+            "Abschließen eines Berufsausbildungsvertrages"
           ],
           "verification": {
             "checkedOn": "2026-12-23",
-            "method": "BROWSER"
+            "method": "FETCH"
           }
         }
       ]

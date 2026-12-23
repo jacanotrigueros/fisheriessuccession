@@ -34,12 +34,17 @@ const pages: Page[] = [
             ["notes", "Secondo una circolare"],
             "whoCanUseIt",
           ),
+          ask("Cosa devono fare gli eredi se muore il titolare della licenza?", "it-licenze-pesca-professionale", undefined, [
+            "notes",
+            "Se muore il titolare",
+          ]),
         ],
       },
     ],
     related: [],
     pending: [],
-    missing: "Le fonti qui citate non indicano il termine per aggiornare la licenza di pesca dopo una vendita o una successione.",
+    missing:
+      "Dopo una vendita non è verificato che valga ancora il termine di centoventi giorni del decreto del 1995: il modello di domanda che elenca i dati è stato sostituito nel 2012.",
   },
   {
     slug: "subingresso-concessione-acquacoltura",

@@ -100,7 +100,10 @@ const keyFigures = workforce && {
 const hubSlug = territory.layer.level === "HUB" ? territory.layer.hub : undefined;
 const children =
   territory.layer.level === "COUNTRY"
-    ? regionsOf(country)
+    ? // A country searched as one unit lists itself as its only region: that is no area to offer.
+      regionsOf(country).filter(
+        (region, _, all) => all.length > 1 || region.data.resources.length > 0 || region.data.officialName !== territory.data.officialName,
+      )
     : hubSlug === undefined
       ? []
       : regionsOf(country).filter((region) => view(region).layers.some(({ layer }) => layer.level === "HUB" && layer.hub === hubSlug));
