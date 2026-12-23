@@ -64,6 +64,11 @@
       "date": "2026-12-23",
       "by": "CLAUDE (claude-sonnet-5-5)",
       "summary": "Page relue dans un navigateur : elle ne dit pas qui peut demander l’aide à l’installation, seulement qu’elle favorise l’installation des jeunes pêcheurs ; les conditions d’octroi sont dans les DOMO. La fiche le dit maintenant, sans âge ni autre condition inventés."
+    },
+    {
+      "date": "2026-12-23",
+      "by": "CLAUDE (claude-sonnet-5-5)",
+      "summary": "Fiche de critères OS 1.1 (DOMO, version 03 du 14/12/2023) lue : elle fixe les conditions de l’installation des jeunes pêcheurs (40 ans ou moins, 5 ans de métier ou qualification, navire de moins de 12 m immatriculé en Corse). La fiche les reprend, avec la date de la version."
     }
   ]
 }
