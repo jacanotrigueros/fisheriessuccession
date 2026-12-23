@@ -264,7 +264,10 @@
     }
   ],
   "news": [],
-  "limitations": ["This edition does not document sea-fishing boat licences, aquaculture licences or grant schemes for Ireland."],
+  "limitations": [
+    "This edition does not document how an aquaculture licence passes to a buyer.",
+    "The page read on the Young Fisher Scheme does not say whether applications are open now."
+  ],
   "metaTitle": "Ireland: fishing boat and aquaculture licences, boat sales",
   "metaDescription": "Licences for sea-fishing boats, aquaculture and oyster dredging in Ireland, licence points when a boat is sold, and the first vessel grant.",
   "countryContext": {

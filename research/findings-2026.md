@@ -311,7 +311,8 @@ Still open:
 
 What this file does not cover:
 
-- This edition does not document sea-fishing boat licences, aquaculture licences or grant schemes for Ireland.
+- This edition does not document how an aquaculture licence passes to a buyer.
+- The page read on the Young Fisher Scheme does not say whether applications are open now.
 
 ### Italia — country
 
