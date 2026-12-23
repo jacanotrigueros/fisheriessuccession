@@ -3,6 +3,10 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
+## 1.12.2 — 2026-12-23
+
+- Keep Luxembourg search free of the vessel rule and stop calling a fish-farm grant a vessel grant.
+
 ## 1.12.1 — 2026-12-23
 
 - Leave Luxembourg out of the fund's vessel rule, which gives it no allocation.
