@@ -99,8 +99,8 @@
           ]
         },
         {
-          "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticoloDefault/originario?atto.dataPubblicazioneGazzetta=1995-08-31&atto.codiceRedazionale=095A5059&atto.tipoProvvedimento=DECRETO",
-          "title": "Decreto ministeriale 26 luglio 1995 sulle licenze di pesca – Gazzetta Ufficiale",
+          "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=095A5059&art.idArticolo=6&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1995-08-31&art.progressivo=0",
+          "title": "Decreto ministeriale 26 luglio 1995, art. 6 – Gazzetta Ufficiale",
           "consultedOn": "2026-12-23",
           "quotes": [
             "La licenza cessa di avere validita' per:",
@@ -109,18 +109,23 @@
             "di centoventi giorni dal perfezionamento delle procedure",
             "La licenza e' sostituita in caso di:",
             "morte dell'interessato, se persona fisica;",
-            "variazione degli elementi indicati nell'allegato B di cui all'art. 4.",
-            "Nome, cognome ed indirizzo del proprietario/i"
+            "variazione degli elementi indicati nell'allegato B di cui all'art. 4."
           ]
         },
         {
-          "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticoloDefault/originario?atto.dataPubblicazioneGazzetta=2000-03-30&atto.codiceRedazionale=000A3603&atto.tipoProvvedimento=DECRETO",
+          "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=2&art.codiceRedazionale=095A5059&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1995-08-31&art.progressivo=0",
+          "title": "Decreto ministeriale 26 luglio 1995, allegato B – Gazzetta Ufficiale",
+          "consultedOn": "2026-12-23",
+          "quotes": ["Nome, cognome ed indirizzo del proprietario/i"]
+        },
+        {
+          "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=000A3603&art.idArticolo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2000-03-30&art.progressivo=0",
           "title": "Decreto ministeriale 12 gennaio 2000, modifiche al decreto sulle licenze – Gazzetta Ufficiale",
           "consultedOn": "2026-12-23",
           "quotes": ["L'art. 6, punto 1, lettera d), del decreto ministeriale 26 luglio 1995 e' soppresso."]
         },
         {
-          "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2012-05-25&atto.codiceRedazionale=12A05951",
+          "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=12A05951&art.idArticolo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2012-05-25&art.progressivo=0",
           "title": "Decreto ministeriale 26 gennaio 2012 sulle licenze di pesca – Gazzetta Ufficiale",
           "consultedOn": "2026-12-23",
           "quotes": ["l'istanza redatta in conformita' al modello allegato al presente decreto (allegato B)"]
