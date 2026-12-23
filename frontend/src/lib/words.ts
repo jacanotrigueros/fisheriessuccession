@@ -13,7 +13,7 @@ import { asLanguage, type Language } from "./language.ts";
 const EN = {
   adviceEntry: "Find advice",
   needsLead: "Choose a topic to explore the documented resources.",
-  noResourcesDocumented: "Not yet documented",
+  noResourcesDocumented: "No record of this type yet",
   noLocalCoverage: "No resources of its own yet",
   fundingFrameworkOnly: "EU framework · No local calls documented",
   territoriesLead: "Choose a territory to see its local resources and those that also apply from wider areas.",
@@ -398,7 +398,7 @@ const ES = {
   siteName: "FisheriesSuccession",
   adviceEntry: "Buscar asesoramiento",
   needsLead: "Elige un tema para explorar los recursos documentados.",
-  noResourcesDocumented: "Todavía sin recursos documentados",
+  noResourcesDocumented: "Todavía sin recursos de este tipo",
   territoriesLead: "Elige un territorio para ver sus recursos locales y los de otros ámbitos que también se aplican allí.",
   emptyTerritoriesSummary: "Territorios sin recursos propios documentados todavía ({count})",
   searchLanguageHint: "Los nombres y descripciones conservan su idioma original. Prueba también términos en ese idioma.",
@@ -770,7 +770,7 @@ const ES = {
 const PT = {
   adviceEntry: "Encontrar aconselhamento",
   needsLead: "Escolha um tema para consultar os recursos documentados.",
-  noResourcesDocumented: "Ainda sem recursos documentados",
+  noResourcesDocumented: "Ainda sem recursos deste tipo",
   noLocalCoverage: "Ainda sem recursos próprios",
   fundingFrameworkOnly: "Enquadramento da UE · Sem avisos locais documentados",
   territoriesLead: "Escolha um território para ver os recursos locais e os de âmbito mais amplo que também se aplicam.",
@@ -1146,7 +1146,7 @@ const PT = {
 const IT = {
   adviceEntry: "Trovare consulenza",
   needsLead: "Scegli un tema per esplorare le risorse documentate.",
-  noResourcesDocumented: "Nessuna risorsa ancora documentata",
+  noResourcesDocumented: "Ancora nessuna risorsa di questo tipo",
   noLocalCoverage: "Nessuna risorsa locale documentata",
   fundingFrameworkOnly: "Quadro UE · Nessun bando locale documentato",
   territoriesLead: "Scegli un territorio per vedere le sue risorse locali e quelle degli altri ambiti che vi si applicano.",
@@ -1536,7 +1536,7 @@ const IT = {
 const NL = {
   adviceEntry: "Advies vinden",
   needsLead: "Kies een onderwerp om de gedocumenteerde vermeldingen te bekijken.",
-  noResourcesDocumented: "Nog geen vermeldingen opgenomen",
+  noResourcesDocumented: "Nog geen vermelding van dit type",
   noLocalCoverage: "Nog geen eigen bronnen beschreven",
   fundingFrameworkOnly: "EU-kader · Geen lokale openstellingen beschreven",
   territoriesLead: "Kies een gebied om lokale vermeldingen te zien en vermeldingen uit ruimere gebieden die er ook gelden.",
@@ -1925,7 +1925,7 @@ const NL = {
 const DE = {
   adviceEntry: "Beratung finden",
   needsLead: "Wählen Sie ein Thema, um die dokumentierten Angebote zu entdecken.",
-  noResourcesDocumented: "Noch keine Angebote dokumentiert",
+  noResourcesDocumented: "Noch kein Eintrag dieser Art",
   noLocalCoverage: "Noch keine eigenen Angebote erfasst",
   fundingFrameworkOnly: "EU-Förderrahmen · Keine regionalen Aufrufe erfasst",
   territoriesLead: "Wählen Sie ein Gebiet, um seine lokalen Angebote und die dort ebenfalls geltenden überregionalen Angebote zu sehen.",
@@ -2307,7 +2307,7 @@ const DE = {
 const FR = {
   adviceEntry: "Trouver des conseils",
   needsLead: "Choisissez un sujet pour explorer les ressources documentées.",
-  noResourcesDocumented: "Aucune ressource documentée pour le moment",
+  noResourcesDocumented: "Aucune ressource de ce type pour le moment",
   noLocalCoverage: "Aucune ressource propre à ce territoire pour le moment",
   fundingFrameworkOnly: "Cadre européen · Aucun appel local documenté",
   territoriesLead: "Choisissez un territoire pour voir ses ressources locales et celles des échelons supérieurs qui s’y appliquent aussi.",
@@ -2695,7 +2695,7 @@ const FR = {
 const PL = {
   adviceEntry: "Znajdź doradztwo",
   needsLead: "Wybierz temat, aby zobaczyć opisane zasoby.",
-  noResourcesDocumented: "Brak opisanych zasobów",
+  noResourcesDocumented: "Brak zasobów tego rodzaju",
   noLocalCoverage: "Brak udokumentowanych zasobów lokalnych",
   fundingFrameworkOnly: "Zasady UE · Brak udokumentowanych naborów lokalnych",
   territoriesLead: "Wybierz obszar, aby zobaczyć lokalne zasoby i te, które również go obejmują.",
@@ -3089,7 +3089,7 @@ const PL = {
 const FI = {
   adviceEntry: "Etsi neuvontaa",
   needsLead: "Valitse aihe nähdäksesi dokumentoidut resurssit.",
-  noResourcesDocumented: "Ei vielä dokumentoitu",
+  noResourcesDocumented: "Ei vielä tämäntyyppisiä tietoja",
   noLocalCoverage: "Ei vielä omia resursseja",
   fundingFrameworkOnly: "EU:n kehys · Ei dokumentoituja paikallisia hakuja",
   territoriesLead: "Valitse alue nähdäksesi sen omat resurssit ja ne, jotka koskevat sitä laajemmilta alueilta.",
@@ -3466,7 +3466,7 @@ const FI = {
 const EL = {
   adviceEntry: "Βρες συμβουλευτική",
   needsLead: "Διάλεξε ένα θέμα για να δεις τις σχετικές καταχωρίσεις.",
-  noResourcesDocumented: "Δεν υπάρχουν ακόμη καταχωρίσεις",
+  noResourcesDocumented: "Δεν υπάρχει ακόμη καταχώριση αυτού του τύπου",
   noLocalCoverage: "Δεν υπάρχουν ακόμη δικές της καταχωρίσεις",
   fundingFrameworkOnly: "Πλαίσιο της ΕΕ · Δεν έχουν καταγραφεί τοπικές προσκλήσεις",
   territoriesLead: "Διάλεξε μια περιοχή για να δεις τι προσφέρεται εκεί και ποιες ευρύτερες δράσεις την καλύπτουν.",
@@ -3857,7 +3857,7 @@ const EL = {
 const HR = {
   adviceEntry: "Pronađi savjetovanje",
   needsLead: "Odaberi temu i pogledaj dokumentirane resurse.",
-  noResourcesDocumented: "Još nije dokumentirano",
+  noResourcesDocumented: "Još nema zapisa ove vrste",
   noLocalCoverage: "Još nema vlastitih resursa",
   fundingFrameworkOnly: "Okvir EU-a · Nema dokumentiranih lokalnih natječaja",
   territoriesLead: "Odaberi područje i pogledaj lokalne resurse i one sa širih razina koji vrijede i za to područje.",
@@ -4256,7 +4256,7 @@ const HR = {
 const SV = {
   adviceEntry: "Hitta rådgivning",
   needsLead: "Välj ett ämne för att se vilka resurser som finns dokumenterade.",
-  noResourcesDocumented: "Ännu inte dokumenterat",
+  noResourcesDocumented: "Ännu ingen post av det här slaget",
   noLocalCoverage: "Inga lokala resurser dokumenterade ännu",
   fundingFrameworkOnly: "EU:s ramverk · Inga lokala utlysningar dokumenterade",
   territoriesLead:
@@ -4638,7 +4638,7 @@ const SV = {
 const SL = {
   adviceEntry: "Poiščite svetovanje",
   needsLead: "Izberite temo in si oglejte dokumentirane vire.",
-  noResourcesDocumented: "Še ni dokumentirano",
+  noResourcesDocumented: "Zapisa te vrste še ni",
   noLocalCoverage: "Za zdaj brez lastnih virov",
   fundingFrameworkOnly: "Okvir EU · Lokalni razpisi še niso dokumentirani",
   territoriesLead: "Izberite območje in si oglejte njegove lokalne vire ter vire s širših območij, ki veljajo tudi zanj.",
@@ -5047,7 +5047,7 @@ const SL = {
 const DA = {
   adviceEntry: "Find rådgivning",
   needsLead: "Vælg et emne for at se, hvilke ressourcer der er dokumenteret.",
-  noResourcesDocumented: "Endnu ikke dokumenteret",
+  noResourcesDocumented: "Endnu ingen poster af denne type",
   noLocalCoverage: "Ingen lokale ressourcer dokumenteret endnu",
   fundingFrameworkOnly: "EU's ramme · Ingen lokale ansøgningsrunder dokumenteret",
   territoriesLead:
@@ -5432,7 +5432,7 @@ const DA = {
 const ET = {
   adviceEntry: "Leia nõu",
   needsLead: "Vali teema, et näha, millised allikad on dokumenteeritud.",
-  noResourcesDocumented: "Veel dokumenteerimata",
+  noResourcesDocumented: "Seda tüüpi kirjet veel pole",
   noLocalCoverage: "Kohalikke allikaid pole veel dokumenteeritud",
   fundingFrameworkOnly: "ELi raamistik · Kohalikke taotlusvoore pole dokumenteeritud",
   territoriesLead: "Vali piirkond, et näha nii selle enda allikaid kui ka kõrgema tasandi allikaid, mis kehtivad ka seal.",
@@ -5806,7 +5806,7 @@ const ET = {
 const BG = {
   adviceEntry: "Намерете консултация",
   needsLead: "Изберете тема, за да видите какви източници са документирани.",
-  noResourcesDocumented: "Все още не е документирано",
+  noResourcesDocumented: "Все още няма запис от този вид",
   noLocalCoverage: "Все още няма документирани местни източници",
   fundingFrameworkOnly: "Рамка на ЕС · Няма документирани местни покани",
   territoriesLead: "Изберете територия, за да видите нейните източници и тези от по-високите нива, които също важат там.",
@@ -6191,7 +6191,7 @@ const BG = {
 const RO = {
   adviceEntry: "Găsește servicii de consiliere",
   needsLead: "Alege o temă pentru a vedea ce surse sunt documentate.",
-  noResourcesDocumented: "Încă nedocumentat",
+  noResourcesDocumented: "Încă nu există resurse de acest tip",
   noLocalCoverage: "Încă nu există surse locale documentate",
   fundingFrameworkOnly: "Cadrul UE · Nu există apeluri locale documentate",
   territoriesLead: "Alege un teritoriu pentru a vedea sursele proprii și pe cele de la nivelurile superioare care se aplică și acolo.",
@@ -6575,7 +6575,7 @@ const RO = {
 const LV = {
   adviceEntry: "Atrast konsultācijas",
   needsLead: "Izvēlieties tēmu, lai redzētu, kādi avoti ir dokumentēti.",
-  noResourcesDocumented: "Vēl nav dokumentēts",
+  noResourcesDocumented: "Šāda veida ierakstu vēl nav",
   noLocalCoverage: "Vietējie avoti vēl nav dokumentēti",
   fundingFrameworkOnly: "ES satvars · Vietējās pieteikšanās kārtas nav dokumentētas",
   territoriesLead: "Izvēlieties teritoriju, lai redzētu tās avotus un augstāka līmeņa avotus, kas tajā ir spēkā.",
@@ -6959,7 +6959,7 @@ const LV = {
 const LT = {
   adviceEntry: "Rasti konsultacijas",
   needsLead: "Pasirinkite temą ir pamatysite, kokie šaltiniai dokumentuoti.",
-  noResourcesDocumented: "Dar nedokumentuota",
+  noResourcesDocumented: "Šio tipo įrašų dar nėra",
   noLocalCoverage: "Vietos šaltiniai dar nedokumentuoti",
   fundingFrameworkOnly: "ES sistema · Vietos kvietimai nedokumentuoti",
   territoriesLead: "Pasirinkite teritoriją ir pamatysite jos šaltinius bei jai taikomus aukštesnio lygmens šaltinius.",
@@ -7360,7 +7360,7 @@ const LT = {
 const MT = {
   adviceEntry: "Sib parir",
   needsLead: "Agħżel suġġett biex tara liema sorsi huma dokumentati.",
-  noResourcesDocumented: "Għadu mhux dokumentat",
+  noResourcesDocumented: "Għad m’hemmx dħul ta’ dan it-tip",
   noLocalCoverage: "Is-sorsi lokali għadhom mhux dokumentati",
   fundingFrameworkOnly: "Qafas tal-UE · L-ebda sejħa lokali mhi dokumentata",
   territoriesLead: "Agħżel territorju biex tara s-sorsi tiegħu u s-sorsi ta’ livell ogħla li japplikaw fih.",
@@ -7763,7 +7763,7 @@ const MT = {
 const CS = {
   adviceEntry: "Najít poradenství",
   needsLead: "Vyberte téma a uvidíte, jaké zdroje jsou zdokumentovány.",
-  noResourcesDocumented: "Zatím nezdokumentováno",
+  noResourcesDocumented: "Zatím žádný záznam tohoto typu",
   noLocalCoverage: "Zatím nejsou zdokumentovány žádné místní zdroje",
   fundingFrameworkOnly: "Rámec EU · Žádné zdokumentované místní výzvy",
   territoriesLead: "Vyberte území a uvidíte jeho zdroje i zdroje z vyšších úrovní, které tam také platí.",
@@ -8138,7 +8138,7 @@ const CS = {
 const SK = {
   adviceEntry: "Nájsť poradenstvo",
   needsLead: "Vyberte tému a uvidíte, aké zdroje sú zdokumentované.",
-  noResourcesDocumented: "Zatiaľ nezdokumentované",
+  noResourcesDocumented: "Zatiaľ žiadny záznam tohto typu",
   noLocalCoverage: "Zatiaľ nie sú zdokumentované žiadne miestne zdroje",
   fundingFrameworkOnly: "Rámec EÚ · Žiadne zdokumentované miestne výzvy",
   territoriesLead: "Vyberte územie a uvidíte jeho zdroje aj zdroje z vyšších úrovní, ktoré tam tiež platia.",
@@ -8523,7 +8523,7 @@ const SK = {
 const HU = {
   adviceEntry: "Tanácsadás keresése",
   needsLead: "Válasszon témát, és megnézheti, milyen forrásokat dokumentáltunk.",
-  noResourcesDocumented: "Még nincs dokumentálva",
+  noResourcesDocumented: "Egyelőre nincs ilyen típusú forrás",
   noLocalCoverage: "Még nincs dokumentált helyi forrás",
   fundingFrameworkOnly: "Uniós keret · Nincs dokumentált helyi felhívás",
   territoriesLead: "Válasszon területet, hogy lássa az adott terület saját forrásait és az ott is érvényes magasabb szintű forrásokat.",
