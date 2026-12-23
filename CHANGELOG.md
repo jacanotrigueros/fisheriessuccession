@@ -6,6 +6,7 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 ## Unreleased
 
 - Say what the Irish page still lacks, without denying the licences and the aid it already lists.
+- Add short questions, each answered by a record, for taking over in fishing and aquaculture in the 24 countries that had none.
 
 ## 1.13.1 — 2026-12-23
 
