@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "BE",
+    "region": "vlaanderen"
+  },
+  "language": "nl",
+  "updatedOn": "2026-12-23",
+  "context": [
+    "Zeevisserij en aquacultuur zijn gewestelijke bevoegdheden in de gelezen teksten; de drie gewesten zijn de onderzoekseenheden."
+  ],
+  "portals": [
+    {
+      "name": "Agentschap Landbouw en Zeevisserij",
+      "url": "https://lv.vlaanderen.be/visserij",
+      "what": "Visserij, aquacultuur en steunoproepen in Vlaanderen."
+    }
+  ],
+  "openData": [],
+  "queries": [
+    {
+      "id": "be-vlaanderen-vessel",
+      "query": "Vlaanderen visvergunning overdracht vaartuig",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "be-vlaanderen-aquaculture",
+      "query": "Vlaanderen aquacultuur vergunning overname",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "be-vlaanderen-support",
+      "query": "Vlaanderen steun jonge visser aquacultuur",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "be-vlaanderen-training",
+      "query": "Vlaanderen visserij opleiding advies",
+      "kinds": ["TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "be-eerste-verwerving-vissersvaartuig-lead",
+      "name": "Opstartsteun voor jonge reders: eerste verwerving van een vissersvaartuig",
+      "url": "https://www.ejustice.just.fgov.be/cgi/article_body.pl?language=nl&caller=summary&pub_date=23-09-20&numac=2023043124",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "reason": "Eerste lezing van Vlaamse regelgeving en het VLAIO-overzicht.",
+      "foundBy": "be-vlaanderen-vessel",
+      "checkedOn": "2026-12-23",
+      "resourceId": "be-eerste-verwerving-vissersvaartuig"
+    },
+    {
+      "id": "be-fiva-efmzva-steunmogelijkheden-lead",
+      "name": "Steun voor visserij en aquacultuur uit FIVA en EFMZVA",
+      "url": "https://www.vlaio.be/nl/subsidies-financiering/subsidiedatabank/maatregelen/visserij-en-aquacultuursector-steunmogelijkheden-fiva-en-efmzva",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Eerste lezing van Vlaamse regelgeving en het VLAIO-overzicht.",
+      "foundBy": "be-vlaanderen-vessel",
+      "checkedOn": "2026-12-23",
+      "resourceId": "be-fiva-efmzva-steunmogelijkheden"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-23",
+      "by": "CLAUDE (claude-sonnet-5-6)",
+      "summary": "Eerste lezing van Vlaamse regelgeving en het VLAIO-overzicht."
+    }
+  ]
+}

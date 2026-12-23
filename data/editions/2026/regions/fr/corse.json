@@ -5,7 +5,7 @@
   "country": "FR",
   "region": "corse",
   "officialName": "Corse",
-  "published": "2026-12-14",
+  "published": "2026-12-23",
   "summary": "En Corse, le FEAMPA prévoit une aide à l’installation des jeunes pêcheurs, gérée par l’Office de l’Environnement de la Corse. Les ressources nationales et européennes présentées sur cette page s’appliquent aussi.",
   "coverage": {
     "status": "PARTIAL",
@@ -45,6 +45,7 @@
       "metaTitle": "Corse : aide à l’installation des jeunes pêcheurs",
       "metaDescription": "En Corse, le FEAMPA prévoit l’aide à l’acquisition d’un navire d’occasion. Dépôt des dossiers en continu auprès de l’OEC.",
       "whatItOffers": "La page du FEAMPA en Corse indique que le programme favorise l’installation des jeunes pêcheurs, avec une aide à l’acquisition d’un navire d’occasion.",
+      "whoCanUseIt": "Les jeunes pêcheurs qui s’installent : la page présente l’aide à l’acquisition d’un navire d’occasion comme un moyen de favoriser leur installation. Elle ne précise ni l’âge ni les autres conditions ; elle renvoie aux DOMO, les fiches-actions régionales du programme, pour les conditions d’octroi des aides.",
       "howToAccess": "Il n’y avait pas d’appel à projets en cours à la date de lecture : les dossiers se déposent en continu, de manière dématérialisée, sur le portail E-Synergie. Le service instructeur de l’OEC est l’interlocuteur des porteurs de projets.",
       "accessUrl": "https://www.oec.corsica/FEAMPA-Le-Fonds-Europeen-pour-les-Affaires-Maritimes-la-Peche-et-l-Aquaculture_a39.html",
       "targetProfiles": ["NEW_ENTRANT"],
@@ -73,11 +74,12 @@
             "Favoriser l’installation des jeunes pêcheurs (aide à l’acquisition d’un navire d’occasion)",
             "Pas d’Appel à Projets en cours. Dépôt des dossiers en continu.",
             "Portail de dépôt des aides E-Synergie",
-            "Le Service Développement Durable de la Mer de l’OEC, instructeur des projets FEAMPA, est l’interlocuteur de tous les porteurs de projets"
+            "Le Service Développement Durable de la Mer de l’OEC, instructeur des projets FEAMPA, est l’interlocuteur de tous les porteurs de projets",
+            "Les conditions d’octroi des aides sont décrites dans les DOMO (Déclinaison Opérationnelle de Mise en Œuvre)"
           ],
           "verification": {
-            "checkedOn": "2026-12-14",
-            "method": "FETCH"
+            "checkedOn": "2026-12-23",
+            "method": "BROWSER"
           }
         }
       ]

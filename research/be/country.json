@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "COUNTRY",
+    "country": "BE"
+  },
+  "language": "nl",
+  "updatedOn": "2026-12-23",
+  "context": ["Recreatieve visserij valt buiten het onderzoek."],
+  "portals": [
+    {
+      "name": "Agentschap Landbouw en Zeevisserij",
+      "url": "https://lv.vlaanderen.be/visserij",
+      "what": "Visserij, aquacultuur en steunoproepen in Vlaanderen."
+    }
+  ],
+  "openData": [],
+  "queries": [
+    {
+      "id": "be-vessel",
+      "query": "België visvergunning overdracht vaartuig",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "be-aquaculture",
+      "query": "België aquacultuur vergunning overname",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "be-support",
+      "query": "België steun jonge visser aquacultuur",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "be-training",
+      "query": "België visserij opleiding advies",
+      "kinds": ["TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "be-visvergunning-nieuwe-eigenaar-lead",
+      "name": "Visvergunning bij verandering van eigenaar van een vissersvaartuig",
+      "url": "https://codex.vlaanderen.be/PrintDocument.ashx?id=1014219",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Eerste lezing van Vlaamse regelgeving en het VLAIO-overzicht.",
+      "foundBy": "be-vessel",
+      "checkedOn": "2026-12-23",
+      "resourceId": "be-visvergunning-nieuwe-eigenaar"
+    }
+  ],
+  "expectedInstruments": [
+    {
+      "id": "be-expected-1",
+      "name": "Erfopvolging",
+      "lookFor": "Wat er met de visvergunning gebeurt bij overlijden van de eigenaar.",
+      "kinds": ["POLICY"]
+    },
+    {
+      "id": "be-expected-2",
+      "name": "Aquacultuurvergunning",
+      "lookFor": "Vergunningen voor viskwekerijen en hun overdracht.",
+      "kinds": ["POLICY"]
+    },
+    {
+      "id": "be-expected-3",
+      "name": "Wallonië",
+      "lookFor": "Waalse regels en steun voor aquacultuur en binnenvisserij.",
+      "kinds": ["POLICY", "FINANCIAL_SUPPORT"]
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-23",
+      "by": "CLAUDE (claude-sonnet-5-6)",
+      "summary": "Eerste lezing van Vlaamse regelgeving en het VLAIO-overzicht."
+    }
+  ]
+}

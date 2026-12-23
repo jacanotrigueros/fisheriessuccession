@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "COUNTRY",
+    "country": "HU"
+  },
+  "language": "hu",
+  "updatedOn": "2026-12-23",
+  "context": ["A horgászat és a rekreációs halászat nem tartozik a vizsgálat körébe."],
+  "portals": [
+    {
+      "name": "Magyar Halászat",
+      "url": "https://halaszat.kormany.hu/",
+      "what": "Haszonbérleti pályázatok és MAHOP Plusz."
+    }
+  ],
+  "openData": [],
+  "queries": [
+    {
+      "id": "hu-vessel",
+      "query": "Magyarország halgazdálkodási jog átruházás haszonbérlet",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "hu-aquaculture",
+      "query": "Magyarország halastó haltermelő telep átvétel engedély",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "hu-support",
+      "query": "Magyarország fiatal haltermelő támogatás akvakultúra",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "hu-training",
+      "query": "Magyarország halászat képzés tanácsadás",
+      "kinds": ["TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "hu-halgazdalkodasi-jog-haszonberlet-lead",
+      "name": "Az államot megillető halgazdálkodási jog haszonbérlete",
+      "url": "https://njt.jog.gov.hu/jogszabaly/2013-102-00-00",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "A halgazdálkodási törvény és a pályázati portál első olvasása.",
+      "foundBy": "hu-vessel",
+      "checkedOn": "2026-12-23",
+      "resourceId": "hu-halgazdalkodasi-jog-haszonberlet"
+    },
+    {
+      "id": "hu-halaszati-engedely-lead",
+      "name": "Halászati engedély: nem ruházható át",
+      "url": "https://njt.jog.gov.hu/jogszabaly/2013-102-00-00",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "A halgazdálkodási törvény és a pályázati portál első olvasása.",
+      "foundBy": "hu-vessel",
+      "checkedOn": "2026-12-23",
+      "resourceId": "hu-halaszati-engedely"
+    },
+    {
+      "id": "hu-mahop-akvakultura-beruhazas-lead",
+      "name": "MAHOP Plusz-2.1.1-25: akvakultúra beruházás támogatása",
+      "url": "https://www.palyazat.gov.hu/palyazatok/palyazatkereso?program=824f0b53-bfe4-4e38-bd7d-e1c362fd1453&operativProgram=002d40cb-4d47-4048-b95b-a0a58e5a6fee",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "reason": "A halgazdálkodási törvény és a pályázati portál első olvasása.",
+      "foundBy": "hu-vessel",
+      "checkedOn": "2026-12-23",
+      "resourceId": "hu-mahop-akvakultura-beruhazas"
+    }
+  ],
+  "expectedInstruments": [
+    {
+      "id": "hu-expected-1",
+      "name": "Öröklés",
+      "lookFor": "Mi történik a haszonbérlettel vagy engedéllyel a jogosult halálakor.",
+      "kinds": ["POLICY"]
+    },
+    {
+      "id": "hu-expected-2",
+      "name": "Haltermelő telep átvétele",
+      "lookFor": "Vízjogi engedély és regisztráció átruházása.",
+      "kinds": ["POLICY"]
+    },
+    {
+      "id": "hu-expected-3",
+      "name": "Képzés",
+      "lookFor": "Halgazdálkodási szakképzés.",
+      "kinds": ["TRAINING"]
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-23",
+      "by": "CLAUDE (claude-sonnet-5-6)",
+      "summary": "A halgazdálkodási törvény és a pályázati portál első olvasása."
+    }
+  ]
+}

@@ -80,6 +80,21 @@ const CARDS: Record<string, { name: string; offers: string }> = {
     offers:
       "Ir-regolament tal-UE jippermetti li jiġi ffinanzjat l-ewwel akkwist ta’ bastiment tas-sajd jew ta’ parti minnu. L-għajnuna tista’ tingħata permezz ta’ sejħiet nazzjonali jew reġjonali fejn din ir-regola tiġi applikata.",
   },
+  cs: {
+    name: "Podpora EU na první rybářské plavidlo",
+    offers:
+      "Nařízení EU umožňuje financovat první nabytí rybářského plavidla nebo jeho části. Podpora může být poskytována prostřednictvím národních či regionálních výzev tam, kde se toto pravidlo uplatňuje.",
+  },
+  sk: {
+    name: "Podpora EÚ na prvé rybárske plavidlo",
+    offers:
+      "Nariadenie EÚ umožňuje financovať prvé nadobudnutie rybárskeho plavidla alebo jeho časti. Podpora sa môže poskytovať prostredníctvom národných či regionálnych výziev tam, kde sa toto pravidlo uplatňuje.",
+  },
+  hu: {
+    name: "Uniós támogatás az első halászhajóhoz",
+    offers:
+      "Egy uniós rendelet lehetővé teszi a halászhajó teljes vagy részleges tulajdonjogának első alkalommal történő megszerzéséhez nyújtott támogatást. A támogatás nemzeti vagy regionális felhívásokon keresztül nyújtható ott, ahol ezt a szabályt alkalmazzák.",
+  },
   sv: {
     name: "EU-stöd för det första förvärvet av ett fiskefartyg",
     offers:

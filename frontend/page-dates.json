@@ -1,19 +1,27 @@
 {
   "/about/": {
-    "date": "2026-12-22",
-    "text": "a4cbb8f5bc6d874a"
+    "date": "2026-12-23",
+    "text": "9c6a338f73450d58"
+  },
+  "/be/over/": {
+    "date": "2026-12-23",
+    "text": "a3908807a2d04691"
   },
   "/bg/za-proekta/": {
     "date": "2026-12-22",
     "text": "0eba60b2f9c45c72"
   },
+  "/cz/o-projektu/": {
+    "date": "2026-12-23",
+    "text": "b330b4f53fd3d6a4"
+  },
   "/de/projekt/": {
-    "date": "2026-12-22",
-    "text": "06270e7f99b03cf5"
+    "date": "2026-12-23",
+    "text": "cc73429b0b6fe933"
   },
   "/dk/om/": {
-    "date": "2026-12-22",
-    "text": "52b9d781b9097ea1"
+    "date": "2026-12-23",
+    "text": "d44d35806608c804"
   },
   "/ee/projektist/": {
     "date": "2026-12-22",
@@ -28,8 +36,8 @@
     "text": "750ad11e3c94f40f"
   },
   "/es/proyecto/": {
-    "date": "2026-12-22",
-    "text": "48af1a1b498e8e9e"
+    "date": "2026-12-23",
+    "text": "d60cb052d48ec7bc"
   },
   "/es/traspasar-permiso-de-marisqueo/": {
     "date": "2026-12-22",
@@ -48,28 +56,32 @@
     "text": "0a48e0e040279f73"
   },
   "/fi/tietoa/": {
-    "date": "2026-12-22",
-    "text": "37b7b0fe4d5aca65"
+    "date": "2026-12-23",
+    "text": "97de22a2500703f7"
   },
   "/fr/a-propos/": {
-    "date": "2026-12-22",
-    "text": "bfaf95373a3756b8"
+    "date": "2026-12-23",
+    "text": "5feb6fb38d43edbe"
   },
   "/gr/sxetika/": {
-    "date": "2026-12-22",
-    "text": "6d68852bece80485"
+    "date": "2026-12-23",
+    "text": "3e441471c3a2e680"
   },
   "/hr/o-projektu/": {
-    "date": "2026-12-22",
-    "text": "c2be5458de0b8112"
+    "date": "2026-12-23",
+    "text": "dca21edc00cf4a54"
+  },
+  "/hu/a-projektrol/": {
+    "date": "2026-12-23",
+    "text": "4c6ce45422b05ad0"
   },
   "/it/comprare-o-ereditare-un-peschereccio/": {
     "date": "2026-12-22",
     "text": "6a1572ed8051f3d6"
   },
   "/it/progetto/": {
-    "date": "2026-12-22",
-    "text": "cd309e6961e2a3b7"
+    "date": "2026-12-23",
+    "text": "a1bfdcb3dbcad459"
   },
   "/it/subingresso-concessione-acquacoltura/": {
     "date": "2026-12-22",
@@ -80,8 +92,8 @@
     "text": "281c87861bd9f6d3"
   },
   "/lv/par-projektu/": {
-    "date": "2026-12-22",
-    "text": "e70ef591502977cb"
+    "date": "2026-12-23",
+    "text": "7bc4c5bfaf24e8c4"
   },
   "/mt/dwar/": {
     "date": "2026-12-22",
@@ -95,32 +107,32 @@
     "date": "2026-12-22",
     "text": "4032753b1eded015"
   },
-  "/nl/over/": {
-    "date": "2026-12-22",
-    "text": "00eb87613edd242f"
-  },
   "/nl/vissersschip-overnemen/": {
     "date": "2026-12-22",
     "text": "7a19c5baedea47fb"
   },
   "/pl/o-projekcie/": {
-    "date": "2026-12-22",
-    "text": "7f5871f7a84745f2"
+    "date": "2026-12-23",
+    "text": "e8b5280f19d837ce"
   },
   "/pt/sobre/": {
-    "date": "2026-12-22",
-    "text": "c3ecdf339d5a3a00"
+    "date": "2026-12-23",
+    "text": "d44ee8affe35d07e"
   },
   "/ro/despre/": {
     "date": "2026-12-22",
     "text": "566a8cc31a0bbe75"
   },
   "/se/om/": {
-    "date": "2026-12-22",
-    "text": "a244e7d1c4f0ea60"
+    "date": "2026-12-23",
+    "text": "f6ca9ab0b1a3aa70"
   },
   "/si/o-projektu/": {
-    "date": "2026-12-22",
-    "text": "1e448074346c07b0"
+    "date": "2026-12-23",
+    "text": "3093aaf440f736bf"
+  },
+  "/sk/o-projekte/": {
+    "date": "2026-12-23",
+    "text": "f6f8e4bd3ba1fd20"
   }
 }

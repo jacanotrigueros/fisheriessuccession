@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "COUNTRY",
+    "country": "SK"
+  },
+  "language": "sk",
+  "updatedOn": "2026-12-23",
+  "context": ["Rekreačný rybolov je mimo rozsahu."],
+  "portals": [
+    {
+      "name": "Ministerstvo pôdohospodárstva a rozvoja vidieka SR",
+      "url": "https://www.mpsr.sk/rozvoj-vidieka-a-priame-platby-rybne-hospodarstvo/aktualne-vyzvy/47-43-1684",
+      "what": "Výzvy Programu rybné hospodárstvo."
+    }
+  ],
+  "openData": [],
+  "queries": [
+    {
+      "id": "sk-vessel",
+      "query": "Slovensko prevod rybárskeho práva chov rýb",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "sk-aquaculture",
+      "query": "Slovensko prevzatie rybej farmy povolenie",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "sk-support",
+      "query": "Slovensko podpora začínajúci chovateľ rýb akvakultúra",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "sk-training",
+      "query": "Slovensko rybárstvo vzdelávanie poradenstvo",
+      "kinds": ["TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "sk-zakaz-prevodu-rybarskeho-prava-lead",
+      "name": "Pridelený výkon rybárskeho práva sa nesmie previesť",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/2018/216/20220101.html",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Prvé čítanie zákona o rybárstve a stránok ministerstva o programe.",
+      "foundBy": "sk-vessel",
+      "checkedOn": "2026-12-23",
+      "resourceId": "sk-zakaz-prevodu-rybarskeho-prava"
+    },
+    {
+      "id": "sk-hospodarsky-chov-ryb-mala-vodna-nadrz-lead",
+      "name": "Hospodársky chov rýb v malej vodnej nádrži",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/2018/216/20220101.html",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Prvé čítanie zákona o rybárstve a stránok ministerstva o programe.",
+      "foundBy": "sk-vessel",
+      "checkedOn": "2026-12-23",
+      "resourceId": "sk-hospodarsky-chov-ryb-mala-vodna-nadrz"
+    },
+    {
+      "id": "sk-program-rybne-hospodarstvo-lead",
+      "name": "Program rybné hospodárstvo SR 2021 – 2027",
+      "url": "https://www.mpsr.sk/rozvoj-vidieka-a-priame-platby-rybne-hospodarstvo/aktualne-vyzvy/47-43-1684",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Prvé čítanie zákona o rybárstve a stránok ministerstva o programe.",
+      "foundBy": "sk-vessel",
+      "checkedOn": "2026-12-23",
+      "resourceId": "sk-program-rybne-hospodarstvo"
+    }
+  ],
+  "expectedInstruments": [
+    {
+      "id": "sk-expected-1",
+      "name": "Dedenie",
+      "lookFor": "Čo sa s oprávneniami deje pri smrti držiteľa.",
+      "kinds": ["POLICY"]
+    },
+    {
+      "id": "sk-expected-2",
+      "name": "Veterinárna registrácia",
+      "lookFor": "Registrácia chovu a jej zmena pri prevzatí.",
+      "kinds": ["POLICY"]
+    },
+    {
+      "id": "sk-expected-3",
+      "name": "Podpora začínajúcich",
+      "lookFor": "Výzva určená novým chovateľom.",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-23",
+      "by": "CLAUDE (claude-sonnet-5-6)",
+      "summary": "Prvé čítanie zákona o rybárstve a stránok ministerstva o programe."
+    }
+  ]
+}
