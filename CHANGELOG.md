@@ -3,6 +3,11 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
+## 1.12.1 — 2026-12-23
+
+- Leave Luxembourg out of the fund's vessel rule, which gives it no allocation.
+- Word empty need tiles precisely and name the report context group.
+
 ## 1.12.0 — 2026-12-23
 
 - Add Belgium, Czechia, Hungary and Slovakia, completing the 27 Member States: records on the Flemish
