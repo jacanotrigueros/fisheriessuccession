@@ -6,7 +6,7 @@
     "region": "galicia"
   },
   "language": "es",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-23",
   "context": [
     "El camino de quien compra un barco de pesca que ya trabaja en Galicia pasa por la Consellería do Mar: la transmisión del permiso de explotación junto con el barco (PE401E), el traslado de un permiso a otro barco, que es otro mecanismo (PE401C), la ayuda a la primera adquisición (PE119A) y la formación para los títulos.",
     "Las fichas de la sede electrónica están en gallego; se citan en gallego.",
@@ -123,9 +123,9 @@
       "kind": "POLICY",
       "status": "ADMITTED",
       "resourceId": "galicia-permiso-explotacion-cambio-barco",
-      "reason": "Artículo 18 leído en el BOE, cuyo aviso legal permite reutilizar. No se usa ni se enlaza el trámite de la sede, que sigue como NOT_PUBLISHABLE.",
+      "reason": "Artículo 18 leído en el BOE, cuyo aviso legal permite reutilizar. No se usa ni se enlaza el trámite de la sede, que sigue como NOT_PUBLISHABLE. Releído el 23 de diciembre.",
       "foundBy": "galicia-relevo-normas",
-      "checkedOn": "2026-12-15"
+      "checkedOn": "2026-12-23"
     },
     {
       "id": "lead-galicia-permiso-marisqueo-pie",
