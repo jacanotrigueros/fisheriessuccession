@@ -3,7 +3,7 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
-## Unreleased
+## 1.13.1 — 2026-12-23
 
 - Say that the Croatian small coastal fishing permit ends when its holder dies.
 - Present Ireland by everything its page now holds, not only by oyster dredge licences.
