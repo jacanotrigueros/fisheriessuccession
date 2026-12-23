@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "SK",
+    "region": "kosicky"
+  },
+  "language": "sk",
+  "updatedOn": "2026-12-23",
+  "context": ["Samosprávne kraje sú jednotkami výskumu; pravidlá určuje celoštátny zákon."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "sk-kosicky-vessel",
+      "query": "Košický kraj prevod rybárskeho práva chov rýb",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "sk-kosicky-aquaculture",
+      "query": "Košický kraj prevzatie rybej farmy povolenie",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "sk-kosicky-support",
+      "query": "Košický kraj podpora začínajúci chovateľ rýb akvakultúra",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "sk-kosicky-training",
+      "query": "Košický kraj rybárstvo vzdelávanie poradenstvo",
+      "kinds": ["TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-23",
+      "by": "CLAUDE",
+      "summary": "Pripravená geografická štruktúra a dopyty. Miestny zdroj nebol čítaný."
+    }
+  ]
+}

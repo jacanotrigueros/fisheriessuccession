@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "HU",
+    "region": "budapest"
+  },
+  "language": "hu",
+  "updatedOn": "2026-12-23",
+  "context": ["A vármegyék és a főváros a kutatási egységek; a szabályokat országos törvény határozza meg."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "hu-budapest-vessel",
+      "query": "Budapest halgazdálkodási jog átruházás haszonbérlet",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "hu-budapest-aquaculture",
+      "query": "Budapest halastó haltermelő telep átvétel engedély",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "hu-budapest-support",
+      "query": "Budapest fiatal haltermelő támogatás akvakultúra",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "hu-budapest-training",
+      "query": "Budapest halászat képzés tanácsadás",
+      "kinds": ["TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-23",
+      "by": "CLAUDE",
+      "summary": "A területi szerkezet és a keresőkérdések előkészítve. Helyi forrást nem olvastunk."
+    }
+  ]
+}

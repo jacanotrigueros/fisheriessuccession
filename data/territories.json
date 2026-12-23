@@ -645,6 +645,59 @@
         }
       ]
     },
+    "BE": {
+      "name": "België",
+      "lang": "nl",
+      "locale": "nl-BE",
+      "hubLabel": "Gewesten",
+      "leafLevel": "region",
+      "leafLabel": "Gewesten",
+      "sources": [
+        {
+          "url": "https://www.ejustice.just.fgov.be/cgi/article_body.pl?language=nl&caller=summary&pub_date=23-09-20&numac=2023043124",
+          "authority": "Belgisch Staatsblad",
+          "purpose": "De Vlaamse steunregels voor zeevisserij en aquacultuur."
+        }
+      ],
+      "rationale": "Zeevisserij en aquacultuur zijn gewestelijke bevoegdheden in de gelezen teksten; de drie gewesten zijn de onderzoekseenheden.",
+      "hubs": [
+        {
+          "slug": "vlaanderen",
+          "name": "Vlaanderen",
+          "members": ["vlaanderen"]
+        },
+        {
+          "slug": "wallonie",
+          "name": "Wallonië",
+          "members": ["wallonie"]
+        },
+        {
+          "slug": "brussel",
+          "name": "Brussel",
+          "members": ["brussel"]
+        }
+      ],
+      "regions": [
+        {
+          "slug": "vlaanderen",
+          "name": "Vlaanderen",
+          "inPhrase": "in Vlaanderen",
+          "parentHub": "vlaanderen"
+        },
+        {
+          "slug": "wallonie",
+          "name": "Wallonië",
+          "inPhrase": "in Wallonië",
+          "parentHub": "wallonie"
+        },
+        {
+          "slug": "brussel",
+          "name": "Brussel",
+          "inPhrase": "in Brussel",
+          "parentHub": "brussel"
+        }
+      ]
+    },
     "NL": {
       "name": "Nederland",
       "lang": "nl",
@@ -5313,6 +5366,528 @@
           "name": "Παραλίμνι",
           "inPhrase": "στην Επαρχιακή Μονάδα Παραλιμνίου",
           "parentHub": "paralimni"
+        }
+      ]
+    },
+    "CZ": {
+      "name": "Česko",
+      "lang": "cs",
+      "locale": "cs-CZ",
+      "hubLabel": "Kraje",
+      "leafLevel": "region",
+      "leafLabel": "Kraje",
+      "sources": [
+        {
+          "url": "https://e-sbirka.gov.cz/sb/2004/99",
+          "authority": "e-Sbírka",
+          "purpose": "Zákon o rybářství a orgány státní správy rybářství."
+        }
+      ],
+      "rationale": "Kraje jsou zkoumanými jednotkami; pravidla jsou dána celostátním zákonem.",
+      "hubs": [
+        {
+          "slug": "praha",
+          "name": "Hlavní město Praha",
+          "members": ["praha"]
+        },
+        {
+          "slug": "stredocesky",
+          "name": "Středočeský kraj",
+          "members": ["stredocesky"]
+        },
+        {
+          "slug": "jihocesky",
+          "name": "Jihočeský kraj",
+          "members": ["jihocesky"]
+        },
+        {
+          "slug": "plzensky",
+          "name": "Plzeňský kraj",
+          "members": ["plzensky"]
+        },
+        {
+          "slug": "karlovarsky",
+          "name": "Karlovarský kraj",
+          "members": ["karlovarsky"]
+        },
+        {
+          "slug": "ustecky",
+          "name": "Ústecký kraj",
+          "members": ["ustecky"]
+        },
+        {
+          "slug": "liberecky",
+          "name": "Liberecký kraj",
+          "members": ["liberecky"]
+        },
+        {
+          "slug": "kralovehradecky",
+          "name": "Královéhradecký kraj",
+          "members": ["kralovehradecky"]
+        },
+        {
+          "slug": "pardubicky",
+          "name": "Pardubický kraj",
+          "members": ["pardubicky"]
+        },
+        {
+          "slug": "vysocina",
+          "name": "Kraj Vysočina",
+          "members": ["vysocina"]
+        },
+        {
+          "slug": "jihomoravsky",
+          "name": "Jihomoravský kraj",
+          "members": ["jihomoravsky"]
+        },
+        {
+          "slug": "olomoucky",
+          "name": "Olomoucký kraj",
+          "members": ["olomoucky"]
+        },
+        {
+          "slug": "zlinsky",
+          "name": "Zlínský kraj",
+          "members": ["zlinsky"]
+        },
+        {
+          "slug": "moravskoslezsky",
+          "name": "Moravskoslezský kraj",
+          "members": ["moravskoslezsky"]
+        }
+      ],
+      "regions": [
+        {
+          "slug": "praha",
+          "name": "Hlavní město Praha",
+          "inPhrase": "v Praze",
+          "parentHub": "praha"
+        },
+        {
+          "slug": "stredocesky",
+          "name": "Středočeský kraj",
+          "inPhrase": "ve Středočeském kraji",
+          "parentHub": "stredocesky"
+        },
+        {
+          "slug": "jihocesky",
+          "name": "Jihočeský kraj",
+          "inPhrase": "v Jihočeském kraji",
+          "parentHub": "jihocesky"
+        },
+        {
+          "slug": "plzensky",
+          "name": "Plzeňský kraj",
+          "inPhrase": "v Plzeňském kraji",
+          "parentHub": "plzensky"
+        },
+        {
+          "slug": "karlovarsky",
+          "name": "Karlovarský kraj",
+          "inPhrase": "v Karlovarském kraji",
+          "parentHub": "karlovarsky"
+        },
+        {
+          "slug": "ustecky",
+          "name": "Ústecký kraj",
+          "inPhrase": "v Ústeckém kraji",
+          "parentHub": "ustecky"
+        },
+        {
+          "slug": "liberecky",
+          "name": "Liberecký kraj",
+          "inPhrase": "v Libereckém kraji",
+          "parentHub": "liberecky"
+        },
+        {
+          "slug": "kralovehradecky",
+          "name": "Královéhradecký kraj",
+          "inPhrase": "v Královéhradeckém kraji",
+          "parentHub": "kralovehradecky"
+        },
+        {
+          "slug": "pardubicky",
+          "name": "Pardubický kraj",
+          "inPhrase": "v Pardubickém kraji",
+          "parentHub": "pardubicky"
+        },
+        {
+          "slug": "vysocina",
+          "name": "Kraj Vysočina",
+          "inPhrase": "v Kraji Vysočina",
+          "parentHub": "vysocina"
+        },
+        {
+          "slug": "jihomoravsky",
+          "name": "Jihomoravský kraj",
+          "inPhrase": "v Jihomoravském kraji",
+          "parentHub": "jihomoravsky"
+        },
+        {
+          "slug": "olomoucky",
+          "name": "Olomoucký kraj",
+          "inPhrase": "v Olomouckém kraji",
+          "parentHub": "olomoucky"
+        },
+        {
+          "slug": "zlinsky",
+          "name": "Zlínský kraj",
+          "inPhrase": "ve Zlínském kraji",
+          "parentHub": "zlinsky"
+        },
+        {
+          "slug": "moravskoslezsky",
+          "name": "Moravskoslezský kraj",
+          "inPhrase": "v Moravskoslezském kraji",
+          "parentHub": "moravskoslezsky"
+        }
+      ]
+    },
+    "HU": {
+      "name": "Magyarország",
+      "lang": "hu",
+      "locale": "hu-HU",
+      "hubLabel": "Vármegyék",
+      "leafLevel": "county",
+      "leafLabel": "Vármegyék",
+      "sources": [
+        {
+          "url": "https://njt.jog.gov.hu/jogszabaly/2013-102-00-00",
+          "authority": "Nemzeti Jogszabálytár",
+          "purpose": "A halgazdálkodásról szóló törvény."
+        }
+      ],
+      "rationale": "A vármegyék és a főváros a kutatási egységek; a szabályokat országos törvény határozza meg.",
+      "hubs": [
+        {
+          "slug": "budapest",
+          "name": "Budapest",
+          "members": ["budapest"]
+        },
+        {
+          "slug": "bacs-kiskun",
+          "name": "Bács-Kiskun",
+          "members": ["bacs-kiskun"]
+        },
+        {
+          "slug": "baranya",
+          "name": "Baranya",
+          "members": ["baranya"]
+        },
+        {
+          "slug": "bekes",
+          "name": "Békés",
+          "members": ["bekes"]
+        },
+        {
+          "slug": "borsod-abauj-zemplen",
+          "name": "Borsod-Abaúj-Zemplén",
+          "members": ["borsod-abauj-zemplen"]
+        },
+        {
+          "slug": "csongrad-csanad",
+          "name": "Csongrád-Csanád",
+          "members": ["csongrad-csanad"]
+        },
+        {
+          "slug": "fejer",
+          "name": "Fejér",
+          "members": ["fejer"]
+        },
+        {
+          "slug": "gyor-moson-sopron",
+          "name": "Győr-Moson-Sopron",
+          "members": ["gyor-moson-sopron"]
+        },
+        {
+          "slug": "hajdu-bihar",
+          "name": "Hajdú-Bihar",
+          "members": ["hajdu-bihar"]
+        },
+        {
+          "slug": "heves",
+          "name": "Heves",
+          "members": ["heves"]
+        },
+        {
+          "slug": "jasz-nagykun-szolnok",
+          "name": "Jász-Nagykun-Szolnok",
+          "members": ["jasz-nagykun-szolnok"]
+        },
+        {
+          "slug": "komarom-esztergom",
+          "name": "Komárom-Esztergom",
+          "members": ["komarom-esztergom"]
+        },
+        {
+          "slug": "nograd",
+          "name": "Nógrád",
+          "members": ["nograd"]
+        },
+        {
+          "slug": "pest",
+          "name": "Pest",
+          "members": ["pest"]
+        },
+        {
+          "slug": "somogy",
+          "name": "Somogy",
+          "members": ["somogy"]
+        },
+        {
+          "slug": "szabolcs-szatmar-bereg",
+          "name": "Szabolcs-Szatmár-Bereg",
+          "members": ["szabolcs-szatmar-bereg"]
+        },
+        {
+          "slug": "tolna",
+          "name": "Tolna",
+          "members": ["tolna"]
+        },
+        {
+          "slug": "vas",
+          "name": "Vas",
+          "members": ["vas"]
+        },
+        {
+          "slug": "veszprem",
+          "name": "Veszprém",
+          "members": ["veszprem"]
+        },
+        {
+          "slug": "zala",
+          "name": "Zala",
+          "members": ["zala"]
+        }
+      ],
+      "regions": [
+        {
+          "slug": "budapest",
+          "name": "Budapest",
+          "inPhrase": "Budapesten",
+          "parentHub": "budapest"
+        },
+        {
+          "slug": "bacs-kiskun",
+          "name": "Bács-Kiskun",
+          "inPhrase": "Bács-Kiskun vármegyében",
+          "parentHub": "bacs-kiskun"
+        },
+        {
+          "slug": "baranya",
+          "name": "Baranya",
+          "inPhrase": "Baranya vármegyében",
+          "parentHub": "baranya"
+        },
+        {
+          "slug": "bekes",
+          "name": "Békés",
+          "inPhrase": "Békés vármegyében",
+          "parentHub": "bekes"
+        },
+        {
+          "slug": "borsod-abauj-zemplen",
+          "name": "Borsod-Abaúj-Zemplén",
+          "inPhrase": "Borsod-Abaúj-Zemplén vármegyében",
+          "parentHub": "borsod-abauj-zemplen"
+        },
+        {
+          "slug": "csongrad-csanad",
+          "name": "Csongrád-Csanád",
+          "inPhrase": "Csongrád-Csanád vármegyében",
+          "parentHub": "csongrad-csanad"
+        },
+        {
+          "slug": "fejer",
+          "name": "Fejér",
+          "inPhrase": "Fejér vármegyében",
+          "parentHub": "fejer"
+        },
+        {
+          "slug": "gyor-moson-sopron",
+          "name": "Győr-Moson-Sopron",
+          "inPhrase": "Győr-Moson-Sopron vármegyében",
+          "parentHub": "gyor-moson-sopron"
+        },
+        {
+          "slug": "hajdu-bihar",
+          "name": "Hajdú-Bihar",
+          "inPhrase": "Hajdú-Bihar vármegyében",
+          "parentHub": "hajdu-bihar"
+        },
+        {
+          "slug": "heves",
+          "name": "Heves",
+          "inPhrase": "Heves vármegyében",
+          "parentHub": "heves"
+        },
+        {
+          "slug": "jasz-nagykun-szolnok",
+          "name": "Jász-Nagykun-Szolnok",
+          "inPhrase": "Jász-Nagykun-Szolnok vármegyében",
+          "parentHub": "jasz-nagykun-szolnok"
+        },
+        {
+          "slug": "komarom-esztergom",
+          "name": "Komárom-Esztergom",
+          "inPhrase": "Komárom-Esztergom vármegyében",
+          "parentHub": "komarom-esztergom"
+        },
+        {
+          "slug": "nograd",
+          "name": "Nógrád",
+          "inPhrase": "Nógrád vármegyében",
+          "parentHub": "nograd"
+        },
+        {
+          "slug": "pest",
+          "name": "Pest",
+          "inPhrase": "Pest vármegyében",
+          "parentHub": "pest"
+        },
+        {
+          "slug": "somogy",
+          "name": "Somogy",
+          "inPhrase": "Somogy vármegyében",
+          "parentHub": "somogy"
+        },
+        {
+          "slug": "szabolcs-szatmar-bereg",
+          "name": "Szabolcs-Szatmár-Bereg",
+          "inPhrase": "Szabolcs-Szatmár-Bereg vármegyében",
+          "parentHub": "szabolcs-szatmar-bereg"
+        },
+        {
+          "slug": "tolna",
+          "name": "Tolna",
+          "inPhrase": "Tolna vármegyében",
+          "parentHub": "tolna"
+        },
+        {
+          "slug": "vas",
+          "name": "Vas",
+          "inPhrase": "Vas vármegyében",
+          "parentHub": "vas"
+        },
+        {
+          "slug": "veszprem",
+          "name": "Veszprém",
+          "inPhrase": "Veszprém vármegyében",
+          "parentHub": "veszprem"
+        },
+        {
+          "slug": "zala",
+          "name": "Zala",
+          "inPhrase": "Zala vármegyében",
+          "parentHub": "zala"
+        }
+      ]
+    },
+    "SK": {
+      "name": "Slovensko",
+      "lang": "sk",
+      "locale": "sk-SK",
+      "hubLabel": "Kraje",
+      "leafLevel": "region",
+      "leafLabel": "Kraje",
+      "sources": [
+        {
+          "url": "https://static.slov-lex.sk/static/SK/ZZ/2018/216/20220101.html",
+          "authority": "Slov-Lex",
+          "purpose": "Zákon o rybárstve."
+        }
+      ],
+      "rationale": "Samosprávne kraje sú jednotkami výskumu; pravidlá určuje celoštátny zákon.",
+      "hubs": [
+        {
+          "slug": "bratislavsky",
+          "name": "Bratislavský kraj",
+          "members": ["bratislavsky"]
+        },
+        {
+          "slug": "trnavsky",
+          "name": "Trnavský kraj",
+          "members": ["trnavsky"]
+        },
+        {
+          "slug": "trenciansky",
+          "name": "Trenčiansky kraj",
+          "members": ["trenciansky"]
+        },
+        {
+          "slug": "nitriansky",
+          "name": "Nitriansky kraj",
+          "members": ["nitriansky"]
+        },
+        {
+          "slug": "zilinsky",
+          "name": "Žilinský kraj",
+          "members": ["zilinsky"]
+        },
+        {
+          "slug": "banskobystricky",
+          "name": "Banskobystrický kraj",
+          "members": ["banskobystricky"]
+        },
+        {
+          "slug": "presovsky",
+          "name": "Prešovský kraj",
+          "members": ["presovsky"]
+        },
+        {
+          "slug": "kosicky",
+          "name": "Košický kraj",
+          "members": ["kosicky"]
+        }
+      ],
+      "regions": [
+        {
+          "slug": "bratislavsky",
+          "name": "Bratislavský kraj",
+          "inPhrase": "v Bratislavskom kraji",
+          "parentHub": "bratislavsky"
+        },
+        {
+          "slug": "trnavsky",
+          "name": "Trnavský kraj",
+          "inPhrase": "v Trnavskom kraji",
+          "parentHub": "trnavsky"
+        },
+        {
+          "slug": "trenciansky",
+          "name": "Trenčiansky kraj",
+          "inPhrase": "v Trenčianskom kraji",
+          "parentHub": "trenciansky"
+        },
+        {
+          "slug": "nitriansky",
+          "name": "Nitriansky kraj",
+          "inPhrase": "v Nitrianskom kraji",
+          "parentHub": "nitriansky"
+        },
+        {
+          "slug": "zilinsky",
+          "name": "Žilinský kraj",
+          "inPhrase": "v Žilinskom kraji",
+          "parentHub": "zilinsky"
+        },
+        {
+          "slug": "banskobystricky",
+          "name": "Banskobystrický kraj",
+          "inPhrase": "v Banskobystrickom kraji",
+          "parentHub": "banskobystricky"
+        },
+        {
+          "slug": "presovsky",
+          "name": "Prešovský kraj",
+          "inPhrase": "v Prešovskom kraji",
+          "parentHub": "presovsky"
+        },
+        {
+          "slug": "kosicky",
+          "name": "Košický kraj",
+          "inPhrase": "v Košickom kraji",
+          "parentHub": "kosicky"
         }
       ]
     }

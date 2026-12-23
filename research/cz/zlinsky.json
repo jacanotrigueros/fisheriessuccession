@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "CZ",
+    "region": "zlinsky"
+  },
+  "language": "cs",
+  "updatedOn": "2026-12-23",
+  "context": ["Kraje jsou zkoumanými jednotkami; pravidla jsou dána celostátním zákonem."],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "cz-zlinsky-vessel",
+      "query": "Zlínský kraj převod povolení výkonu rybářského práva rybník",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "cz-zlinsky-aquaculture",
+      "query": "Zlínský kraj koupě rybníka akvakultura chovatel",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "cz-zlinsky-support",
+      "query": "Zlínský kraj dotace začínající rybníkář",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "cz-zlinsky-training",
+      "query": "Zlínský kraj rybářství školení poradenství",
+      "kinds": ["TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-23",
+      "by": "CLAUDE",
+      "summary": "Připravena geografická struktura a dotazy. Žádný místní zdroj nebyl čten."
+    }
+  ]
+}

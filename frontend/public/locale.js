@@ -18,6 +18,8 @@ const LOCALES = {
   sl: "sl-SI",
   da: "da-DK",
   et: "et-EE",
+  cs: "cs-CZ",
+  sk: "sk-SK",
   bg: "bg-BG",
   lv: "lv-LV",
   lt: "lt-LT",
@@ -51,9 +53,10 @@ export const formIndex = (value, language, forms = 2) => {
   const locale = localeOf(language);
   const form = new Intl.PluralRules(locale).select(value);
   if (form === "one") return 0;
+  // Czech and Slovak write five and more in their third form, which the rules call other.
   // Slovene has four: 1 vir, 2 vira, 3 viri, 5 virov.
   if (forms > 3) return form === "two" ? 1 : form === "few" ? 2 : 3;
-  const third = form === "many" || (form === "other" && /^(hr|lt|mt)-/.test(locale));
+  const third = form === "many" || (form === "other" && /^(hr|lt|mt|cs|sk)-/.test(locale));
   return forms > 2 && third ? 2 : 1;
 };
 

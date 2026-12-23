@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "country-snapshot",
+  "edition": "2026",
+  "country": "BE",
+  "officialName": "België",
+  "published": "2026-12-23",
+  "summary": "Wat de Vlaamse teksten zeggen over de visvergunning bij verkoop van een vaartuig en over steun voor een eerste vissersvaartuig en aquacultuur in België.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "Op 23 december 2026 zijn Vlaamse regelgeving in de Vlaamse Codex en het Belgisch Staatsblad en een overzicht van VLAIO gelezen. Wallonië, Brussel, federale regels over de registratie van vaartuigen, erfopvolging en opleiding zijn niet onderzocht.",
+    "methods": [
+      {
+        "method": "KNOWN_SOURCE",
+        "detail": "https://codex.vlaanderen.be/PrintDocument.ashx?id=1014219"
+      },
+      {
+        "method": "KNOWN_SOURCE",
+        "detail": "https://www.ejustice.just.fgov.be/cgi/article_body.pl?language=nl&caller=summary&pub_date=23-09-20&numac=2023043124"
+      },
+      {
+        "method": "KNOWN_SOURCE",
+        "detail": "https://www.vlaio.be/nl/subsidies-financiering/subsidiedatabank/maatregelen/visserij-en-aquacultuursector-steunmogelijkheden-fiva-en-efmzva"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "nl",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "claude-be",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-23",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "be-visvergunning-nieuwe-eigenaar",
+      "generatorId": "claude-be",
+      "name": "Visvergunning bij verandering van eigenaar van een vissersvaartuig",
+      "metaTitle": "Vlaanderen: visvergunning bij verkoop van een vaartuig",
+      "metaDescription": "Bij verandering van eigenaar levert de verkoper de visvergunning in en verkrijgt de koper, onder voorwaarden, een nieuwe vergunning.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Vlaamse overheid",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Verandert een vissersvaartuig met een visvergunning van eigenaar, dan moet de verkoper de vergunning inleveren bij de bevoegde entiteit. De koper verkrijgt daar een nieuwe visvergunning, met behoud van de toepassing van de voorwaarden van het besluit.",
+      "whoCanUseIt": "Eigenaars van een vissersvaartuig: natuurlijke personen die rijksinwoner zijn, of binnenlandse vennootschappen waarvan de bestuurders of zaakvoerders actief zijn in de visserij en rijksinwoner zijn.",
+      "howToAccess": "De verkoper levert de vergunning in bij de bevoegde entiteit. Vraag vóór de aankoop aan de bevoegde entiteit welke voorwaarden voor de koper gelden.",
+      "accessUrl": "https://codex.vlaanderen.be/PrintDocument.ashx?id=1014219",
+      "languages": ["nl"],
+      "calls": [],
+      "notes": "De aankoop van een vaartuig draagt de vergunning niet vanzelf over: de koper verkrijgt een nieuwe vergunning onder de voorwaarden van het besluit. Alleen de vermelde artikelen zijn gelezen. Het is een Vlaams besluit over de vergunningen van de Belgische vissersvloot.",
+      "sources": [
+        {
+          "url": "https://codex.vlaanderen.be/PrintDocument.ashx?id=1014219",
+          "title": "Besluit van de Vlaamse Regering van 16 december 2005 tot de instelling van een visvergunning, artikelen 3 en 4 - Vlaamse Codex",
+          "consultedOn": "2026-12-23",
+          "quotes": [
+            "Bij verandering van eigenaar van het vissersvaartuig waarvoor een visvergunning werd uitgereikt, moet de verkoper de visvergunning bij de bevoegde entiteit inleveren.",
+            "verkrijgt de koper een nieuwe visvergunning bij de bevoegde entiteit",
+            "De rechthebbende natuurlijke persoon moet vanaf het ogenblik van aanvraag tot het verkrijgen van een visvergunning een rijksinwoner zijn",
+            "de bestuurders of zaakvoerders van een vennootschap moeten actief zijn in de visserij en rijksinwoner zijn",
+            "het vermogen dat is vermeld in de « Officiële lijst der Belgische vissersvaartuigen »"
+          ]
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "limitations": [
+    "De gevonden regels gelden voor de Vlaamse zeevisserij en aquacultuur; voor Wallonië en Brussel zijn geen bronnen gelezen.",
+    "Wat bij overlijden van de eigenaar met de visvergunning gebeurt, is niet nagegaan.",
+    "Er is geen adviesdienst voor overname gedocumenteerd."
+  ],
+  "metaTitle": "België: visvergunning en steun voor vissers",
+  "metaDescription": "Visvergunning bij verkoop van een vaartuig en steun voor een eerste vissersvaartuig in Vlaanderen, met officiële bronnen.",
+  "countryContext": {
+    "consultedOn": "2026-12-23",
+    "fleet": {
+      "year": 2025,
+      "vessels": 61,
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_fleet_alt?lang=en&time=2025&unit=NR&tonnage=TOTAL&length=TOTAL&age=TOTAL&geo=BE"
+    },
+    "aquaculture": {
+      "year": 2024,
+      "tonnes": 253,
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_aq2a?lang=en&time=2024&unit=TLW&fishreg=0&species=F00&aquaenv=TOTAL&aquameth=TOTAL&geo=BE",
+      "europe": {
+        "year": 2024,
+        "tonnes": 1009334,
+        "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_aq2a?lang=en&time=2024&unit=TLW&fishreg=0&species=F00&aquaenv=TOTAL&aquameth=TOTAL&geo=EU27_2020",
+        "flag": "IMPUTED"
+      }
+    }
+  }
+}

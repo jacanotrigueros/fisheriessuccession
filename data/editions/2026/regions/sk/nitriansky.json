@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "regional-snapshot",
+  "edition": "2026",
+  "country": "SK",
+  "region": "nitriansky",
+  "officialName": "Nitriansky kraj",
+  "published": "2026-12-23",
+  "summary": "Zdroje špecifické pre územie Nitriansky kraj ešte neboli čítané. Pozrite si informácie pre celé Slovensko.",
+  "coverage": {
+    "status": "NOT_STARTED",
+    "note": "Pre toto územie ešte neprebehol výskum.",
+    "methods": []
+  },
+  "metadata": {
+    "language": "sk",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "catalogue",
+        "tool": "OTHER",
+        "model": "Territorial catalogue",
+        "promptVersion": "1.0.0"
+      }
+    ]
+  },
+  "resources": [],
+  "news": [],
+  "limitations": []
+}

@@ -5,6 +5,9 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 
 ## Unreleased
 
+- Add Belgium, Czechia, Hungary and Slovakia, completing the 27 Member States: records on the Flemish
+  fishing licence and first-vessel support, on fishing rights and pond farming, and on aquaculture
+  funding, read on 23 December 2026.
 - Add Latvia's support for the first acquisition of a fishing vessel, linked to the European measure it applies.
 
 ## 1.11.0 — 2026-12-23

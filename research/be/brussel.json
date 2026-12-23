@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "1.0.0",
+  "territory": {
+    "level": "REGION",
+    "country": "BE",
+    "region": "brussel"
+  },
+  "language": "nl",
+  "updatedOn": "2026-12-23",
+  "context": [
+    "Zeevisserij en aquacultuur zijn gewestelijke bevoegdheden in de gelezen teksten; de drie gewesten zijn de onderzoekseenheden."
+  ],
+  "portals": [],
+  "openData": [],
+  "queries": [
+    {
+      "id": "be-brussel-vessel",
+      "query": "Brussel visvergunning overdracht vaartuig",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "be-brussel-aquaculture",
+      "query": "Brussel aquacultuur vergunning overname",
+      "kinds": ["POLICY", "ADVICE"]
+    },
+    {
+      "id": "be-brussel-support",
+      "query": "Brussel steun jonge visser aquacultuur",
+      "kinds": ["FINANCIAL_SUPPORT"]
+    },
+    {
+      "id": "be-brussel-training",
+      "query": "Brussel visserij opleiding advies",
+      "kinds": ["TRAINING", "ADVICE"]
+    }
+  ],
+  "leads": [],
+  "log": [
+    {
+      "date": "2026-12-23",
+      "by": "CLAUDE",
+      "summary": "Geografische structuur en zoekvragen voorbereid. Geen lokale bron gelezen."
+    }
+  ]
+}
