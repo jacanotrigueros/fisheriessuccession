@@ -12,7 +12,7 @@ export const dkGuide = build("DK", "da", [
         ask: [
           ["Bortfalder fiskerilicensen, når fartøjet skifter ejer?", "dk-fiskerilicens-ejerskifte"],
           ["Hvornår skal ejerskiftet meddeles?", "dk-fiskerilicens-ejerskifte", "howToAccess"],
-          ["Hvordan overdrages kvoteandele?", "dk-overdragelse-kvoteandele"],
+          ["Hvor er skemaerne til overdragelse af kvoteandele?", "dk-overdragelse-kvoteandele"],
           ["Følger kvoterne med fartøjet?", "dk-overdragelse-kvoteandele", "notes"],
           ["Hvor anmeldes ejerskiftet af skibet?", "dk-ejerskifte-skibsregistret"],
         ],
@@ -29,7 +29,7 @@ export const dkGuide = build("DK", "da", [
         ask: [
           ["Kan nye fiskere låne kvoter?", "dk-foerstegangsetablerede-laanekvoter"],
           ["Hvornår skal der søges om lånekvoter?", "dk-foerstegangsetablerede-laanekvoter", "howToAccess"],
-          ["Skal en akvakulturvirksomhed godkendes?", "dk-godkendelse-akvakulturvirksomhed"],
+          ["Skal en akvakulturvirksomhed godkendes?", "dk-godkendelse-akvakulturvirksomhed", "howToAccess"],
           ["Kan godkendelsen overdrages til en ny ejer?", "dk-godkendelse-akvakulturvirksomhed", "notes"],
         ],
       },
