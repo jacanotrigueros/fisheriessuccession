@@ -113,7 +113,9 @@ export async function createEngine({ bundles, languages, importModule = (url) =>
       // "any", not a bare list: a list asks for a record that carries every value at once.
       // The index only identifies candidates with a closing date. It never freezes an opening state.
       if (openOn) indexedFilters.datedCall = ["YES"];
-      const any = Object.fromEntries(Object.entries(indexedFilters).map(([facet, values]) => [facet, { any: values }]));
+      const any = Object.fromEntries(
+        Object.entries(indexedFilters).map(([facet, values]) => [facet, facet === "except" ? { none: values } : { any: values }]),
+      );
       // With no words there is no relevance to rank by: every bundle lists its records in catalogue order and
       // the bundles follow each other in the scope's order, the European layer's first — the same order as
       // the list the page carries for readers without JavaScript (lib/catalogue-order.ts).

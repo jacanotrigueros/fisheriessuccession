@@ -33,8 +33,12 @@ export const isAppliedFor = (resource: Resource): boolean => APPLIED_FOR.has(res
 export const isPdf = (resource: Resource): boolean =>
   resource.accessFormat === "PDF" || new URL(resource.accessUrl).pathname.toLowerCase().endsWith(".pdf");
 
+/** A grant for setting up a fish farm is a first establishment too, and it is not about a vessel. */
+const AQUACULTURE = /aquacult|aquakult|acquacolt|akvakult/iu;
+
 /** Only a documented first-vessel grant gets the prominent territory link. */
 export const isFirstEstablishmentAid = (resource: Resource): boolean =>
+  !AQUACULTURE.test(`${resource.id} ${resource.name}`) &&
   resource.kind === "FINANCIAL_SUPPORT" &&
   resource.instrumentType === "GRANT" &&
   ((resource.purposes ?? []) as readonly string[]).includes("FIRST_ESTABLISHMENT");

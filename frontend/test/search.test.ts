@@ -199,7 +199,12 @@ test("a shareable open-calls filter is separate from resource status and respect
   const state = stateFromQuery("?q=tierra&openCalls=OPEN&openCalls=invalid&status=ACTIVE&territory=FR/bretagne", "ES");
   assert.deepEqual(state, { q: "tierra", selected: { openCalls: ["OPEN"], status: ["ACTIVE"] } });
   assert.equal(queryFromState(state, "ES"), "?q=tierra&status=ACTIVE&openCalls=OPEN");
-  assert.deepEqual(effectiveFilters(state.selected, "ES", ["EU"]), { status: ["ACTIVE"], openCalls: ["OPEN"], country: ["ES", "EU"] });
+  assert.deepEqual(effectiveFilters(state.selected, "ES", ["EU"]), {
+    status: ["ACTIVE"],
+    openCalls: ["OPEN"],
+    country: ["ES", "EU"],
+    except: ["ES"],
+  });
 });
 
 test("every search scope renders a translated open-calls control and a dedicated way to remove it", () => {

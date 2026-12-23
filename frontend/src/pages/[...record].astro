@@ -500,6 +500,9 @@ const guides = guidesFor(resource.id);
     {(resource.targetProfiles ?? []).map((profile) => (
       <span hidden data-pagefind-filter={`profile:${profile}`} />
     ))}
+    {(resource.scope.except ?? []).map((name) => (
+      <span hidden data-pagefind-filter={`except:${name}`} />
+    ))}
     {reaches.map((leaf) => (
       <span hidden data-pagefind-filter={`territory:${leaf}`} />
     ))}
