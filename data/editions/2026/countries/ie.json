@@ -5,10 +5,10 @@
   "country": "IE",
   "officialName": "Ireland",
   "published": "2026-12-23",
-  "summary": "Find out how commercial oyster dredge licences are applied for in Ireland: the official form, the fee and the deadline of the 2027 round.",
+  "summary": "Find out which licences a fishing boat or an aquaculture site needs in Ireland, what the seller of a boat must tell the buyer about licence points, and what is published on the grant for a first fishing vessel.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "On 15 December 2026 the Inland Fisheries Ireland page on oyster dredge licences was checked. Sea-fishing boat licences, aquaculture licences and grant schemes for Ireland are not documented in this edition.",
+    "note": "On 23 December 2026 the pages of the Department of Agriculture, Food and the Marine on sea-fishing boat licences, aquaculture licences and the launch of the Young Fisher Scheme were checked, together with the Inland Fisheries Ireland page on oyster dredge licences. How an aquaculture licence passes to a buyer is not documented in this edition.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
@@ -265,8 +265,8 @@
   ],
   "news": [],
   "limitations": ["This edition does not document sea-fishing boat licences, aquaculture licences or grant schemes for Ireland."],
-  "metaTitle": "Ireland: oyster dredge licences for commercial fishers",
-  "metaDescription": "How to apply to Inland Fisheries Ireland for an oyster dredge licence: the official form, the €94 fee and the deadline of the 2027 round.",
+  "metaTitle": "Ireland: fishing boat and aquaculture licences, boat sales",
+  "metaDescription": "Licences for sea-fishing boats, aquaculture and oyster dredging in Ireland, licence points when a boat is sold, and the first vessel grant.",
   "countryContext": {
     "consultedOn": "2026-12-05",
     "workforce": {
