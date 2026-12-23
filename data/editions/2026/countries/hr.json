@@ -4,11 +4,11 @@
   "edition": "2026",
   "country": "HR",
   "officialName": "Hrvatska",
-  "published": "2026-12-06",
+  "published": "2026-12-23",
   "summary": "Ovdje ćeš pronaći potporu za mlade ribare pri prvoj kupnji ribarskog plovila, pravila o prijenosu povlastice za gospodarski ribolov na moru kad se plovilo proda, daruje ili naslijedi te kako se dobiva povlastica za gospodarski ribolov u kopnenim vodama.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Dana 6. prosinca 2026. pročitani su propisi i natječaji objavljeni u Narodnim novinama. Službeni tekstovi nisu zaštićeni autorskim pravom kada su objavljeni radi službenog informiranja javnosti, pa se ovdje citiraju. Županijske potpore, dozvole za akvakulturu i osposobljavanje još nisu dokumentirani.",
+    "note": "Dana 6. prosinca 2026. pročitani su propisi i natječaji objavljeni u Narodnim novinama. Službeni tekstovi nisu zaštićeni autorskim pravom kada su objavljeni radi službenog informiranja javnosti, pa se ovdje citiraju. Županijske potpore, dozvole za akvakulturu i osposobljavanje još nisu dokumentirani. Zakon o morskom ribarstvu i pravilnik o povlastici za prijenos plovila pročitani su 23. prosinca 2026.",
     "methods": [
       {
         "method": "OFFICIAL_GAZETTE",
@@ -128,9 +128,9 @@
       },
       "operator": "Ministarstvo poljoprivrede, šumarstva i ribarstva",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Pravilnik dopušta prijenos povlastice u cijelosti na novog vlasnika kad se plovilo s povlasticom kupi, daruje ili naslijedi. Prijenos nije automatski: povlastica bivšeg vlasnika ukida se na njegov zahtjev, a novom vlasniku izdaje se na njegov zahtjev, s pravima na iste ribolovne alate i ribolovne zone.",
-      "whoCanUseIt": "Novi vlasnik ribarskog plovila s povlasticom nakon kupoprodaje, darovanja ili nasljeđivanja, i bivši vlasnik koji plovilo prenosi.",
-      "howToAccess": "Prijenos se provodi na zahtjev: povlastica izdana bivšem vlasniku ukida se na njegov zahtjev, a novom vlasniku istog plovila izdaje se povlastica na njegov zahtjev.",
+      "whatItOffers": "Povlastica se može zajedno s plovilom prenijeti prodajom, nasljeđivanjem ili darovanjem; darovanjem samo bračnom drugu, djeci, roditeljima ili unucima. Prijenos nije automatski: povlastica bivšeg vlasnika ukida se na njegov zahtjev, a novom vlasniku izdaje se na njegov zahtjev, s pravima na iste ribolovne alate i ribolovne zone. Sve navedeno ne vrijedi za povlasticu za mali obalni ribolov: ona je neprenosiva.",
+      "whoCanUseIt": "Novi vlasnik ribarskog plovila s povlasticom nakon kupoprodaje, nasljeđivanja ili darovanja unutar navedenog kruga obitelji, i bivši vlasnik koji plovilo prenosi.",
+      "howToAccess": "Prijenos se provodi na zahtjev; kod nasljeđivanja prilaže se pravomoćno rješenje o nasljeđivanju plovila. Ako umre fizička osoba koja je vlasnik plovila, ministarstvo po službenoj dužnosti pohranjuje povlasticu, na najviše dvije godine; rok se može produžiti u slučaju havarije ili više sile. Preuzima se na zahtjev vlasnika plovila kad prestanu razlozi pohrane, uz sve uvjete kao za izdavanje.",
       "accessUrl": "https://narodne-novine.nn.hr/clanci/sluzbeni/2017_11_116_2682.html",
       "targetProfiles": ["SUCCESSOR", "TRANSFEROR"],
       "languages": ["hr"],
@@ -138,6 +138,14 @@
         {
           "title": "Pravilnik o povlastici za obavljanje gospodarskog ribolova na moru i Registru povlastica",
           "sourceUrl": "https://narodne-novine.nn.hr/clanci/sluzbeni/2017_11_116_2682.html"
+        },
+        {
+          "title": "Zakon o morskom ribarstvu",
+          "sourceUrl": "https://narodne-novine.nn.hr/clanci/sluzbeni/2017_06_62_1429.html"
+        },
+        {
+          "title": "Zakon o izmjenama i dopunama Zakona o morskom ribarstvu",
+          "sourceUrl": "https://narodne-novine.nn.hr/clanci/sluzbeni/2019_02_14_282.html"
         }
       ],
       "calls": [],
@@ -146,14 +154,16 @@
         {
           "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2017_11_116_2682.html",
           "title": "Pravilnik o povlastici za obavljanje gospodarskog ribolova na moru i Registru povlastica",
-          "consultedOn": "2026-12-06",
+          "consultedOn": "2026-12-23",
           "quotes": [
             "Pravilnik o povlastici za obavljanje gospodarskog ribolova na moru i Registru povlastica NN 116/2017 (24.11.2017.)",
             "uvjeti pod kojima je moguće prenijeti povlasticu u cijelosti s jednog vlasnika plovila na drugog vlasnika plovila odnosno s jednog plovila na drugo plovilo",
             "1. prijenos povlastice na novog vlasnika radi kupoprodaje, darovanja ili nasljeđivanja plovila s povlasticom",
             "Prijenos povlastice u cijelosti u slučajevima iz stavka 1. točke 1. ovoga članka izvršit će se ukidanjem povlastice izdane bivšem vlasniku plovila na njegov zahtjev i izdavanjem povlastice novom vlasniku istog plovila na njegov zahtjev, s pravima na iste ribolovne alate i ribolovne zone iz ukinute povlastice.",
             "Prijenos jedne ili više povlastica iz stavka 1. točke 2. ovoga članka dozvoljen je samo ukoliko se odnosi na povlastice temeljem koje je obavljan ribolov najmanje 150 dana u razdoblju od prethodnih pet kalendarskih godina",
-            "Registar povlastica vodi se u elektroničkom obliku u bazi podataka Ministarstva"
+            "Registar povlastica vodi se u elektroničkom obliku u bazi podataka Ministarstva",
+            "darovanja plovila upisanog u povlasticu od strane bivšeg vlasnika bračnom drugu, djeci, roditeljima ili unucima",
+            "pravomoćno rješenje o nasljeđivanju plovila ukoliko se radi o nasljeđivanju"
           ]
         },
         {
@@ -170,6 +180,28 @@
             "NN 38/2019 (12.4.2019.)",
             "(»Narodne novine«, br. 116/17, 29/18 i 75/18) članak 10. mijenja se i glasi",
             "Prijenos prava na upis pojedinačnih ribolovnih alata ili ribolovne ronilačke opreme i pripadajućih ribolovnih zona iz jedne povlastice u drugu povlasticu vrši se temeljem zahtjeva vlasnika plovila"
+          ]
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2017_06_62_1429.html",
+          "title": "Zakon o morskom ribarstvu",
+          "consultedOn": "2026-12-23",
+          "quotes": [
+            "Zakon o morskom ribarstvu",
+            "u cijelosti, zajedno s plovilom koje je u nju upisano, može biti prenesena na drugu osobu prodajom, nasljeđivanjem ili darovanjem plovila",
+            "Povlastica za mali obalni ribolov je neprenosiva."
+          ]
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2019_02_14_282.html",
+          "title": "Zakon o izmjenama i dopunama Zakona o morskom ribarstvu",
+          "consultedOn": "2026-12-23",
+          "quotes": [
+            "Zakon o izmjenama i dopunama Zakona o morskom ribarstvu",
+            "u slučaju smrti fizičke osobe vlasnika plovila",
+            "na rok od najviše dvije godine te se rok pohrane može dodatno produžiti u slučaju havarije ili više sile",
+            "može se preuzeti na zahtjev vlasnika plovila nakon što isteknu razlozi za njezinu pohranu",
+            "Prilikom preuzimanja povlastice za obavljanje gospodarskog ribolova na moru moraju biti ispunjeni svi uvjeti kao i za izdavanje povlastice."
           ]
         }
       ]
