@@ -4,7 +4,7 @@ import { build } from "./build.ts";
 export const deGuide = build("DE", "de", [
   {
     slug: "betrieb-in-fischerei-oder-aquakultur-uebernehmen",
-    title: "Einen Fischerei- oder Aquakulturbetrieb übernehmen",
+    title: "Fischerei oder Aquakultur übernehmen",
     hint: "Wasserrecht und Förderung der Länder",
     about:
       "Was bei der Übernahme mit der wasserrechtlichen Erlaubnis geschieht und wer die Förderung der Länder für den Einstieg beantragen kann.",
