@@ -149,15 +149,15 @@
       "whatItOffers": "Chi assume l’esercizio di una nave deve fare prima la dichiarazione di armatore all’ufficio di iscrizione della nave o del galleggiante. Se l’armatore non provvede, la dichiarazione può farla il proprietario.",
       "whoCanUseIt": "Chi assume l’esercizio della nave, o il proprietario se l’armatore non provvede.",
       "howToAccess": "Presenta la dichiarazione all’ufficio di iscrizione prima di assumere l’esercizio.",
-      "accessUrl": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-30;327~art265",
+      "accessUrl": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-30;327:1~art265",
       "targetProfiles": ["SUCCESSOR", "NEW_ENTRANT"],
       "languages": ["it"],
       "notes": "La dichiarazione di armatore non è la licenza di pesca.",
       "sources": [
         {
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-30;327~art265",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-30;327:1~art265",
           "title": "Codice della navigazione art. 265 – Normattiva (testo non ufficiale e gratuito)",
-          "consultedOn": "2026-12-22",
+          "consultedOn": "2026-12-23",
           "quotes": [
             "Chi assume l'esercizio di una nave deve preventivamente fare dichiarazione di armatore all'ufficio di iscrizione della nave o del galleggiante.",
             "se l'armatore non vi provvede, la dichiarazione può essere fatta dal proprietario"
@@ -181,15 +181,15 @@
       "whatItOffers": "La vendita e gli altri atti che trasferiscono la proprietà di una nave si rendono pubblici con la trascrizione: per le navi maggiori nella matricola, con annotazione sull’atto di nazionalità; per le navi minori nei registri di iscrizione.",
       "whoCanUseIt": "Chi compra o eredita una nave o una sua quota.",
       "howToAccess": "La richiesta di trascrizione si presenta all’ufficio di iscrizione della nave. Per le navi maggiori si può presentare anche all’ufficio marittimo o consolare del porto in cui si trova la nave.",
-      "accessUrl": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-30;327~art250",
+      "accessUrl": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-30;327:1~art250",
       "targetProfiles": ["SUCCESSOR", "TRANSFEROR", "NEW_ENTRANT"],
       "languages": ["it"],
       "notes": "Per trascrivere un acquisto a causa di morte si consegnano all’ufficio i documenti richiesti dagli articoli 2660, 2661 e 2662 del codice civile, secondo il caso.",
       "sources": [
         {
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-30;327~art250",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-30;327:1~art250",
           "title": "Codice della navigazione art. 250 – Normattiva (testo non ufficiale e gratuito)",
-          "consultedOn": "2026-12-22",
+          "consultedOn": "2026-12-23",
           "quotes": [
             "gli atti costitutivi, traslativi o estintivi di proprietà o di altri diritti reali su navi sono resi pubblici",
             "quando concernono navi minori o galleggianti, o loro carati, mediante trascrizione nei rispettivi registri di iscrizione",
@@ -197,18 +197,18 @@
           ]
         },
         {
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-30;327~art251",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-30;327:1~art251",
           "title": "Codice della navigazione art. 251 – Normattiva (testo non ufficiale e gratuito)",
-          "consultedOn": "2026-12-22",
+          "consultedOn": "2026-12-23",
           "quotes": [
             "La pubblicità deve essere richiesta all'ufficio d'iscrizione della nave o del galleggiante.",
             "la pubblicità può essere richiesta all'ufficio marittimo o consolare del porto nel quale la nave si trova"
           ]
         },
         {
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-30;327~art254",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-30;327:1~art254",
           "title": "Codice della navigazione art. 254 – Normattiva (testo non ufficiale e gratuito)",
-          "consultedOn": "2026-12-22",
+          "consultedOn": "2026-12-23",
           "quotes": [
             "Chi domanda la pubblicità di un acquisto a causa di morte deve consegnare all'ufficio competente i documenti",
             "deve consegnare all'ufficio competente i documenti rispettivamente richiesti dagli articoli 2660, 2661, 2662 del codice civile"
@@ -232,15 +232,15 @@
       "whatItOffers": "Se il concessionario muore, gli eredi subentrano nel godimento della concessione, ma devono chiederne la conferma entro sei mesi, sotto pena di decadenza. Se l’amministrazione non ritiene di confermarli per ragioni di idoneità tecnica o economica, si applicano le norme sulla revoca.",
       "whoCanUseIt": "Titolari di concessioni del demanio marittimo, i loro eredi e chi compra le opere o gli impianti costruiti dal concessionario.",
       "howToAccess": "Il concessionario che intende farsi sostituire da un altro nel godimento della concessione deve chiedere l’autorizzazione dell’autorità concedente.",
-      "accessUrl": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-30;327~art46",
+      "accessUrl": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-30;327:1~art46",
       "targetProfiles": ["SUCCESSOR", "TRANSFEROR", "NEW_ENTRANT"],
       "languages": ["it"],
       "notes": "Chi compra le opere o gli impianti costruiti sul demanio non subentra nella concessione senza l’autorizzazione dell’autorità concedente.",
       "sources": [
         {
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-30;327~art46",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-30;327:1~art46",
           "title": "Codice della navigazione art. 46 – Normattiva (testo non ufficiale e gratuito)",
-          "consultedOn": "2026-12-22",
+          "consultedOn": "2026-12-23",
           "quotes": [
             "In caso di morte del concessionario gli eredi subentrano nel godimento della concessione, ma devono chiederne la conferma entro sei mesi, sotto pena di decadenza.",
             "quando il concessionario intende sostituire altri nel godimento della concessione deve chiedere l'autorizzazione dell'autorità concedente",
