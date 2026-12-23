@@ -3,6 +3,14 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
+## 1.13.1 — 2026-12-23
+
+- Say that the Croatian small coastal fishing permit ends when its holder dies.
+- Present Ireland by everything its page now holds, not only by oyster dredge licences.
+- Date the end of the 2026 Basque first vessel call as its own page does, 2 November.
+- Give one answer about each period: the state read on the day no longer stays as "Open" under a deadline that has passed.
+- Say "active, no known open call" when every documented period of a resource has ended.
+
 ## 1.13.0 — 2026-12-23
 
 - Add four Irish records: boat licensing, the duty to tell a buyer about licence points, aquaculture licensing

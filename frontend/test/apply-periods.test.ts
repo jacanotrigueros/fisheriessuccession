@@ -10,6 +10,7 @@ import type { Call, Resource } from "../../src/types/edition.ts";
 import { APPLY_RANK, applyKey } from "../public/apply.js";
 import { recordSlug } from "../public/search-scope.js";
 import { dateIn } from "../src/lib/language.ts";
+import { callStateLabel, noKnownCallLabel, stateLabel } from "../src/lib/vocabulary.ts";
 import { words } from "../src/lib/words.ts";
 
 const ROOT = path.join(import.meta.dirname, "..", "..");
@@ -140,4 +141,45 @@ test("a record with one documented call names the call before the answer, so the
       `${resource.id}: the call is named after its answer, so the answer comes first and reads as the resource's`,
     );
   }
+});
+
+test("a page gives one answer about a period: a state the dates already answer is not printed under it", () => {
+  let checked = 0;
+  for (const { resource, country, language } of records) {
+    const dated = (resource.calls ?? []).filter(({ state, closes }) => state === "OPEN" && closes !== undefined);
+    if (dated.length === 0) continue;
+    const text = words(language);
+    const others = (resource.calls ?? []).some((call) => call.state === "OPEN" && call.closes === undefined);
+    const stated = decodeHTML(htmlOf(resource, country))
+      .replaceAll(/<[^>]*>/gu, "")
+      .replaceAll(/\s+/gu, " ");
+    const open = `${text.asConsulted}${text.labelSeparator}`.replaceAll(/\s+/gu, " ").trimEnd() + ` ${callStateLabel("OPEN", language)}`;
+    if (!others) {
+      assert.ok(
+        !stated.includes(open),
+        `${resource.id}: "${open}" stays on the page after the closing date and contradicts the headline, which answers from the dates`,
+      );
+    }
+    checked++;
+  }
+  assert.ok(checked > 0, "no open period with a closing date: this regression would prove nothing");
+});
+
+test("an operating record whose documented periods have all ended says so in its tag", () => {
+  const today = new Date().toISOString().slice(0, 10);
+  let checked = 0;
+  for (const { resource, country, language } of records.filter(({ resource }) => resource.status === "ACTIVE" && resource.calls?.length)) {
+    const ended = resource.calls!.every((call) => ["closed", "deadlinePassed"].includes(applyKey(call, "ACTIVE", today) ?? ""));
+    const tag = /<span class="tag tag-status[^>]*>([\s\S]*?)<\/span>/u
+      .exec(htmlOf(resource, country))?.[1]
+      ?.replaceAll(/<[^>]*>/gu, "")
+      .trim();
+    assert.equal(
+      decodeHTML(tag ?? ""),
+      ended ? noKnownCallLabel("NO_KNOWN_CALL", language) : stateLabel("ACTIVE", language),
+      `${resource.id}: a green "active" over calls that have all closed was read as "you can apply"`,
+    );
+    if (ended) checked++;
+  }
+  assert.ok(checked > 0, "no active record with every period closed: this regression would prove nothing");
 });

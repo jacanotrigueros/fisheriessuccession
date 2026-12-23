@@ -2292,6 +2292,36 @@ export function audience(profiles: readonly NonNullable<Resource["targetProfiles
 }
 
 /**
+ * What an operating record says when every application period its sources documented has ended. "Known", because
+ * the record only holds what was read: a call published since is on the official page.
+ */
+export const noKnownCallLabel = vocabulary<"NO_KNOWN_CALL">({
+  en: { NO_KNOWN_CALL: "Active resource, no known open call" },
+  es: { NO_KNOWN_CALL: "Recurso activo, sin plazo abierto conocido" },
+  pt: { NO_KNOWN_CALL: "Recurso ativo, sem candidaturas abertas conhecidas" },
+  it: { NO_KNOWN_CALL: "Risorsa attiva, nessun bando aperto noto" },
+  nl: { NO_KNOWN_CALL: "In werking, geen open aanvraagperiode bekend" },
+  de: { NO_KNOWN_CALL: "Aktives Angebot, kein offener Aufruf bekannt" },
+  fr: { NO_KNOWN_CALL: "Ressource active, aucun appel ouvert connu" },
+  pl: { NO_KNOWN_CALL: "Aktywny zasób, brak znanego otwartego naboru" },
+  fi: { NO_KNOWN_CALL: "Toiminnassa oleva resurssi, ei tiedossa olevaa avointa hakua" },
+  el: { NO_KNOWN_CALL: "Σε ισχύ, χωρίς γνωστή ανοιχτή πρόσκληση" },
+  hr: { NO_KNOWN_CALL: "Aktivan resurs, nema poznatog otvorenog natječaja" },
+  sv: { NO_KNOWN_CALL: "Aktiv resurs, ingen känd öppen ansökningsperiod" },
+  da: { NO_KNOWN_CALL: "Aktiv ressource, ingen kendt åben ansøgningsperiode" },
+  et: { NO_KNOWN_CALL: "Aktiivne allikas, teadaolevat avatud taotlusvooru ei ole" },
+  cs: { NO_KNOWN_CALL: "Aktivní zdroj, žádná známá otevřená výzva" },
+  sk: { NO_KNOWN_CALL: "Aktívny zdroj, žiadna známa otvorená výzva" },
+  hu: { NO_KNOWN_CALL: "Aktív forrás, nincs ismert nyitott felhívás" },
+  bg: { NO_KNOWN_CALL: "Активен източник, няма известен отворен прием" },
+  ro: { NO_KNOWN_CALL: "Sursă activă, nicio sesiune deschisă cunoscută" },
+  mt: { NO_KNOWN_CALL: "Sors attiv, l-ebda sejħa miftuħa magħrufa" },
+  lt: { NO_KNOWN_CALL: "Veikiantis šaltinis, nėra žinomo atviro kvietimo" },
+  lv: { NO_KNOWN_CALL: "Aktīvs avots, nav zināmas atvērtas pieteikumu pieņemšanas" },
+  sl: { NO_KNOWN_CALL: "Aktiven vir, ni znanega odprtega razpisa" },
+});
+
+/**
  * The state of an application period, which the data judges against the date its source was read and never
  * against today. The words say so: "was open", not "is open". A yearly edition cannot promise a reader
  * anything about this afternoon, and pretending otherwise is the one failure this project exists to avoid.

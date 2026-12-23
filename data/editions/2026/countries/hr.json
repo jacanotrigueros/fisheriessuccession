@@ -128,7 +128,7 @@
       },
       "operator": "Ministarstvo poljoprivrede, šumarstva i ribarstva",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Povlastica se može zajedno s plovilom prenijeti prodajom, nasljeđivanjem ili darovanjem; darovanjem samo bračnom drugu, djeci, roditeljima ili unucima. Prijenos nije automatski: povlastica bivšeg vlasnika ukida se na njegov zahtjev, a novom vlasniku izdaje se na njegov zahtjev, s pravima na iste ribolovne alate i ribolovne zone. Sve navedeno ne vrijedi za povlasticu za mali obalni ribolov: ona je neprenosiva.",
+      "whatItOffers": "Povlastica se može zajedno s plovilom prenijeti prodajom, nasljeđivanjem ili darovanjem; darovanjem samo bračnom drugu, djeci, roditeljima ili unucima. Prijenos nije automatski: povlastica bivšeg vlasnika ukida se na njegov zahtjev, a novom vlasniku izdaje se na njegov zahtjev, s pravima na iste ribolovne alate i ribolovne zone. Sve navedeno ne vrijedi za povlasticu za mali obalni ribolov: ona je neprenosiva i ukida se smrću ovlaštenika.",
       "whoCanUseIt": "Novi vlasnik ribarskog plovila s povlasticom nakon kupoprodaje, nasljeđivanja ili darovanja unutar navedenog kruga obitelji, i bivši vlasnik koji plovilo prenosi.",
       "howToAccess": "Prijenos se provodi na zahtjev; kod nasljeđivanja prilaže se pravomoćno rješenje o nasljeđivanju plovila. Ako umre fizička osoba koja je vlasnik plovila, ministarstvo po službenoj dužnosti pohranjuje povlasticu, na najviše dvije godine; rok se može produžiti u slučaju havarije ili više sile. Preuzima se na zahtjev vlasnika plovila kad prestanu razlozi pohrane, uz sve uvjete kao za izdavanje.",
       "accessUrl": "https://narodne-novine.nn.hr/clanci/sluzbeni/2017_11_116_2682.html",
@@ -189,8 +189,13 @@
           "quotes": [
             "Zakon o morskom ribarstvu",
             "u cijelosti, zajedno s plovilom koje je u nju upisano, može biti prenesena na drugu osobu prodajom, nasljeđivanjem ili darovanjem plovila",
-            "Povlastica za mali obalni ribolov je neprenosiva."
-          ]
+            "Povlastica za mali obalni ribolov je neprenosiva.",
+            "smrću ovlaštenika povlastice za mali obalni ribolov"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-23",
+            "method": "BROWSER"
+          }
         },
         {
           "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2019_02_14_282.html",
