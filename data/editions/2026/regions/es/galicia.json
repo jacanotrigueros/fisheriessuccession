@@ -5,7 +5,7 @@
   "country": "ES",
   "region": "galicia",
   "officialName": "Galicia",
-  "published": "2026-12-22",
+  "published": "2026-12-23",
   "summary": "Esta edición recoge, para Galicia, qué pasa con el permiso de explotación cuando un barco cambia de dueño, la transmisión de una batea, el permiso de marisqueo a pie, la ayuda a la primera compra de un barco y la formación náutico-pesquera. El traslado de un permiso a otro barco y los derechos de flota se deben comprobar por separado.",
   "coverage": {
     "status": "PARTIAL",
@@ -192,9 +192,9 @@
       },
       "operator": "Xunta de Galicia",
       "operatorType": "PUBLIC",
-      "whatItOffers": "La ley exige un permiso de explotación para la pesca marítima profesional. Solo se transmite a otra persona junto con el barco y con la conformidad previa de la consejería competente en pesca. También puede pasar a un barco nuevo que sustituya al anterior. No se exige a los barcos que faenan exclusivamente en aguas exteriores.",
+      "whatItOffers": "La ley exige un permiso de explotación para la pesca marítima profesional. Solo se transmite a otra persona junto con el barco y con la conformidad previa de la consejería competente en pesca. Si el barco mantiene su puerto base en Galicia, cambiar de dueño necesita además la autorización previa de la consejería. También puede pasar a un barco nuevo que sustituya al anterior. No se exige a los barcos que faenan exclusivamente en aguas exteriores.",
       "whoCanUseIt": "Barcos de pesca sujetos al permiso gallego. No se exige a los que faenan exclusivamente en aguas exteriores.",
-      "howToAccess": "Si el barco mantiene su puerto base en Galicia, el cambio de titularidad necesita la autorización previa de la consejería. Cuando cambian los datos del permiso, hay que pedir otro nuevo.",
+      "howToAccess": "Cuando cambian los datos del permiso, hay que pedir otro nuevo.",
       "accessUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-805",
       "notes": "Comprar el barco no traslada por sí solo el permiso. El permiso vale durante la vida útil del barco mientras cumpla las condiciones de navegabilidad y seguridad.",
       "languages": ["es"],
@@ -202,7 +202,7 @@
         {
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-805",
           "title": "Ley 11/2008, de 3 de diciembre, de pesca de Galicia (texto consolidado)",
-          "consultedOn": "2026-12-22",
+          "consultedOn": "2026-12-23",
           "quotes": [
             "El permiso de explotación será intransferible a terceros, salvo que se haga conjuntamente con la transferencia del buque y previa conformidad de la consejería competente en materia de pesca.",
             "siempre que este mantenga como base un puerto de la Comunidad Autónoma de Galicia, será preceptiva la previa autorización de la consejería competente en materia de pesca",

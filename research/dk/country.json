@@ -5,7 +5,7 @@
     "country": "DK"
   },
   "language": "da",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-23",
   "context": [
     "Hold fartøjets ejer, fiskerilicensen, kvoteandele, årsmængder og registreringen i Skibsregistret adskilt. Fiskeriet har siden juli 2026 ligget hos Miljøstyrelsen; skibsregistrering hos Søfartsstyrelsen.",
     "Akvakultur kræver egne godkendelser; dyresundhedsgodkendelsen gives af Fødevarestyrelsen."
@@ -52,9 +52,9 @@
       "url": "https://www.retsinformation.dk/eli/lta/2023/205",
       "kind": "POLICY",
       "status": "ADMITTED",
-      "reason": "Siden blev læst i en browser, og posten bygger på dens ordlyd.",
+      "reason": "Siden blev læst i en browser, herunder §§ 22 og 39, og posten bygger på dens ordlyd.",
       "foundBy": "dk-vessel",
-      "checkedOn": "2026-12-22",
+      "checkedOn": "2026-12-23",
       "resourceId": "dk-fiskerilicens-ejerskifte"
     },
     {
@@ -100,6 +100,16 @@
       "foundBy": "dk-aquaculture",
       "checkedOn": "2026-12-22",
       "resourceId": "dk-godkendelse-akvakulturvirksomhed"
+    },
+    {
+      "id": "dk-fartoejsbekendtgoerelsen",
+      "name": "Bekendtgørelse om fartøjer, der anvendes til erhvervsmæssigt fiskeri i saltvand",
+      "url": "https://www.retsinformation.dk/eli/lta/2023/870",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "§ 4 blev læst i en browser: dokumentation og frist på 30 dage ved ejerskifte.",
+      "checkedOn": "2026-12-23",
+      "resourceId": "dk-fiskerilicens-ejerskifte"
     }
   ],
   "expectedInstruments": [

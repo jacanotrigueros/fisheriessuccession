@@ -5,7 +5,7 @@
     "country": "IE"
   },
   "language": "en",
-  "updatedOn": "2026-12-15",
+  "updatedOn": "2026-12-23",
   "context": [
     "Professional sea and inland capture fisheries and aquaculture. Vessel ownership, registration, licensing, capacity, aquaculture and foreshore consents must be checked separately.",
     "The 26 geographic counties are research locations within three NUTS 2 groups, not local authority or fisheries licensing boundaries. National procedures, sea areas, harbour jurisdictions and FLAG territories must be checked independently. Northern Ireland is outside this EU jurisdiction."
@@ -60,11 +60,12 @@
       "id": "ie-aquaculture-licence",
       "name": "Apply for an Aquaculture Licence",
       "url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/services/apply-for-an-aquaculture-licence/",
-      "kind": "POLICY",
-      "status": "TO_CHECK",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
       "reason": "DAFM application route; its own guidance distinguishes aquaculture and companion foreshore licences and local planning/discharge permits. Assignment/change of licensee requires separate legal verification. DAFM CC BY 4.0 notice retrieved.",
       "foundBy": "ie-national-aquaculture",
-      "checkedOn": "2026-11-30"
+      "checkedOn": "2026-12-23",
+      "resourceId": "ie-aquaculture-licence"
     },
     {
       "id": "ie-bim-funding",
@@ -100,11 +101,12 @@
       "id": "ie-sea-fisheries-admin",
       "name": "Sea Fisheries Administration",
       "url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/organisation-information/sea-fisheries-administration/",
-      "kind": "POLICY",
-      "status": "TO_CHECK",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
       "reason": "DAFM licensing and registration division; capacity swaps have minimum 10 working day submission guidance and seller disclosure of assigned/proposed points. Verify current law and application form, separate vessel capacity and licence. DAFM CC BY 4.0.",
       "foundBy": "ie-national-vessel",
-      "checkedOn": "2026-11-30"
+      "checkedOn": "2026-12-23",
+      "resourceId": "ie-sea-fishing-boat-licence"
     },
     {
       "id": "ie-aquaculture-foreshore",
@@ -171,10 +173,11 @@
       "name": "Minister launches a new scheme to support new entrants into the Fishing industry",
       "url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/press-releases/minister-mcconalogue-launches-a-new-scheme-to-support-new-entrants-into-the-fishing-industry/",
       "kind": "FINANCIAL_SUPPORT",
-      "status": "TO_CHECK",
+      "status": "ADMITTED",
       "reason": "Official DAFM search hit for original 8 July 2024 launch; not evidence of current 2026 call conditions. Department reuse notice candidate CC BY 4.0. Confirm current edition and qualifying reading; alternative source for same scheme.",
       "foundBy": "ie-national-support",
-      "checkedOn": "2026-11-30"
+      "checkedOn": "2026-12-23",
+      "resourceId": "ie-young-fisher-scheme"
     },
     {
       "id": "ie-aquaculture-health",
@@ -215,6 +218,15 @@
       "reason": "Checked the procedure, the fee and the 2027 deadline on the Inland Fisheries Ireland page, and the register condition in its 2027 procedure document. Reproduction for non-commercial use is permitted with the source acknowledged.",
       "checkedOn": "2026-12-15",
       "resourceId": "ie-oyster-dredge-licence-applications"
+    },
+    {
+      "id": "ie-points-disclosure-on-vessel-sale",
+      "name": "Telling the buyer about licence points when a fishing boat is sold",
+      "url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/organisation-information/sea-fisheries-administration/",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "resourceId": "ie-points-disclosure-on-vessel-sale",
+      "checkedOn": "2026-12-23"
     }
   ],
   "expectedInstruments": [
@@ -268,6 +280,11 @@
       "date": "2026-12-15",
       "by": "RESEARCHER",
       "summary": "The oyster dredge page had moved to the 2027 season: deadline 18 December 2026. Updated the record from the page and the 2027 procedure document."
+    },
+    {
+      "date": "2026-12-23",
+      "by": "Claude (claude-opus-5-6)",
+      "summary": "Read four pages of the Department and its reuse notice (CC BY 4.0) in a browser and recorded licensing, the duty to disclose points, aquaculture licensing and the Young Fisher Scheme as launched in 2024. Training, advice and transfer of aquaculture licences remain without a publishable source."
     }
   ]
 }

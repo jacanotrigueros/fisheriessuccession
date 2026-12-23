@@ -235,8 +235,7 @@ const EN = {
   reportLookingForm: "Did not find what you were looking for?",
   reportMailSubjectLooking: "[FisheriesSuccession] Not found",
   helpfulQuestion: "Did this record help you?",
-  helpfulFeedbackLead:
-    "If something was missing or unclear, tell us what you needed. One sentence is enough; the record is included automatically.",
+  helpfulFeedbackLead: "If something was missing or unclear, tell us what you needed. One sentence is enough.",
   helpfulFeedbackAction: "Tell us what was missing",
   reportFeedbackTitle: "This record did not help me",
   reportFeedbackLabel: "What was missing for this record to help you?",
@@ -274,7 +273,7 @@ const EN = {
   noOpenCalls: "No documented calls are open according to the published dates with these filters.",
   removeOpenCalls: "Remove the open calls filter",
   applyOpen: "Open when the source was checked",
-  applyOpenByDates: "Yes, according to the documented dates: open until {date}",
+  applyOpenByDates: "Documented application deadline: {date}",
   applyUpcoming: "Not yet: the call has not opened",
   applyClosed: "No: the call is closed",
   applyDeadlinePassed: "No: the deadline passed on {date}",
@@ -615,8 +614,7 @@ const ES = {
   reportLookingForm: "¿No has encontrado lo que buscabas?",
   reportMailSubjectLooking: "[FisheriesSuccession] No encontrado",
   helpfulQuestion: "¿Te ha resultado útil esta ficha?",
-  helpfulFeedbackLead:
-    "Si faltaba algo o no se entendía bien, cuéntanos qué necesitabas. Con una frase basta; la ficha se incluye automáticamente.",
+  helpfulFeedbackLead: "Si faltaba algo o no se entendía bien, cuéntanos qué necesitabas. Con una frase basta.",
   helpfulFeedbackAction: "Dinos qué te faltó",
   reportFeedbackTitle: "Esta ficha no me ha ayudado",
   reportFeedbackLabel: "¿Qué te faltó para que esta ficha te resultara útil?",
@@ -656,7 +654,7 @@ const ES = {
   noOpenCalls: "Con estos filtros no hay convocatorias documentadas abiertas según las fechas publicadas.",
   removeOpenCalls: "Quitar el filtro de convocatorias abiertas",
   applyOpen: "Abierta cuando se consultó la fuente",
-  applyOpenByDates: "Sí, según el plazo documentado: abierta hasta el {date}",
+  applyOpenByDates: "Plazo de solicitud documentado: {date}",
   applyUpcoming: "Todavía no: la convocatoria aún no ha abierto",
   applyClosed: "No: la convocatoria está cerrada",
   applyDeadlinePassed: "No: el plazo terminó el {date}",
@@ -994,8 +992,7 @@ const PT = {
   reportLookingForm: "Não encontrou o que procurava?",
   reportMailSubjectLooking: "[FisheriesSuccession] Informação por encontrar",
   helpfulQuestion: "Esta ficha foi útil?",
-  helpfulFeedbackLead:
-    "Se faltou alguma informação ou se algo não ficou claro, diga-nos de que precisava. Basta uma frase. A ficha é incluída automaticamente.",
+  helpfulFeedbackLead: "Se faltou alguma informação ou se algo não ficou claro, diga-nos de que precisava. Basta uma frase.",
   helpfulFeedbackAction: "Diga-nos o que faltou",
   reportFeedbackTitle: "Esta ficha não me ajudou",
   reportFeedbackLabel: "O que faltava para esta ficha lhe ser útil?",
@@ -1035,7 +1032,7 @@ const PT = {
   noOpenCalls: "Com estes filtros, nenhum dos avisos documentados tem candidaturas abertas segundo as datas publicadas.",
   removeOpenCalls: "Retirar o filtro de candidaturas abertas",
   applyOpen: "Aberta quando a fonte foi consultada",
-  applyOpenByDates: "Sim, segundo as datas documentadas: aberta até {date}",
+  applyOpenByDates: "Prazo de candidatura documentado: {date}",
   applyUpcoming: "Ainda não. As candidaturas ainda não abriram.",
   applyClosed: "Não: as candidaturas fecharam",
   applyDeadlinePassed: "Não: o prazo terminou a {date}",
@@ -1381,8 +1378,7 @@ const IT = {
   reportLookingForm: "Non hai trovato quello che cercavi?",
   reportMailSubjectLooking: "[FisheriesSuccession] Risorsa non trovata",
   helpfulQuestion: "Questa scheda ti è stata utile?",
-  helpfulFeedbackLead:
-    "Se mancava qualcosa o un punto non era chiaro, raccontaci cosa ti serviva. Basta una frase; la scheda viene inclusa automaticamente.",
+  helpfulFeedbackLead: "Se mancava qualcosa o un punto non era chiaro, raccontaci cosa ti serviva. Basta una frase.",
   helpfulFeedbackAction: "Dicci cosa mancava",
   reportFeedbackTitle: "Questa scheda non mi ha aiutato",
   reportFeedbackLabel: "Cosa mancava perché questa scheda ti fosse utile?",
@@ -1422,7 +1418,7 @@ const IT = {
   noOpenCalls: "Con questi filtri non ci sono bandi documentati aperti secondo le date pubblicate.",
   removeOpenCalls: "Rimuovi il filtro dei bandi aperti",
   applyOpen: "Aperto alla data di consultazione della fonte",
-  applyOpenByDates: "Sì, secondo le date documentate: aperto fino al {date}",
+  applyOpenByDates: "Scadenza documentata per le domande: {date}",
   applyUpcoming: "Non ancora: il bando non è aperto",
   applyClosed: "No: il bando è chiuso",
   applyDeadlinePassed: "No: il termine è scaduto il {date}",
@@ -1771,8 +1767,7 @@ const NL = {
   reportLookingForm: "Niet gevonden wat u zocht?",
   reportMailSubjectLooking: "[FisheriesSuccession] Iets niet gevonden",
   helpfulQuestion: "Heeft deze vermelding u geholpen?",
-  helpfulFeedbackLead:
-    "Als iets ontbrak of onduidelijk was, vertel dan wat u nodig had. Eén zin volstaat; de vermelding wordt automatisch meegestuurd.",
+  helpfulFeedbackLead: "Als iets ontbrak of onduidelijk was, vertel dan wat u nodig had. Eén zin volstaat.",
   helpfulFeedbackAction: "Vertel wat er ontbrak",
   reportFeedbackTitle: "Deze vermelding heeft mij niet geholpen",
   reportFeedbackLabel: "Wat ontbrak er om deze vermelding nuttig te maken?",
@@ -1811,7 +1806,7 @@ const NL = {
   noOpenCalls: "Met deze filters zijn er volgens de gepubliceerde datums geen gedocumenteerde aanvraagperiodes open.",
   removeOpenCalls: "Filter voor open aanvraagperiodes verwijderen",
   applyOpen: "Open toen de bron werd geraadpleegd",
-  applyOpenByDates: "Volgens de vastgelegde datums loopt de aanvraagperiode tot {date}",
+  applyOpenByDates: "Vastgelegde uiterste aanvraagdatum: {date}",
   applyUpcoming: "De aanvraagperiode was nog niet begonnen bij raadpleging",
   applyClosed: "De aanvraagperiode was gesloten bij raadpleging",
   applyDeadlinePassed: "De vastgelegde aanvraagtermijn eindigde op {date}",
@@ -2154,8 +2149,7 @@ const DE = {
   reportLookingForm: "Nicht gefunden, wonach Sie gesucht haben?",
   reportMailSubjectLooking: "[FisheriesSuccession] Nicht gefunden",
   helpfulQuestion: "Hat Ihnen dieser Eintrag geholfen?",
-  helpfulFeedbackLead:
-    "Wenn etwas fehlte oder unklar war, sagen Sie uns, was Sie gebraucht hätten. Ein Satz genügt; der Eintrag wird automatisch mitgeschickt.",
+  helpfulFeedbackLead: "Wenn etwas fehlte oder unklar war, sagen Sie uns, was Sie gebraucht hätten. Ein Satz genügt.",
   helpfulFeedbackAction: "Sagen Sie uns, was gefehlt hat",
   reportFeedbackTitle: "Dieser Eintrag hat mir nicht geholfen",
   reportFeedbackLabel: "Was hat gefehlt, damit dieser Eintrag Ihnen hilft?",
@@ -2194,7 +2188,7 @@ const DE = {
   noOpenCalls: "Für diese Filter gibt es laut den veröffentlichten Fristen keine offenen dokumentierten Aufrufe.",
   removeOpenCalls: "Filter für offene Aufrufe entfernen",
   applyOpen: "Bei Prüfung der Quelle offen",
-  applyOpenByDates: "Ja, laut den dokumentierten Daten: offen bis {date}",
+  applyOpenByDates: "Dokumentierte Antragsfrist: {date}",
   applyUpcoming: "Noch nicht: der Aufruf ist noch nicht geöffnet",
   applyClosed: "Nein: der Aufruf ist geschlossen",
   applyDeadlinePassed: "Nein: die Frist endete am {date}",
@@ -2538,8 +2532,7 @@ const FR = {
   reportLookingForm: "Vous n’avez pas trouvé ce que vous cherchiez ?",
   reportMailSubjectLooking: "[FisheriesSuccession] Ressource non trouvée",
   helpfulQuestion: "Cette fiche vous a-t-elle aidé ?",
-  helpfulFeedbackLead:
-    "Si un élément manque ou reste peu clair, dites-nous ce dont vous aviez besoin. Une phrase suffit et la fiche est jointe automatiquement.",
+  helpfulFeedbackLead: "Si un élément manque ou reste peu clair, dites-nous ce dont vous aviez besoin. Une phrase suffit.",
   helpfulFeedbackAction: "Indiquer ce qui manque",
   reportFeedbackTitle: "Cette fiche ne m’a pas aidé",
   reportFeedbackLabel: "Que manquait-il pour que cette fiche vous aide ?",
@@ -2579,7 +2572,7 @@ const FR = {
   noOpenCalls: "Avec ces filtres, aucun appel documenté n’est ouvert selon les dates publiées.",
   removeOpenCalls: "Retirer le filtre des appels ouverts",
   applyOpen: "Ouvert lors de la consultation de la source",
-  applyOpenByDates: "Oui, jusqu’au {date} selon les dates documentées",
+  applyOpenByDates: "Date limite de candidature documentée : {date}",
   applyUpcoming: "Pas encore : l’appel n’est pas ouvert",
   applyClosed: "Non : l’appel est clos",
   applyDeadlinePassed: "Non. La date limite était le {date}.",
@@ -2936,7 +2929,7 @@ const PL = {
   reportLookingForm: "Nie udało się znaleźć tego, czego szukasz?",
   reportMailSubjectLooking: "[FisheriesSuccession] Brak wyników wyszukiwania",
   helpfulQuestion: "Czy ten opis Ci się przydał?",
-  helpfulFeedbackLead: "Napisz, czego zabrakło lub co było niejasne. Wystarczy jedno zdanie. Adres karty dołączymy automatycznie.",
+  helpfulFeedbackLead: "Napisz, czego zabrakło lub co było niejasne. Wystarczy jedno zdanie.",
   helpfulFeedbackAction: "Napisz, czego zabrakło",
   reportFeedbackTitle: "Ten opis mi nie pomógł",
   reportFeedbackLabel: "Czego zabrakło w tym opisie?",
@@ -2975,7 +2968,7 @@ const PL = {
   noOpenCalls: "Według opublikowanych terminów żaden z opisanych naborów pasujących do wybranych filtrów nie jest otwarty.",
   removeOpenCalls: "Usuń filtr otwartych naborów",
   applyOpen: "Nabór był otwarty w dniu sprawdzenia źródła",
-  applyOpenByDates: "Tak, według podanych terminów do {date}",
+  applyOpenByDates: "Udokumentowany termin składania wniosków: {date}",
   applyUpcoming: "Jeszcze nie. Nabór się nie rozpoczął",
   applyClosed: "Nie. Nabór się zakończył",
   applyDeadlinePassed: "Nie. Termin minął {date}",
@@ -3312,8 +3305,7 @@ const FI = {
   reportLookingForm: "Etkö löytänyt etsimääsi?",
   reportMailSubjectLooking: "[FisheriesSuccession] Ei löytynyt",
   helpfulQuestion: "Oliko tästä tietueesta apua?",
-  helpfulFeedbackLead:
-    "Jos jotain puuttui tai jäi epäselväksi, kerro, mitä tarvitsit. Yksi lause riittää; tietue liitetään mukaan automaattisesti.",
+  helpfulFeedbackLead: "Jos jotain puuttui tai jäi epäselväksi, kerro, mitä tarvitsit. Yksi lause riittää.",
   helpfulFeedbackAction: "Kerro, mitä puuttui",
   reportFeedbackTitle: "Tästä tietueesta ei ollut apua",
   reportFeedbackLabel: "Mitä puuttui, jotta tietueesta olisi ollut apua?",
@@ -3351,7 +3343,7 @@ const FI = {
   noOpenCalls: "Näillä suodattimilla yksikään dokumentoitu haku ei ole avoinna julkaistujen päivämäärien mukaan.",
   removeOpenCalls: "Poista avoimien hakujen suodatin",
   applyOpen: "Avoinna, kun lähde tarkistettiin",
-  applyOpenByDates: "Kyllä, dokumentoitujen päivämäärien mukaan: avoinna {date} asti",
+  applyOpenByDates: "Dokumentoitu hakuajan päättymispäivä: {date}",
   applyUpcoming: "Ei vielä: haku ei ole alkanut",
   applyClosed: "Ei: haku on päättynyt",
   applyDeadlinePassed: "Ei: määräaika päättyi {date}",
@@ -3701,7 +3693,7 @@ const EL = {
   reportLookingForm: "Δεν βρήκες αυτό που έψαχνες;",
   reportMailSubjectLooking: "[FisheriesSuccession] Αναζήτηση χωρίς αποτέλεσμα",
   helpfulQuestion: "Σου φάνηκε χρήσιμη αυτή η καταχώριση;",
-  helpfulFeedbackLead: "Πες μας τι έλειπε ή τι δεν ήταν σαφές. Αρκεί μία πρόταση. Η καταχώριση προστίθεται αυτόματα στο μήνυμα.",
+  helpfulFeedbackLead: "Πες μας τι έλειπε ή τι δεν ήταν σαφές. Αρκεί μία πρόταση.",
   helpfulFeedbackAction: "Πες μας τι έλειπε",
   reportFeedbackTitle: "Αυτή η καταχώριση δεν με βοήθησε",
   reportFeedbackLabel: "Τι έλειπε για να σου φανεί χρήσιμη η καταχώριση;",
@@ -3742,7 +3734,7 @@ const EL = {
     "Με τα φίλτρα που επέλεξες, καμία από τις καταγεγραμμένες προσκλήσεις δεν είναι ανοιχτή σύμφωνα με τις δημοσιευμένες ημερομηνίες.",
   removeOpenCalls: "Αφαίρεσε το φίλτρο για ανοιχτές προσκλήσεις",
   applyOpen: "Ανοιχτή όταν ελέγχθηκε η πηγή",
-  applyOpenByDates: "Ναι, έως {date} σύμφωνα με τις καταγεγραμμένες ημερομηνίες",
+  applyOpenByDates: "Καταγεγραμμένη προθεσμία αιτήσεων: {date}",
   applyUpcoming: "Οι αιτήσεις δεν έχουν ανοίξει ακόμη",
   applyClosed: "Η περίοδος αιτήσεων έχει λήξει",
   applyDeadlinePassed: "Η προθεσμία έληξε στις {date}",
@@ -4102,8 +4094,7 @@ const HR = {
   reportLookingForm: "Nisi pronašao ono što si tražio?",
   reportMailSubjectLooking: "[FisheriesSuccession] Nije pronađeno",
   helpfulQuestion: "Je li ti ovaj opis bio koristan?",
-  helpfulFeedbackLead:
-    "Ako je nešto nedostajalo ili nije bilo jasno, reci nam što ti je trebalo. Dovoljna je jedna rečenica; opis se dodaje automatski.",
+  helpfulFeedbackLead: "Ako je nešto nedostajalo ili nije bilo jasno, reci nam što ti je trebalo. Dovoljna je jedna rečenica.",
   helpfulFeedbackAction: "Reci nam što je nedostajalo",
   reportFeedbackTitle: "Ovaj mi opis nije pomogao",
   reportFeedbackLabel: "Što je nedostajalo da ti ovaj opis pomogne?",
@@ -4141,7 +4132,7 @@ const HR = {
   noOpenCalls: "Uz ove filtre nijedan dokumentirani natječaj nije otvoren prema objavljenim datumima.",
   removeOpenCalls: "Ukloni filtar za otvorene natječaje",
   applyOpen: "Prijave su bile otvorene na dan provjere izvora",
-  applyOpenByDates: "Da, prema dokumentiranim datumima: otvoreno do {date}",
+  applyOpenByDates: "Dokumentirani rok za prijavu: {date}",
   applyUpcoming: "Još ne. Prijave još nisu otvorene.",
   applyClosed: "Ne. Prijave su zatvorene.",
   applyDeadlinePassed: "Ne. Rok je istekao {date}.",
@@ -4486,7 +4477,7 @@ const SV = {
   reportLookingForm: "Hittade du inte det du sökte?",
   reportMailSubjectLooking: "[FisheriesSuccession] Hittades inte",
   helpfulQuestion: "Var den här posten till hjälp?",
-  helpfulFeedbackLead: "Om något saknades eller var oklart, berätta vad du behövde. En mening räcker; posten tas med automatiskt.",
+  helpfulFeedbackLead: "Om något saknades eller var oklart, berätta vad du behövde. En mening räcker.",
   helpfulFeedbackAction: "Berätta vad som saknades",
   reportFeedbackTitle: "Posten hjälpte mig inte",
   reportFeedbackLabel: "Vad hade du behövt för att posten skulle vara till hjälp?",
@@ -4525,7 +4516,7 @@ const SV = {
   noOpenCalls: "Med de valda filtren finns inga dokumenterade utlysningar som är öppna enligt publicerade datum.",
   removeOpenCalls: "Ta bort filtret för öppna utlysningar",
   applyOpen: "Öppen vid kontrolltillfället",
-  applyOpenByDates: "Ja, enligt dokumenterade datum: öppen till {date}",
+  applyOpenByDates: "Dokumenterat sista ansökningsdatum: {date}",
   applyUpcoming: "Inte ännu: utlysningen har inte öppnat",
   applyClosed: "Nej: utlysningen är stängd",
   applyDeadlinePassed: "Nej: sista ansökningsdag var {date}",
@@ -4891,8 +4882,7 @@ const SL = {
   reportLookingForm: "Niste našli, kar ste iskali?",
   reportMailSubjectLooking: "[FisheriesSuccession] Iskanega ni bilo mogoče najti",
   helpfulQuestion: "Vam je bil ta zapis v pomoč?",
-  helpfulFeedbackLead:
-    "Če je kaj manjkalo ali bilo nejasno, nam povejte, kaj ste potrebovali. Zadostuje en stavek; povezava do zapisa se doda samodejno.",
+  helpfulFeedbackLead: "Če je kaj manjkalo ali bilo nejasno, nam povejte, kaj ste potrebovali. Zadostuje en stavek.",
   helpfulFeedbackAction: "Povejte nam, kaj je manjkalo",
   reportFeedbackTitle: "Ta zapis mi ni pomagal",
   reportFeedbackLabel: "Kaj je manjkalo, da bi vam bil zapis v pomoč?",
@@ -4930,7 +4920,7 @@ const SL = {
   noOpenCalls: "Med dokumentiranimi razpisi, ki ustrezajo tem filtrom, po objavljenih datumih ni odprtih razpisov.",
   removeOpenCalls: "Odstrani filter odprtih razpisov",
   applyOpen: "Odprt ob preverjanju vira",
-  applyOpenByDates: "Da, po dokumentiranih datumih: odprt do {date}",
+  applyOpenByDates: "Dokumentirani rok za prijavo: {date}",
   applyUpcoming: "Še ne: razpis še ni odprt",
   applyClosed: "Ne: razpis je zaprt",
   applyDeadlinePassed: "Ne: rok se je iztekel {date}",
@@ -5277,8 +5267,7 @@ const DA = {
   reportLookingForm: "Fandt du ikke det, du søgte?",
   reportMailSubjectLooking: "[FisheriesSuccession] Ikke fundet",
   helpfulQuestion: "Var denne post nyttig?",
-  helpfulFeedbackLead:
-    "Hvis der manglede noget, eller noget var uklart, så fortæl, hvad du havde brug for. En sætning er nok; posten medtages automatisk.",
+  helpfulFeedbackLead: "Hvis der manglede noget, eller noget var uklart, så fortæl, hvad du havde brug for. En sætning er nok.",
   helpfulFeedbackAction: "Fortæl, hvad der manglede",
   reportFeedbackTitle: "Posten hjalp mig ikke",
   reportFeedbackLabel: "Hvad kunne have gjort posten nyttig for dig?",
@@ -5318,7 +5307,7 @@ const DA = {
   noOpenCalls: "Med de valgte filtre er der ingen dokumenterede ansøgningsrunder, som er åbne ifølge offentliggjorte datoer.",
   removeOpenCalls: "Fjern filteret for åbne ansøgningsrunder",
   applyOpen: "Åben på kontroltidspunktet",
-  applyOpenByDates: "Ja, ifølge dokumenterede datoer: åben til {date}",
+  applyOpenByDates: "Dokumenteret ansøgningsfrist: {date}",
   applyUpcoming: "Ikke endnu: ansøgningsrunden er ikke åbnet",
   applyClosed: "Nej: ansøgningsrunden er lukket",
   applyDeadlinePassed: "Nej: ansøgningsfristen var {date}",
@@ -5654,7 +5643,7 @@ const ET = {
   reportLookingForm: "Kas sa ei leidnud otsitut?",
   reportMailSubjectLooking: "[FisheriesSuccession] Ei leitud",
   helpfulQuestion: "Kas sellest kirjest oli abi?",
-  helpfulFeedbackLead: "Kui midagi puudus või jäi ebaselgeks, kirjuta, mida vajasid. Piisab ühest lausest; kirje lisatakse automaatselt.",
+  helpfulFeedbackLead: "Kui midagi puudus või jäi ebaselgeks, kirjuta, mida vajasid. Piisab ühest lausest.",
   helpfulFeedbackAction: "Kirjuta, mis puudus",
   reportFeedbackTitle: "Sellest kirjest polnud abi",
   reportFeedbackLabel: "Mis oleks muutnud kirje sulle kasulikuks?",
@@ -5693,7 +5682,7 @@ const ET = {
   noOpenCalls: "Valitud filtritega ei ole dokumenteeritud taotlusvoore, mis oleksid avaldatud kuupäevade järgi avatud.",
   removeOpenCalls: "Eemalda avatud taotlusvoorude filter",
   applyOpen: "Kontrollimise ajal avatud",
-  applyOpenByDates: "Jah, dokumenteeritud kuupäevade järgi: avatud kuni {date}",
+  applyOpenByDates: "Dokumenteeritud taotlemise tähtaeg: {date}",
   applyUpcoming: "Veel mitte: taotlusvoor ei ole avatud",
   applyClosed: "Ei: taotlusvoor on suletud",
   applyDeadlinePassed: "Ei: taotlemise tähtaeg oli {date}",
@@ -6036,8 +6025,7 @@ const BG = {
   reportLookingForm: "Не намерихте ли това, което търсите?",
   reportMailSubjectLooking: "[FisheriesSuccession] Не е намерено",
   helpfulQuestion: "Полезен ли беше този запис?",
-  helpfulFeedbackLead:
-    "Ако нещо липсва или не е ясно, напишете какво ви е трябвало. Достатъчно е едно изречение; записът се добавя автоматично.",
+  helpfulFeedbackLead: "Ако нещо липсва или не е ясно, напишете какво ви е трябвало. Достатъчно е едно изречение.",
   helpfulFeedbackAction: "Напишете какво липсваше",
   reportFeedbackTitle: "Този запис не беше полезен",
   reportFeedbackLabel: "Какво би направило записа полезен за вас?",
@@ -6077,7 +6065,7 @@ const BG = {
   noOpenCalls: "С избраните филтри няма документирани покани, отворени според публикуваните дати.",
   removeOpenCalls: "Премахнете филтъра за отворени покани",
   applyOpen: "Отворено към момента на проверката",
-  applyOpenByDates: "Да, според документираните дати: отворено до {date}",
+  applyOpenByDates: "Документиран срок за кандидатстване: {date}",
   applyUpcoming: "Още не: поканата не е отворена",
   applyClosed: "Не: поканата е затворена",
   applyDeadlinePassed: "Не: крайният срок беше {date}",
@@ -6420,8 +6408,7 @@ const RO = {
   reportLookingForm: "Nu ai găsit ce căutai?",
   reportMailSubjectLooking: "[FisheriesSuccession] Informații negăsite",
   helpfulQuestion: "Ți-a fost utilă această înregistrare?",
-  helpfulFeedbackLead:
-    "Dacă a lipsit ceva sau nu a fost clar, scrie de ce aveai nevoie. O frază este suficientă; înregistrarea este adăugată automat.",
+  helpfulFeedbackLead: "Dacă a lipsit ceva sau nu a fost clar, scrie de ce aveai nevoie. O frază este suficientă.",
   helpfulFeedbackAction: "Scrie ce a lipsit",
   reportFeedbackTitle: "Această înregistrare nu a fost utilă",
   reportFeedbackLabel: "Ce ar fi făcut înregistrarea utilă pentru tine?",
@@ -6461,7 +6448,7 @@ const RO = {
   noOpenCalls: "Niciun apel documentat care este deschis conform datelor publicate nu corespunde filtrelor alese.",
   removeOpenCalls: "Elimină filtrul pentru apeluri deschise",
   applyOpen: "Deschis la data verificării",
-  applyOpenByDates: "Da, conform datelor documentate: deschis până la {date}",
+  applyOpenByDates: "Termen documentat de depunere: {date}",
   applyUpcoming: "Încă nu: apelul nu s-a deschis",
   applyClosed: "Nu: apelul este închis",
   applyDeadlinePassed: "Nu: termenul a fost {date}",
@@ -6803,8 +6790,7 @@ const LV = {
   reportLookingForm: "Neatradāt meklēto?",
   reportMailSubjectLooking: "[FisheriesSuccession] Nav atrasts",
   helpfulQuestion: "Vai šis ieraksts bija noderīgs?",
-  helpfulFeedbackLead:
-    "Ja kaut kā trūka vai kaut kas nebija skaidrs, uzrakstiet, kas jums bija vajadzīgs. Pietiek ar vienu teikumu; ieraksts tiek pievienots automātiski.",
+  helpfulFeedbackLead: "Ja kaut kā trūka vai kaut kas nebija skaidrs, uzrakstiet, kas jums bija vajadzīgs. Pietiek ar vienu teikumu.",
   helpfulFeedbackAction: "Uzrakstīt, kā trūka",
   reportFeedbackTitle: "Šis ieraksts nebija noderīgs",
   reportFeedbackLabel: "Kas padarītu ierakstu jums noderīgu?",
@@ -6845,7 +6831,7 @@ const LV = {
     "Izvēlētajiem filtriem neatbilst neviena dokumentēta pieteikšanās kārta, kas saskaņā ar publicētajiem datumiem būtu atvērta.",
   removeOpenCalls: "Noņemt atvērto pieteikšanās kārtu filtru",
   applyOpen: "Atvērts pārbaudes datumā",
-  applyOpenByDates: "Jā, pēc dokumentētajiem datumiem: atvērts līdz {date}",
+  applyOpenByDates: "Dokumentētais pieteikšanās termiņš: {date}",
   applyUpcoming: "Vēl ne: pieteikšanās nav sākusies",
   applyClosed: "Nē: pieteikšanās ir beigusies",
   applyDeadlinePassed: "Nē: termiņš bija {date}",
@@ -7205,8 +7191,7 @@ const LT = {
   reportLookingForm: "Neradote, ko ieškojote?",
   reportMailSubjectLooking: "[FisheriesSuccession] Nerasta",
   helpfulQuestion: "Ar šis įrašas buvo naudingas?",
-  helpfulFeedbackLead:
-    "Jei ko nors trūko ar kas nors buvo neaišku, parašykite, ko jums reikėjo. Pakanka vieno sakinio; įrašas pridedamas automatiškai.",
+  helpfulFeedbackLead: "Jei ko nors trūko ar kas nors buvo neaišku, parašykite, ko jums reikėjo. Pakanka vieno sakinio.",
   helpfulFeedbackAction: "Parašyti, ko trūko",
   reportFeedbackTitle: "Šis įrašas nebuvo naudingas",
   reportFeedbackLabel: "Dėl kokių pakeitimų įrašas jums būtų naudingas?",
@@ -7246,7 +7231,7 @@ const LT = {
   noOpenCalls: "Pasirinktus filtrus atitinkančio dokumentuoto kvietimo, kuris pagal paskelbtas datas būtų atviras, nėra.",
   removeOpenCalls: "Pašalinti atvirų kvietimų filtrą",
   applyOpen: "Atviras patikrinimo dieną",
-  applyOpenByDates: "Taip, pagal dokumentuotas datas: atviras iki {date}",
+  applyOpenByDates: "Dokumentuotas paraiškų terminas: {date}",
   applyUpcoming: "Dar ne: paraiškų teikimas neprasidėjo",
   applyClosed: "Ne: kvietimas baigėsi",
   applyDeadlinePassed: "Ne: terminas buvo {date}",
@@ -7608,8 +7593,7 @@ const MT = {
   reportLookingForm: "Ma sibtx dak li qed tfittex?",
   reportMailSubjectLooking: "[FisheriesSuccession] Ma nstabx",
   helpfulQuestion: "Din l-iskeda kienet utli?",
-  helpfulFeedbackLead:
-    "Jekk kien hemm xi ħaġa nieqsa jew mhux ċara, iktbilna x’kellek bżonn. Sentenza waħda hija biżżejjed; l-iskeda tiżdied awtomatikament.",
+  helpfulFeedbackLead: "Jekk kien hemm xi ħaġa nieqsa jew mhux ċara, iktbilna x’kellek bżonn. Sentenza waħda hija biżżejjed.",
   helpfulFeedbackAction: "Iktbilna x’kien jonqos",
   reportFeedbackTitle: "Din l-iskeda ma kinitx utli",
   reportFeedbackLabel: "X’jagħmel l-iskeda utli għalik?",
@@ -7649,7 +7633,7 @@ const MT = {
   noOpenCalls: "Bil-filtri magħżula m’hemmx sejħa dokumentata li tkun miftuħa skont id-dati ppubblikati.",
   removeOpenCalls: "Neħħi l-filtru tas-sejħiet miftuħa",
   applyOpen: "Miftuħa fid-data tal-kontroll",
-  applyOpenByDates: "Iva, skont id-dati dokumentati: miftuħa sa {date}",
+  applyOpenByDates: "Data tal-għeluq dokumentata għall-applikazzjonijiet: {date}",
   applyUpcoming: "Għadha le: is-sejħa mhix miftuħa",
   applyClosed: "Le: is-sejħa għalqet",
   applyDeadlinePassed: "Le: l-iskadenza kienet {date}",
@@ -7987,8 +7971,7 @@ const CS = {
   reportLookingForm: "Nenašli jste, co hledáte?",
   reportMailSubjectLooking: "[FisheriesSuccession] Nenalezeno",
   helpfulQuestion: "Byl tento záznam užitečný?",
-  helpfulFeedbackLead:
-    "Pokud něco chybí nebo není jasné, napište, co jste potřebovali. Stačí jedna věta; odkaz na záznam se do formuláře doplní automaticky.",
+  helpfulFeedbackLead: "Pokud něco chybí nebo není jasné, napište, co jste potřebovali. Stačí jedna věta.",
   helpfulFeedbackAction: "Napsat, co chybělo",
   reportFeedbackTitle: "Tento záznam nebyl užitečný",
   reportFeedbackLabel: "Co by záznam udělalo užitečným?",
@@ -8026,7 +8009,7 @@ const CS = {
   noOpenCalls: "Se zvolenými filtry nejsou zdokumentovány žádné výzvy otevřené podle zveřejněných dat.",
   removeOpenCalls: "Zrušit filtr otevřených výzev",
   applyOpen: "Otevřeno v době ověření",
-  applyOpenByDates: "Ano, podle zdokumentovaných dat: otevřeno do {date}",
+  applyOpenByDates: "Zdokumentovaný termín podání žádosti: {date}",
   applyUpcoming: "Zatím ne: výzva ještě není otevřena",
   applyClosed: "Ne: výzva je uzavřena",
   applyDeadlinePassed: "Ne: termín byl {date}",
@@ -8169,10 +8152,7 @@ const SK = {
   regionalRecordsTitle: "Zdroje podľa území",
   regionalRecordsLead: "Vyberte územie a uvidíte jeho zdroje. Celoštátne a európske sú uvedené vyššie.",
   wholeCountryLead: "Programy a zdroje zdokumentované na celoštátnej úrovni. Pri každom zázname je uvedené, kde platí.",
-  alsoApplies: [
-    "Zdroje z iných úrovní platné na tomto území: {count} · {where}",
-    "Zdroje z iných úrovní platné na tomto území: {count} · {where}",
-  ],
+  alsoApplies: ["{count} z iných úrovní, platné aj tu: {where}", "{count} z iných úrovní, platné aj tu: {where}"],
   alsoAppliesNav: "Ďalšie úrovne",
   navNeeds: "S čím potrebujete pomoc",
   navOwn: "Vlastné zdroje",
@@ -8218,7 +8198,7 @@ const SK = {
   euTitle: "Komerčný rybolov v Európskej únii",
   euMetaTitle: "Podpora EÚ na prvé rybárske plavidlo",
   euMetaDescription: "Prečítajte si rámec EÚ pre podporu rybárov pri nadobudnutí prvého rybárskeho plavidla a prezrite si národné zdroje.",
-  euAppliesIn: ["Zdroje EÚ platné na tomto území: {count} · {where}", "Zdroje EÚ platné na tomto území: {count} · {where}"],
+  euAppliesIn: ["{count} z Európskej únie, platné aj tu: {where}", "{count} z Európskej únie, platné aj tu: {where}"],
   euAppliesLead: "Zdroje EÚ, ktoré platia aj v tomto štáte. Každý zdroj je opísaný raz na stránke EÚ.",
   euCountriesTitle: "Pozrite sa, čo platí vo vašom štáte",
   euCountriesLead: "Vyberte štát a uvidíte, aké zdroje sú tam zdokumentované.",
@@ -8371,8 +8351,7 @@ const SK = {
   reportLookingForm: "Nenašli ste, čo hľadáte?",
   reportMailSubjectLooking: "[FisheriesSuccession] Nenájdené",
   helpfulQuestion: "Bol tento záznam užitočný?",
-  helpfulFeedbackLead:
-    "Ak niečo chýba alebo nie je jasné, napíšte, čo ste potrebovali. Stačí jedna veta; odkaz na záznam sa v správe doplní automaticky.",
+  helpfulFeedbackLead: "Ak niečo chýba alebo nie je jasné, napíšte, čo ste potrebovali. Stačí jedna veta.",
   helpfulFeedbackAction: "Napísať, čo chýbalo",
   reportFeedbackTitle: "Tento záznam nebol užitočný",
   reportFeedbackLabel: "Čo by záznam urobilo užitočným?",
@@ -8410,7 +8389,7 @@ const SK = {
   noOpenCalls: "S vybranými filtrami nie sú zdokumentované žiadne výzvy otvorené podľa zverejnených dátumov.",
   removeOpenCalls: "Zrušiť filter otvorených výziev",
   applyOpen: "Otvorené v čase overenia",
-  applyOpenByDates: "Áno, podľa zdokumentovaných dátumov: otvorené do {date}",
+  applyOpenByDates: "Zdokumentovaný termín podania žiadosti: {date}",
   applyUpcoming: "Zatiaľ nie: výzva ešte nie je otvorená",
   applyClosed: "Nie: výzva je uzavretá",
   applyDeadlinePassed: "Nie: termín bol {date}",
@@ -8554,7 +8533,7 @@ const HU = {
   regionalRecordsTitle: "Források területenként",
   regionalRecordsLead: "Válasszon területet az arra vonatkozó források megtekintéséhez. Az országos és uniós források fent szerepelnek.",
   wholeCountryLead: "Országos szinten dokumentált programok és források. Minden tételnél látható, hol érvényes.",
-  alsoApplies: ["{count} más szintű forrás, amely itt is érvényes: {where}", "{count} más szintű forrás, amely itt is érvényes: {where}"],
+  alsoApplies: ["{count} más szintről, itt is érvényes: {where}", "{count} más szintről, itt is érvényes: {where}"],
   alsoAppliesNav: "További szintek",
   navNeeds: "Miben van szüksége segítségre",
   navOwn: "Saját források",
@@ -8596,7 +8575,7 @@ const HU = {
   euTitle: "Kereskedelmi halászat az Európai Unióban",
   euMetaTitle: "Uniós támogatás az első halászhajóhoz",
   euMetaDescription: "Olvassa el az első halászhajó megszerzését támogató uniós keretet, és nézze meg a nemzeti forrásokat.",
-  euAppliesIn: ["{count} uniós forrás, amely itt is érvényes: {where}", "{count} uniós forrás, amely itt is érvényes: {where}"],
+  euAppliesIn: ["{count} az Európai Unióból, itt is érvényes: {where}", "{count} az Európai Unióból, itt is érvényes: {where}"],
   euAppliesLead: "Ebben az országban is érvényes uniós források. Minden forrást egyszer, az uniós oldalon írunk le.",
   euCountriesTitle: "Nézze meg, mi érvényes az Ön országában",
   euCountriesLead: "Válasszon országot, és megnézheti, milyen forrásokat dokumentáltunk ott.",
@@ -8747,8 +8726,7 @@ const HU = {
   reportLookingForm: "Nem találta, amit keres?",
   reportMailSubjectLooking: "[FisheriesSuccession] Nem található",
   helpfulQuestion: "Hasznos volt ez a tétel?",
-  helpfulFeedbackLead:
-    "Ha valami hiányzik vagy nem világos, írja meg, mire lett volna szüksége. Egy mondat elég; a tétel automatikusan bekerül.",
+  helpfulFeedbackLead: "Ha valami hiányzik vagy nem világos, írja meg, mire lett volna szüksége. Egy mondat elég.",
   helpfulFeedbackAction: "Írja meg, mi hiányzott",
   reportFeedbackTitle: "Ez a tétel nem volt hasznos",
   reportFeedbackLabel: "Mitől lett volna hasznos ez a tétel?",
@@ -8788,7 +8766,7 @@ const HU = {
   noOpenCalls: "A kiválasztott szűrőkkel nincs a közzétett dátumok szerint nyitott dokumentált felhívás.",
   removeOpenCalls: "Nyitott felhívások szűrőjének törlése",
   applyOpen: "Az ellenőrzés időpontjában nyitott",
-  applyOpenByDates: "Igen, a dokumentált dátumok szerint: nyitva eddig: {date}",
+  applyOpenByDates: "Dokumentált pályázati határidő: {date}",
   applyUpcoming: "Még nem: a felhívás még nem nyílt meg",
   applyClosed: "Nem: a felhívás lezárult",
   applyDeadlinePassed: "Nem: a határidő {date} volt",
@@ -8931,13 +8909,13 @@ const WORDS = {
  */
 const SITUATIONS = {
   en: {
-    handover: { title: "Take over a vessel or a fish farm", hint: "Check the transfer and the permits before you buy." },
+    handover: { title: "Take over a vessel or a fish farm", hint: "Vessel transfers, licences and permits." },
     money: { title: "Find funding", hint: "Check first-vessel support and published application dates." },
     learn: { title: "Get a professional qualification", hint: "Find required titles, courses and exams." },
     context: { title: "Check the rules", hint: "Read the fisheries framework and the authorities’ guidance." },
   },
   es: {
-    handover: { title: "Hacerte cargo de un barco o un cultivo", hint: "Comprueba el traspaso y los permisos antes de comprar." },
+    handover: { title: "Hacerte cargo de un barco o un cultivo", hint: "Traspaso de barcos, licencias y permisos." },
     money: { title: "Buscar ayudas", hint: "Consulta la primera compra de un buque y los plazos publicados." },
     learn: { title: "Obtener un título profesional", hint: "Consulta los títulos exigidos, los cursos y los exámenes." },
     context: { title: "Consultar la normativa", hint: "Lee el marco pesquero y la información de las autoridades." },
@@ -8945,7 +8923,7 @@ const SITUATIONS = {
   pt: {
     handover: {
       title: "Assumir uma embarcação ou um estabelecimento aquícola",
-      hint: "Confirme como se faz a transmissão e que licenças são necessárias antes da compra.",
+      hint: "Transmissão de embarcações, licenças e autorizações.",
     },
     money: { title: "Encontrar apoios", hint: "Consulte os apoios à primeira embarcação e os prazos publicados." },
     learn: { title: "Obter uma qualificação profissional", hint: "Veja que títulos são exigidos e consulte os cursos e exames." },
@@ -8954,7 +8932,7 @@ const SITUATIONS = {
   it: {
     handover: {
       title: "Rilevare un peschereccio o un impianto di acquacoltura",
-      hint: "Verifica le regole del subentro e i permessi prima di acquistare.",
+      hint: "Subentro nei pescherecci, licenze e permessi.",
     },
     money: { title: "Trovare finanziamenti", hint: "Consulta gli aiuti per il primo peschereccio e le scadenze pubblicate." },
     learn: { title: "Ottenere un titolo professionale", hint: "Consulta i titoli richiesti, i corsi e gli esami." },
@@ -8963,7 +8941,7 @@ const SITUATIONS = {
   nl: {
     handover: {
       title: "Een vissersvaartuig of kwekerij overnemen",
-      hint: "Bekijk vooraf hoe de overdracht en vergunningen zijn geregeld.",
+      hint: "Overdracht van vaartuigen, vergunningen en machtigingen.",
     },
     money: { title: "Financiering vinden", hint: "Bekijk steun voor een eerste vissersvaartuig en de gepubliceerde aanvraagtermijnen." },
     learn: { title: "Een beroepskwalificatie behalen", hint: "Bekijk welke diploma’s, cursussen en examens nodig zijn." },
@@ -8972,7 +8950,7 @@ const SITUATIONS = {
   de: {
     handover: {
       title: "Ein Fischereifahrzeug oder eine Fischzucht übernehmen",
-      hint: "Informieren Sie sich vor dem Kauf über die Übertragung und die nötigen Genehmigungen.",
+      hint: "Übertragung von Fahrzeugen, Lizenzen und Genehmigungen.",
     },
     money: {
       title: "Förderung finden",
@@ -8984,7 +8962,7 @@ const SITUATIONS = {
   fr: {
     handover: {
       title: "Reprendre un navire ou une exploitation aquacole",
-      hint: "Vérifiez les démarches de transmission et les permis avant l’achat.",
+      hint: "Transmission de navires, licences et permis.",
     },
     money: { title: "Trouver des aides", hint: "Consultez les aides au premier navire et les dates de candidature publiées." },
     learn: { title: "Obtenir une qualification professionnelle", hint: "Trouvez les titres exigés, les formations et les examens." },
@@ -8996,7 +8974,7 @@ const SITUATIONS = {
   pl: {
     handover: {
       title: "Przejmij statek rybacki lub gospodarstwo akwakultury",
-      hint: "Przed zakupem sprawdź zasady przejęcia i wymagane zezwolenia.",
+      hint: "Przejęcie statków, licencje i zezwolenia.",
     },
     money: { title: "Znajdź wsparcie finansowe", hint: "Sprawdź pomoc na pierwszy statek i opublikowane terminy naborów." },
     learn: { title: "Zdobądź kwalifikacje zawodowe", hint: "Sprawdź wymagane uprawnienia, kursy i egzaminy." },
@@ -9005,7 +8983,7 @@ const SITUATIONS = {
   fi: {
     handover: {
       title: "Ota alus tai kalanviljelylaitos jatkettavaksi",
-      hint: "Tarkista siirto ja luvat ennen kuin ostat.",
+      hint: "Aluksen siirto, lisenssit ja luvat.",
     },
     money: {
       title: "Etsi rahoitusta",
@@ -9023,7 +9001,7 @@ const SITUATIONS = {
   el: {
     handover: {
       title: "Ανάλαβε ένα σκάφος ή μια μονάδα υδατοκαλλιέργειας",
-      hint: "Έλεγξε τη μεταβίβαση και τις άδειες πριν αγοράσεις.",
+      hint: "Μεταβίβαση σκαφών, άδειες και εγκρίσεις.",
     },
     money: {
       title: "Βρες χρηματοδότηση",
@@ -9041,7 +9019,7 @@ const SITUATIONS = {
   hr: {
     handover: {
       title: "Preuzmi plovilo ili uzgajalište",
-      hint: "Prije kupnje provjeri prijenos i dozvole.",
+      hint: "Prijenos plovila, licencije i dozvole.",
     },
     money: {
       title: "Pronađi financiranje",
@@ -9059,14 +9037,14 @@ const SITUATIONS = {
   sv: {
     handover: {
       title: "Ta över ett fiskefartyg eller en vattenbruksanläggning",
-      hint: "Kontrollera vilka regler som gäller för överlåtelsen och tillstånden innan du köper.",
+      hint: "Överlåtelse av fartyg, licenser och tillstånd.",
     },
     money: { title: "Hitta finansiering", hint: "Se stöd till förvärv av ett första fiskefartyg och publicerade ansökningsdatum." },
     learn: { title: "Skaffa en yrkesbehörighet", hint: "Se vilka behörigheter, kurser och prov som kan krävas." },
     context: { title: "Kontrollera reglerna", hint: "Läs regelverket för yrkesfiske och vattenbruk samt myndigheternas vägledning." },
   },
   sl: {
-    handover: { title: "Prevzem ribiškega plovila ali ribogojnice", hint: "Pred nakupom preverite postopek prenosa in dovoljenja." },
+    handover: { title: "Prevzem ribiškega plovila ali ribogojnice", hint: "Prenos plovil, licence in dovoljenja." },
     money: { title: "Iskanje financiranja", hint: "Preverite podporo za prvo ribiško plovilo in objavljene prijavne roke." },
     learn: { title: "Pridobitev poklicne kvalifikacije", hint: "Poiščite zahtevana spričevala, tečaje in izpite." },
     context: { title: "Preverjanje pravil", hint: "Preberite predpise o ribištvu in navodila pristojnih organov." },
@@ -9074,7 +9052,7 @@ const SITUATIONS = {
   da: {
     handover: {
       title: "Overtag et fartøj eller en akvakulturvirksomhed",
-      hint: "Kontrollér reglerne for overdragelse og tilladelser, før du køber.",
+      hint: "Overdragelse af fartøjer, licenser og tilladelser.",
     },
     money: {
       title: "Find finansiering",
@@ -9084,7 +9062,7 @@ const SITUATIONS = {
     context: { title: "Kontrollér reglerne", hint: "Læs reglerne for erhvervsfiskeri og akvakultur og myndighedernes vejledning." },
   },
   et: {
-    handover: { title: "Võta üle kalalaev või kalakasvandus", hint: "Enne ostmist kontrolli üleandmise ja lubade reegleid." },
+    handover: { title: "Võta üle kalalaev või kalakasvandus", hint: "Laevade üleandmine, load ja litsentsid." },
     money: { title: "Leia rahastus", hint: "Vaata teavet esimese kalalaeva soetamise toetuse ja avaldatud taotluskuupäevade kohta." },
     learn: { title: "Omanda kutsekvalifikatsioon", hint: "Vaata, milliseid tunnistusi, kursusi ja eksameid nõutakse." },
     context: { title: "Kontrolli reegleid", hint: "Loe kutselise kalapüügi ja vesiviljeluse reegleid ning asutuste juhiseid." },
@@ -9092,7 +9070,7 @@ const SITUATIONS = {
   bg: {
     handover: {
       title: "Поемете риболовен кораб или рибовъдно стопанство",
-      hint: "Преди покупка проверете правилата за прехвърляне и разрешителните.",
+      hint: "Прехвърляне на кораби, лицензии и разрешителни.",
     },
     money: { title: "Намерете финансиране", hint: "Вижте информацията за помощ за първи риболовен кораб и публикуваните срокове." },
     learn: { title: "Придобийте квалификация", hint: "Вижте какви свидетелства, курсове и изпити се изискват." },
@@ -9101,14 +9079,14 @@ const SITUATIONS = {
   ro: {
     handover: {
       title: "Preia o navă de pescuit sau o fermă piscicolă",
-      hint: "Înainte de cumpărare, verifică regulile de transfer și autorizațiile.",
+      hint: "Transferul navelor, licențe și autorizații.",
     },
     money: { title: "Găsește finanțare", hint: "Vezi informațiile despre sprijinul pentru prima navă și termenele publicate." },
     learn: { title: "Obține o calificare", hint: "Vezi ce certificate, cursuri și examene se cer." },
     context: { title: "Verifică regulile", hint: "Citește regulile pentru pescuit comercial și acvacultură și îndrumările instituțiilor." },
   },
   lv: {
-    handover: { title: "Pārņemt zvejas kuģi vai zivju audzētavu", hint: "Pirms pirkšanas pārbaudiet nodošanas noteikumus un atļaujas." },
+    handover: { title: "Pārņemt zvejas kuģi vai zivju audzētavu", hint: "Kuģu nodošana, licences un atļaujas." },
     money: { title: "Atrast finansējumu", hint: "Skatiet informāciju par atbalstu pirmajam kuģim un publicētos termiņus." },
     learn: { title: "Iegūt kvalifikāciju", hint: "Skatiet, kādas apliecības, kursi un eksāmeni ir vajadzīgi." },
     context: { title: "Pārbaudīt noteikumus", hint: "Izlasiet komerciālās zvejas un akvakultūras noteikumus un iestāžu norādījumus." },
@@ -9116,7 +9094,7 @@ const SITUATIONS = {
   lt: {
     handover: {
       title: "Perimti žvejybos laivą ar žuvininkystės ūkį",
-      hint: "Prieš pirkdami patikrinkite perleidimo taisykles ir leidimus.",
+      hint: "Laivų perleidimas, licencijos ir leidimai.",
     },
     money: { title: "Rasti finansavimą", hint: "Žiūrėkite informaciją apie paramą pirmajam laivui ir paskelbtus terminus." },
     learn: { title: "Įgyti kvalifikaciją", hint: "Žiūrėkite, kokių pažymėjimų, kursų ir egzaminų reikia." },
@@ -9128,20 +9106,20 @@ const SITUATIONS = {
   mt: {
     handover: {
       title: "Ħu f’idejk bastiment tas-sajd jew razzett tal-ħut",
-      hint: "Qabel tixtri, iċċekkja r-regoli tat-trasferiment u l-permessi.",
+      hint: "Trasferiment ta’ bastimenti, liċenzji u permessi.",
     },
     money: { title: "Sib finanzjament", hint: "Ara l-informazzjoni dwar l-għajnuna għall-ewwel bastiment u l-iskadenzi ppubblikati." },
     learn: { title: "Ikseb kwalifika", hint: "Ara liema ċertifikati, korsijiet u eżamijiet huma meħtieġa." },
     context: { title: "Iċċekkja r-regoli", hint: "Aqra r-regoli tas-sajd kummerċjali u tal-akkwakultura u l-gwida tal-awtoritajiet." },
   },
   cs: {
-    handover: { title: "Převzít rybářské plavidlo nebo rybí farmu", hint: "Před koupí ověřte pravidla převodu a povolení." },
+    handover: { title: "Převzít rybářské plavidlo nebo rybí farmu", hint: "Převod plavidel, licence a povolení." },
     money: { title: "Najít financování", hint: "Podívejte se na informace o podpoře prvního plavidla a na zveřejněné termíny." },
     learn: { title: "Získat kvalifikaci", hint: "Zjistěte, jaká osvědčení, kurzy a zkoušky se vyžadují." },
     context: { title: "Ověřit pravidla", hint: "Přečtěte si pravidla pro rybolov a akvakulturu a pokyny institucí." },
   },
   sk: {
-    handover: { title: "Prevziať rybárske plavidlo alebo rybiu farmu", hint: "Pred kúpou overte pravidlá prevodu a povolenia." },
+    handover: { title: "Prevziať rybárske plavidlo alebo rybiu farmu", hint: "Prevod plavidiel, licencie a povolenia." },
     money: { title: "Nájsť financovanie", hint: "Pozrite si informácie o podpore prvého plavidla a zverejnené termíny." },
     learn: { title: "Získať kvalifikáciu", hint: "Zistite, aké osvedčenia, kurzy a skúšky sa vyžadujú." },
     context: { title: "Overiť pravidlá", hint: "Prečítajte si pravidlá pre rybolov a akvakultúru a pokyny inštitúcií." },
@@ -9149,7 +9127,7 @@ const SITUATIONS = {
   hu: {
     handover: {
       title: "Halászhajó vagy akvakultúrával foglalkozó gazdaság átvétele",
-      hint: "Vásárlás előtt ellenőrizze az átruházás és az engedélyek szabályait.",
+      hint: "Hajók átruházása, engedélyek és jogosítványok.",
     },
     money: {
       title: "Finanszírozás keresése",

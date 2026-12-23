@@ -57,6 +57,8 @@ test("a bot challenge is neither a pass nor a failure", () => {
   assert.equal(looksLikeBotChallenge("https://example.test/shield?u=/aid/young-farmers", null), true);
   assert.equal(looksLikeBotChallenge("https://example.test/aid", normalizeHtml("<p>Verify you are human to continue</p>")), true);
   assert.equal(looksLikeBotChallenge("https://example.test/aid", normalizeHtml("<p>Ayudas para jóvenes agricultores</p>")), false);
+  const radware = "<p>This question is for testing whether you are a human visitor</p>";
+  assert.equal(looksLikeBotChallenge("https://example.test/aid", normalizeHtml(radware)), true);
 });
 
 test("a page that answers 200 and says it does not exist has not verified anything", () => {

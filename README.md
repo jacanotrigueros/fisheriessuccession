@@ -2,7 +2,21 @@
 
 A directory of official resources for taking over professional fishing and aquaculture businesses in Europe, at sea and in inland waters. Recreational fishing is excluded. Every fact links to a public source and the date it was read. The site is [fisheriessuccession.eu](https://fisheriessuccession.eu).
 
-The 2026 edition covers the EU framework and national editions of EU member states, with the aim of covering all 27; the site lists the ones published. Coverage differs from one territory to another. It is a directory, not a replacement for the official services. [What the research found](research/findings-2026.md) gives the figures and gaps, [Aquatic scope](docs/aquatic-scope.md) the activities and European statistics, and [decisions](decisions/) why each rule is the way it is.
+The 2026 edition covers the EU framework and national editions of all 27 EU member states. Coverage differs from one territory to another. It is a directory, not a replacement for the official services. [What the research found](research/findings-2026.md) gives the figures and gaps, [Aquatic scope](docs/aquatic-scope.md) the activities and European statistics, and [decisions](decisions/) why each rule is the way it is.
+
+## Start here
+
+- [Every country](https://fisheriessuccession.eu/)
+- [Search across Europe](https://fisheriessuccession.eu/search/)
+- [Open data, one JSON file per country](https://fisheriessuccession.eu/data/)
+- [Spain](https://fisheriessuccession.eu/es/)
+- [France](https://fisheriessuccession.eu/fr/)
+- [Italy](https://fisheriessuccession.eu/it/)
+- [Portugal](https://fisheriessuccession.eu/pt/)
+- [Netherlands](https://fisheriessuccession.eu/nl/)
+- [Ireland](https://fisheriessuccession.eu/ie/)
+
+Each country page is written in the language of the country.
 
 ## Develop
 

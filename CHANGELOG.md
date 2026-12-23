@@ -3,6 +3,20 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
+## 1.13.0 — 2026-12-23
+
+- Add four Irish records: boat licensing, the duty to tell a buyer about licence points, aquaculture licensing
+  and the Young Fisher Scheme as launched in 2024.
+- Add the Nouvelle-Aquitaine aid for starting or taking over a shellfish farm.
+- Close the 2027 oyster dredge licence call and update the Brandenburg fish farming apprenticeship.
+- Link the Italian navigation code to each article; the previous addresses opened its first page.
+- Say from when the deadline to transfer a Spanish water concession runs.
+- Stop naming a resource twice in Hungarian and Slovak headings and complete a Czech sentence on fishing permits.
+- Say in the README that the edition covers the 27 member states and link its main pages.
+- Pin every workflow action to a commit and let only the deploy job publish the site.
+- Escape structured data in breadcrumbs so that a name can never close its script.
+- Publish `/.well-known/security.txt` with the private channel for reporting a vulnerability.
+
 ## 1.12.3 — 2026-12-23
 
 - Use the css-select release that carries the patched domutils.

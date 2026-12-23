@@ -1,0 +1,5 @@
+Contact: https://github.com/jacanotrigueros/fisheriessuccession/security/advisories/new
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: en, es
+Canonical: https://fisheriessuccession.eu/.well-known/security.txt
+Policy: https://github.com/jacanotrigueros/fisheriessuccession/blob/master/SECURITY.md
