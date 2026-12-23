@@ -10,6 +10,7 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 - Add the Nouvelle-Aquitaine aid for starting or taking over a shellfish farm.
 - Close the 2027 oyster dredge licence call and update the Brandenburg fish farming apprenticeship.
 - Say from when the deadline to transfer a Spanish water concession runs.
+- Stop naming a resource twice in Hungarian headings and complete a Czech sentence on fishing permits.
 - Pin every workflow action to a commit and let only the deploy job publish the site.
 - Escape structured data in breadcrumbs so that a name can never close its script.
 - Publish `/.well-known/security.txt` with the private channel for reporting a vulnerability.

@@ -194,3 +194,46 @@ test("slovene takes one of four forms after a number", () => {
     [0, 1, 2, 3],
   );
 });
+
+test("a sentence that takes a count does not name the thing counted a second time", () => {
+  // The count arrives with its noun: «{count} Evropské unie» is filled with «8 zdrojů».
+  for (const language of [
+    "en",
+    "es",
+    "de",
+    "fr",
+    "it",
+    "pt",
+    "nl",
+    "ro",
+    "el",
+    "pl",
+    "hu",
+    "hr",
+    "et",
+    "fi",
+    "da",
+    "lv",
+    "sv",
+    "cs",
+    "sk",
+    "lt",
+    "sl",
+    "bg",
+  ]) {
+    const text = words(language);
+    const says = (name: string, templates: readonly string[], nouns: readonly string[]) => {
+      for (const template of templates)
+        for (const noun of nouns)
+          assert.doesNotMatch(
+            template,
+            new RegExp(String.raw`(?<!\p{L})${noun}(?!\p{L})`, "iu"),
+            `${language} ${name}: «${template}» already receives «${noun}» inside {count}`,
+          );
+    };
+    says("alsoApplies", text.alsoApplies, text.record);
+    says("euAppliesIn", text.euAppliesIn, text.record);
+    says("resultsFor", [text.resultsFor], text.result);
+    says("filteredResults", [text.filteredResults], text.result);
+  }
+});
