@@ -59,6 +59,11 @@
       "date": "2026-12-14",
       "by": "CLAUDE",
       "summary": "La fiche du FEAMPA en Corse a été vérifiée et ajoutée."
+    },
+    {
+      "date": "2026-12-23",
+      "by": "CLAUDE (claude-sonnet-5-5)",
+      "summary": "Page relue dans un navigateur : elle ne dit pas qui peut demander l’aide à l’installation, seulement qu’elle favorise l’installation des jeunes pêcheurs ; les conditions d’octroi sont dans les DOMO. La fiche le dit maintenant, sans âge ni autre condition inventés."
     }
   ]
 }
