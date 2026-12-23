@@ -4,7 +4,7 @@
   "edition": "2026",
   "country": "ES",
   "officialName": "España",
-  "published": "2026-12-22",
+  "published": "2026-12-23",
   "summary": "Recursos sobre cómo hacerse cargo de un barco de pesca o una explotación de acuicultura en España, cambiar su titularidad, consultar las cuotas de pesca y encontrar ayudas, permisos y formación.",
   "coverage": {
     "status": "PARTIAL",
@@ -190,9 +190,9 @@
       },
       "operator": "Ministerio de Transportes y Movilidad Sostenible",
       "operatorType": "PUBLIC",
-      "whatItOffers": "La compraventa o donación del barco se comunica a Marina Mercante: a la Dirección General si mide seis metros o más entre perpendiculares, y a la Jefatura Provincial si mide menos. Quien adquiere tiene un máximo de tres meses desde la firma de la escritura o del contrato de compraventa.",
+      "whatItOffers": "La compraventa o donación del barco se comunica a Marina Mercante: a la Dirección General si mide seis metros o más entre perpendiculares, y a la capitanía marítima si mide menos. Quien adquiere tiene un máximo de tres meses desde la firma de la escritura o del contrato de compraventa.",
       "whoCanUseIt": "Quien adquiere un barco entre vivos. Las fuentes leídas no dicen cómo se hace en una herencia.",
-      "howToAccess": "La sede electrónica del Ministerio de Transportes ofrece el trámite de anotación de transferencia de propiedad. El reglamento pide una copia autorizada de la escritura.",
+      "howToAccess": "La sede electrónica del Ministerio de Transportes ofrece el trámite de anotación de transferencia de propiedad. El reglamento pide una copia autorizada de la escritura. El reglamento dice que el cambio se anota en Marina Mercante con carácter definitivo cuando se acredita su inscripción en el registro mercantil correspondiente. El reglamento de 1989 nombra a la Jefatura Provincial; desde 2007 esas referencias se entienden hechas a los Capitanes Marítimos. La Ley de Navegación Marítima de 2014 sitúa la inscripción de la propiedad en la Sección de Buques del Registro de Bienes Muebles.",
       "accessUrl": "https://sede.transportes.gob.es/areas-actividad/marina-mercantemaritimo/registro-buques/buques-servicio/otros-tramites-relativas-datos-registrales",
       "notes": "Es un trámite distinto del cambio de armador y de los permisos que dependan de la comunidad autónoma.",
       "languages": ["es"],
@@ -200,13 +200,14 @@
         {
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-19704",
           "title": "Real Decreto 1027/1989, sobre abanderamiento, matriculación de buques y registro marítimo",
-          "consultedOn": "2026-12-22",
+          "consultedOn": "2026-12-23",
           "quotes": [
             "la transferencia ínter vivos a título oneroso o lucrativo, de la propiedad de un buque",
             "será necesaria notificación a la Dirección General de la Marina Mercante",
             "deberán ser comunicadas por el adquirente, aportando, dentro del plazo máximo de tres meses, contados desde la fecha en que se firmó la escritura, una copia autorizada de la misma",
             "eslora entre perpendiculares sea igual o superior a seis metros",
-            "se notificará a la Jefatura Provincial de la Marina Mercante"
+            "se notificará a la Jefatura Provincial de la Marina Mercante",
+            "así como la transferencia de propiedad, se anotarán en el asiento de matrícula con carácter definitivo a la vista de la certificación que acredite haberse inscrito los mismos en el Registro Mercantil correspondiente."
           ]
         },
         {
@@ -215,6 +216,23 @@
           "consultedOn": "2026-12-15",
           "quotes": [
             "La solicitud de anotación de transferencia de propiedad deberá ser comunicada por el adquirente dentro del plazo máximo de tres meses, contado desde la fecha en que se firmó la escritura o contrato de compraventa."
+          ]
+        },
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-10951",
+          "title": "Real Decreto 638/2007, sobre las Capitanías Marítimas y los Distritos Marítimos",
+          "consultedOn": "2026-12-23",
+          "quotes": [
+            "a los Jefes Provinciales de la Marina Mercante",
+            "deberán entenderse hechas, respectivamente, a los Capitanes Marítimos"
+          ]
+        },
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-7877",
+          "title": "Ley 14/2014, de Navegación Marítima",
+          "consultedOn": "2026-12-23",
+          "quotes": [
+            "para que produzca efectos respecto de terceros deberá inscribirse en la Sección de Buques del Registro de Bienes Muebles"
           ]
         }
       ]
@@ -234,7 +252,7 @@
       "operatorType": "PUBLIC",
       "whatItOffers": "Este trámite del Ministerio sirve para comunicar quién explota un barco de pesca y actualizar los datos del armador o del propietario. Quien figura como propietario en el Registro de Flota es también el armador, salvo que la hoja de asiento recoja una cesión de uso o explotación.",
       "whoCanUseIt": "Barcos de la lista 3ª. El procedimiento pide que la cesión de uso esté anotada en la hoja de asiento. Para los de la lista 4ª hay que dirigirse a la comunidad autónoma del puerto base.",
-      "howToAccess": "Se solicita de forma electrónica en la sede del Ministerio. El plazo de resolución es de tres meses y el procedimiento indica que el silencio produce caducidad.",
+      "howToAccess": "Se solicita de forma electrónica en la sede del Ministerio. El plazo de resolución es de tres meses y el procedimiento indica que el silencio produce caducidad. Se presenta con el formulario de la sede y, si actúa otra persona sin poder acreditado, con el anexo de representación.",
       "accessUrl": "https://sede.mapa.gob.es/portal/site/seMAPA/ficha-procedimiento?procedure_suborg_responsable=28&procedure_etiqueta_pdu=null&procedure_id=873&by=type",
       "notes": "Es un trámite distinto de la anotación de la propiedad del barco en Marina Mercante.",
       "languages": ["es"],
@@ -242,11 +260,13 @@
         {
           "url": "https://sede.mapa.gob.es/portal/site/seMAPA/ficha-procedimiento?procedure_suborg_responsable=28&procedure_etiqueta_pdu=null&procedure_id=873&by=type",
           "title": "Sede del MAPA: cambio de armador y actualización de datos del armador o propietario",
-          "consultedOn": "2026-12-15",
+          "consultedOn": "2026-12-23",
           "quotes": [
             "Solicitud de cambio de armador/a de un buque de pesca de lista 3ª",
             "Que la cesión de uso esté anotada en la hoja de asiento.",
-            "con efecto del silencio Caducidad"
+            "con efecto del silencio Caducidad",
+            "Formulario de solicitud electrónico",
+            "SE DEBERÁ CUMPLIMENTAR Y ADJUNTAR A LA SOLICITUD EL ANEXO DE REPRESENTACIÓN FACILITADO."
           ]
         },
         {
@@ -280,7 +300,7 @@
       "operatorType": "PUBLIC",
       "whatItOffers": "Tras cambiar de propietario o de armador, se puede pedir otro puerto base en la comunidad autónoma de su domicilio social o fiscal, sin cambiar de caladero y sin tener que haber hecho allí la mayoría de los días de desembarque del último año.",
       "whoCanUseIt": "Barcos que cambian de propietario o de armador, para un puerto de la comunidad autónoma donde estos tengan su domicilio social o fiscal y sin cambiar de caladero.",
-      "howToAccess": "Se solicita en los seis meses siguientes al cambio en el Registro de Flota. Dentro de una misma comunidad autónoma decide esta; entre comunidades distintas, o en Ceuta y Melilla, la persona propietaria lo pide a la Dirección General de Ordenación Pesquera y Acuicultura, que resuelve en seis meses; sin respuesta, se entiende denegado.",
+      "howToAccess": "Esta posibilidad se pide en los seis meses siguientes al cambio en el Registro de Flota. Fuera de este y de otros casos que prevé el decreto, la mayoría de los días de desembarque de los doce meses anteriores tiene que haber sido en el puerto pedido. Dentro de una misma comunidad autónoma decide esta; entre comunidades distintas, o en Ceuta y Melilla, la persona propietaria lo pide a la Dirección General de Ordenación Pesquera y Acuicultura, que resuelve en seis meses; sin respuesta, se entiende denegado.",
       "accessUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-23044",
       "notes": "El puerto tiene que adaptarse a las necesidades del barco, permitir vender las capturas y prestar servicios, y el cambio no puede ir contra las medidas que limitan el esfuerzo pesquero. Vale desde que consta en el Registro de Flota.",
       "languages": ["es"],
@@ -288,14 +308,15 @@
         {
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-23044",
           "title": "Real Decreto 1044/2022, de 27 de diciembre, de ordenación de la flota pesquera",
-          "consultedOn": "2026-12-22",
+          "consultedOn": "2026-12-23",
           "quotes": [
             "Cuando se efectúe el cambio de la persona propietaria o del armador o armadora, y siempre que el puerto base solicitado esté ubicado en la comunidad autónoma donde tengan su domicilio social o fiscal, sin que esto suponga un cambio de caladero.",
             "La solicitud se efectuará en los seis meses siguientes a la fecha de cambio de la propiedad o de armador o armadora en el Registro de Flota.",
             "cuando el puerto base de procedencia y el solicitado, estén ubicados en comunidades autónomas distintas o en puertos de las ciudades de Ceuta y Melilla",
             "dictará resolución motivada en el plazo máximo de seis meses desde la presentación de la solicitud",
             "la solicitud se entenderá desestimada por silencio administrativo",
-            "Los cambios de puerto base serán efectivos una vez sean anotados en el Registro de Flota"
+            "Los cambios de puerto base serán efectivos una vez sean anotados en el Registro de Flota",
+            "el número de días de desembarques en el puerto solicitado sea mayoritario en los doce meses previos a la solicitud"
           ]
         },
         {
@@ -592,18 +613,20 @@
       "whatItOffers": "Los barcos pesqueros de la sección 1 del Registro General de la Flota están adscritos a un censo por caladero y, dentro de él, a una modalidad de pesca.",
       "howToAccess": "El censo por modalidad y el puerto base de cada barco se consultan en el Registro General de la Flota Pesquera.",
       "accessUrl": "https://www.mapa.gob.es/es/pesca/temas/registro-flota",
-      "notes": "Solo los barcos incluidos en un censo por caladero y modalidad pueden tener licencia de pesca. Algunas pesquerías o zonas exigen además un censo específico, que puede limitar cuántos barcos entran.",
+      "notes": "Solo los barcos incluidos en un censo por caladero y modalidad pueden tener licencia de pesca. Algunas pesquerías o zonas exigen además un censo específico, que puede limitar cuántos barcos entran. Para pescar, un barco necesita licencia, alta en el Registro General de la Flota Pesquera y pertenecer a un censo por caladero y modalidad.",
       "languages": ["es"],
       "sources": [
         {
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-7052",
           "title": "Ley 5/2023, de 17 de marzo, de pesca sostenible e investigación pesquera",
-          "consultedOn": "2026-12-22",
+          "consultedOn": "2026-12-23",
           "quotes": [
             "Todos los buques incluidos en la Sección 1 del Registro General de la Flota Pesquera estarán adscritos a un censo por caladero y, dentro de éste, a una modalidad de pesca.",
             "Sólo los buques incluidos en un censo por caladero y modalidad podrán ser provistos de una licencia de pesca.",
             "podrá establecer censos específicos para el acceso a determinadas pesquerías o para el ejercicio de la actividad en ciertas zonas",
-            "pudiéndose limitar el número de buques o la capacidad pesquera"
+            "pudiéndose limitar el número de buques o la capacidad pesquera",
+            "son requisitos indispensables, en todo caso, para el acceso a los recursos pesqueros",
+            "Estar en situación de alta en el Registro General de la Flota Pesquera"
           ]
         },
         {
@@ -985,9 +1008,9 @@
     {
       "id": "es-cuota-unida-al-barco",
       "generatorId": "claude-2026-12-22",
-      "name": "Cuota y herencia: la cuota va unida a un barco",
+      "name": "Cuota y herencia de un barco de pesca",
       "metaTitle": "Herencia de un barco: qué pasa con la cuota de pesca",
-      "metaDescription": "La ley española une la cuota de pesca a un barco. Qué dice sobre quién la usa y qué no dice sobre la herencia.",
+      "metaDescription": "Qué dice la ley española sobre la cuota de un barco y la de grupos de barcos, y qué no dice sobre la herencia.",
       "kind": "POLICY",
       "status": "ACTIVE",
       "scope": {
@@ -995,7 +1018,7 @@
       },
       "operator": "Secretaría General de Pesca",
       "operatorType": "PUBLIC",
-      "whatItOffers": "La cuota va unida a un barco: la ley dice que no puede desvincularse de él, y solo pasa de un barco a otro con autorización. En una herencia, por tanto, hay que mirar quién se queda con el barco.",
+      "whatItOffers": "La ley dice que las posibilidades de pesca no pueden desvincularse de un barco. Se pueden asignar a un barco, y entonces pasan a otro con autorización del Ministerio, o a grupos de barcos, y entonces no se pueden transmitir para siempre. En una herencia hay que mirar quién se queda con el barco.",
       "whoCanUseIt": "Propietarios y armadores de barcos con cuota.",
       "howToAccess": "El barco tiene que conservar la licencia, el alta en el Registro de Flota y el censo. Si cambia el armador, el nuevo debe comunicarlo al Ministerio.",
       "accessUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-7052",
@@ -1005,13 +1028,14 @@
         {
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-7052",
           "title": "Ley 5/2023, de 17 de marzo, de pesca sostenible e investigación pesquera",
-          "consultedOn": "2026-12-22",
+          "consultedOn": "2026-12-23",
           "quotes": [
             "tengan unas posibilidades de pesca, que no pueden desvincularse de un buque",
             "se podrán asignar posibilidades de pesca a buques o a grupos de buques",
             "previa autorización del Ministerio de Agricultura, Pesca y Alimentación, se podrán transmitir total o parcialmente",
             "Ningún negocio jurídico podrá alterar, limitar o excluir el régimen de transmisión de las posibilidades de pesca de los buques",
-            "En caso de cambio de armador, el nuevo armador deberá comunicarlo al Ministerio de Agricultura, Pesca y Alimentación"
+            "En caso de cambio de armador, el nuevo armador deberá comunicarlo al Ministerio de Agricultura, Pesca y Alimentación",
+            "No cabe la transmisión definitiva de posibilidades de pesca asignadas por grupos de buques."
           ]
         },
         {

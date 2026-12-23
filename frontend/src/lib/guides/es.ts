@@ -1,5 +1,5 @@
 /** Spain's pages for leaving fishing or taking it over: the questions, and the words around them. */
-import { reader, type Group, type Guide, type Page } from "../handover.ts";
+import { reader, type Group, type Guide, type Overview, type Page } from "../handover.ts";
 
 const { territory, regions, ask, unreviewed } = reader("ES");
 
@@ -36,7 +36,7 @@ const boatOwnership = [
 const inactive = ["howToAccess", "Para recuperarlo"] as const;
 const boatState = [
   ask("¿Qué pasa si el barco deja de faenar?", "es-baja-flota-inactividad", [...inactive]),
-  ask("¿Se puede cambiar de puerto base tras cambiar de dueño?", "es-cambio-puerto-base", ["howToAccess", "Se solicita en los seis"]),
+  ask("¿Se puede cambiar de puerto base tras cambiar de dueño?", "es-cambio-puerto-base", ["howToAccess", "Esta posibilidad se pide"]),
   ask("¿Se puede cambiar un barco de censo o de modalidad?", "es-cambio-de-censo", ["whoCanUseIt", "No se autoriza"]),
 ];
 const boatByRegion = [
@@ -96,6 +96,92 @@ const farm = [
   ]),
   ask("¿Puede perderse una autorización de acuicultura en Extremadura?", "extremadura-autorizacion-acuicultura"),
 ];
+const ownerRecord = ask("Cambio de propietario", "es-cambio-propietario-buque");
+const registryRecord = ask("Inscripción de la propiedad", "es-inscripcion-propiedad-buque");
+const operatorRecord = ask("Cambio de armador", "es-cambio-armador-buque");
+const licenceRecord = ask("Licencia de pesca", "es-licencia-comunitaria-pesca");
+const quotaRecord = ask("Cuota y herencia", "es-cuota-unida-al-barco");
+const portRecord = ask("Cambio de puerto base", "es-cambio-puerto-base");
+const censusRecord = ask("Censos de la flota", "es-censos-de-flota");
+const fleetRecord = ask("Registro de la Flota", "es-registro-flota-pesquera");
+const galiciaRecord = ask("Permiso de Galicia", "galicia-permiso-explotacion-cambio-barco");
+
+const vesselOverview: Overview = {
+  title: "De un vistazo: qué hace falta y ante quién",
+  columns: ["Qué", "Qué hace falta", "Ante quién, plazo y papeles"],
+  rows: [
+    {
+      what: "Propiedad del barco",
+      needs: "Comunicar e inscribir",
+      detail:
+        "Tras una venta o donación hay tres meses para comunicarlo a Marina Mercante: a la Dirección General si el barco mide seis metros o más entre perpendiculares, a la capitanía marítima si mide menos. Para que valga frente a terceros se inscribe en el Registro de Bienes Muebles. Las normas leídas no dicen cómo se hace en una herencia.",
+      records: [ownerRecord, registryRecord],
+    },
+    {
+      what: "Armador (quien explota el barco)",
+      needs: "Actualizar el armador",
+      detail:
+        "Lista 3ª: se solicita al Ministerio de Agricultura, Pesca y Alimentación; según su sede, resuelve en tres meses y el silencio produce caducidad. Lista 4ª: a la comunidad autónoma del puerto base.",
+      records: [operatorRecord],
+    },
+    {
+      what: "Licencia de pesca",
+      needs: "Vinculada al barco",
+      detail:
+        "No se transmite por separado. Si cambia el armador, el nuevo lo comunica al Ministerio. Comprar el barco no acredita por sí solo que se pueda faenar.",
+      records: [licenceRecord],
+    },
+    {
+      what: "Registro de Flota y censo",
+      needs: "Estar en los dos",
+      detail:
+        "Para pescar, el barco necesita además estar de alta en el Registro General de la Flota Pesquera y en un censo por caladero y modalidad.",
+      records: [fleetRecord, censusRecord],
+    },
+    {
+      what: "Cuota",
+      needs: "Depende de la asignación",
+      detail:
+        "La asignada a un barco pasa a otro con autorización del Ministerio. La de grupos de barcos no se transmite para siempre. La ley no describe un trámite propio para la herencia.",
+      records: [quotaRecord],
+    },
+    {
+      what: "Puerto base, si se quiere otro",
+      needs: "Pedir autorización",
+      detail:
+        "Salvo excepciones, la mayoría de los desembarques del último año tienen que haber sido allí. Tras cambiar de dueño o armador hay seis meses para pedirlo sin ese requisito, en la comunidad de su domicilio social o fiscal y sin cambiar de caladero. Decide la comunidad autónoma; entre comunidades distintas, o en Ceuta y Melilla, la Dirección General de Ordenación Pesquera y Acuicultura.",
+      records: [portRecord],
+    },
+    {
+      what: "Galicia",
+      needs: "Conformidad y autorización previas",
+      detail:
+        "El permiso de explotación solo pasa junto con el barco y con conformidad previa de la consejería de pesca; no se exige a los barcos que solo faenan en aguas exteriores. Si el barco mantiene puerto base en Galicia, cambiar de dueño necesita además su autorización previa.",
+      records: [galiciaRecord],
+    },
+  ],
+  afterTable: "De las demás comunidades no se ha revisado si exigen un permiso propio.",
+  order: {
+    title: "Qué va antes",
+    steps: [
+      {
+        text: "En Galicia, la conformidad para que pase el permiso y la autorización para cambiar de dueño son previas.",
+        record: galiciaRecord,
+      },
+      {
+        text: "Marina Mercante anota la propiedad como definitiva cuando se acredita su inscripción registral (Real Decreto 1027/1989 y Ley 14/2014).",
+        record: ownerRecord,
+      },
+      {
+        text: "Si hay una cesión de uso, tiene que estar anotada en la hoja de asiento para pedir el cambio de armador.",
+        record: operatorRecord,
+      },
+      { text: "El plazo de seis meses del puerto base cuenta desde el cambio en el Registro de Flota.", record: portRecord },
+    ],
+    rest: "No se ha encontrado un orden general para todos los trámites.",
+  },
+};
+
 const retiring = [
   ask("¿Puede jubilarse antes un pescador o un mariscador?", "es-jubilacion-regimen-mar", ["whoCanUseIt", "No se aplica"]),
   ask("¿Hay ayuda por retirar un barco de pesca?", "es-paralizacion-definitiva-ayuda", ["whoCanUseIt", "El barco debe"]),
@@ -148,6 +234,7 @@ const pages: Page[] = [
     description:
       "Qué cambia al comprar o heredar un barco de pesca en España: propiedad, armador, licencia, cuotas y trámites administrativos.",
     lead: "La propiedad del barco, el armador, la licencia de pesca y las cuotas son cosas distintas. Comprar o heredar el barco no acredita por sí solo que se pueda faenar.",
+    overview: vesselOverview,
     groups: [
       { id: "heredar", title: "Heredar un barco", items: boatInherited },
       { id: "propiedad", title: "Propiedad y licencia", items: boatOwnership },
