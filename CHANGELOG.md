@@ -3,7 +3,7 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
-## Unreleased
+## 1.13.2 — 2026-12-24
 
 - Say that the 2026 Basque first vessel call is closed, give both closing dates and the 40 % rate.
 - Record the source hosts that have no permission on file.
