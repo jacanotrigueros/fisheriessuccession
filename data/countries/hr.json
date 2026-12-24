@@ -1,7 +1,6 @@
 {
   "schemaVersion": "1.0.0",
   "schemaId": "country-snapshot",
-  "edition": "2026",
   "country": "HR",
   "officialName": "Hrvatska",
   "published": "2026-12-23",
@@ -60,11 +59,13 @@
       ],
       "calls": [
         {
+          "id": "2025",
           "name": "Natječaj 2025.",
           "state": "CLOSED",
           "opens": "2025-04-16",
           "closes": "2025-07-15",
-          "sourceUrl": "https://narodne-novine.nn.hr/clanci/oglasi/o8394068.html"
+          "sourceUrl": "https://narodne-novine.nn.hr/clanci/oglasi/o8394068.html",
+          "consultedOn": "2026-12-06"
         }
       ],
       "implements": [

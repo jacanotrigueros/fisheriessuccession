@@ -1,7 +1,6 @@
 {
   "schemaVersion": "1.0.0",
   "schemaId": "country-snapshot",
-  "edition": "2026",
   "country": "IE",
   "officialName": "Ireland",
   "published": "2026-12-23",
@@ -58,10 +57,12 @@
       "languages": ["en", "ga"],
       "calls": [
         {
+          "id": "2026",
           "name": "Oyster Dredge Licence Applications 2027",
           "state": "CLOSED",
           "closes": "2026-12-18",
-          "sourceUrl": "https://www.fisheriesireland.ie/our-services/public-services/oyster-dredge-licences"
+          "sourceUrl": "https://www.fisheriesireland.ie/our-services/public-services/oyster-dredge-licences",
+          "consultedOn": "2026-12-23"
         }
       ],
       "notes": "The dates are those published for the 2027 season, read on 15 December 2026. An Irish-language form is also available on the page.",

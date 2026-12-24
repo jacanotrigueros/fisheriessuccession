@@ -1,7 +1,6 @@
 {
   "schemaVersion": "1.0.0",
   "schemaId": "regional-snapshot",
-  "edition": "2026",
   "country": "ES",
   "region": "pais-vasco",
   "officialName": "País Vasco",
@@ -53,10 +52,12 @@
       "languages": ["es"],
       "calls": [
         {
+          "id": "2026",
           "name": "Convocatoria 2026",
           "state": "CLOSED",
           "closes": "2026-11-02",
-          "sourceUrl": "https://www.euskadi.eus/ayuda_subvencion/fempa-jovenes-pescadores-y-pescadoras-2026/web01-tramite/es/"
+          "sourceUrl": "https://www.euskadi.eus/ayuda_subvencion/fempa-jovenes-pescadores-y-pescadoras-2026/web01-tramite/es/",
+          "consultedOn": "2026-12-23"
         }
       ],
       "implements": [

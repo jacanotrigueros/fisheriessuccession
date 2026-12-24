@@ -1,7 +1,6 @@
 {
   "schemaVersion": "1.0.0",
   "schemaId": "regional-snapshot",
-  "edition": "2026",
   "country": "DE",
   "region": "nordrhein-westfalen",
   "officialName": "Nordrhein-Westfalen",
@@ -60,9 +59,11 @@
       "languages": ["de"],
       "calls": [
         {
+          "id": "call",
           "name": "EMFAF NRW – Förderanträge für Neueinsteiger",
           "state": "NOT_PUBLISHED",
-          "sourceUrl": "https://recht.nrw.de/mblnrw/2023-s1103/"
+          "sourceUrl": "https://recht.nrw.de/mblnrw/2023-s1103/",
+          "consultedOn": "2026-12-05"
         }
       ],
       "notes": "Die Richtlinie gilt für Nordrhein-Westfalen und steht deshalb auf der Seite des Landes. Sie tritt Ende 2029 außer Kraft. Die geprüfte Seite nennt keine aktuelle Antragsfrist.",

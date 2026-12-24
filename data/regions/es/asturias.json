@@ -1,7 +1,6 @@
 {
   "schemaVersion": "1.0.0",
   "schemaId": "regional-snapshot",
-  "edition": "2026",
   "country": "ES",
   "region": "asturias",
   "officialName": "Principado de Asturias",
@@ -64,11 +63,13 @@
       "targetProfiles": ["NEW_ENTRANT"],
       "calls": [
         {
+          "id": "2026",
           "name": "Convocatoria de 2026",
           "state": "CLOSED",
           "opens": "2026-07-13",
           "closes": "2026-07-31",
-          "sourceUrl": "https://miprincipado.asturias.es/ast/-/dboid-6269000005535482307573"
+          "sourceUrl": "https://miprincipado.asturias.es/ast/-/dboid-6269000005535482307573",
+          "consultedOn": "2026-12-04"
         }
       ],
       "languages": ["es"],

@@ -1,7 +1,6 @@
 {
   "schemaId": "country-snapshot",
   "schemaVersion": "1.0.0",
-  "edition": "2026",
   "country": "PT",
   "officialName": "Portugal",
   "published": "2026-12-24",
@@ -362,11 +361,13 @@
       ],
       "calls": [
         {
+          "id": "2027",
           "name": "Aviso MAR2030-2023-13",
           "state": "OPEN",
           "opens": "2023-10-31",
           "closes": "2027-12-31",
-          "sourceUrl": "https://backoffice.mar2030.pt/uploads/2023_10_24_Jovens_pescadores_d53104d272.pdf"
+          "sourceUrl": "https://backoffice.mar2030.pt/uploads/2023_10_24_Jovens_pescadores_d53104d272.pdf",
+          "consultedOn": "2026-12-14"
         }
       ],
       "implements": [

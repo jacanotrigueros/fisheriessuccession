@@ -1,7 +1,6 @@
 {
   "schemaVersion": "1.0.0",
   "schemaId": "regional-snapshot",
-  "edition": "2026",
   "country": "DE",
   "region": "niedersachsen",
   "officialName": "Niedersachsen",
@@ -60,9 +59,11 @@
       "languages": ["de"],
       "calls": [
         {
+          "id": "call",
           "name": "Antragszeitraum für die Ausbildungsförderung",
           "state": "NOT_PUBLISHED",
-          "sourceUrl": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Niedersachsen/foerderung-der-binnenfischerei-und-aquakultur.html"
+          "sourceUrl": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Niedersachsen/foerderung-der-binnenfischerei-und-aquakultur.html",
+          "consultedOn": "2026-12-06"
         }
       ],
       "notes": "Die Bundesförderdatenbank beschreibt ein Programm Niedersachsens. Deshalb steht dieses Angebot auf der Seite des Landes. Eine aktuelle Antragsfrist ist in der geprüften Quelle nicht dokumentiert. Quelle der Zitate: Förderdatenbank des Bundes, CC BY-ND, soweit dort nicht anders gekennzeichnet.",
@@ -117,9 +118,11 @@
       ],
       "calls": [
         {
+          "id": "call",
           "name": "Antragszeitraum für den Ersterwerb",
           "state": "NOT_PUBLISHED",
-          "sourceUrl": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Niedersachsen/foerderung-der-binnenfischerei-und-aquakultur.html"
+          "sourceUrl": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Niedersachsen/foerderung-der-binnenfischerei-und-aquakultur.html",
+          "consultedOn": "2026-12-06"
         }
       ],
       "notes": "Die Bundesförderdatenbank beschreibt ein Programm Niedersachsens. Eine Antragsfrist nennt sie nicht. Quelle der Zitate: Förderdatenbank des Bundes, CC BY-ND, soweit dort nicht anders gekennzeichnet.",

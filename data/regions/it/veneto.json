@@ -1,7 +1,6 @@
 {
   "schemaVersion": "1.0.0",
   "schemaId": "regional-snapshot",
-  "edition": "2026",
   "country": "IT",
   "region": "veneto",
   "officialName": "Veneto",
@@ -53,10 +52,12 @@
       "languages": ["it"],
       "calls": [
         {
+          "id": "2026",
           "name": "Bando 2025 (DGR n. 1272 del 14/10/2025)",
           "state": "CLOSED",
           "closes": "2026-01-29",
-          "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=12523"
+          "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=12523",
+          "consultedOn": "2026-12-14"
         }
       ],
       "lastEvidenceDate": "2026-01-29",
@@ -133,10 +134,12 @@
       "languages": ["it"],
       "calls": [
         {
+          "id": "2026",
           "name": "Bando 2025 (DGR n. 1272 del 14/10/2025)",
           "state": "CLOSED",
           "closes": "2026-01-29",
-          "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=12523"
+          "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=12523",
+          "consultedOn": "2026-12-14"
         }
       ],
       "lastEvidenceDate": "2026-01-29",

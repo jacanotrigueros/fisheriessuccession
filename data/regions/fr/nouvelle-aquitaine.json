@@ -1,7 +1,6 @@
 {
   "schemaVersion": "1.0.0",
   "schemaId": "regional-snapshot",
-  "edition": "2026",
   "country": "FR",
   "region": "nouvelle-aquitaine",
   "officialName": "Nouvelle-Aquitaine",
@@ -54,10 +53,12 @@
       "languages": ["fr"],
       "calls": [
         {
+          "id": "2027",
           "name": "Dépôt des dossiers",
           "state": "OPEN",
           "closes": "2027-06-30",
-          "sourceUrl": "https://les-aides.nouvelle-aquitaine.fr/economie-et-emploi/feampa-installation-en-conchyliculture"
+          "sourceUrl": "https://les-aides.nouvelle-aquitaine.fr/economie-et-emploi/feampa-installation-en-conchyliculture",
+          "consultedOn": "2026-12-23"
         }
       ],
       "contactPoints": [

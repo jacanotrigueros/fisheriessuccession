@@ -1,7 +1,6 @@
 {
   "schemaVersion": "1.0.0",
   "schemaId": "country-snapshot",
-  "edition": "2026",
   "country": "SI",
   "officialName": "Slovenija",
   "published": "2026-12-23",
@@ -100,11 +99,13 @@
       "languages": ["sl"],
       "calls": [
         {
+          "id": "2029",
           "name": "Prvi javni razpis",
           "state": "OPEN",
           "opens": "2025-04-22",
           "closes": "2029-08-30",
-          "sourceUrl": "https://www.gov.si/zbirke/javne-objave/prvi-javni-razpis-za-aktivnost-konkurencna-in-trajnostna-akvakultura-nalozbe-male-vrednosti-iz-p-espra-2021-2027"
+          "sourceUrl": "https://www.gov.si/zbirke/javne-objave/prvi-javni-razpis-za-aktivnost-konkurencna-in-trajnostna-akvakultura-nalozbe-male-vrednosti-iz-p-espra-2021-2027",
+          "consultedOn": "2026-12-15"
         }
       ],
       "notes": "Sredstva se lahko porabijo pred končnim rokom. Stran ne pravi, da razpis velja za nove vstopnike.",

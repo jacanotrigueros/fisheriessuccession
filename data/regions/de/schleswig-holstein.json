@@ -1,7 +1,6 @@
 {
   "schemaVersion": "1.0.0",
   "schemaId": "regional-snapshot",
-  "edition": "2026",
   "country": "DE",
   "region": "schleswig-holstein",
   "officialName": "Schleswig-Holstein",
@@ -62,9 +61,11 @@
       ],
       "calls": [
         {
+          "id": "call",
           "name": "Antragszeitraum für den Ersterwerb",
           "state": "NOT_PUBLISHED",
-          "sourceUrl": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Schleswig-Holstein/kutter-und-kuestenfischerei-binnenfischerei.html"
+          "sourceUrl": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Schleswig-Holstein/kutter-und-kuestenfischerei-binnenfischerei.html",
+          "consultedOn": "2026-12-06"
         }
       ],
       "notes": "Die Richtlinie vom 25. Januar 2023, geändert am 29. August 2023, ist bis zum 31.12.2029 befristet. Eine Antragsfrist nennt die Förderdatenbank nicht. Quelle der Zitate: Förderdatenbank des Bundes, CC BY-ND, soweit dort nicht anders gekennzeichnet.",

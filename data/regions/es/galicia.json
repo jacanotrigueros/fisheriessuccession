@@ -1,7 +1,6 @@
 {
   "schemaVersion": "1.0.0",
   "schemaId": "regional-snapshot",
-  "edition": "2026",
   "country": "ES",
   "region": "galicia",
   "officialName": "Galicia",
@@ -141,11 +140,13 @@
       "purposes": ["FIRST_ESTABLISHMENT"],
       "calls": [
         {
+          "id": "2026",
           "name": "Convocatoria de 2026",
           "state": "CLOSED",
           "opens": "2026-01-06",
           "closes": "2026-02-05",
-          "sourceUrl": "https://fempa.xunta.gal/sites/default/files/axudas/AnuncioG0427-111225-0001_es.pdf"
+          "sourceUrl": "https://fempa.xunta.gal/sites/default/files/axudas/AnuncioG0427-111225-0001_es.pdf",
+          "consultedOn": "2026-12-04"
         }
       ],
       "notes": "La ayuda no transmite el permiso de explotación del barco, que es un trámite aparte.",

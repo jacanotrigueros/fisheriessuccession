@@ -1,7 +1,6 @@
 {
   "schemaVersion": "1.0.0",
   "schemaId": "country-snapshot",
-  "edition": "2026",
   "country": "FI",
   "officialName": "Suomi",
   "published": "2026-12-14",
@@ -287,9 +286,11 @@
       "languages": ["fi"],
       "calls": [
         {
+          "id": "open",
           "name": "Jatkuva haku",
           "state": "OPEN",
-          "sourceUrl": "https://merijakalatalous.fi/wp-content/uploads/EMKVR-Suunnitelma-hakumenettelyiden-avaamisesta-092026.pdf"
+          "sourceUrl": "https://merijakalatalous.fi/wp-content/uploads/EMKVR-Suunnitelma-hakumenettelyiden-avaamisesta-092026.pdf",
+          "consultedOn": "2026-12-14"
         }
       ],
       "implements": [

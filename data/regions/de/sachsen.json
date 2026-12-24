@@ -1,7 +1,6 @@
 {
   "schemaVersion": "1.0.0",
   "schemaId": "regional-snapshot",
-  "edition": "2026",
   "country": "DE",
   "region": "sachsen",
   "officialName": "Sachsen",
@@ -60,9 +59,11 @@
       "languages": ["de"],
       "calls": [
         {
+          "id": "2023",
           "name": "FRL AuF/2023 – Antragstellung und mögliche Aufrufe",
           "state": "NOT_PUBLISHED",
-          "sourceUrl": "https://www.recht.sachsen.de/vorschrift/20036"
+          "sourceUrl": "https://www.recht.sachsen.de/vorschrift/20036",
+          "consultedOn": "2026-12-05"
         }
       ],
       "notes": "Die Richtlinie nennt Sachsen als Förderort. Die Antragsmöglichkeit veröffentlicht die SAB. Der geprüfte Richtlinientext nennt keine konkrete aktuelle Frist.",

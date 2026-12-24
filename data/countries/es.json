@@ -1,7 +1,6 @@
 {
   "schemaId": "country-snapshot",
   "schemaVersion": "1.0.0",
-  "edition": "2026",
   "country": "ES",
   "officialName": "España",
   "published": "2026-12-23",

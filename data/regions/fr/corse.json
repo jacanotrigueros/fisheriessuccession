@@ -1,7 +1,6 @@
 {
   "schemaVersion": "1.0.0",
   "schemaId": "regional-snapshot",
-  "edition": "2026",
   "country": "FR",
   "region": "corse",
   "officialName": "Corse",
@@ -53,9 +52,11 @@
       "languages": ["fr"],
       "calls": [
         {
+          "id": "open",
           "name": "Dépôt en continu",
           "state": "OPEN",
-          "sourceUrl": "https://www.oec.corsica/FEAMPA-Le-Fonds-Europeen-pour-les-Affaires-Maritimes-la-Peche-et-l-Aquaculture_a39.html"
+          "sourceUrl": "https://www.oec.corsica/FEAMPA-Le-Fonds-Europeen-pour-les-Affaires-Maritimes-la-Peche-et-l-Aquaculture_a39.html",
+          "consultedOn": "2026-12-14"
         }
       ],
       "implements": [
