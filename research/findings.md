@@ -240,7 +240,7 @@ Still open:
 
 What this file does not cover:
 
-- Diez comunidades tienen recursos propios en esta edición; el resto siguen pendientes.
+- Diez comunidades tienen recursos propios en este directorio; el resto siguen pendientes.
 
 ### France — country
 
@@ -311,7 +311,7 @@ Still open:
 
 What this file does not cover:
 
-- This edition does not document sea-fishing boat licences, aquaculture licences or grant schemes for Ireland.
+- This directory does not document how an aquaculture licence passes to a buyer in Ireland.
 
 ### Italia — country
 
@@ -452,7 +452,7 @@ Still open:
 What this file does not cover:
 
 - Welche Bewilligungen ein Aquakulturbetrieb bei einer Übernahme neu beantragen muss, geht aus der Regel des Wasserrechtsgesetzes zu Wasserbenutzungsrechten nicht allgemein hervor.
-- Förderungen der übrigen Bundesländer sind in dieser Ausgabe nicht dokumentiert.
+- Förderungen der übrigen Bundesländer sind in diesem Verzeichnis nicht dokumentiert.
 
 ### Polska — country
 
@@ -509,7 +509,7 @@ Still open:
 What this file does not cover:
 
 - Os procedimentos de licença, aquisição de embarcação e transferência de quotas têm condições próprias.
-- A edição não reúne os procedimentos regionais de pesca profissional ou aquicultura dos Açores e da Madeira.
+- O diretório não reúne os procedimentos regionais de pesca profissional ou aquicultura dos Açores e da Madeira.
 
 ### România — country
 
@@ -623,7 +623,7 @@ Still open:
 
 What this file does not cover:
 
-- Οι ενισχύσεις για αλιείς και υδατοκαλλιεργητές δεν έχουν ακόμη τεκμηριωθεί σε αυτή την έκδοση.
+- Οι ενισχύσεις για αλιείς και υδατοκαλλιεργητές δεν έχουν ακόμη τεκμηριωθεί σε αυτόν τον κατάλογο.
 - Οι διαδικασίες δεν παρέχονται ψηφιακά· τα δικαιολογητικά αναφέρονται στη σελίδα κάθε διαδικασίας στο Μίτος.
 
 ### Κύπρος — country

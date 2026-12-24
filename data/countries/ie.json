@@ -7,7 +7,7 @@
   "summary": "Find out which licences a fishing boat or an aquaculture site needs in Ireland, what the seller of a boat must tell the buyer about licence points, and what is published on the grant for a first fishing vessel.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "On 23 December 2026 the pages of the Department of Agriculture, Food and the Marine on sea-fishing boat licences, aquaculture licences and the launch of the Young Fisher Scheme were checked, together with the Inland Fisheries Ireland page on oyster dredge licences. How an aquaculture licence passes to a buyer is not documented in this edition.",
+    "note": "On 23 December 2026 the pages of the Department of Agriculture, Food and the Marine on sea-fishing boat licences, aquaculture licences and the launch of the Young Fisher Scheme were checked, together with the Inland Fisheries Ireland page on oyster dredge licences. How an aquaculture licence passes to a buyer is not documented in this directory.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
@@ -265,7 +265,7 @@
     }
   ],
   "news": [],
-  "limitations": ["This edition does not document sea-fishing boat licences, aquaculture licences or grant schemes for Ireland."],
+  "limitations": ["This directory does not document how an aquaculture licence passes to a buyer in Ireland."],
   "metaTitle": "Ireland: fishing boat and aquaculture licences, boat sales",
   "metaDescription": "Licences for sea-fishing boats, aquaculture and oyster dredging in Ireland, licence points when a boat is sold, and the first vessel grant.",
   "countryContext": {
