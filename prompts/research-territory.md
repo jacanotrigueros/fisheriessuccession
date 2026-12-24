@@ -10,9 +10,13 @@ session; never from memory, training data or search-result snippets.
 
 ## 1. What FisheriesSuccession collects
 
-Public instruments for someone who enters professional fishing by acquiring a
-working fishing vessel, or who continues a fishing activity another owner leaves:
+Public instruments for someone who takes over or continues professional marine
+capture, professional inland capture or aquaculture (marine and freshwater) that
+another owner leaves:
 
+- **Procedures on a farm, cultivation concession or shellfishing permit**: change
+  of holder or transfer, and the authority that decides it. Owning an installation
+  never proves a transferable licence or right.
 - **Procedures on the vessel and its permits**: transmission of an exploitation
   permit together with the vessel, moving a permit to another vessel, change of
   owner or of base port, registration in the fleet registers.
@@ -29,7 +33,7 @@ vessels, fleet rights (quotas, censuses, gear authorisations) and time-limited
 aid. Never write that buying a vessel transfers a licence or any other right
 unless the source says so in those words.
 
-Out of scope: shore shellfishing, aquaculture, employment listings, vessel
+Recreational fishing is out of scope, and so are employment listings, vessel
 listings, prices, and anything that judges whether a person or a vessel meets a
 condition.
 
@@ -99,7 +103,7 @@ The data file below, when it holds records, is what to read again, never a sourc
 - Answer every question a reader of the record's kind brings, from a source, or
   record it in `notPublished` with the source that is silent: who can use it, how to
   access it, and, by kind, the amount per beneficiary, the call dates, a contact
-  channel, what access costs, the training format, the land handled. A source that
+  channel, what access costs, the training format. A source that
   does not say is `notPublished`, never an answer of "no".
 
 ## Example record
