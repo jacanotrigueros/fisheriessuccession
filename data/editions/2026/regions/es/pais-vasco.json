@@ -5,8 +5,8 @@
   "country": "ES",
   "region": "pais-vasco",
   "officialName": "País Vasco",
-  "published": "2026-12-23",
-  "summary": "El Gobierno Vasco tiene una ayuda a jóvenes pescadores y pescadoras para la primera adquisición de un buque; la convocatoria de 2026 terminó el 31 de octubre. También se aplican los recursos estatales y europeos de esta página.",
+  "published": "2026-12-24",
+  "summary": "El Gobierno Vasco tiene una ayuda a jóvenes pescadores y pescadoras para la primera adquisición de un buque; la convocatoria de 2026 está cerrada: las bases fijaban el 31 de octubre y la página de la ayuda indica el 2 de noviembre. También se aplican los recursos estatales y europeos de esta página.",
   "coverage": {
     "status": "PARTIAL",
     "note": "Se ha verificado la ayuda del Gobierno Vasco para el primer buque. Acuicultura, formación y transmisiones no se han documentado.",
@@ -44,7 +44,7 @@
       "operatorType": "PUBLIC",
       "metaTitle": "Euskadi: ayuda para el primer buque de pesca",
       "metaDescription": "Ayuda del Gobierno Vasco a jóvenes para la primera adquisición de un buque de pesca. El plazo de 2026 terminó el 2 de noviembre.",
-      "whatItOffers": "Ayuda para la primera adquisición de un buque de pesca, total o parcial. El plazo de la convocatoria de 2026 está cerrado: la página de la ayuda lo da por terminado el 2 de noviembre de 2026.",
+      "whatItOffers": "Ayuda para la primera adquisición de un buque de pesca, total o parcial, con una ayuda pública del 40 % según las bases de 2026. El plazo de la convocatoria de 2026 está cerrado: la página de la ayuda lo da por terminado el 2 de noviembre de 2026.",
       "whoCanUseIt": "Personas de no más de 40 años que hayan trabajado al menos cinco años como pescadoras o tengan una cualificación adecuada. En la compra parcial hace falta al menos el 33 % del buque o de sus acciones. El buque no puede superar los 24 metros de eslora total.",
       "accessUrl": "https://www.euskadi.eus/ayuda_subvencion/fempa-jovenes-pescadores-y-pescadoras-2026/web01-tramite/es/",
       "instrumentType": "GRANT",
@@ -90,11 +90,14 @@
         {
           "url": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2026/06/2602555a.pdf",
           "title": "Orden de 26 de mayo de 2026, BOPV n.º 109",
-          "consultedOn": "2026-12-14",
-          "quotes": ["finalizará el 31 de octubre de 2026."],
+          "consultedOn": "2026-12-24",
+          "quotes": [
+            "finalizará el 31 de octubre de 2026.",
+            "Operaciones subvencionadas en virtud de los artículos REG FEMPA 17, 18 y 19. 40 % de ayuda pública."
+          ],
           "verification": {
-            "checkedOn": "2026-12-14",
-            "method": "FETCH"
+            "checkedOn": "2026-12-24",
+            "method": "BROWSER"
           }
         }
       ]
