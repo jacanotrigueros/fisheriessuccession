@@ -1,3 +1,4 @@
+import { statesAmountPerBeneficiary } from "./amounts.ts";
 import {
   identityFromPath,
   type LoadedSnapshot,
@@ -5,15 +6,14 @@ import {
   snapshotCountry,
   snapshotHub,
   snapshotRegion,
-} from "./editions.ts";
+} from "./snapshots.ts";
 import { errorMessage } from "./errors.ts";
 import { unsupportedFileFigures, unsupportedResourceFigures } from "./figures.ts";
 import { ancestorLayers, layerKey, snapshotLayer } from "./layers.ts";
 import { internalReferencesInText, schemaCodesInText } from "./reader-text.ts";
-import { questionsOf } from "./reader-questions.ts";
 import { jurisdiction } from "./territories.ts";
 import { textProblems } from "./text-hygiene.ts";
-import type { CountryContext, EditionSnapshot, Metric, Resource, Source } from "./types/edition.ts";
+import type { CountryContext, Snapshot, Metric, Resource, Source } from "./types/snapshot.ts";
 import type { Territories } from "./types/territories.ts";
 import { canonicalPage, samePage } from "./urls.ts";
 
@@ -70,7 +70,7 @@ function collect(): Problems {
 }
 
 /** Every source of the file, each labelled with the record that cites it. */
-function sourcesOf(data: EditionSnapshot): Array<{ at: string; source: Source }> {
+function sourcesOf(data: Snapshot): Array<{ at: string; source: Source }> {
   return [
     ...data.resources.flatMap((resource) => resource.sources.map((source) => ({ at: `resource "${resource.id}"`, source }))),
     ...data.news.flatMap((item) => item.sources.map((source) => ({ at: `news "${item.id}"`, source }))),
@@ -79,16 +79,12 @@ function sourcesOf(data: EditionSnapshot): Array<{ at: string; source: Source }>
 
 /**
  * The rules that one schema-valid file has to satisfy on its own: its location and the territorial
- * catalogue agree with what it says it is about, its dates are coherent with the edition and with
- * each other, each call's state matches what its source showed on the day it was read, and every
+ * catalogue agree with what it says it is about, its dates are coherent with each other, each call's state matches what its source showed on the day it was read, and every
  * figure, contact and metric traces to one of the record's own sources.
  *
  * `today` is a parameter rather than the clock, so a test is not tied to the day it runs.
  */
-/** The first edition whose records must answer every reader question of their kind. */
-export const FIRST_EDITION_WITH_ANSWERS = "2027";
-
-export function checkSemantics(file: string, data: EditionSnapshot, territories: Territories, today: string): Report {
+export function checkSemantics(file: string, data: Snapshot, territories: Territories, today: string): Report {
   const found = collect();
   checkIdentity(file, data, territories, found);
   checkDates(data, today, found);
@@ -135,17 +131,14 @@ export function checkSemantics(file: string, data: EditionSnapshot, territories:
  * Three things have to agree, and a disagreement means one of them is wrong — never that the file can
  * be read anyway.
  */
-function checkIdentity(file: string, data: EditionSnapshot, territories: Territories, found: Problems): void {
+function checkIdentity(file: string, data: Snapshot, territories: Territories, found: Problems): void {
   const country = snapshotCountry(data);
   const region = snapshotRegion(data);
   const hubSlug = snapshotHub(data);
   const expected = identityFromPath(file);
   if (!expected) {
-    found.error(
-      "path is not <year>/eu.json, <year>/countries/<iso>.json, <year>/hubs/<iso>/<hub>.json or <year>/regions/<iso>/<region>.json",
-    );
+    found.error("path is not eu.json, countries/<iso>.json, hubs/<iso>/<hub>.json or regions/<iso>/<region>.json");
   } else {
-    if (data.edition !== expected.edition) found.error(`edition "${data.edition}" does not match directory "${expected.edition}"`);
     if (data.schemaId !== expected.schemaId) found.error(`schemaId "${data.schemaId}" does not match its location (${expected.schemaId})`);
     if (expected.country && country !== expected.country) {
       found.error(`country "${country}" does not match its location (${expected.country})`);
@@ -198,14 +191,10 @@ function checkIdentity(file: string, data: EditionSnapshot, territories: Territo
  * from a page can be in the future, nothing can have been consulted after the file was published, and
  * a page cannot have been verified before it was read or after the file was published.
  */
-function checkDates(data: EditionSnapshot, today: string, found: Problems): void {
+function checkDates(data: Snapshot, today: string, found: Problems): void {
   if (data.published > today) found.error(`published ${data.published} is in the future`);
 
-  const editionStart = `${data.edition}-01-01`;
   for (const { at, source } of sourcesOf(data)) {
-    if (source.consultedOn < editionStart) {
-      found.error(`${at}: source consultedOn ${source.consultedOn} is before edition ${data.edition}`);
-    }
     if (source.consultedOn > data.published) {
       found.error(`${at}: source consultedOn ${source.consultedOn} is after published ${data.published}`);
     }
@@ -221,7 +210,7 @@ function checkDates(data: EditionSnapshot, today: string, found: Problems): void
 }
 
 /** What the file says about its own searching has to match what it carries. */
-function checkCoverage(data: EditionSnapshot, found: Problems): void {
+function checkCoverage(data: Snapshot, found: Problems): void {
   const { status, methods } = data.coverage;
   const hasContent = data.resources.length > 0 || data.news.length > 0;
   if (status === "NOT_STARTED") {
@@ -233,7 +222,7 @@ function checkCoverage(data: EditionSnapshot, found: Problems): void {
 }
 
 /** An exception has to name a territory under the record's own layer, or it silently excludes nothing. */
-function checkExceptions(data: EditionSnapshot, except: readonly string[], territories: Territories, at: string, found: Problems): void {
+function checkExceptions(data: Snapshot, except: readonly string[], territories: Territories, at: string, found: Problems): void {
   const known =
     data.schemaId === "eu-snapshot"
       ? Object.keys(territories.jurisdictions).filter((iso) => iso !== "EU")
@@ -243,7 +232,7 @@ function checkExceptions(data: EditionSnapshot, except: readonly string[], terri
   for (const name of except) if (!known.includes(name)) found.error(`${at}: "${name}" is not a territory under this layer`);
 }
 
-function checkResource(data: EditionSnapshot, resource: Resource, territories: Territories, today: string, found: Problems): void {
+function checkResource(data: Snapshot, resource: Resource, territories: Territories, today: string, found: Problems): void {
   const at = `resource "${resource.id}"`;
 
   const levels = SCOPE_LEVELS_BY_SNAPSHOT[data.schemaId];
@@ -311,7 +300,7 @@ function checkResource(data: EditionSnapshot, resource: Resource, territories: T
   }
 
   // Applying a higher measure is claimed the same way: the cited source names that measure, its plan or
-  // its code. Which record it points at is checked across the edition, where the higher files are.
+  // its code. Which record it points at is checked across the files, where the higher files are.
   for (const { resourceId, named, sourceUrl } of resource.implements ?? []) {
     const label = `${at}: implements "${resourceId}"`;
     const source = sourceAt(sourceUrl);
@@ -325,7 +314,7 @@ function checkResource(data: EditionSnapshot, resource: Resource, territories: T
   const answered: Record<NonNullable<Resource["notPublished"]>[number]["question"], boolean> = {
     WHO_CAN_USE: resource.whoCanUseIt !== undefined,
     HOW_TO_ACCESS: resource.howToAccess !== undefined,
-    AMOUNT_PER_BENEFICIARY: (resource.metrics ?? []).some(({ measure }) => /_PER_BENEFICIARY_/u.test(measure)),
+    AMOUNT_PER_BENEFICIARY: statesAmountPerBeneficiary(resource),
     CONTACT_CHANNEL: (resource.contactPoints ?? []).length > 0,
     ACCESS_COST: resource.accessCostType !== undefined && resource.accessCostType !== "UNKNOWN",
     TRAINING_FORMAT: (resource.trainingFormats ?? []).length > 0,
@@ -340,21 +329,15 @@ function checkResource(data: EditionSnapshot, resource: Resource, territories: T
     if (answered[question]) found.error(`${label}, yet the record answers it`);
   }
 
-  // From the 2027 edition on, a record goes out only when it answers every question a reader of its kind
-  // brings, or says the source is silent: an empty answer is a record the reader still has to research.
-  // The 2026 edition predates the rule and is being completed in place.
-  if (data.edition >= FIRST_EDITION_WITH_ANSWERS) {
-    const { open } = questionsOf(resource);
-    if (open.length > 0) {
-      found.error(`${at}: leaves ${open.join(", ")} open; answer each from a source or record it in notPublished`);
-    }
-  }
-
   checkCalls(at, resource, found);
   checkEvidenceDate(at, data, resource, today, found);
 
-  for (const metric of resource.metrics ?? []) {
-    const label = `${at}: metric ${metric.measure} ("${metric.label}")`;
+  const figures = [
+    ...(resource.metrics ?? []).map((metric) => ({ where: at, metric })),
+    ...(resource.calls ?? []).flatMap((call) => (call.amounts ?? []).map((metric) => ({ where: `${at}: call "${call.name}"`, metric }))),
+  ];
+  for (const { where, metric } of figures) {
+    const label = `${where}: metric ${metric.measure} ("${metric.label}")`;
     if (!sourceUrls.has(metric.sourceUrl)) found.error(`${label} cites ${metric.sourceUrl}, which is not one of its sources`);
     if (metric.asOf > today) found.error(`${label} asOf ${metric.asOf} is in the future`);
     const units = UNITS_BY_MEASURE[metric.measure];
@@ -369,7 +352,7 @@ function checkResource(data: EditionSnapshot, resource: Resource, territories: T
  * read, which is the easiest wrong answer to give. A page that has shown nothing new for years while
  * the file calls the resource ACTIVE is worth a second look rather than a failure.
  */
-function checkEvidenceDate(at: string, data: EditionSnapshot, resource: Resource, today: string, found: Problems): void {
+function checkEvidenceDate(at: string, data: Snapshot, resource: Resource, today: string, found: Problems): void {
   const date = resource.lastEvidenceDate;
   if (date === undefined) return;
   if (date > today) found.error(`${at}: lastEvidenceDate ${date} is in the future`);
@@ -392,13 +375,21 @@ function checkEvidenceDate(at: string, data: EditionSnapshot, resource: Resource
  * because calls do close early when the budget runs out, and the page says so.
  */
 function checkCalls(at: string, resource: Resource, found: Problems): void {
-  const consultedOn = new Map(resource.sources.map((source) => [source.url, source.consultedOn]));
+  const readOn = new Map(resource.sources.map((source) => [source.url, source.consultedOn]));
+  const ids = new Set<string>();
   for (const call of resource.calls ?? []) {
     const where = `${at}: call "${call.name}"`;
-    const consulted = consultedOn.get(call.sourceUrl);
-    if (consulted === undefined) {
+    if (ids.has(call.id)) found.error(`${where} repeats the id "${call.id}": each call of a resource has its own`);
+    ids.add(call.id);
+    const sourceRead = readOn.get(call.sourceUrl);
+    if (sourceRead === undefined) {
       found.error(`${where} cites ${call.sourceUrl}, which is not one of the resource's sources`);
       continue;
+    }
+    const consulted = call.consultedOn;
+    if (consulted > sourceRead) found.error(`${where} was read on ${consulted}, after its source was last read (${sourceRead})`);
+    for (const url of call.termsSources ?? []) {
+      if (!readOn.has(url)) found.error(`${where} cites ${url} for its terms, which is not one of the resource's sources`);
     }
     const { state, opens, closes } = call;
     if (opens && closes && closes < opens) found.error(`${where} closes before it opens`);
@@ -429,16 +420,13 @@ function checkCalls(at: string, resource: Resource, found: Problems): void {
   }
 }
 
-/** An edition is one year, so its news is the events of that year, up to the day it was published. */
-function checkNews(data: EditionSnapshot, found: Problems): void {
+/** News is a dated history: it is kept, and none of it can be later than the day the file was published. */
+function checkNews(data: Snapshot, found: Problems): void {
   const ids = new Set<string>();
   for (const item of data.news) {
     const at = `news "${item.id}"`;
     if (ids.has(item.id)) found.error(`${at}: duplicate id`);
     ids.add(item.id);
-    if (item.date < `${data.edition}-01-01` || item.date > `${data.edition}-12-31`) {
-      found.error(`${at}: date ${item.date} is outside edition ${data.edition}`);
-    }
     if (item.date > data.published) found.error(`${at}: date ${item.date} is after published ${data.published}`);
   }
 }
@@ -448,7 +436,7 @@ function checkNews(data: EditionSnapshot, found: Problems): void {
  * can be one instrument written twice, or two real instruments that a portal describes on one page.
  * Only a person can tell, so it is listed for review and never fails a check.
  */
-export type EditionReport = Report & { reviews: Finding[] };
+export type AcrossReport = Report & { reviews: Finding[] };
 
 const sharedPage = (id: string, url: string, other: { file: string; id: string }): string =>
   `resource "${id}" shares its access page ${url} with "${other.id}" in ${other.file}; check whether it is the same instrument`;
@@ -466,7 +454,7 @@ const europeOf = (context: CountryContext) => ({
  * The rules that span the files of one edition. A reader's view is cumulative — EU, then the country,
  * then the region's hub when it has a file, then the region — so:
  *
- * - a resource id and a news id are used once in the whole edition, because a view mixes files and
+ * - a resource id and a news id are used once in the whole directory, because a view mixes files and
  *   two records with one id cannot both be linked;
  * - news may link only to resources the reader of that file can see, which is its own file and the
  *   layers above it, never a sibling region;
@@ -478,7 +466,7 @@ const europeOf = (context: CountryContext) => ({
  * - a resource whose access page already belongs to a resource in a higher layer, or in a sibling file
  *   of the same country at the same level, is listed for review.
  */
-export function checkEdition(snapshots: readonly LoadedSnapshot[], territories: Territories): EditionReport {
+export function checkAcrossFiles(snapshots: readonly LoadedSnapshot[], territories: Territories): AcrossReport {
   const errors: Finding[] = [];
   const reviews: Finding[] = [];
   const ordered = snapshots.toSorted((a, b) => LAYER_ORDER[a.data.schemaId] - LAYER_ORDER[b.data.schemaId] || a.file.localeCompare(b.file));
@@ -513,7 +501,7 @@ export function checkEdition(snapshots: readonly LoadedSnapshot[], territories: 
   }
 
   /** The files this one inherits from: its ancestors in the tree, never a sibling or another country. */
-  const inherited = (data: EditionSnapshot): LoadedSnapshot[] => {
+  const inherited = (data: Snapshot): LoadedSnapshot[] => {
     const ancestors = new Set(ancestorLayers(snapshotLayer(data), territories).map(layerKey));
     return ordered.filter((other) => ancestors.has(layerKey(snapshotLayer(other.data))));
   };

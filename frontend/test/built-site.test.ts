@@ -10,9 +10,9 @@ import { goatCounterEndpoint } from "../goatcounter.config.mjs";
 import { reportEndpoint } from "../reporting.config.mjs";
 import { siteUrl } from "../site.config.mjs";
 import { recordSlug, regionSlug, searchPath, SEARCH_SLUGS } from "../public/search-scope.js";
-import { CURRENT_EDITION } from "../../src/editions.ts";
 import { publicJurisdictions, published } from "./public-corpus.ts";
 import { words } from "../src/lib/words.ts";
+import { dataFiles } from "./data-files.ts";
 
 /**
  * What the built pages may and may not contain. These are the promises the site makes to a reader on a
@@ -264,16 +264,10 @@ test("the complete, localized footer is shared by every built page", () => {
  * every quote was found again on the official page.
  */
 test("a record shows its plan code and the act it rests on, labelled in the page's language", () => {
-  const editions = [CURRENT_EDITION];
-  const files = readdirSync(path.join(REPOSITORY, "data", "editions", editions[0]!), { recursive: true, encoding: "utf8" })
-    .filter((file) => file.endsWith(".json"))
-    .map(
-      (file) =>
-        JSON.parse(readFileSync(path.join(REPOSITORY, "data", "editions", editions[0]!, file), "utf8")) as {
-          metadata: { language: string };
-          resources: Array<{ id: string; interventionCodes?: Array<{ code: string }>; legalBasis?: Array<{ title: string }> }>;
-        },
-    );
+  const files = dataFiles<{
+    metadata: { language: string };
+    resources: Array<{ id: string; interventionCodes?: Array<{ code: string }>; legalBasis?: Array<{ title: string }> }>;
+  }>().map(({ data }) => data);
   const find = (field: "interventionCodes" | "legalBasis") => {
     for (const file of files) {
       const record = file.resources.find((resource) => resource[field]);
@@ -300,15 +294,9 @@ test("a record shows its plan code and the act it rests on, labelled in the page
 });
 
 test("a measure and the records that apply it link to each other, so neither page stands alone", () => {
-  const editions = [CURRENT_EDITION];
-  const links = readdirSync(path.join(REPOSITORY, "data", "editions", editions[0]!), { recursive: true, encoding: "utf8" })
-    .filter((file) => file.endsWith(".json"))
-    .flatMap((file) => {
-      const data = JSON.parse(readFileSync(path.join(REPOSITORY, "data", "editions", editions[0]!, file), "utf8")) as {
-        resources: Array<{ id: string; implements?: Array<{ resourceId: string }> }>;
-      };
-      return data.resources.flatMap(({ id, implements: applied }) => (applied ?? []).map(({ resourceId }) => ({ id, resourceId })));
-    });
+  const links = dataFiles<{ resources: Array<{ id: string; implements?: Array<{ resourceId: string }> }> }>().flatMap(({ data }) =>
+    data.resources.flatMap(({ id, implements: applied }) => (applied ?? []).map(({ resourceId }) => ({ id, resourceId }))),
+  );
   const pageOf = (id: string): string => {
     const page = pages.find(({ file }) => file.split(path.sep).includes(id));
     assert.ok(page, `no page was built for ${id}`);
@@ -516,17 +504,7 @@ test("a region that documented nothing of its own is not offered as a page to in
  */
 test("every date in the sitemap is a date the data gives", () => {
   const xml = readFileSync(path.join(DIST, "sitemap.xml"), "utf8");
-  const editions = path.join(REPOSITORY, "data", "editions");
-  const dates = new Set(
-    (function walk(dir: string): string[] {
-      return readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
-        const full = path.join(dir, entry.name);
-        if (entry.isDirectory()) return walk(full);
-        const data = JSON.parse(readFileSync(full, "utf8")) as { published?: string };
-        return data.published ? [data.published] : [];
-      });
-    })(editions),
-  );
+  const dates = new Set(dataFiles<{ published: string }>().map(({ data }) => data.published));
   // oxlint-disable-next-line typescript/no-unsafe-type-assertion -- page-dates.json is written by scripts/page-dates.ts
   const about = JSON.parse(readFileSync(path.join(DIST, "..", "page-dates.json"), "utf8")) as Record<string, { date: string }>;
   for (const { date } of Object.values(about)) dates.add(date);
@@ -535,7 +513,7 @@ test("every date in the sitemap is a date the data gives", () => {
   const stated = [...xml.matchAll(/<lastmod>([^<]*)<\/lastmod>/gu)].map(([, date]) => date ?? "");
   assert.ok(stated.length > 0, "the sitemap carries no dates at all");
   for (const date of stated) {
-    assert.ok(dates.has(date), `the sitemap says a page changed on ${date}, which no edition file says about anything`);
+    assert.ok(dates.has(date), `the sitemap says a page changed on ${date}, which no data file says about anything`);
   }
 });
 
@@ -612,12 +590,9 @@ test("a territory page says in its title what the page is about", () => {
   // A region or hub may carry a search title of its own, written from how people there search for it
   // ("Ayudas, tierras y formación agraria en Andalucía"); that title is its subject.
   const ownTitles = new Set(
-    readdirSync(path.join(REPOSITORY, "data", "editions"), { recursive: true, encoding: "utf8" })
-      .filter((file) => /(regions|hubs)[\\/].+\.json$/u.test(file))
-      .map(
-        (file) => (JSON.parse(readFileSync(path.join(REPOSITORY, "data", "editions", file), "utf8")) as { metaTitle?: string }).metaTitle,
-      )
-      .filter((title): title is string => title !== undefined),
+    dataFiles<{ metaTitle?: string }>()
+      .filter(({ file }) => /^(regions|hubs)\//u.test(file))
+      .flatMap(({ data }) => data.metaTitle ?? []),
   );
   for (const { file, html } of territories) {
     const language = /<html lang="([^"]+)"/u.exec(html)?.[1] ?? "";

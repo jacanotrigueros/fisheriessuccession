@@ -8,18 +8,18 @@ message carries the reason; this file holds only what no test can catch.
 | Path                           | Purpose                                                        |
 | ------------------------------ | -------------------------------------------------------------- |
 | `schema/`, `src/types/`        | The data contracts, and the types generated from them          |
-| `data/`                        | The territory catalogue and the yearly editions                |
+| `data/`                        | The territory catalogue and one file per territory             |
 | `research/`                    | One brief per territory, tracing each record to what was found |
 | `config/`                      | Source reuse terms and pinned TLS intermediates                |
 | `src/`, `scripts/`, `prompts/` | Validation, development tooling and the research process       |
 | `frontend/`                    | The static site, built from `data/`                            |
 | `decisions/`                   | Why a rule is the way it is                                    |
 
-A country enters the catalogue, `research/` and the edition together, when it has a verified record.
+A country enters the catalogue, `research/` and `data/` together, when it has a verified record.
 
 ## Product rules
 
-- **Scope:** professional marine capture, professional inland capture and aquaculture (marine and freshwater); recreational fishing is excluded. Existing vessel documentation is the only verified first-edition sector. New activity-specific resources require an updated, validated schema and source checks; never apply agricultural eligibility, farm statistics or vessel permit rules to aquaculture.
+- **Scope:** professional marine capture, professional inland capture and aquaculture (marine and freshwater); recreational fishing is excluded. Existing vessel documentation is the only verified sector so far. New activity-specific resources require an updated, validated schema and source checks; never apply agricultural eligibility, farm statistics or vessel permit rules to aquaculture.
 - **An installation is not an authorisation.** Buying or inheriting a fish farm, cultivation concession, fishing vessel or inland fishing business does not by itself prove a transferable operating licence or fishing right. The responsible authority and actual rules belong in every new record.
 - **Every fact has a source read on a date.** A source enters only with a reading made in a real
   browser on the day or by the monitor. A web-search excerpt is a lead, not a reading. A source that
@@ -30,7 +30,8 @@ A country enters the catalogue, `research/` and the edition together, when it ha
 - **Keep apart:** vessel ownership, the permit holder, a permit moved between vessels (PE401C), fleet
   rights and time-limited aid.
 - Quotes stay in their source's language (Galician for Xunta pages) and stay short; facts are written
-  in the edition's own words.
+  in the directory's own words.
+- A call is history: it is added, never removed, and keeps its own figures and reading date (`decisions/102`).
 - No prices, eligibility verdicts, advice, case handling, matching, vessel or job listings, and no
   personal data in published records. The report form may accept a voluntary reply email, only for
   replying to or clarifying the report; never publish it or send it to analytics.

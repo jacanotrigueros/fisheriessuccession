@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
 
-const DIR = "data/editions/2026/countries";
+const DIR = "data/countries";
 
 // Landlocked and absent from the Eurostat aquaculture table (fish_aq2a holds no value for it, read 22 December 2026):
 // there is no figure to show, and a zero would be a claim nobody made.

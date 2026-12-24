@@ -1,20 +1,18 @@
 /**
- * The inventory of reader questions each record of the current edition leaves open, as JSON on stdout:
+ * The inventory of reader questions each record of the data leaves open, as JSON on stdout:
  * one row per record with its territory file, kind, answers and open questions, then a count by kind.
  * It reads the edition and writes nothing, so the review that fills the gaps can be planned from it.
  */
-import { loadSnapshots } from "../src/editions.ts";
+import { loadSnapshots } from "../src/snapshots.ts";
 import { isEntryPoint, runMain } from "../src/paths.ts";
 import { questionsOf } from "../src/reader-questions.ts";
 
-export function inventory(): { records: unknown[]; byKind: Record<string, { total: number; complete: number }> } {
-  const { snapshots, problems } = loadSnapshots({});
-  if (problems.length) throw new Error(`the edition does not load: ${JSON.stringify(problems)}`);
-  const edition = snapshots
-    .map(({ data }) => data.edition)
-    .toSorted()
-    .at(-1);
-  const current = snapshots.filter(({ data }) => data.edition === edition);
+export function inventory(): {
+  records: unknown[];
+  byKind: Record<string, { total: number; complete: number }>;
+} {
+  const { snapshots: current, problems } = loadSnapshots();
+  if (problems.length) throw new Error(`the data does not load: ${JSON.stringify(problems)}`);
   const appliedBy = new Map<string, number>();
   for (const { data } of current) {
     for (const resource of data.resources) {
