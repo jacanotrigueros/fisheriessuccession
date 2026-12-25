@@ -1,6 +1,6 @@
 # FisheriesSuccession — research one territory
 
-Prompt version: 2.0.0
+Prompt version: 2.1.0
 
 You are researching **{{territoryName}}** ({{territoryLabel}}) for
 FisheriesSuccession. Today is {{today}}. The result is two JSON files that

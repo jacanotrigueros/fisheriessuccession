@@ -490,6 +490,41 @@ export interface Metric {
    * The one source of this resource that publishes the figure.
    */
   sourceUrl: string;
+  /**
+   * What this figure was before, oldest first. A new value or date moves the previous one here; none is removed.
+   *
+   * @minItems 1
+   */
+  history?: [
+    {
+      /**
+       * The earlier figure.
+       */
+      value: number;
+      /**
+       * The date it referred to.
+       */
+      asOf: string;
+      /**
+       * The page that published it.
+       */
+      sourceUrl: string;
+    },
+    ...{
+      /**
+       * The earlier figure.
+       */
+      value: number;
+      /**
+       * The date it referred to.
+       */
+      asOf: string;
+      /**
+       * The page that published it.
+       */
+      sourceUrl: string;
+    }[]
+  ];
 }
 /**
  * One reader question the cited source was read for and does not answer.
@@ -754,6 +789,165 @@ export interface CountryContext {
        */
       flag?: "IMPUTED" | "PROVISIONAL";
     };
+  };
+  /**
+   * Figures the page showed before, each with the day it was read. A figure that changes moves here; none is removed. The page shows the current blocks.
+   *
+   * @minItems 1
+   */
+  history?: [
+    {
+      /**
+       * The day this earlier figure was read.
+       */
+      consultedOn: string;
+      workforce?: Workforce;
+      fleet?: Fleet;
+      aquaculture?: Aquaculture;
+    },
+    ...{
+      /**
+       * The day this earlier figure was read.
+       */
+      consultedOn: string;
+      workforce?: Workforce;
+      fleet?: Fleet;
+      aquaculture?: Aquaculture;
+    }[]
+  ];
+}
+/**
+ * The workforce figure as it was shown then.
+ */
+export interface Workforce {
+  /**
+   * Reference year of the reported observation.
+   */
+  year: number;
+  /**
+   * People employed in the fishing fleet in the reference year, across all ages including those whose age was not reported. The denominator of every share.
+   */
+  employed: number;
+  /**
+   * People aged 14 or under.
+   */
+  upTo14: number;
+  /**
+   * People aged 15 to 24.
+   */
+  from15To24: number;
+  /**
+   * People aged 25 to 39.
+   */
+  from25To39: number;
+  /**
+   * People aged 40 to 64.
+   */
+  from40To64: number;
+  /**
+   * People aged 65 or over.
+   */
+  atLeast65: number;
+  /**
+   * People whose age the Member State did not report.
+   */
+  unknown: number;
+  sourceUrl: HttpsUrl;
+  /**
+   * The STECF report that analyses the table.
+   */
+  reportUrl: string;
+  /**
+   * The same table summed over every Member State that reported, so a country can be read against Europe.
+   */
+  europe?: {
+    /**
+     * Reference year of the reported observation.
+     */
+    year: number;
+    /**
+     * People employed in the fishing fleet in the reference year, across all ages including those whose age was not reported. The denominator of every share.
+     */
+    employed: number;
+    /**
+     * People aged 14 or under.
+     */
+    upTo14: number;
+    /**
+     * People aged 15 to 24.
+     */
+    from15To24: number;
+    /**
+     * People aged 25 to 39.
+     */
+    from25To39: number;
+    /**
+     * People aged 40 to 64.
+     */
+    from40To64: number;
+    /**
+     * People aged 65 or over.
+     */
+    atLeast65: number;
+    /**
+     * People whose age the Member State did not report.
+     */
+    unknown: number;
+    sourceUrl: HttpsUrl;
+  };
+}
+/**
+ * The fleet figure as it was shown then.
+ */
+export interface Fleet {
+  /**
+   * Reference year of the reported observation.
+   */
+  year: number;
+  /**
+   * Number of vessels in the fleet register at the end of the year.
+   */
+  vessels: number;
+  sourceUrl: HttpsUrl;
+  /**
+   * Eurostat's status flag on the observation, when it has one: an estimate (imputed) or a provisional figure. Absent when the observation is final.
+   */
+  flag?: "IMPUTED" | "PROVISIONAL";
+}
+/**
+ * The aquaculture figure as it was shown then.
+ */
+export interface Aquaculture {
+  /**
+   * Reference year of the reported observation.
+   */
+  year: number;
+  /**
+   * Tonnes live weight, rounded to the tonne.
+   */
+  tonnes: number;
+  sourceUrl: HttpsUrl;
+  /**
+   * Eurostat's status flag on the observation, when it has one: an estimate (imputed) or a provisional figure. Absent when the observation is final.
+   */
+  flag?: "IMPUTED" | "PROVISIONAL";
+  /**
+   * The EU-27's production for the same year.
+   */
+  europe?: {
+    /**
+     * Reference year of the reported observation.
+     */
+    year: number;
+    /**
+     * Tonnes live weight, rounded to the tonne.
+     */
+    tonnes: number;
+    sourceUrl: HttpsUrl;
+    /**
+     * Eurostat's status flag on the observation, when it has one: an estimate (imputed) or a provisional figure. Absent when the observation is final.
+     */
+    flag?: "IMPUTED" | "PROVISIONAL";
   };
 }
 export interface HubIdentity {

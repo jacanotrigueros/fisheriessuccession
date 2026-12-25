@@ -17,3 +17,8 @@ Adds the schemas, inherited scope, validation command, and output paths supplied
 ### 1.0.0 — First fisheries edition
 
 Records the public research and sourcing requirements used for the first edition.
+
+### 2.1.0 — figures keep their earlier readings
+
+A new figure used to replace the old one, so the change between two readings was lost. Metrics and
+`countryContext` now keep the earlier ones in `history`, and `ingest` refuses an answer that drops one.

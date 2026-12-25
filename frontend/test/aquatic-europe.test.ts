@@ -13,7 +13,7 @@ type MemberState = {
   aquacultureTonnes: number | null;
   aquacultureFlag: string | null;
 };
-const insights = JSON.parse(read("data/insights/european-aquatic-2024.json")) as {
+const insights = JSON.parse(read("data/insights/european-aquatic.json")) as {
   year: number;
   consultedOn: string;
   sources: Record<string, { url: string; year: number }>;
