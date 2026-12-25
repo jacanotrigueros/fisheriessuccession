@@ -1,0 +1,38 @@
+{
+  "countries/at.json": ["countryContext|2026-12-05|6e8eaa3fab41b63d"],
+  "countries/be.json": ["countryContext|2026-12-23|fd9c1ab39acdb2e0"],
+  "countries/bg.json": ["countryContext|2026-12-22|b7ee0518f253428f"],
+  "countries/cy.json": ["countryContext|2026-12-22|f73966fe10b480d4"],
+  "countries/cz.json": ["countryContext|2026-12-23|ca4bef3ace4a082d"],
+  "countries/de.json": ["countryContext|2026-12-05|565888574e0406ab"],
+  "countries/dk.json": ["countryContext|2026-12-22|9ab5c438ac375793"],
+  "countries/ee.json": ["countryContext|2026-12-22|1d568bf53d62b4d2"],
+  "countries/es.json": ["countryContext|2026-12-05|5b8a10c0567cd663"],
+  "countries/fi.json": [
+    "countryContext|2026-12-05|0590dfdb4dd90e9d",
+    "fi-aloittavan-kalastajan-tuet|AID_PER_BENEFICIARY_MAX|10000|2026-12-14|https://merijakalatalous.fi/wp-content/uploads/Ohje_setelit.pdf",
+    "fi-aloittavan-kalastajan-tuet|AID_PER_BENEFICIARY_MAX|5000|2026-12-14|https://merijakalatalous.fi/wp-content/uploads/Ohje_setelit.pdf"
+  ],
+  "countries/fr.json": ["countryContext|2026-12-05|ecc395f8d9c10a66"],
+  "countries/gr.json": ["countryContext|2026-12-05|bb1b945a90116dd9"],
+  "countries/hr.json": ["countryContext|2026-12-06|c22bca6d4e086252"],
+  "countries/hu.json": ["countryContext|2026-12-23|e728bf197af37444"],
+  "countries/ie.json": ["countryContext|2026-12-05|f76e78b63db0b3a0"],
+  "countries/it.json": ["countryContext|2026-12-05|ca99c313f89ec63e"],
+  "countries/lt.json": ["countryContext|2026-12-22|b8a0781cfca61bd2"],
+  "countries/lv.json": ["countryContext|2026-12-22|539e2078261eed87"],
+  "countries/mt.json": ["countryContext|2026-12-22|5d14100cf80955b6"],
+  "countries/nl.json": ["countryContext|2026-12-05|dd9417be39445fdc"],
+  "countries/pl.json": ["countryContext|2026-12-05|6a3b0469cc36bb2a"],
+  "countries/pt.json": ["countryContext|2026-12-05|60dc1be043e0f926"],
+  "countries/ro.json": ["countryContext|2026-12-22|6cd08531c4303337"],
+  "countries/se.json": ["countryContext|2026-12-15|a7684674467d2cd4"],
+  "countries/si.json": ["countryContext|2026-12-15|7570f8699bd5524f"],
+  "countries/sk.json": ["countryContext|2026-12-23|9772552725b22eab"],
+  "insights/european-aquatic.json": ["memberStates|undefined|b1a843db7769a911"],
+  "regions/it/veneto.json": [
+    "veneto-premio-giovani-acquacoltori|AID_PER_BENEFICIARY_BASE|30000|2025-10-14|https://bandi.regione.veneto.it/Public/Download?idAllegato=35306",
+    "veneto-premio-giovani-acquacoltori|BUDGET_TOTAL|300000|2025-10-14|https://bandi.regione.veneto.it/Public/Download?idAllegato=35306",
+    "veneto-primo-peschereccio-giovani|BUDGET_TOTAL|150000|2025-10-14|https://bandi.regione.veneto.it/Public/Download?idAllegato=35305"
+  ]
+}

@@ -47,6 +47,11 @@ A country enters the catalogue, `research/` and `data/` together, when it has a 
 - Preserve the site's route structure, page order and design system. Coordinate changes to these
   conventions with the sibling project when needed.
 
+## Figures
+
+A newer figure moves the old one to `history`; then `npm run figures:record` adds it to the ledger. `npm run check:figure-years`
+says which cited Eurostat figures have a newer year.
+
 ## Tooling
 
 Strict TypeScript on Node 24 type stripping (erasable syntax only), `node:test`, oxlint (type-aware,
