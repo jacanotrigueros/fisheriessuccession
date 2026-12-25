@@ -3,29 +3,65 @@
     "date": "2026-12-23",
     "text": "3e96ddba6ad281c4"
   },
+  "/at/fischzucht-uebernehmen-und-ausbildung/": {
+    "date": "2026-12-25",
+    "text": "7b8c6f3b12778f8a"
+  },
   "/be/over/": {
     "date": "2026-12-24",
     "text": "ca58bcea4943d974"
+  },
+  "/be/vissersvaartuig-kopen-of-verkopen/": {
+    "date": "2026-12-25",
+    "text": "0f93c8f7c35a8846"
+  },
+  "/bg/korab-razreshitelno-i-akvakulturi/": {
+    "date": "2026-12-25",
+    "text": "9f8f3c5388153fc9"
   },
   "/bg/za-proekta/": {
     "date": "2026-12-24",
     "text": "1e2b7964c1d8864f"
   },
+  "/cy/metavivasi-adeias-alieias-kai-ydatokalliergeias/": {
+    "date": "2026-12-25",
+    "text": "5817db4cb492f011"
+  },
   "/cz/o-projektu/": {
     "date": "2026-12-24",
     "text": "dad3a64ba3c6e9ce"
+  },
+  "/cz/rybnikarstvi-a-rybarske-pravo/": {
+    "date": "2026-12-25",
+    "text": "812b3190108ded3e"
+  },
+  "/de/betrieb-in-fischerei-oder-aquakultur-uebernehmen/": {
+    "date": "2026-12-25",
+    "text": "a98c6008d3a1a039"
   },
   "/de/projekt/": {
     "date": "2026-12-24",
     "text": "3f7b6f2dbf93907e"
   },
+  "/dk/fiskefartoej-skifter-ejer/": {
+    "date": "2026-12-25",
+    "text": "58187d1f7c92301f"
+  },
   "/dk/om/": {
     "date": "2026-12-24",
     "text": "e1f93b846d3b0a22"
   },
+  "/dk/start-i-fiskeri-eller-akvakultur/": {
+    "date": "2026-12-25",
+    "text": "9b0647c70f255fb5"
+  },
   "/ee/projektist/": {
     "date": "2026-12-24",
     "text": "f6bf3a5af9449ac7"
+  },
+  "/ee/puugioigus-laev-ja-vesiviljelus/": {
+    "date": "2026-12-25",
+    "text": "ca15a9283932328e"
   },
   "/es/cuotas-de-pesca/": {
     "date": "2026-12-23",
@@ -55,6 +91,10 @@
     "date": "2026-12-23",
     "text": "8b7a244ba544304e"
   },
+  "/fi/kalastajaksi-ryhtyminen/": {
+    "date": "2026-12-25",
+    "text": "e3e12b4405ebd020"
+  },
   "/fi/tietoa/": {
     "date": "2026-12-24",
     "text": "aecadfa9ff4f402e"
@@ -62,6 +102,14 @@
   "/fr/a-propos/": {
     "date": "2026-12-24",
     "text": "55aa1ded506687ea"
+  },
+  "/fr/navire-de-peche-permis-et-capacite/": {
+    "date": "2026-12-25",
+    "text": "804f4e053a65be91"
+  },
+  "/gr/metavivasi-alieftikou-skafous/": {
+    "date": "2026-12-25",
+    "text": "c312c93fa23aae8b"
   },
   "/gr/sxetika/": {
     "date": "2026-12-24",
@@ -71,9 +119,25 @@
     "date": "2026-12-24",
     "text": "c01ac1aaf572465a"
   },
+  "/hr/prijenos-plovila-i-povlastice/": {
+    "date": "2026-12-25",
+    "text": "5b013b0044142143"
+  },
   "/hu/a-projektrol/": {
     "date": "2026-12-24",
     "text": "c5ce3481a2fd139b"
+  },
+  "/hu/halgazdalkodasi-jog-es-engedelyek/": {
+    "date": "2026-12-25",
+    "text": "191ae38ce8c20d97"
+  },
+  "/ie/aquaculture-and-oyster-licences/": {
+    "date": "2026-12-25",
+    "text": "a2e5279e0ab8ec34"
+  },
+  "/ie/buying-or-selling-a-fishing-boat/": {
+    "date": "2026-12-25",
+    "text": "12c8e1fd8fffcaec"
   },
   "/it/comprare-o-ereditare-un-peschereccio/": {
     "date": "2026-12-23",
@@ -91,6 +155,18 @@
     "date": "2026-12-24",
     "text": "ef9b75f97a8049b7"
   },
+  "/lt/zukles-laivo-ir-teisiu-perleidimas/": {
+    "date": "2026-12-25",
+    "text": "6e13d777b423b13b"
+  },
+  "/lu/aquaculture-aide-et-autorisations/": {
+    "date": "2026-12-25",
+    "text": "b115d716780fb2a7"
+  },
+  "/lv/kuga-un-zvejas-tiesibu-parnemsana/": {
+    "date": "2026-12-25",
+    "text": "94ca314b9a0db6b9"
+  },
   "/lv/par-projektu/": {
     "date": "2026-12-24",
     "text": "5e37dc0abd6690c5"
@@ -98,6 +174,10 @@
   "/mt/dwar/": {
     "date": "2026-12-24",
     "text": "1923e3aec65dcb57"
+  },
+  "/mt/trasferiment-ta-licenzja-jew-permess/": {
+    "date": "2026-12-25",
+    "text": "a3dfb61b9018547f"
   },
   "/nl/aquacultuurbedrijf-overnemen/": {
     "date": "2026-12-23",
@@ -115,13 +195,37 @@
     "date": "2026-12-24",
     "text": "ec01aec2554e3fba"
   },
+  "/pl/przejecie-obwodu-i-statku-rybackiego/": {
+    "date": "2026-12-25",
+    "text": "2c0251e3b8253042"
+  },
+  "/pt/comprar-ou-herdar-embarcacao-de-pesca/": {
+    "date": "2026-12-25",
+    "text": "7995a282d8cb384e"
+  },
   "/pt/sobre/": {
     "date": "2026-12-24",
     "text": "4a0e6dfeac1f43ae"
   },
+  "/pt/transmitir-estabelecimento-aquicola/": {
+    "date": "2026-12-25",
+    "text": "76ec3f5eb15543a8"
+  },
   "/ro/despre/": {
     "date": "2026-12-24",
     "text": "2a3f74c32174a8b2"
+  },
+  "/ro/preluarea-unei-nave-sau-ferme-piscicole/": {
+    "date": "2026-12-25",
+    "text": "44e3f2e7214781e5"
+  },
+  "/se/borja-med-fiske-eller-vattenbruk/": {
+    "date": "2026-12-25",
+    "text": "3de829b24af2b397"
+  },
+  "/se/kopa-eller-ta-over-en-fiskebat/": {
+    "date": "2026-12-25",
+    "text": "cfb1551e891b6d6b"
   },
   "/se/om/": {
     "date": "2026-12-24",
@@ -131,8 +235,16 @@
     "date": "2026-12-24",
     "text": "567e20a36875e341"
   },
+  "/si/prevzem-ribogojnice/": {
+    "date": "2026-12-25",
+    "text": "6c0144b683cb4e15"
+  },
   "/sk/o-projekte/": {
     "date": "2026-12-24",
     "text": "6898e5a8ae6f10ef"
+  },
+  "/sk/rybarske-pravo-a-chov-ryb/": {
+    "date": "2026-12-25",
+    "text": "39fc7171575e300b"
   }
 }

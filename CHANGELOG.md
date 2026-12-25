@@ -5,6 +5,8 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 
 ## Unreleased
 
+- Add short questions, each answered by a record, for taking over in fishing and aquaculture in the 24 countries that had none.
+
 - Figures of a country and of a record keep their earlier readings in `history`; a newer one no longer overwrites them.
 
 - Keep one set of data, corrected over time, instead of yearly editions: files are at `data/`, and the open data at
