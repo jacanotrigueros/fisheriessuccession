@@ -1,0 +1,160 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "regional-snapshot",
+  "country": "ES",
+  "region": "cataluna",
+  "officialName": "Cataluña",
+  "published": "2026-12-23",
+  "summary": "Este directorio recoge el trámite para cambiar el titular de un cultivo acuícola en Cataluña. Los demás recursos autonómicos siguen pendientes.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "Se leyó una página oficial sobre Cataluña el 4 de diciembre de 2026. No se han revisado los demás recursos autonómicos. El 22 de diciembre de 2026 se leyeron en el BOE normas sobre quién puede continuar la actividad.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://web.gencat.cat/es/seu-electronica/tramitacio/23688-autoritzacions-i-comunicacions-relacionades-amb-cultius-aqueicol/mod/5"
+      },
+      {
+        "method": "OFFICIAL_GAZETTE",
+        "detail": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-4179"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "es",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "claude-2",
+        "tool": "CLAUDE",
+        "model": "claude-opus-5-5",
+        "processedAt": "2026-12-04",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-2026-12-22",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-22",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "cataluna-cambio-titular-cultivos-acuicolas",
+      "generatorId": "claude-2",
+      "name": "Cambio de titular de un cultivo acuícola",
+      "metaTitle": "Cambio de titular de un cultivo acuícola en Cataluña",
+      "metaDescription": "Trámite de la Generalitat para cambiar el titular de una autorización o concesión de acuicultura.",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Generalitat de Catalunya",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "La Generalitat tramita el cambio de titular de una autorización o concesión de acuicultura, que necesita autorización previa.",
+      "whoCanUseIt": "Titulares actuales y nuevos de una autorización o concesión de acuicultura.",
+      "howToAccess": "Primero se pide la autorización previa del cambio, en cualquier momento. Con ella, hay un plazo de 6 meses para aportar la documentación y pedir el cambio de titularidad. Se tramita por internet, con declaraciones responsables del titular actual y del nuevo.",
+      "accessUrl": "https://web.gencat.cat/es/seu-electronica/tramitacio/23688-autoritzacions-i-comunicacions-relacionades-amb-cultius-aqueicol/mod/3",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://web.gencat.cat/es/seu-electronica/tramitacio/23688-autoritzacions-i-comunicacions-relacionades-amb-cultius-aqueicol/mod/3",
+          "title": "Autorizaciones y comunicaciones relacionadas con cultivos acuícolas",
+          "consultedOn": "2026-12-23",
+          "quotes": [
+            "El cambio de titularidad de estas autorizaciones y concesiones queda sometida a la autorización previa del Departamento.",
+            "La puedes solicitar en cualquier momento.",
+            "Declaración responsable por cambio de titularidad. Titular actual.",
+            "Declaración responsable por cambio de titularidad. Nuevo titular."
+          ]
+        },
+        {
+          "url": "https://web.gencat.cat/es/seu-electronica/tramitacio/23688-autoritzacions-i-comunicacions-relacionades-amb-cultius-aqueicol/mod/4",
+          "title": "Autorizaciones y comunicaciones relacionadas con cultivos acuícolas",
+          "consultedOn": "2026-12-23",
+          "quotes": [
+            "Una vez tienes la autorización previa hay un plazo de 6 meses para aportar la documentación requerida y pedir el cambio de titularidad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cataluna-herencia-acuicultura",
+      "generatorId": "claude-2026-12-22",
+      "name": "Heredar o traspasar una instalación de acuicultura",
+      "metaTitle": "Heredar una piscifactoría o un cultivo en Cataluña",
+      "metaDescription": "Qué dice la ley catalana sobre heredar o traspasar una autorización o concesión de acuicultura.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Generalitat de Catalunya",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Si la persona titular es una persona física, sus herederos tienen derecho a heredar la autorización o concesión, siempre que la exploten directamente. La ley incluye la acuicultura en aguas marítimas y continentales.",
+      "whoCanUseIt": "Herederos de una persona física titular. En un traspaso en vida, el nuevo titular debe cumplir los requisitos, tener solvencia empresarial y asumir los compromisos de la concesión.",
+      "howToAccess": "Los herederos deben promover el cambio de titularidad. Un traspaso necesita autorización previa; el departamento puede denegarlo en los treinta días siguientes a la comunicación.",
+      "accessUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-4179",
+      "notes": "Arrendar la explotación solo puede autorizarse en casos excepcionales. La ley deja el procedimiento a un reglamento que no se ha revisado.",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-4179",
+          "title": "Ley 2/2010, de pesca y acción marítimas de Cataluña",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "tanto en aguas interiores como exteriores y continentales, relacionadas con la reproducción o el engorde",
+            "La transmisión de las autorizaciones y concesiones de acuicultura queda sometida a la previa autorización del departamento competente",
+            "Dentro de los treinta días siguientes a contar desde la fecha de la comunicación",
+            "sus herederos tienen derecho a heredarla, siempre que la exploten directamente",
+            "Los herederos deben promover el cambio de titularidad",
+            "que tiene solvencia empresarial y que asume plenamente los compromisos",
+            "de carácter excepcional, en los que el departamento competente en materia de pesca y acción marítimas puede autorizar el arrendamiento",
+            "Si la persona titular de la autorización o concesión es una persona física"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cataluna-licencia-marisqueo-continental",
+      "generatorId": "claude-2026-12-22",
+      "name": "Licencias de marisqueo sin barco y de pesca en aguas continentales",
+      "metaTitle": "Marisqueo y pesca de río con licencia en Cataluña",
+      "metaDescription": "Qué licencia pide Cataluña para mariscar sin barco o pescar como profesional en aguas continentales.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Generalitat de Catalunya",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Para mariscar sin barco, o pescar como profesional en aguas continentales, hace falta una licencia personal que no se puede transmitir.",
+      "whoCanUseIt": "Quien ejerce esas actividades de forma profesional.",
+      "howToAccess": "Quien vaya a continuar la actividad necesita su propia licencia. La Administración puede limitar cuántas se dan.",
+      "accessUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-4179",
+      "notes": "Dura como máximo cinco años y se extingue, entre otras causas, por jubilación del titular o tras dos años seguidos sin actividad.",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-4179",
+          "title": "Ley 2/2010, de pesca y acción marítimas de Cataluña",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Las personas que, sin embarcación o con embarcación auxiliar, se dedican a la pesca o al marisqueo deben tener la licencia",
+            "Las personas que practican la pesca profesional en aguas continentales deben tener la licencia de pesca profesional en aguas continentales.",
+            "Las licencias reguladas por la presente sección tienen carácter personal y no son transmisibles.",
+            "puede disponer que se otorgue un número máximo de licencias",
+            "tienen una vigencia máxima de cinco años",
+            "Por la renuncia o jubilación de su titular.",
+            "Por la falta de actividad durante el plazo de dos años continuados."
+          ]
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "limitations": ["No se han revisado los demás permisos, ayudas y cursos de Cataluña."]
+}

@@ -9,24 +9,6 @@ The canonical public address is **https://fisheriessuccession.eu**. This does no
 3. Merge approved changes to `develop`. A release PR from `develop` to `master` must update the version and `CHANGELOG.md`, preserving the project's manual publication policy.
 4. Dispatch **Publish the site** manually on the `master` branch only. The workflow validates the data and site, builds search bundles, and deploys through GitHub Pages. It refuses any other branch.
 
-## Publishing a new edition (2027 and after)
-
-The site shows the edition `CURRENT_EDITION` declares in `src/editions.ts` (`decisions/101`). A newer folder under
-`data/editions/` is an edition in preparation and is not built. Moving on is one pull request into `develop`, then the
-release as above:
-
-1. Every territory has had its pass and `npm run validate` reports no error. `npm run report:readiness -- <year>` shows
-   what is left.
-2. Change `CURRENT_EDITION` to the new year.
-3. List the retired edition in `frontend/archives.json` with the last release tag that published it (`decisions/038`).
-   The test `an edition the site no longer shows is archived` fails until it is there.
-4. Write `data/manifests/<year>.sha256` with `npm run --silent checksums:edition -- <year>`.
-5. Update the copyright years and the suggested citation in `LICENSE`, and the edition and counts in `README.md`.
-6. Regenerate `research/findings-<year>.md` with `npm run report`, read `npm run diff -- <previous> <year>`, and write the
-   changelog from that diff rather than from the commits.
-7. Run `npm run check` and `npm run check --prefix frontend`, and after publishing check `/<previous year>/`, which must
-   serve the retired edition.
-
 ## GitHub Pages and the .eu domain
 
 These are account/repository operations, not commits. The founder must choose whether and when to make the repository public and to publish.

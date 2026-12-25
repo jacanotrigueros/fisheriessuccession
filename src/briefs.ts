@@ -2,15 +2,15 @@
  * The research memory of a territory: where a brief lives, how it is loaded, and the rules it has to
  * satisfy beyond its schema.
  *
- * A brief is not a draft of an edition file. It records how a territory was searched — which portals,
+ * A brief is not a draft of a data file. It records how a territory was searched — which portals,
  * which queries, what was found and what was rejected and why — so the next pass starts where the last
  * one stopped instead of repeating it. That is why the rules below are mostly about *tracing*: every
- * resource that reached an edition file came in through a lead this brief admitted, and every lead that
+ * resource that reached a data file came in through a lead this brief admitted, and every lead that
  * claims to have become a resource names one that exists.
  */
 import path from "node:path";
 
-import type { LoadedSnapshot } from "./editions.ts";
+import type { LoadedSnapshot } from "./snapshots.ts";
 import { errorMessage } from "./errors.ts";
 import { listJsonFiles, readJson } from "./json-files.ts";
 import { type Layer, layerCountry, layerHub, layerKey, layerRegion, snapshotLayer, viewLayers } from "./layers.ts";
@@ -62,7 +62,7 @@ export function listBriefFiles(researchDir = RESEARCH_DIR): string[] {
 
 /**
  * Loads the briefs that parse and pass their schema. Every other file comes back as a problem with its
- * reason, the same way edition files do: a file nobody can read is the one most likely to hide a mistake.
+ * reason, the same way data files do: a file nobody can read is the one most likely to hide a mistake.
  */
 export function loadBriefs(researchDir = RESEARCH_DIR): { briefs: LoadedBrief[]; problems: BriefProblem[] } {
   const schema = compileSchema<ResearchBrief>("schema/research-brief.schema.json");
@@ -91,7 +91,7 @@ export function briefOf(briefs: readonly LoadedBrief[], layer: Layer): ResearchB
 /**
  * Rules for one schema-valid brief: its path, its own `territory` and the catalogue agree; identifiers
  * are used once; a lead that claims to have become a resource names one a reader of this territory can
- * actually see; and every resource of this territory's own edition file came in through a lead the brief
+ * actually see; and every resource of this territory's own data file came in through a lead the brief
  * admitted, so the next researcher can see how it was found and why it was kept.
  *
  * `today` is a parameter rather than the clock, so a test is not tied to the day it runs.

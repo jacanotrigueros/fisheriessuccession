@@ -18,7 +18,7 @@
  * is not in the repository is a claim nobody can check.
  *
  * One file per run rather than one growing file, for two reasons and the second is the serious one. A
- * run over the whole edition is about 53 KB, which in a single appended file is 53 KB that only ever
+ * run over the whole directory is about 53 KB, which in a single appended file is 53 KB that only ever
  * grows; and an append that size is not atomic — POSIX guarantees it only up to PIPE_BUF, 4 KB — so two
  * checks running at once would interleave and quietly destroy both records. A run that writes its own
  * new file shares nothing with any other run, and a record nobody needs can be deleted without the rest
@@ -52,7 +52,7 @@ export type LedgerResult = {
    * The territories whose records cite this page, as territory specs: `eu`, `es`, `es/aragon`. A page
    * cited from two territories belongs to both, because the verdict on it is a verdict on both records.
    *
-   * It is kept per result rather than per run because the alternative is a sweep of the whole edition
+   * It is kept per result rather than per run because the alternative is a sweep of the whole directory
    * that can only ever say "all", and 69% of this series was read that way: nothing in those readings
    * can say which of their pages were Spain's.
    */
@@ -60,7 +60,7 @@ export type LedgerResult = {
 };
 
 /**
- * The territory a citation came from. The planner records who cites each page as `<edition file>#<id>`,
+ * The territory a citation came from. The planner records who cites each page as `<data file>#<id>`,
  * and the file's own path is the territory: `2026/eu.json`, `2026/countries/es.json`,
  * `2026/regions/es/aragon.json`, `2026/hubs/es/canarias.json`.
  *
@@ -95,7 +95,8 @@ export function territoriesOf(run: LedgerRun, result: LedgerResult): string[] {
 /** One run: what was checked, when, and what came back. One file of the series. */
 export type LedgerRun = {
   checkedAt: string;
-  edition: string;
+  /** Set only by runs recorded while the data was split into yearly editions. */
+  edition?: string;
   /** The territory spec the run covered, or "all" for a whole edition. */
   scope: string;
   totals: Totals;
@@ -115,7 +116,7 @@ const resultOf = (report: CheckReport): LedgerResult => {
 
 /**
  * What a run is called: the instant it was taken, then what it covered. Sorting the directory by name
- * sorts it by time, and a person looking for "the sweep of the whole edition last Tuesday" can find it
+ * sorts it by time, and a person looking for "the sweep of the whole directory last Tuesday" can find it
  * without opening anything.
  */
 export const fileNameOf = (run: Pick<LedgerRun, "checkedAt" | "scope">): string => {
@@ -132,12 +133,11 @@ export const fileNameOf = (run: Pick<LedgerRun, "checkedAt" | "scope">): string 
  * a collision means the same run being recorded twice, which is a bug worth hearing about.
  */
 export function recordRun(
-  run: { edition: string; scope: string; totals: Totals; reports: readonly CheckReport[]; checkedAt?: string },
+  run: { scope: string; totals: Totals; reports: readonly CheckReport[]; checkedAt?: string },
   checksDir = CHECKS_DIR,
 ): { run: LedgerRun; file: string } {
   const entry: LedgerRun = {
     checkedAt: run.checkedAt ?? new Date().toISOString(),
-    edition: run.edition,
     scope: run.scope,
     totals: run.totals,
     results: run.reports.map(resultOf),

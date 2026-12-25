@@ -30,40 +30,38 @@ function write(dir: string, file: string, content: unknown): void {
 }
 
 /** A repository the prompt can be built from: the real template, fictional briefs and editions. */
-function dirsWith(options: { briefs?: boolean; editions?: boolean } = { briefs: true, editions: true }): PromptDirs {
+function dirsWith(options: { briefs?: boolean; data?: boolean } = { briefs: true, data: true }): PromptDirs {
   const root = mkdtempSync(path.join(tmpdir(), "fisheriessuccession-prompt-"));
   const research = path.join(root, "research");
-  const editions = path.join(root, "editions");
+  const data = path.join(root, "data");
   mkdirSync(research, { recursive: true });
-  mkdirSync(editions, { recursive: true });
+  mkdirSync(data, { recursive: true });
   if (options.briefs) {
     write(research, "eu.json", fakeBrief({ territory: { level: "EU" }, leads: [] }));
     write(research, FAKE_COUNTRY_BRIEF_FILE, fakeCountryBrief());
     write(research, FAKE_BRIEF_FILE, fakeBrief());
   }
-  if (options.editions) {
-    write(editions, FAKE_COUNTRY_FILE, fakeCountryEdition());
-    write(editions, FAKE_EDITION_FILE, fakeEdition());
+  if (options.data) {
+    write(data, FAKE_COUNTRY_FILE, fakeCountryEdition());
+    write(data, FAKE_EDITION_FILE, fakeEdition());
   }
   // The template is the real one: a prompt proved against a fixture template proves nothing about it.
-  return { root: ROOT, research, editions };
+  return { root: ROOT, research, data };
 }
 
 const promptFor = (territory: string, mode?: "full" | "compact", dirs = dirsWith()): string =>
-  buildPrompt({ edition: "2026", territory, today: TODAY, mode }, territories, dirs).text;
+  buildPrompt({ territory, today: TODAY, mode }, territories, dirs).text;
 
 test("the command line is read exactly, or refused", () => {
-  assert.deepEqual(parsePromptArgs(["2026", "eu"]), { edition: "2026", territory: "eu", mode: "full" });
-  assert.deepEqual(parsePromptArgs(["2026", "xa/north-isle", "--compact"]), {
-    edition: "2026",
+  assert.deepEqual(parsePromptArgs(["eu"]), { territory: "eu", mode: "full" });
+  assert.deepEqual(parsePromptArgs(["xa/north-isle", "--compact"]), {
     territory: "xa/north-isle",
     mode: "compact",
   });
-  assert.equal(parsePromptArgs(["2026"]), undefined, "a year alone names no territory");
-  assert.equal(parsePromptArgs(["26", "eu"]), undefined, "an edition is a four-digit year");
-  assert.equal(parsePromptArgs(["2026", "xa", "north-isle"]), undefined, "a region goes with its country as xa/north-isle");
-  assert.equal(parsePromptArgs(["2026", "eu", "--quick"]), undefined, "an unknown option is refused, not ignored");
-  assert.equal(parsePromptArgs(["2026", "eu", "--Compact"]), undefined, "a mistyped option must not quietly yield the other mode");
+  assert.equal(parsePromptArgs([]), undefined, "a territory is required");
+  assert.equal(parsePromptArgs(["xa", "north-isle"]), undefined, "a region goes with its country as xa/north-isle");
+  assert.equal(parsePromptArgs(["eu", "--quick"]), undefined, "an unknown option is refused, not ignored");
+  assert.equal(parsePromptArgs(["eu", "--Compact"]), undefined, "a mistyped option must not quietly yield the other mode");
 });
 
 test("every placeholder of the template is filled", () => {
@@ -86,13 +84,13 @@ test("the territory is described as the catalogue describes it", () => {
 
 test("the paths the pass must write are the ones the layout defines", () => {
   const text = promptFor("xa/north-isle");
-  assert.match(text, /data\/editions\/2026\/regions\/xa\/north-isle\.json/u);
+  assert.match(text, /data\/regions\/xa\/north-isle\.json/u);
   assert.match(text, /research\/xa\/north-isle\.json/u);
-  assert.match(text, /check:territory -- 2026 xa\/north-isle/u, "the check it has to pass is named with this territory");
+  assert.match(text, /check:territory -- xa\/north-isle/u, "the check it has to pass is named with this territory");
 });
 
 test("a region or hub pass stops without its country brief", () => {
-  const withoutBriefs = dirsWith({ editions: true });
+  const withoutBriefs = dirsWith({ data: true });
   assert.throws(() => promptFor("xa/north-isle", "full", withoutBriefs), /country brief .* is required: research XA before north-isle/u);
   assert.throws(() => promptFor("xa/archipelago", "full", withoutBriefs), /required: research XA before archipelago/u);
   assert.doesNotThrow(() => promptFor("xa", "full", withoutBriefs), "a country pass is where the country brief comes from");
@@ -100,12 +98,12 @@ test("a region or hub pass stops without its country brief", () => {
 
 test("full mode inlines what a chat cannot open; compact mode names it", () => {
   const full = promptFor("xa/north-isle", "full");
-  assert.match(full, /### Edition schema \(schema\/edition\.schema\.json\)/u);
+  assert.match(full, /### Data schema \(schema\/snapshot\.schema\.json\)/u);
   assert.match(full, /### Country brief \(research\/xa\/country\.json\)/u);
   const compact = promptFor("xa/north-isle", "compact");
   assert.match(compact, /## Repository files to open/u);
   assert.match(compact, /- Country brief: `research\/xa\/country\.json`/u);
-  assert.doesNotMatch(compact, /### Edition schema \(/u, "an assistant with the repository reads the schema there");
+  assert.doesNotMatch(compact, /### Data schema \(/u, "an assistant with the repository reads the schema there");
   assert.ok(compact.length < full.length, "that is the point of compact mode");
   assert.match(compact, /Brief of this territory \(research\/xa\/north-isle\.json\)/u, "what this pass changes is inline either way");
 });
@@ -119,7 +117,7 @@ test("the resources of the layers above are listed, so the pass does not write t
   assert.match(promptFor("eu"), /None: this is the highest layer\./u);
   assert.match(
     promptFor("xa", "full", dirsWith({ briefs: true })),
-    /- eu\.json: not written yet for 2026/u,
+    /- eu\.json: not written yet/u,
     "a layer nobody has written yet is said plainly, not left looking empty",
   );
 });
@@ -149,11 +147,21 @@ test("the example resource is the best-documented one, not a name written in cod
             sourceUrl: "https://example.test/aid",
           },
         ],
-        calls: [{ name: "2026 call", state: "OPEN", opens: "2026-09-01", closes: "2026-10-15", sourceUrl: "https://example.test/aid" }],
+        calls: [
+          {
+            id: "2026",
+            consultedOn: "2026-09-20",
+            name: "2026 call",
+            state: "OPEN",
+            opens: "2026-09-01",
+            closes: "2026-10-15",
+            sourceUrl: "https://example.test/aid",
+          },
+        ],
       }),
     ],
   });
-  write(dirs.editions, FAKE_EDITION_FILE, richer);
+  write(dirs.data, FAKE_EDITION_FILE, richer);
   const text = promptFor("xa/north-isle", "full", dirs);
   assert.match(text, /"id": "north-isle-establishment-aid"/u, "the record with quotes, a metric and a call is the one worth imitating");
   assert.doesNotMatch(text, /"id": "north-isle-land-bank",\n {4}"name": "Land bank of North Isle"/u);
@@ -163,44 +171,5 @@ test("with no data yet, the example says so instead of inventing one", () => {
   assert.match(
     promptFor("xa", "full", dirsWith({ briefs: true })),
     /No example is available yet; follow the schema and the rules above\./u,
-  );
-});
-
-/** The same fictional territory as the 2026 file, with its older year, so a 2027 pass has something to re-read. */
-const promptFor2027 = (territory: string, dirs: PromptDirs, mode?: "full" | "compact"): string =>
-  buildPrompt({ edition: "2027", territory, today: "2027-01-12", mode }, territories, dirs).text;
-
-test("a pass for a new year carries the last edition's file, as something to re-read and not to copy", () => {
-  const text = promptFor2027("xa/north-isle", dirsWith());
-  assert.match(text, /### Previous edition file \(data\/editions\/2026\/regions\/xa\/north-isle\.json\), to re-read and not to copy/u);
-  assert.match(text, /This is what the 2026 pass found: 1 record\(s\)/u);
-  assert.match(text, /Keep the `id` of every record whose instrument still exists/u);
-  assert.match(text, /Copy no date, amount, call state, contact or quote from 2026/u);
-  assert.match(text, /No file yet for 2027\. Write it\./u, "the file to write is still said not to exist");
-  assert.match(text, /"id": "north-isle-land-bank"/u, "the earlier file is there whole, so the ids can be kept");
-});
-
-test("the earlier file comes with the compact prompt too, because it is what this pass changes", () => {
-  assert.match(promptFor2027("xa/north-isle", dirsWith(), "compact"), /### Previous edition file \(data\/editions\/2026\//u);
-});
-
-test("a pass for the edition that already has its earlier file asks for nothing from an older one", () => {
-  assert.doesNotMatch(promptFor("xa/north-isle"), /Previous edition file/u, "there is no edition before 2026 here");
-});
-
-test("a territory the last edition recorded nothing for gets no previous file to re-read", () => {
-  const dirs = dirsWith();
-  write(dirs.editions, FAKE_EDITION_FILE, fakeEdition({ resources: [] }));
-  assert.doesNotMatch(promptFor2027("xa/north-isle", dirs), /Previous edition file/u, "an empty file has nothing to re-read");
-});
-
-test("a layer above that has not had its pass yet is listed with what the last edition held there", () => {
-  const dirs = dirsWith();
-  const text = promptFor2027("xa/north-isle", dirs);
-  assert.match(text, /- countries\/xa\.json: not written yet for 2027/u);
-  assert.match(
-    text,
-    /2026 listed `terra-nostra-establishment-aid` — Establishment aid — https:\/\/example\.test\/establishment-aid/u,
-    "the region's pass has to know what the country probably holds, or it writes the same record again",
   );
 });

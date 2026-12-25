@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "regional-snapshot",
+  "country": "ES",
+  "region": "extremadura",
+  "officialName": "Extremadura",
+  "published": "2026-12-22",
+  "summary": "Este directorio recoge una norma sobre quién puede continuar una actividad pesquera o acuícola en Extremadura. Los demás recursos autonómicos siguen pendientes.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "El 22 de diciembre de 2026 se leyeron en el BOE normas sobre quién puede continuar la actividad. No se han revisado los demás recursos autonómicos.",
+    "methods": [
+      {
+        "method": "OFFICIAL_GAZETTE",
+        "detail": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-19048"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "es",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "catalogue",
+        "tool": "OTHER",
+        "model": "Territorial catalogue",
+        "promptVersion": "1.0.0"
+      },
+      {
+        "id": "claude-2026-12-22",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-22",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "extremadura-autorizacion-acuicultura",
+      "generatorId": "claude-2026-12-22",
+      "name": "Autorización de acuicultura: vigencia y pérdida",
+      "metaTitle": "Autorización de acuicultura en Extremadura",
+      "metaDescription": "Cuánto dura en Extremadura la autorización de una explotación de acuicultura y cuándo puede revocarse.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Junta de Extremadura",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Las explotaciones de acuicultura necesitan autorización previa, válida nueve años y prorrogable por periodos iguales. Puede revocarse tras tres años seguidos sin actividad.",
+      "whoCanUseIt": "Titulares de explotaciones de acuicultura en Extremadura.",
+      "howToAccess": "La prórroga está condicionada a que se cumplan la ley y la normativa que la desarrolle. La autorización de acuicultura no exime de otras que exijan otras leyes.",
+      "accessUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-19048",
+      "notes": "Los artículos leídos no dicen cómo cambia de titular. Las autorizaciones de aguas van aparte.",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-19048",
+          "title": "Ley 11/2010, de pesca y acuicultura de Extremadura",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Las explotaciones de acuicultura deben contar con autorización previa emitida por el órgano competente en materia de acuicultura",
+            "La autorización tendrá una vigencia de nueve años prorrogables por períodos iguales",
+            "siempre que se cumpla lo estipulado en esta Ley y en la normativa que la desarrolle",
+            "Esta autorización no exime de cualquier otra que sea necesaria",
+            "Transcurso de tres años consecutivos sin que haya actividad acuícola"
+          ]
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "limitations": ["No se han revisado los demás permisos, ayudas y cursos de Extremadura."]
+}

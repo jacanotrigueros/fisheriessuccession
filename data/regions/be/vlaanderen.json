@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "regional-snapshot",
+  "country": "BE",
+  "region": "vlaanderen",
+  "officialName": "Vlaanderen",
+  "published": "2026-12-23",
+  "summary": "Wat de Vlaamse teksten zeggen over de visvergunning bij verkoop van een vaartuig en over steun voor een eerste vissersvaartuig en aquacultuur in België.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "Op 23 december 2026 zijn Vlaamse regelgeving in de Vlaamse Codex en het Belgisch Staatsblad en een overzicht van VLAIO gelezen. Wallonië, Brussel, federale regels over de registratie van vaartuigen, erfopvolging en opleiding zijn niet onderzocht.",
+    "methods": [
+      {
+        "method": "KNOWN_SOURCE",
+        "detail": "https://codex.vlaanderen.be/PrintDocument.ashx?id=1014219"
+      },
+      {
+        "method": "KNOWN_SOURCE",
+        "detail": "https://www.ejustice.just.fgov.be/cgi/article_body.pl?language=nl&caller=summary&pub_date=23-09-20&numac=2023043124"
+      },
+      {
+        "method": "KNOWN_SOURCE",
+        "detail": "https://www.vlaio.be/nl/subsidies-financiering/subsidiedatabank/maatregelen/visserij-en-aquacultuursector-steunmogelijkheden-fiva-en-efmzva"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "nl",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "claude-be",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-23",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "be-eerste-verwerving-vissersvaartuig",
+      "generatorId": "claude-be",
+      "name": "Opstartsteun voor jonge reders: eerste verwerving van een vissersvaartuig",
+      "metaTitle": "Vlaanderen: steun voor een eerste vissersvaartuig",
+      "metaDescription": "Vlaamse steun uit FIVA en EFMZVA voor de eerste verwerving van een vissersvaartuig van maximaal 24 meter: voorwaarden uit het besluit.",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Agentschap Landbouw en Zeevisserij",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Steun voor de eerste verwerving van een vissersvaartuig van maximaal 24 meter lang, voor een aandeel van minstens 33% in het vaartuig. Het besluit vermeldt een bijdragepercentage van maximaal 20% van de totale projectkosten en een maximumbedrag van 150.000 euro per bijdrage.",
+      "whoCanUseIt": "Onder meer een aanvrager die jonger is dan 40 jaar op de datum van indiening, minstens vijf jaar als visser heeft gewerkt of over voldoende vakbekwaamheid beschikt en nooit rechtstreeks of onrechtstreeks eigenaar is geweest van een vissersvaartuig. Het besluit stelt nog andere voorwaarden.",
+      "howToAccess": "Dien de steunaanvraag in binnen twee jaar na de vestiging als reder. Vraag het agentschap vooraf of aanvragen mogelijk zijn en welke voorwaarden gelden.",
+      "accessUrl": "https://www.ejustice.just.fgov.be/cgi/article_body.pl?language=nl&caller=summary&pub_date=23-09-20&numac=2023043124",
+      "languages": ["nl"],
+      "calls": [],
+      "notes": "Deze steun verleent geen visvergunning. De tekst is de oorspronkelijke bekendmaking van het besluit; latere wijzigingen zijn niet nagegaan.",
+      "sources": [
+        {
+          "url": "https://www.ejustice.just.fgov.be/cgi/article_body.pl?language=nl&caller=summary&pub_date=23-09-20&numac=2023043124",
+          "title": "Besluit van de Vlaamse Regering van 16 juni 2023, artikelen 10 en 35 - Belgisch Staatsblad",
+          "consultedOn": "2026-12-23",
+          "quotes": [
+            "Besluit van de Vlaamse Regering tot vaststelling van de werking en het beheer van het Financieringsinstrument voor de Vlaamse visserij- en aquacultuursector (FIVA)",
+            "verordening (EU) 2021/1139",
+            "steun aanvragen voor de eerste verwerving van een vissersvaartuig van maximum 24 meter lang, voor een deel van minstens 33% van dit vaartuig",
+            "jonger zijn dan 40 jaar op de datum van indiening van de aanvraag",
+            "minstens vijf jaar als visser gewerkt hebben of beschikken over voldoende vakbekwaamheid",
+            "is nooit rechtstreeks of onrechtstreeks eigenaar geweest van een vissersvaartuig",
+            "de aanvrager dient de steunaanvraag in binnen twee jaar nadat hij zich gevestigd heeft als reder",
+            "maximaal 20% van de totale projectkosten",
+            "zijn elk begrensd op 150.000 euro"
+          ]
+        }
+      ],
+      "instrumentType": "GRANT",
+      "purposes": ["FIRST_ESTABLISHMENT", "INVESTMENT"],
+      "targetProfiles": ["NEW_ENTRANT"],
+      "legalBasis": [
+        {
+          "title": "Besluit van de Vlaamse Regering",
+          "sourceUrl": "https://www.ejustice.just.fgov.be/cgi/article_body.pl?language=nl&caller=summary&pub_date=23-09-20&numac=2023043124"
+        }
+      ],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf-first-vessel-acquisition",
+          "named": "verordening (EU) 2021/1139",
+          "sourceUrl": "https://www.ejustice.just.fgov.be/cgi/article_body.pl?language=nl&caller=summary&pub_date=23-09-20&numac=2023043124"
+        }
+      ]
+    },
+    {
+      "id": "be-fiva-efmzva-steunmogelijkheden",
+      "generatorId": "claude-be",
+      "name": "Steun voor visserij en aquacultuur uit FIVA en EFMZVA",
+      "metaTitle": "Vlaanderen: steun voor visserij en aquacultuur",
+      "metaDescription": "Overzicht van VLAIO over steun uit FIVA en EFMZVA voor zeevisserij en aquacultuur in Vlaanderen, met opstartsteun voor jonge reders.",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Agentschap Innoveren en Ondernemen (VLAIO)",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Een overzicht van de steunmaatregelen uit FIVA en EFMZVA voor de zeevisserij en de aquacultuur, waaronder opstartsteun voor jonge reders en steun voor investeringen in duurzame aquacultuur.",
+      "whoCanUseIt": "Afhankelijk van het type steun onder meer reders, vissers en aquacultuurproducenten.",
+      "howToAccess": "Lees het overzicht en raadpleeg de voorwaarden van de betrokken steunmaatregel.",
+      "accessUrl": "https://www.vlaio.be/nl/subsidies-financiering/subsidiedatabank/maatregelen/visserij-en-aquacultuursector-steunmogelijkheden-fiva-en-efmzva",
+      "languages": ["nl"],
+      "calls": [],
+      "notes": "De opname van een maatregel in het overzicht betekent niet dat er nu een oproep openstaat.",
+      "sources": [
+        {
+          "url": "https://www.vlaio.be/nl/subsidies-financiering/subsidiedatabank/maatregelen/visserij-en-aquacultuursector-steunmogelijkheden-fiva-en-efmzva",
+          "title": "Visserij- en aquacultuursector steunmogelijkheden (FIVA en EFMZVA) - VLAIO",
+          "consultedOn": "2026-12-23",
+          "quotes": [
+            "kan je als ondernemer in de zeevisserij- of aquacultuursector subsidies krijgen",
+            "opstartsteun voor jonge reders",
+            "Investeringen in duurzame aquacultuur",
+            "De voorwaarden en doelgroep verschillen naargelang de maatregel waarvoor je een aanvraag indient."
+          ]
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "limitations": [
+    "De gevonden regels gelden voor de Vlaamse zeevisserij en aquacultuur; voor Wallonië en Brussel zijn geen bronnen gelezen.",
+    "Wat bij overlijden van de eigenaar met de visvergunning gebeurt, is niet nagegaan.",
+    "Er is geen adviesdienst voor overname gedocumenteerd."
+  ]
+}
