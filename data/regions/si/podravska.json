@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "regional-snapshot",
+  "country": "SI",
+  "region": "podravska",
+  "officialName": "Podravska regija",
+  "published": "2026-12-15",
+  "summary": "Za poklicno ribištvo in akvakulturo v Podravski regiji veljajo nacionalni viri in viri Evropske unije. Viri same regije še niso dokumentirani.",
+  "coverage": {
+    "status": "NOT_STARTED",
+    "note": "Viri same regije za ta imenik še niso bili preverjeni.",
+    "methods": []
+  },
+  "metadata": {
+    "language": "sl",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "catalogue",
+        "tool": "OTHER",
+        "model": "Territorial catalogue",
+        "promptVersion": "1.0.0"
+      }
+    ]
+  },
+  "resources": [],
+  "news": [],
+  "limitations": []
+}

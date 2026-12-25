@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "regional-snapshot",
+  "country": "ES",
+  "region": "cantabria",
+  "officialName": "Cantabria",
+  "published": "2026-12-22",
+  "summary": "Este directorio recoge las normas para cambiar el titular de un establecimiento de acuicultura en Cantabria. Los demás recursos autonómicos siguen pendientes.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "Se leyó una página oficial sobre Cantabria el 4 de diciembre de 2026. No se han revisado los demás recursos autonómicos. El 22 de diciembre de 2026 se leyeron en el BOE normas sobre quién puede continuar la actividad.",
+    "methods": [
+      {
+        "method": "OFFICIAL_GAZETTE",
+        "detail": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-8105"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "es",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "claude-2",
+        "tool": "CLAUDE",
+        "model": "claude-opus-5-5",
+        "processedAt": "2026-12-04",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-2026-12-22",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-22",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "cantabria-cambio-titular-acuicultura",
+      "generatorId": "claude-2",
+      "name": "Cambio de titular de un establecimiento de acuicultura",
+      "metaTitle": "Cambio de titular de acuicultura en Cantabria",
+      "metaDescription": "Cómo se pide en Cantabria el cambio de titular de un establecimiento de acuicultura y cuánto tarda la respuesta.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Gobierno de Cantabria",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "El cambio de titular se pide a la consejería competente en acuicultura. El establecimiento no se puede dividir y las autorizaciones experimentales no se pueden transmitir.",
+      "whoCanUseIt": "Quien traspasa y quien recibe un establecimiento de acuicultura.",
+      "howToAccess": "Se solicita a la consejería competente en acuicultura. Si en un mes no resuelve y notifica, la solicitud se entiende desestimada.",
+      "accessUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-8105",
+      "notes": "Las autorizaciones experimentales no se pueden traspasar. El texto consolidado del BOE es informativo.",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-8105",
+          "title": "Ley 1/2021, de 4 de marzo, de Pesca Marítima, Marisqueo y Acuicultura de Cantabria",
+          "consultedOn": "2026-12-04",
+          "quotes": [
+            "Los establecimientos de acuicultura son en todo caso indivisibles",
+            "solicitar a la Consejería competente en materia de acuicultura el cambio de titularidad del título habilitante",
+            "será de un mes, debiendo entenderse desestimada la solicitud una vez transcurrido el citado plazo",
+            "a excepción de las autorizaciones experimentales que serán intransmisibles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cantabria-licencia-marisqueo-pie",
+      "generatorId": "claude-2026-12-22",
+      "name": "Licencia de marisqueo a pie",
+      "metaTitle": "Licencia de marisqueo a pie en Cantabria",
+      "metaDescription": "Si la licencia de marisqueo a pie se puede traspasar en Cantabria y qué se pide para tener una.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Gobierno de Cantabria",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "La licencia de marisqueo a pie es personal, individual e intransferible.",
+      "whoCanUseIt": "Mayores de 18 años con el certificado de competencia para mariscar y alta en el Régimen del Mar.",
+      "howToAccess": "Quien quiera continuar la actividad necesita obtener su propia licencia.",
+      "accessUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-8105",
+      "notes": "La ficha recoge lo que dice la ley; no dice si hay licencias disponibles.",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-8105",
+          "title": "Ley 1/2021, de Pesca Marítima, Marisqueo y Acuicultura de Cantabria",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "La licencia de marisqueo a pie tendrá carácter personal, individual e intransferible.",
+            "Ser mayor de 18 años.",
+            "Estar en posesión del certificado de competencia para mariscar",
+            "Estar dado de alta en el Régimen Especial de la Seguridad Social de los Trabajadores del Mar."
+          ]
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "limitations": ["No se han revisado los demás permisos, ayudas y cursos de Cantabria."]
+}

@@ -6,7 +6,6 @@ import { type LedgerRun } from "../src/sources/ledger.ts";
 
 const run = (day: string): LedgerRun => ({
   checkedAt: `${day}T12:00:00Z`,
-  edition: "2026",
   scope: "eu",
   totals: { pass: 1, fail: 0, unchecked: 1 },
   results: [

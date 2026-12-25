@@ -1,5 +1,5 @@
 /** Reader tasks used by the resource directory and search. */
-import type { Resource } from "../../../src/types/edition.ts";
+import type { Resource } from "../../../src/types/snapshot.ts";
 
 export type Goal = { id: string; kinds: ReadonlyArray<Resource["kind"]> };
 

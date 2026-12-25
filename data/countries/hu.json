@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "country-snapshot",
+  "country": "HU",
+  "officialName": "Magyarország",
+  "published": "2026-12-23",
+  "summary": "Mit mondanak a magyar hivatalos források a halgazdálkodási jog haszonbérletéről, a halászati engedélyről és az akvakultúra támogatásáról.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "2026. december 23-án a halgazdálkodásról szóló törvényt a Nemzeti Jogszabálytárban és a pályázati portál MAHOP Plusz listáját olvastuk. A végrehajtási rendeletek, az öröklés, a képzés és a tanácsadás nem került vizsgálatra.",
+    "methods": [
+      {
+        "method": "KNOWN_SOURCE",
+        "detail": "https://njt.jog.gov.hu/jogszabaly/2013-102-00-00"
+      },
+      {
+        "method": "KNOWN_SOURCE",
+        "detail": "https://www.palyazat.gov.hu/palyazatok/palyazatkereso?program=824f0b53-bfe4-4e38-bd7d-e1c362fd1453&operativProgram=002d40cb-4d47-4048-b95b-a0a58e5a6fee"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "hu",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "claude-hu",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-23",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "hu-halgazdalkodasi-jog-haszonberlet",
+      "generatorId": "claude-hu",
+      "name": "Az államot megillető halgazdálkodási jog haszonbérlete",
+      "metaTitle": "Magyarország: halgazdálkodási jog haszonbérlete",
+      "metaDescription": "Az államot megillető halgazdálkodási jog haszonbérbe adható; a törvény nyilvános pályáztatás útján történő átengedésről is rendelkezik.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Agrárminisztérium",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Az államot megillető halgazdálkodási jog haszonbérleti szerződéssel is átengedhető. A törvény nyilvános pályáztatás útján természetes vagy jogi személy részére történő átengedésről is rendelkezik.",
+      "whoCanUseIt": "Nyilvános pályáztatás esetén természetes vagy jogi személyek.",
+      "howToAccess": "Figyelje a minisztérium haszonbérleti pályázati felhívásait, és olvassa el a törvény haszonbérletre vonatkozó szabályait.",
+      "accessUrl": "https://njt.jog.gov.hu/jogszabaly/2013-102-00-00",
+      "languages": ["hu"],
+      "calls": [],
+      "notes": "Halgazdálkodási létesítmény vagy föld megvásárlása önmagában nem adja át a halgazdálkodási jogot. A meglévő haszonbérlet másra átruházásának szabályait nem tártuk fel.",
+      "sources": [
+        {
+          "url": "https://njt.jog.gov.hu/jogszabaly/2013-102-00-00",
+          "title": "2013. évi CII. törvény a halgazdálkodásról és a hal védelméről - Nemzeti Jogszabálytár",
+          "consultedOn": "2026-12-23",
+          "quotes": [
+            "Az államot megillető halgazdálkodási jog átengedhető",
+            "haszonbérleti szerződéssel",
+            "nyilvános pályáztatás útján természetes személy vagy jogi személy részére"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hu-halaszati-engedely",
+      "generatorId": "claude-hu",
+      "name": "Halászati engedély: nem ruházható át",
+      "metaTitle": "Magyarország: a halászati engedély nem ruházható át",
+      "metaDescription": "Az ökológiai célú halászathoz halászati engedély kell; az engedély és a törvényben meghatározott okmányok nem ruházhatók át.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Halgazdálkodási hatóság",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Az ökológiai célú halászat csak halászati engedéllyel folytatható. A halászati engedély és a törvényben meghatározott kapcsolódó okmányok nem ruházhatók át.",
+      "whoCanUseIt": "Akik a törvény szerinti halászati tevékenységet kívánnak folytatni.",
+      "howToAccess": "Az engedély igénylésének módját és feltételeit a vonatkozó jogszabályokban ellenőrizze.",
+      "accessUrl": "https://njt.jog.gov.hu/jogszabaly/2013-102-00-00",
+      "languages": ["hu"],
+      "calls": [],
+      "notes": "Felszerelés vagy vállalkozás átvétele nem adja át az engedélyt. A végrehajtási rendeletet nem vizsgáltuk.",
+      "sources": [
+        {
+          "url": "https://njt.jog.gov.hu/jogszabaly/2013-102-00-00",
+          "title": "2013. évi CII. törvény a halgazdálkodásról és a hal védelméről - Nemzeti Jogszabálytár",
+          "consultedOn": "2026-12-23",
+          "quotes": [
+            "kizárólag halászati engedéllyel",
+            "A halászati engedély és a (2) bekezdés szerinti okmányok nem ruházhatók át.",
+            "ökológiai célú",
+            "halászati tevékenység nem végezhető"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hu-mahop-akvakultura-beruhazas",
+      "generatorId": "claude-hu",
+      "name": "MAHOP Plusz-2.1.1-25: akvakultúra-beruházás támogatása",
+      "metaTitle": "Magyarország: akvakultúra-beruházási támogatás",
+      "metaDescription": "A MAHOP Plusz-2.1.1-25 felhívás vissza nem térítendő támogatást ír ki akvakultúra-beruházásra; a feltételeket az adatlap tartalmazza.",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Irányító hatóság",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Vissza nem térítendő támogatás akvakultúra-beruházásra. A pályázati portál 6.000.000 és 400.000.000 Ft közötti összeget, valamint 2025.08.10. és 2027.08.31. közötti benyújtási időszakot tüntet fel.",
+      "whoCanUseIt": "A jogosultak körét a felhívás szövege határozza meg.",
+      "howToAccess": "Olvassa el a felhívást a pályázati portálon, és ellenőrizze, hogy a keret még rendelkezésre áll-e.",
+      "accessUrl": "https://www.palyazat.gov.hu/palyazatok/palyazatkereso?program=824f0b53-bfe4-4e38-bd7d-e1c362fd1453&operativProgram=002d40cb-4d47-4048-b95b-a0a58e5a6fee",
+      "languages": ["hu"],
+      "calls": [],
+      "notes": "A rendelkezésre álló keret aktuális állapotát ellenőrizni kell a pályázati portálon. A lista nem garantálja, hogy pályázat még benyújtható vagy támogatható.",
+      "sources": [
+        {
+          "url": "https://www.palyazat.gov.hu/palyazatok/palyazatkereso?program=824f0b53-bfe4-4e38-bd7d-e1c362fd1453&operativProgram=002d40cb-4d47-4048-b95b-a0a58e5a6fee",
+          "title": "Pályázatkereső, MAHOP Plusz - Pályázati Portál",
+          "consultedOn": "2026-12-23",
+          "quotes": [
+            "Akvakultúra beruházás támogatása",
+            "MAHOP_PLUSZ-2.1.1-25",
+            "6.000.000 Ft",
+            "400.000.000 Ft",
+            "2025.08.10.",
+            "2027.08.31.",
+            "Vissza nem térítendő támogatás (VNT)"
+          ]
+        }
+      ],
+      "instrumentType": "GRANT",
+      "purposes": ["INVESTMENT"],
+      "targetProfiles": ["NEW_ENTRANT"]
+    }
+  ],
+  "news": [],
+  "limitations": [
+    "A meglévő haszonbérlet átruházásának szabályai nincsenek dokumentálva.",
+    "A haltermelési létesítmények vízjogi és egyéb engedélyeit nem vizsgáltuk.",
+    "Átadást segítő tanácsadó szolgáltatást nem dokumentáltunk."
+  ],
+  "metaTitle": "Magyarország: halgazdálkodás és akvakultúra",
+  "metaDescription": "Haszonbérlet, halászati engedély és akvakultúra támogatás Magyarországon, hivatalos források alapján.",
+  "countryContext": {
+    "consultedOn": "2026-12-23",
+    "aquaculture": {
+      "year": 2024,
+      "tonnes": 19486,
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_aq2a?lang=en&time=2024&unit=TLW&fishreg=0&species=F00&aquaenv=TOTAL&aquameth=TOTAL&geo=HU",
+      "europe": {
+        "year": 2024,
+        "tonnes": 1009334,
+        "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_aq2a?lang=en&time=2024&unit=TLW&fishreg=0&species=F00&aquaenv=TOTAL&aquameth=TOTAL&geo=EU27_2020",
+        "flag": "IMPUTED"
+      }
+    }
+  }
+}

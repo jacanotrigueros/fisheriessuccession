@@ -1,5 +1,10 @@
 # Research prompt versions
 
+### 2.0.0 — One set of data and calls as history
+
+Yearly editions are gone: a pass updates the data file in place. Calls are kept as a history, each with its own id,
+reading date, amounts and terms; the reader questions no longer depend on a year.
+
 ### 1.2.0 — Re-reading an earlier edition
 
 Adds what a pass does with the previous edition's file (re-read every page, keep the ids, copy no date, amount or

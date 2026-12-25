@@ -4,7 +4,7 @@ import path from "node:path";
 import { test } from "node:test";
 
 import { siteUrl } from "../site.config.mjs";
-import type { Resource } from "../../src/types/edition.ts";
+import type { Resource } from "../../src/types/snapshot.ts";
 import { EXPORTED_FIELDS, exportRecord, WITHHELD_FIELDS, type ExportedRecord } from "../src/lib/open-data-record.ts";
 import { published } from "./public-corpus.ts";
 
@@ -15,7 +15,7 @@ import { published } from "./public-corpus.ts";
  */
 const DIST = path.join(import.meta.dirname, "..", "dist");
 const SITE = siteUrl;
-const SCHEMA = path.join(import.meta.dirname, "..", "..", "schema", "edition.schema.json");
+const SCHEMA = path.join(import.meta.dirname, "..", "..", "schema", "snapshot.schema.json");
 
 type DataFile = { schemaVersion: number; note: string; records: ExportedRecord[] };
 const manifest = JSON.parse(readFileSync(path.join(DIST, "data", "manifest.json"), "utf8")) as {
@@ -67,7 +67,7 @@ test("every field of a resource is either exported or withheld, and never both",
  */
 const NESTED_FIELDS_DECIDED: Record<string, string[]> = {
   scope: ["level", "area", "except"],
-  call: ["name", "state", "opens", "closes", "sourceUrl"],
+  call: ["id", "consultedOn", "name", "state", "opens", "closes", "sourceUrl", "amounts", "terms", "termsSources"],
   metric: ["measure", "label", "value", "unit", "asOf", "sourceUrl"],
   contactPoint: ["channel", "label", "value", "sourceUrl", "areas"],
   notPublished: ["question", "sourceUrl"],
@@ -157,7 +157,7 @@ test("a record's language and territory are the ones its page is written in and 
 });
 
 test("the files and the manifest state their version and how to read a status", () => {
-  assert.equal(manifest.schemaVersion, 1);
+  assert.equal(manifest.schemaVersion, 2);
   assert.match(manifest.note, /not what is true today/u);
   for (const { url, data } of files) {
     assert.equal(data.schemaVersion, manifest.schemaVersion, `${url} states another version than the manifest`);

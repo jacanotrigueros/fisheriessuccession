@@ -1,0 +1,195 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "country-snapshot",
+  "country": "LU",
+  "officialName": "Luxembourg",
+  "published": "2026-12-22",
+  "summary": "Vous trouverez ici ce que prévoit la réglementation en matière d’aquaculture : une aide à l’élevage en circuit fermé, le classement des piscicultures et les autorisations relatives à l’eau.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "Le 22 décembre 2026, quatre textes publiés sur Legilux ont été lus. La pêche professionnelle, la reprise d’une exploitation, la formation et le conseil ne sont pas documentés.",
+    "methods": [
+      {
+        "method": "OFFICIAL_GAZETTE",
+        "detail": "https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2023/08/02/a489/consolide/20261128/fr/html/eli-etat-leg-loi-2023-08-02-a489-consolide-20261128-fr-html.html"
+      },
+      {
+        "method": "OFFICIAL_GAZETTE",
+        "detail": "https://data.legilux.public.lu/filestore/eli/etat/leg/rgd/2019/03/07/a166/jo/fr/html/eli-etat-leg-rgd-2019-03-07-a166-jo-fr-html.html"
+      },
+      {
+        "method": "OFFICIAL_GAZETTE",
+        "detail": "https://data.legilux.public.lu/filestore/eli/etat/leg/loi/1999/06/10/n5/consolide/20210606/fr/html/eli-etat-leg-loi-1999-06-10-n5-consolide-20210606-fr-html.html"
+      },
+      {
+        "method": "OFFICIAL_GAZETTE",
+        "detail": "https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2008/12/19/n17/consolide/20260101/fr/html/eli-etat-leg-loi-2008-12-19-n17-consolide-20260101-fr-html.html"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "fr",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "claude-lu",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-22",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "lu-aide-aquaculture-recirculation",
+      "generatorId": "claude-lu",
+      "name": "Aide à l’aquaculture en circuit fermé",
+      "metaTitle": "Aide à l’aquaculture en circuit fermé au Luxembourg",
+      "metaDescription": "La loi prévoit une aide pouvant atteindre 80 % des coûts admissibles pour l’aquaculture en circuit fermé, y compris pour de nouveaux aquaculteurs.",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "État du Grand-Duché de Luxembourg",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Aide annuelle pouvant atteindre 80 % des coûts admissibles. Les investissements couverts concernent la productivité, l’établissement de nouveaux aquaculteurs respectueux des principes du développement durable, la commercialisation et la transformation. Le plafond des investissements éligibles est de 1 500 000 euros par bénéficiaire et le montant minimal de l’investissement de 5 000 euros.",
+      "whoCanUseIt": "Les entreprises aquacoles qui élèvent des organismes aquatiques dans des systèmes de recirculation en circuit fermé.",
+      "howToAccess": "Sur demande. La loi renvoie à un règlement grand-ducal pour les conditions, les coûts admissibles et les montants.",
+      "accessUrl": "https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2023/08/02/a489/consolide/20261128/fr/html/eli-etat-leg-loi-2023-08-02-a489-consolide-20261128-fr-html.html",
+      "languages": ["fr"],
+      "calls": [],
+      "notes": "L’article lu ne précise pas de période de demande. L’octroi de l’aide n’est pas automatique. Le règlement d’exécution n’a pas été consulté. Source : État du Grand-Duché de Luxembourg, Service central de législation (Legilux), sous licence CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Le texte consolidé n’a qu’une valeur documentaire et n’a pas de valeur juridique.",
+      "sources": [
+        {
+          "url": "https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2023/08/02/a489/consolide/20261128/fr/html/eli-etat-leg-loi-2023-08-02-a489-consolide-20261128-fr-html.html",
+          "title": "Loi du 2 août 2023 concernant le soutien au développement durable des zones rurales, version applicable au 28 novembre 2026, article 56 - Legilux",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Une aide à la pratique d’activités aquacoles pouvant atteindre jusqu’à 80 pour cent des coûts admissibles peut être accordée annuellement, sur demande, aux entreprises aquacoles qui élèvent des organismes aquatiques dans des systèmes de recirculation en circuit fermé.",
+            "investissements en relation avec l’établissement de nouveaux aquaculteurs respectueux des principes du développement durable",
+            "Les investissements sont éligibles à concurrence d’un plafond de 1 500 000 euros par bénéficiaire.",
+            "L’allocation de l’aide est subordonnée à un investissement minimum de 5 000 euros.",
+            "investissements visant à accroître la productivité de l’aquaculture",
+            "investissements en faveur de mesures de commercialisation",
+            "investissements en relation avec la transformation des produits de la pêche et de l’aquaculture",
+            "Un règlement grand-ducal précise les conditions d’allocation des aides, les coûts admissibles et les montants d’aide."
+          ]
+        },
+        {
+          "url": "https://data.legilux.public.lu/home/intro",
+          "title": "Introduction et licence d’utilisation des données - Casemates, Service central de législation",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Les textes et les métadonnées sont mis à disposition selon la licence d’utilisation http://creativecommons.org/licenses/by/4.0/ qui autorise leur réutilisation pour des utilisations commerciales ou non."
+          ]
+        }
+      ],
+      "instrumentType": "GRANT",
+      "purposes": ["INVESTMENT", "FIRST_ESTABLISHMENT"]
+    },
+    {
+      "id": "lu-pisciculture-etablissement-classe",
+      "generatorId": "claude-lu",
+      "name": "Pisciculture et réglementation des établissements classés",
+      "metaTitle": "Pisciculture au Luxembourg : établissements classés",
+      "metaDescription": "L’élevage d’animaux aquatiques figure dans la nomenclature des établissements classés, avec un seuil de 30 t par an.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Autorités compétentes en matière d’établissements classés",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "La nomenclature des établissements classés distingue les élevages d’animaux aquatiques selon leur capacité de production annuelle : inférieure ou égale à 30 t, ou supérieure à 30 t. Le transfert d’un établissement des classes 1, 1A, 1B, 2, 3, 3A ou 3B à un autre endroit est soumis à une nouvelle autorisation.",
+      "whoCanUseIt": "Les personnes qui exploitent ou projettent d’exploiter un élevage d’animaux aquatiques.",
+      "howToAccess": "Le classement peut être vérifié auprès de l’administration compétente. L’exploitant est tenu de lui communiquer toute modification projetée de l’exploitation, par lettre recommandée avec avis de réception.",
+      "accessUrl": "https://data.legilux.public.lu/filestore/eli/etat/leg/rgd/2019/03/07/a166/jo/fr/html/eli-etat-leg-rgd-2019-03-07-a166-jo-fr-html.html",
+      "languages": ["fr"],
+      "calls": [],
+      "notes": "Le transfert visé par la disposition citée est un changement de lieu, pas un changement d’exploitant. Les passages lus ne précisent pas le devenir de l’autorisation en cas de changement d’exploitant. Source : État du Grand-Duché de Luxembourg, Service central de législation (Legilux), sous licence CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Le texte consolidé n’a qu’une valeur documentaire et n’a pas de valeur juridique.",
+      "sources": [
+        {
+          "url": "https://data.legilux.public.lu/filestore/eli/etat/leg/rgd/2019/03/07/a166/jo/fr/html/eli-etat-leg-rgd-2019-03-07-a166-jo-fr-html.html",
+          "title": "Règlement grand-ducal du 7 mars 2019 modifiant la nomenclature des établissements classés - Legilux",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Élevage d’animaux aquatiques avec une capacité de production",
+            "inférieure ou égale à 30 t par an",
+            "supérieure à 30 t par an"
+          ]
+        },
+        {
+          "url": "https://data.legilux.public.lu/filestore/eli/etat/leg/loi/1999/06/10/n5/consolide/20210606/fr/html/eli-etat-leg-loi-1999-06-10-n5-consolide-20210606-fr-html.html",
+          "title": "Loi du 10 juin 1999 relative aux établissements classés, version applicable au 6 juin 2021, article 6 - Legilux",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Tout transfert d’un établissement des classes 1, 1A, 1B, 2, 3, 3A ou 3B à un autre endroit est soumis à une nouvelle autorisation.",
+            "L’exploitant d’un établissement est tenu de communiquer à l’administration compétente, par lettre recommandée avec avis de réception, toute modification projetée de l’exploitation"
+          ]
+        },
+        {
+          "url": "https://data.legilux.public.lu/home/intro",
+          "title": "Introduction et licence d’utilisation des données - Casemates, Service central de législation",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Les textes et les métadonnées sont mis à disposition selon la licence d’utilisation http://creativecommons.org/licenses/by/4.0/ qui autorise leur réutilisation pour des utilisations commerciales ou non."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lu-autorisation-eau-aquaculture",
+      "generatorId": "claude-lu",
+      "name": "Autorisation de prélèvement et de déversement d’eau",
+      "metaTitle": "Luxembourg : eau et aquaculture, autorisations",
+      "metaDescription": "Prélèvement et déversement d’eau sont soumis à autorisation ; les prélèvements liés à l’aquaculture sont exonérés de la taxe de prélèvement.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministre ayant la gestion de l’eau dans ses attributions",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "La loi relative à l’eau soumet à autorisation le prélèvement d’eau dans les eaux de surface et souterraines ainsi que le déversement direct ou indirect d’eau dans ces milieux. Les prélèvements liés à l’aquaculture sont exonérés de la taxe de prélèvement.",
+      "whoCanUseIt": "Les porteurs de projets impliquant un prélèvement ou un déversement d’eau, notamment dans le cadre d’une activité aquacole.",
+      "howToAccess": "Les demandes sont adressées à l’Administration de la gestion de l’eau pour instruction.",
+      "accessUrl": "https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2008/12/19/n17/consolide/20260101/fr/html/eli-etat-leg-loi-2008-12-19-n17-consolide-20260101-fr-html.html",
+      "languages": ["fr"],
+      "calls": [],
+      "notes": "L’exonération porte sur la taxe de prélèvement, pas sur l’autorisation. Source : État du Grand-Duché de Luxembourg, Service central de législation (Legilux), sous licence CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Le texte consolidé n’a qu’une valeur documentaire et n’a pas de valeur juridique.",
+      "sources": [
+        {
+          "url": "https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2008/12/19/n17/consolide/20260101/fr/html/eli-etat-leg-loi-2008-12-19-n17-consolide-20260101-fr-html.html",
+          "title": "Loi du 19 décembre 2008 relative à l’eau, version applicable au 1er janvier 2026, articles 15, 23 et 24 - Legilux",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Sont soumis à autorisation par le ministre:",
+            "le prélèvement d’eau dans les eaux de surface et souterraines",
+            "le déversement direct ou indirect d’eau de quelque nature que ce soit dans les eaux de surface ou dans les eaux souterraines",
+            "Sont exonérés de la taxe",
+            "les prélèvements liés à l’aquaculture",
+            "Les demandes sont à adresser à l’Administration de la gestion de l’eau pour instruction."
+          ]
+        },
+        {
+          "url": "https://data.legilux.public.lu/home/intro",
+          "title": "Introduction et licence d’utilisation des données - Casemates, Service central de législation",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Les textes et les métadonnées sont mis à disposition selon la licence d’utilisation http://creativecommons.org/licenses/by/4.0/ qui autorise leur réutilisation pour des utilisations commerciales ou non."
+          ]
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "limitations": [
+    "Le devenir des autorisations en cas de transmission d’une exploitation aquacole par vente, donation ou succession n’est pas documenté.",
+    "La pêche professionnelle dans les eaux intérieures n’a pas été vérifiée.",
+    "Le règlement d’exécution de l’aide à l’aquaculture, la formation et le conseil ne sont pas documentés."
+  ],
+  "metaTitle": "Luxembourg : aquaculture, aide et autorisations",
+  "metaDescription": "Aide à l’aquaculture en circuit fermé, classement des piscicultures et autorisations pour l’eau au Luxembourg, avec les textes officiels."
+}
