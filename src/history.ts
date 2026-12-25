@@ -8,6 +8,9 @@ type Reading = { value: number; asOf: string; sourceUrl?: string };
 type Metric = Reading & { measure: string; label?: string; history?: Reading[] };
 type Block = Record<string, unknown> & { consultedOn?: string; history?: Array<Record<string, unknown>> };
 type Dated = {
+  year?: number;
+  consultedOn?: string;
+  sources?: unknown;
   countryContext?: Block;
   memberStates?: Block;
   headline?: Block;
@@ -111,9 +114,13 @@ export function figureLines(content: unknown): string[] {
     const block = data[name];
     if (!block) return [];
     const { history = [], ...current } = block;
-    return [current as Record<string, unknown>]
-      .concat(history)
-      .map((reading) => `${name}|${String(reading.consultedOn)}|${digest(reading)}`);
+    // European blocks share file-level metadata. Historical entries keep the metadata from their own reading.
+    const dated =
+      name === "countryContext" ? current : { ...current, year: data.year, consultedOn: data.consultedOn, sources: data.sources };
+    return [dated as Record<string, unknown>].concat(history).map((reading) => {
+      const year = name === "countryContext" ? "" : `${String(reading.year)}|`;
+      return `${name}|${year}${String(reading.consultedOn)}|${digest(reading)}`;
+    });
   });
   const figures = (data.resources ?? []).flatMap((resource) =>
     (resource.metrics ?? [])

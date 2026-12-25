@@ -29,7 +29,7 @@
   "countries/se.json": ["countryContext|2026-12-15|a7684674467d2cd4"],
   "countries/si.json": ["countryContext|2026-12-15|7570f8699bd5524f"],
   "countries/sk.json": ["countryContext|2026-12-23|9772552725b22eab"],
-  "insights/european-aquatic.json": ["headline|undefined|ceaea356e21e2c1d", "memberStates|undefined|b1a843db7769a911"],
+  "insights/european-aquatic.json": ["headline|2024|2026-12-06|267babb927041b5d", "memberStates|2024|2026-12-06|efb5707c465c2301"],
   "regions/it/veneto.json": [
     "veneto-premio-giovani-acquacoltori|AID_PER_BENEFICIARY_BASE|30000|2025-10-14|https://bandi.regione.veneto.it/Public/Download?idAllegato=35306",
     "veneto-premio-giovani-acquacoltori|BUDGET_TOTAL|300000|2025-10-14|https://bandi.regione.veneto.it/Public/Download?idAllegato=35306",
