@@ -5,6 +5,9 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 
 ## Unreleased
 
+- `npm run check:figure-years` says which cited Eurostat figures have a newer year.
+
+- A ledger of published figures makes the tests fail if a reading disappears from the data, hand edits included.
 - Add short questions, each answered by a record, for taking over in fishing and aquaculture in the 24 countries that had none.
 
 - Figures of a country and of a record keep their earlier readings in `history`; a newer one no longer overwrites them.

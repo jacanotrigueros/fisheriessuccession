@@ -1,3 +1,4 @@
+import { figureLines } from "../src/history.ts";
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import { lostReadings } from "../src/history.ts";
@@ -71,4 +72,32 @@ describe("figures are history", () => {
     const after = { resources: [{ id: "aid", calls: [{ id: "2026", amounts: [kept] }] }] };
     assert.deepEqual(lostReadings(before, after), ["aid: 2 as of 2026-01-01"]);
   });
+});
+
+void it("the ledger counts equal figures and reads the headline figures", () => {
+  const equal = { measure: "BUDGET_TOTAL", value: 5, asOf: "2026-01-01" };
+  const lines = figureLines({ headline: { fishingVessels: 1 }, resources: [{ id: "a", metrics: [equal, { ...equal }] }] });
+  assert.equal(lines.filter((line) => line.startsWith("a|BUDGET_TOTAL|5|")).length, 2);
+  assert.equal(lines.filter((line) => line.startsWith("headline|")).length, 1);
+});
+
+void it("each European block keeps its own year, consultation date and sources in history", () => {
+  const metadata = { year: 2024, consultedOn: "2026-12-06", sources: { fleet: { url: "https://example.org/fleet", year: 2024 } } };
+  const headline = { fishingVessels: 68863 };
+  const memberStates = { fleetYear: 2025 };
+  const original = figureLines({ ...metadata, headline, memberStates });
+  assert.equal(original.length, 2);
+  for (const change of [{ year: 2025 }, { consultedOn: "2026-12-07" }, { sources: { fleet: { ...metadata.sources.fleet, year: 2025 } } }]) {
+    const next = { ...metadata, ...change };
+    const replaced = figureLines({ ...next, headline, memberStates });
+    const retained = figureLines({
+      ...next,
+      headline: { ...headline, history: [{ ...headline, ...metadata }] },
+      memberStates: { ...memberStates, history: [{ ...memberStates, ...metadata }] },
+    });
+    for (const line of original) {
+      assert.ok(!replaced.includes(line));
+      assert.ok(retained.includes(line));
+    }
+  }
 });

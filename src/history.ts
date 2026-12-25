@@ -1,3 +1,5 @@
+import { createHash } from "node:crypto";
+
 /**
  * Figures are history: a research answer may add a newer reading, never overwrite one. These find what
  * an answer would lose against the file it replaces.
@@ -6,8 +8,12 @@ type Reading = { value: number; asOf: string; sourceUrl?: string };
 type Metric = Reading & { measure: string; label?: string; history?: Reading[] };
 type Block = Record<string, unknown> & { consultedOn?: string; history?: Array<Record<string, unknown>> };
 type Dated = {
+  year?: number;
+  consultedOn?: string;
+  sources?: unknown;
   countryContext?: Block;
   memberStates?: Block;
+  headline?: Block;
   resources?: Array<{ id: string; metrics?: Metric[]; calls?: Array<{ id: string; amounts?: Metric[] }> }>;
 };
 
@@ -89,3 +95,50 @@ export const lostReadings = (before: unknown, after: unknown): string[] => {
     ...lostMetrics(old, next),
   ];
 };
+
+/** The same content gives the same text, whatever order its keys were written in. */
+const canonical = (value: unknown): string =>
+  JSON.stringify(value, (_, inner: unknown) =>
+    typeof inner === "object" && inner !== null && !Array.isArray(inner)
+      ? Object.fromEntries(Object.entries(inner).toSorted(([a], [b]) => a.localeCompare(b)))
+      : inner,
+  );
+
+const digest = (value: unknown): string => createHash("sha256").update(canonical(value)).digest("hex").slice(0, 16);
+
+/** One line for every reading a data file holds, current or earlier, which is what the ledger of figures lists. */
+export function figureLines(content: unknown): string[] {
+  // oxlint-disable-next-line typescript/no-unsafe-type-assertion -- only figures are read; the gate judges the shape
+  const data = content as Dated;
+  const blocks = (["countryContext", "memberStates", "headline"] as const).flatMap((name) => {
+    const block = data[name];
+    if (!block) return [];
+    const { history = [], ...current } = block;
+    // European blocks share file-level metadata. Historical entries keep the metadata from their own reading.
+    const dated =
+      name === "countryContext" ? current : { ...current, year: data.year, consultedOn: data.consultedOn, sources: data.sources };
+    return [dated as Record<string, unknown>].concat(history).map((reading) => {
+      const year = name === "countryContext" ? "" : `${String(reading.year)}|`;
+      return `${name}|${year}${String(reading.consultedOn)}|${digest(reading)}`;
+    });
+  });
+  const figures = (data.resources ?? []).flatMap((resource) =>
+    (resource.metrics ?? [])
+      .concat((resource.calls ?? []).flatMap((call) => call.amounts ?? []))
+      .flatMap((metric) =>
+        (metric.history ?? [])
+          .concat(metric)
+          .map((reading) => `${resource.id}|${metric.measure}|${reading.value}|${reading.asOf}|${reading.sourceUrl ?? ""}`),
+      ),
+  );
+  // A repeated line is numbered, so that losing one of two equal figures is noticed too.
+  const seen = new Map<string, number>();
+  return blocks
+    .concat(figures)
+    .map((line) => {
+      const count = (seen.get(line) ?? 0) + 1;
+      seen.set(line, count);
+      return count === 1 ? line : `${line}|${count}`;
+    })
+    .toSorted();
+}
