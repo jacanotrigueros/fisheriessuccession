@@ -22,7 +22,7 @@ The old `sectors` vocabulary in `schema/edition.schema.json` still describes agr
 
 ## Europe: published observations, not unverified opportunities
 
-The fisheries counterpart to FarmSuccession's EU country age/holding comparison uses separate indicators. The values are recorded with year and source in [european-aquatic-2024.json](../data/insights/european-aquatic-2024.json).
+The fisheries counterpart to FarmSuccession's EU country age/holding comparison uses separate indicators. The values are recorded with year and source in [european-aquatic.json](../data/insights/european-aquatic.json).
 
 - **Eurostat**, 2024: total EU aquaculture output about 1 million tonnes, worth about €4.6 billion; Spain 246,137 t, France 181,434 t, Greece 127,493 t, Italy 98,051 t, Poland 43,554 t. Source: https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20260423-3
 - **FAO/EIFAAC**, 2024: freshwater aquaculture and freshwater capture production by country, in tonnes; these are different statistical measures. The capture table does not count professional licences or succession opportunities. Source: https://www.fao.org/eifaac/data/en
