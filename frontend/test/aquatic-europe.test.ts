@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
 import { readFileSync, readdirSync } from "node:fs";
 import { test } from "node:test";
 
@@ -91,4 +92,23 @@ test("the scrolling EU table keeps its screen-reader text inside the scroll box"
   const source = read("frontend/src/components/AquaticEuropeFigures.astro");
   const box = source.match(/class="([^"]*overflow-x-auto[^"]*)"/u)?.[1];
   assert.match(box ?? "", /(^|\s)relative(\s|$)/u, "without relative, sr-only text in the cells widens the whole page at 320 px");
+});
+
+/** Every reading published so far, by the day it was read: a new one is added here, none is ever removed. */
+const READINGS = { "2026-12-06": "0b7386da60aefa537b72c70c7906c338c28a4e84f72c29916a1a2d5d37cf94c9" };
+
+test("a European reading is never overwritten: it moves to the history", () => {
+  type Reading = { consultedOn: string; headline: unknown; memberStates: unknown };
+  const file = JSON.parse(read("data/insights/european-aquatic.json")) as Reading & { history?: Reading[] };
+  const held = new Map(
+    [...(file.history ?? []), file].map(({ consultedOn, headline, memberStates }) => [
+      consultedOn,
+      createHash("sha256")
+        .update(JSON.stringify([headline, memberStates]))
+        .digest("hex"),
+    ]),
+  );
+  for (const [day, digest] of Object.entries(READINGS)) {
+    assert.equal(held.get(day), digest, `the figures read on ${day} are no longer in the file or its history`);
+  }
 });
