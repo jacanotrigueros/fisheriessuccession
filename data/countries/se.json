@@ -1,0 +1,350 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "country-snapshot",
+  "country": "SE",
+  "officialName": "Sverige",
+  "published": "2026-12-15",
+  "summary": "Här hittar du information från officiella källor om fiskelicens, byte av licensinnehavare vid generationsskifte, ägarbyte av fiskebåt, överlåtelse av fiskerättigheter och fiskemöjligheter, fiskearrende och startstöd för vattenbruk.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "15 december 2026 lästes sidor och föreskrifter från Havs- och vattenmyndigheten, en sida från Transportstyrelsen, lagen om fiskearrenden och Jordbruksverkets startstöd. Utbildning, tillstånd för vattenbruksanläggningar och länsstyrelsernas fiskerätter är ännu inte dokumenterade.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.havochvatten.se/fiske-och-handel/licenser-och-fisketillstand/fiskelicens-for-yrkesfiskare.html"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.havochvatten.se/download/18.3c1eaf67196b5d3de369ebcd/1747640117396/HVMFS%202014.19%20-%20keu%2020250601.pdf"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.transportstyrelsen.se/sv/sjofart/fartyg/fartygsregistret/bat/fiskebat/anmal-agarbyte-forvarv/"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.havochvatten.se/fiske-och-handel/licenser-och-fisketillstand/fisketillstand/arliga-demersala-fiskemojligheter.html"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1957390-om-fiskearrenden_sfs-1957-390/"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.havochvatten.se/fiske-och-handel/licenser-och-fisketillstand/personlig-fiskelicens.html"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://jordbruksverket.se/stod/fiske-och-vattenbruk/hallbara-vattenbruk/startstod"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-20221461-om-stod-fran-europeiska_sfs-2022-1461/"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "sv",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "claude-se",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.5",
+        "processedAt": "2026-12-15",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "se-fiskelicens-havet",
+      "generatorId": "claude-se",
+      "name": "Fiskelicens för yrkesfiske i havet",
+      "metaTitle": "Fiskelicens för yrkesfiske i havet i Sverige",
+      "metaDescription": "Vad fiskelicensen gäller för, vad Havs- och vattenmyndigheten prövar och när du behöver ansöka om ändring, till exempel vid ägarbyte av fartyget.",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Havs- och vattenmyndigheten",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Ansökan om ny fiskelicens samt om förlängning eller ändring av en befintlig licens. Licensen gäller för ett visst fartyg och innehas av en person eller ett bolag.",
+      "whoCanUseIt": "Den som vill fiska yrkesmässigt i havet. Fisket ska bedrivas i näringsverksamhet.",
+      "howToAccess": "Lämna ansökan till Havs- och vattenmyndigheten på dess blankett. En beviljad ansökan ger först ett villkorat beslut. Myndigheten anger att man inte bör köpa fartyg innan beslutet har kommit.",
+      "accessUrl": "https://www.havochvatten.se/fiske-och-handel/licenser-och-fisketillstand/fiskelicens-for-yrkesfiskare.html",
+      "languages": ["sv"],
+      "calls": [],
+      "notes": "Att köpa ett fartyg ger inte en fiskelicens. Havs- och vattenmyndigheten beslutar om varje ansökan.",
+      "sources": [
+        {
+          "url": "https://www.havochvatten.se/fiske-och-handel/licenser-och-fisketillstand/fiskelicens-for-yrkesfiskare.html",
+          "title": "Fiskelicens för yrkesfiskare - Havs- och vattenmyndigheten",
+          "consultedOn": "2026-12-15",
+          "quotes": [
+            "Du som vill fiska yrkesmässigt i havet behöver en fiskelicens.",
+            "Fiskelicensen gäller för ett fartyg och fiskelicensinnehavaren är en person eller ett bolag.",
+            "För att beviljas fiskelicens ska fisket bedrivas i näringsverksamhet.",
+            "Om du beviljas fiskelicens får du först ett villkorat beslut.",
+            "Observera att du inte bör köpa något fiskefartyg eller registrera in fartyget i fartygsregistret innan du fått ett beslut för din ansökan.",
+            "fartyget ska få ny ägare"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "se-byte-av-licensinnehavare",
+      "generatorId": "claude-se",
+      "name": "Byte av fiskelicensinnehavare inom fiskeföretaget",
+      "metaTitle": "Byte av fiskelicensinnehavare och generationsskifte",
+      "metaDescription": "Föreskriften HVMFS 2014:19 anger när en fiskelicens får beviljas en ny innehavare, bland annat vid generationsskifte inom familj.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Havs- och vattenmyndigheten",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Bestämmelsen i 2 kap. 19 § i föreskrifterna om licens och tillstånd för yrkesmässigt fiske i havet anger under vilka förutsättningar en ny innehavare får beviljas fiskelicens och överta den tidigare innehavarens fisketillstånd vid ägarkontinuitet eller nära släktskap.",
+      "whoCanUseIt": "Den som ansöker om att bli ny fiskelicensinnehavare och som under de senaste tre åren kontinuerligt har haft ägarandelar i den nuvarande innehavarens fartyg eller har anknytning till denne genom nära släktskap, exempelvis vid generationsskifte inom familjen.",
+      "howToAccess": "Ansök hos Havs- och vattenmyndigheten, som prövar bytet. Myndigheten kan vid prövningen beakta vilka fysiska personer som har inflytande över fiskelicensen.",
+      "accessUrl": "https://www.havochvatten.se/download/18.3c1eaf67196b5d3de369ebcd/1747640117396/HVMFS%202014.19%20-%20keu%2020250601.pdf",
+      "languages": ["sv"],
+      "calls": [],
+      "notes": "Bestämmelsen ger ingen automatisk rätt till licens. Myndigheten prövar ansökan. Den gäller inte innehavare med fisketillstånd för ål. Vid rättstillämpning gäller endast den tryckta utgåvan.",
+      "sources": [
+        {
+          "url": "https://www.havochvatten.se/download/18.3c1eaf67196b5d3de369ebcd/1747640117396/HVMFS%202014.19%20-%20keu%2020250601.pdf",
+          "title": "HVMFS 2014:19, konsoliderad elektronisk utgåva uppdaterad 2025-06-01",
+          "consultedOn": "2026-12-15",
+          "quotes": [
+            "Fiskelicens får beviljas en ny fiskelicensinnehavare under förutsättning att den nye licensinnehavaren",
+            "under de tre senaste åren kontinuerligt har haft ägarandelar i den innevarande licensinnehavarens fartyg (ägarkontinuitet)",
+            "har anknytning till den innevarande licensinnehavaren genom närliggande släktskap så som vid generationsskifte inom familj.",
+            "Vid byte av licensinnehavare övertar den nya licensinnehavaren den tidigare licensinnehavarens fisketillstånd.",
+            "19 § gäller inte de fiskelicensinnehavare som har fisketillstånd för ål"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "se-agarbyte-fiskebat",
+      "generatorId": "claude-se",
+      "name": "Anmälan av ägarbyte för fiskebåt",
+      "metaTitle": "Ägarbyte av fiskebåt hos Transportstyrelsen",
+      "metaDescription": "Den nya ägaren till en registrerad fiskebåt anmäler förvärvet till Transportstyrelsen. Vid yrkesfiske i havet bifogas HaV:s villkorade beslut.",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Transportstyrelsen",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Anteckning av förvärvet i fartygsregistrets båtdel och tilldelning av distriktsbeteckning för båtar som används i yrkesfiske.",
+      "whoCanUseIt": "Den som har blivit ägare till en fiskebåt som är registrerad i fartygsregistrets båtdel.",
+      "howToAccess": "Skicka in blanketten för anteckning av förvärv i original inom en månad. Om båten ska användas till yrkesfiske i havet bifogas en kopia av det villkorade beslutet från Havs- och vattenmyndigheten.",
+      "accessUrl": "https://www.transportstyrelsen.se/sv/sjofart/fartyg/fartygsregistret/bat/fiskebat/anmal-agarbyte-forvarv/",
+      "languages": ["sv"],
+      "calls": [],
+      "notes": "Sidan gäller fartygsregistrets båtdel. Registreringen av ägarbytet innebär inte att fiskelicensen överförs till den nya ägaren. Havs- och vattenmyndigheten prövar ansökningar om fiskelicens.",
+      "sources": [
+        {
+          "url": "https://www.transportstyrelsen.se/sv/sjofart/fartyg/fartygsregistret/bat/fiskebat/anmal-agarbyte-forvarv/",
+          "title": "Anmäl ägarbyte (förvärv) av fiskebåt - Transportstyrelsen",
+          "consultedOn": "2026-12-15",
+          "quotes": [
+            "Du som blivit ägare till en fiskebåt som är registrerad i fartygsregistrets båtdel är skyldig att anmäla det till oss inom en månad.",
+            "Anmälan för anteckning av förvärv av båt eller andel däri, i original (inte i kopia).",
+            "Skicka in en kopia på ett villkorat beslut från Havs- & Vattenmyndigheten, om båten ska användas till yrkesmässigt fiske i havet.",
+            "vem som ska vara antecknad som ägare till båten för att fiskelicensen ska gälla."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "se-overlatelse-fiskemojligheter",
+      "generatorId": "claude-se",
+      "name": "Överlåtelse av fiskerättigheter och fiskemöjligheter",
+      "metaTitle": "Överlåtelse av fiskerättigheter i Sverige",
+      "metaDescription": "Pelagiska fiskerättigheter kan överlåtas permanent, fiskemöjligheter tillfälligt under året. Överlåtelser kräver HaV:s godkännande.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Havs- och vattenmyndigheten",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Två olika saker: pelagiska fiskerättigheter gäller i tio år och kan överlåtas permanent; pelagiska och demersala fiskemöjligheter gäller i ett år och kan bara överlåtas tillfälligt under året.",
+      "whoCanUseIt": "Innehavare av giltig fiskelicens med särskilt tillstånd för pelagiska eller demersala fiskerättigheter eller fiskemöjligheter.",
+      "howToAccess": "Ansökan om tillfällig överlåtelse görs gemensamt av överlåtaren och mottagaren i e-tjänsten Fiskerätt. E-tjänsten används inte för permanenta överlåtelser.",
+      "accessUrl": "https://www.havochvatten.se/fiske-och-handel/licenser-och-fisketillstand/fisketillstand/arliga-demersala-fiskemojligheter.html",
+      "languages": ["sv"],
+      "calls": [],
+      "notes": "Sidorna säger inte att rättigheterna följer med ett fartyg eller ett företag vid köp eller arv.",
+      "sources": [
+        {
+          "url": "https://www.havochvatten.se/fiske-och-handel/licenser-och-fisketillstand/fisketillstand/arliga-demersala-fiskemojligheter.html",
+          "title": "Årliga demersala fiskemöjligheter - Havs- och vattenmyndigheten",
+          "consultedOn": "2026-12-15",
+          "quotes": [
+            "Fiskerättigheter - pelagiska fiskerättigheter, giltiga i tio år, permanent överlåtbara.",
+            "Fiskemöjligheter - pelagiska och demersala fiskemöjligheter, giltiga i ett år, endast tillfälligt överlåtbara under året."
+          ]
+        },
+        {
+          "url": "https://www.havochvatten.se/fiske-och-handel/rapportering-och-e-tjanster-for-yrkesfisket/yrkesfiske/e-tjansten-fiskeratt.html",
+          "title": "E-tjänsten Fiskerätt - Havs- och vattenmyndigheten",
+          "consultedOn": "2026-12-15",
+          "quotes": [
+            "Fiskerätt är en e-tjänst för ansökan av tillfälliga överlåtelser av individuella fiskerättigheter och fiskemöjligheter under året.",
+            "En ansökan om överlåtelse av fiskemöjligheter ska göras gemensamt av både givaren och mottagaren"
+          ]
+        },
+        {
+          "url": "https://www.havochvatten.se/fiske-och-handel/licenser-och-fisketillstand/fisketillstand/fisketillstand-pelagiska-arter.html",
+          "title": "Fisketillstånd för pelagiska arter - Havs- och vattenmyndigheten",
+          "consultedOn": "2026-12-15",
+          "quotes": [
+            "Genom överlåtbara fiskerättigheter kan du som fiskelicensinnehavare överlåta hela eller del av din kvot till en annan fiskelicenshavare."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "se-fiskearrende-overgang",
+      "generatorId": "claude-se",
+      "name": "Fiskearrende för yrkesfiske vid överlåtelse eller dödsfall",
+      "metaTitle": "Fiskearrende: överlåtelse och arrendatorns död",
+      "metaDescription": "Lag (1957:390) om fiskearrenden: överlåtelse kräver fastighetsägarens medgivande, och lagen anger vad dödsboet kan göra när arrendatorn avlidit.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Sveriges riksdag (lagtexten)",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Regler för avtal där någon mot betalning upplåter fiskerätt för yrkesfiske eller annat fiske av väsentlig betydelse för arrendatorns försörjning.",
+      "whoCanUseIt": "Parterna i ett sådant fiskearrende och arrendatorns dödsbo.",
+      "howToAccess": "Arrendatorn får inte överlåta fisket utan fastighetsägarens medgivande. Om arrendatorn avlider före arrendetidens utgång får dödsboet, om inget annat har avtalats, låta någon annan som fastighetsägaren skäligen kan godta träda in i dödsboets ställe eller säga upp avtalet inom sex månader. Särskilda regler gäller för arrende på arrendatorns livstid.",
+      "accessUrl": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1957390-om-fiskearrenden_sfs-1957-390/",
+      "languages": ["sv"],
+      "calls": [],
+      "notes": "Lagen gäller arrendeavtalet, inte fiskelicenser eller fisketillstånd som myndigheten beviljar. Läs ditt eget arrendeavtal.",
+      "sources": [
+        {
+          "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1957390-om-fiskearrenden_sfs-1957-390/",
+          "title": "Lag (1957:390) om fiskearrenden - Sveriges riksdag",
+          "consultedOn": "2026-12-15",
+          "quotes": [
+            "om upplåtelsens ändamål är yrkesfiske eller annat fiske som är av väsentlig betydelse för arrendatorns försörjning.",
+            "Utan medgivande av fastighetens ägare må ej arrendatorn åt annan överlåta eller upplåta fisket eller del därav.",
+            "Dör arrendatorn före arrendetidens utgång, är dödsboet berättigat att i sitt ställe sätta annan, med vilken ägaren skäligen kan nöjas, eller att inom sex månader uppsäga avtalet.",
+            "Vad som sagts nu gäller ej, om annat avtalats.",
+            "Är arrendet upplåtet för arrendatorns livstid, har vid dennes död hans make rätt att inträda som arrendator under sin livstid, om äktenskapet ingåtts innan avtalet träffades."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "se-personlig-fiskelicens",
+      "generatorId": "claude-se",
+      "name": "Personlig fiskelicens för yrkesfiske",
+      "metaTitle": "Personlig fiskelicens för yrkesfiske i Sverige",
+      "metaDescription": "Vem som behöver personlig fiskelicens i de stora sjöarna, hur ansökan prövas och hur länge licensen gäller.",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Havs- och vattenmyndigheten",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Ansökan om ny personlig fiskelicens eller förlängning av en befintlig licens.",
+      "whoCanUseIt": "Den som vill fiska yrkesmässigt på allmänt vatten i Vänern, Vättern, Hjälmaren, Mälaren eller Storsjön. Licensen kan också utfärdas i andra fall, till exempel ovanför odlingsgränsen eller för fiske i havet utan fartyg.",
+      "howToAccess": "Ansök via ditt HaV-konto. Länsstyrelsen i det län där du är bosatt yttrar sig innan Havs- och vattenmyndigheten fattar beslut.",
+      "accessUrl": "https://www.havochvatten.se/fiske-och-handel/licenser-och-fisketillstand/personlig-fiskelicens.html",
+      "languages": ["sv"],
+      "calls": [],
+      "notes": "Sidan säger inget om att licensen kan överlåtas eller ärvas.",
+      "sources": [
+        {
+          "url": "https://www.havochvatten.se/fiske-och-handel/licenser-och-fisketillstand/personlig-fiskelicens.html",
+          "title": "Personlig fiskelicens - Havs- och vattenmyndigheten",
+          "consultedOn": "2026-12-15",
+          "quotes": [
+            "Du som vill fiska yrkesmässigt på allmänt vatten i någon av de fem stora sjöarna, Vänern, Vättern, Hjälmaren, Mälaren och Storsjön behöver en personlig fiskelicens.",
+            "En personlig fiskelicens kan också utfärdas i andra fall, till exempel om du bedriver yrkesmässigt fiske ovanför odlingsgränsen eller fiskar i havet utan fartyg.",
+            "Innan beslut fattas skickas din ansökan till länsstyrelsen i det län du är bosatt, som yttrar sig om de lokala förhållandena.",
+            "En ny personlig fiskelicens beviljas vanligtvis för en period om två år."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "se-startstod-vattenbruk",
+      "generatorId": "claude-se",
+      "name": "Startstöd för vattenbruk",
+      "metaTitle": "Startstöd för vattenbruk från Jordbruksverket",
+      "metaDescription": "Stöd till investeringar när ett hållbart vattenbruksföretag startar. Jordbruksverket anger att inga nya beslut fattas under 2026.",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Jordbruksverket",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Stöd till investeringar med 50 procent av de stödberättigande utgifterna, högst 6 000 000 kronor i stöd per ansökan. Jordbruksverket anger att inga nya stödbeslut kan fattas under 2026 och att beslut inte kan fattas förrän 2027.",
+      "whoCanUseIt": "Vattenbruksföretag som är mikroföretag eller småföretag och som under de två kalenderåren före ansökan inte har sålt vattenbruksprodukter från egen produktion för mer än 25 000 kronor. Övriga villkor för stödet måste också vara uppfyllda.",
+      "howToAccess": "Ansökan görs i Jordbruksverkets e-tjänst. Endast utgifter som har uppstått från och med den dag då ansökan kom in kan ge rätt till stöd.",
+      "accessUrl": "https://jordbruksverket.se/stod/fiske-och-vattenbruk/hallbara-vattenbruk/startstod",
+      "languages": ["sv"],
+      "calls": [],
+      "notes": "Stödet syftar till nyetablering inom vattenbruk. Sidan säger inget om köp eller övertagande av en befintlig odling.",
+      "sources": [
+        {
+          "url": "https://jordbruksverket.se/stod/fiske-och-vattenbruk/hallbara-vattenbruk/startstod",
+          "title": "Startstöd för vattenbruk - Jordbruksverket",
+          "consultedOn": "2026-12-15",
+          "quotes": [
+            "Du kan få stöd för inköp av investeringar när du startar ett hållbart vattenbruksföretag.",
+            "Jordbruksverket har inte budgetmässigt utrymme att bevilja fler projekt eller investeringar under 2026.",
+            "Du kan fortsätta att ansöka men vi kommer inte att kunna fatta beslut om stöd förrän 2027.",
+            "Vattenbruksföretag som är mikro- eller småföretag och som inte har sålt vattenbruksprodukter från egen produktion för mer än 25 000 kronor under de 2 kalenderår som föregår tidpunkten för ansökan, kan få stödet.",
+            "Stödet är 50 procent av dina utgifter som ger rätt till stöd.",
+            "Du kan som mest få 6 000 000 kronor i stöd per ansökan.",
+            "Du kan bara få stöd för utgifter som har uppstått från och med den dag då din ansökan om stöd kom in till myndigheten."
+          ]
+        }
+      ],
+      "instrumentType": "GRANT"
+    }
+  ],
+  "news": [],
+  "limitations": [
+    "Det är ännu inte dokumenterat om eller hur ett tillstånd för en vattenbruksanläggning kan överföras till en ny ägare.",
+    "Yrkesutbildning för fiske och vattenbruk är ännu inte dokumenterad.",
+    "Regionala källor i de enskilda länen har ännu inte lästs.",
+    "I den svenska förordningen om stöd från Europeiska havs-, fiskeri- och vattenbruksfonden hittades ingen bestämmelse om stöd till det första förvärvet av ett fiskefartyg. Andra stödformer för ett sådant förvärv har inte kontrollerats."
+  ],
+  "metaTitle": "Sverige: ta över fiske, fiskebåt eller vattenbruk",
+  "metaDescription": "Fiskelicens, generationsskifte, ägarbyte av fiskebåt, fiskearrende och startstöd för vattenbruk i Sverige, med officiella källor.",
+  "countryContext": {
+    "consultedOn": "2026-12-15",
+    "fleet": {
+      "year": 2025,
+      "vessels": 913,
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_fleet_alt?lang=en&time=2025&unit=NR&tonnage=TOTAL&length=TOTAL&age=TOTAL&geo=SE"
+    },
+    "aquaculture": {
+      "year": 2024,
+      "tonnes": 11794,
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_aq2a?lang=en&time=2024&unit=TLW&fishreg=0&species=F00&aquaenv=TOTAL&aquameth=TOTAL&geo=SE",
+      "europe": {
+        "year": 2024,
+        "tonnes": 1009334,
+        "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_aq2a?lang=en&time=2024&unit=TLW&fishreg=0&species=F00&aquaenv=TOTAL&aquameth=TOTAL&geo=EU27_2020",
+        "flag": "IMPUTED"
+      }
+    }
+  }
+}

@@ -19,7 +19,7 @@
 
 - [ ] `npm run check` — type-check, lint, formatting, generated types, tests, validate
 - [ ] `npm run check --prefix frontend` — the site's own gate, which builds it
-- [ ] `npm run check:territory -- <year> <territory>` if an edition file changed
+- [ ] `npm run check:territory -- <territory>` if a data file changed
 - [ ] Documentation that comes in pairs was updated on both sides
 
 <!--

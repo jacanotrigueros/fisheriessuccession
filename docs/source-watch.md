@@ -76,11 +76,6 @@ period is open, upcoming or closes within 60 days, and that failed, could not be
 dated or priced lines, is posted as a provisional notice that day. A deadline that is published after
 Monday's reading would otherwise be seen only in the report of the following Tuesday, which may be too late.
 
-## Editions
-
-Every edition the site still shows as current is watched. An edition listed in
-`frontend/archives.json` is frozen and is left alone.
-
 ## Where it runs
 
 GitHub runs schedules only from the default branch, `develop` here, so nothing is scheduled until this

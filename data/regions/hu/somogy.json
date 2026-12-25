@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "regional-snapshot",
+  "country": "HU",
+  "region": "somogy",
+  "officialName": "Somogy",
+  "published": "2026-12-23",
+  "summary": "Somogy területére még nem olvastunk külön forrást. Tekintse meg az országos információkat.",
+  "coverage": {
+    "status": "NOT_STARTED",
+    "note": "Erre a területre még nem végeztünk kutatást.",
+    "methods": []
+  },
+  "metadata": {
+    "language": "hu",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "catalogue",
+        "tool": "OTHER",
+        "model": "Territorial catalogue",
+        "promptVersion": "1.0.0"
+      }
+    ]
+  },
+  "resources": [],
+  "news": [],
+  "limitations": []
+}

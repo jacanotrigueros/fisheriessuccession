@@ -13,7 +13,6 @@ import PageHeader from "../components/PageHeader.astro";
 import SiteLayout from "../layouts/SiteLayout.astro";
 import {
   countryTerritories,
-  currentEdition,
   euTerritory,
   href,
   hubTerritories,
@@ -23,7 +22,7 @@ import {
   type Territory,
   view,
 } from "../lib/corpus.ts";
-import { counted, editionNamed, words } from "../lib/words.ts";
+import { counted, words } from "../lib/words.ts";
 import { asLanguage, dateIn } from "../lib/language.ts";
 import { goatCounterEndpoint } from "../../goatcounter.config.mjs";
 import { reportEndpoint } from "../../reporting.config.mjs";
@@ -183,8 +182,7 @@ const sections = [
               <li>{counted(quoteCount, text.statQuotes, locale)}</li>
             </ul>
             <p class="meta mt-2">
-              {editionNamed(currentEdition, language)} · {text.publishedOn}{" "}
-              <time datetime={territory.data.published}>{dateIn(territory.data.published, locale)}</time>
+              {text.publishedOn} <time datetime={territory.data.published}>{dateIn(territory.data.published, locale)}</time>
             </p>
           </>
         )}

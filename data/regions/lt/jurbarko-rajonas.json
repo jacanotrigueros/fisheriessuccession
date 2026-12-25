@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "regional-snapshot",
+  "country": "LT",
+  "region": "jurbarko-rajonas",
+  "officialName": "Jurbarko rajono savivaldybė",
+  "published": "2026-12-22",
+  "summary": "Šios teritorijos šaltiniai dar neskaityti (Jurbarko rajono savivaldybė). Žiūrėkite Lietuvos šalies informaciją.",
+  "coverage": {
+    "status": "NOT_STARTED",
+    "note": "Šioje teritorijoje paieška neatlikta.",
+    "methods": []
+  },
+  "metadata": {
+    "language": "lt",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "catalogue",
+        "tool": "OTHER",
+        "model": "Territorial catalogue",
+        "promptVersion": "1.0.0"
+      }
+    ]
+  },
+  "resources": [],
+  "news": [],
+  "limitations": []
+}
