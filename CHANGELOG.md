@@ -3,11 +3,9 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
-## [Unreleased]
+## Unreleased
 
 - Figures of a country and of a record keep their earlier readings in `history`; a newer one no longer overwrites them.
-
-## Unreleased
 
 - Keep one set of data, corrected over time, instead of yearly editions: files are at `data/`, and the open data at
   `/data/<code>.json` (schema version 2). The `/data/2026/` addresses are no longer built.
