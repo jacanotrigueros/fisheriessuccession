@@ -524,9 +524,9 @@
         "level": "NATIONAL"
       },
       "operator": "FOR-MAR - Centro de Formação Profissional das Pescas e do Mar",
-      "operatorType": "UNKNOWN",
+      "operatorType": "PUBLIC",
       "whatItOffers": "Catálogo de cursos com áreas como carreira marítima, marinhagem e mestrança e aquacultura.",
-      "whoCanUseIt": "As condições dependem de cada curso.",
+      "whoCanUseIt": "Profissionais e candidatos a profissões nas áreas das pescas, da aquicultura e de outras atividades marítimas. Consulte os requisitos de cada curso.",
       "howToAccess": "Consulte o curso pretendido no site do FOR-MAR e confirme datas, local e condições de inscrição.",
       "accessUrl": "https://for-mar.pt/courses.html",
       "sources": [
@@ -541,9 +541,18 @@
             "Marinhagem e Mestrança",
             "Aquacultura"
           ]
+        },
+        {
+          "url": "https://diariodarepublica.pt/dr/detalhe/portaria/311-2008-249545",
+          "title": "Portaria n.º 311/2008, de 23 de abril | DR",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "personalidade jurídica de direito público, sem fins lucrativos",
+            "profissionais e ou candidatos às profissões que integram a fileira económica das pescas, da aquicultura"
+          ]
         }
       ],
-      "notes": "Frequentar um curso não dá, por si só, licença de pesca.",
+      "notes": "O catálogo apresenta cursos de formação profissional. A obtenção de uma licença de pesca não é descrita nesta página.",
       "metaTitle": "Formação para a pesca em Portugal: FOR-MAR",
       "metaDescription": "O FOR-MAR, centro de formação profissional das pescas e do mar, publica cursos em áreas como carreira marítima, marinhagem e mestrança e aquacultura."
     }
