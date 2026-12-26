@@ -7,7 +7,7 @@
   "summary": "Mit mondanak a magyar hivatalos források a halgazdálkodási jog haszonbérletéről, a halászati engedélyről és az akvakultúra támogatásáról.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "2026. december 23-án a halgazdálkodásról szóló törvényt a Nemzeti Jogszabálytárban és a pályázati portál MAHOP Plusz listáját olvastuk. A végrehajtási rendeletek, az öröklés, és a tanácsadás nem került vizsgálatra. 2026. december 26-án felvettük a MATE haltenyésztő mérnöki mesterképzését; a többi képzési kínálatot nem térképeztük fel.",
+    "note": "2026. december 23-án a halgazdálkodásról szóló törvényt a Nemzeti Jogszabálytárban és a pályázati portál MAHOP Plusz listáját olvastuk. A végrehajtási rendeleteket, az öröklést és a tanácsadást nem vizsgáltuk. 2026. december 26-án felvettük a MATE haltenyésztő mérnöki mesterképzését. A többi képzési lehetőséget nem térképeztük fel.",
     "methods": [
       {
         "method": "KNOWN_SOURCE",
@@ -161,7 +161,7 @@
         "level": "NATIONAL"
       },
       "operator": "Magyar Agrár- és Élettudományi Egyetem (MATE)",
-      "operatorType": "PUBLIC",
+      "operatorType": "PRIVATE",
       "whatItOffers": "Háromféléves haltenyésztő mérnöki mesterképzés Gödöllőn, magyar nyelven, állami ösztöndíjas és önköltséges formában.",
       "whoCanUseIt": "Mesterképzés; a felvételi feltételeket az egyetem oldalán kell ellenőrizni.",
       "howToAccess": "Ellenőrizze az egyetem oldalán a meghirdetési félévet, a díjat és a felvételi feltételeket.",
@@ -177,6 +177,12 @@
             "Képzési idő: 3 félév",
             "A képzés állami ösztöndíjas és önköltséges finanszírozási formában is indul."
           ]
+        },
+        {
+          "url": "https://nevelestudomany.uni-mate.hu/hu/web/mate/kuratorium",
+          "title": "Kuratórium - Magyar Agrár- és Élettudományi Egyetem - MATE",
+          "consultedOn": "2026-12-26",
+          "quotes": ["közhasznú magán felsőoktatási intézményként folytatja működését."]
         }
       ],
       "notes": "Egyetemi mesterképzés; halászati szakmunkás-képzést ez az oldal nem ír le.",
