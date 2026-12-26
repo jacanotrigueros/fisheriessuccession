@@ -3,11 +3,11 @@
   "schemaId": "country-snapshot",
   "country": "BE",
   "officialName": "België",
-  "published": "2026-12-23",
+  "published": "2026-12-26",
   "summary": "Wat de Vlaamse teksten zeggen over de visvergunning bij verkoop van een vaartuig en over steun voor een eerste vissersvaartuig en aquacultuur in België.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Op 23 december 2026 zijn Vlaamse regelgeving in de Vlaamse Codex en het Belgisch Staatsblad en een overzicht van VLAIO gelezen. Wallonië, Brussel, federale regels over de registratie van vaartuigen, erfopvolging en opleiding zijn niet onderzocht.",
+    "note": "Op 23 december 2026 zijn Vlaamse regelgeving in de Vlaamse Codex en het Belgisch Staatsblad en een overzicht van VLAIO gelezen. Wallonië, Brussel, federale regels over de registratie van vaartuigen, erfopvolging en opleiding zijn niet onderzocht. Op 26 december 2026 is de pagina van het Fonds voor Scheepsjongeren op vlaanderen.be gelezen.",
     "methods": [
       {
         "method": "KNOWN_SOURCE",
@@ -32,6 +32,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-23",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
       }
     ]
@@ -71,6 +78,44 @@
           ]
         }
       ]
+    },
+    {
+      "id": "be-fonds-scheepsjongeren",
+      "generatorId": "claude-2026-12-26",
+      "name": "Fonds voor Scheepsjongeren",
+      "metaTitle": "Vlaanderen: Fonds voor Scheepsjongeren",
+      "metaDescription": "Het fonds komt gedeeltelijk tussen in de kosten van de tewerkstelling van jonge opvarenden in de visserij.",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Agentschap Landbouw en Zeevisserij",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Een gedeeltelijke tussenkomst in de kosten en lasten van de tewerkstelling van scheepsjongeren, als waardering voor hun arbeid en als aanmoediging om in het vissersbedrijf verder te gaan. De reder moet hen daarnaast bezoldigen.",
+      "whoCanUseIt": "Scheepsjongeren onder de 20 jaar. Ook aspirant-vissers, schepelingen tussen 20 en 31 jaar met minder dan 99 zeedagen die eerder niet in aanmerking kwamen, vallen onder die noemer.",
+      "howToAccess": "Via het Agentschap Landbouw en Zeevisserij.",
+      "accessUrl": "https://www.vlaanderen.be/organisaties/administratieve-diensten-van-de-vlaamse-overheid/beleidsdomein-werk-economie-wetenschap-innovatie-landbouw-en-sociale-economie/agentschap-landbouw-en-zeevisserij/fonds-voor-scheepsjongeren",
+      "languages": ["nl"],
+      "notes": "Het fonds verstrekt de bezoldiging voor maximaal 499 zeedagen.",
+      "sources": [
+        {
+          "url": "https://www.vlaanderen.be/organisaties/administratieve-diensten-van-de-vlaamse-overheid/beleidsdomein-werk-economie-wetenschap-innovatie-landbouw-en-sociale-economie/agentschap-landbouw-en-zeevisserij/fonds-voor-scheepsjongeren",
+          "title": "Fonds voor Scheepsjongeren",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "zorgt het Fonds voor Scheepsjongeren voor een gedeeltelijke tussenkomst in de kosten en lasten van de tewerkstelling.",
+            "Daarnaast is een bezoldiging door de reder verplicht.",
+            "Het fonds verstrekt voor maximaal 499 zeedagen een bezoldiging aan scheepsjongeren onder de 20 jaar.",
+            "de aangemonsterde schepelingen tussen 20 en 31 jaar die nog geen 99 zeedagen gepresteerd hebben en eerder nog niet in aanmerking kwamen voor het fonds"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
+        }
+      ],
+      "targetProfiles": ["NEW_ENTRANT"]
     }
   ],
   "news": [],

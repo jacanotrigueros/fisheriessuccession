@@ -7,7 +7,7 @@
   "summary": "Consulte como instalar um estabelecimento aquícola, transmitir um título de aquicultura, adquirir uma embarcação de pesca, pedir uma primeira licença ou comunicar a transferência de quotas de pescada. Há também o apoio do Mar 2030 à primeira embarcação de jovens pescadores. O Alentejo tem ainda uma ficha sobre a pesca à linha apeada no Sudoeste Alentejano e Costa Vicentina.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Em 5 de dezembro de 2026 foram consultadas as páginas do gov.pt e da DGRM sobre os procedimentos publicados. Ficaram por verificar os regimes próprios das regiões autónomas, as regras de pesca profissional em águas interiores e os avisos de apoio do Mar 2030 além do aviso para jovens pescadores, lido em 14 de dezembro de 2026.",
+    "note": "Em 5 de dezembro de 2026 foram consultadas as páginas do gov.pt e da DGRM sobre os procedimentos publicados. Ficaram por verificar os regimes próprios das regiões autónomas, as regras de pesca profissional em águas interiores e os avisos de apoio do Mar 2030 além do aviso para jovens pescadores, lido em 14 de dezembro de 2026. Em 26 de dezembro de 2026 foi consultada a página de formação da DGRM.",
     "methods": [
       {
         "method": "WEB_SEARCH",
@@ -459,6 +459,42 @@
             "Prioridade na atribuição da licença de pesca e da atividade aquícola;",
             "Aconselhamento da DGRM sobre os apoios disponíveis",
             "Acesso prioritário a formação profissional específica."
+          ],
+          "verification": {
+            "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pt-dgrm-formacao-maritimos",
+      "generatorId": "claude-2026-12-26",
+      "name": "Formação profissional dos marítimos: cursos homologados",
+      "metaTitle": "Portugal: formação dos marítimos, DGRM",
+      "metaDescription": "A DGRM homologa os cursos de formação dos marítimos e indica onde os fazer, incluindo o For-Mar.",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Informação sobre a formação profissional dos marítimos e a lista das entidades onde se pode realizar, entre elas o Centro de Formação Profissional das Pescas e do Mar (For-Mar) e a Escola do Mar dos Açores.",
+      "whoCanUseIt": "Quem precisa de formação marítima. O tipo de curso depende da função a exercer a bordo.",
+      "howToAccess": "Contactar uma das entidades indicadas na página.",
+      "accessUrl": "https://www.dgrm.pt/formacao",
+      "languages": ["pt"],
+      "notes": "A lista não diz que cursos têm inscrições abertas nem os seus custos.",
+      "sources": [
+        {
+          "url": "https://www.dgrm.pt/formacao",
+          "title": "Formação - DGRM",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "A DGRM é a entidade competente para homologar os cursos de formação profissional dos marítimos",
+            "Centro de Formação Profissional das Pescas e do Mar (For-Mar)",
+            "Escola do Mar dos Açores"
           ],
           "verification": {
             "checkedOn": "2026-12-26",
