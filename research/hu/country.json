@@ -70,6 +70,17 @@
       "foundBy": "hu-vessel",
       "checkedOn": "2026-12-23",
       "resourceId": "hu-mahop-akvakultura-beruhazas"
+    },
+    {
+      "id": "hu-haltenyeszto-mernoki-mesterkepzes-mate-lahde",
+      "name": "Haltenyésztő mérnöki mesterképzés (MATE)",
+      "url": "https://nevelestudomany.uni-mate.hu/hu/web/akvakult%C3%BAra-%C3%A9s-k%C3%B6rnyezetbiztons%C3%A1gi-int%C3%A9zet/halteny%C3%A9szt%C5%91-m%C3%A9rn%C3%B6ki",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Az oldalt böngészőben olvastuk.",
+      "foundBy": "hu-training",
+      "checkedOn": "2026-12-26",
+      "resourceId": "hu-haltenyeszto-mernoki-mesterkepzes-mate"
     }
   ],
   "expectedInstruments": [
@@ -102,6 +113,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Halászati és akvakultúra-képzést kerestünk. Semmi nem került be; ez nem jelenti, hogy nincs kínálat."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Képzés: felvettük a MATE haltenyésztő mérnöki mesterképzését."
     }
   ]
 }

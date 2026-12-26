@@ -43,6 +43,11 @@
       "id": "ro-inland",
       "query": "România pescuit comercial ape interioare permis curs consultanță",
       "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    },
+    {
+      "id": "ro-training",
+      "query": "România piscicultură acvacultură formare",
+      "kinds": ["TRAINING"]
     }
   ],
   "leads": [
@@ -99,6 +104,17 @@
       "reason": "Pagina oficială a programului, citită în navigator.",
       "checkedOn": "2026-12-26",
       "resourceId": "ro-program-acvacultura-pescuit"
+    },
+    {
+      "id": "ro-licenta-piscicultura-acvacultura-galati-lahde",
+      "name": "Licență în Piscicultură și Acvacultură (Universitatea „Dunărea de Jos” din Galați)",
+      "url": "https://sia.ugal.ro/educatie-2/programe-de-licenta/piscicultura-si-acvacultura",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Pagina a fost citită în browser.",
+      "foundBy": "ro-training",
+      "checkedOn": "2026-12-26",
+      "resourceId": "ro-licenta-piscicultura-acvacultura-galati"
     }
   ],
   "expectedInstruments": [
@@ -152,6 +168,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "26.12.2026: o căutare pentru consultanță nu a găsit un serviciu oficial actual; aceasta nu dovedește că nu există."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Formare: am adăugat licența în piscicultură și acvacultură de la Galați."
     }
   ]
 }
