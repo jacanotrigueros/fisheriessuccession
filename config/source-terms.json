@@ -2474,6 +2474,19 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "kustens.se",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://kustens.se/kursprogram/sakerhetskurs-for-fiskare/",
+      "readOn": "2026-12-26",
+      "finding": "The course page read carries no copyright or reuse notice and no terms link.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

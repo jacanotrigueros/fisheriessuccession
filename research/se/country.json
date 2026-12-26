@@ -43,6 +43,11 @@
       "id": "se-inland",
       "query": "Sverige insjöfiske yrkesfiske fiskearrende fiskerätt utbildning rådgivning",
       "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    },
+    {
+      "id": "se-training",
+      "query": "Sverige säkerhetskurs yrkesfiskare utbildning",
+      "kinds": ["TRAINING"]
     }
   ],
   "leads": [
@@ -122,6 +127,17 @@
       "foundBy": "se-support",
       "checkedOn": "2026-12-15",
       "resourceId": "se-startstod-vattenbruk"
+    },
+    {
+      "id": "se-sakerhetskurs-for-fiskare-kustens-lahde",
+      "name": "Säkerhetskurs för fiskare (Kustens)",
+      "url": "https://kustens.se/kursprogram/sakerhetskurs-for-fiskare/",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Sidan lästes i webbläsaren.",
+      "foundBy": "se-training",
+      "checkedOn": "2026-12-26",
+      "resourceId": "se-sakerhetskurs-for-fiskare-kustens"
     }
   ],
   "expectedInstruments": [
@@ -165,6 +181,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Sökt efter utbildning och rådgivning om generationsväxling. Inget lades till; det betyder inte att inget finns."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Utbildning: säkerhetskursen för fiskare hos Kustens har lagts till."
     }
   ]
 }

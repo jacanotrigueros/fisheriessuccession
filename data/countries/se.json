@@ -3,11 +3,11 @@
   "schemaId": "country-snapshot",
   "country": "SE",
   "officialName": "Sverige",
-  "published": "2026-12-15",
+  "published": "2026-12-26",
   "summary": "Här hittar du information från officiella källor om fiskelicens, byte av licensinnehavare vid generationsskifte, ägarbyte av fiskebåt, överlåtelse av fiskerättigheter och fiskemöjligheter, fiskearrende och startstöd för vattenbruk.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "15 december 2026 lästes sidor och föreskrifter från Havs- och vattenmyndigheten, en sida från Transportstyrelsen, lagen om fiskearrenden och Jordbruksverkets startstöd. Utbildning, tillstånd för vattenbruksanläggningar och länsstyrelsernas fiskerätter är ännu inte dokumenterade.",
+    "note": "15 december 2026 lästes sidor och föreskrifter från Havs- och vattenmyndigheten, en sida från Transportstyrelsen, lagen om fiskearrenden och Jordbruksverkets startstöd. Tillstånd för vattenbruksanläggningar och länsstyrelsernas fiskerätter är ännu inte dokumenterade. Den 26 december 2026 lades en säkerhetskurs för fiskare till; övrig yrkesutbildning har inte kartlagts.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
@@ -40,6 +40,10 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-20221461-om-stod-fran-europeiska_sfs-2022-1461/"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://kustens.se/kursprogram/sakerhetskurs-for-fiskare/"
       }
     ]
   },
@@ -52,6 +56,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.5",
         "processedAt": "2026-12-15",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-training-se-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
       }
     ]
@@ -317,12 +328,42 @@
         }
       ],
       "instrumentType": "GRANT"
+    },
+    {
+      "id": "se-sakerhetskurs-for-fiskare-kustens",
+      "generatorId": "claude-training-se-2026-12-26",
+      "name": "Säkerhetskurs för fiskare (Kustens)",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Kustens",
+      "operatorType": "UNKNOWN",
+      "whatItOffers": "Grundläggande säkerhetskurs för fiskare.",
+      "whoCanUseIt": "Den som tjänstgör på ett fiskefartyg med en längd om 5 meter eller mer ska enligt arrangören ha certifikat för säkerhetsutbildning för fiskare.",
+      "howToAccess": "Se arrangörens sida för kursdatum och anmälan.",
+      "accessUrl": "https://kustens.se/kursprogram/sakerhetskurs-for-fiskare/",
+      "sources": [
+        {
+          "url": "https://kustens.se/kursprogram/sakerhetskurs-for-fiskare/",
+          "title": "Säkerhetskurs för fiskare | Fiskesäkerhetskurs",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Du som tjänstgör på ett fiskefartyg med en längd om 5 meter eller mer skall ha ett certifikat för säkerhetsutbildning för fiskare.",
+            "Därför erbjuder vi en grundläggande säkerhetskurs för fiskare, på en plats nära dig."
+          ]
+        }
+      ],
+      "notes": "Kursen ger inte i sig en fiskelicens. Kravet på certifikat beslutas av Transportstyrelsens regler; kontrollera dem.",
+      "metaTitle": "Säkerhetsutbildning för fiskare i Sverige",
+      "metaDescription": "Grundläggande säkerhetskurs för fiskare hos Kustens. Den som tjänstgör på fiskefartyg om 5 meter eller mer ska enligt sidan ha certifikat."
     }
   ],
   "news": [],
   "limitations": [
     "Det är ännu inte dokumenterat om eller hur ett tillstånd för en vattenbruksanläggning kan överföras till en ny ägare.",
-    "Yrkesutbildning för fiske och vattenbruk är ännu inte dokumenterad.",
+    "Utbildning för vattenbruk och annan yrkesutbildning för fiske än säkerhetskursen är ännu inte dokumenterad.",
     "Regionala källor i de enskilda länen har ännu inte lästs.",
     "I den svenska förordningen om stöd från Europeiska havs-, fiskeri- och vattenbruksfonden hittades ingen bestämmelse om stöd till det första förvärvet av ett fiskefartyg. Andra stödformer för ett sådant förvärv har inte kontrollerats."
   ],
