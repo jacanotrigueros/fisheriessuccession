@@ -6,7 +6,7 @@
     "region": "bretagne"
   },
   "language": "fr",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-26",
   "context": ["La recherche dans la région Bretagne ne prouve pas encore l'existence d'un service régional de transmission d'activité."],
   "portals": [],
   "openData": [],
@@ -33,10 +33,10 @@
       "name": "Installation des jeunes pêcheurs",
       "url": "https://www.bretagne.bzh/aides/fiches/installation-des-jeunes-pecheurs/",
       "kind": "FINANCIAL_SUPPORT",
-      "status": "TO_CHECK",
-      "reason": "TA 1.1.2.1: première acquisition d'un navire d'occasion, personnes de 40 ans ou moins ou sociétés détenues par ces personnes; date limite affichée 31 décembre 2027. Vérifier dossier et disponibilité, conditions détaillées et droits: mentions légales du même hôte lues sans permission explicite de reproduction.",
+      "status": "ADMITTED",
       "foundBy": "fr-bretagne-entry",
-      "checkedOn": "2026-11-30"
+      "checkedOn": "2026-12-26",
+      "resourceId": "bretagne-installation-jeunes-pecheurs"
     }
   ],
   "log": [
@@ -54,6 +54,11 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "Aucun des dossiers vérifiés pour cette édition n’a donné lieu à une fiche propre à cette région."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "RESEARCHER",
+      "summary": "Fiche régionale et mentions légales relues dans un navigateur ; aucune réserve sur la reproduction des textes. Une aide admise."
     }
   ]
 }
