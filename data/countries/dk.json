@@ -3,11 +3,11 @@
   "schemaId": "country-snapshot",
   "country": "DK",
   "officialName": "Danmark",
-  "published": "2026-12-23",
-  "summary": "Her finder du oplysninger fra officielle kilder om fiskerilicens ved ejerskifte, overdragelse af kvoter, registrering af ejerskifte, lånekvoter til førstegangsetablerede og godkendelse af akvakulturvirksomheder.",
+  "published": "2026-12-26",
+  "summary": "Her finder du oplysninger fra officielle kilder om fiskerilicens ved ejerskifte, overdragelse af kvoter, registrering af ejerskifte, lånekvoter til førstegangsetablerede, godkendelse af akvakulturvirksomheder og uddannelsen til erhvervsfisker.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "22. december 2026 blev fiskeriloven, reguleringsbekendtgørelserne og sider fra Miljøstyrelsen, Søfartsstyrelsen og Fødevarestyrelsen læst. Uddannelse, rådgivning, støtte og overdragelse af akvakulturtilladelser er ikke dokumenteret endnu. 23. december 2026 blev fiskerilovens regler om arv og bekendtgørelsen om fartøjer læst.",
+    "note": "22. december 2026 blev fiskeriloven, reguleringsbekendtgørelserne og sider fra Miljøstyrelsen, Søfartsstyrelsen og Fødevarestyrelsen læst. Rådgivning, støtte og overdragelse af akvakulturtilladelser er ikke dokumenteret endnu. 23. december 2026 blev fiskerilovens regler om arv og bekendtgørelsen om fartøjer læst. 26. december 2026 blev bekendtgørelsen om erhvervsfiskeriets grundkursus læst.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
@@ -48,6 +48,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-22",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
       }
     ]
@@ -220,6 +227,49 @@
           "title": "Godkendelse af akvakulturvirksomheder og vandudskiftningssteder - Fødevarestyrelsen",
           "consultedOn": "2026-12-22",
           "quotes": ["Disse virksomheder må ikke påbegynde deres aktiviteter, før de har modtaget en godkendelse fra Fødevarestyrelsen."]
+        }
+      ]
+    },
+    {
+      "id": "dk-erhvervsfiskeriets-grundkursus",
+      "generatorId": "claude-2026-12-26",
+      "name": "Erhvervsfiskeriets grundkursus",
+      "metaTitle": "Uddannelse til erhvervsfisker: grundkursus",
+      "metaDescription": "Bekendtgørelse nr. 963 af 26/08/2015: uddannelsens varighed, forløb på fiskeriskole, praktik og adgangskrav.",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Forsknings-, Uddannelses- og Digitaliseringsministeriet",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Bekendtgørelsen fastlægger uddannelsen til erhvervsfisker. Den varer 2 år og består af 3 ugers introforløb og 21 ugers grundforløb på en fiskeriskole; resten gennemføres som praktik på fiskefartøjer.",
+      "whoCanUseIt": "Uddannelsesinstitutionen afgør optagelsen. Adgang forudsætter et gyldigt sundhedsbevis for søfarende og fiskere, gennemført sikkerhedskursus og en uddannelsesaftale med Danmarks Fiskeriforening. Elever med uddannelsesaftale med en havbrugsvirksomhed kan også optages; virksomheden skal sikre, at eleven i praktikken arbejder på erhvervsfartøjer over 20 BT i sammenlagt mindst 3 måneder. Søger man på et andet grundlag, vurderer institutionen kompetencerne individuelt; tilladelse kræver, at kvalifikationerne kan sidestilles med adgangskravene, og at institutionen vurderer, at ansøgeren kan gennemføre uddannelsen.",
+      "howToAccess": "Linket fører til bekendtgørelsen på Retsinformation.",
+      "accessUrl": "https://www.retsinformation.dk/eli/lta/2015/963",
+      "targetProfiles": ["NEW_ENTRANT"],
+      "languages": ["da"],
+      "sources": [
+        {
+          "url": "https://www.retsinformation.dk/eli/lta/2015/963",
+          "title": "Bekendtgørelse nr. 963 af 26/08/2015 om erhvervsfiskeriets grundkursus",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Uddannelsens varighed er 2 år.",
+            "Uddannelsen består af 3 ugers introforløb og 21 ugers grundforløb, der foregår på en fiskeriskole. Den øvrige del af uddannelsen gennemføres som praktik på fiskefartøjer.",
+            "Uddannelsesinstitutionen træffer afgørelse om optagelse af den enkelte ansøger.",
+            "er i besiddelse af et gyldigt sundhedsbevis for søfarende og fiskere",
+            "har gennemført erhvervsfiskeriets sikkerhedskursus",
+            "har indgået en uddannelsesaftale med Danmarks Fiskeriforening",
+            "kan der endvidere optages elever, som har indgået en uddannelsesaftale med en produktionsvirksomhed, der driver havbrug",
+            "Uddannelsesinstitutionen skal foretage en individuel vurdering af en ansøgers kompetencer",
+            "Virksomheden skal sikre, at eleven i praktikken arbejder på erhvervsfartøjer over 20 BT i sammenlagt mindst 3 måneder.",
+            "Skønnes ansøgeren efter vurderingen at have faglige kvalifikationer, der kan sidestilles med de fastsatte adgangskrav, og vurderer institutionen, at ansøgeren vil kunne gennemføre uddannelsen"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
         }
       ]
     }

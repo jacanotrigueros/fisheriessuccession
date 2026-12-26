@@ -5,7 +5,7 @@
     "country": "NL"
   },
   "language": "nl",
-  "updatedOn": "2026-12-23",
+  "updatedOn": "2026-12-26",
   "context": [
     "Provincies vormen een geografisch vertrekpunt; de bevoegdheid voor visvergunningen, schepen en schelpdierteelt moet voor iedere regeling afzonderlijk worden onderzocht."
   ],
@@ -299,6 +299,11 @@
       "date": "2026-12-22",
       "by": "RESEARCHER",
       "summary": "Teksten van de overnamepagina’s opnieuw aan de bronnen getoetst. De ILT-pagina over certificaten bij overname is als bron toegevoegd (CC0)."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Gezocht naar opleiding. Niets toegevoegd; dat betekent niet dat er niets bestaat."
     }
   ]
 }

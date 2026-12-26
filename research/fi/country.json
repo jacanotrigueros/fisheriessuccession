@@ -5,7 +5,7 @@
     "country": "FI"
   },
   "language": "fi",
-  "updatedOn": "2026-12-14",
+  "updatedOn": "2026-12-26",
   "context": [
     "Kaupallinen meri- ja sisävesikalastus sekä vesiviljely; aluksen omistus, rekisteröinti, lisenssi, kalastusoikeudet ja luvat tutkitaan erikseen.",
     "Maakunnat ja suuralueet ovat maantieteellisiä hakuyksiköitä, eivät kalastusviranomaisten toimialueita. Ahvenanmaan itsehallinnon ja ruotsinkielisten lähteiden menettelyt tarkistetaan erikseen."
@@ -203,6 +203,15 @@
       "reason": "Suomi.fi-palvelukuvaus tarkistettu: ilmoittautumisvelvollisuus, toimivaltainen elinvoimakeskus ja Ruokaviraston lomake. Palvelukuvaukset ovat CC0-lisenssillä.",
       "checkedOn": "2026-12-05",
       "resourceId": "fi-vesiviljelyrekisteriin-ilmoittautuminen"
+    },
+    {
+      "id": "fi-kalatalouden-ammattitutkinto",
+      "name": "Kalatalouden ammattitutkinto",
+      "url": "https://eperusteet.opintopolku.fi/eperusteet-service/api/dokumentit/9755845",
+      "kind": "TRAINING",
+      "status": "TO_CHECK",
+      "reason": "Tutkinnon perusteet; lähdettä ja sen käyttöehtoja ei ole vielä luettu.",
+      "checkedOn": "2026-12-26"
     }
   ],
   "expectedInstruments": [
@@ -251,6 +260,11 @@
       "date": "2026-12-14",
       "by": "CLAUDE",
       "summary": "Kolme sivua tarkistettiin ja lisättiin; muut hylättiin perusteluineen."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Haettiin koulutusta ja sukupolvenvaihdosneuvontaa. Mitään ei lisätty; se ei tarkoita, ettei tarjontaa ole."
     }
   ]
 }
