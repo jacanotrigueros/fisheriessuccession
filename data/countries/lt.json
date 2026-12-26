@@ -3,15 +3,19 @@
   "schemaId": "country-snapshot",
   "country": "LT",
   "officialName": "Lietuva",
-  "published": "2026-12-22",
+  "published": "2026-12-26",
   "summary": "Čia rasite informaciją apie įstatymo nuostatas dėl žūklės laivo ir žvejybos teisių perleidimo bei žuvų nuosavybės akvakultūros ūkyje.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "2026 m. gruodžio 22 d. skaitytas Žuvininkystės įstatymas e-seimas.lrs.lt. Parama, leidimai vykdyti akvakultūros veiklą, ministro patvirtinti tvarkos aprašai ir konsultacijos nedokumentuoti.",
+    "note": "2026 m. gruodžio 22 d. skaitytas Žuvininkystės įstatymas e-seimas.lrs.lt. Parama, leidimai vykdyti akvakultūros veiklą, ministro patvirtinti tvarkos aprašai ir konsultacijos nedokumentuoti. 2026 m. gruodžio 26 d. pridėtas akvakultūros profesinis mokymas; kita mokymo pasiūla neištirta.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.104591/asr"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.silutespmc.lt/padaliniai/zuvininkystes-sektorinis-praktinio-mokymo-centras"
       }
     ]
   },
@@ -24,6 +28,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-22",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-training-cz-lt-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
       }
     ]
@@ -153,6 +164,39 @@
           ]
         }
       ]
+    },
+    {
+      "id": "lt-akvakulturos-ukio-darbuotojo-mokymas-silute",
+      "generatorId": "claude-training-cz-lt-2026-12-26",
+      "name": "Akvakultūros ūkio darbuotojo mokymas (Šilutės profesinio mokymo centras)",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Šilutės profesinio mokymo centras",
+      "operatorType": "UNKNOWN",
+      "whatItOffers": "Akvakultūros ūkio darbuotojo profesinio mokymo programa žuvininkystės sektoriniame praktinio mokymo centre Žemaičių Naumiestyje.",
+      "whoCanUseIt": "Siūloma po 12 klasių ir kaip tęstinis mokymas.",
+      "howToAccess": "Susisiekite su centru ir pasitikrinkite priėmimo tvarką jo svetainėje.",
+      "accessUrl": "https://www.silutespmc.lt/padaliniai/zuvininkystes-sektorinis-praktinio-mokymo-centras",
+      "sources": [
+        {
+          "url": "https://www.silutespmc.lt/padaliniai/zuvininkystes-sektorinis-praktinio-mokymo-centras",
+          "title": "Žuvininkystės sektorinis praktinio mokymo centras | ŠPMC",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Žuvininkystės sektoriniame praktinio mokymo centre vyksta akvakultūros srities profesinis mokymas.",
+            "Akvakultūros ūkio darbuotojas",
+            "Po 12 klasių",
+            "Tęstinis mokymas",
+            "Augink žuvis ir kitus vandens organizmus"
+          ]
+        }
+      ],
+      "notes": "Programa skirta akvakultūrai; žvejybos laivo įgulos mokymas šiame puslapyje neaprašytas.",
+      "metaTitle": "Akvakultūros mokymas Lietuvoje: Šilutė",
+      "metaDescription": "Šilutės profesinio mokymo centro žuvininkystės padalinyje Žemaičių Naumiestyje vyksta akvakultūros profesinis mokymas."
     }
   ],
   "news": [],

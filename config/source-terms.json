@@ -2396,6 +2396,32 @@
         "link": "PERMITTED",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "srs-vodnany.cz",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.srs-vodnany.cz/stredni-skola-maturitni-obor/",
+      "readOn": "2026-12-26",
+      "finding": "The school page read carries only a copyright line in the footer and no notice restricting reuse, quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "silutespmc.lt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.silutespmc.lt/padaliniai/zuvininkystes-sektorinis-praktinio-mokymo-centras",
+      "readOn": "2026-12-26",
+      "finding": "The centre page read carries only a copyright line in the footer and no notice restricting reuse, quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

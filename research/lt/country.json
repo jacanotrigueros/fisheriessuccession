@@ -38,6 +38,11 @@
       "id": "lt-inland",
       "query": "Lietuva žvejyba vidaus vandenyse kvota mokymai konsultacijos",
       "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    },
+    {
+      "id": "lt-training",
+      "query": "akvakultūros žvejybos profesinis mokymas",
+      "kinds": ["TRAINING"]
     }
   ],
   "leads": [
@@ -84,6 +89,17 @@
       "foundBy": "lt-aquaculture",
       "checkedOn": "2026-12-22",
       "resourceId": "lt-akvakulturos-zuvu-nuosavybe"
+    },
+    {
+      "id": "lt-akvakulturos-ukio-darbuotojo-mokymas-silute-lahde",
+      "name": "Akvakultūros ūkio darbuotojo mokymas (Šilutės profesinio mokymo centras)",
+      "url": "https://www.silutespmc.lt/padaliniai/zuvininkystes-sektorinis-praktinio-mokymo-centras",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Puslapis perskaitytas naršyklėje.",
+      "foundBy": "lt-training",
+      "checkedOn": "2026-12-26",
+      "resourceId": "lt-akvakulturos-ukio-darbuotojo-mokymas-silute"
     }
   ],
   "expectedInstruments": [
@@ -121,6 +137,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Ieškota mokymų ir konsultavimo. Nieko nepridėta; tai nereiškia, kad pasiūlos nėra."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Mokymas: pridėtas akvakultūros ūkio darbuotojo mokymas Šilutės profesinio mokymo centre."
     }
   ]
 }
