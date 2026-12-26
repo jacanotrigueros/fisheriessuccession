@@ -3,11 +3,11 @@
   "schemaId": "country-snapshot",
   "country": "FI",
   "officialName": "Suomi",
-  "published": "2026-12-14",
+  "published": "2026-12-26",
   "summary": "Täältä löydät, miten aloittava kalastaja saa tukea ja neuvoja, miten rekisteröidyt kaupalliseksi kalastajaksi, miten kalastusalus rekisteröidään, milloin yksityiselle vesialueelle voi saada kaupallisen kalastuksen luvan ja miten vesiviljelijä ilmoittautuu rekisteriin.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "5. joulukuuta 2026 luettiin neljä Suomi.fi-palvelukuvausta ja 14. joulukuuta 2026 merijakalatalous.fi-sivuston sivut aloittavan kalastajan tuista, kalastuksen investoinneista ja kalaleader-ryhmistä. Koulutusta ja alusten tai lupien siirtoa uudelle omistajalle ei ole vielä dokumentoitu.",
+    "note": "5. joulukuuta 2026 luettiin neljä Suomi.fi-palvelukuvausta ja 14. joulukuuta 2026 merijakalatalous.fi-sivuston sivut aloittavan kalastajan tuista, kalastuksen investoinneista ja kalaleader-ryhmistä. 26. joulukuuta 2026 lisättiin yksi kalatalousalan tutkintokoulutus Opintopolusta; muuta koulutustarjontaa ei ole kartoitettu kattavasti. Alusten tai lupien siirtoa uudelle omistajalle ei ole vielä dokumentoitu.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
@@ -24,6 +24,10 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://merijakalatalous.fi/kalaleader/kalaleader-ryhmat/"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041684"
       }
     ]
   },
@@ -43,6 +47,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.5",
         "processedAt": "2026-12-14",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
       }
     ]
@@ -361,6 +372,48 @@
           }
         }
       ]
+    },
+    {
+      "id": "fi-kalatalouden-perustutkinto-livia",
+      "generatorId": "claude-2026-12-26",
+      "name": "Kalatalouden perustutkinto (Ammattiopisto Livia)",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ammattiopisto Livia",
+      "operatorType": "UNKNOWN",
+      "whatItOffers": "Toisen asteen ammatillinen tutkinto kalatalouden työtehtäviin, laajuus 180 osaamispistettä. Opintopolun sivulla mainitaan muun muassa kalastaja ja kalanviljelijä. Opetus järjestetään suomeksi päiväopetuksena lähiopetuksessa, eikä koulutukseen liity maksua.",
+      "whoCanUseIt": "Julkaistu pohjakoulutus: peruskoulu tai perusopetuksen yksilöllistetty tai rajattu oppimäärä.",
+      "howToAccess": "Sivun mukaan yhteishaku alkaa 16.2.2027 ja päättyy 16.3.2027 klo 15.00, koulutus alkaa syksyllä 2027 ja opiskelupaikkoja on 15. Sivun lukemisen päivänä haku ei ollut vielä alkanut.",
+      "accessUrl": "https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041684",
+      "sources": [
+        {
+          "url": "https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041684",
+          "title": "Kalatalouden perustutkinto 2027 - Opintopolku",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Kalatalouden perustutkinto on toisen asteen tutkinto, joka tarjoaa ammatillisen pätevyyden kalatalouden erilaisissa työtehtävissä toimimiseen.",
+            "180 osaamispistettä",
+            "Maksullisuus Ei maksua",
+            "Suunniteltu kesto 3 vuotta",
+            "Ammattiopisto Livia",
+            "kalanviljelijä kalanjalostaja kalastaja",
+            "Päiväopetus",
+            "Lähiopetus",
+            "Haku alkaa: 16.2.2027 klo 08:00",
+            "Haku päättyy: 16.3.2027 klo 15:00",
+            "Koulutus alkaa: Syksy 2027",
+            "Pohjakoulutus: Peruskoulu",
+            "Perusopetuksen yksilöllistetty/rajattu oppimäärä",
+            "Opiskelupaikkoja: 15"
+          ]
+        }
+      ],
+      "notes": "Hakemisto ei julkaise yhteyshenkilöiden henkilötietoja.",
+      "metaTitle": "Kalatalouden perustutkinto Suomessa: Livia",
+      "metaDescription": "Ammattiopisto Livian kalatalouden perustutkinto: toisen asteen ammatillinen pätevyys kalatalouden työtehtäviin, lähiopetuksena."
     }
   ],
   "news": [],

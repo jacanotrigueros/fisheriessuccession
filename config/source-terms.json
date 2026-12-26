@@ -2333,6 +2333,71 @@
       }
     },
     {
+      "host": "opintopolku.fi",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://opintopolku.fi/konfo/fi/sivu/tietosuojaselosteet-ja-evasteet",
+      "readOn": "2026-12-26",
+      "finding": "The course page and the footer pages read carry no copyright or reuse notice; the footer links only privacy and accessibility statements. The National Agency for Education maintains the portal and education providers maintain their course data.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "kalurikutse.ee",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://kalurikutse.ee/",
+      "readOn": "2026-12-26",
+      "finding": "No copyright or reuse notice on the pages read, the profession home page and the application requirements.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "firda.nl",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.firda.nl/jongeren/mbo-opleidingen/maritiem-officier-kleine-schepen-nautisch-visserij",
+      "readOn": "2026-12-26",
+      "finding": "The course page footer carries only a general copyright line and no notice saying which uses need permission.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "guardiacostiera.gov.it",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.guardiacostiera.gov.it/portale/esami-per-titoli-professionali-marittimi",
+      "readOn": "2026-12-26",
+      "finding": "The exam page read carries no legal notice on reuse; the only related link is the privacy notice.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "vdab.be",
+      "ground": "TERMS",
+      "termsUrl": "https://www.vdab.be/disclaimer",
+      "readOn": "2026-12-26",
+      "quote": "Je mag informatie op onze website kopiëren, afdrukken en gebruiken voor informatieve doeleinden.",
+      "finding": "The disclaimer allows copying, printing and using the information for informative purposes; some names and logos are protected marks.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
       "host": "boc.cantabria.es",
       "uses": {
         "quote": "UNKNOWN",
