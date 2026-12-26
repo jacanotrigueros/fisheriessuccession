@@ -141,6 +141,15 @@
       "status": "NOT_PUBLISHABLE",
       "reason": "Aucune autorisation de citer ou de lier normandie.fr n’est consignée ; la fiche n’est pas publiée.",
       "checkedOn": "2026-12-26"
+    },
+    {
+      "id": "fr-formations-mer-cultures-marines",
+      "name": "Cultures marines (formations et métiers de la mer)",
+      "url": "https://formations.mer.gouv.fr/cultures-marines-42",
+      "kind": "TRAINING",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Les mentions légales exigent l'accord de l'auteur pour la reprise des contenus.",
+      "checkedOn": "2026-12-26"
     }
   ],
   "expectedInstruments": [
@@ -189,6 +198,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Recherche sur l’accompagnement et la formation. Une piste régionale reste à vérifier ; l’absence d’autre ajout ne signifie pas qu’il n’existe rien."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Recherche sur la substitution des concessions de cultures marines et la formation. Légifrance a opposé un contrôle anti-robots et n'a pas été lu. La page Cultures marines de formations.mer.gouv.fr limite la réutilisation : rien n'a été ajouté."
     }
   ]
 }

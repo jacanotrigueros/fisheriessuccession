@@ -3,11 +3,11 @@
   "schemaId": "country-snapshot",
   "country": "AT",
   "officialName": "Österreich",
-  "published": "2026-12-05",
+  "published": "2026-12-26",
   "summary": "Hier finden Sie, was das Wasserrecht bei der Übernahme eines Betriebs verlangt, die Fach- und Meisterausbildung in der Fischereiwirtschaft und eine Förderung für Fischteiche in Oberösterreich.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Am 5. Dezember 2026 wurden die Regel des Wasserrechtsgesetzes 1959 zu Wasserbenutzungsrechten, die Ausbildungsseiten des Bundesamts für Wasserwirtschaft und die Förderseite des Landes Oberösterreich geprüft. Förderungen der übrigen Länder und Fischereirechte sind hier nicht dokumentiert.",
+    "note": "Am 5. Dezember 2026 wurden die Regel des Wasserrechtsgesetzes 1959 zu Wasserbenutzungsrechten, die Ausbildungsseiten des Bundesamts für Wasserwirtschaft und die Förderseite des Landes Oberösterreich geprüft. Förderungen der übrigen Länder und Fischereirechte sind hier nicht dokumentiert. Am 26. Dezember 2026 wurden die Seiten des Ministeriums zum EMFAF und zur Teichwirtschaft gelesen. Beratungsangebote der Länder und Kammern sind nicht dokumentiert.",
     "methods": [
       {
         "method": "OFFICIAL_GAZETTE",
@@ -32,6 +32,13 @@
         "tool": "CLAUDE",
         "model": "Claude Opus 5.5",
         "processedAt": "2026-12-05",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
       }
     ]
@@ -142,6 +149,73 @@
             "Betriebs- und Unternehmensführung",
             "der Einstieg ist nur für einen vollständigen Modulturnus möglich"
           ]
+        }
+      ]
+    },
+    {
+      "id": "at-bmluk-emfaf",
+      "generatorId": "claude-2026-12-26",
+      "name": "Fischereifonds EMFAF in Österreich",
+      "metaTitle": "Österreich: Informationen zum Fischereifonds EMFAF",
+      "metaDescription": "Übersicht des Landwirtschaftsministeriums zum EMFAF-Programm für Fischerei und Aquakultur, mit Förderinfo und Programmdokumenten.",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Bundesministerium für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Informationen zum Europäischen Meeres-, Fischerei- und Aquakulturfonds (EMFAF) in Österreich: das Programm, die Förderinfo mit den einreichenden und bewilligenden Stellen und die Auswahlverfahren.",
+      "whoCanUseIt": "Wer in Fischerei oder Aquakultur eine Förderung prüft. Die Bedingungen stehen in den Unterlagen der jeweiligen Maßnahme.",
+      "howToAccess": "Die Seite ist frei zugänglich; unter Förderinfo sind die zuständigen Stellen verlinkt.",
+      "accessUrl": "https://www.bmluk.gv.at/themen/landwirtschaft/eu-fischereipolitik/emfaf-2021-2027.html",
+      "languages": ["de"],
+      "notes": "Die Seite ist eine Übersicht; sie sagt nicht, dass eine bestimmte Förderung gerade beantragt werden kann.",
+      "sources": [
+        {
+          "url": "https://www.bmluk.gv.at/themen/landwirtschaft/eu-fischereipolitik/emfaf-2021-2027.html",
+          "title": "Fischereifonds EMFAF 2021-2027",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Der Europäische Meeres-, Fischerei- und Aquakulturfonds (EMFAF) für die Jahre 2021 – 2027 wurde Mitte 2021 als neues Förderinstrument für den europäischen Fischerei- und Aquakultursektor eingerichtet.",
+            "Nachstehend finden Sie Informationen zur neuen Förderperiode und zur Umsetzung des EMFAF in Österreich."
+          ],
+          "verification": {
+            "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
+        }
+      ]
+    },
+    {
+      "id": "at-baw-teichberatung",
+      "generatorId": "claude-2026-12-26",
+      "name": "Fachliche Beratung zur Teichwirtschaft",
+      "metaTitle": "Österreich: Beratung zur Teichwirtschaft",
+      "metaDescription": "Das Bundesamt für Wasserwirtschaft bietet fachliche Beratung zur Bewirtschaftung von Teichen und spezielle Kurse.",
+      "kind": "ADVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Bundesamt für Wasserwirtschaft",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Fachliche Beratung zu vielen Aspekten der Bewirtschaftung von Teichen sowie spezielle Kurse.",
+      "whoCanUseIt": "Die Quelle richtet sich an die Teichwirtschaft und nennt keine weiteren Voraussetzungen.",
+      "howToAccess": "Über das Bundesamt für Wasserwirtschaft.",
+      "accessUrl": "https://www.bmluk.gv.at/themen/wasser/wasser-oesterreich/fluesse-und-seen/teichwirtschaft.html",
+      "languages": ["de"],
+      "notes": "Die Quelle nennt keine Kosten der Beratung.",
+      "sources": [
+        {
+          "url": "https://www.bmluk.gv.at/themen/wasser/wasser-oesterreich/fluesse-und-seen/teichwirtschaft.html",
+          "title": "Teichwirtschaft in Österreich",
+          "consultedOn": "2026-12-26",
+          "quotes": ["bietet darüber hinaus fachliche Beratung zu vielen Aspekten der Bewirtschaftung von Teichen sowie spezielle Kurse."],
+          "verification": {
+            "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
         }
       ]
     }

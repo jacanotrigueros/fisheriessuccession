@@ -243,6 +243,25 @@
       "reason": "Diploma em vigor, lido no Diário da República.",
       "checkedOn": "2026-12-26",
       "resourceId": "pt-estatuto-jovem-pescador"
+    },
+    {
+      "id": "pt-dgrm-formacao-maritimos",
+      "name": "Formação - DGRM",
+      "url": "https://www.dgrm.pt/formacao",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Página da autoridade competente, registada como portal: homologa cursos e lista entidades formadoras, sem ministrar formação.",
+      "checkedOn": "2026-12-26",
+      "resourceId": "pt-dgrm-formacao-maritimos"
+    },
+    {
+      "id": "pt-for-mar",
+      "name": "For-Mar",
+      "url": "https://www.for-mar.pt/",
+      "kind": "TRAINING",
+      "status": "TO_CHECK",
+      "reason": "O site não respondeu; os cursos não foram lidos.",
+      "checkedOn": "2026-12-26"
     }
   ],
   "expectedInstruments": [
@@ -296,6 +315,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Pesquisámos formação, aconselhamento e políticas. Foi admitido o Estatuto do Jovem Pescador, lido no Diário da República; não foi admitida nenhuma ficha própria de formação ou de aconselhamento."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Procurada a formação. A página de formação da DGRM foi incluída como portal oficial. O site do For-Mar não respondeu a 26 de dezembro de 2026. A consultoria não foi encontrada."
     }
   ]
 }

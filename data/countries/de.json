@@ -9,7 +9,7 @@
   "metaDescription": "Wann Wasserrechte bei einer Übernahme übergehen und welche Förderangebote es für Fischerei und Aquakultur in vier Bundesländern gibt.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Am 5. Dezember 2026 wurde § 8 des Wasserhaushaltsgesetzes geprüft. Zulassungen für Aquakulturbetriebe, Fischereilizenzen und Flottenrechte sind hier nicht dokumentiert.",
+    "note": "Am 5. Dezember 2026 wurde § 8 des Wasserhaushaltsgesetzes geprüft. Zulassungen für Aquakulturbetriebe, Fischereilizenzen und Flottenrechte sind hier nicht dokumentiert. Am 26. Dezember 2026 wurde die Förderseite des Bundes im Portal Fischerei gelesen.",
     "methods": [
       {
         "method": "WEB_SEARCH",
@@ -106,6 +106,41 @@
             "vermitteln wir Kontakte zu staatlichen Stellen bei Fragen zur betrieblichen Förderung",
             "unterstützen bei der Suche nach geeigneten Förderinstrumenten",
             "organisieren Veranstaltungen und Weiterbildungsangebote"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
+        }
+      ]
+    },
+    {
+      "id": "de-portal-fischereifoerderung",
+      "generatorId": "claude-2026-12-26",
+      "name": "Portal Fischerei: Fischereiförderung des Bundes",
+      "metaTitle": "Deutschland: Fischereiförderung des Bundes",
+      "metaDescription": "Die Förderseite des Portals Fischerei: Richtlinien für die Seefischerei, Kofinanzierung zum EMFAF und Zuschuss für Ausbildungsbetriebe.",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Bundesministerium für Landwirtschaft, Ernährung und Heimat",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Überblick über die Förderung des Bundes für die Seefischerei mit den Förderrichtlinien: nationale Kofinanzierung zum Europäischen Meeres-, Fischerei- und Aquakulturfonds (EMFAF), Ausgleich bei vorübergehender Einstellung der Fischerei und ein Zuschuss für Ausbildungsbetriebe.",
+      "whoCanUseIt": "Betriebe der Seefischerei und Ausbildungsbetriebe; die Voraussetzungen stehen in den Richtlinien.",
+      "howToAccess": "Die Seite ist frei zugänglich und bietet die Richtlinien zum Herunterladen.",
+      "accessUrl": "https://www.portal-fischerei.de/bund/fischereifoerderung",
+      "languages": ["de"],
+      "notes": "Die Seite sagt nicht, dass eine bestimmte Förderung gerade beantragt werden kann.",
+      "sources": [
+        {
+          "url": "https://www.portal-fischerei.de/bund/fischereifoerderung",
+          "title": "Fischereiförderung",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "bei bestimmten Investitionsmaßnahmen von Fischereibetrieben, die nach dem Europäischen Meeres-, Fischerei- und Aquakulturfonds förderfähig sind",
+            "Ausbildungsbetriebe können für die Berufsausbildung zur Fischwirtin/ zum Fischwirt einen Zuschuss erhalten."
           ],
           "verification": {
             "checkedOn": "2026-12-26",
