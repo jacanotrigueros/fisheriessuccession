@@ -5,7 +5,7 @@
     "country": "PL"
   },
   "language": "pl",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-26",
   "context": [
     "Województwa służą do organizacji badań nad rybołówstwem zawodowym i akwakulturą. Każda kompetencja oraz możliwość przekazania gospodarstwa rybackiego wymaga odrębnego potwierdzenia."
   ],
@@ -174,6 +174,16 @@
       "status": "TO_CHECK",
       "reason": "Wynik wyszukiwania wskazuje kwalifikację RYB.02; bezpośrednie otwarcie zwróciło przerwę techniczną. Sprawdzić aktualne kwalifikacje, szkoły i nabory; brak pełnego odczytu.",
       "foundBy": "pl-national-1"
+    },
+    {
+      "id": "pl-swiadectwa-rybaka",
+      "name": "Świadectwa rybaka rybołówstwa morskiego",
+      "url": "https://eli.gov.pl/api/acts/DU/2023/1383/text.html",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Urzędowy tekst w ELI.",
+      "checkedOn": "2026-12-26",
+      "resourceId": "pl-swiadectwa-rybaka-morskiego"
     }
   ],
   "expectedInstruments": [
@@ -217,6 +227,11 @@
       "date": "2026-12-05",
       "by": "RESEARCHER",
       "summary": "Uwzględniono trzy źródłowo potwierdzone sprawy o zasięgu krajowym: przejęcie umowy użytkowania obwodu rybackiego, zmianę wpisu statku i wniosek o licencję połowową."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Szukano szkoleń. Dodano świadectwa rybaka rybołówstwa morskiego z rozporządzenia. Szkolenia śródlądowe, doradztwo i nabory nie zostały sprawdzone."
     }
   ]
 }

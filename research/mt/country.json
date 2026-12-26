@@ -5,7 +5,7 @@
     "country": "MT"
   },
   "language": "mt",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-26",
   "context": [
     "Iddistingwi s-sjieda tal-bastiment, ir-reġistrazzjoni, il-liċenzja tas-sajd u l-permess tal-irmiġġ.",
     "Il-permess tal-akkwakultura mhuwiex il-permess ambjentali."
@@ -73,6 +73,16 @@
       "foundBy": "mt-vessel",
       "checkedOn": "2026-12-22",
       "resourceId": "mt-registru-bastimenti-sajd"
+    },
+    {
+      "id": "mt-mcast-fish-husbandry",
+      "name": "MCAST Diploma in Fish Husbandry",
+      "url": "https://mcast.edu.mt/full-catalogue/course/ag3-o02-25/",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Paġna tal-kors tal-istituzzjoni li toffrih.",
+      "checkedOn": "2026-12-26",
+      "resourceId": "mt-mcast-diploma-fish-husbandry"
     }
   ],
   "expectedInstruments": [
@@ -105,6 +115,11 @@
       "date": "2026-12-22",
       "by": "CLAUDE (claude-sonnet-5-6)",
       "summary": "It-Tabella 5 tal-istudju tal-Parlament Ewropew tal-2024 (https://www.europarl.europa.eu/RegData/etudes/STUD/2024/759324/IPOL_STU(2024)759324_EN.pdf) turi baġit ta’ żero għall-Artikoli 17 u 19 fil-programm ta’ Malta. Ma nstabitx għajnuna nazzjonali għall-ewwel bastiment."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Ġie mfittex taħriġ. Żdied id-diploma tal-MCAST dwar it-trobbija tal-ħut. Il-parir u l-għajnuna ma ġewx eżaminati."
     }
   ]
 }

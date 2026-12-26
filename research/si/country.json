@@ -5,7 +5,7 @@
     "country": "SI"
   },
   "language": "sl",
-  "updatedOn": "2026-12-15",
+  "updatedOn": "2026-12-26",
   "context": [
     "Dne 15. decembra 2026 sta bili prebrani strani GOV.SI o prenosu vodnega dovoljenja in o javnem razpisu ESPRA. Dovoljenja za gospodarski ribolov, koncesije, usposabljanje in regionalne podpore še niso dokumentirani."
   ],
@@ -44,6 +44,25 @@
       "foundBy": "si-national-1",
       "checkedOn": "2026-12-15",
       "resourceId": "si-espra-akvakultura-nalozbe-male-vrednosti"
+    },
+    {
+      "id": "si-izpit-gospodarski-ribolov",
+      "name": "Izpit po programu usposabljanja za gospodarski ribolov",
+      "url": "https://www.gov.si/novice/2025-10-23-povabilo-k-prijavi-na-izpit-po-programu-usposabljanja-za-gospodarski-ribolov/",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Uradna stran ministrstva na GOV.SI.",
+      "checkedOn": "2026-12-26",
+      "resourceId": "si-izpit-gospodarski-ribolov"
+    },
+    {
+      "id": "si-spot-ribic",
+      "name": "Ribič v gospodarskem ribolovu (SPOT)",
+      "url": "https://spot.gov.si/sl/dejavnosti-in-poklici/poklici-in-strokovni-kadri/ribic-v-gospodarskem-ribolovu",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Pogoji uporabe portala omejujejo uporabo portala in njegovih delov.",
+      "checkedOn": "2026-12-26"
     }
   ],
   "log": [
@@ -61,6 +80,11 @@
       "date": "2026-12-23",
       "by": "CLAUDE (claude-sonnet-5-5)",
       "summary": "Besedilo javnega razpisa (PDF, ki ga objavlja stran gov.si) je bilo prebrano v brskalniku: točka VI navaja vlagatelje. Datoteka nosi vodni žig DRAFT, a je elektronsko podpisana 24. 3. 2025 in je uradno povezana s stranjo razpisa."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Iskano je bilo usposabljanje. Uvrščen je izpit po programu usposabljanja za gospodarski ribolov (GOV.SI). Stran SPOT ni uporabljena, ker pogoji uporabe portala niso jasni glede ponovne objave."
     }
   ]
 }
