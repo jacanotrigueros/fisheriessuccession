@@ -3,11 +3,11 @@
   "schemaId": "country-snapshot",
   "country": "HU",
   "officialName": "Magyarország",
-  "published": "2026-12-23",
+  "published": "2026-12-26",
   "summary": "Mit mondanak a magyar hivatalos források a halgazdálkodási jog haszonbérletéről, a halászati engedélyről és az akvakultúra támogatásáról.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "2026. december 23-án a halgazdálkodásról szóló törvényt a Nemzeti Jogszabálytárban és a pályázati portál MAHOP Plusz listáját olvastuk. A végrehajtási rendeletek, az öröklés, a képzés és a tanácsadás nem került vizsgálatra.",
+    "note": "2026. december 23-án a halgazdálkodásról szóló törvényt a Nemzeti Jogszabálytárban és a pályázati portál MAHOP Plusz listáját olvastuk. A végrehajtási rendeletek, az öröklés, és a tanácsadás nem került vizsgálatra. 2026. december 26-án felvettük a MATE haltenyésztő mérnöki mesterképzését; a többi képzési kínálatot nem térképeztük fel.",
     "methods": [
       {
         "method": "KNOWN_SOURCE",
@@ -16,6 +16,10 @@
       {
         "method": "KNOWN_SOURCE",
         "detail": "https://www.palyazat.gov.hu/palyazatok/palyazatkereso?program=824f0b53-bfe4-4e38-bd7d-e1c362fd1453&operativProgram=002d40cb-4d47-4048-b95b-a0a58e5a6fee"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://nevelestudomany.uni-mate.hu/hu/web/akvakult%C3%BAra-%C3%A9s-k%C3%B6rnyezetbiztons%C3%A1gi-int%C3%A9zet/halteny%C3%A9szt%C5%91-m%C3%A9rn%C3%B6ki"
       }
     ]
   },
@@ -28,6 +32,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-23",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-training-hu-ro-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
       }
     ]
@@ -139,6 +150,38 @@
       "instrumentType": "GRANT",
       "purposes": ["INVESTMENT"],
       "targetProfiles": ["NEW_ENTRANT"]
+    },
+    {
+      "id": "hu-haltenyeszto-mernoki-mesterkepzes-mate",
+      "generatorId": "claude-training-hu-ro-2026-12-26",
+      "name": "Haltenyésztő mérnöki mesterképzés (MATE)",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Magyar Agrár- és Élettudományi Egyetem (MATE)",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Háromféléves haltenyésztő mérnöki mesterképzés Gödöllőn, magyar nyelven, állami ösztöndíjas és önköltséges formában.",
+      "whoCanUseIt": "Mesterképzés; a felvételi feltételeket az egyetem oldalán kell ellenőrizni.",
+      "howToAccess": "Ellenőrizze az egyetem oldalán a meghirdetési félévet, a díjat és a felvételi feltételeket.",
+      "accessUrl": "https://nevelestudomany.uni-mate.hu/hu/web/akvakult%C3%BAra-%C3%A9s-k%C3%B6rnyezetbiztons%C3%A1gi-int%C3%A9zet/halteny%C3%A9szt%C5%91-m%C3%A9rn%C3%B6ki",
+      "sources": [
+        {
+          "url": "https://nevelestudomany.uni-mate.hu/hu/web/akvakult%C3%BAra-%C3%A9s-k%C3%B6rnyezetbiztons%C3%A1gi-int%C3%A9zet/halteny%C3%A9szt%C5%91-m%C3%A9rn%C3%B6ki",
+          "title": "Haltenyésztő mérnöki - Akvakultúra és Környezetbiztonsági Intézet - MATE",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Haltenyésztő mérnöki mesterképzési szak (magyar nyelven)",
+            "Gödöllő mesterképzés (MA/MSc)",
+            "Képzési idő: 3 félév",
+            "A képzés állami ösztöndíjas és önköltséges finanszírozási formában is indul."
+          ]
+        }
+      ],
+      "notes": "Egyetemi mesterképzés; halászati szakmunkás-képzést ez az oldal nem ír le.",
+      "metaTitle": "Haltenyésztő mérnök képzés Magyarországon",
+      "metaDescription": "A MATE gödöllői haltenyésztő mérnöki mesterképzése magyar nyelven, nappali és levelező munkarendben, akvakultúra szakterületen."
     }
   ],
   "news": [],

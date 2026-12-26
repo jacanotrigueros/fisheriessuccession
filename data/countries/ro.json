@@ -7,7 +7,7 @@
   "summary": "Aici găsiți informații din surse oficiale despre licența de pescuit comercial la schimbarea proprietarului navei, fișierul navelor de pescuit, permisul de pescuit comercial și licența de acvacultură la schimbarea titularului.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "La 22 decembrie 2026 au fost citite Legea 176/2024 privind pescuitul, pe site-ul Agenției, și Legea 206/2025 a acvaculturii, pe Portalul Legislativ. Ordinele de aplicare, ajutoarele, consultanța și modificările ulterioare ale acestor legi nu au fost citite.",
+    "note": "La 22 decembrie 2026 au fost citite Legea 176/2024 privind pescuitul, pe site-ul Agenției, și Legea 206/2025 a acvaculturii, pe Portalul Legislativ. Ordinele de aplicare, ajutoarele, consultanța și modificările ulterioare ale acestor legi nu au fost citite. La 26 decembrie 2026 a fost adăugat programul universitar de piscicultură și acvacultură din Galați; restul ofertei de formare nu a fost cartografiat.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
@@ -16,6 +16,10 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://legislatie.just.ro/Public/DetaliiDocument/304932"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://sia.ugal.ro/educatie-2/programe-de-licenta/piscicultura-si-acvacultura"
       }
     ]
   },
@@ -34,6 +38,13 @@
         "id": "claude-2026-12-26",
         "tool": "CLAUDE",
         "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-training-hu-ro-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
       }
@@ -202,6 +213,36 @@
           }
         }
       ]
+    },
+    {
+      "id": "ro-licenta-piscicultura-acvacultura-galati",
+      "generatorId": "claude-training-hu-ro-2026-12-26",
+      "name": "Licență în Piscicultură și Acvacultură (Universitatea „Dunărea de Jos” din Galați)",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Universitatea „Dunărea de Jos” din Galați",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Program de studii universitare de licență Piscicultură și Acvacultură.",
+      "whoCanUseIt": "Studii universitare; condițiile de admitere se verifică la universitate.",
+      "howToAccess": "Consultați informațiile de admitere de pe site-ul facultății.",
+      "accessUrl": "https://sia.ugal.ro/educatie-2/programe-de-licenta/piscicultura-si-acvacultura",
+      "sources": [
+        {
+          "url": "https://sia.ugal.ro/educatie-2/programe-de-licenta/piscicultura-si-acvacultura",
+          "title": "Piscicultura și acvacultură - Facultatea de Știința și Ingineria Alimentelor",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Programul de studii universitare de studii de licență Piscicultură și Acvacultură",
+            "constă în pregătirea de specialişti care să rezolve probleme biotehnice complexe"
+          ]
+        }
+      ],
+      "notes": "Programul nu conferă o licență de pescuit sau de acvacultură.",
+      "metaTitle": "Studii de piscicultură și acvacultură în România",
+      "metaDescription": "Program universitar de licență în Piscicultură și Acvacultură la Galați, pentru pregătirea de specialiști în bioresurse acvatice."
     }
   ],
   "news": [],
