@@ -338,11 +338,11 @@
       "scope": {
         "level": "NATIONAL"
       },
-      "operator": "Kustens",
-      "operatorType": "UNKNOWN",
-      "whatItOffers": "Grundläggande säkerhetskurs för fiskare.",
-      "whoCanUseIt": "Den som tjänstgör på ett fiskefartyg med en längd om 5 meter eller mer ska enligt arrangören ha certifikat för säkerhetsutbildning för fiskare.",
-      "howToAccess": "Se arrangörens sida för kursdatum och anmälan.",
+      "operator": "Kustens (Rätta Kurser AB)",
+      "operatorType": "PRIVATE",
+      "whatItOffers": "En säkerhetskurs för yrkesfiskare under två dagar: brandskydd med teori och praktik, hälso- och sjukvård, personlig säkerhet och stabilitet.",
+      "whoCanUseIt": "Den som tjänstgör på ett fiskefartyg med en längd om 5 meter eller mer ska ha certifikat för säkerhetsutbildning för fiskare. För att delta kräver Kustens ett godkänt och giltigt läkarintyg för sjöfolk enligt STCW Manila, som visas upp vid kursstarten.",
+      "howToAccess": "Lämna en icke bindande intresseanmälan på kurssidan. Aktuella kursdatum finns på Kustens startsida; bekräfta datum, plats och pris med info@kustens.se.",
       "accessUrl": "https://kustens.se/kursprogram/sakerhetskurs-for-fiskare/",
       "sources": [
         {
@@ -351,11 +351,33 @@
           "consultedOn": "2026-12-26",
           "quotes": [
             "Du som tjänstgör på ett fiskefartyg med en längd om 5 meter eller mer skall ha ett certifikat för säkerhetsutbildning för fiskare.",
-            "Därför erbjuder vi en grundläggande säkerhetskurs för fiskare, på en plats nära dig."
+            "Därför erbjuder vi en grundläggande säkerhetskurs för fiskare, på en plats nära dig.",
+            "Säkerhetskursen för yrkesfiskare genomförs under två dagar",
+            "Del A – Brandskydd teori och praktik Del B – Hälso- och sjukvård Del C – Personlig säkerhet Del D – Stabilitet",
+            "För att medverka på kursen behöver du ha ett godkänt och giltigt läkarintyg enligt STCW Manila för sjöfolk.",
+            "Läkarintyget skall uppvisas i samband med att kursen startar.",
+            "Efter genomgången och godkänd fiskesäkerhetskurs registrerar vi dig som godkänd på Transportstyrelsens utbildarwebb.",
+            "Certifikatet du får efter genomgången kurs gäller i 5 år därefter behöver certifikatet förnyas.",
+            "Anmäl ditt intresse - Ej bindande"
+          ]
+        },
+        {
+          "url": "https://kustens.se/kontakta-oss/",
+          "title": "Kontakta oss - Kustens - Sjöfartsutbildningar",
+          "consultedOn": "2026-12-26",
+          "quotes": ["Rätta Kurser AB"]
+        },
+        {
+          "url": "https://www.transportstyrelsen.se/sv/sjofart/ombordanstallda/sjoman/behorighet/behorighetsguiden/certifikat/certifikat-for-sakerhetsutbildning-for-fiskare/sakerhetsutbildning-for-fiskare-utan-rokdykning/",
+          "title": "Säkerhetsutbildning för fiskare utan rökdykning - Transportstyrelsen",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "All personal som tjänstgör på ett fiskefartyg med en längd om 5 meter eller mer ska ha ett certifikat för säkerhetsutbildning för fiskare.",
+            "Certifikatet är giltig i fem år och måste därefter förnyas."
           ]
         }
       ],
-      "notes": "Kursen ger inte i sig en fiskelicens. Kravet på certifikat beslutas av Transportstyrelsens regler; kontrollera dem.",
+      "notes": "Efter godkänd kurs registrerar Kustens resultatet hos Transportstyrelsen, och du ansöker sedan om certifikatet. Certifikatet gäller i fem år och måste därefter förnyas. Kursen gäller säkerhet ombord, inte fiskelicens.",
       "metaTitle": "Säkerhetsutbildning för fiskare i Sverige",
       "metaDescription": "Grundläggande säkerhetskurs för fiskare hos Kustens. Den som tjänstgör på fiskefartyg om 5 meter eller mer ska enligt sidan ha certifikat."
     }
