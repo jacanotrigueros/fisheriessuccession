@@ -2178,6 +2178,19 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "mcast.edu.mt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://mcast.edu.mt/full-catalogue/course/ag3-o02-25/",
+      "readOn": "2026-12-26",
+      "finding": "Only a copyright line in the footer and a privacy policy; no terms of use.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
