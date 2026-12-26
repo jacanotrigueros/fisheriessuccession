@@ -42,6 +42,11 @@
       "id": "gr-national-4",
       "kinds": ["POLICY", "ADVICE"],
       "query": "{region} επαγγελματική αλιεία αδειοδότηση αλλαγή δικαιούχου"
+    },
+    {
+      "id": "gr-training",
+      "query": "Ελλάδα σπουδές αλιείας υδατοκαλλιεργειών",
+      "kinds": ["TRAINING"]
     }
   ],
   "leads": [
@@ -152,6 +157,17 @@
       "reason": "Ελέγχθηκε η σελίδα του Μίτος: αίτηση κληρονόμων, κατάθεση και επαγγελματικά αλιευτικά πλοία. Το περιεχόμενο του Μίτος διατίθεται με άδεια CC-BY-SA.",
       "checkedOn": "2026-12-05",
       "resourceId": "gr-metavivasi-ploiou-thanatos"
+    },
+    {
+      "id": "gr-tmima-alieias-ydatokalliergeion-patron-lahde",
+      "name": "Τμήμα Αλιείας και Υδατοκαλλιεργειών (Πανεπιστήμιο Πατρών)",
+      "url": "https://asfa.upatras.gr/ti-tha-spoudaso/",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Η σελίδα διαβάστηκε σε πρόγραμμα περιήγησης.",
+      "foundBy": "gr-training",
+      "checkedOn": "2026-12-26",
+      "resourceId": "gr-tmima-alieias-ydatokalliergeion-patron"
     }
   ],
   "expectedInstruments": [
@@ -200,6 +216,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Αναζητήθηκε κατάρτιση. Δεν προστέθηκε τίποτα· αυτό δεν σημαίνει ότι δεν υπάρχει προσφορά."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Κατάρτιση: προστέθηκε το Τμήμα Αλιείας και Υδατοκαλλιεργειών του Πανεπιστημίου Πατρών."
     }
   ]
 }
