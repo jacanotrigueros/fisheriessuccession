@@ -191,6 +191,38 @@
           }
         }
       ]
+    },
+    {
+      "id": "pl-fundusze-europejskie-dla-rybactwa",
+      "generatorId": "claude-2026-12-26",
+      "name": "Fundusze Europejskie dla Rybactwa",
+      "metaTitle": "Polska: Fundusze Europejskie dla Rybactwa",
+      "metaDescription": "Oficjalny serwis programu: cele, nabory wniosków i dokumenty.",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministerstwo Funduszy i Polityki Regionalnej",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Serwis programu Fundusze Europejskie dla Rybactwa: informacje o celach programu, naborach, przepisach i publikacjach.",
+      "whoCanUseIt": "Warunki sprawdź w ogłoszeniu konkretnego naboru.",
+      "howToAccess": "W serwisie przejdź do naborów i przeczytaj warunki oraz terminy.",
+      "accessUrl": "https://rybactwo.gov.pl/",
+      "languages": ["pl"],
+      "notes": "Istnienie programu nie oznacza, że nabór dla Ciebie jest teraz otwarty.",
+      "sources": [
+        {
+          "url": "https://rybactwo.gov.pl/",
+          "title": "Strona główna – Fundusze Europejskie dla Rybactwa",
+          "consultedOn": "2026-12-26",
+          "quotes": ["Realizacja wspólnej polityki rybołówstwa i unijnej polityki morskiej", "Chcę złożyć wniosek"],
+          "verification": {
+            "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
+        }
+      ]
     }
   ],
   "news": [],

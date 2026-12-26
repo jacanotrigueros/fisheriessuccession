@@ -83,6 +83,15 @@
       "reason": "Paġna tal-kors tal-istituzzjoni li toffrih.",
       "checkedOn": "2026-12-26",
       "resourceId": "mt-mcast-diploma-fish-husbandry"
+    },
+    {
+      "id": "lead-fondi-eu",
+      "name": "fondi.eu",
+      "url": "https://fondi.eu/",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Il-kundizzjonijiet tas-sit iżommu d-drittijiet kollha.",
+      "checkedOn": "2026-12-26"
     }
   ],
   "expectedInstruments": [
@@ -120,6 +129,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Ġie mfittex taħriġ. Żdied id-diploma tal-MCAST dwar it-trobbija tal-ħut. Il-parir u l-għajnuna ma ġewx eżaminati."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "2026-12-26: instab il-paġna fondi.eu, iżda l-kundizzjonijiet tagħha ma jippermettux l-użu mill-ġdid; ma ġie miżjud ebda portal."
     }
   ]
 }

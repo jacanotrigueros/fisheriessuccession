@@ -3,7 +3,7 @@
   "schemaId": "country-snapshot",
   "country": "RO",
   "officialName": "România",
-  "published": "2026-12-22",
+  "published": "2026-12-26",
   "summary": "Aici găsiți informații din surse oficiale despre licența de pescuit comercial la schimbarea proprietarului navei, fișierul navelor de pescuit, permisul de pescuit comercial și licența de acvacultură la schimbarea titularului.",
   "coverage": {
     "status": "PARTIAL",
@@ -28,6 +28,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-22",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
       }
     ]
@@ -158,6 +165,41 @@
             "Orice modificare privind unitatea de producție sau deținătorul înregistrării/licenței de acvacultură trebuie notificată ANPA, în vederea actualizării ROUA și eliberării unei noi înregistrări/licențe de acvacultură, după caz.",
             "valabil pe toată durata existenței dreptului de utilizare a amenajării piscicole, cu condiția respectării prevederilor legale"
           ]
+        }
+      ]
+    },
+    {
+      "id": "ro-program-acvacultura-pescuit",
+      "generatorId": "claude-2026-12-26",
+      "name": "Programul pentru Acvacultură și Pescuit 2021-2027",
+      "metaTitle": "România: Programul pentru Acvacultură și Pescuit",
+      "metaDescription": "Site-ul oficial al programului: acțiuni, apeluri de proiecte și calendar.",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministerul Agriculturii și Dezvoltării Rurale",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Secțiunea oficială a programului prin care România folosește Fondul European pentru Afaceri Maritime, Pescuit și Acvacultură (FEAMPA) în perioada 2021-2027: acțiuni, apeluri de proiecte și documente.",
+      "whoCanUseIt": "Verificați în ghidul fiecărui apel cine poate depune o cerere.",
+      "howToAccess": "Consultați apelurile de proiecte și calendarul; cererile se depun online, în MySMIS2021.",
+      "accessUrl": "https://www.ampeste.ro/pap-2021-2027",
+      "languages": ["ro"],
+      "notes": "Existența programului nu înseamnă că există un apel deschis pentru dumneavoastră.",
+      "sources": [
+        {
+          "url": "https://www.ampeste.ro/pap-2021-2027",
+          "title": "Programul pentru Acvacultură și Pescuit 2021-2027 – ampeste.ro",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Programul prin care România folosește Fondul European pentru Afaceri Maritime, Pescuit și Acvacultură (FEAMPA) în perioada 2021-2027",
+            "Cererile se depun online, în MySMIS2021."
+          ],
+          "verification": {
+            "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
         }
       ]
     }
