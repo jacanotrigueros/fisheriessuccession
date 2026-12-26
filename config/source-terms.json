@@ -2357,6 +2357,19 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "firda.nl",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.firda.nl/jongeren/mbo-opleidingen/maritiem-officier-kleine-schepen-nautisch-visserij",
+      "readOn": "2026-12-26",
+      "finding": "The course page footer carries only a general copyright line and no notice saying which uses need permission.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

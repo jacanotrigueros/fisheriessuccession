@@ -150,6 +150,17 @@
       "status": "NOT_PUBLISHABLE",
       "reason": "Les mentions légales exigent l'accord de l'auteur pour la reprise des contenus.",
       "checkedOn": "2026-12-26"
+    },
+    {
+      "id": "fr-devenir-marin-formation-lahde",
+      "name": "J’entre dans la profession de marin : formation et titre",
+      "url": "https://mes-services.mer.gouv.fr/j-entre-dans-la-profession-de-marin-a17.html",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "La page a été lue dans un navigateur.",
+      "foundBy": "fr-national-1",
+      "checkedOn": "2026-12-26",
+      "resourceId": "fr-devenir-marin-formation"
     }
   ],
   "expectedInstruments": [
@@ -203,6 +214,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Recherche sur la substitution des concessions de cultures marines et la formation. Légifrance a opposé un contrôle anti-robots et n'a pas été lu. La page Cultures marines de formations.mer.gouv.fr limite la réutilisation : rien n'a été ajouté."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Formation : ajout du guide officiel pour entrer dans la profession de marin."
     }
   ]
 }

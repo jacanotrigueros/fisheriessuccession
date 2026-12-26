@@ -3,11 +3,11 @@
   "schemaVersion": "1.0.0",
   "country": "NL",
   "officialName": "Nederland",
-  "published": "2026-12-23",
+  "published": "2026-12-26",
   "summary": "Bekijk bij RVO hoe u een vissersvaartuig registreert, een vismachtiging aanvraagt of visrechten overdraagt. De NVWA beschrijft welke stappen u zet bij de start of overname van een aquacultuurbedrijf.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Op 5 december 2026 zijn de gepubliceerde procedures van RVO en de NVWA geraadpleegd. Provinciale vergunningen, omgevingsvergunningen en openstelling van subsidies zijn voor dit overzicht niet vastgesteld. Op 22 december 2026 zijn ook de Visserijwet 1963 en pagina’s van Ondernemersplein en de ILT gelezen. Op 23 december 2026 is ook het Besluit registratie vissersvaartuigen 1998 gelezen.",
+    "note": "Op 5 december 2026 zijn de gepubliceerde procedures van RVO en de NVWA geraadpleegd. Provinciale vergunningen, omgevingsvergunningen en openstelling van subsidies zijn voor dit overzicht niet vastgesteld. Op 22 december 2026 zijn ook de Visserijwet 1963 en pagina’s van Ondernemersplein en de ILT gelezen. Op 23 december 2026 is ook het Besluit registratie vissersvaartuigen 1998 gelezen. Op 26 december 2026 is één visserijopleiding (Firda, Urk) toegevoegd; ander opleidingsaanbod is niet volledig in kaart gebracht.",
     "methods": [
       {
         "method": "WEB_SEARCH",
@@ -24,6 +24,10 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://wetten.overheid.nl/"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.firda.nl/jongeren/mbo-opleidingen/maritiem-officier-kleine-schepen-nautisch-visserij"
       }
     ]
   },
@@ -43,6 +47,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-22",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-training-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
       }
     ]
@@ -593,6 +604,44 @@
           ]
         }
       ]
+    },
+    {
+      "id": "nl-mbo-maritiem-officier-visserij-urk",
+      "generatorId": "claude-training-2026-12-26",
+      "name": "Maritiem officier kleine schepen nautisch, visserij (Firda, Urk)",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Firda",
+      "operatorType": "UNKNOWN",
+      "whatItOffers": "Mbo-opleiding op niveau 3 (BOL) van 3 jaar in Urk tot maritiem officier op kleine schepen, gericht op de visserij.",
+      "whoCanUseIt": "Je hebt een vmbo-diploma (kaderberoepsgerichte, gemengde of theoretische leerweg), een overgangsbewijs naar 4 havo of een mbo-diploma niveau 2 nodig.",
+      "howToAccess": "Meld je aan via de opleidingspagina van Firda. Vanaf 18 jaar betaal je lesgeld.",
+      "accessUrl": "https://www.firda.nl/jongeren/mbo-opleidingen/maritiem-officier-kleine-schepen-nautisch-visserij",
+      "sources": [
+        {
+          "url": "https://www.firda.nl/jongeren/mbo-opleidingen/maritiem-officier-kleine-schepen-nautisch-visserij",
+          "title": "Maritiem officier kleine schepen nautisch, visserij / Firda",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Als maritiem officier vervul je een nautische rol aan boord van een schip.",
+            "Duur 3 jaar",
+            "Niveau Niveau 3",
+            "Leerweg BOL",
+            "Locatie Urk, Lange Riet",
+            "diploma vmbo kaderberoepsgerichte, gemengde of theoretische leerweg",
+            "overgangsbewijs naar 4 havo",
+            "mbo-diploma niveau 2",
+            "Vanaf je 18e betaal je lesgeld.",
+            "Ben je op 1 augustus 18 jaar en volg je een voltijd mbo-opleiding?"
+          ]
+        }
+      ],
+      "notes": "Andere visserijopleidingen in Nederland zijn niet volledig in kaart gebracht.",
+      "metaTitle": "Visserijopleiding in Urk: maritiem officier",
+      "metaDescription": "De mbo-opleiding maritiem officier kleine schepen, visserij, bij Firda in Urk: niveau 3, drie jaar, met toelatingseisen."
     }
   ],
   "news": [],
