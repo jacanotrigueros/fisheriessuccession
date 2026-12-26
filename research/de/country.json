@@ -113,6 +113,16 @@
       "reason": "Anlaufstelle für die Küstenfischerei, Seite im Original gelesen. Ein Angebot zur Betriebsnachfolge wird nicht behauptet.",
       "checkedOn": "2026-12-26",
       "resourceId": "de-iktf-transformation-fischerei"
+    },
+    {
+      "id": "de-portal-fischereifoerderung",
+      "name": "Portal Fischerei: Fischereiförderung",
+      "url": "https://www.portal-fischerei.de/bund/fischereifoerderung",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Amtliche Seite; das Impressum nennt nur das Urheberrecht des Ministeriums.",
+      "checkedOn": "2026-12-26",
+      "resourceId": "de-portal-fischereifoerderung"
     }
   ],
   "expectedInstruments": [
@@ -166,6 +176,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Die Seite der IKTF wurde gelesen und als Beratungsangebot aufgenommen."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Gesucht wurde ein Portal. Die Förderseite des Bundes im Portal Fischerei wurde aufgenommen. Nachfolgedienste wurden nicht gesucht."
     }
   ]
 }

@@ -126,6 +126,16 @@
       "status": "NOT_PUBLISHABLE",
       "reason": "Pagina e note legali lette: corso 2026, domande fino al 12 ottobre 2026. Le note legali consentono i collegamenti solo alla homepage e previa comunicazione, ed escludono il deep linking.",
       "checkedOn": "2026-12-26"
+    },
+    {
+      "id": "it-programma-triennale-pesca-2025-2027",
+      "name": "Programma nazionale triennale 2025-2027",
+      "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=25A03764&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2025-07-12&art.progressivo=0",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Testo in Gazzetta Ufficiale.",
+      "checkedOn": "2026-12-26",
+      "resourceId": "it-programma-triennale-pesca-2025-2027"
     }
   ],
   "expectedInstruments": [
@@ -184,6 +194,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Ricerca di formazione e consulenza. Una pista regionale resta da verificare; il fatto che non sia stato aggiunto altro non significa che non esista."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Cercata la politica nazionale. Il Programma nazionale triennale 2025-2027 è stato inserito. Consulenza e formazione non sono state trovate in questa ricerca."
     }
   ]
 }

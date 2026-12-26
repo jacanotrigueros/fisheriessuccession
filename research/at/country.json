@@ -134,6 +134,26 @@
       "status": "NOT_PUBLISHABLE",
       "reason": "Seite gelesen: Förderberatung der LK Niederösterreich für Aquakultur. Für lko.at liegt keine Erlaubnis zum Zitieren oder Verlinken vor.",
       "checkedOn": "2026-12-26"
+    },
+    {
+      "id": "at-bmluk-emfaf",
+      "name": "Fischereifonds EMFAF 2021-2027",
+      "url": "https://www.bmluk.gv.at/themen/landwirtschaft/eu-fischereipolitik/emfaf-2021-2027.html",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Seite des Ministeriums; Nachdruck zu nicht kommerziellen Zwecken mit Quelle gestattet.",
+      "checkedOn": "2026-12-26",
+      "resourceId": "at-bmluk-emfaf"
+    },
+    {
+      "id": "at-baw-teichberatung",
+      "name": "Fachliche Beratung zur Teichwirtschaft",
+      "url": "https://www.bmluk.gv.at/themen/wasser/wasser-oesterreich/fluesse-und-seen/teichwirtschaft.html",
+      "kind": "ADVICE",
+      "status": "ADMITTED",
+      "reason": "Vom Ministerium beschrieben.",
+      "checkedOn": "2026-12-26",
+      "resourceId": "at-baw-teichberatung"
     }
   ],
   "expectedInstruments": [
@@ -187,6 +207,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Die Förderberatung Aquakultur wurde gelesen; mangels Erlaubnis nicht veröffentlicht."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Gesucht wurden ein Portal, der EU-Bezug und Beratung. Die EMFAF-Seite des Ministeriums und die Beratung zur Teichwirtschaft wurden aufgenommen. Nachfolgedienste wurden nicht gesucht."
     }
   ]
 }

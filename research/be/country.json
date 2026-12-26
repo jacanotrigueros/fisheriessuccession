@@ -48,6 +48,25 @@
       "foundBy": "be-vessel",
       "checkedOn": "2026-12-23",
       "resourceId": "be-visvergunning-nieuwe-eigenaar"
+    },
+    {
+      "id": "be-fonds-scheepsjongeren",
+      "name": "Fonds voor Scheepsjongeren",
+      "url": "https://www.vlaanderen.be/organisaties/administratieve-diensten-van-de-vlaamse-overheid/beleidsdomein-werk-economie-wetenschap-innovatie-landbouw-en-sociale-economie/agentschap-landbouw-en-zeevisserij/fonds-voor-scheepsjongeren",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "reason": "Vlaanderen.be laat hergebruik toe.",
+      "checkedOn": "2026-12-26",
+      "resourceId": "be-fonds-scheepsjongeren"
+    },
+    {
+      "id": "be-lv-starten-als-visser",
+      "name": "Starten als visser",
+      "url": "https://lv.vlaanderen.be/visserij/starten-als-visser",
+      "kind": "TRAINING",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Alleen reproductie voor persoonlijk gebruik is toegestaan; toestemming moet worden gevraagd.",
+      "checkedOn": "2026-12-26"
     }
   ],
   "expectedInstruments": [
@@ -80,6 +99,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Gezocht naar opleiding en begeleiding bij overname. Er is niets toegevoegd; dat betekent niet dat er niets bestaat."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Gezocht werd opleiding en instroom. Het Fonds voor Scheepsjongeren op vlaanderen.be is opgenomen. De pagina Starten als visser van lv.vlaanderen.be mag niet worden hergebruikt. Advies en overnamediensten zijn niet gevonden."
     }
   ]
 }
