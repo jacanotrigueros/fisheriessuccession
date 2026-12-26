@@ -7,7 +7,7 @@
   "summary": "Consulta la procedura del MASAF per chiedere o rinnovare una licenza di pesca professionale in mare e per chiedere il nulla osta prima di acquistare un peschereccio senza licenza.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "La ricerca del 5 dicembre 2026 ha verificato la pagina ministeriale sulle licenze e le relative condizioni di riutilizzo. Restano da verificare il cambio di titolare di una licenza, la pesca professionale nelle acque interne e il subentro negli impianti di acquacoltura nelle acque interne. Il 22 dicembre 2026 sono stati letti su Normattiva gli articoli del Codice della navigazione su armatore, trascrizione e concessioni. Lo stesso giorno è stata letta nella Gazzetta Ufficiale una circolare ministeriale del 2012 sulle licenze di pesca; non è stato verificato se istruzioni successive l’abbiano modificata. Il 23 dicembre 2026 sono stati letti l’articolo 6 del decreto ministeriale del 26 luglio 1995 e il decreto del 2000 che ne ha soppresso la lettera d); non esiste un testo consolidato. Il 26 dicembre 2026 è stato letto in Gazzetta Ufficiale il Programma nazionale triennale 2025-2027.",
+    "note": "La ricerca del 5 dicembre 2026 ha verificato la pagina ministeriale sulle licenze e le relative condizioni di riutilizzo. Restano da verificare il cambio di titolare di una licenza, la pesca professionale nelle acque interne e il subentro negli impianti di acquacoltura nelle acque interne. Il 22 dicembre 2026 sono stati letti su Normattiva gli articoli del Codice della navigazione su armatore, trascrizione e concessioni. Lo stesso giorno è stata letta nella Gazzetta Ufficiale una circolare ministeriale del 2012 sulle licenze di pesca; non è stato verificato se istruzioni successive l’abbiano modificata. Il 23 dicembre 2026 sono stati letti l’articolo 6 del decreto ministeriale del 26 luglio 1995 e il decreto del 2000 che ne ha soppresso la lettera d); non esiste un testo consolidato. Il 26 dicembre 2026 è stato letto in Gazzetta Ufficiale il Programma nazionale triennale 2025-2027. Il 26 dicembre 2026 sono stati aggiunti gli esami per i titoli della pesca; i corsi di preparazione non sono documentati.",
     "methods": [
       {
         "method": "WEB_SEARCH",
@@ -24,6 +24,10 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://www.gazzettaufficiale.it/"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.guardiacostiera.gov.it/portale/esami-per-titoli-professionali-marittimi"
       }
     ]
   },
@@ -49,6 +53,13 @@
         "id": "claude-2026-12-26",
         "tool": "CLAUDE",
         "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-training-it-be-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
       }
@@ -312,6 +323,39 @@
           }
         }
       ]
+    },
+    {
+      "id": "it-esami-titoli-professionali-pesca",
+      "generatorId": "claude-training-it-be-2026-12-26",
+      "name": "Esami per i titoli professionali marittimi della pesca",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Guardia Costiera - Capitanerie di porto",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Esami per i titoli professionali marittimi, fra cui padrone marittimo per la pesca, marinaio autorizzato alla pesca e capo barca per la pesca costiera.",
+      "whoCanUseIt": "Possono chiedere l’ammissione i cittadini in possesso dei requisiti previsti per ciascun titolo.",
+      "howToAccess": "Consultate il calendario degli esami e i bandi delle Capitanerie di porto e degli Uffici circondariali marittimi.",
+      "accessUrl": "https://www.guardiacostiera.gov.it/portale/esami-per-titoli-professionali-marittimi",
+      "sources": [
+        {
+          "url": "https://www.guardiacostiera.gov.it/portale/esami-per-titoli-professionali-marittimi",
+          "title": "Esame per i titoli professionali marittimi - Guardia Costiera",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "I bandi di esami per titoli professionali marittimi sono emessi dalle Capitanerie di porto (esami compartimentali) e dagli Uffici circondariali marittimi (esami circondariali).",
+            "Possono richiedere l’ammissione agli esami per il rilascio dei titoli professionali marittimi tutti i cittadini che siano in possesso dei requisiti previsti per ciascun titolo",
+            "Padrone marittimo di prima classe per la pesca",
+            "Marinaio autorizzato alla pesca",
+            "Capo barca per la pesca costiera"
+          ]
+        }
+      ],
+      "notes": "La pagina riguarda gli esami, non i corsi di preparazione.",
+      "metaTitle": "Titoli per la pesca in Italia: gli esami",
+      "metaDescription": "Gli esami per i titoli professionali della pesca sono banditi dalle Capitanerie di porto e dagli Uffici circondariali marittimi."
     }
   ],
   "news": [],

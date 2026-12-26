@@ -67,6 +67,17 @@
       "status": "NOT_PUBLISHABLE",
       "reason": "Alleen reproductie voor persoonlijk gebruik is toegestaan; toestemming moet worden gevraagd.",
       "checkedOn": "2026-12-26"
+    },
+    {
+      "id": "be-vdab-basisveiligheid-zeevisserij-lahde",
+      "name": "VDAB: STCW Basic Safety Training voor de zeevisserij",
+      "url": "https://maritiem.vdab.be/opleidingen/BST-Zeevisserij",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "De pagina is in de browser gelezen.",
+      "foundBy": "be-training",
+      "checkedOn": "2026-12-26",
+      "resourceId": "be-vdab-basisveiligheid-zeevisserij"
     }
   ],
   "expectedInstruments": [
@@ -104,6 +115,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Gezocht werd opleiding en instroom. Het Fonds voor Scheepsjongeren op vlaanderen.be is opgenomen. De pagina Starten als visser van lv.vlaanderen.be mag niet worden hergebruikt. Advies en overnamediensten zijn niet gevonden."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Opleiding: de veiligheidsopleiding van VDAB voor de zeevisserij toegevoegd."
     }
   ]
 }

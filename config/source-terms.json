@@ -2370,6 +2370,32 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "guardiacostiera.gov.it",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.guardiacostiera.gov.it/portale/esami-per-titoli-professionali-marittimi",
+      "readOn": "2026-12-26",
+      "finding": "The exam page read carries no legal notice on reuse; the only related link is the privacy notice.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "vdab.be",
+      "ground": "TERMS",
+      "termsUrl": "https://www.vdab.be/disclaimer",
+      "readOn": "2026-12-26",
+      "quote": "Je mag informatie op onze website kopiëren, afdrukken en gebruiken voor informatieve doeleinden.",
+      "finding": "The disclaimer allows copying, printing and using the information for informative purposes; some names and logos are protected marks.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
