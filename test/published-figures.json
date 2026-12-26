@@ -37,6 +37,9 @@
     "galicia-embarque-estudiantes-nautico-pesqueros|AID_PER_BENEFICIARY_MAX|40000|2026-05-26|https://www.xunta.gal/dog/Publicados/2026/20260526/AnuncioG0427-120526-0001_es.html",
     "galicia-embarque-estudiantes-nautico-pesqueros|BUDGET_TOTAL|350000|2026-05-26|https://www.xunta.gal/dog/Publicados/2026/20260526/AnuncioG0427-120526-0002_es.html"
   ],
+  "regions/es/pais-vasco.json": [
+    "euskadi-formacion-a-bordo|AID_PER_BENEFICIARY_MAX|40000|2026-06-11|https://www.euskadi.eus/bopv2/datos/2026/06/2602555a.shtml"
+  ],
   "regions/it/emilia-romagna.json": [
     "emilia-romagna-giovani-pescatori|AID_PER_BENEFICIARY_MAX|10000|2025-05-19|https://bur.regione.emilia-romagna.it/area-bollettini/n-132-del-27-05-2025-parte-seconda/pn-feampa-2021-2027-reg-ue-1139-2021-approvazione-avviso-pubblico-di-attuazione-delle-azioni-6-e-7-dellobiettivo-specifico-1-1-azione-6-cod-intervento-111602-operazione-6-azione-7-cod-intervento-111702-operazione-64-azioni-di-sostegno-ai-giovani-pescatori/avviso-pubblico-e-allegati-ban-2025-05-20-1747735149",
     "emilia-romagna-giovani-pescatori|AID_PER_BENEFICIARY_MAX|75000|2025-05-19|https://bur.regione.emilia-romagna.it/area-bollettini/n-132-del-27-05-2025-parte-seconda/pn-feampa-2021-2027-reg-ue-1139-2021-approvazione-avviso-pubblico-di-attuazione-delle-azioni-6-e-7-dellobiettivo-specifico-1-1-azione-6-cod-intervento-111602-operazione-6-azione-7-cod-intervento-111702-operazione-64-azioni-di-sostegno-ai-giovani-pescatori/avviso-pubblico-e-allegati-ban-2025-05-20-1747735149"
