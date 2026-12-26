@@ -5,7 +5,7 @@
     "country": "IE"
   },
   "language": "en",
-  "updatedOn": "2026-12-23",
+  "updatedOn": "2026-12-26",
   "context": [
     "Professional sea and inland capture fisheries and aquaculture. Vessel ownership, registration, licensing, capacity, aquaculture and foreshore consents must be checked separately.",
     "The 26 geographic counties are research locations within three NUTS 2 groups, not local authority or fisheries licensing boundaries. National procedures, sea areas, harbour jurisdictions and FLAG territories must be checked independently. Northern Ireland is outside this EU jurisdiction."
@@ -227,6 +227,24 @@
       "status": "ADMITTED",
       "resourceId": "ie-points-disclosure-on-vessel-sale",
       "checkedOn": "2026-12-23"
+    },
+    {
+      "id": "ie-bim-seafood-business-advisory",
+      "name": "Seafood Business Advisory Programme",
+      "url": "https://bim.ie/news-and-events/news/businesses-encouraged-to-join-seafood-business-advisory-programme/",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Read: advisors help seafood businesses, including through succession planning. BIM's re-use page permits re-use, but its terms of use allow links to the home page only.",
+      "checkedOn": "2026-12-26"
+    },
+    {
+      "id": "ie-bim-seafood-training",
+      "name": "Seafood Training Programmes",
+      "url": "https://bim.ie/fisheries/training/",
+      "kind": "TRAINING",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Read: BIM trains new entrants and existing practitioners. Its terms of use allow links to the home page only.",
+      "checkedOn": "2026-12-26"
     }
   ],
   "expectedInstruments": [
@@ -285,6 +303,11 @@
       "date": "2026-12-23",
       "by": "Claude (claude-opus-5-6)",
       "summary": "Read four pages of the Department and its reuse notice (CC BY 4.0) in a browser and recorded licensing, the duty to disclose points, aquaculture licensing and the Young Fisher Scheme as launched in 2024. Training, advice and transfer of aquaculture licences remain without a publishable source."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Searched for succession support and training. BIM's pages were read; nothing was added because its terms allow links to the home page only."
     }
   ]
 }
