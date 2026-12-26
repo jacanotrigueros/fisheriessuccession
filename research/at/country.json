@@ -5,7 +5,7 @@
     "country": "AT"
   },
   "language": "de",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-26",
   "context": [
     "Die Bundesländer sind geografische Sucheinstiege für Fischzucht und gewerbliche Binnenfischerei. Österreich hat keine Meeresfischerei; Erlaubnisse und Übertragbarkeit bleiben gesondert zu belegen.",
     "Wasserbenutzungsrecht, Anlagenbetrieb, Fischereirecht und tiergesundheitsrechtliche Zulassung getrennt prüfen. Die EMFAF-Auswahlstichtage sind keine Garantie einer offenen Förderung oder einer Betriebsübernahme. Die regionale Stelle kann einen neueren Stichtag als die Bundesübersicht veröffentlichen."
@@ -125,6 +125,15 @@
       "reason": "Seite des Bundesamts für Wasserwirtschaft geprüft: Inhalte, Voranmeldung und Einstieg nur zum Modulturnus. Nachdruck außer zu kommerziellen Zwecken mit Quellenangabe gestattet.",
       "checkedOn": "2026-12-05",
       "resourceId": "at-meister-fischereiwirtschaft"
+    },
+    {
+      "id": "noe-aquakultur-foerderberatung",
+      "name": "Förderberatung Aquakultur",
+      "url": "https://noe.lko.at/aquakultur-f%C3%B6rderberatung+2400+4238142",
+      "kind": "ADVICE",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Seite gelesen: Förderberatung der LK Niederösterreich für Aquakultur. Für lko.at liegt keine Erlaubnis zum Zitieren oder Verlinken vor.",
+      "checkedOn": "2026-12-26"
     }
   ],
   "expectedInstruments": [
@@ -168,6 +177,16 @@
       "date": "2026-12-05",
       "by": "RESEARCHER",
       "summary": "Drei bundesweite Einträge aufgenommen: Wasserrechte bei der Betriebsübernahme sowie Facharbeiter- und Meisterausbildung der Fischereiwirtschaft."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Gesucht wurde nach Nachfolgedienst und Beratung. Ein Kandidat wurde zur Prüfung vorgemerkt; dass sonst nichts aufgenommen wurde, heißt nicht, dass es nichts gibt."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Die Förderberatung Aquakultur wurde gelesen; mangels Erlaubnis nicht veröffentlicht."
     }
   ]
 }

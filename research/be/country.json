@@ -5,7 +5,7 @@
     "country": "BE"
   },
   "language": "nl",
-  "updatedOn": "2026-12-23",
+  "updatedOn": "2026-12-26",
   "context": ["Recreatieve visserij valt buiten het onderzoek."],
   "portals": [
     {
@@ -75,6 +75,11 @@
       "date": "2026-12-23",
       "by": "CLAUDE (claude-sonnet-5-6)",
       "summary": "Eerste lezing van Vlaamse regelgeving en het VLAIO-overzicht."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Gezocht naar opleiding en begeleiding bij overname. Er is niets toegevoegd; dat betekent niet dat er niets bestaat."
     }
   ]
 }
