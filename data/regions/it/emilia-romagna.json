@@ -8,11 +8,15 @@
   "summary": "In Emilia-Romagna il bando FEAMPA 2025 per giovani pescatori, ora chiuso, prevedeva il sostegno al primo acquisto di un peschereccio oppure un premio giovani. Valgono anche le risorse nazionali ed europee di questa pagina.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "È stata letta la scheda del bando FEAMPA 2025 per giovani pescatori. L’Avviso allegato non è stato letto. Trasferimenti di licenze e formazione non sono documentati.",
+    "note": "Sono stati letti la scheda del bando FEAMPA 2025 per giovani pescatori e le parti dell’Avviso su soggetti, requisiti e importi. Trasferimenti di licenze e formazione non sono documentati.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://agricoltura.regione.emilia-romagna.it/feampa-2021-2027/bandi/2025/feampa-giovani-pescatori/"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://bur.regione.emilia-romagna.it/area-bollettini/n-132-del-27-05-2025-parte-seconda/pn-feampa-2021-2027-reg-ue-1139-2021-approvazione-avviso-pubblico-di-attuazione-delle-azioni-6-e-7-dellobiettivo-specifico-1-1-azione-6-cod-intervento-111602-operazione-6-azione-7-cod-intervento-111702-operazione-64-azioni-di-sostegno-ai-giovani-pescatori/avviso-pubblico-e-allegati-ban-2025-05-20-1747735149"
       }
     ]
   },
@@ -43,9 +47,9 @@
       "operator": "Regione Emilia-Romagna",
       "metaTitle": "Emilia-Romagna: bando giovani pescatori",
       "metaDescription": "Bando FEAMPA 2025 per giovani pescatori in Emilia-Romagna: primo acquisto di un peschereccio usato o premio giovani. Chiuso il 30/06/2025.",
-      "whatItOffers": "Il bando prevedeva due sostegni alternativi: il primo acquisto di un peschereccio usato, o di una quota di almeno il 33%, oppure un premio per la creazione di startup di giovani imprenditori. Il bando del 2025 è chiuso dal 30/06/2025.",
-      "whoCanUseIt": "Sostegno rivolto a giovani di età compresa tra 18 e 40 anni. Gli altri requisiti sono nell’Avviso pubblico.",
-      "howToAccess": "Per il bando del 2025 la domanda andava inviata esclusivamente tramite posta elettronica certificata (PEC). Ora è chiuso.",
+      "whatItOffers": "Il bando prevedeva due sostegni alternativi e non cumulabili. Per il primo acquisto di un peschereccio usato, o di una quota di almeno il 33%, il sostegno era pari al 40% della spesa ammessa, fino a 75.000 euro. Il premio giovani ammontava al massimo a 10.000 euro. Il bando del 2025 è chiuso dal 30/06/2025.",
+      "whoCanUseIt": "Per il primo acquisto: età non superiore a 40 anni, almeno 5 anni di lavoro come pescatore o un’adeguata formazione, nessuna proprietà presente o passata di imbarcazioni da pesca; ammessi anche soggetti giuridici interamente posseduti da persone con tali requisiti. Il peschereccio usato non doveva superare i 12 metri di lunghezza fuori tutto né essere abilitato agli attrezzi trainati. Il premio era per pescatori professionali tra 18 e 40 anni che avviavano per la prima volta un’impresa, individuale o associata.",
+      "howToAccess": "Per il bando del 2025 la domanda doveva essere firmata digitalmente e inviata esclusivamente tramite posta elettronica certificata (PEC). Ora è chiuso.",
       "accessUrl": "https://agricoltura.regione.emilia-romagna.it/feampa-2021-2027/bandi/2025/feampa-giovani-pescatori/",
       "instrumentType": "GRANT",
       "purposes": ["FIRST_ESTABLISHMENT"],
@@ -58,7 +62,25 @@
           "state": "CLOSED",
           "closes": "2025-06-30",
           "sourceUrl": "https://agricoltura.regione.emilia-romagna.it/feampa-2021-2027/bandi/2025/feampa-giovani-pescatori/",
-          "consultedOn": "2026-12-26"
+          "consultedOn": "2026-12-26",
+          "amounts": [
+            {
+              "measure": "AID_PER_BENEFICIARY_MAX",
+              "label": "Primo acquisto di un peschereccio: sostegno massimo (40% della spesa ammessa)",
+              "value": 75000,
+              "unit": "EUR",
+              "asOf": "2025-05-19",
+              "sourceUrl": "https://bur.regione.emilia-romagna.it/area-bollettini/n-132-del-27-05-2025-parte-seconda/pn-feampa-2021-2027-reg-ue-1139-2021-approvazione-avviso-pubblico-di-attuazione-delle-azioni-6-e-7-dellobiettivo-specifico-1-1-azione-6-cod-intervento-111602-operazione-6-azione-7-cod-intervento-111702-operazione-64-azioni-di-sostegno-ai-giovani-pescatori/avviso-pubblico-e-allegati-ban-2025-05-20-1747735149"
+            },
+            {
+              "measure": "AID_PER_BENEFICIARY_MAX",
+              "label": "Premio giovani: valore massimo",
+              "value": 10000,
+              "unit": "EUR",
+              "asOf": "2025-05-19",
+              "sourceUrl": "https://bur.regione.emilia-romagna.it/area-bollettini/n-132-del-27-05-2025-parte-seconda/pn-feampa-2021-2027-reg-ue-1139-2021-approvazione-avviso-pubblico-di-attuazione-delle-azioni-6-e-7-dellobiettivo-specifico-1-1-azione-6-cod-intervento-111602-operazione-6-azione-7-cod-intervento-111702-operazione-64-azioni-di-sostegno-ai-giovani-pescatori/avviso-pubblico-e-allegati-ban-2025-05-20-1747735149"
+            }
+          ]
         }
       ],
       "lastEvidenceDate": "2025-06-30",
@@ -84,7 +106,30 @@
             "esclusivamente mediante Posta Elettronica Certificata",
             "finanziato con il fondo europeo Feampa",
             "Bando Chiuso",
-            "30 giugno 2025"
+            "30 giugno 2025",
+            "deve inoltre essere sottoscritta digitalmente"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://bur.regione.emilia-romagna.it/area-bollettini/n-132-del-27-05-2025-parte-seconda/pn-feampa-2021-2027-reg-ue-1139-2021-approvazione-avviso-pubblico-di-attuazione-delle-azioni-6-e-7-dellobiettivo-specifico-1-1-azione-6-cod-intervento-111602-operazione-6-azione-7-cod-intervento-111702-operazione-64-azioni-di-sostegno-ai-giovani-pescatori/avviso-pubblico-e-allegati-ban-2025-05-20-1747735149",
+          "title": "Avviso pubblico annualità 2025, FEAMPA azioni 6 e 7 - BUR Emilia-Romagna",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "un sostegno pari al 40% della spesa ammessa",
+            "essere superiore ad euro 75.000,00",
+            "un premio di un valore massimo pari ad euro 10.000,00",
+            "I due sostegni sopradescritti non sono cumulabili",
+            "non abbiano superato i 40 anni di età",
+            "abbiano lavorato per almeno 5 anni come pescatori o abbiano acquisito un’adeguata formazione",
+            "non risultino essere o essere stati proprietari di imbarcazione da pesca",
+            "interamente posseduti da una o più persone fisiche",
+            "con lunghezza fuoritutto non superiore a 12 metri, non abilitato ad utilizzare attrezzi trainati",
+            "che hanno avviato una nuova impresa di pesca in forma individuale",
+            "che si costituiscono per la prima volta in forma associata"
           ],
           "verification": {
             "checkedOn": "2026-12-26",
