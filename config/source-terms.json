@@ -2165,6 +2165,18 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "regione.lombardia.it",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://www.regione.lombardia.it/attivita-istituzionali/comunicazione-istituzionale/policy/note-legali",
+      "readOn": "2026-12-26",
+      "finding": "The legal notes allow links only to the home page, after telling the region, and exclude deep linking.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
