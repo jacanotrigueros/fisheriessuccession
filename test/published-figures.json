@@ -34,6 +34,7 @@
     "cantabria-primer-barco-jovenes-pescadores|BUDGET_TOTAL|50000|2026-07-16|https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=438171"
   ],
   "regions/es/galicia.json": [
+    "galicia-embarque-estudiantes-nautico-pesqueros|AID_PER_BENEFICIARY_MAX|40000|2026-05-26|https://www.xunta.gal/dog/Publicados/2026/20260526/AnuncioG0427-120526-0001_es.html",
     "galicia-embarque-estudiantes-nautico-pesqueros|BUDGET_TOTAL|350000|2026-05-26|https://www.xunta.gal/dog/Publicados/2026/20260526/AnuncioG0427-120526-0002_es.html"
   ],
   "regions/it/emilia-romagna.json": [

@@ -330,7 +330,7 @@
       "metaDescription": "Ayuda de Galicia a armadores que embarcan estudiantes náutico-pesqueros que necesitan prácticas para su título. Plazo de 2026 cerrado.",
       "whatItOffers": "Ayudas del FEMPA para fomentar la experiencia y el relevo generacional facilitando el embarque y la formación a bordo de estudiantes de los ciclos formativos náutico-pesqueros. La convocatoria de 2026 es de concurrencia no competitiva. Las bases subvencionan 33,26 euros de mantenimiento por estudiante y día de embarque, 500 euros de equipación y ropa de trabajo por estudiante, el desplazamiento para embarques fuera de España y un 7 % de costes indirectos.",
       "whoCanUseIt": "La ayuda la piden armadores, no estudiantes: personas físicas o jurídicas armadoras de buques inscritos en el registro de Galicia que embarquen estudiantes que necesitan ese periodo para obtener un título profesional pesquero. El buque debe tener puerto base en Galicia y estar en la 3.ª lista, y la persona beneficiaria, sede social en Galicia. Como máximo se subvencionan dos estudiantes por barco y período de embarque, y solo los días que figuren como período de prácticas. La ayuda es de minimis: el total de estas ayudas no puede pasar de 40.000 € en tres ejercicios fiscales.",
-      "howToAccess": "El extracto remite al texto completo de la convocatoria en la Base de Datos Nacional de Subvenciones, con el código de procedimiento PE610C.",
+      "howToAccess": "Solo por vía electrónica, con el formulario del anexo I del procedimiento PE610C en la sede electrónica de la Xunta. Se adjuntan la hoja de asiento del buque certificada y actualizada, el convenio específico de formación en empresa, la acreditación de los días de embarque y, si los hay, los justificantes de los viajes. Las solicitudes se resuelven por la fecha en que la documentación está completa, hasta agotar el crédito, en un máximo de tres meses; sin notificación se pueden entender desestimadas. La ayuda se paga de una sola vez.",
       "accessUrl": "https://www.xunta.gal/dog/Publicados/2026/20260526/AnuncioG0427-120526-0002_es.html",
       "instrumentType": "GRANT",
       "purposes": ["OTHER"],
@@ -385,12 +385,60 @@
             "un porcentaje fijo del 7 % del gasto directo total subvencionable.",
             "Los períodos de embarque deben estar comprendidos entre el 1 de enero de 2026 y el 15 de octubre de 2026.",
             "como máximo los gastos de dos estudiantes por barco y período de embarque.",
-            "no podrá exceder de 40.000 € durante un período cualquiera de tres ejercicios fiscales."
+            "no podrá exceder de 40.000 € durante un período cualquiera de tres ejercicios fiscales.",
+            "obligatoriamente por medios electrónicos a través del formulario normalizado (anexo I del procedimiento PE610C)",
+            "Copia de la hoja de asiento del buque, certificada, actualizada y desencriptada.",
+            "Convenio específico para el desarrollo de la formación en empresa u organismo equiparado.",
+            "Acreditación de los días de embarque de los/las estudiantes",
+            "en el plazo máximo de tres (3) meses desde la fecha de presentación de la solicitud",
+            "entender desestimada su solicitud por silencio administrativo",
+            "determinado por la fecha en la que se hubiera presentado la documentación completa",
+            "se abonará a las personas beneficiarias en un único pago"
           ],
           "verification": {
             "checkedOn": "2026-12-26",
             "method": "BROWSER"
           }
+        },
+        {
+          "url": "https://www.xunta.gal/es/mar/directorio",
+          "title": "Directorio de la Consellería del Mar, Xunta de Galicia",
+          "consultedOn": "2026-12-26",
+          "quotes": ["Dirección General de Desarrollo Pesquero", "Tel.: 981 546 177", "Correo-e: cma.dxdesenvolvemento@xunta.gal"],
+          "verification": {
+            "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
+        }
+      ],
+      "contactPoints": [
+        {
+          "channel": "EMAIL",
+          "label": "Dirección General de Desarrollo Pesquero, Consellería do Mar",
+          "value": "cma.dxdesenvolvemento@xunta.gal",
+          "sourceUrl": "https://www.xunta.gal/es/mar/directorio"
+        },
+        {
+          "channel": "PHONE",
+          "label": "Dirección General de Desarrollo Pesquero, Consellería do Mar",
+          "value": "981 546 177",
+          "sourceUrl": "https://www.xunta.gal/es/mar/directorio"
+        }
+      ],
+      "metrics": [
+        {
+          "measure": "AID_PER_BENEFICIARY_MAX",
+          "label": "Tope de minimis por beneficiario en tres ejercicios fiscales, sumando otras ayudas de minimis; no es un importe asegurado",
+          "value": 40000,
+          "unit": "EUR",
+          "asOf": "2026-05-26",
+          "sourceUrl": "https://www.xunta.gal/dog/Publicados/2026/20260526/AnuncioG0427-120526-0001_es.html"
+        }
+      ],
+      "notPublished": [
+        {
+          "question": "ACCESS_COST",
+          "sourceUrl": "https://www.xunta.gal/dog/Publicados/2026/20260526/AnuncioG0427-120526-0001_es.html"
         }
       ]
     }
