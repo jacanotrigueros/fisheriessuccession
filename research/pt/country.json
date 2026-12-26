@@ -5,7 +5,7 @@
     "country": "PT"
   },
   "language": "pt",
-  "updatedOn": "2026-12-14",
+  "updatedOn": "2026-12-26",
   "context": [
     "As regiões NUTS servem apenas para organizar a pesquisa; as competências da pesca e da aquicultura devem ser comprovadas em cada fonte."
   ],
@@ -233,6 +233,16 @@
       "resourceId": "pt-licenca-inicial-majoeira",
       "checkedOn": "2026-12-05",
       "foundBy": "pt-national-1"
+    },
+    {
+      "id": "pt-estatuto-jovem-pescador",
+      "name": "Decreto-Lei n.º 6/2026 — Estatuto do Jovem Pescador",
+      "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-2026-1006464120",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Diploma em vigor, lido no Diário da República.",
+      "checkedOn": "2026-12-26",
+      "resourceId": "pt-estatuto-jovem-pescador"
     }
   ],
   "expectedInstruments": [
@@ -281,6 +291,11 @@
       "date": "2026-12-14",
       "by": "CLAUDE",
       "summary": "Páginas revistas: admissões e exclusões registadas com o motivo."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Pesquisámos formação, aconselhamento e políticas. Foi admitido o Estatuto do Jovem Pescador, lido no Diário da República; não foi admitida nenhuma ficha própria de formação ou de aconselhamento."
     }
   ]
 }

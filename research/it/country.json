@@ -5,7 +5,7 @@
     "country": "IT"
   },
   "language": "it",
-  "updatedOn": "2026-12-23",
+  "updatedOn": "2026-12-26",
   "context": [
     "Il catalogo geografico regionale è un punto di partenza per la ricerca, non una prova di competenza amministrativa nella pesca professionale o nell'acquacoltura.",
     "L'acquisto di un peschereccio, la voltura di una licenza e il trasferimento di un impianto di acquacoltura richiedono verifiche indipendenti presso le autorità competenti."
@@ -117,6 +117,15 @@
       "reason": "Testo originale letto nella Gazzetta Ufficiale il 23 dicembre 2026. Il decreto del 12 gennaio 2000 sopprime la lettera d) del comma 1; non è stata trovata la soppressione della lettera e) né del comma 5.",
       "checkedOn": "2026-12-23",
       "resourceId": "it-licenze-pesca-professionale"
+    },
+    {
+      "id": "lombardia-corso-aspiranti-pescatori",
+      "name": "Corso di formazione per aspiranti pescatori di professione",
+      "url": "https://www.regione.lombardia.it/agricoltura/avv-corso-formazione-aspiranti-pescatori-di-professione",
+      "kind": "TRAINING",
+      "status": "TO_CHECK",
+      "reason": "Corso regionale 2026 con iscrizioni entro il 12 ottobre 2026; pagina non ancora letta alla fonte.",
+      "checkedOn": "2026-12-26"
     }
   ],
   "expectedInstruments": [
@@ -170,6 +179,11 @@
       "date": "2026-12-22",
       "by": "RESEARCHER",
       "summary": "Letta nella Gazzetta Ufficiale la circolare del 2012 sulle licenze di pesca, aggiunta come fonte della scheda del MASAF. Non è stato verificato se istruzioni successive l’abbiano modificata."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Ricerca di formazione e consulenza. Una pista regionale resta da verificare; il fatto che non sia stato aggiunto altro non significa che non esista."
     }
   ]
 }
