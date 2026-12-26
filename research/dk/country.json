@@ -120,6 +120,17 @@
       "reason": "Gældende bekendtgørelse, læst på Retsinformation.",
       "checkedOn": "2026-12-26",
       "resourceId": "dk-erhvervsfiskeriets-grundkursus"
+    },
+    {
+      "id": "dk-foerstegangsetablering-tilskud-kilde",
+      "name": "Tilskud til yngre fiskeres førstegangsetablering",
+      "url": "https://www.retsinformation.dk/eli/lta/2024/299",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "reason": "Bekendtgørelsen og fondens side blev læst i en browser; posten bygger på deres ordlyd.",
+      "foundBy": "dk-support",
+      "checkedOn": "2026-12-26",
+      "resourceId": "dk-foerstegangsetablering-tilskud"
     }
   ],
   "expectedInstruments": [

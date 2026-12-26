@@ -3,6 +3,15 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
+## 1.21.0 — 2026-12-26
+
+- Quote the whole limit on the emilia-romagna aid.
+- Complete the breton and emilia-romagna calls from their official documents.
+- Record the breton aid for a young fisher's first vessel.
+- Record the emilia-romagna call for young fishers.
+- State the conditions and the public operator of the danish vessel grant.
+- Record the danish grant for a first fishing vessel.
+
 ## 1.20.0 — 2026-12-26
 
 - Limit the belgian sea day figure and record the dgrm page as a portal.

@@ -30,6 +30,10 @@
   "countries/si.json": ["countryContext|2026-12-15|7570f8699bd5524f"],
   "countries/sk.json": ["countryContext|2026-12-23|9772552725b22eab"],
   "insights/european-aquatic.json": ["headline|2024|2026-12-06|267babb927041b5d", "memberStates|2024|2026-12-06|efb5707c465c2301"],
+  "regions/it/emilia-romagna.json": [
+    "emilia-romagna-giovani-pescatori|AID_PER_BENEFICIARY_MAX|10000|2025-05-19|https://bur.regione.emilia-romagna.it/area-bollettini/n-132-del-27-05-2025-parte-seconda/pn-feampa-2021-2027-reg-ue-1139-2021-approvazione-avviso-pubblico-di-attuazione-delle-azioni-6-e-7-dellobiettivo-specifico-1-1-azione-6-cod-intervento-111602-operazione-6-azione-7-cod-intervento-111702-operazione-64-azioni-di-sostegno-ai-giovani-pescatori/avviso-pubblico-e-allegati-ban-2025-05-20-1747735149",
+    "emilia-romagna-giovani-pescatori|AID_PER_BENEFICIARY_MAX|75000|2025-05-19|https://bur.regione.emilia-romagna.it/area-bollettini/n-132-del-27-05-2025-parte-seconda/pn-feampa-2021-2027-reg-ue-1139-2021-approvazione-avviso-pubblico-di-attuazione-delle-azioni-6-e-7-dellobiettivo-specifico-1-1-azione-6-cod-intervento-111602-operazione-6-azione-7-cod-intervento-111702-operazione-64-azioni-di-sostegno-ai-giovani-pescatori/avviso-pubblico-e-allegati-ban-2025-05-20-1747735149"
+  ],
   "regions/it/veneto.json": [
     "veneto-premio-giovani-acquacoltori|AID_PER_BENEFICIARY_BASE|30000|2025-10-14|https://bandi.regione.veneto.it/Public/Download?idAllegato=35306",
     "veneto-premio-giovani-acquacoltori|BUDGET_TOTAL|300000|2025-10-14|https://bandi.regione.veneto.it/Public/Download?idAllegato=35306",
