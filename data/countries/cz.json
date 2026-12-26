@@ -7,7 +7,7 @@
   "summary": "Co o povolení výkonu rybářského práva, rybníkářství a podpoře akvakultury uvádějí české úřední zdroje.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Dne 23. prosince 2026 byl čten zákon o rybářství v e-Sbírce a stránka OP Rybářství na mze.gov.cz. Veterinární a vodoprávní předpisy, dědění, a poradenství nebyly zkoumány. Dne 26. prosince 2026 byl doplněn maturitní obor Rybářství ve Vodňanech; další nabídka vzdělávání nebyla zmapována.",
+    "note": "Dne 23. prosince 2026 byly prostudovány zákon o rybářství v e-Sbírce a stránka OP Rybářství na mze.gov.cz. Veterinární a vodoprávní předpisy, dědění a poradenství nebyly zkoumány. Dne 26. prosince 2026 byl doplněn maturitní obor Rybářství ve Vodňanech. Další nabídka vzdělávání nebyla zmapována.",
     "methods": [
       {
         "method": "KNOWN_SOURCE",
@@ -171,11 +171,12 @@
           "quotes": [
             "Rybářství č. 41 – 43 – M / 01",
             "čtyřleté studium pro absolventy základních škol zakončené maturitou.",
-            "Výuka je specializována na dvě studijní zaměření: Chov ryb Vodní stavby v rybářství"
+            "Výuka je specializována na dvě studijní zaměření: Chov ryb Vodní stavby v rybářství",
+            "Absolvent školy získává kvalifikaci rybářského hospodáře a osvědčení pro lov ryb elektřinou."
           ]
         }
       ],
-      "notes": "Studium nedává povolení k výkonu rybářského práva.",
+      "notes": "Absolvent získává kvalifikaci rybářského hospodáře a osvědčení pro lov ryb elektřinou.",
       "metaTitle": "Studium rybářství s maturitou ve Vodňanech",
       "metaDescription": "Rybářská škola Vodňany nabízí čtyřleté maturitní studium oboru Rybářství pro absolventy základních škol."
     }
