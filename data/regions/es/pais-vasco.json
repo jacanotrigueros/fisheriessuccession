@@ -127,8 +127,8 @@
       "operatorType": "PUBLIC",
       "metaTitle": "Euskadi: ayudas a la formación a bordo en pesca",
       "metaDescription": "Ayuda del Gobierno Vasco a armadores que embarcan a personas en formación. El plazo de 2026 terminó el 2 de noviembre.",
-      "whatItOffers": "Ayudas para la formación a bordo. Para quien embarca a una persona desempleada como trabajador en prácticas, la ayuda cubre su salario mínimo interprofesional y los gastos de Seguridad Social.",
-      "whoCanUseIt": "Las piden armadores, no quien se forma: armadores de buques de la lista tercera, embarcados y pescadores profesionales, que no hayan recibido más de 40.000 euros por esta línea en el periodo de programación. La persona en prácticas debe ser menor de 40 años y estar desempleada o de alta en el Régimen General, y va acompañada de un pescador con al menos cinco años de experiencia. La página también prevé el embarque de titulados y alumnos que lo necesiten para su título o su formación dual.",
+      "whatItOffers": "Ayudas para la formación a bordo, en dos modalidades: trabajador en prácticas, donde la ayuda se destina a cubrir su salario mínimo interprofesional y los gastos de Seguridad Social, y embarque de titulados o alumnado que lo necesitan para obtener el título profesional pesquero o completar la formación dual.",
+      "whoCanUseIt": "Las piden armadores, no quien se forma. Trabajador en prácticas: armadores de buques de lista tercera, embarcados y pescadores profesionales, que no hayan recibido más de 40.000 euros por esta línea en el periodo de programación; deben estar en el Régimen Especial del Mar, tener un buque registrado y experiencia de al menos cinco años. La persona en prácticas debe ser menor de 40 años, tener el título y certificados necesarios y no haber estado enrolada antes con esa titulación; la base habla de personas desempleadas y la lista de requisitos admite también el alta en el Régimen General. El contrato dura menos de dos años. Embarque de titulados o de formación dual: armadores y propietarios de buques de lista tercera.",
       "accessUrl": "https://www.euskadi.eus/ayuda_subvencion/fempa-formacion-en-el-sector-pesquero-2026/web01-tramite/es/",
       "instrumentType": "GRANT",
       "purposes": ["OTHER"],
@@ -138,10 +138,11 @@
           "id": "2026",
           "name": "Convocatoria 2026",
           "state": "CLOSED",
-          "opens": "2026-03-12",
           "closes": "2026-11-02",
           "sourceUrl": "https://www.euskadi.eus/ayuda_subvencion/fempa-formacion-en-el-sector-pesquero-2026/web01-tramite/es/",
-          "consultedOn": "2026-12-26"
+          "consultedOn": "2026-12-26",
+          "terms": "Las bases fijaban el final del plazo en el 31 de octubre de 2026, que fue sábado; la página de la ayuda indica el 2 de noviembre.",
+          "termsSources": ["https://www.euskadi.eus/bopv2/datos/2026/06/2602555a.shtml"]
         }
       ],
       "sources": [
@@ -155,6 +156,22 @@
             "siempre que no hayan recibido una ayuda superior a 40.000 euros",
             "para cubrir el Salario mínimo interprofesional de la persona trabajadora en prácticas y los gastos de Seguridad Social.",
             "Ser menor de 40 años."
+          ],
+          "verification": {
+            "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://www.euskadi.eus/bopv2/datos/2026/06/2602555a.shtml",
+          "title": "Orden de 26 de mayo de 2026, BOPV n.º 109, base 35",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "que faciliten el embarque de personas reconocidas como desempleadas por el Servicio Público de empleo",
+            "armadoras y propietarias de buque pesqueros de lista tercera",
+            "Duración inferior a dos años.",
+            "Tener experiencia acreditada igual o superior a 5 años.",
+            "finalizará el 31 de octubre de 2026."
           ],
           "verification": {
             "checkedOn": "2026-12-26",
