@@ -7,7 +7,7 @@
   "summary": "Her finder du oplysninger fra officielle kilder om fiskerilicens ved ejerskifte, overdragelse af kvoter, registrering af ejerskifte, lånekvoter til førstegangsetablerede, tilskud til det første fartøj, godkendelse af akvakulturvirksomheder og uddannelsen til erhvervsfisker.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "22. december 2026 blev fiskeriloven, reguleringsbekendtgørelserne og sider fra Miljøstyrelsen, Søfartsstyrelsen og Fødevarestyrelsen læst. Rådgivning og overdragelse af akvakulturtilladelser er ikke dokumenteret endnu. 23. december 2026 blev fiskerilovens regler om arv og bekendtgørelsen om fartøjer læst. 26. december 2026 blev bekendtgørelsen om erhvervsfiskeriets grundkursus læst. Samme dag blev bekendtgørelsen og fondens side om tilskud til yngre fiskere læst.",
+    "note": "22. december 2026 blev fiskeriloven, reguleringsbekendtgørelserne og sider fra Miljøstyrelsen, Søfartsstyrelsen og Fødevarestyrelsen læst. Rådgivning og overdragelse af akvakulturtilladelser er ikke dokumenteret endnu. 23. december 2026 blev fiskerilovens regler om arv og bekendtgørelsen om fartøjer læst. 26. december 2026 blev bekendtgørelsen om erhvervsfiskeriets grundkursus læst. Samme dag blev bekendtgørelsen og fondens side om tilskud til yngre fiskere læst. 26. december 2026 blev fiskeskipperuddannelsen på MARTEC tilføjet.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
@@ -44,6 +44,10 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://fiskeafgiftsfonden.dk/tilskudsordning-yngre-fiskere/"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://martec.dk/uddannelser/fiskeskipper-af-3-grad/"
       }
     ]
   },
@@ -62,6 +66,13 @@
         "id": "claude-2026-12-26",
         "tool": "CLAUDE",
         "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-training-dk-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
       },
@@ -367,12 +378,69 @@
           "quotes": ["Fiskeafgiftsfonden som er en forvaltningsmyndighed omfattet af reglerne i forvaltningsloven"]
         }
       ]
+    },
+    {
+      "id": "dk-fiskeskipper-martec",
+      "generatorId": "claude-training-dk-2026-12-26",
+      "name": "Fiskeskipper af 3. og 1. grad (MARTEC Skagen)",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "MARTEC – Maritime and Polytechnic College",
+      "operatorType": "UNKNOWN",
+      "whatItOffers": "Uddannelser til fiskeskipper. 3. grad varer 0,5 år og tages med tilstedeværelse på MARTEC Skagen eller online med mødepligt til kurser. 1. grad kræver yderligere 12 måneders uddannelse. Med 3. grad kan man arbejde som styrmand og senere skipper på fiskefartøjer op til 45 meter i nærfart.",
+      "whoCanUseIt": "Adgang til 3. grad: det blå bevis fra fiskeriets grunduddannelse eller mindst 24 måneders effektiv sejltid på fiskeskibe større end 12 meter. Desuden kræves grundlæggende søsikkerhedsbevis og gyldigt sundhedsbevis. Sejltiden skal dokumenteres med søfartsbog eller fartstidserklæringer. MARTEC oplyser, at erfaring som fisker eller matros kan give adgang til en realkompetencevurdering.",
+      "howToAccess": "Søg ind via ansøgningsblanketten, som siden linker til med »Søg ind her«. Fristen er 2 uger før opstart. Næste studiestart, både med tilstedeværelse og online: 18. januar 2027 og 9. august 2027.",
+      "accessUrl": "https://martec.dk/uddannelser/fiskeskipper-af-3-grad/",
+      "sources": [
+        {
+          "url": "https://martec.dk/uddannelser/fiskeskipper-af-3-grad/",
+          "title": "Fiskeskipper 3. grad – MARTEC",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Du kan starte på uddannelsen, når du besidder det ”blå bevis”, der udstedes, når du har gennemført fiskeriets grunduddannelse.",
+            "mindst 24 måneders effektiv fartstid (sejltid) på fiskeskibe over 12 meter",
+            "24 mdr. effektiv sejltid i fiskeskibe større end 12 meter",
+            "Grundlæggende søsikkerhedsbevis",
+            "Gyldigt sundhedsbevis",
+            "Næste studiestart Med tilstedeværelse 18. januar 2027 og 9. august 2027",
+            "Ansøgningsfrist 2 uger før opstart",
+            "Varighed: 0,5 år",
+            "styrmand og senere som skipper på fiskefartøjer op til 45 meter i nærfart",
+            "Når du har optjent 12 måneders effektiv fartstid (sejltid) som styrmand, kan du søge om dit næringsbrev",
+            "Kurserne ligger typisk i sidste halvdel af et semester.",
+            "SU under uddannelsen"
+          ]
+        },
+        {
+          "url": "https://martec.dk/uddannelser/fiskeskipper/",
+          "title": "Fiskeskipper – MARTEC",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "fiskeskipper af 1. grad (yderligere 12 måneders uddannelse)",
+            "kan du få lavet en realkompetencevurdering med henblik på at blive optaget"
+          ]
+        },
+        {
+          "url": "https://martec.dk/uddannelser/fiskeskipper-af-3-grad/faq/",
+          "title": "Fiskeskipper af 3. grad, FAQ – MARTEC",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Ja, man skal altid kunne dokumentere sin fartstid – enten i form af udfyldt søfartsbog eller på fartstidserklæringer."
+          ]
+        }
+      ],
+      "notes": "Næringsbrevet som fiskeskipper af 3. grad kræver først 12 måneders effektiv sejltid som styrmand efter uddannelsen. Siden angiver SU under uddannelsen; eventuel betaling for uddannelsen er ikke oplyst på de læste sider. Uddannelsen er ikke en fiskerilicens eller en kvote.",
+      "metaTitle": "Fiskeskipper i Skagen eller online: MARTEC",
+      "metaDescription": "Uddannelsen til fiskeskipper på MARTEC: adgangskrav, varighed, studiestart, onlineforløb, ansøgning og hvad beviset giver ret til."
     }
   ],
   "news": [],
   "limitations": [
     "Det er ikke dokumenteret, om eller hvordan en godkendelse eller miljøtilladelse til akvakultur kan overdrages til en ny ejer.",
-    "Uddannelse og rådgivning til erhvervsfiskeri og akvakultur er ikke dokumenteret endnu.",
+    "Rådgivning til erhvervsfiskeri og akvakultur og uddannelse til akvakultur er ikke dokumenteret endnu.",
     "Det er ikke dokumenteret, hvor mange midler der i dag er tilbage i ordningen til yngre fiskeres førstegangsetablering. Andre støtteformer er ikke kontrolleret."
   ],
   "metaTitle": "Danmark: overtag fiskeri, fiskefartøj eller akvakultur",
