@@ -5,7 +5,7 @@
     "country": "HU"
   },
   "language": "hu",
-  "updatedOn": "2026-12-23",
+  "updatedOn": "2026-12-26",
   "context": ["A horgászat és a rekreációs halászat nem tartozik a vizsgálat körébe."],
   "portals": [
     {
@@ -97,6 +97,11 @@
       "date": "2026-12-23",
       "by": "CLAUDE (claude-sonnet-5-6)",
       "summary": "A halgazdálkodási törvény és a pályázati portál első olvasása."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Halászati és akvakultúra-képzést kerestünk. Semmi nem került be; ez nem jelenti, hogy nincs kínálat."
     }
   ]
 }
