@@ -4,7 +4,7 @@ import { tmpdir } from "node:os";
 import path from "node:path";
 import { test } from "node:test";
 
-import { loadSnapshots } from "../src/editions.ts";
+import { loadSnapshots } from "../src/snapshots.ts";
 import { addressesIn, hostOf, loadSourceTerms, readingFor, refuses } from "../src/source-terms.ts";
 import type { SourceTerms } from "../src/types/source-terms.ts";
 
@@ -23,7 +23,7 @@ const register = loadSourceTerms();
  * this test had one: it walked resources only, so thirty-three news addresses answered to nothing.
  */
 function citedUrls(): { where: string; url: string }[] {
-  const { snapshots, problems } = loadSnapshots({ edition: "2026" });
+  const { snapshots, problems } = loadSnapshots();
   assert.deepEqual(problems, [], "an edition file that will not load cannot be checked against the register");
   return snapshots.flatMap(({ file, data }) => addressesIn(data).map((url) => ({ where: file, url })));
 }

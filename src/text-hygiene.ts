@@ -1,5 +1,5 @@
 /**
- * Faults in the strings of an edition file or a research brief that the schema cannot see and that
+ * Faults in the strings of a data file or a research brief that the schema cannot see and that
  * drafts really carried: a stray control character, text decoded with the wrong encoding, markup or a
  * placeholder left in, a tracking link, and a sentence written in a language other than the
  * territory's.
@@ -156,7 +156,7 @@ const NOT_OWN_WORDS = /https?:\/\/\S+|\S+\/\S*|«[^»]*»|“[^”]*”|„[^“
 const NAME_PARTICLE = /(?<=\p{Lu}[\p{L}-]*[,;:]?\s)\p{Ll}{1,4}(?=\s\p{Lu})/gu;
 
 /**
- * Every problem in `data` — a parsed edition file or brief — whose prose is written in `language`,
+ * Every problem in `data` — a parsed data file or brief — whose prose is written in `language`,
  * each as "<JSON pointer>: <what is wrong>".
  */
 export function textProblems(data: unknown, language: string): string[] {

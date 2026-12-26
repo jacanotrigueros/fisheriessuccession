@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "regional-snapshot",
+  "country": "CY",
+  "region": "pafos",
+  "officialName": "Πάφος",
+  "published": "2026-12-22",
+  "summary": "Δεν έχουν διαβαστεί ακόμη πηγές ειδικά για την περιοχή (Πάφος). Δείτε τις πληροφορίες για όλη την Κύπρο.",
+  "coverage": {
+    "status": "NOT_STARTED",
+    "note": "Δεν έγινε έρευνα για αυτή την περιοχή.",
+    "methods": []
+  },
+  "metadata": {
+    "language": "el",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "catalogue",
+        "tool": "OTHER",
+        "model": "Territorial catalogue",
+        "promptVersion": "1.0.0"
+      }
+    ]
+  },
+  "resources": [],
+  "news": [],
+  "limitations": []
+}

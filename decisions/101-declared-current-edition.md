@@ -1,6 +1,6 @@
 # 101 · The edition the site shows is declared, not the newest folder · 2026-12-22
 
-**Status:** accepted for the pull request that prepares the 2027 edition; the founder merges it.
+**Status:** superseded by `102`.
 
 ## Context
 

@@ -3,6 +3,22 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
+## 1.14.0 — 2026-12-26
+
+- `npm run check:figure-years` says which cited Eurostat figures have a newer year.
+
+- A ledger of published figures makes the tests fail if a reading disappears from the data, hand edits included.
+- Add short questions, each answered by a record, for taking over in fishing and aquaculture in the 24 countries that had none.
+
+- Figures of a country and of a record keep their earlier readings in `history`; a newer one no longer overwrites them.
+
+- Keep one set of data, corrected over time, instead of yearly editions: files are at `data/`, and the open data at
+  `/data/<code>.json` (schema version 2). The `/data/2026/` addresses are no longer built.
+- A resource keeps its calls as a history. Each call has a stable `id` and the day it was read (`consultedOn`), and can
+  carry its own amounts and conditions; a recorded call is never dropped.
+- A source can say where in the page a fact was found, and a resource where its next call is announced. That page is
+  watched.
+
 ## 1.13.2 — 2026-12-24
 
 - Say that the 2026 Basque first vessel call is closed, give both closing dates and the 40 % rate.

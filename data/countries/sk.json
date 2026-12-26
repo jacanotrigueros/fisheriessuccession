@@ -1,0 +1,168 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "country-snapshot",
+  "country": "SK",
+  "officialName": "Slovensko",
+  "published": "2026-12-23",
+  "summary": "Čo slovenské úradné zdroje uvádzajú o prevode rybárskeho práva, hospodárskom chove rýb a programe pre akvakultúru.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "Dňa 23. decembra 2026 bol čítaný zákon o rybárstve na Slov-Lex a stránky ministerstva pôdohospodárstva o Programe rybné hospodárstvo. Vykonávacie vyhlášky, dedenie, vzdelávanie a poradenstvo neboli skúmané.",
+    "methods": [
+      {
+        "method": "KNOWN_SOURCE",
+        "detail": "https://static.slov-lex.sk/static/SK/ZZ/2018/216/20220101.html"
+      },
+      {
+        "method": "KNOWN_SOURCE",
+        "detail": "https://www.mpsr.sk/aktualne/europska-komisia-schvalila-program-rybne-hospodarstvo-sr-2021-2027/18613/"
+      },
+      {
+        "method": "KNOWN_SOURCE",
+        "detail": "https://www.mpsr.sk/rozvoj-vidieka-a-priame-platby-rybne-hospodarstvo/aktualne-vyzvy/47-43-1684"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "sk",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "claude-sk",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-23",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "sk-zakaz-prevodu-rybarskeho-prava",
+      "generatorId": "claude-sk",
+      "name": "Pridelený výkon rybárskeho práva sa nesmie previesť",
+      "metaTitle": "Slovensko: zákaz prevodu prideleného výkonu rybárskeho práva",
+      "metaDescription": "Pridelený výkon rybárskeho práva ani jeho časti sa nesmú previesť; v revíri sa prideľuje len jednému užívateľovi.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministerstvo životného prostredia",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Prevod prideleného výkonu rybárskeho práva alebo jeho častí sa zakazuje. Výkon rybárskeho práva v rybárskom revíri možno prideliť len jednému užívateľovi a pridelenie je bezplatné.",
+      "whoCanUseIt": "Zákon určuje, komu sa výkon rybárskeho práva prideľuje, napríklad Slovenskému rybárskemu zväzu vo vodných tokoch.",
+      "howToAccess": "Overte si v zákone, ktorý postup prideľovania výkonu rybárskeho práva sa na váš revír vzťahuje.",
+      "accessUrl": "https://static.slov-lex.sk/static/SK/ZZ/2018/216/20220101.html",
+      "languages": ["sk"],
+      "calls": [],
+      "notes": "Prevzatie podniku, pozemku alebo zariadenia neprevádza výkon rybárskeho práva. Neskoršie časové znenie zákona sme neanalyzovali.",
+      "sources": [
+        {
+          "url": "https://static.slov-lex.sk/static/SK/ZZ/2018/216/20220101.html",
+          "title": "Zákon č. 216/2018 Z. z. o rybárstve - Slov-Lex",
+          "consultedOn": "2026-12-23",
+          "quotes": [
+            "Pridelenie výkonu rybárskeho práva v rybárskom revíri je možné len jednému užívateľovi. Pridelenie výkonu rybárskeho práva je bezplatné.",
+            "Prevod prideleného výkonu rybárskeho práva alebo jeho častí sa zakazuje.",
+            "Slovenskému rybárskemu zväzu výkon rybárskeho práva vo vodných tokoch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sk-hospodarsky-chov-ryb-mala-vodna-nadrz",
+      "generatorId": "claude-sk",
+      "name": "Hospodársky chov rýb v malej vodnej nádrži",
+      "metaTitle": "Slovensko: chov rýb v malej vodnej nádrži",
+      "metaDescription": "Zákon umožňuje vyradiť malú vodnú nádrž osobitne vhodnú na chov rýb z rybárskeho revíru na účel hospodárskeho chovu rýb.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministerstvo životného prostredia",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Zákon umožňuje rozhodnúť o vyradení malej vodnej nádrže osobitne vhodnej na chov rýb z rybárskeho revíru na účel hospodárskeho chovu rýb. Medzi citované doklady patrí nájomná zmluva preukazujúca právo užívania väčšinovej výmery pozemkov pod vodnou plochou na hospodársky chov rýb, preukázanie odbornej spôsobilosti žiadateľa a doklad o zabezpečení veterinárneho dohľadu.",
+      "whoCanUseIt": "Žiadatelia, ktorí preukážu odbornú spôsobilosť a splnia ďalšie zákonné požiadavky.",
+      "howToAccess": "V zákone si overte postup podania žiadosti, príslušný orgán a požadované doklady.",
+      "accessUrl": "https://static.slov-lex.sk/static/SK/ZZ/2018/216/20220101.html",
+      "languages": ["sk"],
+      "calls": [],
+      "notes": "Vlastníctvo alebo nájom pozemku samo osebe nedáva oprávnenie na hospodársky chov.",
+      "sources": [
+        {
+          "url": "https://static.slov-lex.sk/static/SK/ZZ/2018/216/20220101.html",
+          "title": "Zákon č. 216/2018 Z. z. o rybárstve - Slov-Lex",
+          "consultedOn": "2026-12-23",
+          "quotes": [
+            "rozhodnúť o vyradení malej vodnej nádrže osobitne vhodnej na chov rýb z rybárskeho revíru, z dôvodu jej využitia na hospodársky chov rýb",
+            "nájomnú zmluvu, ktorou sa preukáže právo užívania k väčšinovej výmere pozemkov pod vodnou plochou na hospodársky chov rýb",
+            "preukázanie odbornej spôsobilosti žiadateľa",
+            "o zabezpečení veterinárneho dohľadu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sk-program-rybne-hospodarstvo",
+      "generatorId": "claude-sk",
+      "name": "Program rybné hospodárstvo SR 2021 – 2027",
+      "metaTitle": "Slovensko: Program rybné hospodárstvo 2021–2027",
+      "metaDescription": "Program čerpania prostriedkov z fondu ENRAF zameraný na sladkovodnú akvakultúru.",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministerstvo pôdohospodárstva a rozvoja vidieka SR",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Program je nástrojom čerpania prostriedkov Európskeho námorného, rybolovného a akvakultúrneho fondu a je zameraný na sladkovodnú akvakultúru. V prameni je uvedená výzva PRH-MPRV-005-2026-DV-ENRAF.",
+      "whoCanUseIt": "Podmienky oprávnenosti si overte v príslušnej výzve.",
+      "howToAccess": "Pozrite si aktuálne výzvy na stránke ministerstva a ich podmienky.",
+      "accessUrl": "https://www.mpsr.sk/rozvoj-vidieka-a-priame-platby-rybne-hospodarstvo/aktualne-vyzvy/47-43-1684",
+      "languages": ["sk"],
+      "calls": [],
+      "notes": "Program sám neznamená, že je práve otvorená výzva pre vás.",
+      "sources": [
+        {
+          "url": "https://www.mpsr.sk/aktualne/europska-komisia-schvalila-program-rybne-hospodarstvo-sr-2021-2027/18613/",
+          "title": "Európska komisia schválila Program rybné hospodárstvo SR 2021-2027 - MPRV SR",
+          "consultedOn": "2026-12-23",
+          "quotes": [
+            "PRH SR 2021 – 2027 je nástrojom čerpania prostriedkov z Európskeho námorného, rybolovného a akvakultúrneho fondu",
+            "zameraný na odvetvie sladkovodnej akvakultúry"
+          ]
+        },
+        {
+          "url": "https://www.mpsr.sk/rozvoj-vidieka-a-priame-platby-rybne-hospodarstvo/aktualne-vyzvy/47-43-1684",
+          "title": "Aktuálne výzvy, rybné hospodárstvo - MPRV SR",
+          "consultedOn": "2026-12-23",
+          "quotes": ["Výzva PRH-MPRV-005-2026-DV-ENRAF"]
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "limitations": [
+    "Nie je doložené, čo sa s oprávneniami deje pri dedení.",
+    "Podmienky jednotlivých výziev programu neboli analyzované.",
+    "Poradenské služby pre prevzatie hospodárstva nie sú doložené."
+  ],
+  "metaTitle": "Slovensko: rybárske právo a chov rýb",
+  "metaDescription": "Prevod rybárskeho práva, hospodársky chov rýb a program pre akvakultúru na Slovensku podľa úradných zdrojov.",
+  "countryContext": {
+    "consultedOn": "2026-12-23",
+    "aquaculture": {
+      "year": 2024,
+      "tonnes": 2569,
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_aq2a?lang=en&time=2024&unit=TLW&fishreg=0&species=F00&aquaenv=TOTAL&aquameth=TOTAL&geo=SK",
+      "europe": {
+        "year": 2024,
+        "tonnes": 1009334,
+        "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fish_aq2a?lang=en&time=2024&unit=TLW&fishreg=0&species=F00&aquaenv=TOTAL&aquameth=TOTAL&geo=EU27_2020",
+        "flag": "IMPUTED"
+      }
+    }
+  }
+}

@@ -1,0 +1,313 @@
+{
+  "schemaVersion": "1.0.0",
+  "schemaId": "regional-snapshot",
+  "country": "ES",
+  "region": "galicia",
+  "officialName": "Galicia",
+  "published": "2026-12-23",
+  "summary": "Este directorio recoge, para Galicia, qué pasa con el permiso de explotación cuando un barco cambia de dueño, la transmisión de una batea, el permiso de marisqueo a pie, la ayuda a la primera compra de un barco y la formación náutico-pesquera. El traslado de un permiso a otro barco y los derechos de flota se deben comprobar por separado.",
+  "coverage": {
+    "status": "PARTIAL",
+    "note": "Se leyeron las páginas de formación de la Consellería do Mar el 11 de noviembre de 2026, la orden de la ayuda a la primera compra de un barco el 4 de diciembre y la ley de pesca de Galicia y las órdenes sobre bateas y marisqueo a pie el 15 de diciembre. No se enlazan los trámites de la sede electrónica ni se revisaron los derechos de flota. El 22 de diciembre de 2026 se leyeron en el BOE normas sobre quién puede continuar la actividad.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://mar.xunta.gal/es/formacion"
+      },
+      {
+        "method": "OFFICIAL_GAZETTE",
+        "detail": "https://fempa.xunta.gal/sites/default/files/axudas/AnuncioG0427-111225-0001_es.pdf"
+      },
+      {
+        "method": "OFFICIAL_GAZETTE",
+        "detail": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-805"
+      },
+      {
+        "method": "OFFICIAL_GAZETTE",
+        "detail": "https://www.xunta.gal/dog/Publicados/1999/19990702/AnuncioC7E6_es.html"
+      },
+      {
+        "method": "OFFICIAL_GAZETTE",
+        "detail": "https://www.xunta.gal/dog/Publicados/2011/20110728/AnuncioCA06-210711-4694_es.html"
+      }
+    ]
+  },
+  "metadata": {
+    "language": "es",
+    "sourcePolicy": "PUBLIC_SOURCES_ONLY",
+    "generatedBy": [
+      {
+        "id": "claude-1",
+        "tool": "CLAUDE",
+        "model": "claude-opus-5-5",
+        "processedAt": "2026-11-14",
+        "promptVersion": "1.0.0"
+      },
+      {
+        "id": "claude-2",
+        "tool": "CLAUDE",
+        "model": "claude-opus-5-5",
+        "processedAt": "2026-12-04",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-2026-12",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.5",
+        "processedAt": "2026-12-15",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-2026-12-22",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-22",
+        "promptVersion": "1.1.0"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "galicia-formacion-nautico-pesquera",
+      "generatorId": "claude-1",
+      "name": "Formación náutico-pesquera de la Consellería do Mar",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Consellería do Mar, Xunta de Galicia",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Cursos y exámenes para los títulos náutico-pesqueros, como marinero pescador, patrón local de pesca, patrón costero polivalente o capitán de pesca, en el Instituto Politécnico Marítimo Pesqueiro do Atlántico de Vigo, el Instituto Galego de Formación en Acuicultura de Illa de Arousa y las escuelas náutico-pesqueras de Ferrol y Ribeira. Hay cursos de marinero pescador en teleformación.",
+      "howToAccess": "Cada curso tiene su convocatoria. Con una convocatoria activa, se pide plaza en la prematrícula del portal de formación; hay que registrarse antes.",
+      "accessUrl": "https://mar.xunta.gal/es/formacion/centros-de-ensenanza",
+      "trainingFormats": ["IN_PERSON", "ONLINE"],
+      "languages": ["gl", "es"],
+      "sources": [
+        {
+          "url": "https://mar.xunta.gal/es/formacion/centros-de-ensenanza",
+          "title": "Formación — Centros de enseñanza (Consellería do Mar)",
+          "consultedOn": "2026-11-11",
+          "quotes": [
+            "Instituto Politécnico Marítimo Pesqueiro do Atlántico de Vigo",
+            "Instituto Galego de Formación en Acuicultura da Illa de Arousa",
+            "Escola oficial Náutico Pesqueira de Ferrol",
+            "Escola oficial Náutico Pesqueira de Ribeira"
+          ]
+        },
+        {
+          "url": "https://mar.xunta.gal/es/formacion/informacion-del-alumnado",
+          "title": "Formación — Información del alumnado (Consellería do Mar)",
+          "consultedOn": "2026-11-11",
+          "quotes": [
+            "Titulacións naútico-pesqueiras",
+            "Patrón/patroa local de pesca (Sección ponte e común)",
+            "Patrón/patroa costeiro/a polivalente (Sección ponte)",
+            "Capitán/á de pesca"
+          ]
+        },
+        {
+          "url": "https://mar.xunta.gal/es/formacion/informacion-del-alumnado/teleformacion",
+          "title": "Formación — Teleformación (Consellería do Mar)",
+          "consultedOn": "2026-11-11",
+          "quotes": [
+            "RESOLUCIÓN do 12 de agosto de 2026 da Dirección Xeral de Desenvolvemento Pesqueiro pola que se convoca un curso de mariñeiro/a pescador/a na modalidade de teleformación na escola oficial náutico pesqueira de Vigo",
+            "permítese solicitar praza (pre-inscrición) en calquera dos cursos cuxas convocatorias se atopen activas",
+            "É imprescindible que o alumno estea rexistrado antes de realizar ningún trámite."
+          ]
+        }
+      ],
+      "notes": "Las páginas de información del alumnado publican listas de personas admitidas y calificaciones; este directorio no enlaza ni reproduce esas listas.",
+      "metaTitle": "Cursos de marinero pescador y patrón en Galicia",
+      "metaDescription": "Cursos y exámenes de marinero pescador, patrón local de pesca, patrón costero polivalente y capitán de pesca en Galicia."
+    },
+    {
+      "id": "galicia-primera-adquisicion-buque",
+      "generatorId": "claude-2",
+      "name": "Ayuda a la primera compra de un barco de pesca (PE119A)",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Consellería do Mar, Xunta de Galicia",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Cubre el 40 % del coste de compra del primer barco de pesca. Se concede en concurrencia competitiva.",
+      "whoCanUseIt": "La convocatoria de 2026 pedía estar inscrito en un barco con puerto base en Galicia, no tener más de 40 años y haber trabajado al menos cinco años en la pesca o tener el título exigido para el barco.",
+      "howToAccess": "El plazo de 2026 está cerrado. La solicitud se presenta por medios electrónicos cuando hay una convocatoria abierta.",
+      "accessUrl": "https://fempa.xunta.gal/sites/default/files/axudas/AnuncioG0427-111225-0001_es.pdf",
+      "instrumentType": "GRANT",
+      "purposes": ["FIRST_ESTABLISHMENT"],
+      "calls": [
+        {
+          "id": "2026",
+          "name": "Convocatoria de 2026",
+          "state": "CLOSED",
+          "opens": "2026-01-06",
+          "closes": "2026-02-05",
+          "sourceUrl": "https://fempa.xunta.gal/sites/default/files/axudas/AnuncioG0427-111225-0001_es.pdf",
+          "consultedOn": "2026-12-04"
+        }
+      ],
+      "notes": "La ayuda no transmite el permiso de explotación del barco, que es un trámite aparte.",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://fempa.xunta.gal/sites/default/files/axudas/AnuncioG0427-111225-0001_es.pdf",
+          "title": "Orden de 10 de diciembre de 2025, ayudas para tripulantes de buques pesqueros (DOG núm. 2)",
+          "consultedOn": "2026-12-04",
+          "quotes": [
+            "código de procedimiento PE119A",
+            "Las ayudas tendrán como finalidad la primera adquisición de un buque de pesca",
+            "La ayuda será el 40 % de dicho coste",
+            "en régimen de concurrencia competitiva",
+            "Estar inscrita en un buque con puerto base en Galicia",
+            "No tener más de 40 años de edad en el momento de presentar la solicitud de ayuda",
+            "Haber trabajado, por lo menos, cinco años como pescadora o tener la titulación",
+            "Se entenderá como último día del plazo el correspondiente al mismo ordinal del día de la publicación",
+            "las solicitudes se presentarán obligatoriamente por medios electrónicos",
+            "cofinanciadas con el Fondo Europeo Marítimo, de Pesca y de Acuicultura (FEMPA)"
+          ]
+        }
+      ],
+      "metaTitle": "Ayuda para el primer barco de pesca en Galicia (PE119A)",
+      "metaDescription": "Ayuda de la Xunta de Galicia para comprar el primer barco de pesca. El plazo de 2026 está cerrado.",
+      "implements": [
+        {
+          "resourceId": "eu-emfaf-first-vessel-acquisition",
+          "named": "FEMPA",
+          "sourceUrl": "https://fempa.xunta.gal/sites/default/files/axudas/AnuncioG0427-111225-0001_es.pdf"
+        }
+      ]
+    },
+    {
+      "id": "galicia-permiso-explotacion-cambio-barco",
+      "generatorId": "claude-2026-12-22",
+      "name": "Permiso de explotación cuando un barco cambia de dueño",
+      "metaTitle": "Galicia: permiso de explotación al cambiar de dueño un barco",
+      "metaDescription": "En Galicia el permiso de explotación solo pasa a otra persona junto con el barco y con conformidad previa de la Xunta.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Xunta de Galicia",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "La ley exige un permiso de explotación para la pesca marítima profesional. Solo se transmite a otra persona junto con el barco y con la conformidad previa de la consejería competente en pesca. Si el barco mantiene su puerto base en Galicia, cambiar de dueño necesita además la autorización previa de la consejería. También puede pasar a un barco nuevo que sustituya al anterior. No se exige a los barcos que faenan exclusivamente en aguas exteriores.",
+      "whoCanUseIt": "Barcos de pesca sujetos al permiso gallego. No se exige a los que faenan exclusivamente en aguas exteriores.",
+      "howToAccess": "Cuando cambian los datos del permiso, hay que pedir otro nuevo.",
+      "accessUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-805",
+      "notes": "Comprar el barco no traslada por sí solo el permiso. El permiso vale durante la vida útil del barco mientras cumpla las condiciones de navegabilidad y seguridad.",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-805",
+          "title": "Ley 11/2008, de 3 de diciembre, de pesca de Galicia (texto consolidado)",
+          "consultedOn": "2026-12-23",
+          "quotes": [
+            "El permiso de explotación será intransferible a terceros, salvo que se haga conjuntamente con la transferencia del buque y previa conformidad de la consejería competente en materia de pesca.",
+            "siempre que este mantenga como base un puerto de la Comunidad Autónoma de Galicia, será preceptiva la previa autorización de la consejería competente en materia de pesca",
+            "quedan excepcionados de esta obligación los buques que faenen exclusivamente en aguas exteriores",
+            "podrá transferirse el permiso de explotación a un nuevo buque siempre que sustituya al anterior",
+            "Este tendrá validez durante la vida útil del buque",
+            "la variación de los datos que constan en el permiso de explotación implicará la solicitud de un nuevo permiso"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "galicia-transmision-bateas",
+      "generatorId": "claude-2026-12",
+      "name": "Transmisión de la concesión de una batea",
+      "metaTitle": "Galicia: transmitir una batea por herencia o en vida",
+      "metaDescription": "Plazos y requisitos para heredar o traspasar la concesión de una batea en Galicia, con autorización de la Xunta.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Xunta de Galicia",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "La concesión de una batea se puede transmitir por herencia o en vida, con autorización de la Xunta. Las concesiones en la zona marítima duran diez años y se pueden prorrogar de diez en diez hasta cincuenta, a petición de quien las tiene.",
+      "whoCanUseIt": "En una herencia, los causahabientes de la persona titular fallecida. En vida lo pide quien tiene la batea, y quien la adquiere debe acreditar que se dedica profesionalmente a la acuicultura o que tiene medios suficientes, y que pertenece a una asociación del sector.",
+      "howToAccess": "En una herencia hay tres meses desde el fallecimiento para comunicarlo y un año como máximo para declarar que se quiere continuar. En vida se pide la autorización y, una vez publicada, hay un mes para presentar el documento notarial y el justificante del impuesto.",
+      "accessUrl": "https://www.xunta.gal/dog/Publicados/1999/19990702/AnuncioC7E6_es.html",
+      "notes": "Si no han pasado cinco años desde el otorgamiento, la transmisión en vida exige además acreditar que la persona titular no puede seguir, por enfermedad, jubilación u otra razón semejante. La orden es de 1999: confirma con la Consellería do Mar dónde y cómo se presenta la solicitud.",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://www.xunta.gal/dog/Publicados/1999/19990702/AnuncioC7E6_es.html",
+          "title": "Orden de 15 de junio de 1999, sobre la transmisión de la titularidad de las concesiones de los viveros de cultivos marinos",
+          "consultedOn": "2026-12-15",
+          "quotes": [
+            "sus causahabientes se lo comunicarán a la Administración en el plazo de tres meses a partir del hecho causante de la sucesión",
+            "en el plazo máximo de un año contabilizado desde la fecha del fallecimiento",
+            "Acreditación de que el adquiriente se dedica profesionalmente a la acuicultura o que posee medios adecuados y suficientes para la explotación de la batea.",
+            "Acreditación de que el adquiriente se encuentra integrado en una asociación del sector."
+          ]
+        },
+        {
+          "url": "https://www.xunta.gal/dog/Publicados/1999/19990803/AnuncioDDCA_es.html",
+          "title": "Corrección de errores de la Orden de 15 de junio de 1999",
+          "consultedOn": "2026-12-22",
+          "quotes": ["donde dice: «batea», debe decir: «vivero»"]
+        },
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-805",
+          "title": "Ley 11/2008, de 3 de diciembre, de pesca de Galicia (texto consolidado)",
+          "consultedOn": "2026-12-15",
+          "quotes": [
+            "Se permite la transmisión mortis causa de las concesiones.",
+            "Las concesiones se otorgarán por un periodo de diez años, prorrogables por periodos de diez, hasta un máximo de cincuenta años, a petición de la persona concesionaria."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "galicia-permiso-marisqueo-pie",
+      "generatorId": "claude-2026-12",
+      "name": "Permiso de marisqueo a pie",
+      "metaTitle": "Galicia: el permiso de marisqueo a pie no se transmite",
+      "metaDescription": "Permiso individual e intransferible para mariscar a pie en Galicia: dura un año y exige cualificación profesional.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Xunta de Galicia",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "El permiso habilita a una persona para mariscar a pie, o recoger algas y poliquetos, en la zona marítimo-terrestre. Es individual e intransferible, dura un año y se renueva.",
+      "whoCanUseIt": "Personas físicas con la cualificación profesional correspondiente. Para que el permiso tenga efecto hay que afiliarse al régimen especial de la Seguridad Social de los trabajadores del mar.",
+      "howToAccess": "La jefatura territorial de la Consellería do Mar puede abrir un proceso de selección cuando hay planes de gestión aprobados. Puede reservar hasta el 10 % de las plazas para jóvenes y personas en riesgo de exclusión social.",
+      "accessUrl": "https://www.xunta.gal/dog/Publicados/2011/20110728/AnuncioCA06-210711-4694_es.html",
+      "notes": "El permiso no pasa a otra persona: quien quiera continuar la actividad necesita obtener el suyo.",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-805",
+          "title": "Ley 11/2008, de 3 de diciembre, de pesca de Galicia (texto consolidado)",
+          "consultedOn": "2026-12-15",
+          "quotes": [
+            "El permiso de explotación para el marisqueo a pie será expedido a nombre de una persona física a título individual e intransferible.",
+            "Para su obtención se requerirá tener la cualificación profesional correspondiente."
+          ]
+        },
+        {
+          "url": "https://www.xunta.gal/dog/Publicados/2011/20110728/AnuncioCA06-210711-4694_es.html",
+          "title": "Orden de 15 de julio de 2011, por la que se regula el permiso de explotación para el marisqueo a pie",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "La eficacia del permiso de explotación está condicionada a que la persona titular se afilie al régimen especial de la Seguridad Social de los trabajadores del mar.",
+            "hasta un máximo del 10% de las plazas ofertadas, con el fin de promover la incorporación de jóvenes al sector",
+            "una vez aprobados los planes de gestión para la extracción de moluscos, recursos específicos y algas, la jefatura territorial"
+          ]
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "limitations": [
+    "No se sabe qué órgano expide los títulos ni quién emite la hoja de asiento de inscripción marítima.",
+    "No se revisaron las cofradías, las cuotas y censos de flota ni las concesiones de acuicultura en tierra."
+  ]
+}

@@ -46,7 +46,7 @@ export function loadSourceTerms(registerPath = SOURCE_TERMS_PATH): SourceTerms {
  * on the same pages, so thirty-three addresses answered to nothing while the commit that opened the
  * hole said they were being walked. One function now, so a caller cannot walk half of them.
  */
-/** The shape this reads, named rather than asserted: every place an edition file puts an address. */
+/** The shape this reads, named rather than asserted: every place a data file puts an address. */
 type Addressed = {
   resources?: readonly { accessUrl?: string; sources?: readonly { url?: string }[]; calls?: readonly { sourceUrl?: string }[] }[];
   news?: readonly { sources?: readonly { url?: string }[] }[];

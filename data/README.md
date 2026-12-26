@@ -16,3 +16,6 @@ Lawful links, mentions, unprotected facts and uses allowed by a licence or law
 remain unaffected. No extra restrictions are added to the project’s CC BY material.
 
 Machine-readable fields and source quotations are unchanged by this clarification.
+
+`insights/` holds the European aquatic indicators, one file that always shows the latest figures. Before a figure
+is replaced, the earlier one goes to a `history` list in that file with the day it was read.

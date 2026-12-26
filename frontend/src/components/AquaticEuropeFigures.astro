@@ -5,8 +5,7 @@
  * independent datasets kept in separate columns; none of them measures legal access or verified succession.
  */
 import { Icon } from "astro-icon/components";
-import indicators from "../../../data/insights/european-aquatic-2024.json";
-import { currentEdition } from "../lib/corpus.ts";
+import indicators from "../../../data/insights/european-aquatic.json";
 import { ICON } from "../lib/icons.ts";
 import Fold from "./Fold.astro";
 
@@ -17,7 +16,11 @@ const locale = es ? "es-ES" : "en-GB";
 const format = (value: number) => new Intl.NumberFormat(locale).format(value);
 const percent = (value: number) =>
   `${new Intl.NumberFormat(locale, { minimumFractionDigits: 1, maximumFractionDigits: 1 }).format(value)} %`;
-const { memberStates, sources } = indicators;
+const { memberStates, sources, headline, consultedOn } = indicators;
+const millions = new Intl.NumberFormat(locale, { minimumFractionDigits: 1, maximumFractionDigits: 1 }).format(
+  headline.aquacultureTonnesApprox / 1_000_000,
+);
+const checkedOn = new Intl.DateTimeFormat(locale, { dateStyle: "long", timeZone: "UTC" }).format(new Date(consultedOn));
 const countries = memberStates.countries.toSorted((a, b) => (es ? a.nameEs : a.nameEn).localeCompare(es ? b.nameEs : b.nameEn, locale));
 const noFleet = es ? "Sin flota marítima" : "No sea fleet";
 const notReported = es ? "No declarado" : "Not reported";
@@ -28,38 +31,47 @@ const flagMark: Record<string, string> = {
 };
 const figures = [
   {
-    value: es ? "≈1,0 M t" : "≈1.0 Mt",
-    label: es ? "Acuicultura europea, 2024" : "EU aquaculture output, 2024",
+    value: es ? `≈${millions} M t` : `≈${millions} Mt`,
+    label: es ? `Acuicultura europea, ${sources.aquaculture.year}` : `EU aquaculture output, ${sources.aquaculture.year}`,
     source: sources.aquaculture,
   },
   {
     value: format(indicators.headline.fishingVessels),
-    label: es ? "Buques pesqueros UE, 2024" : "EU fishing vessels, 2024",
+    label: es ? `Buques pesqueros UE, ${sources.fleet.year}` : `EU fishing vessels, ${sources.fleet.year}`,
     source: sources.fleet,
   },
   {
-    value: es ? "≈13.000" : "≈13,000",
-    label: es ? "Empresas acuícolas, estimación 2024" : "Aquaculture businesses, 2024 estimate",
+    value: `≈${format(headline.aquacultureEnterprisesApprox)}`,
+    label: es
+      ? `Empresas acuícolas, estimación ${sources.enterprises.year}`
+      : `Aquaculture businesses, ${sources.enterprises.year} estimate`,
     source: sources.enterprises,
   },
   {
-    value: "26 %",
-    label: es ? "Pescadores menores de 40 años, 2023" : "Fishers under age 40, 2023",
+    value: `${headline.fishersUnder40Percent} %`,
+    label: es ? `Pescadores menores de 40 años, ${sources.youngFishers.year}` : `Fishers under age 40, ${sources.youngFishers.year}`,
     source: sources.youngFishers,
   },
 ];
 const columns = [
-  { label: es ? "65 años o más" : "Aged 65 or over", detail: es ? "trabajadores de la flota, 2023" : "fleet workers, 2023" },
-  { label: es ? "Menores de 40" : "Under 40", detail: es ? "trabajadores de la flota, 2023" : "fleet workers, 2023" },
-  { label: es ? "Buques pesqueros" : "Fishing vessels", detail: "2025" },
-  { label: es ? "Acuicultura" : "Aquaculture", detail: es ? "toneladas, 2024" : "tonnes, 2024" },
+  {
+    label: es ? "65 años o más" : "Aged 65 or over",
+    detail: es ? `trabajadores de la flota, ${memberStates.workforceYear}` : `fleet workers, ${memberStates.workforceYear}`,
+  },
+  {
+    label: es ? "Menores de 40" : "Under 40",
+    detail: es ? `trabajadores de la flota, ${memberStates.workforceYear}` : `fleet workers, ${memberStates.workforceYear}`,
+  },
+  { label: es ? "Buques pesqueros" : "Fishing vessels", detail: String(memberStates.fleetYear) },
+  {
+    label: es ? "Acuicultura" : "Aquaculture",
+    detail: es ? `toneladas, ${memberStates.aquacultureYear}` : `tonnes, ${memberStates.aquacultureYear}`,
+  },
 ];
 const europe = memberStates.europe;
 /** A member state this site covers links to its own page; the others are plain names. */
 const covered = new Set(
-  Object.keys(import.meta.glob("../../../data/editions/*/countries/*.json"))
-    .filter((file) => file.includes(`/editions/${currentEdition}/countries/`))
-    .map((file) => file.replace(/^.*\/(\w+)\.json$/u, "$1").toUpperCase()),
+  Object.keys(import.meta.glob("../../../data/countries/*.json")).map((file) => file.replace(/^.*\/(\w+)\.json$/u, "$1").toUpperCase()),
 );
 const noValue = (label: string) => `<span aria-hidden="true">—</span><span class="sr-only">${label}</span>`;
 ---
@@ -183,8 +195,8 @@ const noValue = (label: string) => `<span aria-hidden="true">—</span><span cla
         </li>
         <li>
           {es
-            ? "Buques de la UE: suma de las cifras nacionales de 2025; Eurostat no publica un total europeo para ese año."
-            : "EU vessels: sum of the 2025 national figures; Eurostat publishes no European total for that year."}
+            ? `Buques de la UE: suma de las cifras nacionales de ${memberStates.fleetYear}; Eurostat no publica un total europeo para ese año.`
+            : `EU vessels: sum of the ${memberStates.fleetYear} national figures; Eurostat publishes no European total for that year.`}
         </li>
         <li>
           {es
@@ -203,8 +215,8 @@ const noValue = (label: string) => `<span aria-hidden="true">—</span><span cla
       </ul>
       <p class="mt-6 max-w-5xl text-muted">
         {es
-          ? "Las edades se refieren a trabajadores de la pesca, no a titulares de explotaciones acuícolas. No existe aquí una estadística comparable de edad de quienes gestionan piscifactorías o bateas. Datos consultados el 6 de diciembre de 2026."
-          : "The ages refer to people working in fisheries, not the owners or managers of aquaculture businesses. A comparable age series for fish farms and shellfish holdings is not established here. Sources checked on 6 December 2026."}
+          ? `Las edades se refieren a trabajadores de la pesca, no a titulares de explotaciones acuícolas. No existe aquí una estadística comparable de edad de quienes gestionan piscifactorías o bateas. Datos consultados el ${checkedOn}.`
+          : `The ages refer to people working in fisheries, not the owners or managers of aquaculture businesses. A comparable age series for fish farms and shellfish holdings is not established here. Sources checked on ${checkedOn}.`}
       </p>
       <script is:inline type="module" src="/sort.js" defer></script>
     </Fold>

@@ -1,8 +1,8 @@
 /**
- * The offline gate: `npm run validate [-- <year>]`.
+ * The offline gate: `npm run validate`.
  *
- * It checks the territorial catalogue, every edition file against its schema, the rules one file has to
- * satisfy on its own and the rules that span one edition, and then every research brief against its own
+ * It checks the territorial catalogue, every data file against its schema, the rules one file has to
+ * satisfy on its own and the rules that span the files, and then every research brief against its own
  * schema and against the editions it claims to have produced. Nothing here reaches the network, so it is
  * the check that runs before every commit; the live checks on sources and links are separate commands,
  * because a portal being down is not a reason to refuse a commit.
@@ -13,30 +13,27 @@
  * It says how many files it checked, so a run over nothing cannot read as a clean run.
  */
 import { checkBrief, listBriefFiles, loadBriefs, RESEARCH_DIR } from "./briefs.ts";
-import { continuityWarnings, diffEditions, writtenIn } from "./diff.ts";
-import { editionOf, EDITIONS_DIR, listEditionFiles, loadSnapshots, type LoadedSnapshot } from "./editions.ts";
+import { DATA_DIR, listSnapshotFiles, loadSnapshots } from "./snapshots.ts";
 import { damageInFile, damageInTree, type JsonDamage } from "./json-damage.ts";
 import { isEntryPoint, runMain } from "./paths.ts";
 import { checkPromptVersion, knownPromptVersions } from "./prompt-version.ts";
 import { addressesIn, loadSourceTerms, refuses } from "./source-terms.ts";
 import { loadTerritories, TERRITORIES_PATH } from "./territories.ts";
-import { checkEdition, checkSemantics, type Finding } from "./validate-edition.ts";
+import { checkAcrossFiles, checkSemantics, type Finding } from "./validate-snapshot.ts";
 
 export type ValidationResult = { files: number; briefs: number; errors: Finding[]; warnings: Finding[]; reviews: Finding[] };
-
-/** The edition a file belongs to is the year its path starts with, which `identityFromPath` enforces. */
 
 /** A brief is reported by its path in the repository, so a finding says which file to open. */
 const briefLabel = (file: string): string => `research/${file}`;
 
 /**
- * `editionsDir`, `researchDir`, `territoriesFile` and `today` default to the repository and the clock,
+ * `dataDir`, `researchDir`, `territoriesFile` and `today` default to the repository and the clock,
  * and are parameters so a test can run the whole gate over a fictional territory on a day of its choosing.
  */
-export function validateEditions(
-  options: { editionsDir?: string; researchDir?: string; territoriesFile?: string; edition?: string; today?: string } = {},
+export function validateData(
+  options: { dataDir?: string; researchDir?: string; territoriesFile?: string; today?: string } = {},
 ): ValidationResult {
-  const editionsDir = options.editionsDir ?? EDITIONS_DIR;
+  const dataDir = options.dataDir ?? DATA_DIR;
   const researchDir = options.researchDir ?? RESEARCH_DIR;
   const territoriesFile = options.territoriesFile ?? TERRITORIES_PATH;
   const today = options.today ?? new Date().toISOString().slice(0, 10);
@@ -52,11 +49,11 @@ export function validateEditions(
     const where = damage.line === undefined ? "" : ` (line ${damage.line})`;
     errors.push({ file: label, message: `[${damage.type}]${where} ${damage.message}` });
   };
-  for (const damage of damageInTree(editionsDir)) reportDamage(damage);
+  for (const damage of damageInTree(dataDir)) reportDamage(damage);
   for (const damage of damageInTree(researchDir)) reportDamage(damage, briefLabel(damage.file));
   for (const damage of damageInFile(territoriesFile, "data/territories.json")) reportDamage(damage);
 
-  const { snapshots, problems } = loadSnapshots({ editionsDir, edition: options.edition });
+  const { snapshots, problems } = loadSnapshots({ dataDir });
   errors.push(...problems);
 
   /*
@@ -83,44 +80,26 @@ export function validateEditions(
   }
 
   const known = knownPromptVersions();
-  const byEdition = new Map<string, LoadedSnapshot[]>();
   for (const snapshot of snapshots) {
     const report = checkSemantics(snapshot.file, snapshot.data, territories, today);
     errors.push(...report.errors);
     errors.push(...checkPromptVersion(snapshot.data, known).map((message) => ({ file: snapshot.file, message })));
     warnings.push(...report.warnings);
-    const edition = editionOf(snapshot.file);
-    byEdition.set(edition, [...(byEdition.get(edition) ?? []), snapshot]);
   }
 
-  const years = [...byEdition.keys()].toSorted();
-  for (const [position, year] of years.entries()) {
-    const group = byEdition.get(year) ?? [];
-    const report = checkEdition(group, territories);
-    errors.push(...report.errors);
-    warnings.push(...report.warnings);
-    reviews.push(...report.reviews);
+  const across = checkAcrossFiles(snapshots, territories);
+  errors.push(...across.errors);
+  warnings.push(...across.warnings);
+  reviews.push(...across.reviews);
 
-    // What a reader of two editions can no longer follow. A warning, because only a person can say
-    // whether a record ended or was renamed by mistake. Only the territories the newer edition has
-    // written are compared: a half-written edition has not lost the records it has not reached yet.
-    const earlier = years[position - 1];
-    if (earlier !== undefined) {
-      warnings.push(...continuityWarnings(diffEditions(earlier, writtenIn(byEdition.get(earlier) ?? [], group), year, group)));
-    }
-  }
-
-  // Briefs are checked against every edition, not only the one asked for: a lead admitted in 2026 points
-  // at a resource of the 2026 file, and narrowing the run to another year would turn that into an error.
-  const all = options.edition === undefined ? snapshots : loadSnapshots({ editionsDir }).snapshots;
   const loaded = loadBriefs(researchDir);
   errors.push(...loaded.problems.map(({ file, message }) => ({ file: briefLabel(file), message })));
   for (const { file, brief } of loaded.briefs) {
-    errors.push(...checkBrief(file, brief, territories, all, today).map((message) => ({ file: briefLabel(file), message })));
+    errors.push(...checkBrief(file, brief, territories, snapshots, today).map((message) => ({ file: briefLabel(file), message })));
   }
 
   return {
-    files: listEditionFiles(editionsDir, options.edition).length,
+    files: listSnapshotFiles(dataDir).length,
     briefs: listBriefFiles(researchDir).length,
     errors,
     warnings,
@@ -130,14 +109,12 @@ export function validateEditions(
 
 if (isEntryPoint(import.meta.url)) {
   runMain(() => {
-    const edition = process.argv[2];
-    const result = validateEditions({ edition });
+    const result = validateData();
     for (const review of result.reviews) console.log(`review   ${review.file}: ${review.message}`);
     for (const warning of result.warnings) console.warn(`warning  ${warning.file}: ${warning.message}`);
     for (const error of result.errors) console.error(`error    ${error.file}: ${error.message}`);
-    const where = edition ? ` in ${edition}` : "";
     console.log(
-      `${result.files} edition file(s)${where} and ${result.briefs} research brief(s) checked: ` +
+      `${result.files} data file(s) and ${result.briefs} research brief(s) checked: ` +
         `${result.errors.length} error(s), ${result.warnings.length} warning(s), ${result.reviews.length} for review`,
     );
     return result.errors.length ? 1 : 0;

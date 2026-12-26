@@ -1,8 +1,7 @@
 import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
 import { readFileSync, readdirSync } from "node:fs";
 import { test } from "node:test";
-
-import { CURRENT_EDITION } from "../../src/editions.ts";
 
 const root = new URL("../../", import.meta.url);
 const read = (file: string): string => readFileSync(new URL(file, root), "utf8");
@@ -15,7 +14,7 @@ type MemberState = {
   aquacultureTonnes: number | null;
   aquacultureFlag: string | null;
 };
-const insights = JSON.parse(read("data/insights/european-aquatic-2024.json")) as {
+const insights = JSON.parse(read("data/insights/european-aquatic.json")) as {
   year: number;
   consultedOn: string;
   sources: Record<string, { url: string; year: number }>;
@@ -57,7 +56,7 @@ test("the EU comparison lists every member state, not a top five", () => {
 });
 
 test("a country banner and the EU table show the same share of fishers", () => {
-  const dir = new URL(`data/editions/${CURRENT_EDITION}/countries/`, root);
+  const dir = new URL(`data/countries/`, root);
   let compared = 0;
   for (const file of readdirSync(dir).filter((name) => name.endsWith(".json"))) {
     const data = JSON.parse(readFileSync(new URL(file, dir), "utf8")) as {
@@ -93,4 +92,23 @@ test("the scrolling EU table keeps its screen-reader text inside the scroll box"
   const source = read("frontend/src/components/AquaticEuropeFigures.astro");
   const box = source.match(/class="([^"]*overflow-x-auto[^"]*)"/u)?.[1];
   assert.match(box ?? "", /(^|\s)relative(\s|$)/u, "without relative, sr-only text in the cells widens the whole page at 320 px");
+});
+
+/** Every reading published so far, by the day it was read: a new one is added here, none is ever removed. */
+const READINGS = { "2026-12-06": "0b7386da60aefa537b72c70c7906c338c28a4e84f72c29916a1a2d5d37cf94c9" };
+
+test("a European reading is never overwritten: it moves to the history", () => {
+  type Reading = { consultedOn: string; headline: unknown; memberStates: unknown };
+  const file = JSON.parse(read("data/insights/european-aquatic.json")) as Reading & { history?: Reading[] };
+  const held = new Map(
+    [...(file.history ?? []), file].map(({ consultedOn, headline, memberStates }) => [
+      consultedOn,
+      createHash("sha256")
+        .update(JSON.stringify([headline, memberStates]))
+        .digest("hex"),
+    ]),
+  );
+  for (const [day, digest] of Object.entries(READINGS)) {
+    assert.equal(held.get(day), digest, `the figures read on ${day} are no longer in the file or its history`);
+  }
 });

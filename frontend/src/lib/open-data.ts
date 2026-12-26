@@ -1,5 +1,5 @@
 /**
- * The open data export: the records of an edition, one file per country (and one for the European Union),
+ * The open data export: the records, one file per country (and one for the European Union),
  * written from the same corpus the pages are built from.
  *
  * Nothing here is a second source of truth. Which fields of a record are published is decided in
@@ -14,23 +14,22 @@
  * list a file the build does not write.
  */
 import { siteUrl } from "../../site.config.mjs";
-import { currentEdition, languageOf, recordHref, territoriesOf, type Territory } from "./corpus.ts";
+import { languageOf, recordHref, territoriesOf, type Territory } from "./corpus.ts";
 import { exportRecord, type ExportedRecord } from "./open-data-record.ts";
 
 export const SITE = siteUrl;
 export const LICENCE_URL = "https://creativecommons.org/licenses/by/4.0/";
 /** Raised when the shape of the files changes in a way a reader of an earlier one would notice. */
-export const SCHEMA_VERSION = 1;
+export const SCHEMA_VERSION = 2;
 /** Said in every file, because a status is only true on the day its source was read. */
 export const READING_NOTE =
-  "Statuses and application periods are what the cited sources said on the date each was consulted, not what is true today. A field that is absent was not published for that record; it does not mean no. Quotations are not included: they are on each record's page, beside their source.";
+  "Statuses and application periods are what the cited sources said on the date each was consulted, not what is true today. A field that is absent was not published for that record; it does not mean no. Quotations are not included: they are on each record's page, beside their source. nextCallAt is a page watched for the next call, not a source.";
 
 export type ExportFile = {
-  /** Path below `/data/`, for example `2026/es.json`. */
+  /** Path below `/data/`, for example `es.json`. */
   path: string;
   /** `eu` or the lower-case ISO code of the country. */
   code: string;
-  edition: string;
   records: ExportedRecord[];
 };
 
@@ -43,10 +42,10 @@ function territoryKey(territory: Territory): string {
   return `${country}/${layer.level === "HUB" ? layer.hub : layer.region}`;
 }
 
-/** Every file of an edition, the European Union first and then the countries in alphabetical order of their code. */
-export function exportFiles(edition = currentEdition): ExportFile[] {
+/** Every file, the European Union first and then the countries in alphabetical order of their code. */
+export function exportFiles(): ExportFile[] {
   const groups = new Map<string, ExportedRecord[]>();
-  for (const territory of territoriesOf(edition)) {
+  for (const territory of territoriesOf()) {
     const code = territoryKey(territory).split("/")[0]!;
     const group = groups.get(code) ?? [];
     for (const resource of territory.data.resources) {
@@ -65,9 +64,8 @@ export function exportFiles(edition = currentEdition): ExportFile[] {
     .filter(([, records]) => records.length > 0)
     .toSorted(([a], [b]) => (a === "eu" ? -1 : b === "eu" ? 1 : a.localeCompare(b)))
     .map(([code, records]) => ({
-      path: `${edition}/${code}.json`,
+      path: `${code}.json`,
       code,
-      edition,
       records: records.toSorted((a, b) => a.id.localeCompare(b.id)),
     }));
 }
@@ -80,7 +78,6 @@ export const languagesOf = (files: readonly ExportFile[]): string[] =>
 export function describeFile(file: ExportFile) {
   return {
     schemaVersion: SCHEMA_VERSION,
-    edition: file.edition,
     territory: file.code,
     licence: LICENCE_URL,
     page: `${SITE}/data/`,
@@ -89,11 +86,10 @@ export function describeFile(file: ExportFile) {
   };
 }
 
-export function manifest(files: readonly ExportFile[], edition = currentEdition) {
+export function manifest(files: readonly ExportFile[]) {
   return {
     schemaVersion: SCHEMA_VERSION,
     name: "FisheriesSuccession open data",
-    edition,
     licence: LICENCE_URL,
     page: `${SITE}/data/`,
     note: READING_NOTE,
