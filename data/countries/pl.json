@@ -165,8 +165,8 @@
       },
       "operator": "Ministerstwo Infrastruktury",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Rozporządzenie ustala świadectwa dla działu pokładowego w rybołówstwie morskim. Do świadectwa młodszego rybaka potrzebne są przeszkolenia z indywidualnych technik ratunkowych, ochrony przeciwpożarowej i pierwszej pomocy.",
-      "whoCanUseIt": "Osoby ubiegające się o świadectwo. Do świadectwa rybaka jedną z dróg jest 12-miesięczna praktyka pływania na statkach rybackich w dziale pokładowym; inne drogi łączą naukę w morskich jednostkach edukacyjnych z 2-miesięczną praktyką.",
+      "whatItOffers": "Rozporządzenie ustala świadectwa dla działu pokładowego w rybołówstwie morskim. Do świadectwa młodszego rybaka potrzebne są przeszkolenia z indywidualnych technik ratunkowych, ochrony przeciwpożarowej i pierwszej pomocy. Te świadectwa przeszkoleń można zastąpić świadectwem przeszkolenia z bezpieczeństwa dla załóg łodzi rybackich w żegludze krajowej.",
+      "whoCanUseIt": "Osoby ubiegające się o świadectwo. Do świadectwa rybaka prowadzą trzy drogi: 12-miesięczna praktyka pływania na statkach rybackich w dziale pokładowym; albo pierwszy rok określonych studiów lub nauki w morskich jednostkach edukacyjnych oraz 2-miesięczna praktyka; albo ukończenie nauki na poziomie pomocniczym w jednostce typu C oraz 2-miesięczna praktyka.",
       "howToAccess": "Wymagania dla poszczególnych świadectw określają przepisy rozporządzenia o świadectwach w dziale pokładowym rybołówstwa morskiego.",
       "accessUrl": "https://eli.gov.pl/api/acts/DU/2023/1383/text.html",
       "targetProfiles": ["NEW_ENTRANT"],
@@ -181,7 +181,9 @@
             "świadectwo młodszego rybaka rybołówstwa morskiego uprawnia do zajmowania stanowiska młodszego rybaka na każdym statku rybackim",
             "wymagane jest posiadanie świadectw przeszkoleń w zakresie:",
             "Do uzyskania świadectwa rybaka rybołówstwa morskiego wymagane jest:",
-            "posiadanie 12-miesięcznej praktyki pływania na statkach rybackich w dziale pokładowym"
+            "posiadanie 12-miesięcznej praktyki pływania na statkach rybackich w dziale pokładowym",
+            "mogą być zastąpione świadectwem przeszkolenia w zakresie bezpieczeństwa dla członków załóg łodzi rybackich w żegludze krajowej.",
+            "ukończenie nauki w MJE typu C kształcącej na poziomie pomocniczym w dziale pokładowym zgodnie z certyfikatem uznania oraz posiadanie 2-miesięcznej praktyki pływania na statkach rybackich w dziale pokładowym"
           ],
           "verification": {
             "checkedOn": "2026-12-26",

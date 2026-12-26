@@ -147,7 +147,7 @@
       "operator": "MCAST",
       "operatorType": "PUBLIC",
       "whatItOffers": "Programm full-time ta’ sena, fil-livell MQF 3, li jintroduċi l-bażi tat-trobbija tal-ħut għal xogħol f’industriji bħat-trobbija tal-ħut u l-akkwarji.",
-      "whoCanUseIt": "Persuni b’ċertifikat MCAST ta’ livell MQF 2 jew żewġ suġġetti SEC jew ekwivalenti. Applikant ta’ età akbar mingħajr dawn il-kwalifiki jista’ japplika permezz tal-klawsola tal-maturità.",
+      "whoCanUseIt": "Persuni b’Foundation Certificate tal-MCAST ta’ livell MQF 2 jew b’żewġ suġġetti SEC, SSC&P jew SSQP, jew ekwivalenti, bi grad ta’ Pass jew livell 3. Applikant ta’ 19-il sena jew aktar mingħajr dawn il-kwalifiki jista’ japplika permezz tal-klawsola tal-maturità, b’dokumentazzjoni li turi x’kiseb.",
       "howToAccess": "L-applikazzjoni ssir online lill-MCAST.",
       "accessUrl": "https://mcast.edu.mt/full-catalogue/course/ag3-o02-25/",
       "targetProfiles": ["NEW_ENTRANT"],
@@ -161,8 +161,9 @@
           "quotes": [
             "This programme of study introduces the learner to the basics of fish husbandry",
             "MCAST Course Offering – Prospectus 2026/27",
-            "Any MCAST MQF Level 2 Foundation Certificate OR 2 subjects at SEC / SSC&P / SSQP, or equivalent",
-            "may wish to apply via the Maturity Clause route."
+            "Any MCAST MQF Level 2 Foundation Certificate OR 2 subjects at SEC / SSC&P / SSQP, or equivalent, with a Pass Grade / Level 3",
+            "An Applicant aged 19 years and over, and not in possession of the above Entry Requirements, may wish to apply via the Maturity Clause route.",
+            "Applicants under Maturity Clause must still present clear documentation"
           ],
           "verification": {
             "checkedOn": "2026-12-26",

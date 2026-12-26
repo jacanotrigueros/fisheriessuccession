@@ -7,7 +7,7 @@
   "summary": "Šeit atradīsiet informāciju no oficiāliem avotiem par iznomātajām zvejas tiesībām, zvejas licences pārreģistrāciju, atbalstu pirmā zvejas kuģa iegādei un pašvaldības atļauju zivju audzēšanai, kā arī par zvejas laivas šķipera kvalifikāciju.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "2026. gada 22. decembrī portālā likumi.lv lasīts Zvejniecības likums un divi Ministru kabineta noteikumi. Nav dokumentēta informācija par atbalstu, kvotu nodošanu, kuģu reģistrāciju un konsultācijām. 2026. gada 26. decembrī lasīti Jūrnieku sertificēšanas noteikumi par zvejas laivas šķipera kvalifikāciju.",
+    "note": "2026. gada 22. decembrī portālā likumi.lv lasīts Zvejniecības likums un divi Ministru kabineta noteikumi. Nav dokumentēta informācija par citu atbalstu, kvotu nodošanu, kuģu reģistrāciju un konsultācijām. 2026. gada 26. decembrī lasīti Jūrnieku sertificēšanas noteikumi par zvejas laivas šķipera kvalifikāciju.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
@@ -205,9 +205,9 @@
       "scope": {
         "level": "NATIONAL"
       },
-      "operator": "Satiksmes ministrija",
+      "operator": "Latvijas Jūrnieku reģistrs",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Noteikumi paredz šķipera kvalifikāciju uz zvejas laivas līdz 12 m. Pretendentam vajadzīga Satiksmes ministrijas sertificēta mācību programma, praktiskā pieredze jūrā un kompetences eksāmens.",
+      "whatItOffers": "Noteikumi paredz šķipera kvalifikāciju uz zvejas laivas līdz 12 m. Pretendentam vajadzīga Satiksmes ministrijas sertificēta mācību programma, praktiskā pieredze jūrā un kompetences eksāmens. Kompetences novērtēšanu organizē un sertifikātus izsniedz Latvijas Jūrnieku reģistrs.",
       "whoCanUseIt": "Personas, kas pretendē uz šķipera kvalifikāciju un kurām ir vismaz divi mēneši praktiskā darba pieredzes jūrā uz zvejas laivas vai iepriekš iegūta šķipera kvalifikācija.",
       "howToAccess": "Jāapgūst programma \"Zvejas laivu šķipera apmācības pamatkurss\" vai noteikumos minētie drošības un pirmās palīdzības kursi un jānokārto kompetences eksāmens.",
       "accessUrl": "https://likumi.lv/ta/id/123870",
@@ -223,7 +223,9 @@
             "šķiperis uz zvejas laivas līdz 12 m – tiesīgs ieņemt šķipera amatu uz zvejas kuģiem, īsākiem par 12 metriem, vai uz zvejas laivām.",
             "apgūta Satiksmes ministrijas sertificēta mācību kursu programma \"Zvejas laivu šķipera apmācības pamatkurss\"",
             "vismaz divi mēneši praktiskā darba pieredze jūrā uz zvejas laivas vai iepriekš iegūta šķipera kvalifikācija;",
-            "nokārtots kompetences eksāmens."
+            "nokārtots kompetences eksāmens.",
+            "Latvijas Jūrnieku reģistrs) sertificē jūrniekus.",
+            "Latvijas Jūrnieku reģistrs, sertificējot jūrniekus, organizē jūrnieku kompetences novērtēšanu"
           ],
           "verification": {
             "checkedOn": "2026-12-26",
