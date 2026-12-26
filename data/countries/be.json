@@ -140,7 +140,7 @@
       "operator": "VDAB Maritiem Opleidingscentrum",
       "operatorType": "PUBLIC",
       "whatItOffers": "Opleiding van één week, de STCW Basic Safety Training, met basisvaardigheden rond veiligheid aan boord die toegang geeft tot de zeevisserij.",
-      "whoCanUseIt": "Werkzoekenden met een aanbevelingsbrief van de zeevisserij, waarin de reder belooft je na de opleiding aan te werven. Actieve vissers richten zich tot het Zeevissersfonds.",
+      "whoCanUseIt": "Werkzoekenden hebben een aanbevelingsbrief nodig waarin de reder belooft hen na het succesvol volgen van de opleiding aan te werven. Voor de STCW-opleiding zijn ook de goedkeuring van het opleidingscentrum en een positieve medische keuring vereist. Actieve vissers richten zich tot het Zeevissersfonds.",
       "howToAccess": "Bezorg de aanbevelingsbrief met je opleidingsvraag en persoonlijke informatie aan het Maritiem Opleidingscentrum via infomaritiem@vdab.be of per post.",
       "accessUrl": "https://maritiem.vdab.be/opleidingen/BST-Zeevisserij",
       "sources": [
@@ -155,6 +155,16 @@
             "In deze aanbevelingsbrief maakt de reder een aanwervingsbelofte na het volgen van de opleiding.",
             "aan het Maritiem Opleidingscentrum via infomaritiem@vdab.be of per post",
             "Vissers actief in de zeevisserij nemen contact op met het Fonds voor Bestaanszekerheid voor de zeevisser, het Zeevissersfonds."
+          ]
+        },
+        {
+          "url": "https://maritiem.vdab.be/werkzoekenden",
+          "title": "VDAB - Maritieme opleidingen voor werkzoekenden",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "goedkeuring van het opleidingscentrum",
+            "positieve medische keuring om te werken op een varend schip",
+            "na het succesvol volgen van de opleiding"
           ]
         }
       ],
