@@ -233,6 +233,48 @@
           }
         }
       ]
+    },
+    {
+      "id": "lv-programma-zivsaimniecibas-attistibai",
+      "generatorId": "claude-2026-12-26",
+      "name": "Programma zivsaimniecības attīstībai 2021.–2027. gadam",
+      "metaTitle": "Latvija: zivsaimniecības programma 2021–2027",
+      "metaDescription": "Zemkopības ministrijas lapa par programmu un tās dokumentiem.",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Zemkopības ministrija",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Ministrijas lapā pieejama programma zivsaimniecības attīstībai 2021.–2027. gadam un tās pielikumi, sadaļā par Eiropas Jūrlietu, zvejniecības un akvakultūras fonda (EJZAF) atbalstu.",
+      "whoCanUseIt": "Atbalsta saņemšanas nosacījumus pārbaudiet konkrētā pasākuma noteikumos.",
+      "howToAccess": "Lapā lejupielādējiet programmu un skatiet ministrijas sadaļu par atbalsta pasākumiem.",
+      "accessUrl": "https://www.zm.gov.lv/lv/programma-zivsaimniecibas-attistibai-2021-2027gadam",
+      "languages": ["lv"],
+      "notes": "Programmas esamība nenozīmē, ka projektu pieteikumu kārta jums šobrīd ir atvērta.",
+      "sources": [
+        {
+          "url": "https://www.zm.gov.lv/lv/programma-zivsaimniecibas-attistibai-2021-2027gadam",
+          "title": "Programma zivsaimniecības attīstībai 2021 - 2027.gadam | Zemkopības ministrija",
+          "consultedOn": "2026-12-26",
+          "quotes": ["Programma zivsaimniecības attīstībai 2021 - 2027.gadam", "Latvijas akvakultūras attīstības plāns 2021-2027"],
+          "verification": {
+            "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://www.zm.gov.lv/lv/eiropas-jurlietu-zvejniecibas-un-akvakulturas-fonda-ejzaf-atbalsts-2021-2027",
+          "title": "Eiropas Jūrlietu, zvejniecības un akvakultūras fonda (EJZAF) atbalsts 2021 – 2027",
+          "consultedOn": "2026-12-26",
+          "quotes": ["Eiropas Jūrlietu, zvejniecības un akvakultūras fonda (EJZAF) atbalsts 2021 – 2027"],
+          "verification": {
+            "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
+        }
+      ]
     }
   ],
   "news": [],

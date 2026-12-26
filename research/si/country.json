@@ -63,6 +63,26 @@
       "status": "NOT_PUBLISHABLE",
       "reason": "Pogoji uporabe portala omejujejo uporabo portala in njegovih delov.",
       "checkedOn": "2026-12-26"
+    },
+    {
+      "id": "lead-gov-si-espra",
+      "name": "GOV.SI: finančne podpore za ribištvo",
+      "url": "https://www.gov.si/teme/financne-podpore-za-sektor-ribistva-akvakulture-in-pomorstva/",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Uradna stran opisuje ESPRA 2021–2027; prebrana v brskalniku.",
+      "checkedOn": "2026-12-26",
+      "resourceId": "si-program-espra"
+    },
+    {
+      "id": "lead-gov-si-svetovanje",
+      "name": "GOV.SI: javni razpis za svetovanje v ribištvu",
+      "url": "https://www.gov.si/novice/2023-03-27-javni-razpis-za-podelitev-koncesije-za-izvajanje-javne-sluzbe-svetovanja-v-ribistvu/",
+      "kind": "ADVICE",
+      "status": "ADMITTED",
+      "reason": "Uradna razpisna novica in vladna odločitev o podelitvi koncesije, prebrani v brskalniku.",
+      "checkedOn": "2026-12-26",
+      "resourceId": "si-javna-sluzba-svetovanja-v-ribistvu"
     }
   ],
   "log": [
@@ -85,6 +105,16 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Iskano je bilo usposabljanje. Uvrščen je izpit po programu usposabljanja za gospodarski ribolov (GOV.SI). Stran SPOT ni uporabljena, ker pogoji uporabe portala niso jasni glede ponovne objave."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Portal ESPRA (GOV.SI) dodan 26. 12. 2026; svetovalne službe za ribiče v tem krogu niso bile iskane."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "26. 12. 2026: dodana javna služba svetovanja (stanje neznano)."
     }
   ]
 }

@@ -103,6 +103,16 @@
       "status": "NOT_PUBLISHABLE",
       "reason": "Atļauja atkārtoti izmantot saturu nav skaidra.",
       "checkedOn": "2026-12-26"
+    },
+    {
+      "id": "lead-zm-pza",
+      "name": "ZM: programma zivsaimniecības attīstībai",
+      "url": "https://www.zm.gov.lv/lv/programma-zivsaimniecibas-attistibai-2021-2027gadam",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Ministrijas oficiālā lapa, izlasīta pārlūkā.",
+      "checkedOn": "2026-12-26",
+      "resourceId": "lv-programma-zivsaimniecibas-attistibai"
     }
   ],
   "expectedInstruments": [
@@ -140,6 +150,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Meklētas mācības un konsultācijas. Pievienota šķipera kvalifikācija no noteikumiem. LLKC lapa nav izmantota, jo tajā visas tiesības ir paturētas un tā paša uzturētāja cita vietne aizliedz satura izmantošanu."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "2026-12-26 pievienota ministrijas lapa par zivsaimniecības programmu; konsultāciju dienesti šajā kārtā netika meklēti."
     }
   ]
 }

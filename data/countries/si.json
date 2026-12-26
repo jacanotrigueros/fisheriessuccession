@@ -175,6 +175,87 @@
           }
         }
       ]
+    },
+    {
+      "id": "si-program-espra",
+      "generatorId": "claude-2026-12-26",
+      "name": "Program ESPRA 2021–2027: finančne podpore za ribištvo in akvakulturo",
+      "metaTitle": "Slovenija: program ESPRA 2021–2027",
+      "metaDescription": "Uradna stran o finančnih podporah za ribištvo in akvakulturo iz sklada ESPRA.",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministrstvo za kmetijstvo",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Stran GOV.SI predstavlja finančne podpore za sektor ribištva in akvakulture, tudi iz Evropskega sklada za pomorstvo, ribištvo in akvakulturo (ESPRA) za obdobje 2021–2027, in zakonodajo.",
+      "whoCanUseIt": "Pogoje za upravičenost preverite v posameznem javnem razpisu.",
+      "howToAccess": "Na strani preberite o programu in preverite, ali je kakšen javni razpis odprt.",
+      "accessUrl": "https://www.gov.si/teme/financne-podpore-za-sektor-ribistva-akvakulture-in-pomorstva/",
+      "languages": ["sl"],
+      "notes": "Obstoj programa še ne pomeni, da je razpis za vas trenutno odprt.",
+      "sources": [
+        {
+          "url": "https://www.gov.si/teme/financne-podpore-za-sektor-ribistva-akvakulture-in-pomorstva/",
+          "title": "Finančne podpore za sektor ribištva, akvakulture in pomorstva | GOV.SI",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Evropskega sklada za pomorstvo, ribištvo in akvakulturo (ESPRA) za finančno obdobje 2021-2027",
+            "ESPR in ESPRA podpirata ribiče pri prehodu na trajnostni ribolov, spodbujata trajnostno akvakulturo"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
+        }
+      ]
+    },
+    {
+      "id": "si-javna-sluzba-svetovanja-v-ribistvu",
+      "generatorId": "claude-2026-12-26",
+      "name": "Javna služba svetovanja v morskem ribištvu",
+      "metaTitle": "Slovenija: javna služba svetovanja v ribištvu",
+      "metaDescription": "Koncesija za svetovanje v morskem ribištvu in marikulturi v obalnih občinah.",
+      "kind": "ADVICE",
+      "status": "UNKNOWN",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Zavod za ribištvo Slovenije",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Javna služba svetovanja v morskem ribištvu, vključno z marikulturo, na območju obalnih občin. Po javnem razpisu leta 2023 je vlada koncesijo podelila Zavodu za ribištvo Slovenije.",
+      "whoCanUseIt": "Služba je namenjena obalnemu območju občin Ankaran, Izola, Koper in Piran; pogoje preverite pri ministrstvu.",
+      "howToAccess": "Na Zavodu za ribištvo Slovenije preverite, ali in kako se svetovanje trenutno izvaja.",
+      "accessUrl": "https://www.gov.si/novice/2023-03-27-javni-razpis-za-podelitev-koncesije-za-izvajanje-javne-sluzbe-svetovanja-v-ribistvu/",
+      "languages": ["sl"],
+      "notes": "Viri potrjujejo podelitev koncesije leta 2023, ne pa tega, kako se služba izvaja danes.",
+      "sources": [
+        {
+          "url": "https://www.gov.si/novice/2023-03-27-javni-razpis-za-podelitev-koncesije-za-izvajanje-javne-sluzbe-svetovanja-v-ribistvu/",
+          "title": "Javni razpis za podelitev koncesije za izvajanje javne službe svetovanja v ribištvu | GOV.SI",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Predmet koncesije je izvajanje javne službe svetovanja v morskem ribištvu, vključno z marikulturo na območju obalnih občin Ankaran, Izola, Koper in Piran.",
+            "Koncesija za izvajanje javne službe svetovanja v ribištvu se podeli za obdobje petih let",
+            "v petek, 24. marca 2023, v Uradnem listu objavilo javni razpis"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://www.gov.si/novice/2023-07-13-odlocitve-z-59-seje-vlade-s-podrocja-kmetijstva-gozdarstva-in-prehrane/",
+          "title": "Odločitve z 59. seje vlade s področja kmetijstva, gozdarstva in prehrane | GOV.SI",
+          "consultedOn": "2026-12-26",
+          "quotes": ["se koncesija za izvajanje javne službe svetovanja v ribištvu podeli Zavodu za ribištvo Slovenije"],
+          "verification": {
+            "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
+        }
+      ]
     }
   ],
   "news": [],

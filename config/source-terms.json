@@ -2191,6 +2191,45 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "zm.gov.lv",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.zm.gov.lv/lv/programma-zivsaimniecibas-attistibai-2021-2027gadam",
+      "readOn": "2026-12-26",
+      "quote": "publicētā satura visas tiesības aizsargātas",
+      "finding": "The footer reserves all rights in general words only; the footer links a privacy policy and an accessibility page, and no terms of use were found.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "ampeste.ro",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.ampeste.ro/pap-2021-2027",
+      "readOn": "2026-12-26",
+      "quote": "© 2026 MADR – DGP AM POPAM",
+      "finding": "The footer carries a bare copyright line; the only legal page linked is about privacy and cookies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "rybactwo.gov.pl",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://rybactwo.gov.pl/",
+      "readOn": "2026-12-26",
+      "quote": "© Ministerstwo Funduszy i Polityki Regionalnej 2026",
+      "finding": "The footer carries a bare copyright line; no terms of use page was found on the pages read.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
