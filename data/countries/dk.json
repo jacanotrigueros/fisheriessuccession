@@ -244,7 +244,7 @@
       "operator": "Forsknings-, Uddannelses- og Digitaliseringsministeriet",
       "operatorType": "PUBLIC",
       "whatItOffers": "Bekendtgørelsen fastlægger uddannelsen til erhvervsfisker. Den varer 2 år og består af 3 ugers introforløb og 21 ugers grundforløb på en fiskeriskole; resten gennemføres som praktik på fiskefartøjer.",
-      "whoCanUseIt": "Uddannelsesinstitutionen afgør optagelsen. Adgang forudsætter et gyldigt sundhedsbevis for søfarende og fiskere, gennemført sikkerhedskursus og en uddannelsesaftale med Danmarks Fiskeriforening; elever med uddannelsesaftale med en havbrugsvirksomhed kan også optages. Institutionen kan efter en individuel kompetencevurdering optage ansøgere på et andet grundlag.",
+      "whoCanUseIt": "Uddannelsesinstitutionen afgør optagelsen. Adgang forudsætter et gyldigt sundhedsbevis for søfarende og fiskere, gennemført sikkerhedskursus og en uddannelsesaftale med Danmarks Fiskeriforening. Elever med uddannelsesaftale med en havbrugsvirksomhed kan også optages; virksomheden skal sikre, at eleven i praktikken arbejder på erhvervsfartøjer over 20 BT i sammenlagt mindst 3 måneder. Søger man på et andet grundlag, vurderer institutionen kompetencerne individuelt; tilladelse kræver, at kvalifikationerne kan sidestilles med adgangskravene, og at institutionen vurderer, at ansøgeren kan gennemføre uddannelsen.",
       "howToAccess": "Linket fører til bekendtgørelsen på Retsinformation.",
       "accessUrl": "https://www.retsinformation.dk/eli/lta/2015/963",
       "targetProfiles": ["NEW_ENTRANT"],
@@ -262,7 +262,9 @@
             "har gennemført erhvervsfiskeriets sikkerhedskursus",
             "har indgået en uddannelsesaftale med Danmarks Fiskeriforening",
             "kan der endvidere optages elever, som har indgået en uddannelsesaftale med en produktionsvirksomhed, der driver havbrug",
-            "Uddannelsesinstitutionen skal foretage en individuel vurdering af en ansøgers kompetencer"
+            "Uddannelsesinstitutionen skal foretage en individuel vurdering af en ansøgers kompetencer",
+            "Virksomheden skal sikre, at eleven i praktikken arbejder på erhvervsfartøjer over 20 BT i sammenlagt mindst 3 måneder.",
+            "Skønnes ansøgeren efter vurderingen at have faglige kvalifikationer, der kan sidestilles med de fastsatte adgangskrav, og vurderer institutionen, at ansøgeren vil kunne gennemføre uddannelsen"
           ],
           "verification": {
             "checkedOn": "2026-12-26",
