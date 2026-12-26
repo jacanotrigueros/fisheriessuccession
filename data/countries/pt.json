@@ -7,7 +7,7 @@
   "summary": "Consulte como instalar um estabelecimento aquícola, transmitir um título de aquicultura, adquirir uma embarcação de pesca, pedir uma primeira licença ou comunicar a transferência de quotas de pescada. Há também o apoio do Mar 2030 à primeira embarcação de jovens pescadores. O Alentejo tem ainda uma ficha sobre a pesca à linha apeada no Sudoeste Alentejano e Costa Vicentina.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Em 5 de dezembro de 2026 foram consultadas as páginas do gov.pt e da DGRM sobre os procedimentos publicados. Ficaram por verificar os regimes próprios das regiões autónomas, as regras de pesca profissional em águas interiores e os avisos de apoio do Mar 2030 além do aviso para jovens pescadores, lido em 14 de dezembro de 2026. Em 26 de dezembro de 2026 foi consultada a página de formação da DGRM.",
+    "note": "Em 5 de dezembro de 2026 foram consultadas as páginas do gov.pt e da DGRM sobre os procedimentos publicados. Ficaram por verificar os regimes próprios das regiões autónomas, as regras de pesca profissional em águas interiores e os avisos de apoio do Mar 2030 além do aviso para jovens pescadores, lido em 14 de dezembro de 2026. Em 26 de dezembro de 2026 foi consultada a página de formação da DGRM. Na mesma data foi acrescentado o catálogo de cursos do FOR-MAR; os cursos não foram analisados um a um.",
     "methods": [
       {
         "method": "WEB_SEARCH",
@@ -20,6 +20,10 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://www.dgrm.pt/"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://for-mar.pt/courses.html"
       }
     ]
   },
@@ -45,6 +49,13 @@
         "id": "claude-2026-12-26",
         "tool": "CLAUDE",
         "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-training-pt-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
       }
@@ -502,6 +513,39 @@
           }
         }
       ]
+    },
+    {
+      "id": "pt-for-mar-formacao-pescas",
+      "generatorId": "claude-training-pt-2026-12-26",
+      "name": "FOR-MAR: formação profissional das pescas e do mar",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "FOR-MAR - Centro de Formação Profissional das Pescas e do Mar",
+      "operatorType": "UNKNOWN",
+      "whatItOffers": "Catálogo de cursos com áreas como carreira marítima, marinhagem e mestrança e aquacultura.",
+      "whoCanUseIt": "As condições dependem de cada curso.",
+      "howToAccess": "Consulte o curso pretendido no site do FOR-MAR e confirme datas, local e condições de inscrição.",
+      "accessUrl": "https://for-mar.pt/courses.html",
+      "sources": [
+        {
+          "url": "https://for-mar.pt/courses.html",
+          "title": "Formação | FOR-MAR",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Centro de Formação Profissional das Pescas e do Mar",
+            "Vê aqui o curso que mais se adequa às tuas necessidades.",
+            "Carreira Marítima",
+            "Marinhagem e Mestrança",
+            "Aquacultura"
+          ]
+        }
+      ],
+      "notes": "Frequentar um curso não dá, por si só, licença de pesca.",
+      "metaTitle": "Formação para a pesca em Portugal: FOR-MAR",
+      "metaDescription": "O FOR-MAR, centro de formação profissional das pescas e do mar, publica cursos em áreas como carreira marítima, marinhagem e mestrança e aquacultura."
     }
   ],
   "news": [],
