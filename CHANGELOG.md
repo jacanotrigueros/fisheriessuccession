@@ -3,6 +3,14 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
+## 1.15.0 — 2026-12-26
+
+- State every condition of the young fisher statute.
+- Add the german fisheries transformation centre and close four leads.
+- Add the portuguese young fisher statute and log six searches.
+- Sample record pages and recheck a page that gains a figure.
+- Check browsers weekly and split the pages to read by hand.
+
 ## 1.14.0 — 2026-12-26
 
 - `npm run check:figure-years` says which cited Eurostat figures have a newer year.
