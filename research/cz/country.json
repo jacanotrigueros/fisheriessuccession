@@ -79,6 +79,17 @@
       "status": "TO_CHECK",
       "reason": "Stránky školy ani podmínky jejich užití zatím nebyly přečteny.",
       "checkedOn": "2026-12-26"
+    },
+    {
+      "id": "cz-stredni-rybarska-skola-vodnany-lahde",
+      "name": "Střední rybářská škola Vodňany: maturitní obor Rybářství",
+      "url": "https://www.srs-vodnany.cz/stredni-skola-maturitni-obor/",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Stránka školy byla přečtena v prohlížeči.",
+      "foundBy": "cz-training",
+      "checkedOn": "2026-12-26",
+      "resourceId": "cz-stredni-rybarska-skola-vodnany"
     }
   ],
   "expectedInstruments": [
@@ -111,6 +122,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Hledáno bylo vzdělávání v rybářství. Nic nebylo přidáno; neznamená to, že nabídka neexistuje."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Vzdělávání: doplněn maturitní obor Rybářství ve Vodňanech."
     }
   ]
 }
