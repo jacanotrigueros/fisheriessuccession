@@ -3,11 +3,11 @@
   "schemaId": "country-snapshot",
   "country": "LV",
   "officialName": "Latvija",
-  "published": "2026-12-23",
-  "summary": "Šeit atradīsiet informāciju no oficiāliem avotiem par iznomātajām zvejas tiesībām, zvejas licences pārreģistrāciju, atbalstu pirmā zvejas kuģa iegādei un pašvaldības atļauju zivju audzēšanai.",
+  "published": "2026-12-26",
+  "summary": "Šeit atradīsiet informāciju no oficiāliem avotiem par iznomātajām zvejas tiesībām, zvejas licences pārreģistrāciju, atbalstu pirmā zvejas kuģa iegādei un pašvaldības atļauju zivju audzēšanai, kā arī par zvejas laivas šķipera kvalifikāciju.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "2026. gada 22. decembrī portālā likumi.lv lasīts Zvejniecības likums un divi Ministru kabineta noteikumi. Nav dokumentēta informācija par atbalstu, kvotu nodošanu, kuģu reģistrāciju un konsultācijām.",
+    "note": "2026. gada 22. decembrī portālā likumi.lv lasīts Zvejniecības likums un divi Ministru kabineta noteikumi. Nav dokumentēta informācija par atbalstu, kvotu nodošanu, kuģu reģistrāciju un konsultācijām. 2026. gada 26. decembrī lasīti Jūrnieku sertificēšanas noteikumi par zvejas laivas šķipera kvalifikāciju.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
@@ -32,6 +32,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-22",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
       }
     ]
@@ -184,6 +191,44 @@
             "Publiskā finansējuma apmērs 2. pasākumā ir 40 procentu no attiecināmajām izmaksām",
             "Lauku atbalsta dienesta elektroniskajā pieteikšanās sistēmā iesniedz"
           ]
+        }
+      ]
+    },
+    {
+      "id": "lv-zvejas-laivas-skipera-kvalifikacija",
+      "generatorId": "claude-2026-12-26",
+      "name": "Zvejas laivas šķipera kvalifikācija",
+      "metaTitle": "Zvejas laivas līdz 12 m šķipera kvalifikācija",
+      "metaDescription": "Kādas mācības, praktiskā pieredze un eksāmens vajadzīgi, lai pretendētu uz šķipera kvalifikāciju uz zvejas laivas līdz 12 m.",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Satiksmes ministrija",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Noteikumi paredz šķipera kvalifikāciju uz zvejas laivas līdz 12 m. Pretendentam vajadzīga Satiksmes ministrijas sertificēta mācību programma, praktiskā pieredze jūrā un kompetences eksāmens.",
+      "whoCanUseIt": "Personas, kas pretendē uz šķipera kvalifikāciju un kurām ir vismaz divi mēneši praktiskā darba pieredzes jūrā uz zvejas laivas vai iepriekš iegūta šķipera kvalifikācija.",
+      "howToAccess": "Jāapgūst programma \"Zvejas laivu šķipera apmācības pamatkurss\" vai noteikumos minētie drošības un pirmās palīdzības kursi un jānokārto kompetences eksāmens.",
+      "accessUrl": "https://likumi.lv/ta/id/123870",
+      "targetProfiles": ["NEW_ENTRANT"],
+      "languages": ["lv"],
+      "notes": "Attiecas uz jūras zveju. Lielāku zvejas kuģu kvalifikācijām noteikumos ir citas prasības. Akvakultūras mācības šajā ierakstā nav ietvertas.",
+      "sources": [
+        {
+          "url": "https://likumi.lv/ta/id/123870",
+          "title": "Jūrnieku sertificēšanas noteikumi (MK noteikumi Nr. 895)",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "šķiperis uz zvejas laivas līdz 12 m – tiesīgs ieņemt šķipera amatu uz zvejas kuģiem, īsākiem par 12 metriem, vai uz zvejas laivām.",
+            "apgūta Satiksmes ministrijas sertificēta mācību kursu programma \"Zvejas laivu šķipera apmācības pamatkurss\"",
+            "vismaz divi mēneši praktiskā darba pieredze jūrā uz zvejas laivas vai iepriekš iegūta šķipera kvalifikācija;",
+            "nokārtots kompetences eksāmens."
+          ],
+          "verification": {
+            "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
         }
       ]
     }

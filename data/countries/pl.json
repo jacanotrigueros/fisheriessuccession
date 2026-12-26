@@ -3,11 +3,11 @@
   "schemaId": "country-snapshot",
   "country": "PL",
   "officialName": "Polska",
-  "published": "2026-12-06",
-  "summary": "Sprawdź, jak przejąć umowę użytkowania obwodu rybackiego, zmienić dane statku w rejestrze i wystąpić o licencję połowową.",
+  "published": "2026-12-26",
+  "summary": "Sprawdź, jak przejąć umowę użytkowania obwodu rybackiego, zmienić dane statku w rejestrze, wystąpić o licencję połowową i jakie są wymagania do świadectwa rybaka morskiego.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "5 grudnia 2026 r. sprawdzono przepisy o przejęciu umowy użytkowania obwodu rybackiego oraz strony inspektoratu o zmianie wpisu statku i wydaniu licencji połowowej. Pozostałe zezwolenia, warunki naborów, szkolenia i przejęcia gospodarstw akwakultury wymagają dalszego sprawdzenia.",
+    "note": "5 grudnia 2026 r. sprawdzono przepisy o przejęciu umowy użytkowania obwodu rybackiego oraz strony inspektoratu o zmianie wpisu statku i wydaniu licencji połowowej, a 26 grudnia 2026 r. przepisy o świadectwach rybaka morskiego. Pozostałe zezwolenia, warunki naborów, szkolenia śródlądowe i przejęcia gospodarstw akwakultury wymagają dalszego sprawdzenia.",
     "methods": [
       {
         "method": "OFFICIAL_GAZETTE",
@@ -32,6 +32,13 @@
         "tool": "CHATGPT",
         "model": "GPT-6",
         "processedAt": "2026-12-05",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
       }
     ]
@@ -142,6 +149,44 @@
           "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 10 kwietnia 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o rybołówstwie morskim",
           "consultedOn": "2026-12-06",
           "quotes": ["Minister właściwy do spraw rybołówstwa na wniosek armatora statku rybackiego wydaje, w drodze decyzji, licencję"]
+        }
+      ]
+    },
+    {
+      "id": "pl-swiadectwa-rybaka-morskiego",
+      "generatorId": "claude-2026-12-26",
+      "name": "Świadectwa rybaka rybołówstwa morskiego",
+      "metaTitle": "Świadectwo rybaka rybołówstwa morskiego: wymagania",
+      "metaDescription": "Jakie przeszkolenia i praktyka pływania są potrzebne do świadectwa młodszego rybaka i rybaka rybołówstwa morskiego według rozporządzenia.",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministerstwo Infrastruktury",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Rozporządzenie ustala świadectwa dla działu pokładowego w rybołówstwie morskim. Do świadectwa młodszego rybaka potrzebne są przeszkolenia z indywidualnych technik ratunkowych, ochrony przeciwpożarowej i pierwszej pomocy.",
+      "whoCanUseIt": "Osoby ubiegające się o świadectwo. Do świadectwa rybaka jedną z dróg jest 12-miesięczna praktyka pływania na statkach rybackich w dziale pokładowym; inne drogi łączą naukę w morskich jednostkach edukacyjnych z 2-miesięczną praktyką.",
+      "howToAccess": "Wymagania dla poszczególnych świadectw określają przepisy rozporządzenia o świadectwach w dziale pokładowym rybołówstwa morskiego.",
+      "accessUrl": "https://eli.gov.pl/api/acts/DU/2023/1383/text.html",
+      "targetProfiles": ["NEW_ENTRANT"],
+      "languages": ["pl"],
+      "notes": "Dotyczy rybołówstwa morskiego, nie rybactwa śródlądowego ani akwakultury. Przeczytano tekst jednolity i sprawdzono, że późniejsza zmiana nie dotyczy świadectw rybaka.",
+      "sources": [
+        {
+          "url": "https://eli.gov.pl/api/acts/DU/2023/1383/text.html",
+          "title": "Tekst jednolity rozporządzenia w sprawie wyszkolenia i kwalifikacji członków załóg statków morskich (Dz.U. 2023 poz. 1383)",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "świadectwo młodszego rybaka rybołówstwa morskiego uprawnia do zajmowania stanowiska młodszego rybaka na każdym statku rybackim",
+            "wymagane jest posiadanie świadectw przeszkoleń w zakresie:",
+            "Do uzyskania świadectwa rybaka rybołówstwa morskiego wymagane jest:",
+            "posiadanie 12-miesięcznej praktyki pływania na statkach rybackich w dziale pokładowym"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
         }
       ]
     }
