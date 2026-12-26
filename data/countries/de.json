@@ -171,9 +171,9 @@
       },
       "operator": "Staatl. Seefahrtschule Cuxhaven",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Lehrgänge für den nautischen Dienst in der Fischerei: BKü (Küstenfischerei, 10 Wochen), BK (kleine Hochseefischerei, 2 Semester) und BG (große Hochseefischerei, 4 Semester).",
-      "whoCanUseIt": "Für BKü und BK: abgeschlossene Ausbildung zum Schiffsmechaniker, Matrosen oder Fischwirt (Schwerpunkt Kleine Hochsee- und Küstenfischerei) und 12 Monate Decksdienst in der Seefischerei. Für BG gelten eigene Voraussetzungen, darunter der mittlere Bildungsabschluss. Wer Fischwirt mit diesem Schwerpunkt ist und das Zeugnis BKü vorlegt, verkürzt BK auf 1 Semester.",
-      "howToAccess": "Online oder mit dem PDF-Antrag per Post oder E-Mail an info@seefahrtschule.niedersachsen.de anmelden. Genannte nächste Termine: BKü vom 11.01.2027 bis Ostern 2027, BK am 19.08.2027, BG am 03.02.2027 und 19.08.2027; BKü und BK vorbehaltlich ausreichender Teilnehmerzahl.",
+      "whatItOffers": "Lehrgänge für den nautischen Dienst in der Fischerei: BKü (Küstenfischerei, 10 Wochen), BK bzw. BKW (kleine Hochseefischerei, 2 Semester, verkürzt 1 Semester) und BG bzw. BGW (große Hochseefischerei, 4 Semester, verkürzt 2 Semester).",
+      "whoCanUseIt": "Für BKü und den regulären BKW-Lehrgang: Ausbildung zum Schiffsmechaniker, Matrosen oder Fischwirt (Schwerpunkt Kleine Hochsee- und Küstenfischerei) und 12 Monate Decksdienst in der Seefischerei. Der verkürzte BKW-Lehrgang setzt zusätzlich das Zeugnis BKü (oder eine Sonderzulassung des BSH) voraus. Für BGW nennt das Antragsformular 24 Monate Fahrzeit in der Hochseefischerei oder die genannte Ausbildung mit Berufsschulabschluss und 12 Monate Decksdienst; die Kursseite verlangt außerdem den mittleren Bildungsabschluss. Bewerber aus dem nicht-deutschsprachigen Ausland müssen Deutschkenntnisse nachweisen.",
+      "howToAccess": "Für BKü und BKW den PDF-Antrag ausfüllen und per Post oder E-Mail an info@seefahrtschule.niedersachsen.de senden; für BGW ist auch eine Online-Anmeldung möglich. Für BKü und BKW ist unter anderem die Seediensttauglichkeit nachzuweisen. Nächste Termine laut Schule: BKü vom 11.01.2027 bis Ostern 2027, BK am 19.08.2027, BG am 03.02.2027 und 19.08.2027; BKü und BK vorbehaltlich ausreichender Teilnehmerzahl.",
       "accessUrl": "https://seefahrtschule.de/aufnahmeantraege/",
       "sources": [
         {
@@ -197,7 +197,8 @@
           "consultedOn": "2026-12-26",
           "quotes": [
             "der mittlere Bildungsabschluss, der auch im Rahmen von Buchstabe b) erreicht werden kann",
-            "Dauer der Ausbildung: 4 Semester"
+            "Dauer der Ausbildung: 4 Semester",
+            "eine Seefahrtzeit im Decksdienst von 48 Monaten"
           ]
         },
         {
@@ -228,11 +229,42 @@
           "quotes": [
             "Für den nautischen Schiffsdienst auf Fischereifahrzeugen von weniger als 24 Metern Länge in der Küstenfischerei wird auf Antrag das Befähigungszeugnis erteilt über die Befähigung zum Kapitän BKü."
           ]
+        },
+        {
+          "url": "https://seefahrtschule.de/wp-content/uploads/2025/01/Aufnahmeantrag_BK-BKue.pdf",
+          "title": "Aufnahmeantrag Fachschule Nautik BKW/BKü",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Nautisches Befähigungszeugnis BKW, 2 Semester",
+            "Nautisches Befähigungszeugnis BKW verkürzt, 1 Semester",
+            "Vorlage eines nautischen Befähigungszeugnisses BKü",
+            "Nachweis über Seediensttauglichkeit in Kopie",
+            "Nachweis über ausreichende Deutschkenntnisse liegt bei"
+          ]
+        },
+        {
+          "url": "https://seefahrtschule.de/wp-content/uploads/2025/01/Aufnahmeantrag_BG.pdf",
+          "title": "Aufnahmeantrag Fachschule Nautik BGW",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Nautisches Befähigungszeugnis BGW verkürzt, 2 Semester",
+            "Bewerber mit 24 Monaten Fahrzeit in der Hochseefischerei",
+            "Bescheinigungen über 12 Monate abgeleistete Fahrzeit im Decksdienst in der Seefischerei"
+          ]
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/see-bv/__34.html",
+          "title": "§ 34 See-BV - Einzelnorm",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Für den Erwerb des Zeugnisses über die Befähigung zum Kapitän BG hat der Bewerber eine Seefahrtzeit von 24 Monaten in der Dienststellung als Nautischer Wachoffizier in der Großen Hochseefischerei nachzuweisen.",
+            "Für den Erwerb des Zeugnisses über die Befähigung zum Kapitän BK hat der Bewerber eine Seefahrtzeit von 24 Monaten in der Dienststellung als Nautischer Wachoffizier in der Kleinen Hochseefischerei nachzuweisen."
+          ]
         }
       ],
-      "notes": "Das Zeugnis Kapitän BKü gilt für den nautischen Dienst auf Fischereifahrzeugen unter 24 Metern Länge in der Küstenfischerei und wird auf Antrag erteilt. Der Lehrgang ist keine Fanglizenz.",
+      "notes": "Der Abschluss eines Lehrgangs allein macht nicht zum Kapitän BK oder BG: Dafür sind zusätzlich 24 Monate als Nautischer Wachoffizier in der jeweiligen Hochseefischerei nachzuweisen. Kapitän BKü gilt für Fischereifahrzeuge unter 24 Metern Länge in der Küstenfischerei und wird auf Antrag erteilt. Die Kursseite zu BG nennt 48 Monate Decksdienst, das Antragsformular 24; vor der Anmeldung bei der Schule bestätigen. Der Lehrgang ist keine Fanglizenz.",
       "metaTitle": "Kapitän in der Seefischerei werden: Lehrgänge in Cuxhaven",
-      "metaDescription": "Lehrgänge BKü, BK und BG an der Staatlichen Seefahrtschule Cuxhaven: Zulassung, Dauer, nächste Termine und Anmeldung."
+      "metaDescription": "Lehrgänge BKü, BKW und BGW der Seefahrtschule Cuxhaven: Zulassung, Dauer, nächste Termine, Anmeldung und weitere Schritte zum Kapitän."
     }
   ],
   "news": [],
