@@ -7,7 +7,7 @@
   "summary": "Wat de Vlaamse teksten zeggen over de visvergunning bij verkoop van een vaartuig en over steun voor een eerste vissersvaartuig en aquacultuur in België.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Op 23 december 2026 zijn Vlaamse regelgeving in de Vlaamse Codex en het Belgisch Staatsblad en een overzicht van VLAIO gelezen. Wallonië, Brussel, federale regels over de registratie van vaartuigen, erfopvolging en opleiding zijn niet onderzocht. Op 26 december 2026 is de pagina van het Fonds voor Scheepsjongeren op vlaanderen.be gelezen.",
+    "note": "Op 23 december 2026 zijn Vlaamse regelgeving in de Vlaamse Codex en het Belgisch Staatsblad en een overzicht van VLAIO gelezen. Wallonië, Brussel, federale regels over de registratie van vaartuigen en erfopvolging zijn niet onderzocht. Op 26 december 2026 is de pagina van het Fonds voor Scheepsjongeren op vlaanderen.be gelezen. Op 26 december 2026 is ook de VDAB-pagina over opleiding voor de zeevisserij gelezen en toegevoegd.",
     "methods": [
       {
         "method": "KNOWN_SOURCE",
@@ -20,6 +20,10 @@
       {
         "method": "KNOWN_SOURCE",
         "detail": "https://www.vlaio.be/nl/subsidies-financiering/subsidiedatabank/maatregelen/visserij-en-aquacultuursector-steunmogelijkheden-fiva-en-efmzva"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://maritiem.vdab.be/opleidingen/BST-Zeevisserij"
       }
     ]
   },
@@ -38,6 +42,13 @@
         "id": "claude-2026-12-26",
         "tool": "CLAUDE",
         "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-training-it-be-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
       }
@@ -116,6 +127,40 @@
         }
       ],
       "targetProfiles": ["NEW_ENTRANT"]
+    },
+    {
+      "id": "be-vdab-basisveiligheid-zeevisserij",
+      "generatorId": "claude-training-it-be-2026-12-26",
+      "name": "VDAB: STCW Basic Safety Training voor de zeevisserij",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "VDAB Maritiem Opleidingscentrum",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Opleiding van één week, de STCW Basic Safety Training, met basisvaardigheden rond veiligheid aan boord die toegang geeft tot de zeevisserij.",
+      "whoCanUseIt": "Werkzoekenden met een aanbevelingsbrief van de zeevisserij, waarin de reder belooft je na de opleiding aan te werven. Actieve vissers richten zich tot het Zeevissersfonds.",
+      "howToAccess": "Bezorg de aanbevelingsbrief met je opleidingsvraag en persoonlijke informatie aan het Maritiem Opleidingscentrum via infomaritiem@vdab.be of per post.",
+      "accessUrl": "https://maritiem.vdab.be/opleidingen/BST-Zeevisserij",
+      "sources": [
+        {
+          "url": "https://maritiem.vdab.be/opleidingen/BST-Zeevisserij",
+          "title": "VDAB - Maritieme opleidingen",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Bij het VDAB Maritiem Opleidingscentrum kun je als werkzoekende terecht voor opleiding die toegang geeft tot de zeevisserij; namelijk de STCW Basic Safety Training.",
+            "Deze opleiding van één week omvat allerhande basisvaardigheden rond veiligheid",
+            "Om deel te mogen nemen aan deze opleiding dien je te beschikken over een aanbevelingsbrief van de zeevisserij.",
+            "In deze aanbevelingsbrief maakt de reder een aanwervingsbelofte na het volgen van de opleiding.",
+            "aan het Maritiem Opleidingscentrum via infomaritiem@vdab.be of per post",
+            "Vissers actief in de zeevisserij nemen contact op met het Fonds voor Bestaanszekerheid voor de zeevisser, het Zeevissersfonds."
+          ]
+        }
+      ],
+      "notes": "De opleiding geeft geen visvergunning.",
+      "metaTitle": "Opleiding voor de zeevisserij bij VDAB",
+      "metaDescription": "Werkzoekenden kunnen bij het VDAB Maritiem Opleidingscentrum de veiligheidsopleiding volgen die toegang geeft tot de zeevisserij."
     }
   ],
   "news": [],
