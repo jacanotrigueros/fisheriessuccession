@@ -3,11 +3,11 @@
   "schemaVersion": "1.0.0",
   "country": "IT",
   "officialName": "Italia",
-  "published": "2026-12-23",
+  "published": "2026-12-26",
   "summary": "Consulta la procedura del MASAF per chiedere o rinnovare una licenza di pesca professionale in mare e per chiedere il nulla osta prima di acquistare un peschereccio senza licenza.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "La ricerca del 5 dicembre 2026 ha verificato la pagina ministeriale sulle licenze e le relative condizioni di riutilizzo. Restano da verificare il cambio di titolare di una licenza, la pesca professionale nelle acque interne e il subentro negli impianti di acquacoltura nelle acque interne. Il 22 dicembre 2026 sono stati letti su Normattiva gli articoli del Codice della navigazione su armatore, trascrizione e concessioni. Lo stesso giorno è stata letta nella Gazzetta Ufficiale una circolare ministeriale del 2012 sulle licenze di pesca; non è stato verificato se istruzioni successive l’abbiano modificata. Il 23 dicembre 2026 sono stati letti l’articolo 6 del decreto ministeriale del 26 luglio 1995 e il decreto del 2000 che ne ha soppresso la lettera d); non esiste un testo consolidato.",
+    "note": "La ricerca del 5 dicembre 2026 ha verificato la pagina ministeriale sulle licenze e le relative condizioni di riutilizzo. Restano da verificare il cambio di titolare di una licenza, la pesca professionale nelle acque interne e il subentro negli impianti di acquacoltura nelle acque interne. Il 22 dicembre 2026 sono stati letti su Normattiva gli articoli del Codice della navigazione su armatore, trascrizione e concessioni. Lo stesso giorno è stata letta nella Gazzetta Ufficiale una circolare ministeriale del 2012 sulle licenze di pesca; non è stato verificato se istruzioni successive l’abbiano modificata. Il 23 dicembre 2026 sono stati letti l’articolo 6 del decreto ministeriale del 26 luglio 1995 e il decreto del 2000 che ne ha soppresso la lettera d); non esiste un testo consolidato. Il 26 dicembre 2026 è stato letto in Gazzetta Ufficiale il Programma nazionale triennale 2025-2027.",
     "methods": [
       {
         "method": "WEB_SEARCH",
@@ -43,6 +43,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-22",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
       }
     ]
@@ -264,6 +271,43 @@
           ],
           "verification": {
             "checkedOn": "2026-12-23",
+            "method": "BROWSER"
+          }
+        }
+      ]
+    },
+    {
+      "id": "it-programma-triennale-pesca-2025-2027",
+      "generatorId": "claude-2026-12-26",
+      "name": "Programma nazionale triennale della pesca e dell'acquacoltura 2025-2027",
+      "metaTitle": "Italia: programma triennale della pesca 2025-2027",
+      "metaDescription": "Il programma nazionale include tra gli obiettivi il ricambio generazionale nella pesca e nell'acquacoltura.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Il programma fissa gli obiettivi nazionali per la pesca e l'acquacoltura. Tra questi c'è il ricambio generazionale, con programmi di tutoraggio e formazione mirati ai giovani imprenditori.",
+      "whoCanUseIt": "È un documento di programmazione: non è di per sé una domanda da presentare.",
+      "howToAccess": "Il testo è pubblicato in Gazzetta Ufficiale.",
+      "accessUrl": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=25A03764&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2025-07-12&art.progressivo=0",
+      "languages": ["it"],
+      "notes": "Il programma non dice che un corso o un contributo sia aperto ora.",
+      "sources": [
+        {
+          "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=25A03764&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2025-07-12&art.progressivo=0",
+          "title": "Programma nazionale triennale della pesca e dell'acquacoltura 2025-2027",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Programma nazionale triennale della pesca e dell'acquacoltura 2025-2027",
+            "il ricambio generazionale, la diversificazione delle attivita'",
+            "Promuovere il ricambio generazionale e l'inclusione: sostenere la partecipazione dei giovani e delle donne nel settore imprenditoriale",
+            "programmi di tutoraggio e formazione mirati a giovani imprenditori"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-26",
             "method": "BROWSER"
           }
         }

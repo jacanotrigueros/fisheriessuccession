@@ -2230,6 +2230,68 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "bmluk.gv.at",
+      "ground": "TERMS",
+      "termsUrl": "https://www.bmluk.gv.at/impressum.html",
+      "readOn": "2026-12-26",
+      "quote": "Außer zu kommerziellen Zwecken ist bei Quellenangabe ein Nachdruck vorbehaltlich anderslautender Bestimmungen gestattet.",
+      "finding": "Reproduction for non-commercial purposes is allowed with the source named. The pages cited carry no other terms.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "vlaanderen.be",
+      "ground": "TERMS",
+      "termsUrl": "https://www.vlaanderen.be/over-vlaanderenbe/disclaimer",
+      "readOn": "2026-12-26",
+      "quote": "U bent steeds vrij de informatie op deze webpagina zonder verdere voorwaarden te hergebruiken",
+      "finding": "The disclaimer allows the information on the page to be reused without further conditions, under the Bestuursdecreet.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "PERMITTED"
+      }
+    },
+    {
+      "host": "portal-fischerei.de",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.portal-fischerei.de/impressum",
+      "readOn": "2026-12-26",
+      "finding": "The imprint states that the copyright in texts and images lies with the ministry and states no terms on quoting or linking.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "lv.vlaanderen.be",
+      "ground": "NO_PERMISSION",
+      "readOn": "2026-12-26",
+      "finding": "The disclaimer allows reproduction for personal use and keeps all other rights, so no record cites this host.",
+      "route": "A permission from the operator would let a record cite it.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "formations.mer.gouv.fr",
+      "ground": "NO_PERMISSION",
+      "readOn": "2026-12-26",
+      "finding": "The legal notice limits reuse of official documents and requires the author's agreement for other content, while the page footer names an open licence. Until the operator settles this, no record cites this host.",
+      "route": "A permission or clarification from the operator would let a record cite it.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
