@@ -5,7 +5,7 @@
     "country": "LT"
   },
   "language": "lt",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-26",
   "context": [
     "Atskirkite laivo nuosavybę, žvejybos pajėgumą, teisę į žvejybos galimybes, kvotą ir leidimą.",
     "Akvakultūros žuvų nuosavybė nėra leidimas vykdyti veiklą."
@@ -116,6 +116,11 @@
       "date": "2026-12-22",
       "by": "CLAUDE (claude-sonnet-5-6)",
       "summary": "2024 m. Europos Parlamento tyrimo 5 lentelė (https://www.europarl.europa.eu/RegData/etudes/STUD/2024/759324/IPOL_STU(2024)759324_EN.pdf) rodo, kad Lietuvos programoje 17 ir 19 straipsniams skirta nulis eurų. Nacionalinės paramos pirmajam laivui nerasta."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Ieškota mokymų ir konsultavimo. Nieko nepridėta; tai nereiškia, kad pasiūlos nėra."
     }
   ]
 }
