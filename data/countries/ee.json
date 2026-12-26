@@ -224,7 +224,7 @@
           "url": "https://pta.agri.ee/ettevotjale-tootjale-ja-turustajale/kutseline-kalapuuk/puugiload-ja-voimalused",
           "title": "Püügiload ja -võimalused | Põllumajandus- ja Toiduamet",
           "consultedOn": "2026-12-26",
-          "quotes": ["Kalalaeva kalapüügiluba antakse äriregistris registreeritud ettevõtjale tema valduses olevale kalalaevale"]
+          "quotes": ["Kaluri kalapüügiloale kantud kaluri kutsekvalifikatsioon peab olema vähemalt \"Rannakalur, tase 4\"."]
         },
         {
           "url": "https://www.riigiteataja.ee/akt/112052026037",
@@ -236,7 +236,7 @@
           ]
         }
       ],
-      "notes": "Kalalaeva püügiluba antakse ettevõtjale, mitte kutse omanikule; ajaloolise püügiõiguse võõrandamine on eraldi toiming.",
+      "notes": "Rannakaluri kutse ei asenda kaluri kalapüügiluba. Ajaloolise püügiõiguse võõrandamine on eraldi toiming.",
       "metaTitle": "Rannakaluri kutse ja koolitus Eestis",
       "metaDescription": "Rannakaluri kutse eeltingimused: varasem rannapüügi kogemus kutselise kaluri kõrval ja vähemalt 18 aasta vanus."
     }
