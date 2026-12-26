@@ -4,10 +4,10 @@
   "country": "DK",
   "officialName": "Danmark",
   "published": "2026-12-26",
-  "summary": "Her finder du oplysninger fra officielle kilder om fiskerilicens ved ejerskifte, overdragelse af kvoter, registrering af ejerskifte, lånekvoter til førstegangsetablerede, godkendelse af akvakulturvirksomheder og uddannelsen til erhvervsfisker.",
+  "summary": "Her finder du oplysninger fra officielle kilder om fiskerilicens ved ejerskifte, overdragelse af kvoter, registrering af ejerskifte, lånekvoter til førstegangsetablerede, tilskud til det første fartøj, godkendelse af akvakulturvirksomheder og uddannelsen til erhvervsfisker.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "22. december 2026 blev fiskeriloven, reguleringsbekendtgørelserne og sider fra Miljøstyrelsen, Søfartsstyrelsen og Fødevarestyrelsen læst. Rådgivning, støtte og overdragelse af akvakulturtilladelser er ikke dokumenteret endnu. 23. december 2026 blev fiskerilovens regler om arv og bekendtgørelsen om fartøjer læst. 26. december 2026 blev bekendtgørelsen om erhvervsfiskeriets grundkursus læst.",
+    "note": "22. december 2026 blev fiskeriloven, reguleringsbekendtgørelserne og sider fra Miljøstyrelsen, Søfartsstyrelsen og Fødevarestyrelsen læst. Rådgivning og overdragelse af akvakulturtilladelser er ikke dokumenteret endnu. 23. december 2026 blev fiskerilovens regler om arv og bekendtgørelsen om fartøjer læst. 26. december 2026 blev bekendtgørelsen om erhvervsfiskeriets grundkursus læst. Samme dag blev bekendtgørelsen og fondens side om tilskud til yngre fiskere læst.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
@@ -36,6 +36,14 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://www.retsinformation.dk/eli/lta/2023/870"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.retsinformation.dk/eli/lta/2024/299"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://fiskeafgiftsfonden.dk/tilskudsordning-yngre-fiskere/"
       }
     ]
   },
@@ -272,13 +280,68 @@
           }
         }
       ]
+    },
+    {
+      "id": "dk-foerstegangsetablering-tilskud",
+      "generatorId": "claude-2026-12-26",
+      "name": "Tilskud til yngre fiskeres førstegangsetablering",
+      "metaTitle": "Tilskud til yngre fiskeres første fartøj",
+      "metaDescription": "Bekendtgørelse nr. 299 af 2024 om tilskud til yngre fiskeres første køb af et fiskerfartøj: betingelser, støttesats og de midler, fonden oplyser.",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "UNKNOWN",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Fiskeafgiftsfonden",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Tilskud til første erhvervelse af et fiskerfartøj eller af mindst 33 pct. heraf, inden for den bevillingsmæssige ramme: 40 pct. af de tilskudsberettigede udgifter, dog højst 500.000 kr. pr. fisker og fartøj.",
+      "whoCanUseIt": "Personer, der på ansøgningstidspunktet er højst 40 år og har opnået blåt bevis eller kan dokumentere, at de i mindst 5 år har opfyldt betingelserne for at være registreret som erhvervsfisker med A-status. Fartøjet skal være under 24 meter langt, være mellem 5 og 30 år gammelt, være udstyret til fiskeri og tilhøre et flådesegment med balance mellem fiskerikapacitet og fiskerimuligheder.",
+      "howToAccess": "Ansøgningen sendes til Fiskeafgiftsfondens sekretariat. Fartøjet må ikke erhverves, før ansøgningen er indsendt. Ansøgeren skal eje fartøjet eller den relevante andel senest 3 måneder efter tilsagnet og drive erhvervsmæssigt fiskeri med fartøjet i mindst 3 år fra udbetalingen af tilskuddet.",
+      "accessUrl": "https://fiskeafgiftsfonden.dk/tilskudsordning-yngre-fiskere/",
+      "languages": ["da"],
+      "calls": [],
+      "notes": "Fonden oplyser på sin side, at der kun er 113.000 kr. tilbage, så et fuldt tilsagn på 500.000 kr. ikke kan opnås. Sætningen er ikke dateret på siden. Siden nævner også en tidligere frist, 31. december 2021, og modtagere frem til august 2026. Spørg fonden, før du regner med tilskuddet.",
+      "sources": [
+        {
+          "url": "https://www.retsinformation.dk/eli/lta/2024/299",
+          "title": "Bekendtgørelse om tilskud til yngre fiskeres førstegangsetablering, nr. 299 af 19. marts 2024",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Fiskeafgiftsfonden kan inden for den bevillingsmæssige ramme yde tilskud til yngre fiskeres første erhvervelse af et fiskerfartøj",
+            "en støtteintensitet på 40 pct. af de samlede tilskudsberettigede udgifter, dog maksimalt 500.000 kr. pr. fisker og fiskerfartøj",
+            "Fiskerfartøjet må ikke erhverves, før ansøger har indsendt ansøgning om tilsagn om tilskud.",
+            "ved at eje mindst 33 pct. af fiskerfartøjet",
+            "har en længde på under 24 meter",
+            "er mellem 5 og 30 år gammelt",
+            "Første erhvervelse af et fiskerfartøj: Personen har ikke tidligere været registreret med et fiskerfartøj i fartøjsregistreret.",
+            "Yngre fiskere: Fysiske personer, der ønsker at erhverve et fiskerfartøj eller andel heraf for første gang, og som på tidspunktet for indgivelsen af ansøgningen ikke er over 40 år gammel, og som har opnået blåt bevis eller kan dokumentere at have opfyldt vilkårene for at være registreret som erhvervsfisker med A-status i minimum 5 år i medfør af fiskerilovens § 14.",
+            "er udstyret til fiskeriaktiviteter",
+            "hører til i et flådesegment, hvor der ifølge den senest tilgængelige fiskerikapacitetsrapport er balance i de fiskerimuligheder, der er til rådighed for det pågældende segment.",
+            "Ansøgning om tilsagn til tilskud skal indgives til Fiskeafgiftsfondens sekretariat",
+            "senest 3 måneder efter tidspunktet for tildeling af tilsagn",
+            "ansøger driver erhvervsmæssigt fiskeri med det fiskerfartøj, hvortil der er ydet tilskud til erhvervelsen i mindst 3 år fra udbetaling af tilskuddet"
+          ]
+        },
+        {
+          "url": "https://fiskeafgiftsfonden.dk/tilskudsordning-yngre-fiskere/",
+          "title": "Fiskeafgiftsfonden: Tilskud til yngre fiskeres førstegangsetablering",
+          "consultedOn": "2026-12-26",
+          "quotes": ["nu kun 113.000 kr. tilbage", "indtil 31. december 2021, eller indtil midlerne i ordningen er opbrugt"]
+        },
+        {
+          "url": "https://fm.dk/media/3ucji2pn/ffl23a24.pdf",
+          "title": "Forslag til finanslov for finansåret 2023, § 24. Ministeriet for Fødevarer, Landbrug og Fiskeri, s. 139",
+          "consultedOn": "2026-12-26",
+          "quotes": ["Fiskeafgiftsfonden som er en forvaltningsmyndighed omfattet af reglerne i forvaltningsloven"]
+        }
+      ]
     }
   ],
   "news": [],
   "limitations": [
     "Det er ikke dokumenteret, om eller hvordan en godkendelse eller miljøtilladelse til akvakultur kan overdrages til en ny ejer.",
     "Uddannelse og rådgivning til erhvervsfiskeri og akvakultur er ikke dokumenteret endnu.",
-    "Ingen åben støtteordning til køb af det første fiskefartøj er dokumenteret. Andre støtteformer er ikke kontrolleret."
+    "Det er ikke dokumenteret, hvor mange midler der i dag er tilbage i ordningen til yngre fiskeres førstegangsetablering. Andre støtteformer er ikke kontrolleret."
   ],
   "metaTitle": "Danmark: overtag fiskeri, fiskefartøj eller akvakultur",
   "metaDescription": "Fiskerilicens ved ejerskifte, overdragelse af kvoter, Skibsregistret og godkendelse af akvakultur i Danmark, med officielle kilder.",

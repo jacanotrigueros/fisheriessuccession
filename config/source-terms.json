@@ -2292,6 +2292,32 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "fiskeafgiftsfonden.dk",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://fiskeafgiftsfonden.dk/",
+      "readOn": "2026-12-26",
+      "finding": "Only a copyright line in the footer; no terms of use were linked on the pages read.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "fm.dk",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://fm.dk/",
+      "readOn": "2026-12-26",
+      "finding": "No copyright notice, terms of use or reuse policy was linked in the footer of the front page; only privacy, cookie and accessibility links.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
