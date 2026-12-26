@@ -3,11 +3,11 @@
   "schemaId": "country-snapshot",
   "country": "EE",
   "officialName": "Eesti",
-  "published": "2026-12-22",
+  "published": "2026-12-26",
   "summary": "Siit leiad ametlikest allikatest pärinevat teavet ajaloolise püügiõiguse võõrandamise, kalalaevade registri, kutselise kalapüügi lubade ja vesiviljeluse tegevusloa kohta.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "22. detsembril 2026 loeti kalapüügiseadust ning Põllumajandus- ja Toiduameti lehti kalalaevade registri, püügilubade ja vesiviljeluse kohta. Toetused, koolitus, nõustamine ja keskkonnalubade üleandmine ei ole veel dokumenteeritud.",
+    "note": "22. detsembril 2026 loeti kalapüügiseadust ning Põllumajandus- ja Toiduameti lehti kalalaevade registri, püügilubade ja vesiviljeluse kohta. 26. detsembril 2026 lisati rannakaluri kutse. Toetused, muu koolitus, nõustamine ja keskkonnalubade üleandmine ei ole veel dokumenteeritud.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
@@ -24,6 +24,14 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://pta.agri.ee/ettevotjale-tootjale-ja-turustajale/loomakasvatus/vesiviljelus"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://kalurikutse.ee/"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://kalurikutse.ee/materjalid/taotlemise-eeltingimused/"
       }
     ]
   },
@@ -36,6 +44,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-22",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-ee-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
       }
     ]
@@ -167,12 +182,54 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ee-rannakaluri-kutse",
+      "generatorId": "claude-ee-2026-12-26",
+      "name": "Rannakaluri kutse (tase 4) ja täienduskoolitus",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Eesti Kalurite Liit",
+      "operatorType": "UNKNOWN",
+      "whatItOffers": "Reguleeritud rannakaluri kutse, mis annab õiguse tegutseda kutselise kalurina. Kutseandja lehe järgi korraldab täienduskoolitusi Hiiumaa gümnaasium ja rakenduslik kolledž (HIIG+).",
+      "whoCanUseIt": "Taotlejal peab olema varasem rannapüügi kogemus ja ta peab kutseeksami päeval olema vähemalt 18-aastane.",
+      "howToAccess": "Kogemuse saab käies püügil kaasas kaluriga, kellel on Eestis antud rannakaluri kutse ja kes on kantud kalapüügiloale. Lehe lugemise päeval teatas kutseandja, et kuni 2026. aasta lõpuni taotlemise dokumente vastu ei võeta; vaata lehelt uut vooru.",
+      "accessUrl": "https://kalurikutse.ee/",
+      "sources": [
+        {
+          "url": "https://kalurikutse.ee/",
+          "title": "Kutsetunnistus rannakalurile - Eesti Kalurite Liit",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Rannakaluri kutse(tunnistus) annab õiguse tegutseda kutselise kalurina, sest rannakaluri kutse on Eestis reguleeritud.",
+            "KUNI 2026. AASTA LÕPUNI KUTSE TAOTLEMISE DOKUMENTIDE VASTUVÕTTU EI TOIMU.",
+            "Hiiumaa gümnaasium ja rakenduslik kolledž (HIIG+)",
+            "Rannakalur, tase 4"
+          ]
+        },
+        {
+          "url": "https://kalurikutse.ee/materjalid/taotlemise-eeltingimused/",
+          "title": "Rannakaluri kutse taotlemise eeltingimused - Eesti Kalurite Liit",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Ilma varasema rannapüügi kogemuseta rannakaluri kutset taotleda ei saa.",
+            "Varasema rannapüügi kogemuse omandamiseks on vaja käia püügil kaasas kaluri(te)ga, kellel on Eestis antud rannakaluri kutse(tunnistus) ja kes on kantud kalapüügiloale.",
+            "Kutse taotleja peab olema kutseeksami päeval vähemalt 18-aastane."
+          ]
+        }
+      ],
+      "notes": "Kutse ei anna iseenesest püügiluba ega ajaloolist püügiõigust.",
+      "metaTitle": "Rannakaluri kutse ja koolitus Eestis",
+      "metaDescription": "Rannakaluri kutse eeltingimused: varasem rannapüügi kogemus kutselise kaluri kõrval ja vähemalt 18 aasta vanus."
     }
   ],
   "news": [],
   "limitations": [
     "Kalapüügiloa või keskkonnaloa üleminek uuele omanikule ei ole dokumenteeritud.",
-    "Koolitus ja nõustamine kutselise kalapüügi ja vesiviljeluse alal ei ole veel dokumenteeritud.",
+    "Vesiviljeluse koolitus ja nõustamine ning kalapüügi nõustamine ei ole veel dokumenteeritud.",
     "Avatud toetust esimese kalalaeva soetamiseks ei ole dokumenteeritud. Muid toetusi ei ole kontrollitud."
   ],
   "metaTitle": "Eesti: võta üle kalalaev või vesiviljelusettevõte",

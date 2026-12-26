@@ -212,6 +212,17 @@
       "status": "TO_CHECK",
       "reason": "Tutkinnon perusteet; lähdettä ja sen käyttöehtoja ei ole vielä luettu.",
       "checkedOn": "2026-12-26"
+    },
+    {
+      "id": "fi-kalatalouden-perustutkinto-livia-lahde",
+      "name": "Kalatalouden perustutkinto (Ammattiopisto Livia)",
+      "url": "https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000033417",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Opintopolun toteutussivu luettiin selaimessa.",
+      "foundBy": "fi-national-inland",
+      "checkedOn": "2026-12-26",
+      "resourceId": "fi-kalatalouden-perustutkinto-livia"
     }
   ],
   "expectedInstruments": [
@@ -265,6 +276,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Haettiin koulutusta ja sukupolvenvaihdosneuvontaa. Mitään ei lisätty; se ei tarkoita, ettei tarjontaa ole."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Koulutushaku: Ammattiopisto Livian kalatalouden perustutkinto lisättiin Opintopolun sivun perusteella."
     }
   ]
 }

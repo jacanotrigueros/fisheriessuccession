@@ -89,6 +89,17 @@
       "foundBy": "ee-aquaculture",
       "checkedOn": "2026-12-22",
       "resourceId": "ee-vesiviljeluse-tegevusluba"
+    },
+    {
+      "id": "ee-rannakaluri-kutse-allikas",
+      "name": "Rannakaluri kutse (tase 4) ja täienduskoolitus",
+      "url": "https://kalurikutse.ee/",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Kutseandja lehed loeti veebilehitsejas.",
+      "foundBy": "ee-inland",
+      "checkedOn": "2026-12-26",
+      "resourceId": "ee-rannakaluri-kutse"
     }
   ],
   "expectedInstruments": [
@@ -132,6 +143,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Otsiti koolitust ja nõustamist. Midagi ei lisatud; see ei tähenda, et pakkumisi pole."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Koolitushaku tulemus: rannakaluri kutse ja selle eeltingimused lisati kutseandja lehtede põhjal."
     }
   ]
 }
