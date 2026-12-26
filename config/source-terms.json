@@ -887,14 +887,15 @@
     {
       "host": "bim.ie",
       "ground": "NO_PERMISSION",
-      "readOn": "2026-12-14",
-      "finding": "No permission for quoting or linking this host is on record, so no record cites it.",
+      "readOn": "2026-12-26",
+      "finding": "The re-use page (https://bim.ie/news-and-events/re-use-of-public-sector-information/) permits re-use without prior permission, but the terms of use allow links to the home page only. The two are not reconciled, so no record cites it.",
       "route": "A permission from the operator, or a published notice that grants these uses, would let a record cite it.",
       "uses": {
         "quote": "UNKNOWN",
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
-      }
+      },
+      "termsUrl": "https://bim.ie/about/corporate-governance/disclaimer/"
     },
     {
       "host": "portugal2030.pt",

@@ -5,7 +5,7 @@
     "country": "SE"
   },
   "language": "sv",
-  "updatedOn": "2026-12-15",
+  "updatedOn": "2026-12-26",
   "context": [
     "Håll isär fartygets ägare, fiskelicensinnehavaren, fisketillståndet, fiskerättigheterna och de årliga fiskemöjligheterna. Havs- och vattenmyndigheten prövar licens och överlåtelser; Transportstyrelsen för fartygsregistret.",
     "Fiske i insjöar och på enskilt vatten följer egna regler. Ett fiskearrende är ett avtal med fastighetsägaren och ersätter inte myndighetens licens."
@@ -160,6 +160,11 @@
       "date": "2026-12-15",
       "by": "CLAUDE (claude-sonnet-5-5)",
       "summary": "Sökte stöd till ett första fiskefartyg: förordning (2022:1461), https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-20221461-om-stod-fran-europeiska_sfs-2022-1461/ , anger inget sådant stöd. Noterat som begränsning."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Sökt efter utbildning och rådgivning om generationsväxling. Inget lades till; det betyder inte att inget finns."
     }
   ]
 }
