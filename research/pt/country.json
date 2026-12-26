@@ -248,9 +248,9 @@
       "id": "pt-dgrm-formacao-maritimos",
       "name": "Formação - DGRM",
       "url": "https://www.dgrm.pt/formacao",
-      "kind": "TRAINING",
+      "kind": "OFFICIAL_PORTAL",
       "status": "ADMITTED",
-      "reason": "Página da autoridade competente.",
+      "reason": "Página da autoridade competente, registada como portal: homologa cursos e lista entidades formadoras, sem ministrar formação.",
       "checkedOn": "2026-12-26",
       "resourceId": "pt-dgrm-formacao-maritimos"
     },
@@ -319,7 +319,7 @@
     {
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
-      "summary": "Procurada a formação. A página de formação da DGRM foi incluída. O site do For-Mar não respondeu a 26 de dezembro de 2026. A consultoria não foi encontrada."
+      "summary": "Procurada a formação. A página de formação da DGRM foi incluída como portal oficial. O site do For-Mar não respondeu a 26 de dezembro de 2026. A consultoria não foi encontrada."
     }
   ]
 }
