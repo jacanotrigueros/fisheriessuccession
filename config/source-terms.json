@@ -2331,6 +2331,19 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "boc.cantabria.es",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      },
+      "ground": "UNRESERVED",
+      "finding": "The legal notice says reproduction of the gazette's contents belongs to a directorate general, without saying which uses need authorisation, and that access to the electronic edition is free and public. Records quote briefly and link the announcement.",
+      "readOn": "2026-12-26",
+      "termsUrl": "https://boc.cantabria.es/boces/mostrarHipervinculo.do?idLink=148",
+      "route": "A notice that requires authorisation to quote or link, or a request from the operator, would keep the host out."
     }
   ]
 }
