@@ -5,7 +5,7 @@
     "country": "CZ"
   },
   "language": "cs",
-  "updatedOn": "2026-12-23",
+  "updatedOn": "2026-12-26",
   "context": ["Sportovní rybolov je mimo rozsah."],
   "portals": [
     {
@@ -70,6 +70,15 @@
       "foundBy": "cz-vessel",
       "checkedOn": "2026-12-23",
       "resourceId": "cz-oprybarstvi-investice-do-akvakultury"
+    },
+    {
+      "id": "cz-srs-vodnany",
+      "name": "Střední rybářská škola a Vyšší odborná škola vodního hospodářství a ekologie, Vodňany",
+      "url": "https://www.srs-vodnany.cz",
+      "kind": "TRAINING",
+      "status": "TO_CHECK",
+      "reason": "Stránky školy ani podmínky jejich užití zatím nebyly přečteny.",
+      "checkedOn": "2026-12-26"
     }
   ],
   "expectedInstruments": [
@@ -97,6 +106,11 @@
       "date": "2026-12-23",
       "by": "CLAUDE (claude-sonnet-5-6)",
       "summary": "První čtení zákona o rybářství a stránky OP Rybářství."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Hledáno bylo vzdělávání v rybářství. Nic nebylo přidáno; neznamená to, že nabídka neexistuje."
     }
   ]
 }

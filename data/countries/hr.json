@@ -3,11 +3,11 @@
   "schemaId": "country-snapshot",
   "country": "HR",
   "officialName": "Hrvatska",
-  "published": "2026-12-23",
-  "summary": "Ovdje ćeš pronaći potporu za mlade ribare pri prvoj kupnji ribarskog plovila, pravila o prijenosu povlastice za gospodarski ribolov na moru kad se plovilo proda, daruje ili naslijedi te kako se dobiva povlastica za gospodarski ribolov u kopnenim vodama.",
+  "published": "2026-12-26",
+  "summary": "Ovdje ćeš pronaći potporu za mlade ribare pri prvoj kupnji ribarskog plovila, pravila o prijenosu povlastice za gospodarski ribolov na moru kad se plovilo proda, daruje ili naslijedi te kako se dobiva povlastica za gospodarski ribolov u kopnenim vodama. Tu je i stručno osposobljavanje za gospodarski ribolov na moru.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Dana 6. prosinca 2026. pročitani su propisi i natječaji objavljeni u Narodnim novinama. Službeni tekstovi nisu zaštićeni autorskim pravom kada su objavljeni radi službenog informiranja javnosti, pa se ovdje citiraju. Županijske potpore, dozvole za akvakulturu i osposobljavanje još nisu dokumentirani. Zakon o morskom ribarstvu i pravilnik o povlastici za prijenos plovila pročitani su 23. prosinca 2026.",
+    "note": "Dana 6. prosinca 2026. pročitani su propisi i natječaji objavljeni u Narodnim novinama. Službeni tekstovi nisu zaštićeni autorskim pravom kada su objavljeni radi službenog informiranja javnosti, pa se ovdje citiraju. Županijske potpore i dozvole za akvakulturu još nisu dokumentirani. Zakon o morskom ribarstvu i pravilnik o povlastici za prijenos plovila pročitani su 23. prosinca 2026. Pravilnik o stručnom osposobljavanju i njegove izmjene pročitani su 26. prosinca 2026.",
     "methods": [
       {
         "method": "OFFICIAL_GAZETTE",
@@ -24,6 +24,13 @@
         "tool": "CLAUDE",
         "model": "Claude Opus 5.5",
         "processedAt": "2026-12-06",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
       }
     ]
@@ -253,6 +260,56 @@
             "Uvjerenje o položenom ribarskom ispitu bez obveze polaganja ispita, izdaje se osobi koja je stekla strukovnu kvalifikaciju",
             "Iznos visine troškova za provođenje ribarskog ispita po kandidatu iznosi 500,00 kuna."
           ]
+        }
+      ]
+    },
+    {
+      "id": "hr-strucno-osposobljavanje-gospodarski-ribolov",
+      "generatorId": "claude-2026-12-26",
+      "name": "Stručno osposobljavanje za gospodarski ribolov na moru",
+      "metaTitle": "Osposobljavanje za gospodarski ribolov na moru",
+      "metaDescription": "Pravilnik NN 113/2019 i izmjene NN 23/2022: program osposobljavanja, prijava i potvrda za gospodarski ribolov.",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministarstvo poljoprivrede",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Program obuhvaća propise o ribarstvu i zaštiti prirode, rukovanje ribolovnim alatom, dostavu podataka i nadzor ribolova. Nakon osposobljavanja Ministarstvo izdaje potvrdu za gospodarski ribolov. Kandidat ne plaća naknadu za osposobljavanje.",
+      "whoCanUseIt": "Kandidati za obavljanje gospodarskog ribolova na moru. Osobe koje su završile preddiplomski i diplomski sveučilišni studij, integrirani preddiplomski i diplomski sveučilišni studij ili specijalistički diplomski stručni studij iz područja ribarstva mogu dobiti potvrdu bez obveze osposobljavanja, na zahtjev.",
+      "howToAccess": "Prijava (iskaz interesa) podnosi se elektronički, putem mrežnih stranica Ministarstva poljoprivrede, ili osobno u područnoj jedinici ili ispostavi.",
+      "accessUrl": "https://narodne-novine.nn.hr/clanci/sluzbeni/2019_11_113_2275.html",
+      "targetProfiles": ["NEW_ENTRANT"],
+      "languages": ["hr"],
+      "sources": [
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2019_11_113_2275.html",
+          "title": "Pravilnik o stručnom osposobljavanju za obavljanje gospodarskog ribolova (NN 113/2019)",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "osposobljavanje za ribare koje se odnosi na rukovanje vrstama ribolovnog alata koje će upotrebljavati",
+            "Kandidat ne plaća naknadu za stručno osposobljavanje.",
+            "Nakon provedenog stručnog osposobljavanja prema Programu svakom kandidatu Ministarstvo poljoprivrede izdaje potvrdu za gospodarski ribolov.",
+            "osobama koje su završile preddiplomski i diplomski sveučilišni studij ili integrirani preddiplomski i diplomski sveučilišni studij ili specijalistički diplomski stručni studij iz područja ribarstva, izdat će se potvrda za gospodarski ribolov bez obaveze stručnog osposobljavanja prema ovom Programu.",
+            "Na temelju članka 21. stavka 4. Zakona o morskom ribarstvu"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2022_02_23_292.html",
+          "title": "Pravilnik o izmjenama Pravilnika o stručnom osposobljavanju za obavljanje gospodarskog ribolova (NN 23/2022)",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "podnosi prijavu – iskaz interesa elektronički, putem mrežnih stranica Ministarstva poljoprivrede ili osobno u Područnoj jedinici /Ispostavama."
+          ],
+          "verification": {
+            "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
         }
       ]
     }

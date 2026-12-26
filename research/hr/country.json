@@ -5,7 +5,7 @@
     "country": "HR"
   },
   "language": "hr",
-  "updatedOn": "2026-12-23",
+  "updatedOn": "2026-12-26",
   "context": [
     "Županije i Grad Zagreb služe kao zemljopisni okvir za istraživanje, ali ne dokazuju nadležnost za dozvole ni postojanje potpore za nasljeđivanje."
   ],
@@ -155,6 +155,16 @@
       "reason": "Pročitan novi članak 18.: pohrana povlastice kad umre vlasnik plovila. Izmjene NN 30/23 i 14/24 ne mijenjaju tu alineju.",
       "checkedOn": "2026-12-23",
       "resourceId": "hr-prijenos-povlastice-gospodarski-ribolov-more"
+    },
+    {
+      "id": "hr-pravilnik-osposobljavanje",
+      "name": "Pravilnik o stručnom osposobljavanju za obavljanje gospodarskog ribolova",
+      "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2019_11_113_2275.html",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Službeni tekst u Narodnim novinama.",
+      "checkedOn": "2026-12-26",
+      "resourceId": "hr-strucno-osposobljavanje-gospodarski-ribolov"
     }
   ],
   "expectedInstruments": [
@@ -198,6 +208,11 @@
       "date": "2026-12-06",
       "by": "RESEARCHER",
       "summary": "Dodana tri nacionalna resursa iz Narodnih novina: potpora za prvu kupnju plovila, prijenos povlastice za gospodarski ribolov na moru i povlastica za slatkovodni gospodarski ribolov. Službeni tekstovi slobodni su prema čl. 18. st. 3. Zakona o autorskom pravu i srodnim pravima."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Traženo je osposobljavanje. Pravilnik i izmjene iz 2022. pročitani su i pravilnik je uvršten. Savjetovanje i portali nisu pretraživani."
     }
   ]
 }
