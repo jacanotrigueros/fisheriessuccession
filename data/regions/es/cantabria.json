@@ -131,9 +131,9 @@
       "operatorType": "PUBLIC",
       "metaTitle": "Cantabria: ayuda para el primer barco de pesca",
       "metaDescription": "Ayuda de Cantabria a jóvenes pescadores para comprar su primer barco. El extracto de 2026 dio un mes de plazo desde julio.",
-      "whatItOffers": "Ayuda para la primera adquisición de un buque de pesca, total, conjunta o parcial, cofinanciada por el FEMPA. La ayuda pública no puede pasar del 40 % de los gastos subvencionables; si el buque se destina exclusivamente a la pesca costera artesanal, se podrá conceder el 100 %.",
-      "whoCanUseIt": "Personas de no más de 40 años que hayan trabajado al menos cinco años como pescador o tengan una cualificación adecuada (Patrón Local de Pesca o Patrón Costero Polivalente, según la eslora del buque entre perpendiculares), y sociedades que pertenezcan al 100 % a personas que cumplan esas condiciones. La convocatoria de 2026 pide a la persona física domicilio fiscal en Cantabria. En la compra conjunta, cada persona debe cumplirlas; en la parcial hace falta al menos el 33 % del buque o de sus acciones. El buque no puede superar los 24 metros de eslora total, debe estar equipado, operativo y sin baja definitiva solicitada, pertenecer a un segmento de flota en equilibrio y llevar en el registro de la flota de la Unión al menos tres años (pesca costera artesanal) o cinco (otros), y como máximo treinta.",
-      "howToAccess": "Con la solicitud del anexo I de cada convocatoria, dirigida a la Consejería y presentada en el Registro Electrónico General del Gobierno de Cantabria o en los demás registros previstos.",
+      "whatItOffers": "Ayuda para la primera adquisición de un buque de pesca, total, conjunta o parcial, cofinanciada por el FEMPA. La ayuda pública no puede pasar del 40 % de los gastos subvencionables; si el buque se destina exclusivamente a la pesca costera artesanal, se podrá conceder el 100 %. No hay un importe fijo en euros por persona: es un porcentaje de los gastos subvencionables, con el valor del buque acreditado por una tasación pericial que aporta quien la pide. La pesca costera artesanal es la de buques de menos de 12 metros de eslora total sin artes de arrastre. Si el crédito no alcanza, se prorratea según la puntuación de cada solicitud, bajando un 0,1 % por puesto y aplicando después un coeficiente. La cofinanciación europea de estas operaciones puede llegar al 70 %.",
+      "whoCanUseIt": "Personas de no más de 40 años que hayan trabajado al menos cinco años como pescador o tengan una cualificación adecuada (Patrón Local de Pesca o Patrón Costero Polivalente, según la eslora del buque entre perpendiculares), y sociedades que pertenezcan al 100 % a personas que cumplan esas condiciones. La convocatoria de 2026 pide a la persona física domicilio fiscal en Cantabria. En la compra conjunta, cada persona debe cumplirlas; en la parcial hace falta al menos el 33 % del buque o de sus acciones. El buque no puede superar los 24 metros de eslora total, debe estar equipado, operativo y sin baja definitiva solicitada, pertenecer a un segmento de flota en equilibrio y llevar en el registro de la flota de la Unión al menos tres años (pesca costera artesanal) o cinco (otros), y como máximo treinta. Las bases exigen además estar de alta o en situación asimilada en el Régimen Especial de la Seguridad Social de los Trabajadores del Mar. La inversión debe mantenerse cinco años desde el pago final.",
+      "howToAccess": "Con la solicitud del anexo I de cada convocatoria, dirigida a la Consejería y presentada en el Registro Electrónico General del Gobierno de Cantabria o en los demás registros previstos. Información administrativa en el 012. La página de la ayuda indica que no hay tasa, un plazo de resolución de 6 meses y silencio negativo.",
       "accessUrl": "https://www.cantabria.es/detalle/-/journal_content/56_INSTANCE_DETALLE/16401/35349495",
       "instrumentType": "GRANT",
       "purposes": ["FIRST_ESTABLISHMENT"],
@@ -185,7 +185,11 @@
             "durante al menos cinco años civiles en el caso de otro tipo de buque.",
             "como máximo durante los treinta años civiles anteriores",
             "muestre equilibrio con las posibilidades de pesca disponibles",
-            "Esté operativo e inscrito en el censo de la Flota Pesquera Operativa y no tenga solicitada la baja definitiva."
+            "Esté operativo e inscrito en el censo de la Flota Pesquera Operativa y no tenga solicitada la baja definitiva.",
+            "Teléfono de información administrativa: llame al 012",
+            "Tasa/Precio público: No",
+            "Plazo de resolución: 6 Meses",
+            "Efectos del Silencio Administrativo o Inactividad de la Administración: Negativo"
           ],
           "verification": {
             "checkedOn": "2026-12-26",
@@ -208,6 +212,49 @@
             "checkedOn": "2026-12-26",
             "method": "BROWSER"
           }
+        },
+        {
+          "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=393662",
+          "title": "Orden DES/28/2023, bases reguladoras, BOC núm. 181",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "podrán ser cofinanciadas hasta un 70% por la",
+            "mediante una tasación pericial del mismo",
+            "para atender las solicitudes presentadas en su intensidad máxima se procederá a",
+            "la realización de un prorrateo, teniendo en cuenta la valoración de las solicitudes",
+            "0,1% por cada puesto que se desciende en la lista priorizada por la valoración",
+            "Régimen Especial de la Seguridad Social de los Trabajadores del Mar",
+            "durante los cinco años siguientes a la fecha del pago final"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://www.cantabria.es/web/atencion-a-la-ciudadania",
+          "title": "Atención Ciudadana del Gobierno de Cantabria",
+          "consultedOn": "2026-12-26",
+          "quotes": ["oac@gobcantabria.es", "012 (INFORMACIÓN GENERAL TELEFÓNICA)"],
+          "verification": {
+            "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
+        }
+      ],
+      "accessCostType": "FREE",
+      "contactPoints": [
+        {
+          "channel": "EMAIL",
+          "label": "Oficina de Atención Ciudadana del Gobierno de Cantabria (información general; teléfono 012)",
+          "value": "oac@gobcantabria.es",
+          "sourceUrl": "https://www.cantabria.es/web/atencion-a-la-ciudadania"
+        }
+      ],
+      "notPublished": [
+        {
+          "question": "AMOUNT_PER_BENEFICIARY",
+          "sourceUrl": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=393662"
         }
       ]
     }
