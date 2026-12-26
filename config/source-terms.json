@@ -2487,6 +2487,19 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "eucnordvest.dk",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://eucnordvest.dk/maritime/north-sea-college/erhvervsfisker/",
+      "readOn": "2026-12-26",
+      "finding": "The programme page and footer read carry no copyright or reuse notice and no terms link.",
+      "route": "A notice that reserves the site's texts, or a request from the school, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
