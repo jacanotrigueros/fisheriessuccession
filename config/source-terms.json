@@ -2448,6 +2448,19 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "for-mar.pt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://for-mar.pt/courses.html",
+      "readOn": "2026-12-26",
+      "finding": "The pages read carry only a copyright line in the footer and a privacy policy link, with no notice restricting reuse, quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
