@@ -4,26 +4,96 @@
   "country": "IT",
   "region": "emilia-romagna",
   "officialName": "Emilia-Romagna",
-  "published": "2026-12-05",
-  "summary": "Per la pesca professionale e l’acquacoltura in Emilia-Romagna, consulta le risorse nazionali ed europee elencate in questa pagina.",
+  "published": "2026-12-26",
+  "summary": "In Emilia-Romagna il bando FEAMPA 2025 per giovani pescatori, ora chiuso, prevedeva il sostegno al primo acquisto di un peschereccio oppure un premio giovani. Valgono anche le risorse nazionali ed europee di questa pagina.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Questo elenco non documenta risorse specifiche del territorio.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "È stata letta la scheda del bando FEAMPA 2025 per giovani pescatori. L’Avviso allegato non è stato letto. Trasferimenti di licenze e formazione non sono documentati.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://agricoltura.regione.emilia-romagna.it/feampa-2021-2027/bandi/2025/feampa-giovani-pescatori/"
+      }
+    ]
   },
   "metadata": {
     "language": "it",
     "sourcePolicy": "PUBLIC_SOURCES_ONLY",
     "generatedBy": [
       {
-        "id": "catalogue",
-        "tool": "OTHER",
-        "model": "Territorial catalogue",
-        "promptVersion": "1.0.0"
+        "id": "claude-2026-12",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "generatorId": "claude-2026-12",
+      "status": "UNKNOWN",
+      "operatorType": "PUBLIC",
+      "id": "emilia-romagna-giovani-pescatori",
+      "name": "Feampa Giovani Pescatori: primo acquisto di un peschereccio o premio giovani",
+      "kind": "FINANCIAL_SUPPORT",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Regione Emilia-Romagna",
+      "metaTitle": "Emilia-Romagna: bando giovani pescatori",
+      "metaDescription": "Bando FEAMPA 2025 per giovani pescatori in Emilia-Romagna: primo acquisto di un peschereccio usato o premio giovani. Chiuso il 30/06/2025.",
+      "whatItOffers": "Il bando prevedeva due sostegni alternativi: il primo acquisto di un peschereccio usato, o di una quota di almeno il 33%, oppure un premio per la creazione di startup di giovani imprenditori. Il bando del 2025 è chiuso dal 30/06/2025.",
+      "whoCanUseIt": "Sostegno rivolto a giovani di età compresa tra 18 e 40 anni. Gli altri requisiti sono nell’Avviso pubblico.",
+      "howToAccess": "Per il bando del 2025 la domanda andava inviata esclusivamente tramite posta elettronica certificata (PEC). Ora è chiuso.",
+      "accessUrl": "https://agricoltura.regione.emilia-romagna.it/feampa-2021-2027/bandi/2025/feampa-giovani-pescatori/",
+      "instrumentType": "GRANT",
+      "purposes": ["FIRST_ESTABLISHMENT"],
+      "targetProfiles": ["NEW_ENTRANT"],
+      "languages": ["it"],
+      "calls": [
+        {
+          "id": "2025",
+          "name": "Avviso pubblico annualità 2025",
+          "state": "CLOSED",
+          "closes": "2025-06-30",
+          "sourceUrl": "https://agricoltura.regione.emilia-romagna.it/feampa-2021-2027/bandi/2025/feampa-giovani-pescatori/",
+          "consultedOn": "2026-12-26"
+        }
+      ],
+      "lastEvidenceDate": "2025-06-30",
+      "implements": [
+        {
+          "resourceId": "eu-emfaf-first-vessel-acquisition",
+          "named": "Feampa",
+          "sourceUrl": "https://agricoltura.regione.emilia-romagna.it/feampa-2021-2027/bandi/2025/feampa-giovani-pescatori/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://agricoltura.regione.emilia-romagna.it/feampa-2021-2027/bandi/2025/feampa-giovani-pescatori/",
+          "title": "Feampa Giovani Pescatori - Agricoltura, caccia e pesca",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "giovani di età compresa tra i 18 ed i 40 anni",
+            "per il primo acquisto di un peschereccio",
+            "quota non inferiore al 33%",
+            "riguardo a un peschereccio usato",
+            "sostenendo la creazione di startup",
+            "uno solo dei due sostegni",
+            "esclusivamente mediante Posta Elettronica Certificata",
+            "finanziato con il fondo europeo Feampa",
+            "Bando Chiuso",
+            "30 giugno 2025"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
+        }
+      ]
+    }
+  ],
   "news": [],
-  "limitations": []
+  "limitations": ["Non è stato trovato un nuovo bando successivo a quello chiuso il 30/06/2025."]
 }
