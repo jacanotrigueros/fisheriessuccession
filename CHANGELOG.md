@@ -3,6 +3,11 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
+## 1.18.0 — 2026-12-26
+
+- Complete the conditions of the LV, MT, PL and SI training records.
+- Add fishing training records for LV, MT, PL and SI.
+
 ## 1.17.0 — 2026-12-26
 
 - Limit the croatian course to sea fishing and state the degrees that exempt.
