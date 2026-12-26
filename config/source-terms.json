@@ -2398,6 +2398,58 @@
       }
     },
     {
+      "host": "srs-vodnany.cz",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.srs-vodnany.cz/stredni-skola-maturitni-obor/",
+      "readOn": "2026-12-26",
+      "finding": "The school page read carries only a copyright line in the footer and no notice restricting reuse, quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "silutespmc.lt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.silutespmc.lt/padaliniai/zuvininkystes-sektorinis-praktinio-mokymo-centras",
+      "readOn": "2026-12-26",
+      "finding": "The centre page read carries only a copyright line in the footer and no notice restricting reuse, quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "nevelestudomany.uni-mate.hu",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://nevelestudomany.uni-mate.hu/hu/web/akvakult%C3%BAra-%C3%A9s-k%C3%B6rnyezetbiztons%C3%A1gi-int%C3%A9zet/halteny%C3%A9szt%C5%91-m%C3%A9rn%C3%B6ki",
+      "readOn": "2026-12-26",
+      "finding": "The programme page read carries only a copyright line in the footer and no notice restricting reuse, quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "sia.ugal.ro",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://sia.ugal.ro/educatie-2/programe-de-licenta/piscicultura-si-acvacultura",
+      "readOn": "2026-12-26",
+      "finding": "The programme page read carries only a copyright line in the footer and no notice restricting reuse, quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
       "host": "boc.cantabria.es",
       "uses": {
         "quote": "UNKNOWN",

@@ -3,11 +3,11 @@
   "schemaId": "country-snapshot",
   "country": "CZ",
   "officialName": "Česko",
-  "published": "2026-12-23",
+  "published": "2026-12-26",
   "summary": "Co o povolení výkonu rybářského práva, rybníkářství a podpoře akvakultury uvádějí české úřední zdroje.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Dne 23. prosince 2026 byl čten zákon o rybářství v e-Sbírce a stránka OP Rybářství na mze.gov.cz. Veterinární a vodoprávní předpisy, dědění, vzdělávání a poradenství nebyly zkoumány.",
+    "note": "Dne 23. prosince 2026 byly prostudovány zákon o rybářství v e-Sbírce a stránka OP Rybářství na mze.gov.cz. Veterinární a vodoprávní předpisy, dědění a poradenství nebyly zkoumány. Dne 26. prosince 2026 byl doplněn maturitní obor Rybářství ve Vodňanech. Další nabídka vzdělávání nebyla zmapována.",
     "methods": [
       {
         "method": "KNOWN_SOURCE",
@@ -16,6 +16,10 @@
       {
         "method": "KNOWN_SOURCE",
         "detail": "https://mze.gov.cz/public/portal/mze/dotace/operacni-program-rybarstvi-na-obdobi-2021-2027/aktivity/x2-1-2-investice-do-akvakultury"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.srs-vodnany.cz/stredni-skola-maturitni-obor/"
       }
     ]
   },
@@ -28,6 +32,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-23",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-training-cz-lt-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
       }
     ]
@@ -136,6 +147,38 @@
       "instrumentType": "GRANT",
       "purposes": ["INVESTMENT"],
       "targetProfiles": ["NEW_ENTRANT"]
+    },
+    {
+      "id": "cz-stredni-rybarska-skola-vodnany",
+      "generatorId": "claude-training-cz-lt-2026-12-26",
+      "name": "Střední rybářská škola Vodňany: maturitní obor Rybářství",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Rybářská škola Vodňany",
+      "operatorType": "UNKNOWN",
+      "whatItOffers": "Čtyřletý maturitní obor Rybářství č. 41 – 43 – M / 01 se dvěma zaměřeními: Chov ryb a Vodní stavby v rybářství.",
+      "whoCanUseIt": "Absolventi základních škol.",
+      "howToAccess": "Informace o přijímacím řízení si ověřte na webu školy.",
+      "accessUrl": "https://www.srs-vodnany.cz/stredni-skola-maturitni-obor/",
+      "sources": [
+        {
+          "url": "https://www.srs-vodnany.cz/stredni-skola-maturitni-obor/",
+          "title": "Střední škola, maturitní obor | Rybářská škola Vodňany",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Rybářství č. 41 – 43 – M / 01",
+            "čtyřleté studium pro absolventy základních škol zakončené maturitou.",
+            "Výuka je specializována na dvě studijní zaměření: Chov ryb Vodní stavby v rybářství",
+            "Absolvent školy získává kvalifikaci rybářského hospodáře a osvědčení pro lov ryb elektřinou."
+          ]
+        }
+      ],
+      "notes": "Absolvent získává kvalifikaci rybářského hospodáře a osvědčení pro lov ryb elektřinou.",
+      "metaTitle": "Studium rybářství s maturitou ve Vodňanech",
+      "metaDescription": "Rybářská škola Vodňany nabízí čtyřleté maturitní studium oboru Rybářství pro absolventy základních škol."
     }
   ],
   "news": [],
