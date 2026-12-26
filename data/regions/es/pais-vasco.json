@@ -127,7 +127,7 @@
       "operatorType": "PUBLIC",
       "metaTitle": "Euskadi: ayudas a la formación a bordo en pesca",
       "metaDescription": "Ayuda del Gobierno Vasco a armadores que embarcan a personas en formación. El plazo de 2026 terminó el 2 de noviembre.",
-      "whatItOffers": "Ayudas para la formación a bordo, en dos modalidades: trabajador en prácticas, donde la ayuda se destina a cubrir su salario mínimo interprofesional y los gastos de Seguridad Social, y embarque de titulados o alumnado que lo necesitan para obtener el título profesional pesquero o completar la formación dual. La intensidad máxima para formación es del 50 % del gasto subvencionable. El anexo II prevé el 100 % para operaciones de pesca costera artesanal, cuando el beneficiario es un organismo público o una empresa encargada de un servicio de interés económico general y en otros casos que detalla, y el 60 % para organizaciones de pescadores u otros beneficiarios colectivos.",
+      "whatItOffers": "Ayudas para la formación a bordo, en dos modalidades: trabajador en prácticas, donde la ayuda se destina a cubrir su salario mínimo interprofesional y los gastos de Seguridad Social, y embarque de titulados o alumnado que lo necesitan para obtener el título profesional pesquero o completar la formación dual. La intensidad máxima para formación es del 50 % del gasto subvencionable. El anexo II prevé el 100 % para operaciones relacionadas con la pesca costera artesanal; cuando el beneficiario es un organismo público o una empresa encargada de un servicio de interés económico general y se apoya la explotación de ese servicio; y para operaciones de interés colectivo, con beneficiario colectivo y carácter innovador o con acceso público a sus resultados. Prevé el 60 % para operaciones de organizaciones de pescadores u otros beneficiarios colectivos. Estos porcentajes no amplían quién puede pedir la ayuda.",
       "whoCanUseIt": "Las piden armadores, no quien se forma. Trabajador en prácticas: armadores de buques de lista tercera, embarcados y pescadores profesionales, que no hayan recibido más de 40.000 euros por esta línea en el periodo de programación; deben estar en el Régimen Especial del Mar, tener un buque registrado y experiencia de al menos cinco años. La persona en prácticas debe ser menor de 40 años, tener el título y certificados necesarios y no haber estado enrolada antes con esa titulación; la base habla de personas desempleadas y la lista de requisitos admite también el alta en el Régimen General. El contrato dura menos de dos años. Embarque de titulados o de formación dual: armadores y propietarios de buques de lista tercera.",
       "accessUrl": "https://www.euskadi.eus/ayuda_subvencion/fempa-formacion-en-el-sector-pesquero-2026/web01-tramite/es/",
       "instrumentType": "GRANT",
@@ -194,7 +194,10 @@
             "PORCENTAJES MÁXIMOS DE INTENSIDAD DE AYUDA",
             "Formación (Base 35)",
             "(7) Operaciones relacionadas con la pesca costera artesanal. 100 % de ayuda pública.",
-            "60 % de ayuda pública."
+            "60 % de ayuda pública.",
+            "cuando se conceda un apoyo a la explotación de dichos servicios. 100 % de ayuda pública.",
+            "(14) Operaciones que cumplen todos los criterios siguientes:",
+            "tener características innovadoras o garantizar el acceso del público a sus resultados."
           ],
           "verification": {
             "checkedOn": "2026-12-26",
@@ -214,7 +217,7 @@
       "metrics": [
         {
           "measure": "AID_PER_BENEFICIARY_MAX",
-          "label": "Trabajador en prácticas: tope por persona beneficiaria y línea en el periodo de programación; quien ya haya recibido más queda fuera",
+          "label": "Trabajador en prácticas: la persona armadora no debe haber recibido más de esta cifra por esta línea en el periodo de programación",
           "value": 40000,
           "unit": "EUR",
           "asOf": "2026-06-11",
