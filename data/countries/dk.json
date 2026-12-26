@@ -259,9 +259,9 @@
       "operator": "Forsknings-, Uddannelses- og Digitaliseringsministeriet",
       "operatorType": "PUBLIC",
       "whatItOffers": "Bekendtgørelsen fastlægger uddannelsen til erhvervsfisker. Den varer 2 år og består af 3 ugers introforløb og 21 ugers grundforløb på en fiskeriskole; resten gennemføres som praktik på fiskefartøjer.",
-      "whoCanUseIt": "North Sea College oplyser, at du skal være fyldt 16 år og have gennemført det 3 ugers søsikkerhedskursus, en gyldig sundhedsbog udstedt af en søfartslæge og et gyldigt pas. Uddannelsesinstitutionen afgør optagelsen. Adgang forudsætter et gyldigt sundhedsbevis for søfarende og fiskere, gennemført sikkerhedskursus og en uddannelsesaftale med Danmarks Fiskeriforening. Elever med uddannelsesaftale med en havbrugsvirksomhed kan også optages; virksomheden skal sikre, at eleven i praktikken arbejder på erhvervsfartøjer over 20 BT i sammenlagt mindst 3 måneder. Søger man på et andet grundlag, vurderer institutionen kompetencerne individuelt; tilladelse kræver, at kvalifikationerne kan sidestilles med adgangskravene, og at institutionen vurderer, at ansøgeren kan gennemføre uddannelsen.",
-      "howToAccess": "Tilmeld dig via North Sea College i Thyborøn, der hører under EUC Nordvest. Skolen starter løbende nye hold; kontakt den for startdato.",
-      "accessUrl": "https://eucnordvest.dk/maritime/north-sea-college/erhvervsfisker/",
+      "whoCanUseIt": "North Sea College oplyser, at du skal være fyldt 16 år, have gennemført et treugers søsikkerhedskursus og have en gyldig sundhedsbog udstedt af en søfartslæge samt et gyldigt pas. Uddannelsesinstitutionen afgør optagelsen. Adgang forudsætter et gyldigt sundhedsbevis for søfarende og fiskere, gennemført sikkerhedskursus og en uddannelsesaftale med Danmarks Fiskeriforening. Elever med uddannelsesaftale med en havbrugsvirksomhed kan også optages; virksomheden skal sikre, at eleven i praktikken arbejder på erhvervsfartøjer over 20 BT i sammenlagt mindst 3 måneder. Søger man på et andet grundlag, vurderer institutionen kompetencerne individuelt; tilladelse kræver, at kvalifikationerne kan sidestilles med adgangskravene, og at institutionen vurderer, at ansøgeren kan gennemføre uddannelsen.",
+      "howToAccess": "Tilmeld dig digitalt via North Sea College i Thyborøn, der hører under EUC Nordvest. Vælg »Ny blanket« og derefter »Ansøgning om optagelse på erhvervsfiskeruddannelsen« under »Elever, kursister og virksomheder«. Er du under 18 år, skal en forælder eller værge starte og udfylde blanketten for dig. Vedlæg en kopi af et gyldigt sundhedsbevis for søfarende og fiskere. Skolen starter løbende nye hold. Kontakt skolen for oplysninger om næste startdato.",
+      "accessUrl": "https://blivfisker.nu/om-north-sea-college/tilmelding/",
       "targetProfiles": ["NEW_ENTRANT"],
       "languages": ["da"],
       "sources": [
@@ -298,6 +298,17 @@
             "Vi starter løbende nye hold. Kontakt skolen for info.",
             "Tilmeld dig her",
             "North Sea College"
+          ]
+        },
+        {
+          "url": "https://blivfisker.nu/om-north-sea-college/tilmelding/",
+          "title": "Tilmelding til erhvervsfiskeruddannelse og søsikkerhed",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "For at tilmelde dig erhvervsfiskeruddannelsen, skal du udfylde en digital tilmeldingsblanket. Er du under 18 år, er det en forælder eller værge, som skal starte og udfylde blanketten for dig.",
+            "Ansøgning om optagelse på erhvervsfiskeruddannelsen",
+            "Du skal ligeledes vedlægge en kopi af et gyldigt sundhedsbevis for søfarende og fiskere.",
+            "Elever, kursister og virksomheder"
           ]
         }
       ]
