@@ -3,11 +3,11 @@
   "schemaId": "country-snapshot",
   "country": "SI",
   "officialName": "Slovenija",
-  "published": "2026-12-23",
-  "summary": "Tukaj najdete pravila o prenosu vodnega dovoljenja ob prevzemu ali dedovanju ter informacije o javnem razpisu za naložbe v akvakulturo.",
+  "published": "2026-12-26",
+  "summary": "Tukaj najdete pravila o prenosu vodnega dovoljenja ob prevzemu ali dedovanju, informacije o javnem razpisu za naložbe v akvakulturo in o izpitu za gospodarski ribolov.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Dne 15. decembra 2026 sta bili prebrani strani GOV.SI o prenosu vodnega dovoljenja in o javnem razpisu ESPRA. Dovoljenja za gospodarski ribolov, koncesije, usposabljanje in regionalne podpore še niso dokumentirani.",
+    "note": "Dne 15. decembra 2026 sta bili prebrani strani GOV.SI o prenosu vodnega dovoljenja in o javnem razpisu ESPRA, 26. decembra 2026 pa vabilo k izpitu za gospodarski ribolov. Dovoljenja za gospodarski ribolov, koncesije in regionalne podpore še niso dokumentirani.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
@@ -28,6 +28,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.5",
         "processedAt": "2026-12-15",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
       }
     ]
@@ -128,6 +135,44 @@
           "quotes": [
             "so pravne ali fizične osebe ali samostojni podjetniki posamezniki, ki imajo ob vložitvi vloge v Republiki Sloveniji registrirano dejavnost gojenja vodnih organizmov."
           ]
+        }
+      ]
+    },
+    {
+      "id": "si-izpit-gospodarski-ribolov",
+      "generatorId": "claude-2026-12-26",
+      "name": "Izpit po programu usposabljanja za gospodarski ribolov",
+      "metaTitle": "Slovenija: izpit za gospodarski ribolov",
+      "metaDescription": "Kaj obsega program usposabljanja za gospodarski ribolov in kakšno je bilo zadnje prebrano vabilo ministrstva k izpitu.",
+      "kind": "TRAINING",
+      "status": "UNKNOWN",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministrstvo za kmetijstvo, gozdarstvo in prehrano",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "S programom usposabljanja za izvajanje gospodarskega ribolova se pridobi strokovna usposobljenost. Obsega predpise o morskem ribištvu, plovila in ribolovna orodja, ribolovne tehnike, žive vire na morju, higieno ter pravila o prodaji ulova in poročanju.",
+      "whoCanUseIt": "V vabilu z dne 23. oktobra 2025 je ministrstvo k prijavi na izpit vabilo vse zainteresirane.",
+      "howToAccess": "Po vabilu z dne 23. oktobra 2025 je kandidat poslal izpolnjen obrazec po e-pošti do 14. novembra 2025. Novejšega vabila nismo našli med prebranimi stranmi; o naslednjem roku odloča ministrstvo.",
+      "accessUrl": "https://www.gov.si/novice/2025-10-23-povabilo-k-prijavi-na-izpit-po-programu-usposabljanja-za-gospodarski-ribolov/",
+      "targetProfiles": ["NEW_ENTRANT"],
+      "languages": ["sl"],
+      "notes": "Vabilo z dne 23. oktobra 2025 je imelo rok za prijavo 14. novembra 2025, izpit pa je bil predviden decembra 2025 ali januarja 2026. Novejšega vabila nismo preverili.",
+      "sources": [
+        {
+          "url": "https://www.gov.si/novice/2025-10-23-povabilo-k-prijavi-na-izpit-po-programu-usposabljanja-za-gospodarski-ribolov/",
+          "title": "Povabilo k prijavi na izpit po programu usposabljanja za gospodarski ribolov | GOV.SI",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "vabi vse zainteresirane k prijavi na izpit po programu usposabljanja za izvajanje gospodarskega ribolova.",
+            "Predviden izpitni rok bo decembra 2025 ali januarja 2026.",
+            "oseba pridobi strokovno usposobljenost in znanja s področij",
+            "do vključno 14. novembra 2025"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
         }
       ]
     }

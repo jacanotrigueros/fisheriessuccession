@@ -5,7 +5,7 @@
     "country": "SK"
   },
   "language": "sk",
-  "updatedOn": "2026-12-23",
+  "updatedOn": "2026-12-26",
   "context": ["Rekreačný rybolov je mimo rozsahu."],
   "portals": [
     {
@@ -97,6 +97,11 @@
       "date": "2026-12-23",
       "by": "CLAUDE (claude-sonnet-5-6)",
       "summary": "Prvé čítanie zákona o rybárstve a stránok ministerstva o programe."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Hľadalo sa vzdelávanie. Nájdená skúška rybárskeho hospodára sa týka rybárskych revírov; nič nebolo pridané. Neznamená to, že ponuka neexistuje."
     }
   ]
 }
