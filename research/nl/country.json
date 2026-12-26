@@ -246,6 +246,17 @@
       "reason": "Geraadpleegd op 23 december 2026: veranderingen in de registratiegegevens worden binnen zes weken gemeld.",
       "checkedOn": "2026-12-23",
       "resourceId": "nl-registratie-vissersvaartuig"
+    },
+    {
+      "id": "nl-mbo-maritiem-officier-visserij-urk-lahde",
+      "name": "Maritiem officier kleine schepen nautisch, visserij (Firda, Urk)",
+      "url": "https://www.firda.nl/jongeren/mbo-opleidingen/maritiem-officier-kleine-schepen-nautisch-visserij",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "De pagina is in de browser gelezen.",
+      "foundBy": "nl-national-4",
+      "checkedOn": "2026-12-26",
+      "resourceId": "nl-mbo-maritiem-officier-visserij-urk"
     }
   ],
   "expectedInstruments": [
@@ -304,6 +315,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Gezocht naar opleiding. Niets toegevoegd; dat betekent niet dat er niets bestaat."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Opleiding: de visserijopleiding van Firda in Urk toegevoegd."
     }
   ]
 }
