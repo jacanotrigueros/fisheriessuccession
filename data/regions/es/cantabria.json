@@ -132,7 +132,7 @@
       "metaTitle": "Cantabria: ayuda para el primer barco de pesca",
       "metaDescription": "Ayuda de Cantabria a jóvenes pescadores para comprar su primer barco. El extracto de 2026 dio un mes de plazo desde julio.",
       "whatItOffers": "Ayuda para la primera adquisición de un buque de pesca, total, conjunta o parcial, cofinanciada por el FEMPA. La ayuda pública no puede pasar del 40 % de los gastos subvencionables; si el buque se destina exclusivamente a la pesca costera artesanal, se podrá conceder el 100 %.",
-      "whoCanUseIt": "Personas de no más de 40 años que hayan trabajado al menos cinco años como pescador o tengan una cualificación adecuada, y sociedades que pertenezcan al 100 % a personas que cumplan esas condiciones. La convocatoria de 2026 pide a la persona física domicilio fiscal en Cantabria. En la compra parcial hace falta al menos el 33 % del buque o de sus acciones. El buque no puede superar los 24 metros de eslora total.",
+      "whoCanUseIt": "Personas de no más de 40 años que hayan trabajado al menos cinco años como pescador o tengan una cualificación adecuada (Patrón Local de Pesca o Patrón Costero Polivalente, según la eslora del buque entre perpendiculares), y sociedades que pertenezcan al 100 % a personas que cumplan esas condiciones. La convocatoria de 2026 pide a la persona física domicilio fiscal en Cantabria. En la compra conjunta, cada persona debe cumplirlas; en la parcial hace falta al menos el 33 % del buque o de sus acciones. El buque no puede superar los 24 metros de eslora total, debe estar equipado, operativo y sin baja definitiva solicitada, pertenecer a un segmento de flota en equilibrio y llevar en el registro de la flota de la Unión al menos tres años (pesca costera artesanal) o cinco (otros), y como máximo treinta.",
       "howToAccess": "Con la solicitud del anexo I de cada convocatoria, dirigida a la Consejería y presentada en el Registro Electrónico General del Gobierno de Cantabria o en los demás registros previstos.",
       "accessUrl": "https://www.cantabria.es/detalle/-/journal_content/56_INSTANCE_DETALLE/16401/35349495",
       "instrumentType": "GRANT",
@@ -178,7 +178,14 @@
             "Las personas físicas que no tengan más de 40 años de edad en la fecha de presentación de la solicitud de ayuda",
             "hayan trabajado al menos cinco años como pescador o hayan adquirido una cualificación adecuada",
             "cofinanciadas por el Fondo Europeo Marítimo, de Pesca y de Acuicultura (FEMPA)",
-            "propietario de al menos el 33 % del buque o de las acciones del buque"
+            "propietario de al menos el 33 % del buque o de las acciones del buque",
+            "título de Patrón Local de Pesca para buques menores o iguales a 12 metros de eslora entre perpendiculares",
+            "cada una de las cuales cumpla las condiciones establecidas en el apartado 1 a).",
+            "durante al menos los tres años civiles anteriores al año de presentación de la solicitud de apoyo",
+            "durante al menos cinco años civiles en el caso de otro tipo de buque.",
+            "como máximo durante los treinta años civiles anteriores",
+            "muestre equilibrio con las posibilidades de pesca disponibles",
+            "Esté operativo e inscrito en el censo de la Flota Pesquera Operativa y no tenga solicitada la baja definitiva."
           ],
           "verification": {
             "checkedOn": "2026-12-26",
