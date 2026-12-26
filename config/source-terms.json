@@ -2153,6 +2153,30 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "thuenen.de",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.thuenen.de/en/legal-notice-and-data-privacy",
+      "readOn": "2026-12-26",
+      "finding": "The legal notice reserves the institute's images only; it states no reservation on quoting or linking its text.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "regione.lombardia.it",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://www.regione.lombardia.it/attivita-istituzionali/comunicazione-istituzionale/policy/note-legali",
+      "readOn": "2026-12-26",
+      "finding": "The legal notes allow links only to the home page, after telling the region, and exclude deep linking.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

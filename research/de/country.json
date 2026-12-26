@@ -5,7 +5,7 @@
     "country": "DE"
   },
   "language": "de",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-26",
   "context": [
     "Die Bundesländer dienen als geografische Rechercheeinheiten. Zuständigkeiten für Fischereirechte, Flottenförderung und Fischzucht müssen für jedes Instrument gesondert geprüft werden."
   ],
@@ -103,6 +103,16 @@
       "reason": "Bundesmittel zur nationalen Kofinanzierung von Seefischereiinvestitionen sowie Ausbildungszuschüsse; Länder wickeln ab. Dritte Änderung FIS-BMEL verlinkt, PDF nicht geprüft. Zuständigkeit in Niedersachsen anhand aktueller Landesseite bestätigen. Rechte offen.",
       "foundBy": "de-national-1",
       "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "thuenen-iktf",
+      "name": "Informations- und Koordinierungsstelle Transformation Fischerei",
+      "url": "https://www.thuenen.de/de/thuenen-institut/zentralbereich-und-stabsstellen/informations-und-koordinierungsstelle-transformation-fischerei",
+      "kind": "ADVICE",
+      "status": "ADMITTED",
+      "reason": "Anlaufstelle für die Küstenfischerei, Seite im Original gelesen. Ein Angebot zur Betriebsnachfolge wird nicht behauptet.",
+      "checkedOn": "2026-12-26",
+      "resourceId": "de-iktf-transformation-fischerei"
     }
   ],
   "expectedInstruments": [
@@ -146,6 +156,16 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "§ 8 des Wasserhaushaltsgesetzes auf dem amtlichen Portal geprüft. Der Eintrag de-wasserrechtliche-rechtsnachfolge wurde mit den am 5. Dezember im Original bestätigten Zitaten in die Ausgabe aufgenommen."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Gesucht wurde nach Nachfolgedienst und Beratung. Ein Kandidat wurde zur Prüfung vorgemerkt; dass sonst nichts aufgenommen wurde, heißt nicht, dass es nichts gibt."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Die Seite der IKTF wurde gelesen und als Beratungsangebot aufgenommen."
     }
   ]
 }

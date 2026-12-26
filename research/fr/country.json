@@ -5,7 +5,7 @@
     "country": "FR"
   },
   "language": "fr",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-26",
   "context": [
     "Les régions servent de repères géographiques pour la recherche; les compétences sur les licences, les concessions et les aides doivent être vérifiées pour chaque dispositif."
   ],
@@ -132,6 +132,15 @@
       "resourceId": "fr-reservation-capacite-permis-exploitation",
       "reason": "Fiche du portail Service Public Entreprendre lue dans un navigateur. Les contenus du portail sont sous licence Etalab 2.0.",
       "checkedOn": "2026-12-05"
+    },
+    {
+      "id": "normandie-cheque-conseil-peche",
+      "name": "Chèque conseil pêche, aquaculture et mareyage",
+      "url": "https://www.normandie.fr/sites/default/files/2026-06/catalogue_maj_juin_2026.pdf",
+      "kind": "ADVICE",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Aucune autorisation de citer ou de lier normandie.fr n’est consignée ; la fiche n’est pas publiée.",
+      "checkedOn": "2026-12-26"
     }
   ],
   "expectedInstruments": [
@@ -175,6 +184,11 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "Deux formulaires nationaux de pêche maritime ont été vérifiés et admis."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Recherche sur l’accompagnement et la formation. Une piste régionale reste à vérifier ; l’absence d’autre ajout ne signifie pas qu’il n’existe rien."
     }
   ]
 }
