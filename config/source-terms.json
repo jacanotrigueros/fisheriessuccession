@@ -2461,6 +2461,19 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "asfa.upatras.gr",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://asfa.upatras.gr/ti-tha-spoudaso/",
+      "readOn": "2026-12-26",
+      "finding": "The page read says nothing on quoting or linking; the footer reserves all rights in general words only and links a privacy policy.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
