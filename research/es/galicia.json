@@ -6,7 +6,7 @@
     "region": "galicia"
   },
   "language": "es",
-  "updatedOn": "2026-12-23",
+  "updatedOn": "2026-12-26",
   "context": [
     "El camino de quien compra un barco de pesca que ya trabaja en Galicia pasa por la Consellería do Mar: la transmisión del permiso de explotación junto con el barco (PE401E), el traslado de un permiso a otro barco, que es otro mecanismo (PE401C), la ayuda a la primera adquisición (PE119A) y la formación para los títulos.",
     "Las fichas de la sede electrónica están en gallego; se citan en gallego.",
@@ -137,6 +137,17 @@
       "reason": "Orden de 2011 leída en el DOG y artículo 40 de la ley en el BOE; el Decreto 153/2019 modificó los requisitos de renovación, que la ficha no detalla.",
       "foundBy": "galicia-relevo-normas",
       "checkedOn": "2026-12-15"
+    },
+    {
+      "id": "galicia-embarque-estudiantes-pe610c",
+      "name": "Ayudas por el embarque de estudiantes náutico-pesqueros (PE610C)",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20260526/AnuncioG0427-120526-0002_es.html",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "reason": "Extracto oficial del DOG leído en navegador; el aviso del portal de la Xunta permite reutilizar citando la fuente. No se enlaza la sede electrónica.",
+      "foundBy": "galicia-formacion-mar",
+      "checkedOn": "2026-12-26",
+      "resourceId": "galicia-embarque-estudiantes-nautico-pesqueros"
     }
   ],
   "log": [
@@ -164,6 +175,11 @@
       "date": "2026-12-22",
       "by": "CLAUDE (Claude Code)",
       "summary": "Comprobadas en navegador las dos dudas de la PR 54: la orden de bateas de 1999 se sigue aplicando (resolución del DOG de octubre de 2026) y las citas del artículo 18 coinciden con el texto consolidado de la Ley 11/2008 en el BOE (última actualización 29/12/2023). La ficha del permiso se apoya en la ley, no sustituye el trámite de la sede."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Admitida la ayuda PE610C tras leer su extracto en el DOG."
     }
   ]
 }
