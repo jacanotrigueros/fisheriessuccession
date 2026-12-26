@@ -2318,6 +2318,19 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "bretagne.bzh",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.bretagne.bzh/mentions-legales/",
+      "readOn": "2026-12-26",
+      "finding": "The legal notice names the publisher, host and maintainer and states no rule on reusing or reproducing the site's texts.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

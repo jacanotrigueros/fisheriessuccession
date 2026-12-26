@@ -4,26 +4,115 @@
   "country": "FR",
   "region": "bretagne",
   "officialName": "Bretagne",
-  "published": "2026-12-05",
-  "summary": "Cette édition ne documente pas de démarche locale de pêche professionnelle ou d’aquaculture en Bretagne. Consultez les ressources nationales et européennes présentées sur cette page.",
+  "published": "2026-12-26",
+  "summary": "En Bretagne, une aide FEAMPA soutient l’achat d’un premier navire de pêche d’occasion par de jeunes pêcheurs. Les ressources nationales et européennes présentées sur cette page s’appliquent aussi.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Cette édition ne présente aucune fiche validée pour les démarches propres à cette région.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "La fiche régionale de l’aide à l’installation des jeunes pêcheurs et son dépliant d’octobre 2026 ont été lus. La formation, l’aquaculture et la transmission des licences n’ont pas été documentées.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.bretagne.bzh/aides/fiches/installation-des-jeunes-pecheurs/"
+      }
+    ]
   },
   "metadata": {
     "language": "fr",
     "sourcePolicy": "PUBLIC_SOURCES_ONLY",
     "generatedBy": [
       {
-        "id": "catalogue",
-        "tool": "OTHER",
-        "model": "Territorial catalogue",
-        "promptVersion": "1.0.0"
+        "id": "claude-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "generatorId": "claude-2026-12-26",
+      "status": "ACTIVE",
+      "operatorType": "PUBLIC",
+      "id": "bretagne-installation-jeunes-pecheurs",
+      "name": "Installation des jeunes pêcheurs",
+      "kind": "FINANCIAL_SUPPORT",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Région Bretagne",
+      "metaTitle": "Bretagne : aide au premier navire de pêche",
+      "metaDescription": "Aide FEAMPA en Bretagne pour un premier navire de pêche d’occasion : conditions, taux et date limite du 30/06/2027.",
+      "whatItOffers": "Subvention pour l’acquisition d’un premier navire de pêche maritime d’occasion, en totalité ou pour au moins 33 %. Taux de 40 % des dépenses éligibles, avec une aide minimale de 5 000 € par dossier, soit au moins 12 500 € de dépenses éligibles. Une aide publique de 1 500 € maximum par dossier peut être accordée pour les frais de montage du dossier. Le cumul de subventions publiques sur les mêmes dépenses d’un même projet n’est pas autorisé.",
+      "whoCanUseIt": "Personnes physiques de 40 ans ou moins à la date du dépôt, avec l’un des brevets de commandement exigés à la date de la convention, ou sociétés détenues intégralement par de telles personnes. Le navire mesure au plus 24 mètres et sera immatriculé en Bretagne.",
+      "howToAccess": "La demande se dépose en ligne au plus tard le 30 juin 2027. L’achat du navire ne doit pas avoir été réalisé à la date du dépôt. Une expertise maritime du navire devra être fournie.",
+      "accessUrl": "https://www.bretagne.bzh/aides/fiches/installation-des-jeunes-pecheurs/",
+      "instrumentType": "GRANT",
+      "purposes": ["FIRST_ESTABLISHMENT"],
+      "targetProfiles": ["NEW_ENTRANT"],
+      "languages": ["fr"],
+      "calls": [
+        {
+          "id": "2027",
+          "name": "Dépôt jusqu’au 30 juin 2027",
+          "state": "OPEN",
+          "closes": "2027-06-30",
+          "sourceUrl": "https://www.bretagne.bzh/aides/fiches/installation-des-jeunes-pecheurs/",
+          "consultedOn": "2026-12-26"
+        }
+      ],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf-first-vessel-acquisition",
+          "named": "FEAMPA",
+          "sourceUrl": "https://www.bretagne.bzh/aides/fiches/installation-des-jeunes-pecheurs/"
+        }
+      ],
+      "notes": "Le navire doit être équipé pour la pêche et avoir été inscrit au fichier de la flotte communautaire pendant 30 années civiles au maximum, et au moins pendant les 3 années civiles précédant l’année de la demande pour la petite pêche côtière, ou 5 années civiles pour un autre navire. Son segment de flotte doit être « en équilibre » à la signature de la convention. Le bénéficiaire et le navire doivent être admissibles au FEAMPA.",
+      "sources": [
+        {
+          "url": "https://www.bretagne.bzh/aides/fiches/installation-des-jeunes-pecheurs/",
+          "title": "Installation des jeunes pêcheurs · Région Bretagne",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Les personnes physiques âgées de 40 ans et moins à la date de dépôt de la demande",
+            "Les entités juridiques (sociétés) détenues intégralement par une ou plusieurs personnes physiques remplissant les mêmes conditions.",
+            "disposer, à la date de la convention attributive de l’aide, de l’un des brevets suivants",
+            "Acquisition totale ou partielle d’au moins 33 % du navire ou des parts du navire.",
+            "Acquisition d’un navire de pêche d’occasion",
+            "d’une longueur hors-tout inférieure ou égale à 24 mètres",
+            "Le futur quartier d’immatriculation du navire se situe en Bretagne.",
+            "Taux de l’aide : 40 % du montant des dépenses éligibles",
+            "Montant minimal de l’aide : 5 000 € par dossier, correspondant à un montant de dépenses éligibles d’au moins 12 500 €",
+            "La date limite de dépôt des demandes est fixée au 30 juin 2027.",
+            "l’achat du navire ne doit pas avoir été réalisé",
+            "pour les frais de montage de dossier FEAMPA",
+            "Une aide publique de 1 500 € maximum par dossier",
+            "n’est pas autorisé sur les mêmes dépenses d’un même projet",
+            "ayant été inscrit au fichier flotte communautaire pendant 30 années civiles maximum",
+            "pendant au moins les 3 années civiles précédant l’année de présentation de la demande d’aide",
+            "pendant au moins 5 années civiles pour un autre type de navire",
+            "appartenant à un segment de flotte dit « en équilibre »",
+            "Le bénéficiaire et le navire doivent être admissibles"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://www.bretagne.bzh/app/uploads/Financer-son-installation-a-la-peche_Oct_2026.pdf",
+          "title": "Financer son installation à la pêche, édition octobre 2026 - Région Bretagne",
+          "consultedOn": "2026-12-26",
+          "quotes": ["Une expertise maritime du navire devra être fournie."],
+          "verification": {
+            "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
+        }
+      ]
+    }
+  ],
   "news": [],
   "limitations": []
 }
