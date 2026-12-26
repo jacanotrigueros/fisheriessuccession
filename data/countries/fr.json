@@ -131,7 +131,7 @@
       "operatorType": "PUBLIC",
       "whatItOffers": "Guide officiel des étapes pour entrer dans la profession de marin, de la demande d’identification à la formation et à la délivrance du titre professionnel. Il concerne les gens de mer en général, pas seulement la pêche.",
       "whoCanUseIt": "La profession de marin est réglementée : l’accès est soumis à des conditions, dont un certificat médical d’aptitude.",
-      "howToAccess": "Obtenez le certificat médical d’aptitude, recherchez une formation, inscrivez-vous auprès de l’établissement puis demandez votre titre.",
+      "howToAccess": "Demandez d’abord un numéro national d’identification provisoire, puis obtenez le certificat médical d’aptitude. Choisissez une formation et transmettez à l’établissement une copie du certificat et les autres justificatifs demandés. À l’issue de la formation, si vous remplissez les conditions requises, vous pouvez demander la délivrance de votre titre professionnel.",
       "accessUrl": "https://mes-services.mer.gouv.fr/j-entre-dans-la-profession-de-marin-a17.html",
       "sources": [
         {
@@ -143,7 +143,8 @@
             "Je dois obtenir un certificat médical d’aptitude.",
             "Je recherche une formation.",
             "Je transmets une copie de mon certificat médical d’aptitude à l’établissement de formation",
-            "A la fin de ma formation, et si je remplis les conditions nécessaires, je peux demander la délivrance de mon titre professionnel."
+            "A la fin de ma formation, et si je remplis les conditions nécessaires, je peux demander la délivrance de mon titre professionnel.",
+            "Pour demander un numéro national d’identification provisoire, je complète le document qui peut être obtenu auprès de ma DDTM/DML ou DM."
           ]
         }
       ],

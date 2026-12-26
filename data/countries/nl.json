@@ -618,7 +618,7 @@
       "operatorType": "UNKNOWN",
       "whatItOffers": "Mbo-opleiding op niveau 3 (BOL) van 3 jaar in Urk tot maritiem officier op kleine schepen, gericht op de visserij.",
       "whoCanUseIt": "Je hebt een vmbo-diploma (kaderberoepsgerichte, gemengde of theoretische leerweg), een overgangsbewijs naar 4 havo of een mbo-diploma niveau 2 nodig.",
-      "howToAccess": "Meld je aan via de opleidingspagina van Firda. Vanaf 18 jaar betaal je lesgeld.",
+      "howToAccess": "Meld je aan via de opleidingspagina van Firda. Voor deze voltijdopleiding (BOL) betaal je lesgeld als je op 1 augustus van het schooljaar 18 jaar of ouder bent.",
       "accessUrl": "https://www.firda.nl/jongeren/mbo-opleidingen/maritiem-officier-kleine-schepen-nautisch-visserij",
       "sources": [
         {
@@ -634,8 +634,8 @@
             "diploma vmbo kaderberoepsgerichte, gemengde of theoretische leerweg",
             "overgangsbewijs naar 4 havo",
             "mbo-diploma niveau 2",
-            "Vanaf je 18e betaal je lesgeld.",
-            "Ben je op 1 augustus 18 jaar en volg je een voltijd mbo-opleiding?"
+            "Ben je op 1 augustus 18 jaar en volg je een voltijd mbo-opleiding?",
+            "Als je op 1 augustus jonger dan 18 jaar bent, betaal je geen lesgeld."
           ]
         }
       ],
