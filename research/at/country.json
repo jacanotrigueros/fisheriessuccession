@@ -128,11 +128,11 @@
     },
     {
       "id": "noe-aquakultur-foerderberatung",
-      "name": "Aquakultur Förderberatung",
+      "name": "Förderberatung Aquakultur",
       "url": "https://noe.lko.at/aquakultur-f%C3%B6rderberatung+2400+4238142",
       "kind": "ADVICE",
-      "status": "TO_CHECK",
-      "reason": "Förderberatung für Aquakultur in Niederösterreich; Seite noch nicht im Original gelesen.",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Seite gelesen: Förderberatung der LK Niederösterreich für Aquakultur. Für lko.at liegt keine Erlaubnis zum Zitieren oder Verlinken vor.",
       "checkedOn": "2026-12-26"
     }
   ],
@@ -182,6 +182,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Gesucht wurde nach Nachfolgedienst und Beratung. Ein Kandidat wurde zur Prüfung vorgemerkt; dass sonst nichts aufgenommen wurde, heißt nicht, dass es nichts gibt."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Die Förderberatung Aquakultur wurde gelesen; mangels Erlaubnis nicht veröffentlicht."
     }
   ]
 }

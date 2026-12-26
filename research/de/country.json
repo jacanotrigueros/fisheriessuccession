@@ -107,11 +107,12 @@
     {
       "id": "thuenen-iktf",
       "name": "Informations- und Koordinierungsstelle Transformation Fischerei",
-      "url": "https://www.thuenen.de/en/thuenen-institute/central-division-and-staff-units/information-and-coordination-centre-for-fisheries-transformation",
+      "url": "https://www.thuenen.de/de/thuenen-institut/zentralbereich-und-stabsstellen/informations-und-koordinierungsstelle-transformation-fischerei",
       "kind": "ADVICE",
-      "status": "TO_CHECK",
-      "reason": "Stelle zum Strukturwandel der Fischerei; ein Angebot zur Betriebsnachfolge ist noch nicht belegt.",
-      "checkedOn": "2026-12-26"
+      "status": "ADMITTED",
+      "reason": "Anlaufstelle für die Küstenfischerei, Seite im Original gelesen. Ein Angebot zur Betriebsnachfolge wird nicht behauptet.",
+      "checkedOn": "2026-12-26",
+      "resourceId": "de-iktf-transformation-fischerei"
     }
   ],
   "expectedInstruments": [
@@ -160,6 +161,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Gesucht wurde nach Nachfolgedienst und Beratung. Ein Kandidat wurde zur Prüfung vorgemerkt; dass sonst nichts aufgenommen wurde, heißt nicht, dass es nichts gibt."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Die Seite der IKTF wurde gelesen und als Beratungsangebot aufgenommen."
     }
   ]
 }

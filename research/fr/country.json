@@ -138,8 +138,8 @@
       "name": "Chèque conseil pêche, aquaculture et mareyage",
       "url": "https://www.normandie.fr/sites/default/files/2026-06/catalogue_maj_juin_2026.pdf",
       "kind": "ADVICE",
-      "status": "TO_CHECK",
-      "reason": "Conseil régional en Normandie ; la fiche n’a pas encore été lue à la source.",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Aucune autorisation de citer ou de lier normandie.fr n’est consignée ; la fiche n’est pas publiée.",
       "checkedOn": "2026-12-26"
     }
   ],

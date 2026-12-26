@@ -123,8 +123,8 @@
       "name": "Corso di formazione per aspiranti pescatori di professione",
       "url": "https://www.regione.lombardia.it/agricoltura/avv-corso-formazione-aspiranti-pescatori-di-professione",
       "kind": "TRAINING",
-      "status": "TO_CHECK",
-      "reason": "Corso regionale 2026 con iscrizioni entro il 12 ottobre 2026; pagina non ancora letta alla fonte.",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Pagina letta: corso 2026, domande fino al 12 ottobre 2026. La pagina riserva tutti i diritti e non risulta un permesso di citazione o collegamento.",
       "checkedOn": "2026-12-26"
     }
   ],

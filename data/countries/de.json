@@ -3,8 +3,8 @@
   "schemaId": "country-snapshot",
   "country": "DE",
   "officialName": "Deutschland",
-  "published": "2026-12-05",
-  "summary": "Hier finden Sie die bundesweite Regelung zum Übergang wasserrechtlicher Erlaubnisse und Bewilligungen. Vier Länder haben eigene Einträge zur Förderung.",
+  "published": "2026-12-26",
+  "summary": "Hier finden Sie die bundesweite Regelung zum Übergang wasserrechtlicher Erlaubnisse und Bewilligungen und die Anlaufstelle für den Wandel der Küstenfischerei. Vier Länder haben eigene Einträge zur Förderung.",
   "metaTitle": "Deutschland: Wasserrecht, Fischerei und Aquakultur",
   "metaDescription": "Wann Wasserrechte bei einer Übernahme übergehen und welche Förderangebote es für Fischerei und Aquakultur in vier Bundesländern gibt.",
   "coverage": {
@@ -30,6 +30,13 @@
         "tool": "CHATGPT",
         "model": "gpt-6",
         "processedAt": "2026-12-05",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
       }
     ]
@@ -66,6 +73,44 @@
             "(4) Ist bei der Erteilung der Erlaubnis oder der Bewilligung nichts anderes bestimmt worden, geht die Erlaubnis oder die Bewilligung mit der Wasserbenutzungsanlage oder, wenn sie für ein Grundstück erteilt worden ist, mit diesem auf den Rechtsnachfolger über.",
             "§ 8 Abs. 1 idF d. G v. 31.7.2009 I 2585: Rheinland-Pfalz - Abweichung durch § 14 Abs. 1 Landeswassergesetz Rheinland-Pfalz (LWG)"
           ]
+        }
+      ]
+    },
+    {
+      "id": "de-iktf-transformation-fischerei",
+      "generatorId": "claude-2026-12-26",
+      "name": "Informations- und Koordinierungsstelle Transformation Fischerei (IKTF)",
+      "metaTitle": "IKTF: Anlaufstelle für die Küstenfischerei",
+      "metaDescription": "Die IKTF am Thünen-Institut vermittelt Küstenfischerinnen und -fischern an Nord- und Ostsee Kontakte zur Förderung und organisiert Weiterbildung.",
+      "kind": "ADVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Johann Heinrich von Thünen-Institut",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Die Stelle vermittelt Kontakte zu staatlichen Stellen bei Fragen zur betrieblichen Förderung, unterstützt bei der Suche nach geeigneten Förderinstrumenten und organisiert Veranstaltungen und Weiterbildungsangebote. Ein Angebot speziell zur Betriebsnachfolge nennt die Seite nicht.",
+      "whoCanUseIt": "Die Seite nennt als Zielgruppe insbesondere die Fischerinnen und Fischer der deutschen Nord- und Ostsee.",
+      "howToAccess": "Der Link führt zur Seite der Stelle am Thünen-Institut.",
+      "accessUrl": "https://www.thuenen.de/de/thuenen-institut/zentralbereich-und-stabsstellen/informations-und-koordinierungsstelle-transformation-fischerei",
+      "targetProfiles": ["GENERAL"],
+      "languages": ["de"],
+      "sources": [
+        {
+          "url": "https://www.thuenen.de/de/thuenen-institut/zentralbereich-und-stabsstellen/informations-und-koordinierungsstelle-transformation-fischerei",
+          "title": "Informations- und Koordinierungsstelle Transformation Fischerei",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Als zentrale Anlaufstelle für Fischerinnen und Fischer, Politik, Wissenschaft, Fischerei- und Umweltverbände bündeln wir Wissen",
+            "insbesondere für die Fischerinnen und Fischer beider deutschen Seegebiete",
+            "vermitteln wir Kontakte zu staatlichen Stellen bei Fragen zur betrieblichen Förderung",
+            "unterstützen bei der Suche nach geeigneten Förderinstrumenten",
+            "organisieren Veranstaltungen und Weiterbildungsangebote"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
         }
       ]
     }
