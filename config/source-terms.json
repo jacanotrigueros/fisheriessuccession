@@ -2331,6 +2331,32 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "opintopolku.fi",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://opintopolku.fi/konfo/fi/sivu/tietosuojaselosteet-ja-evasteet",
+      "readOn": "2026-12-26",
+      "finding": "The course page and the footer pages read carry no copyright or reuse notice; the footer links only privacy and accessibility statements. The National Agency for Education maintains the portal and education providers maintain their course data.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "kalurikutse.ee",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://kalurikutse.ee/",
+      "readOn": "2026-12-26",
+      "finding": "No copyright or reuse notice on the pages read, the profession home page and the application requirements.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
