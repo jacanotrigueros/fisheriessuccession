@@ -3,6 +3,11 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
+## 1.20.0 — 2026-12-26
+
+- Limit the belgian sea day figure and record the dgrm page as a portal.
+- Add portal, advice, training and policy records for at, be, de, it and pt.
+
 ## 1.19.0 — 2026-12-26
 
 - Name the current holders of the slovenian portal and advisory service.
