@@ -184,6 +184,25 @@
       "reason": "Urzędowy tekst w ELI.",
       "checkedOn": "2026-12-26",
       "resourceId": "pl-swiadectwa-rybaka-morskiego"
+    },
+    {
+      "id": "lead-rybactwo-gov-pl",
+      "name": "rybactwo.gov.pl",
+      "url": "https://rybactwo.gov.pl/",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Oficjalny serwis programu, przeczytany w przeglądarce.",
+      "checkedOn": "2026-12-26",
+      "resourceId": "pl-fundusze-europejskie-dla-rybactwa"
+    },
+    {
+      "id": "lead-doradztwo-infish",
+      "name": "Program Doradztwa Rybackiego (IRŚ)",
+      "url": "https://doradztwo.infish.com.pl/",
+      "kind": "ADVICE",
+      "status": "REJECTED",
+      "reason": "Strona podaje zakończony okres realizacji operacji.",
+      "checkedOn": "2026-12-26"
     }
   ],
   "expectedInstruments": [
@@ -232,6 +251,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Szukano szkoleń. Dodano świadectwa rybaka rybołówstwa morskiego z rozporządzenia. Szkolenia śródlądowe, doradztwo i nabory nie zostały sprawdzone."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Dodano 26.12.2026 serwis programu Fundusze Europejskie dla Rybactwa; doradztwa w tej rundzie nie szukano."
     }
   ]
 }

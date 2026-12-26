@@ -89,6 +89,16 @@
       "foundBy": "ro-aquaculture",
       "checkedOn": "2026-12-22",
       "resourceId": "ro-licenta-de-acvacultura"
+    },
+    {
+      "id": "lead-ampeste-pap",
+      "name": "ampeste.ro: PAP 2021-2027",
+      "url": "https://www.ampeste.ro/pap-2021-2027",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Pagina oficială a programului, citită în navigator.",
+      "checkedOn": "2026-12-26",
+      "resourceId": "ro-program-acvacultura-pescuit"
     }
   ],
   "expectedInstruments": [
@@ -132,6 +142,16 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "S-a căutat formare pentru pescuitul comercial. Nu s-a găsit o sursă oficială suficient de clară și nu s-a adăugat nimic. Aceasta nu înseamnă că nu există ofertă."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Adăugat la 26.12.2026 portalul programului FEAMPA (ampeste.ro); serviciile de consultanță nu au fost căutate în această rundă."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "26.12.2026: o căutare pentru consultanță nu a găsit un serviciu oficial actual; aceasta nu dovedește că nu există."
     }
   ]
 }
