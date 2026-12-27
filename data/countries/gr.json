@@ -16,6 +16,10 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://asfa.upatras.gr/ti-tha-spoudaso/"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://mitos.gov.gr/index.php/%CE%94%CE%94:%CE%9F%CE%B9%CE%BA%CE%BF%CE%BD%CE%BF%CE%BC%CE%B9%CE%BA%CE%AE_%CE%B5%CE%BD%CE%AF%CF%83%CF%87%CF%85%CF%83%CE%B7_%CF%83%CF%84%CE%BF_%CF%80%CE%BB%CE%B1%CE%AF%CF%83%CE%B9%CE%BF_%CF%84%CE%B7%CF%82_%CE%94%CF%81%CE%AC%CF%83%CE%B7%CF%82_1.1.2._%C2%AB%CE%95%CF%80%CE%B5%CE%BD%CE%B4%CF%8D%CF%83%CE%B5%CE%B9%CF%82_%CF%83%CF%84%CE%B1_%CE%B1%CE%BB%CE%B9%CE%B5%CF%85%CF%84%CE%B9%CE%BA%CE%AC_%CF%83%CE%BA%CE%AC%CF%86%CE%B7_%CF%87%CF%89%CF%81%CE%AF%CF%82_%CE%BD%CE%B1_%CE%B1%CF%85%CE%BE%CE%AC%CE%BD%CE%B5%CF%84%CE%B1%CE%B9_%CE%B7_%CE%B1%CE%BB%CE%B9%CE%B5%CF%85%CF%84%CE%B9%CE%BA%CE%AE_%CF%84%CE%BF%CF%85%CF%82_%CE%B9%CE%BA%CE%B1%CE%BD%CF%8C%CF%84%CE%B7%CF%84%CE%B1%C2%BB"
       }
     ]
   },
@@ -35,6 +39,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
       }
     ]
@@ -249,6 +260,48 @@
             "Αλιευτικός Κώδιξ (Α' 27).",
             "ΑΝΑΠΤΥΞΙΣ, ΠΡΟΣΤΑΣΙΑ, ΕΜΠΟΡΙΑ ΚΑΙ ΒΙΟΜΗΧΑΝΟΠΟΙΗΣΙΣ",
             "Η αρμοδιότης επί της αλιευτικής παραγωγής θαλασσών και γλυκέων υδάτων"
+          ]
+        }
+      ]
+    },
+    {
+      "generatorId": "claude-regions-2026-12-27",
+      "id": "gr-palyth-ependyseis-alieytika-skafi",
+      "name": "ΠΑΛΥΘ 2021-2027, Δράση 1.1.2 – Επενδύσεις στα αλιευτικά σκάφη",
+      "metaTitle": "Ενίσχυση για αλιευτικά σκάφη (ΠΑΛΥΘ 1.1.2)",
+      "metaDescription": "Ενίσχυση ΠΑΛΥΘ για ιδιοκτήτες ενεργών αλιευτικών σκαφών με επαγγελματική άδεια, χωρίς αύξηση της αλιευτικής ικανότητας.",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Υπουργείο Αγροτικής Ανάπτυξης και Τροφίμων",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Οικονομική ενίσχυση για επενδύσεις σε αλιευτικά σκάφη χωρίς αύξηση της αλιευτικής ικανότητας. Δεν πρόκειται για ενίσχυση για την αγορά ή την ανάληψη σκάφους.",
+      "whoCanUseIt": "Ιδιοκτήτες (ατομική επιχείρηση ή νομική οντότητα, και συμπλοιοκτησίες) αλιευτικών σκαφών που ασκούν επαγγελματικά την αλιεία με ενεργό σκάφος και άδεια σε ισχύ, και στα εσωτερικά ύδατα. Το σκάφος πρέπει, μεταξύ άλλων, να έχει αλιεύσει τουλάχιστον 60 ημέρες στα δύο προηγούμενα ημερολογιακά έτη.",
+      "howToAccess": "Ψηφιακή αίτηση στο πληροφοριακό σύστημα κρατικών ενισχύσεων. Οι λεπτομέρειες και η περίοδος υποβολής ορίζονται στην Πρόσκληση· η σελίδα αυτή δεν δίνει προθεσμία.",
+      "accessUrl": "https://mitos.gov.gr/index.php/%CE%94%CE%94:%CE%9F%CE%B9%CE%BA%CE%BF%CE%BD%CE%BF%CE%BC%CE%B9%CE%BA%CE%AE_%CE%B5%CE%BD%CE%AF%CF%83%CF%87%CF%85%CF%83%CE%B7_%CF%83%CF%84%CE%BF_%CF%80%CE%BB%CE%B1%CE%AF%CF%83%CE%B9%CE%BF_%CF%84%CE%B7%CF%82_%CE%94%CF%81%CE%AC%CF%83%CE%B7%CF%82_1.1.2._%C2%AB%CE%95%CF%80%CE%B5%CE%BD%CE%B4%CF%8D%CF%83%CE%B5%CE%B9%CF%82_%CF%83%CF%84%CE%B1_%CE%B1%CE%BB%CE%B9%CE%B5%CF%85%CF%84%CE%B9%CE%BA%CE%AC_%CF%83%CE%BA%CE%AC%CF%86%CE%B7_%CF%87%CF%89%CF%81%CE%AF%CF%82_%CE%BD%CE%B1_%CE%B1%CF%85%CE%BE%CE%AC%CE%BD%CE%B5%CF%84%CE%B1%CE%B9_%CE%B7_%CE%B1%CE%BB%CE%B9%CE%B5%CF%85%CF%84%CE%B9%CE%BA%CE%AE_%CF%84%CE%BF%CF%85%CF%82_%CE%B9%CE%BA%CE%B1%CE%BD%CF%8C%CF%84%CE%B7%CF%84%CE%B1%C2%BB",
+      "languages": ["el"],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "Καν.(ΕΕ)2021/1139",
+          "sourceUrl": "https://mitos.gov.gr/index.php/%CE%94%CE%94:%CE%9F%CE%B9%CE%BA%CE%BF%CE%BD%CE%BF%CE%BC%CE%B9%CE%BA%CE%AE_%CE%B5%CE%BD%CE%AF%CF%83%CF%87%CF%85%CF%83%CE%B7_%CF%83%CF%84%CE%BF_%CF%80%CE%BB%CE%B1%CE%AF%CF%83%CE%B9%CE%BF_%CF%84%CE%B7%CF%82_%CE%94%CF%81%CE%AC%CF%83%CE%B7%CF%82_1.1.2._%C2%AB%CE%95%CF%80%CE%B5%CE%BD%CE%B4%CF%8D%CF%83%CE%B5%CE%B9%CF%82_%CF%83%CF%84%CE%B1_%CE%B1%CE%BB%CE%B9%CE%B5%CF%85%CF%84%CE%B9%CE%BA%CE%AC_%CF%83%CE%BA%CE%AC%CF%86%CE%B7_%CF%87%CF%89%CF%81%CE%AF%CF%82_%CE%BD%CE%B1_%CE%B1%CF%85%CE%BE%CE%AC%CE%BD%CE%B5%CF%84%CE%B1%CE%B9_%CE%B7_%CE%B1%CE%BB%CE%B9%CE%B5%CF%85%CF%84%CE%B9%CE%BA%CE%AE_%CF%84%CE%BF%CF%85%CF%82_%CE%B9%CE%BA%CE%B1%CE%BD%CF%8C%CF%84%CE%B7%CF%84%CE%B1%C2%BB"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://mitos.gov.gr/index.php/%CE%94%CE%94:%CE%9F%CE%B9%CE%BA%CE%BF%CE%BD%CE%BF%CE%BC%CE%B9%CE%BA%CE%AE_%CE%B5%CE%BD%CE%AF%CF%83%CF%87%CF%85%CF%83%CE%B7_%CF%83%CF%84%CE%BF_%CF%80%CE%BB%CE%B1%CE%AF%CF%83%CE%B9%CE%BF_%CF%84%CE%B7%CF%82_%CE%94%CF%81%CE%AC%CF%83%CE%B7%CF%82_1.1.2._%C2%AB%CE%95%CF%80%CE%B5%CE%BD%CE%B4%CF%8D%CF%83%CE%B5%CE%B9%CF%82_%CF%83%CF%84%CE%B1_%CE%B1%CE%BB%CE%B9%CE%B5%CF%85%CF%84%CE%B9%CE%BA%CE%AC_%CF%83%CE%BA%CE%AC%CF%86%CE%B7_%CF%87%CF%89%CF%81%CE%AF%CF%82_%CE%BD%CE%B1_%CE%B1%CF%85%CE%BE%CE%AC%CE%BD%CE%B5%CF%84%CE%B1%CE%B9_%CE%B7_%CE%B1%CE%BB%CE%B9%CE%B5%CF%85%CF%84%CE%B9%CE%BA%CE%AE_%CF%84%CE%BF%CF%85%CF%82_%CE%B9%CE%BA%CE%B1%CE%BD%CF%8C%CF%84%CE%B7%CF%84%CE%B1%C2%BB",
+          "title": "Δράση 1.1.2, Εθνικό Μητρώο Διοικητικών Διαδικασιών (mitos.gov.gr)",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Απευθύνεται σε ιδιοκτήτες αλιευτικών σκαφών και αλιέων, όλων των αλιευτικών εργαλείων.",
+            "που ασκούν επαγγελματικά την αλιεία επί ενεργού αλιευτικού σκάφους, (επαγγελματική αλιευτική άδεια σε ισχύ), συμπεριλαμβανομένων αυτών της αλιείας εσωτερικών υδάτων",
+            "(μεταξύ των οποίων περιλαμβάνονται και οι συμπλοιοκτησίες)",
+            "τουλάχιστο 60 ημέρες εντός των δύο ημερολογιακών ετών",
+            "Οι λεπτομέρειες εφαρμογής της διαδικασίας και της υποβολής αιτήσεων εκ μέρους των δυνητικών δικαιούχων θα καθορισθούν στην Πρόσκληση που θα εκδοθεί.",
+            "Καν.(ΕΕ)2021/1139",
+            "του Προγράμματος Αλιείας, Υδατοκαλλιέργειας και Θάλασσας 2021-2027"
           ]
         }
       ]
