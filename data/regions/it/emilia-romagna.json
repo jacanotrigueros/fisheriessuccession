@@ -154,7 +154,7 @@
       "id": "emilia-romagna-subingresso-concessione-demaniale",
       "name": "Subingresso in una concessione demaniale per la pesca e l’acquacoltura",
       "metaTitle": "Emilia-Romagna: subingresso in concessione",
-      "metaDescription": "In Emilia-Romagna il subingresso in una concessione demaniale richiede un’autorizzazione: non passa da sé con l’impresa.",
+      "metaDescription": "Subingresso in concessione in Emilia-Romagna: serve l’autorizzazione; gli eredi chiedono la conferma entro sei mesi, pena la decadenza.",
       "kind": "SUCCESSION_SERVICE",
       "status": "ACTIVE",
       "scope": {
@@ -162,9 +162,9 @@
       },
       "operator": "Regione Emilia-Romagna",
       "operatorType": "PUBLIC",
-      "whatItOffers": "La Regione spiega che la concessione demaniale è il titolo per occupare aree e specchi acquei, e che il subingresso in una concessione esistente può essere oggetto di un’autorizzazione demaniale. Comprare o ereditare un impianto non trasferisce da sé la concessione. La pagina letta non elenca requisiti, documenti né tempi.",
-      "whoCanUseIt": "Chi intende subentrare in una concessione demaniale in Emilia-Romagna. La pagina letta non indica i requisiti del subentrante.",
-      "howToAccess": "Consultare la sezione sulle concessioni demaniali, con la modulistica e la normativa, e chiedere l’autorizzazione al Settore regionale competente prima di subentrare.",
+      "whatItOffers": "La concessione demaniale è il titolo per occupare aree e specchi acquei. L’acquisto dell’impianto non la trasferisce: chi compra opere o impianti non può subentrare senza l’autorizzazione. In caso di morte del concessionario gli eredi subentrano nel godimento della concessione, ma devono chiederne la conferma entro sei mesi, pena la decadenza. Per il subingresso le direttive regionali richiedono una concessione non scaduta, con almeno due anni di durata restante.",
+      "whoCanUseIt": "Chi intende subentrare in una concessione demaniale per la pesca o l’acquacoltura in Emilia-Romagna, e gli eredi del concessionario. Chi subentra per scelta del concessionario presenta le autocertificazioni richieste e si obbliga in solido con lui per gli oneri pregressi.",
+      "howToAccess": "Per la sostituzione volontaria, il concessionario chiede l’autorizzazione alla Regione, rinuncia al godimento e indica il subentrante; chi subentra presenta insieme la domanda con il modello D4 del SID e gli allegati. Gli eredi chiedono la conferma entro sei mesi.",
       "accessUrl": "https://agricoltura.regione.emilia-romagna.it/pesca/acquacoltura/demanio-marittimo",
       "languages": ["it"],
       "sources": [
@@ -176,6 +176,35 @@
             "La Concessione demaniale è il titolo giuridico che consente l’occupazione e l’utilizzo esclusivo di aree demaniali, pertinenze demaniali e specchi acquei",
             "le autorizzazioni demaniali possono avere ad oggetto:",
             "il subingresso nelle concessioni demaniali esistenti;"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-30;327:1~art46",
+          "title": "Codice della navigazione art. 46 – Normattiva (testo non ufficiale e gratuito)",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "In caso di vendita o di esecuzione forzata, l'acquirente o l'aggiudicatario di opere o impianti costruiti dal concessionario su beni demaniali non può subentrare nella concessione senza l'autorizzazione dell'autorità concedente.",
+            "In caso di morte del concessionario gli eredi subentrano nel godimento della concessione, ma devono chiederne la conferma entro sei mesi, sotto pena di decadenza."
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://bur.regione.emilia-romagna.it/area-bollettini/bollettini-in-lavorazione/gennaio-periodico-parte-seconda-2a-quindicina.2022-01-13.7901332978/modifiche-ed-integrazioni-delle-direttive-per-lesercizio-delle-funzioni-amministrative-in-materia-di-demanio-marittimo-e-di-zone-del-mare-territoriale-ai-sensi-dellart-3-comma-1-della-legge-regionale-31-maggio-2002-n-9/direttive",
+          "title": "Direttive sul demanio marittimo per pesca e acquacoltura, art. 19 – Bollettino Ufficiale della Regione Emilia-Romagna",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "deve chiedere l’autorizzazione a farsi sostituire nella concessione, rinunciando al godimento e indicando il subentrante",
+            "deve presentare domanda di subingresso al Servizio",
+            "avvalendosi del modello D4 del SID",
+            "dichiarazione con la quale il subentrante si obbliga solidalmente con il precedente concessionario per gli oneri pregressi eventualmente maturati",
+            "Ai fini del subingresso la concessione non deve essere scaduta e la durata restante della concessione deve essere almeno di due anni."
           ],
           "verification": {
             "checkedOn": "2026-12-27",
