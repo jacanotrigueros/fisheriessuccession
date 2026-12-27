@@ -2982,6 +2982,18 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "vl.emu.ee",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://vl.emu.ee/kalakasvatajatele-ja-vahikasvatajatele",
+      "readOn": "2026-12-27",
+      "finding": "The page and its footer carry no reuse condition or copyright reservation.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
