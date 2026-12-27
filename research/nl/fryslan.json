@@ -6,7 +6,7 @@
     "region": "fryslan"
   },
   "language": "nl",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": [
     "Voor Fryslân is nog niet vastgesteld of er een afzonderlijke regeling voor overdracht van beroepsvisserij of aquacultuur bestaat."
   ],
@@ -39,6 +39,36 @@
       "reason": "Visrecht wordt onder voorwaarden verhuurd aan de Friese Bond van Binnenvissers, met onderverhuur en goedkeuring van de Kamer voor de Binnenvisserij voor binnendijkse wateren; buitendijks ook rechtstreeks aan beroepsvissers. Controleer actuele contracten, beschikbaarheid en watergebied.",
       "foundBy": "nl-fryslan-rights",
       "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "nl-besluit-registratie-vissersvaartuigen",
+      "name": "Besluit registratie vissersvaartuigen 1998, artikel 7",
+      "url": "https://wetten.overheid.nl/BWBR0009353/2018-01-01/0",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Geraadpleegd op 23 december 2026: veranderingen in de registratiegegevens worden binnen zes weken gemeld.",
+      "checkedOn": "2026-12-23",
+      "resourceId": "nl-registratie-vissersvaartuig"
+    },
+    {
+      "id": "nl-ijsselmeer-transfer",
+      "name": "Een beroepsvisvergunning voor het IJsselmeergebied overdragen",
+      "url": "https://www.rvo.nl/onderwerpen/beroepsvisserij-ijsselmeer",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "reason": "Officiële procedure geraadpleegd op 5 december 2026. De geraadpleegde hergebruikvoorwaarden staan citeren met bronvermelding toe.",
+      "checkedOn": "2026-12-05",
+      "resourceId": "nl-ijsselmeer-visvergunning-overdragen"
+    },
+    {
+      "id": "nl-nvwa-business-transfer",
+      "name": "NVWA-erkenningen, registraties en vergunningen bij een bedrijfsovername",
+      "url": "https://www.nvwa.nl/onderwerpen/zaken-regelen/erkenningen-registraties-en-vergunningen/een-wijziging-doorgeven",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "reason": "Officiële procedure geraadpleegd op 5 december 2026. De geraadpleegde hergebruikvoorwaarden staan citeren met bronvermelding toe.",
+      "checkedOn": "2026-12-05",
+      "resourceId": "nl-nvwa-bedrijfsovername-erkenningen"
     }
   ],
   "log": [
@@ -56,6 +86,37 @@
       "date": "2026-12-05",
       "by": "RESEARCHER",
       "summary": "De toegelaten procedures staan in de landelijke editie bij RVO en de NVWA. Voor deze provincie is geen afzonderlijk record toegelaten."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Drie verwachte instrumenten beantwoord met landelijke bronnen; voor steun aan nieuwe ondernemers is niets gevonden dat eraan voldoet."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "nl-expected-1",
+      "status": "FOUND",
+      "leadId": "nl-besluit-registratie-vissersvaartuigen",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "nl-expected-2",
+      "status": "FOUND",
+      "leadId": "nl-ijsselmeer-transfer",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "nl-expected-3",
+      "status": "FOUND",
+      "leadId": "nl-nvwa-business-transfer",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "nl-expected-4",
+      "status": "NOT_FOUND",
+      "reason": "Gelezen: Staatscourant 2024, 39522 (specifieke uitkering visserijontwikkelplan) is geld aan provincies en gemeenten voor afgesproken uitvoeringsactiviteiten, geen subsidie of begeleiding die een nieuwe ondernemer zelf aanvraagt. De landelijke mbo-opleiding is geen subsidie of ondernemersbegeleiding en de aquacultuursubsidie is niet voor starters. Niet alle provinciale stukken zijn geopend; dit bewijst niet dat er niets bestaat.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

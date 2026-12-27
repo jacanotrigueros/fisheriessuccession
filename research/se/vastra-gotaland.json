@@ -6,7 +6,7 @@
     "region": "vastra-gotaland"
   },
   "language": "sv",
-  "updatedOn": "2026-12-15",
+  "updatedOn": "2026-12-27",
   "context": ["Länet är en geografisk sökenhet. Myndighetens behörighet och yrkesmässig användning ska kontrolleras mot källorna."],
   "portals": [],
   "openData": [],
@@ -32,12 +32,74 @@
       "kinds": ["POLICY", "TRAINING", "ADVICE"]
     }
   ],
-  "leads": [],
+  "leads": [
+    {
+      "id": "lead-se-andring-av-fiskelicens-ny-agare",
+      "name": "Ansökan om förändring av fiskelicens när fartyget får ny ägare",
+      "url": "https://www.havochvatten.se/fiske-och-handel/licenser-och-fisketillstand/fiskelicens-for-yrkesfiskare.html",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "reason": "Myndighetens sida lästes i webbläsaren.",
+      "checkedOn": "2026-12-27",
+      "resourceId": "se-andring-av-fiskelicens-ny-agare"
+    },
+    {
+      "id": "se-startstod-vattenbruk-kalla",
+      "name": "Startstöd för vattenbruk",
+      "url": "https://jordbruksverket.se/stod/fiske-och-vattenbruk/hallbara-vattenbruk/startstod",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "reason": "Sidan lästes i webbläsare och posten bygger på dess ordalydelse.",
+      "checkedOn": "2026-12-15",
+      "resourceId": "se-startstod-vattenbruk"
+    },
+    {
+      "id": "se-sakerhetskurs-for-fiskare-kustens-lahde",
+      "name": "Säkerhetskurs för fiskare (Kustens)",
+      "url": "https://kustens.se/kursprogram/sakerhetskurs-for-fiskare/",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Sidan lästes i webbläsaren.",
+      "checkedOn": "2026-12-26",
+      "resourceId": "se-sakerhetskurs-for-fiskare-kustens"
+    }
+  ],
   "log": [
     {
       "date": "2026-12-15",
       "by": "CLAUDE",
       "summary": "Geografisk struktur och sökfrågor förberedda. Inga källor för länet är lästa och inga resurser är godkända."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Kopplade tre väntade instrument till nationella poster. Ingen rådgivning vid generationsskifte hittades för länet."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "se-expected-1",
+      "status": "FOUND",
+      "leadId": "lead-se-andring-av-fiskelicens-ny-agare",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "se-expected-2",
+      "status": "FOUND",
+      "leadId": "se-startstod-vattenbruk-kalla",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "se-expected-3",
+      "status": "FOUND",
+      "leadId": "se-sakerhetskurs-for-fiskare-kustens-lahde",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "se-expected-4",
+      "status": "NOT_FOUND",
+      "reason": "Sökt 2026-12-27 för Västra Götalands län med ”Västra Götaland Bohuslän generationsskifte yrkesfiske rådgivning nya yrkesfiskare mentorprogram” och nationellt om generationsskifte, ägarskifte och mentorprogram. För länet sågs bara sökresultat (bland annat länsstyrelsens sidor), ingen rådgivnings- eller nätverkstjänst för den som tar över eller lämnar ett fiske- eller vattenbruksföretag. Jordbruksverkets sida om yrkesfiske och presentationen av förstudien om ägarskiftes- och mentorprogram (OVR690, 2024) lästes; förstudien är en utredning, inte en tjänst.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

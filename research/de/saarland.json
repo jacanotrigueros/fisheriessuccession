@@ -6,7 +6,7 @@
     "region": "saarland"
   },
   "language": "de",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": [
     "Für Saarland ist noch nicht nachgewiesen, welche öffentlichen Stellen eine gewerbliche Fischereiübernahme oder Aquakulturzulassung entscheiden."
   ],
@@ -39,6 +39,28 @@
       "reason": "Untere Fischereibehörde prüft Fischereipachtverträge; Quelle nennt ältere Rechtsgrundlagen und weist auf Angelscheine hin. Berufsfischereispezifische Regelung, Aktualität und Rechte offen; kein Berufseinstiegsverfahren belegt.",
       "foundBy": "de-saarland-rights",
       "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "de-saarland-fischereirecht",
+      "name": "Fischereirechte: Übertragung nach dem Saarländischen Fischereigesetz",
+      "url": "https://www.lexaris.de/book/version/documentflat/head/1370247",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Gesetzestext am 27.12.2026 im Browser gelesen. Gesetze sind nach § 5 UrhG gemeinfrei.",
+      "foundBy": "de-saarland-rights",
+      "checkedOn": "2026-12-27",
+      "resourceId": "saarland-fischereirechte-uebertragung"
+    },
+    {
+      "id": "de-saarland-ausbildung-fischwirt",
+      "name": "Ausbildung zum Fischwirt und zur Fischwirtin (FischwAusbV)",
+      "url": "https://www.gesetze-im-internet.de/fischwausbv/BJNR031200016.html",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Bundesweite Ausbildungsordnung Fischwirt, einmal auf Bundesebene erfasst; sie gilt auch in diesem Land. Ein eigenes Angebot des Landes wurde nicht gelesen.",
+      "foundBy": "de-saarland-entry",
+      "checkedOn": "2026-12-27",
+      "resourceId": "de-fischwirt-ausbildungsverordnung"
     }
   ],
   "log": [
@@ -51,6 +73,42 @@
       "date": "2026-11-30",
       "by": "RESEARCHER",
       "summary": "Gezielte Recherche amtlicher Seiten; vollständige Instrumenten- und Rechteprüfung offen, keine Aufnahme in die Ausgabe."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Regionale Recherche vom 27.12.2026; Funde zu anderen Instrumenten sind zur Prüfung vorgemerkt und nicht als fehlend markiert."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Offene Instrumente geprüft: Gesetzestext zur Übertragung von Fischereirechten im Browser gelesen und aufgenommen; Ergebnisse je Instrument in den Prüfvermerken."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "de-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "Recherche vom 27.12.2026: Gesucht mit „Saarland“, EMFAF, Betriebsübernahme. Förderdatenbank-Eintrag FRL-Fischerei gelesen: weder Existenzgründung noch Übernahme oder Ersterwerb werden gefördert.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "de-expected-2",
+      "status": "FOUND",
+      "leadId": "de-saarland-fischereirecht",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "de-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "Recherche vom 27.12.2026: Gesucht mit „Saarland“ und Aquakultur, Übernahme, Genehmigung, Gewässernutzung. Saarländisches Fischereigesetz gelesen: regelt Fischereirechte und Pacht, keine Übernahme von Aquakulturanlagen. Kein Verfahren des Landes zur Übernahme von Aquakulturanlagen gefunden.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "de-expected-4",
+      "status": "FOUND",
+      "leadId": "de-saarland-ausbildung-fischwirt",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

@@ -6,7 +6,7 @@
     "region": "schleswig-holstein"
   },
   "language": "de",
-  "updatedOn": "2026-12-06",
+  "updatedOn": "2026-12-27",
   "context": [
     "Für Schleswig-Holstein ist noch nicht nachgewiesen, welche öffentlichen Stellen eine gewerbliche Fischereiübernahme oder Aquakulturzulassung entscheiden."
   ],
@@ -41,6 +41,17 @@
       "checkedOn": "2026-12-06"
     },
     {
+      "id": "de-schleswig-holstein-fischereirecht",
+      "name": "Fischereirechte: Übertragung nach dem Landesfischereigesetz Schleswig-Holstein",
+      "url": "https://faolex.fao.org/docs/pdf/ger84746.pdf",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Gesetzestext am 27.12.2026 im Browser gelesen. Gesetze sind nach § 5 UrhG gemeinfrei.",
+      "foundBy": "de-schleswig-holstein-rights",
+      "checkedOn": "2026-12-27",
+      "resourceId": "schleswig-holstein-fischereirechte-uebertragung"
+    },
+    {
       "id": "de-sh-first-vessel-fdb",
       "name": "Förderung der Kutter- und Küstenfischerei sowie der Binnenfischerei",
       "url": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Schleswig-Holstein/kutter-und-kuestenfischerei-binnenfischerei.html",
@@ -48,8 +59,19 @@
       "status": "ADMITTED",
       "reason": "Eintrag der Förderdatenbank am 6. Dezember 2026 gelesen: Ersterwerb eines Fischereifahrzeugs nach Ziffer 3.1.1 der Richtlinie, bis zu 40%, befristet bis 31.12.2029. Förderdatenbank: CC BY-ND 4.0, soweit nicht anders gekennzeichnet.",
       "foundBy": "de-schleswig-holstein-entry",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-27",
       "resourceId": "schleswig-holstein-ersterwerb-fischereifahrzeug"
+    },
+    {
+      "id": "de-sh-ausbildung-fischwirt",
+      "name": "Ausbildung Fischwirt, Aquakultur und Binnenfischerei",
+      "url": "https://www.lksh.de/fileadmin/PDFs/Bildung/Gruene_Berufe/Fischwirt_Aquakultur_Binnenfischerei_Merkblatt.pdf",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Merkblatt (Stand 01.01.2026) am 27.12.2026 gelesen; das Impressum der Kammer enthält keinen Vorbehalt zur Nachnutzung.",
+      "foundBy": "de-schleswig-holstein-entry",
+      "checkedOn": "2026-12-27",
+      "resourceId": "schleswig-holstein-ausbildung-fischwirt"
     }
   ],
   "log": [
@@ -67,6 +89,37 @@
       "date": "2026-12-06",
       "by": "RESEARCHER",
       "summary": "Zuschuss für den Ersterwerb eines Fischereifahrzeugs aus der Förderdatenbank des Bundes aufgenommen; das Landesportal bleibt wegen seines Impressums ungenutzt."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Offene Instrumente geprüft: Gesetzestext zur Übertragung von Fischereirechten im Browser gelesen und aufgenommen; Ergebnisse je Instrument in den Prüfvermerken."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "de-expected-1",
+      "status": "FOUND",
+      "leadId": "de-sh-first-vessel-fdb",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "de-expected-2",
+      "status": "FOUND",
+      "leadId": "de-schleswig-holstein-fischereirecht",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "de-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "Am 27.12.2026 gelesen: Inhaltsverzeichnis des Genehmigungsleitfadens des Landes für Aquakulturvorhaben im Binnenland (Stand Mai 2016). Er behandelt die Zulassung neuer Vorhaben und hat keinen Abschnitt zur Übernahme bestehender Anlagen; die übrigen Kapitel wurden nicht gelesen. Kein Verfahren des Landes zur Übernahme von Aquakulturanlagen gefunden.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "de-expected-4",
+      "status": "FOUND",
+      "leadId": "de-sh-ausbildung-fischwirt",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

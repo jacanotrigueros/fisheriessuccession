@@ -3,11 +3,11 @@
   "schemaId": "country-snapshot",
   "country": "IE",
   "officialName": "Ireland",
-  "published": "2026-12-23",
+  "published": "2026-12-27",
   "summary": "Find out which licences a fishing boat or an aquaculture site needs in Ireland, what the seller of a boat must tell the buyer about licence points, and what is published on the grant for a first fishing vessel.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "On 23 December 2026 the pages of the Department of Agriculture, Food and the Marine on sea-fishing boat licences, aquaculture licences and the launch of the Young Fisher Scheme were checked, together with the Inland Fisheries Ireland page on oyster dredge licences. How an aquaculture licence passes to a buyer is not documented in this directory.",
+    "note": "Pages of the Department of Agriculture, Food and the Marine on sea-fishing boat licences, aquaculture licences and the launch of the Young Fisher Scheme were checked on 23 December 2026, and its aquaculture licence template on 27 December 2026, together with Inland Fisheries Ireland pages on oyster dredge and commercial salmon net licences. Training and advice are not documented in this directory.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
@@ -32,6 +32,13 @@
         "model": "claude-opus-5-6",
         "processedAt": "2026-12-23",
         "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-ie-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "2.1.0"
       }
     ]
   },
@@ -262,10 +269,144 @@
           "sourceUrl": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/press-releases/minister-mcconalogue-launches-a-new-scheme-to-support-new-entrants-into-the-fishing-industry/"
         }
       ]
+    },
+    {
+      "id": "ie-aquaculture-licence-assignment",
+      "generatorId": "claude-ie-2026-12-27",
+      "name": "Assigning an aquaculture licence",
+      "metaTitle": "Can an aquaculture licence be assigned in Ireland?",
+      "metaDescription": "The Minister's written consent and a three-year restriction in the Department's shellfish longline licence template, for anyone taking over a fish farm.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Department of Agriculture, Food and the Marine",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "The Department publishes licence templates that indicate the generic terms and conditions of each type of aquaculture licence. In the May 2025 template for marine shellfish longlines, the licence cannot be assigned without the Minister's prior written consent, nor during the first three years from its commencement or renewal unless the Minister determines otherwise for exceptional reasons or a liquidation condition applies.",
+      "whoCanUseIt": "A licensee who wants to assign a licence, and whoever would receive it. A licensee with exceptional reasons to assign during the first three years may ask the Minister for a determination, which is final. The licence actually granted sets the conditions that apply to it.",
+      "howToAccess": "Read the assignment conditions in the licence concerned and ask the Department's Aquaculture and Foreshore Management Division for the Minister's consent. The template does not give an application form or a time limit for the answer.",
+      "accessUrl": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/publications/aquaculture-foreshore-management/",
+      "targetProfiles": ["GENERAL", "SUCCESSOR"],
+      "languages": ["en"],
+      "notes": "The template read is watermarked as a draft and is for marine shellfish longlines; other templates were not read. Buying the farm or its equipment does not by itself transfer the licence.",
+      "sources": [
+        {
+          "url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/publications/aquaculture-foreshore-management/",
+          "title": "Aquaculture & Foreshore Management",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Aquaculture and Foreshore Licence Templates have been developed which indicate the generic terms and conditions that apply to licences issued for the various types of aquaculture activity."
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://assets.gov.ie/static/documents/Aquaculture_Marine_Shellfish_Longlines_Template_-_May_2025.pdf",
+          "title": "Aquaculture Marine Shellfish Longlines Template, May 2025",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "This Licence shall not be assigned without the prior written consent of the Minister and may not be assigned during the period of three years, dating from the commencement or renewal of this licence, unless the Minister determines that it may be assigned under condition 7(5) or the condition set out in 7(6) applies.",
+            "A Licensee, who considers that there are exceptional reasons for the assignment of the Licence during the first three years, may apply to the Minister, giving those reasons, for a determination that the Licence may be assigned.",
+            "The determination of the Minister in this regard is final."
+          ],
+          "locator": "Condition 7, pages 6 and 7",
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ie-commercial-salmon-draft-net-licence",
+      "generatorId": "claude-ie-2026-12-27",
+      "name": "Commercial salmon fishing licence (draft net)",
+      "metaTitle": "Commercial salmon draft net licence in Ireland",
+      "metaDescription": "How Inland Fisheries Ireland took applications for 2026 commercial salmon net licences, and what the form asks of a person named on someone else's licence.",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Inland Fisheries Ireland",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Inland Fisheries Ireland invited applications for 2026 commercial salmon draft net licences. A bye-law sets the dates, times and fisheries where commercial fishing is permitted. The maximum number of licences is set for each fishery district and kind of net, and no licence is issued for a kind of net the schedule does not list for the district. The 2026 schedules replace the earlier ones; their only snap net entry, for the Waterford District, is set at zero.",
+      "whoCanUseIt": "Applicants for a net licence in a fishery district. The application form asks for the catch of the last 3 seasons and has a separate instruction for a person who held no licence in them but was authorised and named on another person's licence. It also lets the applicant name a person to operate the licence in their absence. A person who formally accepted an offer under the Salmon Hardship Scheme cannot apply. A licence is issued only to, or for a person named on it who is, at least 18 on the date of application with evidence of date of birth. First priority goes to applicants who held a licence for the same kind of net and waters in all of the 3 previous years, fished under it themselves and did not let anyone else fish under it in those years. Article 6 sets out the remaining priority groups, including previously authorised operators, with new applicants last.",
+      "howToAccess": "Get the form from the notice or from a local Inland Fisheries Ireland office and return it to the relevant office. The signature must be witnessed by a Peace Commissioner, a member of the clergy, a Fishery Officer or a member of the Garda Síochána in the fishery district where the applicant lives, and the applicant's birth certificate is attached, with that of any person authorised to operate the licence. For 2026 the statutory closing date was 30 April 2026 at 5:00 p.m.",
+      "accessUrl": "https://www.fisheriesireland.ie/news/notices/commercial-salmon-fishing-licences-2026-draft-net",
+      "targetProfiles": ["GENERAL"],
+      "languages": ["en", "ga"],
+      "calls": [
+        {
+          "id": "2026",
+          "name": "Commercial Salmon Fishing Licences 2026 (Draft Net)",
+          "state": "CLOSED",
+          "closes": "2026-04-30",
+          "sourceUrl": "https://www.fisheriesireland.ie/news/notices/commercial-salmon-fishing-licences-2026-draft-net",
+          "consultedOn": "2026-12-27"
+        }
+      ],
+      "notes": "The pages read do not say that a licence passes to another person, or whether applications will be taken for a later season. Angling licences are a different thing.",
+      "sources": [
+        {
+          "url": "https://www.fisheriesireland.ie/news/notices/commercial-salmon-fishing-licences-2026-draft-net",
+          "title": "Commercial Salmon Fishing Licences 2026 (Draft Net)",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "In accordance with the Control of Fishing for Salmon (Amendment) Order 2026, Inland Fisheries Ireland invites applications for the above.",
+            "The statutory closing date for receipt of completed applications to the relevant IFI office is Thursday April 30th, 2026.",
+            "in the Salmon and Sea Trout (Draft Nets and Snap Nets) bye-law No. 1027 of 2026."
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://www.fisheriesireland.ie/sites/default/files/2026-04/Control%20of%20Fishing%20for%20Salmon%20%28Amendment%29%20Order%202026%20%28S.I.%20No.%20166%20of%202026%29.pdf",
+          "title": "Control of Fishing for Salmon (Amendment) Order 2026 (S.I. No. 166 of 2026)",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "If you have not held a salmon net fishing licence for any of the last 3 salmon fishing seasons but were authorised and named on a licence held by another person, complete the table below giving appropriate details of the licence holder and the number of fish caught.",
+            "I wish to have the following person authorised and named to operate the licence in my absence",
+            "The signature of the applicant for a fishing licence must be witnessed by either a Peace Commissioner, Clergyman, Fishery Officer, or member of the Garda Síochána in whose fishery district the applicant resides. The latest date for receipt of completed application forms is 30th April 2026 at 5:00 p.m.",
+            "No. 3 or Waterford District"
+          ],
+          "locator": "Schedules 1 and 2, pages 3 to 7",
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://www.irishstatutebook.ie/eli/2021/si/102/made/en/print",
+          "title": "Control of Fishing for Salmon Order 2021 (S.I. No. 102 of 2021), Irish Statute Book",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "A person who has formally accepted an offer under the Salmon Hardship Scheme is not eligible to apply for a fishing licence under this Order.",
+            "the maximum number of fishing licences which IFI may issue in any year for the fishery district specified in column (1) of Schedule 1",
+            "IFI shall not issue a fishing licence for a fishery for any kind of fishing engine which is not specified in column (2) of Schedule 1",
+            "has attained the age of 18 years on the date on which the application is made, and",
+            "provides satisfactory evidence of his or her date of birth.",
+            "for all of the 3 years prior to the year in which the application for the fishing licence is made, and",
+            "have fished in accordance with the fishing licence themselves and did not permit fishing to take place in any of those years under the authority of their fishing licence by any other person,"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          },
+          "locator": "Articles 4, 5 and 6; the Irish Statute Book's table of amendments lists only the schedules as substituted"
+        }
+      ]
     }
   ],
   "news": [],
-  "limitations": ["This directory does not document how an aquaculture licence passes to a buyer in Ireland."],
+  "limitations": [
+    "The assignment of an aquaculture licence is documented only from the Department's template for marine shellfish longlines; other templates and the procedure for the Minister's consent were not read."
+  ],
   "metaTitle": "Ireland: fishing boat and aquaculture licences, boat sales",
   "metaDescription": "Licences for sea-fishing boats, aquaculture and oyster dredging in Ireland, licence points when a boat is sold, and the first vessel grant.",
   "countryContext": {

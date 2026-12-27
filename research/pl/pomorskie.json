@@ -6,7 +6,7 @@
     "region": "pomorskie"
   },
   "language": "pl",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": [
     "Województwo Pomorskie jest jednostką badawczą, a istnienie regionalnego instrumentu sukcesji w rybactwie wymaga weryfikacji."
   ],
@@ -76,6 +76,42 @@
       "date": "2026-12-05",
       "by": "RESEARCHER",
       "summary": "W tym wydaniu nie uwzględniono osobnej instrukcji ani naboru o zasięgu wojewódzkim. Trzy potwierdzone sprawy opisano na stronie krajowej."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Wyszukiwanie oczekiwanych instrumentów dla województwa pomorskie: brak regionalnych znalezisk dla punktów oznaczonych NOT_FOUND. Znalezisko dotyczące szkoleń przekazano osobno do sprawdzenia."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "27.12.2026: przeczytano katalog kursów szyperskich Szkoły Morskiej w Gdyni i oceniono go wobec pl-expected-4."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "pl-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026 wyszukano dla województwa pomorskie (hasła: młody rybak, pierwszy statek, lokalna grupa rybacka, nabór 2026). W wynikach nie znaleziono regionalnego instrumentu dotyczącego pierwszego zakupu statku przez młodego rybaka. W leadach województwa jest harmonogram Północnokaszubskiej Lokalnej Grupy Rybackiej; jego załącznika nie odczytano. Poza wskazanymi stronami widziano tylko wyniki wyszukiwania.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pl-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026 wyszukano dla województwa pomorskie (hasła: przeniesienie pozwolenia wodnoprawnego i licencji połowowej). W wynikach nie znaleziono regionalnego instrumentu dotyczącego przeniesienia uprawnień rybackich i zezwoleń. W leadach województwa jest harmonogram Północnokaszubskiej Lokalnej Grupy Rybackiej; jego załącznika nie odczytano. Poza wskazanymi stronami widziano tylko wyniki wyszukiwania.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pl-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026 wyszukano dla województwa pomorskie (hasła: przejęcie gospodarstwa rybackiego/stawowego, pozwolenia). W wynikach nie znaleziono regionalnego instrumentu dotyczącego przejęcia gospodarstwa akwakultury i pozwoleń. W leadach województwa jest harmonogram Północnokaszubskiej Lokalnej Grupy Rybackiej; jego załącznika nie odczytano. Poza wskazanymi stronami widziano tylko wyniki wyszukiwania.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pl-expected-4",
+      "status": "NOT_FOUND",
+      "reason": "Przeczytano katalog Szkoły Morskiej w Gdyni: szkolenia na dyplomy szypra (zapis krajowy). Przygotowują do kolejnych uprawnień i wymagają wcześniejszych świadectw oraz praktyki, więc nie są doradztwem ani szkoleniem dla rozpoczynających działalność. Innej oferty nie odczytano.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

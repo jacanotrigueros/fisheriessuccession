@@ -6,7 +6,7 @@
     "region": "zadarska"
   },
   "language": "hr",
-  "updatedOn": "2026-12-06",
+  "updatedOn": "2026-12-27",
   "context": ["Za područje Zadarska županija još nije potvrđena posebna mjera za prijenos ribarskog ili akvakulturnog poslovanja."],
   "portals": [],
   "openData": [],
@@ -33,10 +33,10 @@
       "name": "Javni poziv za dodjelu sredstava potpora iz područja marikulture za 2026. godinu",
       "url": "https://zadarska-zupanija.hr/javni-pozivi-i-potpore/javni-pozivi-i-potpore-zavrseni/item/4392-javni-poziv-za-podnosenje-zahtjeva-za-dodjelu-sredstava-potpora-iz-podrucja-marikulture-za-2026-godinu",
       "kind": "FINANCIAL_SUPPORT",
-      "status": "TO_CHECK",
-      "reason": "Zatvoren 7.10.2026.; stručno usavršavanje, oprema i savjetovanje. Provjeriti uvjete korisnika, prikladnost za ulazak i prava.",
+      "status": "REJECTED",
+      "reason": "Poziv (7.9.–7.10.2026.) namijenjen je postojećim nositeljima dozvole za akvakulturu; stručno usavršavanje samo je jedna od aktivnosti. Nije podrška ulasku u djelatnost.",
       "foundBy": "hr-zadarska-entry",
-      "checkedOn": "2026-11-30"
+      "checkedOn": "2026-12-27"
     },
     {
       "id": "hr-zadar-market-compensation",
@@ -59,6 +59,42 @@
       "date": "2026-11-30",
       "by": "RESEARCHER",
       "summary": "Ciljano pretraživanje i pregled službenih stranica; provjera svih instrumenata i prava nije dovršena. Nijedan novi resurs nije prihvaćen."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "27. prosinca 2026.: pretražene mjere za plovila, povlastice i akvakulturu; posebna mjera za prijenos nije viđena. Županijska mjera za stručno usavršavanje u akvakulturi zapisana je kao nalaz za obradu."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "27. prosinca 2026.: pročitan županijski poziv za potpore u marikulturi."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "hr-instrument-1",
+      "status": "NOT_FOUND",
+      "reason": "27. prosinca 2026.: pretrage «Zadarska županija javni poziv ribarstvo 2026 mladi ribari prva kupnja plovila prijenos povlastice», «LAGUR Zadarska županija 2026 LAG u ribarstvu natječaj pokretanje poslovanja edukacija ribara akvakultura prijenos dozvole» i «LAGUR Plodovi mora OR Lostura OR Tri mora Zadar 2026 natječaj pokretanje ribarske djelatnosti mladi ribari edukacija». Među rezultatima su bili zadarska-zupanija.hr, zadar.hr, opcina-sali.hr i narodne-novine.nn.hr. Pročitana je stranica županijskog poziva za marikulturu 2026. (rok do 7.10.2026.). Ostali rezultati viđeni su samo kao naslovi i adrese. Nije viđena županijska ili LAGUR potpora za prvu kupnju plovila. Nacionalna mjera I.4. (prva kupnja plovila za mlade ribare) zasebno je zabilježena u nacionalnom istraživanju.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-2",
+      "status": "NOT_FOUND",
+      "reason": "27. prosinca 2026.: pretrage «Zadarska županija javni poziv ribarstvo 2026 mladi ribari prva kupnja plovila prijenos povlastice», «LAGUR Zadarska županija 2026 LAG u ribarstvu natječaj pokretanje poslovanja edukacija ribara akvakultura prijenos dozvole» i «LAGUR Plodovi mora OR Lostura OR Tri mora Zadar 2026 natječaj pokretanje ribarske djelatnosti mladi ribari edukacija». Među rezultatima su bili zadarska-zupanija.hr, zadar.hr, opcina-sali.hr i narodne-novine.nn.hr. Pročitana je stranica županijskog poziva za marikulturu 2026. (rok do 7.10.2026.). Ostali rezultati viđeni su samo kao naslovi i adrese. Na pročitanoj stranici i među naslovima nije viđena mjera ni uputa o prijenosu povlastice ili ribolovnih prava posebna za ovu županiju.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-3",
+      "status": "NOT_FOUND",
+      "reason": "27. prosinca 2026.: pretrage «Zadarska županija javni poziv ribarstvo 2026 mladi ribari prva kupnja plovila prijenos povlastice», «LAGUR Zadarska županija 2026 LAG u ribarstvu natječaj pokretanje poslovanja edukacija ribara akvakultura prijenos dozvole» i «LAGUR Plodovi mora OR Lostura OR Tri mora Zadar 2026 natječaj pokretanje ribarske djelatnosti mladi ribari edukacija». Među rezultatima su bili zadarska-zupanija.hr, zadar.hr, opcina-sali.hr i narodne-novine.nn.hr. Pročitana je stranica županijskog poziva za marikulturu 2026. (rok do 7.10.2026.). Ostali rezultati viđeni su samo kao naslovi i adrese. Poziv za marikulturu namijenjen je postojećim nositeljima dozvole za akvakulturu; na pročitanoj stranici nije viđen prijenos dozvole ni uzgajališta.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-4",
+      "status": "NOT_FOUND",
+      "reason": "27. prosinca 2026.: pročitan županijski poziv za marikulturu 2026. (otvoren 7.9.–7.10.2026., završen). Stručno usavršavanje za zanimanja u akvakulturi jedna je od sufinanciranih aktivnosti, ali samo za postojeće nositelje dozvole za akvakulturu; to nije obuka ni podrška ulasku u djelatnost.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

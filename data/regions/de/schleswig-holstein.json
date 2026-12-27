@@ -4,17 +4,25 @@
   "country": "DE",
   "region": "schleswig-holstein",
   "officialName": "Schleswig-Holstein",
-  "published": "2026-12-06",
+  "published": "2026-12-27",
   "summary": "Die Förderdatenbank des Bundes nennt einen Zuschuss für den Ersterwerb eines Fischereifahrzeugs in Schleswig-Holstein.",
   "metaTitle": "Schleswig-Holstein: Fischereiförderung und erstes Fahrzeug",
   "metaDescription": "Zuschuss für den Ersterwerb eines Fischereifahrzeugs in Schleswig-Holstein, dazu die bundesweiten und europäischen Angebote mit amtlichen Quellen.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Geprüft wurde der Eintrag der Förderdatenbank zur Förderung der Kutter- und Küstenfischerei sowie der Binnenfischerei. Fischereirechte und Aquakulturzulassung sind hier nicht dokumentiert.",
+    "note": "Geprüft wurde der Eintrag der Förderdatenbank zur Förderung der Kutter- und Küstenfischerei sowie der Binnenfischerei. Fischereirechte und Aquakulturzulassung sind hier nicht dokumentiert. Ergänzt wurde die gesetzliche Regel zu Fischereirechten.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Schleswig-Holstein/kutter-und-kuestenfischerei-binnenfischerei.html"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://faolex.fao.org/docs/pdf/ger84746.pdf"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.lksh.de/fileadmin/PDFs/Bildung/Gruene_Berufe/Fischwirt_Aquakultur_Binnenfischerei_Merkblatt.pdf"
       }
     ]
   },
@@ -27,6 +35,13 @@
         "tool": "CLAUDE",
         "model": "Claude Opus 5.5",
         "processedAt": "2026-12-06",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
       }
     ]
@@ -99,8 +114,74 @@
           "sourceUrl": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Schleswig-Holstein/kutter-und-kuestenfischerei-binnenfischerei.html"
         }
       ]
+    },
+    {
+      "id": "schleswig-holstein-fischereirechte-uebertragung",
+      "generatorId": "claude-regions-2026-12-27",
+      "name": "Fischereirechte: Übertragung nach dem Landesfischereigesetz Schleswig-Holstein",
+      "metaTitle": "Schleswig-Holstein: Übertragung von Fischereirechten",
+      "metaDescription": "Was das Landesfischereigesetz zur Übertragung von Fischereirechten in Schleswig-Holstein regelt, mit Wortlaut und Link zum Gesetzestext.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Land Schleswig-Holstein",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Ein selbständiges Fischereirecht kann durch Rechtsgeschäft übertragen werden, das notariell beurkundet werden muss. Der Eigentümer des belasteten Gewässergrundstücks hat ein befristetes Vorkaufsrecht. Das Vorkaufsrecht gilt nicht, wenn sich das Recht über mehrere Gewässergrundstücke erstreckt. Lasten mehrere selbständige Fischereirechte auf einem Gewässergrundstück, können sie durch Rechtsgeschäft nur auf eine dort fischereiberechtigte Person oder den Grundstückseigentümer übertragen werden. Beschränkte selbständige Fischereirechte und Küchenfischereirechte können nur ungeteilt vererbt oder unter Lebenden nur an den Grundstückseigentümer übertragen werden.",
+      "whoCanUseIt": "Wer in Schleswig-Holstein ein Fischereirecht übernimmt, erbt oder abgibt. Der Kauf oder das Erbe eines Betriebs überträgt damit keine Genehmigung oder Fangerlaubnis; diese sind gesondert zu prüfen.",
+      "howToAccess": "Den verlinkten Gesetzestext lesen und die aktuell geltende Fassung bei der zuständigen Fischereibehörde bestätigen.",
+      "accessUrl": "https://faolex.fao.org/docs/pdf/ger84746.pdf",
+      "languages": ["de"],
+      "sources": [
+        {
+          "url": "https://faolex.fao.org/docs/pdf/ger84746.pdf",
+          "title": "Landesfischereigesetz Schleswig-Holstein, Übertragung und Verkauf von Fischereirechten",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Ein selbständiges Fischereirecht kann durch Rechtsgeschäft übertragen werden. Das Rechtsgeschäft bedarf der notariellen Beurkundung. Die Eigentümerin oder der Eigentümer des belasteten Gewässergrundstücks hat ein Vorkaufsrecht, das nur innerhalb von drei Monaten nach Mitteilung des Kaufvertrages an die Vorkaufsberechtigten ausgeübt werden kann.",
+            "Dies gilt nicht, wenn sich ein selbständiges Fischereirecht über mehrere Gewässergrundstücke erstreckt.",
+            "Ist ein Gewässergrundstück mit mehreren selbständigen Fischereirechten belastet, so können diese durch Rechtsgeschäft nur auf eine an dem gleichen Gewässergrundstück fischereiberechtigte Person oder an die Eigentümerin oder den Eigentümer des belasteten Gewässergrundstücks übertragen werden.",
+            "Beschränkte selbständige Fischereirechte oder Küchenfischereirechte können nur ungeteilt vererbt oder durch Rechtsgeschäft unter Lebenden nur an die Eigentümerin oder den Eigentümer des belasteten Gewässergrundstücks übertragen werden."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schleswig-holstein-ausbildung-fischwirt",
+      "generatorId": "claude-regions-2026-12-27",
+      "name": "Ausbildung Fischwirt, Aquakultur und Binnenfischerei",
+      "metaTitle": "Schleswig-Holstein: Ausbildung zum Fischwirt",
+      "metaDescription": "Merkblatt der Landwirtschaftskammer Schleswig-Holstein zur Ausbildung in der Fachrichtung Aquakultur und Binnenfischerei.",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Landwirtschaftskammer Schleswig-Holstein",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Die Landwirtschaftskammer beschreibt die Berufsausbildung zum Fischwirt oder zur Fischwirtin in der Fachrichtung Aquakultur und Binnenfischerei. Sie dauert drei Jahre.",
+      "whoCanUseIt": "Auszubildende mit einem Ausbildungsvertrag bei einem anerkannten Ausbildungsbetrieb.",
+      "howToAccess": "Den Vertrag vor Beginn der Ausbildung bei der Landwirtschaftskammer zur Eintragung einreichen.",
+      "accessUrl": "https://www.lksh.de/fileadmin/PDFs/Bildung/Gruene_Berufe/Fischwirt_Aquakultur_Binnenfischerei_Merkblatt.pdf",
+      "languages": ["de"],
+      "sources": [
+        {
+          "url": "https://www.lksh.de/fileadmin/PDFs/Bildung/Gruene_Berufe/Fischwirt_Aquakultur_Binnenfischerei_Merkblatt.pdf",
+          "title": "Merkblatt für die Ausbildung zum Fischwirt, Fachrichtung Aquakultur und Binnenfischerei",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Voraussetzung ist eine Anerkennung als Ausbildungsbetrieb und die persönliche Eignung des Ausbildenden bzw. die persönliche und fachliche Eignung des Ausbilders.",
+            "Die Ausbildung dauert drei Jahre.",
+            "Der Vertrag ist vor Beginn der Ausbildung abzuschließen"
+          ]
+        }
+      ]
     }
   ],
   "news": [],
-  "limitations": ["Ob derzeit Anträge angenommen werden und bis wann, nennt die Förderdatenbank nicht."]
+  "limitations": [
+    "Ob derzeit Anträge angenommen werden und bis wann, nennt die Förderdatenbank nicht.",
+    "Der gelesene Gesetzestext ist eine bei FAOLEX abgelegte Fassung; spätere Änderungen sind nicht geprüft."
+  ]
 }

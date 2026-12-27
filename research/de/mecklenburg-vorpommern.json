@@ -6,7 +6,7 @@
     "region": "mecklenburg-vorpommern"
   },
   "language": "de",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": [
     "Für Mecklenburg-Vorpommern ist noch nicht nachgewiesen, welche öffentlichen Stellen eine gewerbliche Fischereiübernahme oder Aquakulturzulassung entscheiden."
   ],
@@ -50,6 +50,17 @@
       "reason": "Örtliche Fischereiaufsichtsstation registriert und veranlasst Erteilung oder Änderung der EU-Fanglizenz bei BLE; Kapazitätslizenz gesondert. Aktualität der Rechtsverweise und Verfahren bei Eigentümerwechsel prüfen. Nutzungsrechte offen.",
       "foundBy": "de-mecklenburg-vorpommern-rights",
       "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "de-mecklenburg-vorpommern-fischereirecht",
+      "name": "Mecklenburg-Vorpommern: Fischereipacht und Anzeigepflicht",
+      "url": "https://www.lallf.de/fileadmin/media/PDF/fischer/3_Gesetze/MV_2005_LFischG_2024.pdf",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Gesetzestext am 27.12.2026 im Browser gelesen. Gesetze sind nach § 5 UrhG gemeinfrei.",
+      "foundBy": "de-mecklenburg-vorpommern-rights",
+      "checkedOn": "2026-12-27",
+      "resourceId": "mecklenburg-vorpommern-fischereirechte-uebertragung"
     }
   ],
   "log": [
@@ -67,6 +78,42 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "Eintrag zum Landesprogramm in der Förderdatenbank geprüft. Der Eintrag mecklenburg-vorpommern-ersterwerb-binnenfischereifahrzeug wurde mit den am 5. Dezember im Original bestätigten Zitaten in die Ausgabe aufgenommen."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Regionale Recherche vom 27.12.2026; Funde zu anderen Instrumenten sind zur Prüfung vorgemerkt und nicht als fehlend markiert."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Offene Instrumente geprüft: Gesetzestext zur Übertragung von Fischereirechten im Browser gelesen und aufgenommen; Ergebnisse je Instrument in den Prüfvermerken."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "de-expected-1",
+      "status": "FOUND",
+      "leadId": "de-mv-first-vessel-inland",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "de-expected-2",
+      "status": "FOUND",
+      "leadId": "de-mecklenburg-vorpommern-fischereirecht",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "de-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "Recherche vom 27.12.2026: Gesucht mit „Mecklenburg-Vorpommern“ und Aquakultur, Übernahme, Genehmigung, Gewässernutzung. Die Aquakulturseite auf regierung-mv.de wurde nur als Suchtreffer gesehen, nicht gelesen. Kein Verfahren des Landes zur Übernahme von Aquakulturanlagen gefunden.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "de-expected-4",
+      "status": "NOT_FOUND",
+      "reason": "Recherche vom 27.12.2026: Gesucht mit „Mecklenburg-Vorpommern“, Fischwirt, Ausbildung, Beratung, LALLF. Gelesen wurde nur eine Stellenanzeige für den Verwaltungsdienst der Fischereiaufsicht; übrige Treffer nur nach Titeln. Kein Angebot für neue Betreiber belegt.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

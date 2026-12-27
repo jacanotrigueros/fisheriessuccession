@@ -4,27 +4,101 @@
   "country": "DE",
   "region": "baden-wuerttemberg",
   "officialName": "Baden-Württemberg",
-  "published": "2026-12-05",
-  "summary": "Für die gewerbliche Fischerei und Aquakultur in Baden-Württemberg gibt es hier die nachgewiesenen Angebote des Bundes und der EU. Eigene Einträge des Landes liegen noch nicht vor.",
+  "published": "2026-12-27",
+  "summary": "Für Baden-Württemberg ist die gesetzliche Regel zur Übertragung oder Pacht von Fischereirechten erfasst. Dazu kommt die Fachberatung der Fischereibehörden.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Die Prüfung landeseigener Quellen für dieses Verzeichnis steht noch aus.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Geprüft wurde vor allem das Fischereigesetz. Die übrigen Angebote des Landes sind nur teilweise untersucht.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://lexaris.de/book/version/documentflat/head/1126108"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://rp.baden-wuerttemberg.de/themen/landwirtschaft/fischereiwesen/"
+      }
+    ]
   },
-  "metaDescription": "Bundesweite und europäische Informationen für die gewerbliche Fischerei und Aquakultur in Baden-Württemberg, mit Links zu den amtlichen Quellen.",
+  "metaDescription": "Gesetzliche Regeln zu Fischereirechten in Baden-Württemberg sowie Informationen des Bundes und der EU für Fischerei und Aquakultur.",
   "metadata": {
     "language": "de",
     "sourcePolicy": "PUBLIC_SOURCES_ONLY",
     "generatedBy": [
       {
-        "id": "catalogue",
-        "tool": "OTHER",
-        "model": "Territorial catalogue",
-        "promptVersion": "1.0.0"
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "1.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "id": "baden-wuerttemberg-fischereirechte-uebertragung",
+      "generatorId": "claude-regions-2026-12-27",
+      "name": "Fischereirechte: Übertragung nach dem Fischereigesetz für Baden-Württemberg",
+      "metaTitle": "Baden-Württemberg: Übertragung von Fischereirechten",
+      "metaDescription": "Was das Fischereigesetz für Baden-Württemberg zur Übertragung von Fischereirechten in Baden-Württemberg regelt, mit Wortlaut und Link zum Gesetzestext.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Land Baden-Württemberg",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Ein nicht beschränktes Fischereirecht kann durch Rechtsgeschäft nur ungeteilt übertragen werden; die Fischereibehörde kann eine Ausnahme für einen räumlich abgegrenzten Teil zulassen. Die Veräußerung braucht die Schriftform und ist anzuzeigen. Beim Tod eines Pächters kann der Pachtvertrag erlöschen, wenn kein Erbe rechtzeitig einen Fischereischein erwirbt. Bestehen neben einem nicht beschränkten Recht weitere solche Rechte an derselben Gewässerstrecke oder steht es mehreren zu, muss der Erwerber grundsätzlich zu den anderen Berechtigten gehören; die Veräußerung an Inhaber angrenzender nicht beschränkter Rechte ist auch möglich. Ein beschränktes Fischereirecht kann grundsätzlich nur ungeteilt und nur an den Inhaber eines nicht beschränkten Fischereirechts an derselben Gewässerstrecke veräußert werden. Erstreckt es sich auf die Gewässerstrecke mehrerer nicht beschränkter Fischereirechte, ist eine geteilte Veräußerung mit Zustimmung der Fischereibehörde möglich.",
+      "whoCanUseIt": "Wer in Baden-Württemberg ein Fischereirecht übernimmt, erbt oder abgibt. Der Kauf oder das Erbe eines Betriebs überträgt damit keine Genehmigung oder Fangerlaubnis; diese sind gesondert zu prüfen.",
+      "howToAccess": "Den verlinkten Gesetzestext lesen und die aktuell geltende Fassung bei der zuständigen Fischereibehörde bestätigen.",
+      "accessUrl": "https://lexaris.de/book/version/documentflat/head/1126108",
+      "languages": ["de"],
+      "sources": [
+        {
+          "url": "https://lexaris.de/book/version/documentflat/head/1126108",
+          "title": "Fischereigesetz für Baden-Württemberg (FischG)",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Ein nicht beschränktes Fischereirecht kann durch Rechtsgeschäft nur ungeteilt übertragen werden. Die Fischereibehörde kann die Übertragung eines räumlich abgegrenzten Teiles zulassen, wenn dadurch die fischereiliche Bewirtschaftung und die ordnungsgemäße Hege nicht beeinträchtigt werden.",
+            "Die rechtsgeschäftliche Veräußerung bedarf der Schriftform.",
+            "Besitzt keiner der Erben eines verstorbenen Pächters einen Fischereischein, erlischt der Pachtvertrag drei Monate nach dem Tode des Pächters, wenn keiner der Erben innerhalb dieser Frist den Fischereischein erworben hat.",
+            "Besteht das nicht beschränkte Fischereirecht neben anderen nicht beschränkten Fischereirechten an derselben Gewässerstrecke oder steht es mehreren Personen zu, muß der Erwerber des Fischereirechts oder des Anteils an diesem Recht zu den anderen Berechtigten gehören.",
+            "Abweichend von Satz 1 kann das nicht beschränkte Fischereirecht oder ein Anteil an diesem Recht auch an die Inhaber der angrenzenden nicht beschränkten Fischereirechte veräußert werden.",
+            "Ein beschränktes Fischereirecht kann durch Rechtsgeschäft nur ungeteilt übertragen werden. Die rechtsgeschäftliche Veräußerung eines beschränkten Fischereirechts oder eines Anteils an diesem Recht ist nur an den Inhaber eines nicht beschränkten Fischereirechts an derselben Gewässerstrecke zulässig.",
+            "Soweit sich das beschränkte Fischereirecht auf die Gewässerstrecke mehrerer nicht beschränkter Fischereirechte erstreckt, kann es mit Zustimmung der Fischereibehörde geteilt veräußert werden."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baden-wuerttemberg-fischereibehoerden-beratung",
+      "generatorId": "claude-regions-2026-12-27",
+      "name": "Fachberatung der Fischereibehörden in Baden-Württemberg",
+      "metaTitle": "Baden-Württemberg: Beratung für Fischer und Teichwirte",
+      "metaDescription": "Die Fischereibehörden in Baden-Württemberg beraten Fischer, Fischzüchter und Teichwirte bei fachlichen Fragen.",
+      "kind": "ADVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Regierungspräsidien Baden-Württemberg",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Die Fischereibehörden beraten Fischer, Fischzüchter und Teichwirte bei fachlichen Fragen.",
+      "whoCanUseIt": "Fischer, Fischzüchter und Teichwirte. Eine eigene Beratung für Betriebsübernahmen nennt die Seite nicht.",
+      "howToAccess": "Die Seite zum Fischereiwesen verlinkt zur Fischereiaufsicht und -behörde in jedem Regierungsbezirk.",
+      "accessUrl": "https://rp.baden-wuerttemberg.de/themen/landwirtschaft/fischereiwesen/",
+      "languages": ["de"],
+      "sources": [
+        {
+          "url": "https://rp.baden-wuerttemberg.de/themen/landwirtschaft/fischereiwesen/",
+          "title": "Fischereiwesen, Regierungspräsidien Baden-Württemberg",
+          "consultedOn": "2026-12-27",
+          "quotes": ["Sie beraten darüber hinaus auch Fischer, Fischzüchter und Teichwirte bei allen fachlichen Fragen."]
+        }
+      ]
+    }
+  ],
   "news": [],
-  "limitations": []
+  "limitations": [],
+  "metaTitle": "Baden-Württemberg: Fischerei und Nachfolge"
 }

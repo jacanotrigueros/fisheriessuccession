@@ -4,27 +4,68 @@
   "country": "DE",
   "region": "sachsen-anhalt",
   "officialName": "Sachsen-Anhalt",
-  "published": "2026-12-05",
-  "summary": "Für die gewerbliche Fischerei und Aquakultur in Sachsen-Anhalt gibt es hier die nachgewiesenen Angebote des Bundes und der EU. Eigene Einträge des Landes liegen noch nicht vor.",
+  "published": "2026-12-27",
+  "summary": "Für Sachsen-Anhalt ist die gesetzliche Regel zur Übertragung oder Pacht von Fischereirechten erfasst.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Die Prüfung landeseigener Quellen für dieses Verzeichnis steht noch aus.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Geprüft wurde vor allem das Fischereigesetz. Die übrigen Angebote des Landes sind nur teilweise untersucht.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://lexaris.de/book/version/documentflat/head/1313899"
+      }
+    ]
   },
-  "metaDescription": "Bundesweite und europäische Informationen für die gewerbliche Fischerei und Aquakultur in Sachsen-Anhalt, mit Links zu den amtlichen Quellen.",
+  "metaDescription": "Gesetzliche Regeln zu Fischereirechten in Sachsen-Anhalt sowie Informationen des Bundes und der EU für Fischerei und Aquakultur.",
   "metadata": {
     "language": "de",
     "sourcePolicy": "PUBLIC_SOURCES_ONLY",
     "generatedBy": [
       {
-        "id": "catalogue",
-        "tool": "OTHER",
-        "model": "Territorial catalogue",
-        "promptVersion": "1.0.0"
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "1.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "id": "sachsen-anhalt-fischereirechte-uebertragung",
+      "generatorId": "claude-regions-2026-12-27",
+      "name": "Fischereirechte: Übertragung nach dem Fischereigesetz des Landes Sachsen-Anhalt",
+      "metaTitle": "Sachsen-Anhalt: Übertragung von Fischereirechten",
+      "metaDescription": "Was das Fischereigesetz zur Übertragung von Fischereirechten in Sachsen-Anhalt regelt, mit Wortlaut und Link zum Gesetzestext.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Land Sachsen-Anhalt",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Ein selbständiges Fischereirecht kann grundsätzlich nur ungeteilt vererbt oder übertragen werden. Ein Vertrag darüber braucht die notarielle Beurkundung. Ein Koppelfischereirecht kann nur auf den Eigentümer des Gewässergrundstücks oder den Inhaber eines anderen selbständigen Rechts daran übertragen werden; eine Erbengemeinschaft kann es auch auf einen Miterben übertragen. Je nach Gewässer haben das Land, der Bund oder der Gewässereigentümer ein Vorkaufsrecht, das nur binnen eines Monats nach Mitteilung des Kaufvertrags ausgeübt werden kann.",
+      "whoCanUseIt": "Wer in Sachsen-Anhalt ein Fischereirecht übernimmt, erbt oder abgibt. Der Kauf oder das Erbe eines Betriebs überträgt damit keine Genehmigung oder Fangerlaubnis; diese sind gesondert zu prüfen.",
+      "howToAccess": "Den verlinkten Gesetzestext lesen und die aktuell geltende Fassung bei der zuständigen Fischereibehörde bestätigen.",
+      "accessUrl": "https://lexaris.de/book/version/documentflat/head/1313899",
+      "languages": ["de"],
+      "sources": [
+        {
+          "url": "https://lexaris.de/book/version/documentflat/head/1313899",
+          "title": "Fischereigesetz (FischG) Sachsen-Anhalt",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Ein selbständiges Fischereirecht kann nur ungeteilt vererbt oder übertragen werden, es sei denn, die Übertragung erfolgt an den Eigentümer des belasteten Gewässergrundstücks. Ein Vertrag bedarf der notariellen Beurkundung.",
+            "Ein selbständiges Fischereirecht, das neben anderen selbständigen Fischereirechten an denselben Gewässergrundstücken besteht (Koppelfischereirecht), kann nur auf den Eigentümer des Gewässergrundstücks oder auf den Inhaber eines anderen selbständigen Fischereirechts an diesem Gewässergrundstück übertragen werden. Eine Erbengemeinschaft kann ein solches Recht auch auf einen Miterben übertragen.",
+            "Bei Fischereirechten an Gewässern gemäß § 5 Abs. 2 steht dem Land, bei Fischereirechten an künstlichen Bundeswasserstraßen steht dem Bund, bei Fischereirechten an anderen Gewässern steht dem Gewässereigentümer ein Vorkaufsrecht zu. Das Vorkaufsrecht kann nur binnen eines Monats nach Mitteilung des Kaufvertrags an den Vorkaufsberechtigten ausgeübt werden."
+          ]
+        }
+      ]
+    }
+  ],
   "news": [],
-  "limitations": []
+  "limitations": [
+    "Das Portal führt neben der gelesenen Fassung eine weitere Fassung auf, die nicht gelesen wurde; die geltende Fassung ist zu bestätigen."
+  ],
+  "metaTitle": "Sachsen-Anhalt: Fischerei und Nachfolge"
 }

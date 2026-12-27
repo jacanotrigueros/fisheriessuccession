@@ -69,6 +69,16 @@
     "prienu-rajonas-pietvakariu-zvvg-bivp-1|AID_PER_BENEFICIARY_MAX|100247.37|2026-11-12|https://pietvakariu-zrvvg.lt/wp-content/uploads/2026/11/Kvietimo-Nr.-16-kvietimas-teikti-vietos-projektus.pdf",
     "prienu-rajonas-pietvakariu-zvvg-bivp-1|BUDGET_TOTAL|300742.11|2026-11-12|https://pietvakariu-zrvvg.lt/wp-content/uploads/2026/11/Kvietimo-Nr.-16-kvietimas-teikti-vietos-projektus.pdf"
   ],
+  "regions/lv/limbazu.json": [
+    "lv-limbazu-jurkante-piekrastes-uznemumi|BUDGET_TOTAL|954125.81|2026-12-27|https://www.lad.gov.lv/lv/media/17657/download"
+  ],
+  "regions/lv/talsu.json": ["lv-talsu-zkba-piekraste|BUDGET_TOTAL|310000|2026-12-27|https://www.lad.gov.lv/lv/media/17564/download"],
+  "regions/lv/ventspils-novads.json": [
+    "lv-ventspils-novads-zkba-piekraste|BUDGET_TOTAL|310000|2026-12-27|https://www.lad.gov.lv/lv/media/17564/download"
+  ],
+  "regions/lv/ventspils.json": [
+    "lv-ventspils-zkba-piekraste|BUDGET_TOTAL|310000|2026-12-27|https://www.lad.gov.lv/lv/media/17564/download"
+  ],
   "regions/pt/algarve.json": [
     "algarve-gal-pesca-sotavento|AID_PER_BENEFICIARY_MAX|200000|2026-12-27|https://backoffice.mar2030.pt/uploads/MAR_2030_2026_3_1a_alteracao_641a277ea3.pdf",
     "algarve-gal-pesca-sotavento|BUDGET_TOTAL|1031336.85|2026-12-27|https://backoffice.mar2030.pt/uploads/MAR_2030_2026_3_1a_alteracao_641a277ea3.pdf"

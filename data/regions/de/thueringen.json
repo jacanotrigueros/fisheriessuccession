@@ -4,27 +4,66 @@
   "country": "DE",
   "region": "thueringen",
   "officialName": "Thüringen",
-  "published": "2026-12-05",
-  "summary": "Für die gewerbliche Fischerei und Aquakultur in Thüringen gibt es hier die nachgewiesenen Angebote des Bundes und der EU. Eigene Einträge des Landes liegen noch nicht vor.",
+  "published": "2026-12-27",
+  "summary": "Für Thüringen ist die gesetzliche Regel zur Übertragung oder Pacht von Fischereirechten erfasst.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Die Prüfung landeseigener Quellen für dieses Verzeichnis steht noch aus.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Geprüft wurde vor allem das Fischereigesetz. Die übrigen Angebote des Landes sind nur teilweise untersucht.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://faolex.fao.org/docs/pdf/ger75395.pdf"
+      }
+    ]
   },
-  "metaDescription": "Bundesweite und europäische Informationen für die gewerbliche Fischerei und Aquakultur in Thüringen, mit Links zu den amtlichen Quellen.",
+  "metaDescription": "Gesetzliche Regeln zu Fischereirechten in Thüringen sowie Informationen des Bundes und der EU für Fischerei und Aquakultur.",
   "metadata": {
     "language": "de",
     "sourcePolicy": "PUBLIC_SOURCES_ONLY",
     "generatedBy": [
       {
-        "id": "catalogue",
-        "tool": "OTHER",
-        "model": "Territorial catalogue",
-        "promptVersion": "1.0.0"
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "1.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "id": "thueringen-fischereirechte-uebertragung",
+      "generatorId": "claude-regions-2026-12-27",
+      "name": "Fischereirechte: Übertragung nach dem Thüringer Fischereigesetz",
+      "metaTitle": "Thüringen: Übertragung von Fischereirechten",
+      "metaDescription": "Was das Thüringer Fischereigesetz zur Übertragung von Fischereirechten in Thüringen regelt, mit Wortlaut und Link zum Gesetzestext.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Land Thüringen",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Ein selbständiges Fischereirecht kann grundsätzlich nur ungeteilt vererbt oder durch Vertrag übertragen werden. Der Vertrag braucht die notarielle Beurkundung. Ein Koppelfischereirecht kann nur auf den Eigentümer des Gewässergrundstücks oder den Inhaber eines nicht beschränkten selbständigen Rechts daran übertragen werden; eine Erbengemeinschaft kann es auch auf einen Miterben übertragen. Ein beschränktes selbständiges Fischereirecht kann unter Lebenden nur ungeteilt auf den Eigentümer des belasteten Gewässergrundstücks oder den Inhaber eines nicht beschränkten Fischereirechts an demselben Gewässergrundstück übertragen werden.",
+      "whoCanUseIt": "Wer in Thüringen ein Fischereirecht übernimmt, erbt oder abgibt. Der Kauf oder das Erbe eines Betriebs überträgt damit keine Genehmigung oder Fangerlaubnis; diese sind gesondert zu prüfen.",
+      "howToAccess": "Den verlinkten Gesetzestext lesen und die aktuell geltende Fassung bei der zuständigen Fischereibehörde bestätigen.",
+      "accessUrl": "https://faolex.fao.org/docs/pdf/ger75395.pdf",
+      "languages": ["de"],
+      "sources": [
+        {
+          "url": "https://faolex.fao.org/docs/pdf/ger75395.pdf",
+          "title": "Thüringer Fischereigesetz, Gesetz- und Verordnungsblatt 2008, Übertragung selbständiger Fischereirechte",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Ein selbständiges Fischereirecht kann nur ungeteilt vererbt oder durch Vertrag übertragen werden, es sei denn, die Übertragung erfolgt an den Eigentümer des belasteten Gewässergrundstückes. Der Vertrag bedarf der notariellen Beurkundung.",
+            "Ein selbständiges Fischereirecht, das neben anderen selbständigen Fischereirechten (Koppelfischereirechte) an denselben Gewässergrundstücken besteht, kann nur auf den Eigentümer des Gewässergrundstückes oder auf einen Inhaber eines nicht beschränkten selbständigen Fischereirechts an diesem Gewässergrundstück übertragen werden. Eine Erbengemeinschaft kann ein solches Recht auch auf einen Miterben übertragen.",
+            "Ein beschränkt selbständiges Fischereirecht kann durch Rechtsgeschäft unter Lebenden nur auf den Eigentümer des belasteten Gewässergrundstückes oder auf den Inhaber eines nicht beschränkten Fischereirechts an demselben Gewässergrundstück und nur ungeteilt übertragen werden."
+          ]
+        }
+      ]
+    }
+  ],
   "news": [],
-  "limitations": []
+  "limitations": ["Gelesen wurde die Bekanntmachung des Gesetzes im Gesetz- und Verordnungsblatt; spätere Änderungen sind nicht geprüft."],
+  "metaTitle": "Thüringen: Fischerei und Nachfolge"
 }

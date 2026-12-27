@@ -4,13 +4,13 @@
   "country": "DE",
   "region": "mecklenburg-vorpommern",
   "officialName": "Mecklenburg-Vorpommern",
-  "published": "2026-12-06",
+  "published": "2026-12-27",
   "summary": "Die Förderdatenbank beschreibt einen Zuschuss für den ersten Kauf eines Binnenfischereifahrzeugs in Mecklenburg-Vorpommern.",
   "metaTitle": "Mecklenburg-Vorpommern: Erstes Binnenfischereifahrzeug",
   "metaDescription": "Förderung für den ersten Kauf eines Binnenfischereifahrzeugs in Mecklenburg-Vorpommern. Voraussetzungen und zuständiges Landesministerium.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Geprüft wurde der Eintrag des Landesprogramms in der Förderdatenbank. Fahrzeugregistrierung und Fischereirechte sind hier nicht dokumentiert.",
+    "note": "Geprüft wurde der Eintrag des Landesprogramms in der Förderdatenbank. Fahrzeugregistrierung und Fischereirechte sind hier nicht dokumentiert. Ergänzt wurde die gesetzliche Regel zu Fischereirechten.",
     "methods": [
       {
         "method": "WEB_SEARCH",
@@ -19,6 +19,10 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Mecklenburg-Vorpommern/fischerei-aquakultur-fischwirtschaft-in-mv.html"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.lallf.de/fileadmin/media/PDF/fischer/3_Gesetze/MV_2005_LFischG_2024.pdf"
       }
     ]
   },
@@ -31,6 +35,13 @@
         "tool": "CHATGPT",
         "model": "gpt-6",
         "processedAt": "2026-12-05",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
       }
     ]
@@ -82,8 +93,41 @@
           "sourceUrl": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Mecklenburg-Vorpommern/fischerei-aquakultur-fischwirtschaft-in-mv.html"
         }
       ]
+    },
+    {
+      "id": "mecklenburg-vorpommern-fischereirechte-uebertragung",
+      "generatorId": "claude-regions-2026-12-27",
+      "name": "Mecklenburg-Vorpommern: Fischereipacht und Anzeigepflicht",
+      "metaTitle": "Mecklenburg-Vorpommern: Fischereipacht und Anzeigepflicht",
+      "metaDescription": "Gesetzliche Regeln zur Fischereipacht, zur Anzeigefrist und zur Mindestpachtzeit in Mecklenburg-Vorpommern.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Land Mecklenburg-Vorpommern",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Der Verpächter muss Abschluss und Änderung eines Fischereipachtvertrags innerhalb eines Monats der oberen Fischereibehörde anzeigen. Die Pachtzeit beträgt mindestens zwölf Jahre. Dies gilt entsprechend für Pachtverträge über Anlagen der Teichwirtschaft, Fischhaltung und Fischzucht. Fischereiberechtigte sind die Inhaber oder Pächter eines Fischereirechts.",
+      "whoCanUseIt": "Verpächter und Pächter von Fischereirechten oder entsprechenden Anlagen. Die Vorschrift regelt die Pacht und belegt keine Übertragung des Fischereirechts durch Kauf oder Erbschaft.",
+      "howToAccess": "Den verlinkten Gesetzestext lesen und die aktuell geltende Fassung bei der zuständigen Fischereibehörde bestätigen.",
+      "accessUrl": "https://www.lallf.de/fileadmin/media/PDF/fischer/3_Gesetze/MV_2005_LFischG_2024.pdf",
+      "languages": ["de"],
+      "sources": [
+        {
+          "url": "https://www.lallf.de/fileadmin/media/PDF/fischer/3_Gesetze/MV_2005_LFischG_2024.pdf",
+          "title": "Landesfischereigesetz Mecklenburg-Vorpommern, Fischereipacht (Arbeitskopie)",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Der Abschluss und die Änderung eines Fischereipachtvertrages sind der oberen Fischereibehörde durch den Verpächter innerhalb eines Monats nach Abschluss oder Änderung des Vertrages anzuzeigen. Die Pachtzeit hat mindestens zwölf Jahre zu betragen. Die Sätze 1 und 2 gelten für Pachtverträge für Anlagen der Teichwirtschaft, Fischhaltung und Fischzucht entsprechend.",
+            "Fischereiberechtigte sind die Inhaber oder Pächter eines Fischereirechtes."
+          ]
+        }
+      ]
     }
   ],
   "news": [],
-  "limitations": ["Die aktuelle Verfügbarkeit der Förderung ist nicht bestätigt."]
+  "limitations": [
+    "Die aktuelle Verfügbarkeit der Förderung ist nicht bestätigt.",
+    "Gelesen wurde eine als Arbeitskopie bezeichnete Fassung; erfasst ist nur die Regel zur Fischereipacht, nicht die Übertragung von Fischereirechten durch Verkauf oder Erbfall."
+  ]
 }

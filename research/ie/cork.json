@@ -6,7 +6,7 @@
     "region": "cork"
   },
   "language": "en",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": [
     "The county is a geographic research location, not proof of a licensing or funding authority. Professional scope and the relevant service area remain to be established."
   ],
@@ -44,6 +44,46 @@
       "reason": "The South FLAG is a coastal-zone strategy, not a county-wide entitlement. BIM strategy page identifies this county's coastal zone. The national index shows a closing date of 17 February 2027, but older detailed pages describe the previous round. Confirm local caps, professional applicability and current documents. BIM terms restrict public reuse; no permission recorded.",
       "foundBy": "ie-cork-support",
       "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "ie-sea-fisheries-admin",
+      "name": "Sea Fisheries Administration",
+      "url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/organisation-information/sea-fisheries-administration/",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "DAFM licensing and registration division; capacity swaps have minimum 10 working day submission guidance and seller disclosure of assigned/proposed points. Verify current law and application form, separate vessel capacity and licence. DAFM CC BY 4.0.",
+      "checkedOn": "2026-12-23",
+      "resourceId": "ie-sea-fishing-boat-licence"
+    },
+    {
+      "id": "ie-aquaculture-template",
+      "name": "Aquaculture and Foreshore Licence Templates",
+      "url": "https://assets.gov.ie/static/documents/Aquaculture_Marine_Shellfish_Longlines_Template_-_May_2025.pdf",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Read in a browser: condition 7 of the May 2025 marine shellfish longline template restricts assignment. Department reuse notice, CC BY 4.0.",
+      "checkedOn": "2026-12-27",
+      "resourceId": "ie-aquaculture-licence-assignment"
+    },
+    {
+      "id": "ie-young-fisher-dafm-launch",
+      "name": "Minister launches a new scheme to support new entrants into the Fishing industry",
+      "url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/press-releases/minister-mcconalogue-launches-a-new-scheme-to-support-new-entrants-into-the-fishing-industry/",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "reason": "Official DAFM search hit for original 8 July 2024 launch; not evidence of current 2026 call conditions. Department reuse notice candidate CC BY 4.0. Confirm current edition and qualifying reading; alternative source for same scheme.",
+      "checkedOn": "2026-12-23",
+      "resourceId": "ie-young-fisher-scheme"
+    },
+    {
+      "id": "ie-commercial-salmon-2026",
+      "name": "Commercial Salmon Fishing Licences 2026 (Draft Net)",
+      "url": "https://www.fisheriesireland.ie/news/notices/commercial-salmon-fishing-licences-2026-draft-net",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Read in a browser: notice of 22 April 2026 and the application form in S.I. No. 166 of 2026. The 2026 window is closed. Inland Fisheries Ireland permits non-commercial reproduction with the source named.",
+      "checkedOn": "2026-12-27",
+      "resourceId": "ie-commercial-salmon-draft-net-licence"
     }
   ],
   "log": [
@@ -56,6 +96,37 @@
       "date": "2026-11-30",
       "by": "RESEARCHER",
       "summary": "Mapped a shared FLAG coastal strategy to this county. No separate county-level scheme or complete territorial instrument coverage established. Source rights block publication."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Linked the four expected instruments to national records."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "ie-expected-1",
+      "status": "FOUND",
+      "leadId": "ie-sea-fisheries-admin",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ie-expected-2",
+      "status": "FOUND",
+      "leadId": "ie-aquaculture-template",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ie-expected-3",
+      "status": "FOUND",
+      "leadId": "ie-young-fisher-dafm-launch",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ie-expected-4",
+      "status": "FOUND",
+      "leadId": "ie-commercial-salmon-2026",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

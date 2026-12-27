@@ -6,7 +6,7 @@
     "region": "brandenburg"
   },
   "language": "de",
-  "updatedOn": "2026-12-14",
+  "updatedOn": "2026-12-27",
   "context": [
     "Für Brandenburg ist noch nicht nachgewiesen, welche öffentlichen Stellen eine gewerbliche Fischereiübernahme oder Aquakulturzulassung entscheiden."
   ],
@@ -49,6 +49,17 @@
       "foundBy": "de-brandenburg-entry",
       "checkedOn": "2026-12-14",
       "resourceId": "brandenburg-ausbildung-fischwirt"
+    },
+    {
+      "id": "de-brandenburg-fischereirecht",
+      "name": "Fischereirechte: Übertragung nach dem Fischereigesetz für das Land Brandenburg",
+      "url": "https://bravors.brandenburg.de/gesetze/bbgfischg",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Gesetzestext am 27.12.2026 im Browser gelesen. Gesetze sind nach § 5 UrhG gemeinfrei.",
+      "foundBy": "de-brandenburg-rights",
+      "checkedOn": "2026-12-27",
+      "resourceId": "brandenburg-fischereirechte-uebertragung"
     }
   ],
   "log": [
@@ -66,6 +77,42 @@
       "date": "2026-12-14",
       "by": "CLAUDE",
       "summary": "Quellen erneut geprüft: Aufnahme und Ablehnung mit Begründung erfasst."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Regionale Recherche vom 27.12.2026; Funde zu anderen Instrumenten sind zur Prüfung vorgemerkt und nicht als fehlend markiert."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Offene Instrumente geprüft: Gesetzestext zur Übertragung von Fischereirechten im Browser gelesen und aufgenommen; Ergebnisse je Instrument in den Prüfvermerken."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "de-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "Recherche vom 27.12.2026: Gesucht mit „Brandenburg“, EMFAF, Ersterwerb, junge Fischer. EMFAF-Richtlinie Brandenburg/Berlin gelesen: Ersterwerb, Existenzgründung und Unternehmensnachfolge kommen nicht vor. Keine eigene Übernahmeförderung gefunden.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "de-expected-2",
+      "status": "FOUND",
+      "leadId": "de-brandenburg-fischereirecht",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "de-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "Recherche vom 27.12.2026: Gesucht mit „Brandenburg“ und Aquakultur, Übernahme, Genehmigung, Gewässernutzung. EMFAF-Richtlinie gelesen: keine Unternehmensnachfolge. Kein Verfahren des Landes zur Übernahme von Aquakulturanlagen gefunden.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "de-expected-4",
+      "status": "FOUND",
+      "leadId": "de-bb-training",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

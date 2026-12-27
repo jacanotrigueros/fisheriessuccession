@@ -4,12 +4,17 @@
   "country": "LV",
   "region": "limbazu",
   "officialName": "Limbažu novads",
-  "published": "2026-12-22",
-  "summary": "Šīs teritorijas avoti vēl nav lasīti (Limbažu novads). Skatiet Latvijas valsts informāciju.",
+  "published": "2026-12-27",
+  "summary": "Šeit atradīsiet vietējās rīcības grupas atbalstu jauniem piekrastes zivsaimniecības uzņēmumiem Limbažu novada piekrastē. Ir spēkā arī šeit parādītie Latvijas un ES ieraksti.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Šajā teritorijā meklēšana nav veikta.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Lasīts vietējās rīcības grupas 2026. gada EJZAF kārtas paziņojums. Citi vietējie instrumenti nav dokumentēti.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.lad.gov.lv/lv/media/17657/download"
+      }
+    ]
   },
   "metadata": {
     "language": "lv",
@@ -20,10 +25,78 @@
         "tool": "OTHER",
         "model": "Territorial catalogue",
         "promptVersion": "1.0.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27b",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "2.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "id": "lv-limbazu-jurkante-piekrastes-uznemumi",
+      "name": "Jūrkante: zivsaimniecības un piekrastes uzņēmumu attīstība (EJZAF)",
+      "metaTitle": "Jūrkante: atbalsts piekrastes zivsaimniecībai",
+      "metaDescription": "EJZAF 7. kārta 2026 (noslēgta): biedrības „Jūrkante” atbalsts piekrastes zivsaimniecības uzņēmumiem Limbažu novadā.",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Biedrība „Jūrkante”",
+      "operatorType": "NONPROFIT",
+      "whatItOffers": "Biedrības „Jūrkante” rīcībā „Zivsaimniecības un piekrastes uzņēmumu attīstība, uzņēmējdarbības dažādošana un sezonalitātes mazināšana” paredzēts atbalstīt darbības teritorijā strādājošos un jaunos piekrastes zivsaimniecības uzņēmumus.",
+      "whoCanUseIt": "Strādājošie un jaunie piekrastes zivsaimniecības uzņēmumi. Projektu īstenošanas teritorija ir Limbažu novada Skultes, Liepupes un Salacgrīvas pagasts, Salacgrīvas un Ainažu pilsēta. Vērtēšanas kritērijs prasa, lai mobilā pakalpojuma sniedzējs vismaz 1 gadu būtu deklarēts vai darbotos biedrības „Jūrkante” teritorijā.",
+      "howToAccess": "Projektu iesniegumus pieņem noteiktās kārtās; 7. kārta ir noslēgusies. Pirms gatavojat projektu, jautājiet biedrībai „Jūrkante”, vai ir izsludināta nākamā kārta.",
+      "accessUrl": "https://www.lad.gov.lv/lv/media/17657/download",
+      "instrumentType": "GRANT",
+      "purposes": ["FIRST_ESTABLISHMENT", "INVESTMENT"],
+      "targetProfiles": ["NEW_ENTRANT", "GENERAL"],
+      "languages": ["lv"],
+      "calls": [
+        {
+          "id": "2026",
+          "name": "EJZAF 7. kārta",
+          "state": "CLOSED",
+          "opens": "2026-04-23",
+          "closes": "2026-05-22",
+          "sourceUrl": "https://www.lad.gov.lv/lv/media/17657/download",
+          "consultedOn": "2026-12-27",
+          "amounts": [
+            {
+              "measure": "BUDGET_TOTAL",
+              "label": "Kārtas kopējais finansējums",
+              "value": 954125.81,
+              "unit": "EUR",
+              "asOf": "2026-12-27",
+              "sourceUrl": "https://www.lad.gov.lv/lv/media/17657/download"
+            }
+          ]
+        }
+      ],
+      "notes": "Atbalsts nedod zvejas tiesības vai licenci.",
+      "sources": [
+        {
+          "url": "https://www.lad.gov.lv/lv/media/17657/download",
+          "title": "Biedrības „Jūrkante” paziņojums par projektu iesniegumu pieņemšanas 7. kārtu (LAD)",
+          "consultedOn": "2026-12-27",
+          "locator": "1.–3. lappuse",
+          "quotes": [
+            "Biedrības „Jūrkante” paziņojums par atklātu projektu iesniegumu",
+            "No 2026. gada 23.aprīļa līdz 2026. gada 22.maijam",
+            "954 125,81 eiro",
+            "Limbažu novada Skultes, Liepupes un Salacgrīvas pagasts",
+            "jaunos piekrastes zivsaimniecības uzņēmumus",
+            "mobilā pakalpojuma sniedzējs deklarēts un/vai darbojas vismaz 1 gadu biedrības “Jūrkante” teritorijā."
+          ]
+        }
+      ],
+      "generatorId": "claude-regions-2026-12-27b"
+    }
+  ],
   "news": [],
-  "limitations": []
+  "limitations": ["Atvērta nākamā kārta nav dokumentēta."]
 }

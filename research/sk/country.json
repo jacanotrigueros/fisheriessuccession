@@ -72,6 +72,17 @@
       "resourceId": "sk-program-rybne-hospodarstvo"
     },
     {
+      "id": "sk-svps-registracia-chovu-ryb",
+      "name": "Veterinárna registrácia a schválenie chovu rýb pri zmene prevádzkovateľa",
+      "url": "https://svps.sk/zvierata/chov-ryb/",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Stránka ŠVPS prečítaná v prehliadači 27. 12. 2026 (aktualizovaná 25. 5. 2026). Celoštátny záznam, zapísaný raz.",
+      "foundBy": "sk-aquaculture",
+      "checkedOn": "2026-12-27",
+      "resourceId": "sk-veterinarna-registracia-akvakultury"
+    },
+    {
       "id": "sk-ssivanka-kurzy-rybarstvo",
       "name": "Akreditované vzdelávanie v rybárstve, Ivanka pri Dunaji",
       "url": "https://sosivanka.edupage.org/a/rybarstvo",
@@ -122,6 +133,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "26. 12. 2026: jedno vyhľadávanie poradenstva nenašlo oficiálnu slovenskú službu; neznamená to, že neexistuje."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Doplnená veterinárna registrácia chovu rýb pri zmene prevádzkovateľa zo stránky ŠVPS."
     },
     {
       "date": "2026-12-27",

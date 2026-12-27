@@ -4,12 +4,17 @@
   "country": "EE",
   "region": "tartu",
   "officialName": "Tartu maakond",
-  "published": "2026-12-22",
-  "summary": "Selle maakonna allikaid pole veel loetud (Tartu maakond). Vaata Eesti riiklikke kirjeid.",
+  "published": "2026-12-27",
+  "summary": "Tartus pakub Eesti Maaülikool vesiviljeluse õpet ja konsultatsioone.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Maakonna kohta pole otsingut tehtud.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Selle kirje jaoks loeti üht instituudi lehte; maakonna muid allikaid ei ole täielikult läbi uuritud.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://vl.emu.ee/kalakasvatajatele-ja-vahikasvatajatele"
+      }
+    ]
   },
   "metadata": {
     "language": "et",
@@ -20,10 +25,54 @@
         "tool": "OTHER",
         "model": "Territorial catalogue",
         "promptVersion": "1.0.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27b",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "2.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "id": "tartu-maaulikool-vesiviljeluse-ope",
+      "name": "Vesiviljeluse õpe ja nõustamine (Eesti Maaülikool)",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Eesti Maaülikooli veterinaarmeditsiini ja loomakasvatuse instituut",
+      "operatorType": "UNKNOWN",
+      "whatItOffers": "Bakalaureuse-, magistri- ja doktoriõpe praktikavõimalustega kalakasvandustes. Instituut pakub ka konsultatsioone, sealhulgas tuge kalakasvanduse asutamisel ja toetuste taotlemisel.",
+      "whoCanUseIt": "Leht ei täpsusta vastuvõtu ega konsultatsiooni tingimusi.",
+      "howToAccess": "Võtke ühendust instituudiga lehel toodud kontaktide kaudu.",
+      "accessUrl": "https://vl.emu.ee/kalakasvatajatele-ja-vahikasvatajatele",
+      "languages": ["et"],
+      "calls": [],
+      "notes": "Leht ei käsitle põlvkondade vahetust ega ettevõtte üleandmist.",
+      "sources": [
+        {
+          "url": "https://vl.emu.ee/kalakasvatajatele-ja-vahikasvatajatele",
+          "title": "Kalakasvatajatele ja vähikasvatajatele | Veterinaarmeditsiini ja loomakasvatuse instituut",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Koolitame spetsialiste ning teeme koostööd kasvandustega",
+            "tugi kalakasvanduse asutamisel, toetuste taotlemisel",
+            "bakalaureuse-, magistri- ja doktoriõpe koos praktikavõimalustega kalakasvandustes",
+            "F. R. Kreutzwaldi 62, 51006 Tartu"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ],
+      "generatorId": "claude-regions-2026-12-27b"
+    }
+  ],
   "news": [],
   "limitations": []
 }

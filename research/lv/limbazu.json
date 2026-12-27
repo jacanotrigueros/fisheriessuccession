@@ -6,7 +6,7 @@
     "region": "limbazu"
   },
   "language": "lv",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-27",
   "context": ["Teritorija ir ģeogrāfiska meklēšanas vienība. Iestādes kompetenci pārbauda avotos."],
   "portals": [],
   "openData": [],
@@ -32,12 +32,53 @@
       "kinds": ["POLICY", "TRAINING", "ADVICE"]
     }
   ],
-  "leads": [],
+  "leads": [
+    {
+      "id": "lead-lv-limbazu-jurkante-piekrastes-uznemumi",
+      "name": "Jūrkante EJZAF 7. kārta",
+      "url": "https://www.lad.gov.lv/lv/media/17657/download",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "reason": "Pārlūkā izlasīts 2026. gada kārtas paziņojums LAD vietnē.",
+      "checkedOn": "2026-12-27",
+      "resourceId": "lv-limbazu-jurkante-piekrastes-uznemumi"
+    }
+  ],
   "log": [
     {
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Sagatavota ģeogrāfiskā struktūra un meklēšanas vaicājumi. Šīs teritorijas avoti nav lasīti."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "2026-12-27: meklēta kvotu nodošana. Biedrības „Jūrkante” zivsaimniecības stratēģija (atbalsts jauniem uzņēmējiem un konsultācijas) nodota atsevišķai pārbaudei (vēl nav pievienota)."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "2026-12-27: pārlūkā izlasīts vietējās rīcības grupas EJZAF kārtas paziņojums; atbalsts jauniem piekrastes zivsaimniecības uzņēmumiem ierakstīts."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "lv-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27 meklēts: „Limbažu novads zveja tiesību nodošana jaunajiem zvejniekiem konsultācijas uzņēmuma pārņemšana”. Rezultātos likumi.lv un vestnesis.lv akti (tostarp licencētās makšķerēšanas nolikumi) un limbazunovads.lv dokumenti; novadam paredzēta kvotu nodošanas kārtība rezultātu nosaukumos nav pamanīta. Apskatīti tikai meklēšanas rezultāti.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "lv-expected-2",
+      "status": "FOUND",
+      "leadId": "lead-lv-limbazu-jurkante-piekrastes-uznemumi",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "lv-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27 pārlūkā izlasīts biedrības „Jūrkante” EJZAF 7. kārtas paziņojuma sākums (https://www.lad.gov.lv/lv/media/17657/download): tajā ir projektu atbalsts piekrastes zivsaimniecības uzņēmumiem, bet konsultācijas vai tīkls tiem, kas pārņem vai nodod zvejas vai akvakultūras uzņēmumu, izlasītajās lapās nav minēts. Biedrības projektu pieteicēju konsultācijas netiek uzskatītas par pārņemšanas konsultācijām.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }
