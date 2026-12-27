@@ -3,7 +3,7 @@
   "schemaVersion": "1.0.0",
   "country": "PT",
   "officialName": "Portugal",
-  "published": "2026-12-26",
+  "published": "2026-12-27",
   "summary": "Consulte como instalar um estabelecimento aquícola, transmitir um título de aquicultura, adquirir uma embarcação de pesca, pedir uma primeira licença ou comunicar a transferência de quotas de pescada. Há também o apoio do Mar 2030 à primeira embarcação de jovens pescadores. O Alentejo tem ainda uma ficha sobre a pesca à linha apeada no Sudoeste Alentejano e Costa Vicentina.",
   "coverage": {
     "status": "PARTIAL",
@@ -57,6 +57,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
       }
     ]
@@ -391,6 +398,11 @@
       "implements": [
         {
           "resourceId": "eu-emfaf-first-vessel-acquisition",
+          "named": "FEAMPA",
+          "sourceUrl": "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2023-223573627"
+        },
+        {
+          "resourceId": "eu-emfaf",
           "named": "FEAMPA",
           "sourceUrl": "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2023-223573627"
         }

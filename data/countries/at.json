@@ -196,6 +196,13 @@
             "method": "BROWSER"
           }
         }
+      ],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "Europäische Meeres-, Fischerei- und Aquakulturfonds (EMFAF)",
+          "sourceUrl": "https://www.bmluk.gv.at/themen/landwirtschaft/eu-fischereipolitik/emfaf-2021-2027.html"
+        }
       ]
     },
     {
@@ -276,6 +283,13 @@
             "Natürliche oder juristische Personen, im Firmenbuch eingetragene Personengesellschaften sowie deren Zusammenschlüsse, sofern die Beteiligung von Gebietskörperschaften 25 % nicht übersteigt.",
             "wenn sie eine Niederlassung in Österreich haben und in den jeweiligen Bereichen im Inland tätig sind sowie ein Vorhaben entsprechend den Zielsetzungen des Programms verfolgen"
           ]
+        }
+      ],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "EMFAF",
+          "sourceUrl": "https://www.bmluk.gv.at/themen/landwirtschaft/eu-fischereipolitik/emfaf-2021-2027/foerderinfo/uebersicht-stichtage.html"
         }
       ]
     }

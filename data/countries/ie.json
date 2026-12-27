@@ -39,6 +39,13 @@
         "model": "claude-sonnet-5-6",
         "processedAt": "2026-12-27",
         "promptVersion": "2.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "1.1.0"
       }
     ]
   },
@@ -266,6 +273,11 @@
         {
           "resourceId": "eu-emfaf-first-vessel-acquisition",
           "named": "EMFAF",
+          "sourceUrl": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/press-releases/minister-mcconalogue-launches-a-new-scheme-to-support-new-entrants-into-the-fishing-industry/"
+        },
+        {
+          "resourceId": "eu-emfaf",
+          "named": "European Maritime, Fisheries and Aquaculture Fund 2021-2027 (EMFAF)",
           "sourceUrl": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/press-releases/minister-mcconalogue-launches-a-new-scheme-to-support-new-entrants-into-the-fishing-industry/"
         }
       ]

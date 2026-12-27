@@ -77,6 +77,11 @@
           "resourceId": "eu-emfaf-first-vessel-acquisition",
           "named": "FEAMPA",
           "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=12523"
+        },
+        {
+          "resourceId": "eu-emfaf",
+          "named": "FEAMPA",
+          "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=12523"
         }
       ],
       "metrics": [

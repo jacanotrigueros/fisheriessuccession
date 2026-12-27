@@ -293,6 +293,13 @@
             "method": "BROWSER"
           }
         }
+      ],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "Eiropas Jūrlietu, zvejniecības un akvakultūras fonda (EJZAF)",
+          "sourceUrl": "https://www.zm.gov.lv/lv/eiropas-jurlietu-zvejniecibas-un-akvakulturas-fonda-ejzaf-atbalsts-2021-2027"
+        }
       ]
     },
     {
