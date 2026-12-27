@@ -37,6 +37,38 @@
       "reason": "La suspension affichée exclut l'installation jeune pêcheur; acquisition partielle exige au moins 50 % des parts selon la page. Attribution conditionnée aux crédits disponibles. Mentions légales réservent la représentation partielle sans autorisation expresse: ne pas publier de citation avant clarification.",
       "foundBy": "fr-normandie-entry",
       "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "fr-normandie-formation-maritime",
+      "name": "Formations maritimes (rentrée 2026)",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/01092026_DP.Rentree_classe_maritimes_2026.pdf",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Le document du ministère lu au navigateur situe des lycées professionnels maritimes à Cherbourg et Fécamp.",
+      "foundBy": "fr-normandie-entry",
+      "checkedOn": "2026-12-27",
+      "resourceId": "fr-lycees-professionnels-maritimes"
+    },
+    {
+      "id": "fr-lead-normandie-calvados-schema-cultures-marines",
+      "name": "Calvados : schéma des structures des cultures marines",
+      "url": "https://www.calvados.gouv.fr/actions-de-letat/mer-littoral-et-securite-maritime/conchyliculture/schema-des-structures-des-exploitations-de-cultures-marines/schema-des-structures-des-exploitations-de-cultures-marines-du-calvados",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Page ou document officiel lu dans un navigateur.",
+      "foundBy": "fr-normandie-capture",
+      "checkedOn": "2026-12-27",
+      "resourceId": "normandie-calvados-schema-cultures-marines"
+    },
+    {
+      "id": "fr-normandie-soutien-entreprises-peche",
+      "name": "Soutien aux entreprises de pêche cofinancé par le FEAMPA",
+      "url": "https://www.normandie.fr/print/pdf/node/3163",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Aucune permission de réutilisation trouvée sur le site.",
+      "foundBy": "fr-normandie-entry",
+      "checkedOn": "2026-12-27"
     }
   ],
   "log": [
@@ -59,13 +91,47 @@
       "date": "2026-12-27",
       "by": "CLAUDE (Claude Code)",
       "summary": "Recherche régionale du 27.12.2026 ; les pistes trouvées pour les autres instruments restent à vérifier et ne sont pas marquées absentes."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Formation : répondu avec les établissements de formation maritime cités par le ministère pour la rentrée 2026."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Autorisation et reprise en cultures marines : source départementale ou régionale lue et fiche ajoutée."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Fiche régionale lue : l’installation jeune pêcheur n’est pas touchée par la suspension annoncée ; non publiable."
     }
   ],
   "instrumentChecks": [
     {
+      "expectedId": "fr-instrument-1",
+      "status": "NOT_PUBLISHABLE",
+      "leadId": "fr-normandie-soutien-entreprises-peche",
+      "reason": "La Région décrit l’aide à la première installation d’un jeune pêcheur avec acquisition d’un navire, mais son site ne donne pas de permission de réutilisation.",
+      "checkedOn": "2026-12-27"
+    },
+    {
       "expectedId": "fr-instrument-2",
       "status": "NOT_FOUND",
       "reason": "Recherche du 27.12.2026 : « Normandie CRPMEM licence pêche transfert changement de navire ou d'armateur ». Arrêté 049-2025 (DIRM) créant une licence coquille Saint-Jacques lu : délivrance par le CRPMEM et signalement des mouvements de navires, sans règle de cession ou de transmission. Les autres délibérations des résultats n'ont pas été lues.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-3",
+      "status": "FOUND",
+      "leadId": "fr-lead-normandie-calvados-schema-cultures-marines",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-4",
+      "status": "FOUND",
+      "leadId": "fr-normandie-formation-maritime",
       "checkedOn": "2026-12-27"
     }
   ]
