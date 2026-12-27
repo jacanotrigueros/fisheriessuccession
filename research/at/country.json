@@ -5,7 +5,7 @@
     "country": "AT"
   },
   "language": "de",
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-27",
   "context": [
     "Die Bundesländer sind geografische Sucheinstiege für Fischzucht und gewerbliche Binnenfischerei. Österreich hat keine Meeresfischerei; Erlaubnisse und Übertragbarkeit bleiben gesondert zu belegen.",
     "Wasserbenutzungsrecht, Anlagenbetrieb, Fischereirecht und tiergesundheitsrechtliche Zulassung getrennt prüfen. Die EMFAF-Auswahlstichtage sind keine Garantie einer offenen Förderung oder einer Betriebsübernahme. Die regionale Stelle kann einen neueren Stichtag als die Bundesübersicht veröffentlichen."
@@ -154,6 +154,17 @@
       "reason": "Vom Ministerium beschrieben.",
       "checkedOn": "2026-12-26",
       "resourceId": "at-baw-teichberatung"
+    },
+    {
+      "id": "at-emfaf-stichtage-m4",
+      "name": "Übersicht Stichtage EMFAF-Programm Österreich",
+      "url": "https://www.bmluk.gv.at/themen/landwirtschaft/eu-fischereipolitik/emfaf-2021-2027/foerderinfo/uebersicht-stichtage.html",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "reason": "Seite am 27.12.2026 im Browser gelesen (Stand August 2026).",
+      "foundBy": "at-national-1",
+      "checkedOn": "2026-12-27",
+      "resourceId": "at-emfaf-aquakultur-m4"
     }
   ],
   "expectedInstruments": [
@@ -212,6 +223,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Gesucht wurden ein Portal, der EU-Bezug und Beratung. Die EMFAF-Seite des Ministeriums und die Beratung zur Teichwirtschaft wurden aufgenommen. Nachfolgedienste wurden nicht gesucht."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Stichtagsübersicht des Ministeriums gelesen und die Maßnahme M4 Aquakultur als Bundeseintrag erfasst."
     }
   ]
 }
