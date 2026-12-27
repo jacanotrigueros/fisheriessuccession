@@ -4,12 +4,17 @@
   "country": "FR",
   "region": "provence-alpes-cote-d-azur",
   "officialName": "Provence-Alpes-Côte d’Azur",
-  "published": "2026-12-05",
-  "summary": "Cette édition ne documente pas de démarche locale de pêche professionnelle ou d’aquaculture en Provence-Alpes-Côte d’Azur. Consultez les ressources nationales et européennes présentées sur cette page.",
+  "published": "2026-12-27",
+  "summary": "Cette édition documente la substitution dans une autorisation d’exploitation de cultures marines dans le Var. La pêche en mer et les autres départements de la région n’ont pas de fiche propre.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Cette édition ne présente aucune fiche validée pour les démarches propres à cette région.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "La fiche porte sur les cultures marines dans le Var. La pêche en mer et les autres départements n’ont pas été documentés.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.var.gouv.fr/contenu/telechargement/6268/75801/file/dossier_demandes_v7.pdf"
+      }
+    ]
   },
   "metadata": {
     "language": "fr",
@@ -20,10 +25,51 @@
         "tool": "OTHER",
         "model": "Territorial catalogue",
         "promptVersion": "1.0.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "1.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "generatorId": "claude-regions-2026-12-27",
+      "id": "fr-var-substitution-concession-cultures-marines",
+      "name": "Var : substitution dans une autorisation d’exploitation de cultures marines",
+      "metaTitle": "Var : reprise d’une concession de cultures marines",
+      "metaDescription": "Le dossier de la préfecture du Var liste les pièces d’une substitution, dont le projet de contrat entre le concessionnaire et le repreneur.",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Préfecture du Var, direction départementale des territoires et de la mer",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Le dossier de demande d’autorisation d’exploitation de cultures marines prévoit le cas d’une substitution, par laquelle un tiers reprend la place du concessionnaire. Il demande notamment un document de capacité professionnelle, un engagement d’activité personnelle à titre principal et un projet de contrat entre les deux parties.",
+      "whoCanUseIt": "Le dossier vise le tiers qui souhaite bénéficier de la substitution, dans le département du Var. Il ne dit pas qu’une demande est acceptée.",
+      "howToAccess": "Remplir l’imprimé du dossier, joindre les pièces indiquées et s’adresser à la direction départementale des territoires et de la mer du Var.",
+      "accessUrl": "https://www.var.gouv.fr/contenu/telechargement/6268/75801/file/dossier_demandes_v7.pdf",
+      "languages": ["fr"],
+      "sources": [
+        {
+          "url": "https://www.var.gouv.fr/contenu/telechargement/6268/75801/file/dossier_demandes_v7.pdf",
+          "title": "Demande d’autorisation d’exploitation de cultures marines, préfecture du Var",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Pour toute demande d’autorisation d’exploitation de cultures marines, le dossier doit impérativement comporter les pièces mentionnées ci-après.",
+            "Cas d’une substitution (art. R923-32 et suivants)",
+            "Document attestant de la capacité professionnelle du demandeur",
+            "Engagement d’activité personnelle à titre principal",
+            "Projet de contrat entre le concessionnaire et le tiers souhaitant bénéficier de la substitution"
+          ]
+        }
+      ]
+    }
+  ],
   "news": [],
   "limitations": [],
   "metaTitle": "Provence-Alpes-Côte d’Azur : pêche et aquaculture"
