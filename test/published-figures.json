@@ -48,5 +48,9 @@
     "veneto-premio-giovani-acquacoltori|AID_PER_BENEFICIARY_BASE|30000|2025-10-14|https://bandi.regione.veneto.it/Public/Download?idAllegato=35306",
     "veneto-premio-giovani-acquacoltori|BUDGET_TOTAL|300000|2025-10-14|https://bandi.regione.veneto.it/Public/Download?idAllegato=35306",
     "veneto-primo-peschereccio-giovani|BUDGET_TOTAL|150000|2025-10-14|https://bandi.regione.veneto.it/Public/Download?idAllegato=35305"
+  ],
+  "regions/pt/algarve.json": [
+    "algarve-gal-pesca-sotavento|AID_PER_BENEFICIARY_MAX|200000|2026-12-27|https://backoffice.mar2030.pt/uploads/MAR_2030_2026_3_1a_alteracao_641a277ea3.pdf",
+    "algarve-gal-pesca-sotavento|BUDGET_TOTAL|1031336.85|2026-12-27|https://backoffice.mar2030.pt/uploads/MAR_2030_2026_3_1a_alteracao_641a277ea3.pdf"
   ]
 }
