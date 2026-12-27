@@ -6,38 +6,92 @@
     "region": "olomoucky"
   },
   "language": "cs",
-  "updatedOn": "2026-12-23",
-  "context": ["Kraje jsou zkoumanými jednotkami; pravidla jsou dána celostátním zákonem."],
+  "updatedOn": "2026-12-27",
+  "context": [
+    "Kraje jsou zkoumanými jednotkami; pravidla jsou dána celostátním zákonem."
+  ],
   "portals": [],
   "openData": [],
   "queries": [
     {
       "id": "cz-olomoucky-vessel",
       "query": "Olomoucký kraj převod povolení výkonu rybářského práva rybník",
-      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+      "kinds": [
+        "POLICY",
+        "SUCCESSION_SERVICE"
+      ]
     },
     {
       "id": "cz-olomoucky-aquaculture",
       "query": "Olomoucký kraj koupě rybníka akvakultura chovatel",
-      "kinds": ["POLICY", "ADVICE"]
+      "kinds": [
+        "POLICY",
+        "ADVICE"
+      ]
     },
     {
       "id": "cz-olomoucky-support",
       "query": "Olomoucký kraj dotace začínající rybníkář",
-      "kinds": ["FINANCIAL_SUPPORT"]
+      "kinds": [
+        "FINANCIAL_SUPPORT"
+      ]
     },
     {
       "id": "cz-olomoucky-training",
       "query": "Olomoucký kraj rybářství školení poradenství",
-      "kinds": ["TRAINING", "ADVICE"]
+      "kinds": [
+        "TRAINING",
+        "ADVICE"
+      ]
     }
   ],
-  "leads": [],
+  "leads": [
+    {
+      "id": "cz-olomoucky-registrace-akvakultury",
+      "name": "Schválení nebo registrace zařízení akvakultury (veterinární správa)",
+      "url": "https://portal.gov.cz/sluzby-vs/S11492",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Stránka popisuje veterinární schválení nebo registraci zařízení akvakultury; o převodu ani dědění se nezmiňuje.",
+      "checkedOn": "2026-12-27",
+      "resourceId": "cz-registrace-zarizeni-akvakultury"
+    }
+  ],
   "log": [
     {
       "date": "2026-12-23",
       "by": "CLAUDE",
       "summary": "Připravena geografická struktura a dotazy. Žádný místní zdroj nebyl čten."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Olomoucký kraj: hledáno dědění, veterinární registrace a vzdělávání; krajský zdroj pro body označené NOT_FOUND nenalezen. Celostátní registrace u krajské veterinární správy předány zvlášť k ověření."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "27. 12. 2026: připojen celostátní záznam o veterinární registraci zařízení akvakultury."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "cz-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "Dne 27. 12. 2026 hledáno pro území Olomoucký kraj (dědění, převod podniku, povolení výkonu rybářského práva, registrace chovu ryb). Ve výsledcích vyhledávání nebylo nalezeno zvláštní krajské pravidlo pro dědění ani převod. Zobrazily se hlavně celostátní služby na portal.gov.cz a dokumenty MZe a SVS; k dědění byly posouzeny jen výsledky vyhledávání, krajské dokumenty o dědění přečteny nebyly.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "cz-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "Dne 27. 12. 2026 hledáno: „Olomoucký kraj rybářství chov ryb odborné vzdělávání rybníkář kurz střední škola 2026“. Ve výsledcích (nsp.cz, narodnikvalifikace.cz, krajské a školské dokumenty, přehledy škol) nebyla nalezena nabídka odborného vzdělávání pro rybníkáře se sídlem na území Olomoucký kraj; výsledky nebyly procházeny jednotlivě. Celostátní nabídka tím vyloučena není.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "cz-expected-2",
+      "status": "FOUND",
+      "leadId": "cz-olomoucky-registrace-akvakultury",
+      "checkedOn": "2026-12-27"
     }
   ]
 }
