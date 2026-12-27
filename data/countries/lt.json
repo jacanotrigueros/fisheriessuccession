@@ -3,11 +3,11 @@
   "schemaId": "country-snapshot",
   "country": "LT",
   "officialName": "Lietuva",
-  "published": "2026-12-26",
+  "published": "2026-12-27",
   "summary": "Čia rasite informaciją apie įstatymo nuostatas dėl žūklės laivo ir žvejybos teisių perleidimo bei žuvų nuosavybės akvakultūros ūkyje.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "2026 m. gruodžio 22 d. skaitytas Žuvininkystės įstatymas e-seimas.lrs.lt. Parama, leidimai vykdyti akvakultūros veiklą, ministro patvirtinti tvarkos aprašai ir konsultacijos nedokumentuoti. 2026 m. gruodžio 26 d. pridėtas akvakultūros profesinis mokymas; kita mokymo pasiūla neištirta.",
+    "note": "2026 m. gruodžio 22 d. skaitytas Žuvininkystės įstatymas e-seimas.lrs.lt. Parama, leidimai vykdyti akvakultūros veiklą, ministro patvirtinti tvarkos aprašai ir konsultacijos nedokumentuoti. 2026 m. gruodžio 26 d. pridėta informacija apie akvakultūros profesinį mokymą, o 2026 m. gruodžio 27 d. – apie Lietuvos jūreivystės akademijos programą žvejybos laivų denio tarnybos vadovaujantiesiems specialistams. Kitos mokymo galimybės dar neištirtos.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
@@ -35,6 +35,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-training-lt-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
       }
     ]
@@ -197,6 +204,48 @@
       "notes": "Programa skirta akvakultūrai; žvejybos laivo įgulos mokymas šiame puslapyje neaprašytas.",
       "metaTitle": "Akvakultūros mokymas Lietuvoje: Šilutė",
       "metaDescription": "Šilutės profesinio mokymo centro žuvininkystės padalinyje Žemaičių Naumiestyje vyksta akvakultūros profesinis mokymas."
+    },
+    {
+      "id": "lt-zvejybos-laivu-denio-vadovu-kursai",
+      "generatorId": "claude-training-lt-2026-12-27",
+      "name": "Žvejybos laivų denio tarnybos vadovaujančių specialistų kursai (Lietuvos jūreivystės akademija)",
+      "kind": "TRAINING",
+      "status": "UNKNOWN",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Lietuvos jūreivystės akademija (VILNIUS TECH), Jūrininkų mokymo centras",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Centro programų sąraše nurodyta programa neriboto plaukiojimo vandenyse eksploatuojamų 24 metrų ilgio ir ilgesnių žvejybos laivų įgulos denio tarnybos vadovaujantiems specialistams.",
+      "whoCanUseIt": "Programa skirta denio tarnybos vadovaujantiems specialistams; priėmimo sąlygų šiame puslapyje nenurodyta.",
+      "howToAccess": "Dėl šios programos datų, trukmės, priėmimo sąlygų ir registracijos kreipkitės į Jūrininkų mokymo centrą el. paštu jmc@vilniustech.lt.",
+      "accessUrl": "https://vilniustech.lt/lietuvos-jureivystes-akademija/jurininkams/stcw-kursai-jurininkams/",
+      "sources": [
+        {
+          "url": "https://vilniustech.lt/lietuvos-jureivystes-akademija/jurininkams/stcw-kursai-jurininkams/",
+          "title": "Jūrininkų mokymo centras – STCW kursai jūrininkams",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Jūrinio laipsnio suteikimo, kvalifikacijos patvirtinimo mokymo programos",
+            "Neriboto plaukiojimo vandenyse eksploatuojamų 24 metrų ilgio ir ilgesnių žvejybos laivų įgulos denio tarnybos vadovaujančių specialistų"
+          ]
+        },
+        {
+          "url": "https://vilniustech.lt/lietuvos-jureivystes-akademija/jurininkams/",
+          "title": "VILNIUS TECH Jūrininkų mokymo centras – jūrininkams",
+          "consultedOn": "2026-12-27",
+          "quotes": ["Registruotis į kursus", "Kursų datos", "El. paštas: jmc@vilniustech.lt"]
+        },
+        {
+          "url": "https://vilniustech.lt/wp-content/uploads/2026/01/Del-Vilniaus-Gedimino-technikos-universiteto-statuto.pdf",
+          "title": "VILNIUS TECH Tarybos nutarimas dėl universiteto statuto projekto",
+          "consultedOn": "2026-12-27",
+          "quotes": ["yra Lietuvos Respublikos valstybinė aukštoji mokykla"]
+        }
+      ],
+      "notes": "Akademijos programų sąraše nenurodyta, kada vyks šie mokymai ir ar į juos šiuo metu galima registruotis. Sąraše taip pat nepaaiškinta, kokias pareigas galima eiti baigus mokymus.",
+      "metaTitle": "Žvejybos laivų denio vadovų kursai",
+      "metaDescription": "Jūrininkų mokymo centro programų sąraše yra kursai 24 metrų ir ilgesnių žvejybos laivų denio tarnybos vadovaujantiems specialistams."
     }
   ],
   "news": [],

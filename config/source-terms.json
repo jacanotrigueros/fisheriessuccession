@@ -2604,6 +2604,19 @@
         "link": "UNKNOWN",
         "extract": "NOT_PERMITTED"
       }
+    },
+    {
+      "host": "vilniustech.lt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://vilniustech.lt/privatumo-politika/",
+      "readOn": "2026-12-27",
+      "finding": "The training pages, their footer and the privacy policy showed no restriction on quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the university, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
