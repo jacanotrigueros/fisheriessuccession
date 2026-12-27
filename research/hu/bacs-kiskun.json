@@ -6,43 +6,30 @@
     "region": "bacs-kiskun"
   },
   "language": "hu",
-  "updatedOn": "2026-12-27",
-  "context": [
-    "A vármegyék és a főváros a kutatási egységek; a szabályokat országos törvény határozza meg."
-  ],
+  "updatedOn": "2026-12-23",
+  "context": ["A vármegyék és a főváros a kutatási egységek; a szabályokat országos törvény határozza meg."],
   "portals": [],
   "openData": [],
   "queries": [
     {
       "id": "hu-bacs-kiskun-vessel",
       "query": "Bács-Kiskun halgazdálkodási jog átruházás haszonbérlet",
-      "kinds": [
-        "POLICY",
-        "SUCCESSION_SERVICE"
-      ]
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
     },
     {
       "id": "hu-bacs-kiskun-aquaculture",
       "query": "Bács-Kiskun halastó haltermelő telep átvétel engedély",
-      "kinds": [
-        "POLICY",
-        "ADVICE"
-      ]
+      "kinds": ["POLICY", "ADVICE"]
     },
     {
       "id": "hu-bacs-kiskun-support",
       "query": "Bács-Kiskun fiatal haltermelő támogatás akvakultúra",
-      "kinds": [
-        "FINANCIAL_SUPPORT"
-      ]
+      "kinds": ["FINANCIAL_SUPPORT"]
     },
     {
       "id": "hu-bacs-kiskun-training",
       "query": "Bács-Kiskun halászat képzés tanácsadás",
-      "kinds": [
-        "TRAINING",
-        "ADVICE"
-      ]
+      "kinds": ["TRAINING", "ADVICE"]
     }
   ],
   "leads": [],
@@ -51,25 +38,6 @@
       "date": "2026-12-23",
       "by": "CLAUDE",
       "summary": "A területi szerkezet és a keresőkérdések előkészítve. Helyi forrást nem olvastunk."
-    },
-    {
-      "date": "2026-12-27",
-      "by": "CLAUDE (Claude Code)",
-      "summary": "2026.12.27.: öröklés és telepátvétel: vármegyei útmutatót nem láttunk. A képzés pontja nyitva maradt: egy halászvizsga-tájékoztató nem volt olvasható."
-    }
-  ],
-  "instrumentChecks": [
-    {
-      "expectedId": "hu-expected-1",
-      "status": "NOT_FOUND",
-      "reason": "2026.12.27.: keresések: «Bács-Kiskun halgazdálkodási jog haszonbérlet öröklés halászati engedély halastó átvétel 2026»; «Bács-Kiskun haltermelő halgazdálkodási szakképzés tanfolyam halász haltenyésztő képzés 2026 Kecskemét Baja»; «\"halászvizsga\" 2026 Bács-Kiskun vármegyei kormányhivatal OR Baranya vármegyei kormányhivatal halászvizsga tájékoztató jelentkezés». A találatok között njt.jog.gov.hu, net.jogtar.hu, kormanyhivatalok.hu és faolex.fao.org oldalak szerepeltek; csak a címeket és a webcímeket láttuk, az oldalakat nem olvastuk. Nem láttunk Bács-Kiskun vármegyére vonatkozó tájékoztatót a haszonbérlet vagy az engedély öröklésről. Az országos törvény a nemzeti kutatásban szerepel.",
-      "checkedOn": "2026-12-27"
-    },
-    {
-      "expectedId": "hu-expected-2",
-      "status": "NOT_FOUND",
-      "reason": "2026.12.27.: keresések: «Bács-Kiskun halgazdálkodási jog haszonbérlet öröklés halászati engedély halastó átvétel 2026»; «Bács-Kiskun haltermelő halgazdálkodási szakképzés tanfolyam halász haltenyésztő képzés 2026 Kecskemét Baja»; «\"halászvizsga\" 2026 Bács-Kiskun vármegyei kormányhivatal OR Baranya vármegyei kormányhivatal halászvizsga tájékoztató jelentkezés». A találatok között njt.jog.gov.hu, net.jogtar.hu, kormanyhivatalok.hu és faolex.fao.org oldalak szerepeltek; csak a címeket és a webcímeket láttuk, az oldalakat nem olvastuk. Nem láttunk vármegyei eljárást vagy útmutatót haltermelő telep vízjogi engedélyének és regisztrációjának átruházására.",
-      "checkedOn": "2026-12-27"
     }
   ]
 }
