@@ -2721,6 +2721,19 @@
         "link": "PERMITTED",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "transport.gov.mt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.transport.gov.mt/disclaimer-2866",
+      "readOn": "2026-12-27",
+      "finding": "The disclaimer covers accuracy and liability; it states no reuse condition and reserves no use. The footer carries a © year only.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

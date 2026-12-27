@@ -154,6 +154,17 @@
       "foundBy": "se-eel-succession",
       "checkedOn": "2026-12-27",
       "resourceId": "se-alfisketillstand-generationsvaxling"
+    },
+    {
+      "id": "lead-se-andring-av-fiskelicens-ny-agare",
+      "name": "Ansökan om förändring av fiskelicens när fartyget får ny ägare",
+      "url": "https://www.havochvatten.se/fiske-och-handel/licenser-och-fisketillstand/fiskelicens-for-yrkesfiskare.html",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "reason": "Myndighetens sida lästes i webbläsaren.",
+      "foundBy": "se-vessel",
+      "checkedOn": "2026-12-27",
+      "resourceId": "se-andring-av-fiskelicens-ny-agare"
     }
   ],
   "expectedInstruments": [
@@ -207,6 +218,11 @@
       "date": "2026-12-27",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Ålfisketillståndens ställning vid generationsskifte lades till utifrån myndighetens sida och delrapport."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE",
+      "summary": "Lade till myndighetens ansökan om förändring av fiskelicens vid ägarbyte."
     }
   ]
 }

@@ -64,6 +64,13 @@
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "1.1.0"
       }
     ]
   },
@@ -434,6 +441,37 @@
             "Ett generationsskifte skulle innebära att ålfisketillstånd kan överlåtas inom familjen.",
             "Havs- och vattenmyndighetens sammantagna bedömning är att generationsskifte av ålfisketillstånd, som kan bidra till bevarande av kulturarvet, inte är lämpligt utifrån den kritiska beståndssituationen för ål.",
             "Möjligheten till ägarkontinuitet eller generationsskifte gäller i dagsläget inte ålfiske på grund av beståndssituationen för ål."
+          ]
+        }
+      ]
+    },
+    {
+      "generatorId": "claude-regions-2026-12-27",
+      "id": "se-andring-av-fiskelicens-ny-agare",
+      "name": "Ansökan om förändring av fiskelicens när fartyget får ny ägare",
+      "metaTitle": "Sverige: ändra fiskelicens vid ägarbyte",
+      "metaDescription": "Havs- och vattenmyndigheten tar emot ansökan om förändring av fiskelicens, till exempel när fartyget ska få ny ägare.",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Havs- och vattenmyndigheten",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Om uppgifterna på fiskelicensen ändras, till exempel när fartyget ska få ny ägare, behöver du skicka in en ansökan om förändring av licensen. Myndigheten har en blankett för ansökan.",
+      "whoCanUseIt": "Den som har fiskelicens för yrkesmässigt fiske i havet. Sidan säger inte att en ansökan beviljas.",
+      "howToAccess": "Fyll i blanketten på myndighetens sida och ansök i god tid innan förändringen ska genomföras.",
+      "accessUrl": "https://www.havochvatten.se/fiske-och-handel/licenser-och-fisketillstand/fiskelicens-for-yrkesfiskare.html",
+      "languages": ["sv"],
+      "sources": [
+        {
+          "url": "https://www.havochvatten.se/fiske-och-handel/licenser-och-fisketillstand/fiskelicens-for-yrkesfiskare.html",
+          "title": "Fiskelicens för yrkesfiskare, Havs- och vattenmyndigheten",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Om någon av uppgifterna som står på fiskelicensen ändras, eller om du ändrar fiskeinriktning behöver du skicka in en ansökan om förändring av fiskelicens.",
+            "fartyget ska få ny ägare",
+            "Ansök i god tid innan förändringen ska genomföras."
           ]
         }
       ]
