@@ -3,11 +3,11 @@
   "schemaId": "country-snapshot",
   "country": "LV",
   "officialName": "Latvija",
-  "published": "2026-12-26",
+  "published": "2026-12-27",
   "summary": "Šeit atradīsiet informāciju no oficiāliem avotiem par iznomātajām zvejas tiesībām, zvejas licences pārreģistrāciju, atbalstu pirmā zvejas kuģa iegādei un pašvaldības atļauju zivju audzēšanai, kā arī par zvejas laivas šķipera kvalifikāciju.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "2026. gada 22. decembrī portālā likumi.lv lasīts Zvejniecības likums un divi Ministru kabineta noteikumi. Nav dokumentēta informācija par citu atbalstu, kvotu nodošanu, kuģu reģistrāciju un konsultācijām. 2026. gada 26. decembrī lasīti Jūrnieku sertificēšanas noteikumi par zvejas laivas šķipera kvalifikāciju.",
+    "note": "2026. gada 22. decembrī portālā likumi.lv lasīts Zvejniecības likums un divi Ministru kabineta noteikumi. Nav dokumentēta informācija par citu atbalstu, kvotu nodošanu, kuģu reģistrāciju un konsultācijām. 2026. gada 26. decembrī lasīti Jūrnieku sertificēšanas noteikumi par zvejas laivas šķipera kvalifikāciju. 2026. gada 27. decembrī Latvijas Jūras administrācijas sarakstā pārbaudīts, kurām mācību iestādēm norādīts šķipera pamatkurss.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
@@ -209,7 +209,7 @@
       "operatorType": "PUBLIC",
       "whatItOffers": "Noteikumi paredz šķipera kvalifikāciju uz zvejas laivas līdz 12 m. Pretendentam vajadzīga Satiksmes ministrijas sertificēta mācību programma, praktiskā pieredze jūrā un kompetences eksāmens. Kompetences novērtēšanu organizē un sertifikātus izsniedz Latvijas Jūrnieku reģistrs.",
       "whoCanUseIt": "Personas, kas pretendē uz šķipera kvalifikāciju un kurām ir vismaz divi mēneši praktiskā darba pieredzes jūrā uz zvejas laivas vai iepriekš iegūta šķipera kvalifikācija.",
-      "howToAccess": "Jāapgūst programma \"Zvejas laivu šķipera apmācības pamatkurss\" vai noteikumos minētie drošības un pirmās palīdzības kursi un jānokārto kompetences eksāmens.",
+      "howToAccess": "Jāapgūst programma \"Zvejas laivu šķipera apmācības pamatkurss\" vai noteikumos minētie drošības un pirmās palīdzības kursi un jānokārto kompetences eksāmens. Sarakstā, kas atjaunots 09.11.2026., pamatkursa programma (21 stunda) norādīta RTU Latvijas Jūras akadēmijai un SIA “ZERKO” centram “MaritimeSkills”. Par datumiem un uzņemšanu jautājiet mācību centrā.",
       "accessUrl": "https://likumi.lv/ta/id/123870",
       "targetProfiles": ["NEW_ENTRANT"],
       "languages": ["lv"],
@@ -231,6 +231,18 @@
             "checkedOn": "2026-12-26",
             "method": "BROWSER"
           }
+        },
+        {
+          "url": "https://www.lja.lv/wp-content/uploads/2026/11/Jurnieku_mac_kursu_programmas_paplasinatais-saraksts_09.11.2026.pdf",
+          "title": "Izvērstais sertificēto jūrnieku mācību kursu programmu saraksts (Jūrnieku reģistrs)",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Atjaunots / Updated: 09.11.2026.",
+            "RTU Latvijas Jūras akadēmija",
+            "Zvejas laivu šķipera apmācības pamatkurss Basic Training Course of a Skipper of Fishing Boats n/a n/a 21 18.09.2026.",
+            "SIA “ZERKO” profesionālās tālākizglītības centrs “MaritimeSkills”",
+            "Zvejas laivu šķipera apmācības pamatkurss Basic Training Course of a Skipper of Fishing Boats n/a n/a 21 15.09.2026."
+          ]
         }
       ]
     },
