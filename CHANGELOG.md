@@ -6,6 +6,10 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 ## Unreleased
 
 - Run the territory check from the source watch, on changed territories each Monday and by hand, split by country into parallel jobs.
+- List unanswered instruments as pending in the weekly territory check, and require them in pull requests.
+- Never let another copy of a text clear a dead link, and retry once on 502, 503 and 504.
+- Record how to read the pages the check cannot.
+- Give the source and territory checks the same second reading as the weekly watch.
 
 ## 1.21.0 — 2026-12-26
 
