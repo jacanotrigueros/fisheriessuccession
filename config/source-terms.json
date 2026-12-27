@@ -2931,6 +2931,32 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "dalmacija.hr",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.dalmacija.hr/opci-uvjeti-koristenja",
+      "readOn": "2026-12-27",
+      "finding": "General copyright words and «Sva prava pridržana»; no ban on quoting or linking.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      },
+      "quote": "Svi sadržaji objavljeni na ovim internetskim stranicama zaštićeni su autorskim pravom i mogu se koristiti samo pod uvjetima propisanim Zakonom."
+    },
+    {
+      "host": "www.dalmacija.hr",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.dalmacija.hr/opci-uvjeti-koristenja",
+      "readOn": "2026-12-27",
+      "finding": "General copyright words and «Sva prava pridržana»; no ban on quoting or linking.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      },
+      "quote": "Svi sadržaji objavljeni na ovim internetskim stranicama zaštićeni su autorskim pravom i mogu se koristiti samo pod uvjetima propisanim Zakonom."
     }
   ]
 }
