@@ -2643,6 +2643,19 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "finlex.fi",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://www.finlex.fi/fi/lainsaadanto/1961/404",
+      "readOn": "2026-12-27",
+      "quote": "Tekijänoikeutta ei ole: 1) lakeihin ja asetuksiin;",
+      "finding": "Finlex publishes legislation, which section 9 of the Finnish Copyright Act places outside copyright.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

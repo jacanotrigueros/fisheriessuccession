@@ -3,7 +3,7 @@
   "schemaId": "country-snapshot",
   "country": "PL",
   "officialName": "Polska",
-  "published": "2026-12-26",
+  "published": "2026-12-27",
   "summary": "Sprawdź, jak przejąć umowę użytkowania obwodu rybackiego, zmienić dane statku w rejestrze, wystąpić o licencję połowową i jakie są wymagania do świadectwa rybaka morskiego.",
   "coverage": {
     "status": "PARTIAL",
@@ -326,6 +326,44 @@
       "notes": "Samo ukończenie szkolenia nie oznacza uzyskania dyplomu. Dyplom szypra klasy 2 pozwala pełnić funkcję kapitana statku rybackiego o długości do 15 m w każdej żegludze oraz do 24 m na wodach ograniczonych. Dyplom klasy 1 pozwala dowodzić każdym statkiem rybackim na wodach ograniczonych oraz statkiem rybackim do 24 m na wodach nieograniczonych. Dyplom szypra żeglugi nieograniczonej pozwala dowodzić każdym statkiem rybackim w każdej żegludze. Dyplom nie zastępuje licencji połowowej ani nie przyznaje kwoty połowowej.",
       "metaTitle": "Szyper rybołówstwa morskiego: kursy w Gdyni",
       "metaDescription": "Kursy na dyplomy szypra rybołówstwa morskiego w Gdyni oraz wymagane przepisami przeszkolenia, praktyka pływania i egzamin."
+    },
+    {
+      "id": "pl-ustawa-o-rybolowstwie-morskim",
+      "generatorId": "claude-training-pl-2026-12-26",
+      "name": "Ustawa o rybołówstwie morskim",
+      "metaTitle": "Ustawa o rybołówstwie morskim w Polsce",
+      "metaDescription": "Ustawa określa zasady wykonywania rybołówstwa morskiego i nadawania uprawnień. W grudniu 2026 r. ogłoszono jej nowelizację.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Sejm Rzeczypospolitej Polskiej",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Przepisy o nadawaniu, cofaniu i zawieszaniu uprawnień do wykonywania rybołówstwa morskiego oraz o nadzorze nad nim.",
+      "whoCanUseIt": "Armatorzy i kapitanowie statków rybackich oraz osoby planujące przejąć działalność w rybołówstwie morskim.",
+      "howToAccess": "Czytaj tekst jednolity razem z ustawą zmieniającą ogłoszoną w Dzienniku Ustaw.",
+      "accessUrl": "https://eli.gov.pl/api/acts/DU/2025/590/text/T/D20250590L.pdf",
+      "languages": ["pl"],
+      "calls": [],
+      "notes": "Nowelizacja ogłoszona 21 grudnia 2026 r. co do zasady wchodzi w życie po upływie 14 dni od ogłoszenia, a część przepisów w późniejszych terminach. Tekst jednolity z 2025 r. jej nie obejmuje.",
+      "sources": [
+        {
+          "url": "https://eli.gov.pl/api/acts/DU/2025/590/text/T/D20250590L.pdf",
+          "title": "Tekst jednolity ustawy o rybołówstwie morskim, Dz.U. 2025 poz. 590",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Ustawa określa zasady wykonywania rybołówstwa morskiego oraz tryb postępowania",
+            "nadawania, cofania i zawieszania uprawnień do wykonywania rybołówstwa morskiego"
+          ]
+        },
+        {
+          "url": "https://eli.gov.pl/api/acts/DU/2026/1755/text/I/D20261755.pdf",
+          "title": "Ustawa o zmianie ustawy o rybołówstwie morskim, Dz.U. 2026 poz. 1755",
+          "consultedOn": "2026-12-27",
+          "quotes": ["Warszawa, dnia 21 grudnia 2026 r.", "po upływie 14 dni od dnia ogłoszenia, z wyjątkiem:"]
+        }
+      ]
     }
   ],
   "news": [],
