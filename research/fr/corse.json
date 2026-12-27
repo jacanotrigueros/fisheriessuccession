@@ -6,7 +6,7 @@
     "region": "corse"
   },
   "language": "fr",
-  "updatedOn": "2026-12-14",
+  "updatedOn": "2026-12-27",
   "context": ["La recherche dans la région Corse ne prouve pas encore l'existence d'un service régional de transmission d'activité."],
   "portals": [],
   "openData": [],
@@ -69,6 +69,25 @@
       "date": "2026-12-23",
       "by": "CLAUDE (claude-sonnet-5-5)",
       "summary": "Fiche de critères OS 1.1 (DOMO, version 03 du 14/12/2023) lue : elle fixe les conditions de l’installation des jeunes pêcheurs (40 ans ou moins, 5 ans de métier ou qualification, navire de moins de 12 m immatriculé en Corse). La fiche les reprend, avec la date de la version."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Corse : recherches propres à la région effectuées le 27.12.2026 ; réponses aux dispositifs attendus consignées."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "fr-instrument-2",
+      "status": "NOT_FOUND",
+      "reason": "Recherche du 27.12.2026 : « Corse transmission licence de pêche CRPMEM permis de mise en exploitation reprise navire ». Apparus : une question au Sénat, des rapports de la Collectivité de Corse et des délibérations de réservation de licence propres à la Bretagne ; aucune procédure corse de transmission de licences ou de droits de pêche n'a été identifiée. Seuls les résultats de recherche ont été examinés.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-3",
+      "status": "NOT_FOUND",
+      "reason": "Recherche du 27.12.2026 : « Corse aquaculture conchyliculture concession cultures marines reprise installation aide étang de Diana OEC ». Apparus : le schéma régional de développement aquacole (SRDAM), des bilans de la DIRM et des articles ; aucune procédure ou aide de reprise d'une exploitation n'a été identifiée. Seuls les résultats de recherche ont été examinés.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

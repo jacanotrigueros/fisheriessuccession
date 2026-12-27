@@ -6,7 +6,7 @@
     "region": "bourgogne-franche-comte"
   },
   "language": "fr",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": [
     "La recherche dans la région Bourgogne-Franche-Comté ne prouve pas encore l'existence d'un service régional de transmission d'activité."
   ],
@@ -55,6 +55,31 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "Aucun des dossiers vérifiés pour cette édition n’a donné lieu à une fiche propre à cette région."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Bourgogne-Franche-Comté : recherches propres à la région effectuées le 27.12.2026 ; réponses aux dispositifs attendus consignées."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "fr-instrument-1",
+      "status": "NOT_FOUND",
+      "reason": "Recherche du 27.12.2026 : « aide installation FEAMPA pêche professionnelle eau douce » en Bourgogne-Franche-Comté. Apparus : des documents europe-bfc.eu sur la dotation jeunes agriculteurs et le programme, et des appels d'autres régions ; aucune aide régionale à l'acquisition d'un premier navire. Seuls les résultats de recherche ont été examinés.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-2",
+      "status": "NOT_FOUND",
+      "reason": "Recherche du 27.12.2026 : « pêche professionnelle Saône licence bail droit de pêche reprise ». Apparus : les cahiers des charges des baux de pêche 2023-2027 (Haute-Saône, Ain) et un dossier de Savoie ; aucun dispositif de transmission de licences ou de droits à un repreneur dans la région n'a été identifié. Seuls les résultats de recherche ont été examinés.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-3",
+      "status": "NOT_FOUND",
+      "reason": "Recherche du 27.12.2026 : « aide installation pisciculture » et « reprise exploitation piscicole » en Bourgogne-Franche-Comté. Apparue une note de la DRAAF sur l'aquaculture, non lue ; aucune procédure régionale d'autorisation ou de reprise d'une exploitation aquacole n'a été identifiée. Seuls les résultats de recherche ont été examinés.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

@@ -6,7 +6,7 @@
     "region": "grand-est"
   },
   "language": "fr",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": ["La recherche dans la région Grand Est ne prouve pas encore l'existence d'un service régional de transmission d'activité."],
   "portals": [],
   "openData": [],
@@ -54,6 +54,31 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "Aucun des dossiers vérifiés pour cette édition n’a donné lieu à une fiche propre à cette région."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Grand Est : recherches propres à la région effectuées le 27.12.2026 ; réponses aux dispositifs attendus consignées."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "fr-instrument-1",
+      "status": "NOT_FOUND",
+      "reason": "Recherche du 27.12.2026 : « pêche professionnelle eau douce Rhin Moselle installation FEAMPA » et aides du Grand Est. Aucune aide régionale à l'acquisition d'un premier navire ou bateau de pêche professionnelle n'est apparue. Seuls les résultats de recherche ont été examinés.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-2",
+      "status": "NOT_FOUND",
+      "reason": "Recherche du 27.12.2026 : « pêche professionnelle eau douce Rhin Moselle licence ». Apparus : un projet de cahier des charges des baux de pêche (Moselle, 2023-2027) et un cahier des charges de la Marne, non lus, et un dossier de l'Ain ; aucun dispositif de transmission de licences de pêche propre au Grand Est n'a été identifié.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-4",
+      "status": "NOT_FOUND",
+      "reason": "Recherche du 27.12.2026 : « formation aquaculture pisciculture CFPPA lycée Grand Est ». La plaquette de l'enseignement agricole de la DRAAF Grand Est a été lue et ne mentionne pas l'aquaculture. La page régionale « Conseil à l'installation » est apparue mais n'a pas été lue. Aucune formation ou accompagnement aquacole ou pêche propre à la région n'a été confirmé.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

@@ -6,7 +6,7 @@
     "region": "auvergne-rhone-alpes"
   },
   "language": "fr",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": [
     "La recherche dans la région Auvergne-Rhône-Alpes ne prouve pas encore l'existence d'un service régional de transmission d'activité."
   ],
@@ -55,6 +55,31 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "Aucun des dossiers vérifiés pour cette édition n’a donné lieu à une fiche propre à cette région."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Auvergne-Rhône-Alpes : recherches propres à la région effectuées le 27.12.2026 ; réponses aux dispositifs attendus consignées."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "fr-instrument-1",
+      "status": "NOT_FOUND",
+      "reason": "Recherche du 27.12.2026 : « FEAMPA pêche professionnelle installation premier bateau » en Auvergne-Rhône-Alpes. Lu un article (reussir.fr, 2019) sur un plan régional avec aide à la trésorerie de démarrage, arrivant à échéance en 2019 ; il ne mentionne pas l'achat d'un premier bateau. Aucune aide régionale actuelle à l'acquisition d'un navire n'est apparue.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-2",
+      "status": "NOT_FOUND",
+      "reason": "Recherche du 27.12.2026 : « licence transmission pêcheur professionnel Léman, Annecy, Bourget ». Lus les dossiers de pêche professionnelle en eau douce de Savoie et de l'Ain (baux et licences 2023-2027) : ils prévoient première demande et renouvellement, sans transmission d'une licence à un repreneur. Aucun dispositif régional de transmission n'est apparu.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-3",
+      "status": "NOT_FOUND",
+      "reason": "Recherche du 27.12.2026 : « pisciculture autorisation reprise Auvergne-Rhône-Alpes » et « plan pêche aquaculture 2023 2027 ». Apparus : une synthèse de la DRAAF sur l'aquaculture et un article de 2019 sur le plan régional précédent. Aucune procédure ou aide régionale actuelle de reprise ou d'autorisation d'une exploitation aquacole n'a été trouvée. La synthèse n'a pas été lue.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

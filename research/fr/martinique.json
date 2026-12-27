@@ -6,7 +6,7 @@
     "region": "martinique"
   },
   "language": "fr",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": ["La recherche dans la région Martinique ne prouve pas encore l'existence d'un service régional de transmission d'activité."],
   "portals": [],
   "openData": [],
@@ -64,6 +64,25 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "Aucun des dossiers vérifiés pour cette édition n’a donné lieu à une fiche propre à cette région."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Recherche régionale du 27.12.2026 ; les pistes trouvées pour les autres instruments restent à vérifier et ne sont pas marquées absentes."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "fr-instrument-1",
+      "status": "NOT_FOUND",
+      "reason": "Recherche du 27.12.2026 : « Martinique FEAMPA première acquisition navire jeune pêcheur installation ». Page FEAMPA d'europe-martinique.com lue : rien sur l'installation ni l'achat de navires. Autres résultats (REFLOP, régime SA.58191, article RCI sur le soutien de la CTM) vus par leur titre seulement, non lus. Aucune aide à la première acquisition identifiée.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-2",
+      "status": "NOT_FOUND",
+      "reason": "Recherche du 27.12.2026 : « Martinique licence de pêche permis de mise en exploitation transmission ». Lus : la plaquette pêche et le projet d'arrêté sur la pêche professionnelle de la DM Martinique ; ils exigent des autorisations mais ne traitent pas de leur transfert ou transmission.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

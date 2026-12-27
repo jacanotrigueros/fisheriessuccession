@@ -6,7 +6,7 @@
     "region": "normandie"
   },
   "language": "fr",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": ["La recherche dans la région Normandie ne prouve pas encore l'existence d'un service régional de transmission d'activité."],
   "portals": [],
   "openData": [],
@@ -54,6 +54,19 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "Aucun des dossiers vérifiés pour cette édition n’a donné lieu à une fiche propre à cette région."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Recherche régionale du 27.12.2026 ; les pistes trouvées pour les autres instruments restent à vérifier et ne sont pas marquées absentes."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "fr-instrument-2",
+      "status": "NOT_FOUND",
+      "reason": "Recherche du 27.12.2026 : « Normandie CRPMEM licence pêche transfert changement de navire ou d'armateur ». Arrêté 049-2025 (DIRM) créant une licence coquille Saint-Jacques lu : délivrance par le CRPMEM et signalement des mouvements de navires, sans règle de cession ou de transmission. Les autres délibérations des résultats n'ont pas été lues.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }
