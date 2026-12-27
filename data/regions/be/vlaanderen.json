@@ -177,7 +177,7 @@
       },
       "operator": "Departement Omgeving",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Aquacultuurbedrijven zijn onderworpen aan de milieu-, water-, mest- en natuurwetgeving en aan de regels voor ruimtelijke ordening. De bouw- en milieuvergunning zijn samengevoegd tot de omgevingsvergunning. Bij een overname is geen nieuwe vergunning nodig, maar de overdracht moet vooraf worden gemeld. Alleen een vergunning die nog niet vervallen is, kan worden overgedragen; voor een gedeeltelijke overdracht is een aanvraagprocedure nodig.",
+      "whatItOffers": "Aquacultuurbedrijven zijn onderworpen aan de milieu-, water-, mest- en natuurwetgeving en aan de regels voor ruimtelijke ordening. De bouw- en milieuvergunning zijn samengevoegd tot de omgevingsvergunning. Bij volledige overname van een vergunningsplichtige exploitatie van een ingedeelde inrichting of activiteit is geen nieuwe vergunning nodig, maar moet de overdracht vooraf worden gemeld. Alleen een nog geldige vergunning kan worden overgedragen. Voor een gedeeltelijke overdracht is een aanvraagprocedure nodig.",
       "howToAccess": "Meld de overdracht vooraf via het Omgevingsloket.",
       "accessUrl": "https://www.aquacultuurvlaanderen.be/nl/wettelijk-en-institutioneel-kader",
       "languages": ["nl"],
@@ -203,7 +203,8 @@
             "Wel moet u vooraf de overdracht van de omgevingsvergunning melden.",
             "Alleen een omgevingsvergunning die nog niet vervallen is, kan worden overgedragen.",
             "Wil u slechts een deel van de ingedeelde inrichting of activiteit over te dragen, dan kan dit enkel via een aanvraagprocedure.",
-            "In het Omgevingsloket"
+            "In het Omgevingsloket",
+            "vergunningsplichtige exploitatie van een ingedeelde inrichting of activiteit"
           ]
         }
       ]
