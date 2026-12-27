@@ -196,8 +196,8 @@
       },
       "operator": "Transport Malta",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Lista ta’ kontrolli u dokumenti biex jiġi rreġistrat it-trasferiment tas-sjieda ta’ bastiment reġistrat f’Malta. Għal bastiment tas-sajd hija meħtieġa liċenzja tas-sajd ġdida f’isem min jirċievi, jew ittra tad-Dipartiment tas-Sajd li tgħid li se tinħareġ.",
-      "whoCanUseIt": "Individwu sid ta’ bastiment tas-sajd li qed jittrasferih lil terza persuna eliġibbli għar-reġistrazzjoni, u dik il-persuna.",
+      "whatItOffers": "Lista ta’ kontrolli u dokumenti għar-reġistrazzjoni tat-trasferiment tas-sjieda ta’ bastiment tas-sajd irreġistrat taħt il-Merchant Shipping Act (Valletta Registration). Hija meħtieġa liċenzja tas-sajd ġdida f’isem min jirċievi l-bastiment jew ittra tad-Dipartiment tas-Sajd li tikkonferma li se tinħareġ.",
+      "whoCanUseIt": "Individwu li għandu bastiment tas-sajd irreġistrat taħt il-Merchant Shipping Act (Valletta Registration) u li jittrasferixxi s-sjieda tiegħu lil terza persuna eliġibbli għar-reġistrazzjoni.",
       "howToAccess": "It-trasferiment jiġi rreġistrat fid-Direttorat tal-Merchant Shipping ta’ Transport Malta, skont il-lista ta’ dokumenti fil-paġna.",
       "accessUrl": "https://www.transport.gov.mt/maritime/ship-and-yacht-registry/ship-registration/guidelines-transfer-of-ownership-2235",
       "languages": ["en"],
@@ -207,6 +207,7 @@
           "title": "Guidelines - Transfer of Ownership, Transport Malta",
           "consultedOn": "2026-12-27",
           "quotes": [
+            "FISHING VESSEL REGISTERED UNDER THE MERCHANT SHIPPING ACT (VALLETTA REGISTRATION) OWNED BY AN INDIVIDUAL",
             "In the case of a fishing vessel, a new fishing licence in the name of the transferee or a letter issued by the Department of Fisheries stating that the transferee will be issued with a Fishing Licence is required.",
             "A transfer of ownership shall be registered at the Merchant Shipping Directorate"
           ]
