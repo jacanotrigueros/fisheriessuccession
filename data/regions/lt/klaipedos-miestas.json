@@ -50,7 +50,7 @@
       "metaTitle": "Klaipėda: parama žuvininkystės verslui",
       "metaDescription": "Klaipėdos miesto savivaldybė: Naujosios Klaipėdos žuvininkystės VVG parama (BIVP-3), kvietimas 2026-03-23–2026-05-18, baigtas.",
       "whatItOffers": "Naujosios Klaipėdos žuvininkystės VVG priemonė BIVP-3 – žuvininkystės bei ją įvairinančių verslų kūrimasis ir plėtra. Strategija numato iki 80 000,00 Eur paramą ir iki 50 % tinkamų finansuoti privataus žuvininkystės verslo projekto išlaidų arba iki 75 %, kai projektas skirtas žuvininkystės verslui plėtoti ar pradėti ir yra inovatyvus vietos lygiu. Tai nėra vien jauniems žmonėms skirta parama. Peržiūrėtu metu vykstančių kvietimų nebuvo.",
-      "whoCanUseIt": "Labai mažos ar mažos įmonės ir fiziniai asmenys, ne jaunesni nei 18 metų amžiaus, įregistravę ir vykdantys veiklą Klaipėdos miesto teritorijoje. Projekto veiklos vykdomos Klaipėdos miesto teritorijoje, projektu turi būti sukurta darbo vieta. Ar pareiškėjas tinka, sprendžiama vertinant paraišką.",
+      "whoCanUseIt": "Labai mažos ar mažos įmonės ir fiziniai asmenys, ne jaunesni nei 18 metų amžiaus, įregistravę ir vykdantys veiklą Klaipėdos miesto teritorijoje. Projekto veiklos vykdomos Klaipėdos miesto teritorijoje, projektu turi būti sukurta darbo vieta. Projektas neturi neigiamai veikti teritorijos darnaus vystymosi ir aplinkos būklės, o su inovatyvaus projekto veiksmais ir rezultatais visuomenei turi būti suteikta galimybė susipažinti. Ar pareiškėjas tinka, sprendžiama vertinant paraišką.",
       "howToAccess": "Sekite grupės kvietimų puslapį: jame skelbiami vykstantys kvietimai, jų sąlygos ir metų kvietimų grafikai.",
       "accessUrl": "https://klaipedosgrupe.lt/kvietimai/",
       "instrumentType": "GRANT",
@@ -113,7 +113,9 @@
             "Projektu turi būti sukurta (-os) darbo vieta (-os).",
             "iki 80 000,00 Eur",
             "iki 50 proc.",
-            "iki 75 proc."
+            "iki 75 proc.",
+            "Jei projektas yra inovatyvus, visuomenei turi būti suteikiama galimybė susipažinti su vietos projekto veiksmais ir rezultatais.",
+            "Pareiškėjas turi užtikrinti, kad projektas neturės neigiamos įtakos NKŽVVG teritorijos darniam vystymuisi ir aplinkos būklei."
           ],
           "verification": {
             "checkedOn": "2026-12-27",

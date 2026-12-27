@@ -48,8 +48,8 @@
       },
       "operator": "Zarasų ir Visagino žuvininkystės regiono vietos veiklos grupė",
       "metaDescription": "Zarasų rajono savivaldybė: Zarasų ir Visagino ŽRVVG parama (BIVP-1), kvietimas 2026-01-20–2026-03-10, baigtas.",
-      "whatItOffers": "Zarasų ir Visagino ŽRVVG priemonė BIVP-1 remia fizinių ir juridinių asmenų verslo pradžią bei plėtrą. Finansuojama iki 50 % arba, verslui plėtoti ar pradėti skirtam inovatyviam projektui, iki 75 % tinkamų išlaidų. Perskaitytas IV kvietimas jau baigtas.",
-      "whoCanUseIt": "Fiziniai asmenys (ne jaunesni nei 18 metų amžiaus) ir labai mažos, mažos arba vidutinės įmonės. Teritorija sutampa su Zarasų rajono ir Visagino savivaldybėmis. Kitas sąlygas nustato finansavimo sąlygų aprašas.",
+      "whatItOffers": "Zarasų ir Visagino ŽRVVG priemonė BIVP-1 remia fizinių ir juridinių asmenų verslo pradžią bei plėtrą. Finansuojama privataus žuvininkystės verslo projektui iki 50 % arba, verslui plėtoti ar pradėti skirtam inovatyviam projektui, iki 75 % tinkamų išlaidų. Perskaitytas IV kvietimas jau baigtas. Fizinio asmens projektas laikomas privataus žuvininkystės verslo projektu, kai paraiškos pateikimo dieną arba projekto įgyvendinimo metu jis veikia pagal verslo liudijimą arba individualios veiklos pažymą. Su inovatyvaus projekto veiksmais ir rezultatais visuomenei turi būti suteikta galimybė susipažinti.",
+      "whoCanUseIt": "IV kvietimo sąlygomis verslo pradžiai paramos gali prašyti juridiniai asmenys, registruoti ŽVVG teritorijoje, ir fiziniai asmenys, deklaravę gyvenamąją vietą joje; verslo plėtrai – juridiniai asmenys, registruoti ir veikiantys teritorijoje, ir fiziniai asmenys, deklaravę gyvenamąją vietą ir vykdantys ekonominę veiklą joje. Fiziniai asmenys turi būti ne jaunesni nei 18 metų, įmonės – labai mažos, mažos arba vidutinės. Teritorija sutampa su Zarasų rajono ir Visagino savivaldybėmis. Projektas teikiamas ir įgyvendinamas be partnerių, veikla vykdoma teritorijoje (išimtis – mobiliosios paslaugos), turi būti sukurta darbo vieta (bent 1 etatas).",
       "howToAccess": "Sekite grupės svetainėje skelbiamus kvietimus ir jų formas.",
       "accessUrl": "https://zarasuzrvvg.lt/iv-kvietimas/",
       "instrumentType": "GRANT",
@@ -118,6 +118,24 @@
           "consultedOn": "2026-12-27",
           "quotes": [
             "Zarasų ir Visagino ŽRVVG teritorijos ribos sutampa su administracinėmis Zarasų rajono ir Visagino savivaldybės ribomis."
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://zarasuzrvvg.lt/wp-content/uploads/2025/12/Vietos-projektu-finansavimo-salygu-aprasas-priemones-kodas-BIVP-1.pdf",
+          "title": "IV kvietimo finansavimo sąlygų aprašas",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Kai teikiamas vietos projektas verslo pradžiai tinkamais paramos gavėjais gali būti juridiniai asmenys, registruoti ŽVVG teritorijoje ir fiziniai asmenys, deklaravę gyvenamąją vietą ŽVVG teritorijoje",
+            "Kai teikiamas vietos projektas verslo plėtrai tinkamais paramos gavėjais gali būti juridiniai asmenys, registruoti ir veikiantys ŽVVG teritorijoje ir fiziniai asmenys, deklaravę gyvenamąją vietą ir vykdantys ekonominę veiklą ŽVVG teritorijoje.",
+            "Projektas teikiamas ir įgyvendinamas be partnerio (-ių).",
+            "Remiama veikla turi būti vykdoma ZVŽRVVG teritorijoje, išimtis taikoma jeigu vietos projekte numatyta ekonominė veikla susijusi su mobilių paslaugų teikimui;",
+            "Įgyvendinus projektą bus sukurta (-os) darbo vieta (-os) ŽRVVG gyventojams (minimalus sukurtų darbo vietų skaičius vienam projektui – 1 etatas);",
+            "Fizinių asmenų privataus žuvininkystės verslo pobūdžio vietos projektais laikomi vietos projektai, kurie yra teikiami fizinių asmenų, vietos projekto PĮP pateikimo dieną arba vietos projekto įgyvendinimo metu veikiančių pagal verslo liudijimą arba individualios veiklos pažymą",
+            "Visuomenei turi būti suteikiama galimybė susipažinti su vietos projekto veiksmais ir rezultatais."
           ],
           "verification": {
             "checkedOn": "2026-12-27",

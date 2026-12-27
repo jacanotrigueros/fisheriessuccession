@@ -49,8 +49,8 @@
       "operator": "Neringos žuvininkystės regiono vietos veiklos grupė asociacija „Vidmarės“",
       "metaTitle": "Neringa: parama mėlynosios ekonomikos verslui",
       "metaDescription": "Neringos savivaldybė: VVG „Vidmarės“ parama (BIVP-1), kvietimas 2026-11-06–2026-12-21, baigtas.",
-      "whatItOffers": "VVG „Vidmarės“ priemonė BIVP-1 – skatinti verslo, grįsto mėlynosios ekonomikos elementais, kūrimąsi ir plėtrą. Strategija numato iki 150 000,00 Eur paramą ir iki 50 % tinkamų finansuoti privataus žuvininkystės verslo projekto išlaidų arba iki 75 %, kai projektas skirtas žuvininkystės verslui plėtoti ar pradėti ir yra inovatyvus vietos lygiu. Tai nėra vien jauniems žmonėms skirta parama.",
-      "whoCanUseIt": "Labai mažos, mažos ar vidutinės įmonės ir fiziniai asmenys, ne jaunesni nei 18 metų amžiaus; pareiškėjas turi būti registruotas ir vykdyti veiklą Neringos ŽVVG teritorijoje. Ar pareiškėjas tinka, sprendžiama vertinant paraišką.",
+      "whatItOffers": "VVG „Vidmarės“ priemonė BIVP-1 – skatinti verslo, grįsto mėlynosios ekonomikos elementais, kūrimąsi ir plėtrą. Strategija numato iki 150 000,00 Eur paramą ir iki 50 % tinkamų finansuoti privataus žuvininkystės verslo projekto išlaidų arba iki 75 %, kai projektas skirtas žuvininkystės verslui plėtoti ar pradėti ir yra inovatyvus vietos lygiu. Tai nėra vien jauniems žmonėms skirta parama. Su mažos apimties priekrantės žvejyba susijusiems veiksmams finansavimas gali siekti iki 100 %.",
+      "whoCanUseIt": "Labai mažos, mažos ar vidutinės įmonės ir fiziniai asmenys, ne jaunesni nei 18 metų amžiaus; pareiškėjas turi būti registruotas ir vykdyti veiklą Neringos ŽVVG teritorijoje. Prašant 150 000 Eur paramos, turi būti sukuriama ir (ar) išlaikoma bent 1 darbo vieta arba sukuriamas savarankiškas užimtumas bent 1 asmeniui; kitoms sumoms taikomas pro rata principas. Ar pareiškėjas tinka, sprendžiama vertinant paraišką.",
       "howToAccess": "Sekite grupės vykstančių kvietimų puslapį: jame skelbiami kvietimo terminai ir sąlygų aprašai.",
       "accessUrl": "https://vidmares.lt/kvietimai-vykstantys/",
       "instrumentType": "GRANT",
@@ -90,7 +90,9 @@
             "iki 150 000,00 Eur",
             "iki 50 proc. tinkamų finansuoti išlaidų, kai vietos projektas yra privataus žuvininkystės verslo pobūdžio",
             "skirtas žuvininkystės verslui plėtoti arba pradėti ir yra inovatyvus vietos lygiu.",
-            "iki 75 proc."
+            "iki 75 proc.",
+            "kuriama ir (ar) išlaikoma 1 (imtinai) ir daugiau darbo vietos ir (arba) projekto rezultatai (veiklos) kuria savarankišką užimtumą ne mažiau kaip 1 asmeniui kai prašoma 150 000 Eur paramos (kitu atveju taikomas pro rata principas)",
+            "iki 100 proc. kai vykdomi su mažos apimties priekrantės žvejyba susiję veiksmai"
           ],
           "verification": {
             "checkedOn": "2026-12-27",

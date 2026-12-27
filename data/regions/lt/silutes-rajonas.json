@@ -49,8 +49,8 @@
       "operator": "Šilutės žuvininkystės regiono vietos veiklos grupė „Žuvėjų kraštas“",
       "metaTitle": "Šilutės r.: parama žuvininkystės verslui pradėti",
       "metaDescription": "Šilutės rajono savivaldybė: Šilutės ŽRVVG „Žuvėjų kraštas“ parama (BIVP-1.1), kvietimas 2024-12-10–2025-01-31, baigtas.",
-      "whatItOffers": "„Žuvėjų krašto“ priemonė BIVP-1.1 – žuvininkystės ir jos produktų perdirbimo verslų kūrimo skatinimas. Strategija numato iki 50 % arba iki 75 % finansavimą pagal projekto pobūdį; amžius iki 40 metų yra atrankos kriterijus, o ne tinkamumo sąlyga. Perskaitytas pirmasis kvietimas jau baigtas.",
-      "whoCanUseIt": "Šilutės ŽRVVG teritorijoje registruotos labai mažos, mažos ar vidutinės įmonės ir fiziniai asmenys, ne jaunesni nei 18 metų amžiaus. Teritorija – Šilutės rajono savivaldybė. Projektu kuriama darbo vieta. Ar pareiškėjas tinka, sprendžiama vertinant paraišką.",
+      "whatItOffers": "„Žuvėjų krašto“ priemonė BIVP-1.1 – žuvininkystės ir jos produktų perdirbimo verslų kūrimo skatinimas. Strategija numato privataus žuvininkystės verslo projektui 50 %, o verslui plėtoti ar pradėti skirtam inovatyviam projektui 75 % finansavimą; amžius iki 40 metų yra atrankos kriterijus, o ne tinkamumo sąlyga. Perskaitytas pirmasis kvietimas jau baigtas. Fizinio asmens projektas laikomas privataus žuvininkystės verslo projektu, kai paraiškos pateikimo dieną arba projekto įgyvendinimo metu jis veikia pagal verslo liudijimą arba individualios veiklos pažymą. Su inovatyvaus projekto veiksmais ir rezultatais visuomenei turi būti suteikta galimybė susipažinti.",
+      "whoCanUseIt": "Šilutės ŽRVVG teritorijoje registruotos labai mažos, mažos ar vidutinės įmonės ir fiziniai asmenys, ne jaunesni nei 18 metų amžiaus. Teritorija – Šilutės rajono savivaldybė. Remiama veikla turi būti vykdoma Šilutės ŽRVVG teritorijoje, išskyrus projektus, kurių ekonominė veikla susijusi tik su mobilių paslaugų teikimu; įgyvendinant projektą sukuriama ne mažiau kaip 1 darbo vieta. Ar pareiškėjas tinka, sprendžiama vertinant paraišką.",
       "howToAccess": "Sekite grupės kvietimų puslapį: jame skelbiami kvietimai ir jų sąlygos.",
       "accessUrl": "https://www.zuvejukrastas.lt/kvietimai",
       "instrumentType": "GRANT",
@@ -106,7 +106,12 @@
             "Fiziniai asmenys, ne jaunesni nei 18 metų amžiaus, registruoti Šilutės ŽRVVG teritorijoje.",
             "(iki 40 m. imtinai), kai vietos projektą teikia juridinis asmuo.",
             "50 proc. tinkamų finansuoti išlaidų, kai vietos projektas yra",
-            "75 proc. tinkamų finansuoti išlaidų, kai vietos projektas yra skirtas žuvininkystės verslui plėtoti arba pradėti"
+            "75 proc. tinkamų finansuoti išlaidų, kai vietos projektas yra skirtas žuvininkystės verslui plėtoti arba pradėti",
+            "Privatūs juridiniai asmenys, registruoti Šilutės ŽRVVG teritorijoje: labai maža, maža arba vidutinė įmonė",
+            "Remiama veikla turi būti vykdoma Šilutės ŽRVVG teritorijoje, išimtis taikoma jeigu vietos projekte numatyta ekonominė veikla susijusi su tik mobilių paslaugų teikimui;",
+            "Projekto įgyvendinimo metu turi būti sukuriama ne mažiau kaip 1 darbo vieta.",
+            "Fizinių asmenų privataus žuvininkystės verslo pobūdžio vietos projektais laikomi vietos projektai, kurie yra teikiami fizinių asmenų, vietos projekto paraiškos pateikimo dieną arba vietos projekto įgyvendinimo metu veikiančių pagal verslo liudijimą arba individualios veiklos pažymą",
+            "Visuomenei turi būti suteikiama galimybė susipažinti su vietos projekto veiksmais ir rezultatais."
           ],
           "verification": {
             "checkedOn": "2026-12-27",

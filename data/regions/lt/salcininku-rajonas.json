@@ -48,8 +48,8 @@
       },
       "operator": "Žuvininkystės regiono vietos veiklos grupė „Vilkauda“",
       "metaDescription": "Šalčininkų rajono savivaldybė: ŽRVVG „Vilkauda“ parama (BIVP-1), kvietimas 2026-06-01–2026-07-30, baigtas.",
-      "whatItOffers": "„Vilkaudos“ priemonė BIVP-1 – žuvininkystės verslo plėtra: produktyvios investicijos į akvakultūrą, akvakultūros ūkių modernizavimas, veiklos įvairinimas ir kita su žuvininkyste susijusi veikla. Strategija numato iki 200 000,00 Eur paramą ir iki 50 % arba, verslui plėtoti ar pradėti skirtam inovatyviam projektui, iki 75 % finansavimą. Perskaitytas kvietimas Nr. 8 jau baigtas.",
-      "whoCanUseIt": "Labai mažos, mažos ir vidutinės įmonės, vykdančios žuvininkystės veiklą ŽVVG teritorijoje, ir fiziniai asmenys, ne jaunesni nei 18 metų amžiaus, vykdantys arba planuojantys vykdyti žuvininkystės veiklą joje. Teritorija apima Elektrėnų, Molėtų, Šalčininkų, Trakų ir Vilniaus rajono savivaldybes. Projektu kuriamos darbo vietos.",
+      "whatItOffers": "„Vilkaudos“ priemonė BIVP-1 – žuvininkystės verslo plėtra: produktyvios investicijos į akvakultūrą, akvakultūros ūkių modernizavimas, veiklos įvairinimas ir kita su žuvininkyste susijusi veikla. Strategija numato iki 200 000,00 Eur paramą ir privataus žuvininkystės verslo projektui iki 50 % arba, verslui plėtoti ar pradėti skirtam inovatyviam projektui, iki 75 % finansavimą. Perskaitytas kvietimas Nr. 8 jau baigtas. Fizinio asmens projektas laikomas privataus žuvininkystės verslo projektu, kai paraiškos pateikimo dieną arba projekto įgyvendinimo metu jis veikia pagal verslo liudijimą arba individualios veiklos pažymą. Su inovatyvaus projekto veiksmais ir rezultatais visuomenei turi būti suteikta galimybė susipažinti.",
+      "whoCanUseIt": "Labai mažos, mažos ir vidutinės įmonės, įregistravusios ir vykdančios žuvininkystės veiklą ŽVVG teritorijoje, ir fiziniai asmenys, ne jaunesni nei 18 metų amžiaus, įregistravę ir vykdantys arba planuojantys vykdyti žuvininkystės veiklą joje. Teritorija apima Elektrėnų, Molėtų, Šalčininkų, Trakų ir Vilniaus rajono savivaldybes. Projektas įgyvendinamas ŽVVG teritorijoje, juo kuriamos darbo vietos.",
       "howToAccess": "Sekite grupės kvietimų grafiką ir kvietimų puslapius; paraiškos teikiamos per ŽŪMIS.",
       "accessUrl": "https://vilkauda.lt/kvietimas-nr-8-2/",
       "instrumentType": "GRANT",
@@ -96,7 +96,11 @@
             "Iki 200 000,00",
             "iki 50 proc. tinkamų finansuoti išlaidų",
             "iki 75 proc. tinkamų finansuoti išlaidų",
-            "inovatyvus vietos lygiu"
+            "inovatyvus vietos lygiu",
+            "Juridiniai asmenys: labai mažos, mažos, vidutinės įmonės, įregistravusios ir vykdančios žuvininkystės veiklą ŽVVG teritorijoje.",
+            "Projektas įgyvendinamas ŽVVG teritorijoje.",
+            "Fizinių asmenų privataus žuvininkystės verslo pobūdžio vietos projektais laikomi vietos projektai, kurie yra teikiami fizinių asmenų, vietos projekto paraiškos pateikimo dieną arba vietos projekto įgyvendinimo metu veikiančių pagal verslo liudijimą arba individualios veiklos pažymą",
+            "Visuomenei turi būti suteikiama galimybė susipažinti su vietos projekto veiksmais ir rezultatais."
           ],
           "verification": {
             "checkedOn": "2026-12-27",

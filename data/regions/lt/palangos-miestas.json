@@ -50,7 +50,7 @@
       "metaTitle": "Palanga: parama žvejų turizmo paslaugoms",
       "metaDescription": "Palangos miesto savivaldybė: Šventosios ŽRVVG parama (BIVP-1), kvietimas 2026-06-16–2026-07-16, baigtas.",
       "whatItOffers": "Šventosios ŽRVVG priemonė BIVP-1 – su žvejybos verslu susijusių turizmo paslaugų kūrimas Šventosios jūrų uoste. Strategija numato iki 130 000 Eur paramą ir iki 75 % finansavimą inovatyviems ir naujas paslaugas kuriantiems projektams. Perskaitytas kvietimas Nr. 8 jau baigtas.",
-      "whoCanUseIt": "Labai mažos arba mažos įmonės ar fiziniai asmenys, ne jaunesni nei 18 metų amžiaus, įregistravę ir vykdantys žvejybos veiklą Šventosios ŽRVVG teritorijoje (Palangos miesto savivaldybė). Parama skirta jau žvejojantiems, o ne veiklą tik pradedantiems.",
+      "whoCanUseIt": "Labai mažos arba mažos įmonės ar fiziniai asmenys, ne jaunesni nei 18 metų amžiaus, įregistravę ir vykdantys žvejybos veiklą Šventosios ŽRVVG teritorijoje (Palangos miesto savivaldybė). Parama skirta jau žvejojantiems, o ne veiklą tik pradedantiems. Remiama veikla vykdoma Šventosios ŽRVVG teritorijoje; įgyvendinus projektą turi būti sukurta ir kontrolės laikotarpiu išlaikoma ne mažiau kaip 2,25 darbo vietos, o visuomenei suteikta galimybė susipažinti su projekto veiksmais ir rezultatais.",
       "howToAccess": "Sekite grupės kvietimus; informaciją teikia Šventosios ŽRVVG būstinė Palangoje.",
       "accessUrl": "https://www.sventosioszrvvg.lt/kvietimas-teikti-vietos-projektus-nr-8-2/",
       "instrumentType": "GRANT",
@@ -93,7 +93,10 @@
             "fizinis asmuo ne jaunesnis nei 18 metų amžiaus",
             "įregistravę ir vykdantys žvejybos veiklą Šventosios ŽRVVG teritorijoje",
             "Iki 130 000",
-            "Iki 75 proc. inovatyviems ir naujas paslaugas kuriantiems projektams"
+            "Iki 75 proc. inovatyviems ir naujas paslaugas kuriantiems projektams",
+            "remiama veikla turi būti vykdoma Šventosios ŽRVVG teritorijoje",
+            "įgyvendinus projektą turi būti sukuriama ir kontrolės laikotarpiu išlaikoma ne mažiau kaip 2.25 darbo vietos;",
+            "Visuomenei turi būti suteikta galimybė susipažinti su vietos projekto veiksmais ir rezultatais."
           ],
           "verification": {
             "checkedOn": "2026-12-27",

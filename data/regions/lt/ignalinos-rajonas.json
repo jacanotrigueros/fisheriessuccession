@@ -49,8 +49,8 @@
       "operator": "Ignalinos rajono vietos veiklos grupė",
       "metaTitle": "Ignalinos r.: parama mėlynajam turizmui",
       "metaDescription": "Ignalinos rajono savivaldybė: Ignalinos rajono VVG parama (BIVP-1), kvietimas 2027-07-12–2027-08-30 (planuojamas).",
-      "whatItOffers": "Ignalinos rajono žuvininkystės plėtros strategijos priemonė BIVP-1 – mėlynojo turizmo paslaugų kūrimas ir plėtra. Tai turizmo paslaugų verslo parama, o ne parama žvejybos ar akvakultūros veiklai perimti. Grafike numatytas 2027 m. kvietimas; lėšų likutis gali keistis.",
-      "whoCanUseIt": "Labai mažos, mažos ir vidutinės įmonės bei fiziniai asmenys. Kitas sąlygas nustato kvietimo sąlygų aprašas; ar pareiškėjas tinka, sprendžiama vertinant paraišką.",
+      "whatItOffers": "Ignalinos rajono žuvininkystės plėtros strategijos priemonė BIVP-1 – mėlynojo turizmo paslaugų kūrimas ir plėtra. Tai turizmo paslaugų verslo parama, o ne parama žvejybos ar akvakultūros veiklai perimti. Grafike numatytas 2027 m. kvietimas; lėšų likutis gali keistis. 2026 m. kvietimo sąlygomis finansuota iki 75 % tinkamų išlaidų, ne daugiau kaip 90 000 Eur projektui; kito kvietimo sąlygos gali skirtis.",
+      "whoCanUseIt": "2026 m. kvietimo (IGNA-ŽVPS-5) galimi pareiškėjai: 1) labai mažos, mažos ir vidutinės įmonės (UAB, MB, IĮ), registruotos Ignalinos rajone ir vykdančios ar pradedančios vykdyti žuvininkystės veiklą VPS teritorijoje; 2) fiziniai asmenys, ne jaunesni kaip 18 metų, deklaruojantys gyvenamąją vietą Ignalinos rajone, ūkininkai, įregistravę žemės ūkio valdą ir ūkį šiame rajone, ir vykdantys ar pradedantys vykdyti žuvininkystės veiklą VPS teritorijoje. Projektai įgyvendinami be partnerių; projekte kuriama bent 1 darbo vieta ir inovacija VVG teritorijos lygmeniu, o visuomenei turi būti suteikta galimybė susipažinti su veiksmais ir rezultatais.",
       "howToAccess": "Sekite grupės kvietimų grafikus ir kvietimų puslapius; informaciją teikia Ignalinos rajono vietos veiklos grupė.",
       "accessUrl": "https://www.irvvg.lt/Ignalinos-rajono-uvininkyst-s-pl-tros-strategija-2023-2029-m/Kvietim-grafikai/",
       "instrumentType": "GRANT",
@@ -131,6 +131,23 @@
           "quotes": [
             "Mėlynojo turizmo paslaugų kūrimas ir plėtra 2027 m. liepos 12 d. – 2027 m. rugpjūčio 30 d. 97 819* 90 000",
             "Lėšų likutis paskaičiuotas 2026-12-15 dienos situacijai ir metų eigoje gali didėti."
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://www.irvvg.lt/.cm4all/uproc.php/0/%C5%BDVPS/Kvietimas_5_Turizmas/FSA_Kvietimo_Nr_IGNA_ZVPS_5_Melynasis_turizmas.pdf?cdp=a&_=19c04fb202b",
+          "title": "Kvietimo Nr. IGNA-ŽVPS-5 finansavimo sąlygų aprašas",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "galimi pareiškėjai: 1) labai mažos, mažos ir vidutinės įmonės – juridiniai asmenys registruoti Ignalinos rajone ir vykdantys ar pradedantys vykdyti žuvininkystės veiklą VPS teritorijoje (UAB, MB, IĮ); 2) fiziniai asmenys, ne jaunesni kaip 18 metų, deklaruojantys gyvenamąją vietą Ignalinos rajone, ūkininkai, įregistravę žemės ūkio valdą ir ūkį Ignalinos rajone, ir vykdantys ar pradedantys vykdyti žuvininkystės veiklą VPS teritorijoje.",
+            "projektai įgyvendinami be partnerių;",
+            "projekte kuriama ne mažiau kaip 1 darbo vieta;",
+            "projekte kuriama inovacija VVG teritorijos lygmeniu (vertinama pagal patvirtintą Inovacijų vertinimo metodiką), visuomenei turi būti suteikiama galimybė susipažinti su vietos projekto veiksmais ir rezultatas.",
+            "Didžiausia lėšų vietos projektui paramos suma negali viršyti: 90 000 Eur.",
+            "Lėšos vietos projektui įgyvendinti gali sudaryti iki 75 proc. visų tinkamų finansuoti"
           ],
           "verification": {
             "checkedOn": "2026-12-27",
