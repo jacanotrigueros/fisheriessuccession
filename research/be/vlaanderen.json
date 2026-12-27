@@ -100,6 +100,12 @@
   ],
   "instrumentChecks": [
     {
+      "expectedId": "be-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "Op het VLAIO-overzicht en de pagina's van Aquacultuur Vlaanderen is geen Vlaamse regel over overlijden van de eigenaar gevonden. De nationale fiche over de visvergunning bij een nieuwe eigenaar blijft gelden.",
+      "checkedOn": "2026-12-27"
+    },
+    {
       "expectedId": "be-expected-2",
       "status": "FOUND",
       "leadId": "lead-be-aquacultuur-omgevingsvergunning",

@@ -21,7 +21,7 @@ A country brief lists the instruments a region of that country usually has, and 
 - **Übertragung einer Aquakulturbewilligung und wasserrechtlicher Genehmigungen** — 1 found, of 1 territory that answered.
 - **EMFAF-Förderung für Neueinsteiger und Modernisierung** — 1 found, of 1 territory that answered.
 - **Beratung und Berufsausbildung für Betreiber** — 1 found, of 1 territory that answered.
-- **Erfopvolging** — 0 found, of 0 territories that answered.
+- **Erfopvolging** — 0 found, 1 looked for and not found, of 1 territory that answered.
 - **Aquacultuurvergunning** — 1 found, of 1 territory that answered.
 - **Wallonië** — 0 found, 1 not applicable, of 1 territory that answered.
 - **Смяна на собственик или титуляр** — 0 found, of 0 territories that answered.
@@ -3427,6 +3427,7 @@ Publishes 4 records:
 
 Against the checklist:
 
+- Erfopvolging — **looked for, not found**: Op het VLAIO-overzicht en de pagina's van Aquacultuur Vlaanderen is geen Vlaamse regel over overlijden van de eigenaar gevonden. De nationale fiche over de visvergunning bij een nieuwe eigenaar blijft gelden.
 - Aquacultuurvergunning — **found**.
 - Wallonië — **not applicable**: Deze verwachting betreft Waalse regels en steun, niet Vlaanderen.
 
