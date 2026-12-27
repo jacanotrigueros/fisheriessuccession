@@ -5,7 +5,7 @@
     "country": "SK"
   },
   "language": "sk",
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-27",
   "context": ["Rekreačný rybolov je mimo rozsahu."],
   "portals": [
     {
@@ -70,6 +70,16 @@
       "foundBy": "sk-vessel",
       "checkedOn": "2026-12-23",
       "resourceId": "sk-program-rybne-hospodarstvo"
+    },
+    {
+      "id": "sk-ssivanka-kurzy-rybarstvo",
+      "name": "Akreditované vzdelávanie v rybárstve, Ivanka pri Dunaji",
+      "url": "https://sosivanka.edupage.org/a/rybarstvo",
+      "kind": "TRAINING",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Prečítané: kurzy pre akvakultúru vrátane pracovníka v akvakultúre. Právne informácie stránky vyžadujú na akékoľvek použitie obsahu predchádzajúci písomný súhlas.",
+      "foundBy": "sk-vessel",
+      "checkedOn": "2026-12-27"
     }
   ],
   "expectedInstruments": [
@@ -112,6 +122,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "26. 12. 2026: jedno vyhľadávanie poradenstva nenašlo oficiálnu slovenskú službu; neznamená to, že neexistuje."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE",
+      "summary": "Hľadalo sa odborné vzdelávanie. Kurzy školy v Ivanke pri Dunaji sa nedajú uverejniť bez písomného súhlasu."
     }
   ]
 }
