@@ -258,6 +258,17 @@
       "foundBy": "nl-national-4",
       "checkedOn": "2026-12-26",
       "resourceId": "nl-mbo-maritiem-officier-visserij-urk"
+    },
+    {
+      "id": "lead-nl-rvo-contact-visserij-aquacultuur",
+      "name": "Contact over visserij en aquacultuur",
+      "url": "https://www.rvo.nl/onderwerpen/contact-visserij-aquacultuur",
+      "kind": "ADVICE",
+      "status": "ADMITTED",
+      "reason": "Het contactpunt van RVO voor visserij en aquacultuur is toegevoegd.",
+      "foundBy": "nl-national-1",
+      "checkedOn": "2026-12-27",
+      "resourceId": "nl-rvo-contact-visserij-aquacultuur"
     }
   ],
   "expectedInstruments": [
@@ -326,6 +337,11 @@
       "date": "2026-12-27",
       "by": "CLAUDE",
       "summary": "RVO-subsidie voor innovatie in de aquacultuur opgenomen, met de gesloten periode 2026."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE",
+      "summary": "Het contactpunt van RVO voor visserij en aquacultuur is toegevoegd."
     }
   ]
 }
