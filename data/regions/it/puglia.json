@@ -26,6 +26,13 @@
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-27",
         "promptVersion": "2.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "1.1.0"
       }
     ]
   },
@@ -91,6 +98,11 @@
       "implements": [
         {
           "resourceId": "eu-emfaf-first-vessel-acquisition",
+          "named": "FEAMPA",
+          "sourceUrl": "https://feamp.regione.puglia.it/documents/4988666/9365242/DET_100_11_12_2026.pdf/76d5672a-a901-ab82-369a-43fdc2c7765b?t=1797880473439"
+        },
+        {
+          "resourceId": "eu-emfaf",
           "named": "FEAMPA",
           "sourceUrl": "https://feamp.regione.puglia.it/documents/4988666/9365242/DET_100_11_12_2026.pdf/76d5672a-a901-ab82-369a-43fdc2c7765b?t=1797880473439"
         }
