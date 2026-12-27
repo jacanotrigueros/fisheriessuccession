@@ -4,13 +4,13 @@
   "country": "DE",
   "region": "nordrhein-westfalen",
   "officialName": "Nordrhein-Westfalen",
-  "published": "2026-12-05",
-  "summary": "Die EMFAF-Richtlinie regelt Zuschüsse für den Einstieg in die gewerbliche Fischerei und Aquakultur in Nordrhein-Westfalen.",
+  "published": "2026-12-27",
+  "summary": "In Nordrhein-Westfalen fördert die EMFAF-Richtlinie den Einstieg in die gewerbliche Fischerei und Aquakultur; das Landesfischereigesetz regelt die Übertragung selbständiger Fischereirechte.",
   "metaTitle": "NRW: Förderung für Fischerei und Aquakultur",
   "metaDescription": "Offizielle Förderregeln für den Einstieg in die Fischerei oder Aquakultur in Nordrhein-Westfalen und der Antragsweg über die Landwirtschaftskammer.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Geprüft wurde die EMFAF-Richtlinie des Landes. Fischereirechte und Zulassungen bei einer Betriebsübernahme wurden nicht abschließend geprüft.",
+    "note": "Geprüft wurden die EMFAF-Richtlinie und die Übertragungsregeln im Landesfischereigesetz. Zulassungen bei einer Betriebsübernahme wurden nicht abschließend geprüft.",
     "methods": [
       {
         "method": "WEB_SEARCH",
@@ -19,6 +19,10 @@
       {
         "method": "OFFICIAL_GAZETTE",
         "detail": "https://recht.nrw.de/mblnrw/2023-s1103/"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://recht.nrw.de/lrgv/gesetz/01072026-landesfischereigesetz-bekanntmachung-der-neufassung/"
       }
     ]
   },
@@ -31,6 +35,13 @@
         "tool": "CHATGPT",
         "model": "gpt-6",
         "processedAt": "2026-12-05",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
       }
     ]
@@ -71,7 +82,7 @@
         {
           "url": "https://recht.nrw.de/mblnrw/2023-s1103/",
           "title": "MBl. NRW. 2023 S. 1103",
-          "consultedOn": "2026-12-05",
+          "consultedOn": "2026-12-27",
           "quotes": [
             "Neueinsteigerinnen und Neueinsteiger im Sinn dieser Richtlinie sind natürliche oder juristische Personen, die beabsichtigen, sich erstmalig kommerziell in der Fischerei, Aquakultur oder Verarbeitung von Fischerei- und Aquakulturerzeugnissen in Nordrhein-Westfalen zu betätigen.",
             "Die Absichten müssen ausreichend konkret sein und es muss eine passende Qualifikation vorliegen.",
@@ -82,7 +93,46 @@
             "Bewilligungsbehörde ist der Direktor der Landwirtschaftskammer Nordrhein-Westfalen als Landesbeauftragter.",
             "Die benötigten Antragsunterlagen stehen auf der Internetseite der Landwirtschaftskammer Nordrhein-Westfalen (www.landwirtschaftskammer.de) zur Verfügung.",
             "Die Anträge werden einem zweistufigen Auswahlverfahren unterzogen.",
-            "Dieser Runderlass tritt am Tag nach der Veröffentlichung in Kraft und mit Ablauf des 31. Dezember 2029 außer Kraft."
+            "Dieser Runderlass tritt am Tag nach der Veröffentlichung in Kraft und mit Ablauf des 31. Dezember 2029 außer Kraft.",
+            "nach der Verordnung über den Europäischen Meeres-, Fischerei- und Aquakulturfonds (EMFAF-Richtlinie NRW)"
+          ]
+        }
+      ],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "Europäischen Meeres-, Fischerei- und Aquakulturfonds",
+          "sourceUrl": "https://recht.nrw.de/mblnrw/2023-s1103/"
+        }
+      ]
+    },
+    {
+      "id": "nordrhein-westfalen-uebertragung-fischereirechte",
+      "generatorId": "claude-regions-2026-12-27",
+      "name": "Übertragung selbständiger Fischereirechte (Landesfischereigesetz NRW)",
+      "metaTitle": "NRW: Übertragung von Fischereirechten",
+      "metaDescription": "Regeln des Landesfischereigesetzes NRW zur Übertragung selbständiger Fischereirechte: ungeteilt, mit notarieller Beurkundung und Einschränkungen.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Land Nordrhein-Westfalen",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Das Landesfischereigesetz regelt in den Paragrafen 8 und 9, wie selbständige Fischereirechte übertragen werden können. Nicht beschränkte Rechte gehen grundsätzlich nur ungeteilt über; beschränkte Rechte können durch Vertrag nur an bestimmte Personen übertragen werden.",
+      "whoCanUseIt": "Wer in Nordrhein-Westfalen ein selbständiges Fischereirecht übergeben oder erwerben möchte. Pachtverträge und Fischereischeine sind hier nicht beschrieben.",
+      "howToAccess": "Den geltenden Gesetzestext im Landesrechtsportal lesen. Die Übertragung eines nicht beschränkten Rechts bedarf der notariellen Beurkundung.",
+      "accessUrl": "https://recht.nrw.de/lrgv/gesetz/01072026-landesfischereigesetz-bekanntmachung-der-neufassung/",
+      "languages": ["de"],
+      "sources": [
+        {
+          "url": "https://recht.nrw.de/lrgv/gesetz/01072026-landesfischereigesetz-bekanntmachung-der-neufassung/",
+          "title": "Landesfischereigesetz; Bekanntmachung der Neufassung (gültig ab 01.07.2026)",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Ein nicht beschränktes selbständiges Fischereirecht kann nur ungeteilt übertragen werden, es sei denn, die Übertragung erfolgt an den Eigentümer des belasteten Gewässergrundstücks.",
+            "Der Vertrag bedarf der notariellen Beurkundung.",
+            "so kann es durch Vertrag nur auf den Eigentümer des belasteten Gewässergrundstücks oder auf den Inhaber eines nicht beschränkten selbständigen Fischereirechts an demselben Gewässergrundstück und nur ungeteilt übertragen werden."
           ]
         }
       ]

@@ -6,7 +6,7 @@
     "region": "niedersachsen"
   },
   "language": "de",
-  "updatedOn": "2026-12-06",
+  "updatedOn": "2026-12-27",
   "context": [
     "Für Niedersachsen ist noch nicht nachgewiesen, welche öffentlichen Stellen eine gewerbliche Fischereiübernahme oder Aquakulturzulassung entscheiden."
   ],
@@ -123,6 +123,37 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "Eintrag zur Ausbildungsförderung in der Förderdatenbank geprüft. Der Eintrag niedersachsen-ausbildung-binnenfischerei wurde mit den am 5. Dezember im Original bestätigten Zitaten in die Ausgabe aufgenommen."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE",
+      "summary": "Die vier erwarteten Instrumente wurden geprüft; Ergebnisse stehen in den Instrumentenprüfungen."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "de-expected-1",
+      "status": "FOUND",
+      "leadId": "de-ni-inland-first-vessel-young",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "de-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "Am 27.12.2026 wurde nach der Übertragung selbständiger Fischereirechte gesucht. Das Niedersächsische Fischereigesetz steht auf NI-VORIS, das einen Nutzungsvorbehalt erklärt; keine Bestimmung wurde gelesen oder aufgenommen.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "de-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "Am 27.12.2026 wurde nach der Übernahme von Teichwirtschaften und Aquakulturanlagen gesucht (Förderrichtlinien, LAVES). Kein Verfahren zur Übernahme gefunden.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "de-expected-4",
+      "status": "FOUND",
+      "leadId": "de-ni-inland-first-vessel",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

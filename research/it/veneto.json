@@ -6,7 +6,7 @@
     "region": "veneto"
   },
   "language": "it",
-  "updatedOn": "2026-12-14",
+  "updatedOn": "2026-12-27",
   "context": [
     "La ricerca su Veneto non stabilisce ancora quali uffici abbiano competenza nella pesca professionale e nell'acquacoltura.",
     "Il territorio è un riferimento geografico; i diritti di pesca e le concessioni vanno verificati nella fonte originale.",
@@ -73,6 +73,37 @@
       "date": "2026-12-14",
       "by": "CLAUDE",
       "summary": "Pagine ricontrollate: ammissioni e scarti registrati con il motivo."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE",
+      "summary": "Sono stati esaminati i quattro strumenti attesi; l'esito di ciascuno è registrato nel fascicolo."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "it-first-vessel",
+      "status": "FOUND",
+      "leadId": "it-veneto-first-vessel-2025",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-vessel-transfer",
+      "status": "NOT_FOUND",
+      "reason": "Il 27/12/2026 è stata cercata la disciplina regionale sul trasferimento della titolarità e dei diritti di pesca; non è stata trovata una procedura regionale.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-aquaculture-succession",
+      "status": "NOT_FOUND",
+      "reason": "Il 27/12/2026 è stato cercato il subentro in imprese o impianti di acquacoltura. Il premio del bando FEAMPA 2025 riguarda il primo insediamento e non descrive un subentro.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-entry-guidance",
+      "status": "NOT_FOUND",
+      "reason": "Il 27/12/2026 sono state cercate formazione o consulenza per l'ingresso nel settore; non è stata trovata un'offerta regionale verificata.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

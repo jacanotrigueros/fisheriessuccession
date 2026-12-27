@@ -6,7 +6,7 @@
     "region": "nordrhein-westfalen"
   },
   "language": "de",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": [
     "Für Nordrhein-Westfalen ist noch nicht nachgewiesen, welche öffentlichen Stellen eine gewerbliche Fischereiübernahme oder Aquakulturzulassung entscheiden."
   ],
@@ -40,6 +40,17 @@
       "foundBy": "de-nordrhein-westfalen-farm",
       "checkedOn": "2026-12-05",
       "resourceId": "nordrhein-westfalen-emfaf-neueinsteiger"
+    },
+    {
+      "id": "de-nrw-fischg-uebertragung",
+      "name": "Übertragung selbständiger Fischereirechte (Landesfischereigesetz NRW)",
+      "url": "https://recht.nrw.de/lrgv/gesetz/01072026-landesfischereigesetz-bekanntmachung-der-neufassung/",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Amtlicher Gesetzestext im Landesrechtsportal im Browser gelesen.",
+      "foundBy": "de-nordrhein-westfalen-rights",
+      "checkedOn": "2026-12-27",
+      "resourceId": "nordrhein-westfalen-uebertragung-fischereirechte"
     }
   ],
   "log": [
@@ -57,6 +68,37 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "EMFAF-Richtlinie im amtlichen Ministerialblatt geprüft. Der Eintrag nordrhein-westfalen-emfaf-neueinsteiger wurde mit den am 5. Dezember im Original bestätigten Zitaten in die Ausgabe aufgenommen."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE",
+      "summary": "Die vier erwarteten Instrumente wurden geprüft; Ergebnisse stehen in den Instrumentenprüfungen."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "de-expected-1",
+      "status": "FOUND",
+      "leadId": "de-nrw-emfaf-entrants",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "de-expected-2",
+      "status": "FOUND",
+      "leadId": "de-nrw-fischg-uebertragung",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "de-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "Am 27.12.2026 wurde nach der Übernahme von Aquakulturanlagen und Gewässernutzung gesucht (Landesrecht, NRW.BANK, LANUK). Kein Übernahmeverfahren gefunden.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "de-expected-4",
+      "status": "NOT_FOUND",
+      "reason": "Am 27.12.2026 wurde nach Beratung und Ausbildung für Neueinsteiger gesucht. Gefunden wurden Hinweise zur Fischwirt-Ausbildung und zur fachlichen Beratung, aber keine Seite wurde mit geprüften Nutzungsbedingungen als Datensatz aufgenommen.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }
