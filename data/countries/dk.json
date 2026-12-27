@@ -3,7 +3,7 @@
   "schemaId": "country-snapshot",
   "country": "DK",
   "officialName": "Danmark",
-  "published": "2026-12-27",
+  "published": "2026-12-26",
   "summary": "Her finder du oplysninger fra officielle kilder om fiskerilicens ved ejerskifte, overdragelse af kvoter, registrering af ejerskifte, lånekvoter til førstegangsetablerede, tilskud til det første fartøj, godkendelse af akvakulturvirksomheder og uddannelsen til erhvervsfisker.",
   "coverage": {
     "status": "PARTIAL",
@@ -348,7 +348,7 @@
         {
           "url": "https://www.retsinformation.dk/eli/lta/2024/299",
           "title": "Bekendtgørelse om tilskud til yngre fiskeres førstegangsetablering, nr. 299 af 19. marts 2024",
-          "consultedOn": "2026-12-27",
+          "consultedOn": "2026-12-26",
           "quotes": [
             "Fiskeafgiftsfonden kan inden for den bevillingsmæssige ramme yde tilskud til yngre fiskeres første erhvervelse af et fiskerfartøj",
             "en støtteintensitet på 40 pct. af de samlede tilskudsberettigede udgifter, dog maksimalt 500.000 kr. pr. fisker og fiskerfartøj",
@@ -362,8 +362,7 @@
             "hører til i et flådesegment, hvor der ifølge den senest tilgængelige fiskerikapacitetsrapport er balance i de fiskerimuligheder, der er til rådighed for det pågældende segment.",
             "Ansøgning om tilsagn til tilskud skal indgives til Fiskeafgiftsfondens sekretariat",
             "senest 3 måneder efter tidspunktet for tildeling af tilsagn",
-            "ansøger driver erhvervsmæssigt fiskeri med det fiskerfartøj, hvortil der er ydet tilskud til erhvervelsen i mindst 3 år fra udbetaling af tilskuddet",
-            "om oprettelse af Den Europæiske Hav-, Fiskeri- og Akvakulturfond"
+            "ansøger driver erhvervsmæssigt fiskeri med det fiskerfartøj, hvortil der er ydet tilskud til erhvervelsen i mindst 3 år fra udbetaling af tilskuddet"
           ]
         },
         {
@@ -377,13 +376,6 @@
           "title": "Forslag til finanslov for finansåret 2023, § 24. Ministeriet for Fødevarer, Landbrug og Fiskeri, s. 139",
           "consultedOn": "2026-12-26",
           "quotes": ["Fiskeafgiftsfonden som er en forvaltningsmyndighed omfattet af reglerne i forvaltningsloven"]
-        }
-      ],
-      "implements": [
-        {
-          "resourceId": "eu-emfaf",
-          "named": "Den Europæiske Hav-, Fiskeri- og Akvakulturfond",
-          "sourceUrl": "https://www.retsinformation.dk/eli/lta/2024/299"
         }
       ]
     },
