@@ -40,6 +40,13 @@
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "1.1.0"
       }
     ]
   },
@@ -194,6 +201,45 @@
       "notes": "Absolvent získává kvalifikaci rybářského hospodáře a osvědčení pro lov ryb elektřinou.",
       "metaTitle": "Studium rybářství s maturitou ve Vodňanech",
       "metaDescription": "Rybářská škola Vodňany nabízí čtyřleté maturitní studium oboru Rybářství pro absolventy základních škol."
+    },
+    {
+      "id": "cz-portal-op-rybarstvi",
+      "generatorId": "claude-regions-2026-12-27",
+      "name": "Operační program Rybářství",
+      "metaTitle": "Česko: portál Operačního programu Rybářství",
+      "metaDescription": "Oficiální stránka Operačního programu Rybářství ministerstva zemědělství: aktivity, výzvy a dokumenty pro sladkovodní akvakulturu.",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministerstvo zemědělství",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Stránka ministerstva shrnuje Operační program Rybářství, jeho aktivity, harmonogram výzev a formuláře. Program čerpá z fondu ENRAF a je zaměřen na sladkovodní akvakulturu.",
+      "whoCanUseIt": "Podmínky určuje příslušná výzva.",
+      "howToAccess": "Na stránce otevřete aktivity a harmonogram výzev.",
+      "accessUrl": "https://mze.gov.cz/public/portal/mze/dotace/operacni-program-rybarstvi-na-obdobi-2021-2027",
+      "languages": ["cs"],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "ENRAF",
+          "sourceUrl": "https://mze.gov.cz/public/portal/mze/dotace/operacni-program-rybarstvi-na-obdobi-2021-2027"
+        }
+      ],
+      "calls": [],
+      "sources": [
+        {
+          "url": "https://mze.gov.cz/public/portal/mze/dotace/operacni-program-rybarstvi-na-obdobi-2021-2027",
+          "title": "Operační program Rybářství na období 2021–2027, MZe",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Operační program Rybářství je nástrojem čerpání prostředků z Evropského námořního, rybářského a akvakulturního fondu (ENRAF)",
+            "zaměřen na odvětví sladkovodní akvakultury",
+            "Harmonogram výzev"
+          ]
+        }
+      ]
     }
   ],
   "news": [],

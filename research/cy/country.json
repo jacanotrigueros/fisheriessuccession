@@ -84,6 +84,17 @@
       "foundBy": "cy-vessel",
       "checkedOn": "2026-12-27",
       "resourceId": "cy-emfaf-ependyseis-ydatokalliergeia"
+    },
+    {
+      "id": "lead-cy-portali-programma-thalassas",
+      "name": "Πρόγραμμα Θάλασσας, Αλιείας και Υδατοκαλλιέργειας",
+      "url": "https://www.gov.cy/moa-dfmr-emfaf/",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Προστέθηκε η επίσημη πύλη του Προγράμματος Θάλασσας, Αλιείας και Υδατοκαλλιέργειας.",
+      "foundBy": "cy-vessel",
+      "checkedOn": "2026-12-27",
+      "resourceId": "cy-portali-programma-thalassas"
     }
   ],
   "expectedInstruments": [
@@ -126,6 +137,11 @@
       "date": "2026-12-27",
       "by": "CLAUDE",
       "summary": "Προστέθηκε το σχέδιο επενδύσεων στην υδατοκαλλιέργεια (κλειστή πρόσκληση)."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE",
+      "summary": "Προστέθηκε η επίσημη πύλη του Προγράμματος Θάλασσας, Αλιείας και Υδατοκαλλιέργειας."
     }
   ]
 }

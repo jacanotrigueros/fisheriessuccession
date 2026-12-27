@@ -210,6 +210,52 @@
       "notes": "Egyetemi mesterképzés; halászati szakmunkás-képzést ez az oldal nem ír le.",
       "metaTitle": "Haltenyésztő mérnök képzés Magyarországon",
       "metaDescription": "A MATE gödöllői haltenyésztő mérnöki mesterképzése magyar nyelven, nappali és levelező munkarendben, akvakultúra szakterületen."
+    },
+    {
+      "id": "hu-portal-mahop-plusz",
+      "generatorId": "claude-regions-2026-12-27",
+      "name": "Magyar Halgazdálkodási Operatív Program Plusz",
+      "metaTitle": "Magyarország: a MAHOP Plusz halászati portálja",
+      "metaDescription": "A halaszat.kormany.hu a MAHOP Plusz pályázati felhívásait, híreit és közleményeit gyűjti össze.",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Agrárminisztérium",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "A kormányzati halászati oldal a MAHOP Plusz programot, a pályázati felhívásokat, a híreket és a közleményeket gyűjti össze. A programhoz az ETHAA nyújt forrást.",
+      "whoCanUseIt": "A feltételeket az adott pályázati felhívás határozza meg.",
+      "howToAccess": "Nyissa meg az oldalt, és válassza a MAHOP Plusz pályázati felhívásokat.",
+      "accessUrl": "https://halaszat.kormany.hu/magyar-halgazdalkodasi-operativ-program-plusz-2021-2027",
+      "languages": ["hu"],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "ETHAA",
+          "sourceUrl": "https://halaszat.kormany.hu/mahop-plusz-3-1-1-2024"
+        }
+      ],
+      "calls": [],
+      "sources": [
+        {
+          "url": "https://halaszat.kormany.hu/mahop-plusz-3-1-1-2024",
+          "title": "MAHOP Plusz Technikai Segítségnyújtás projekt, halaszat.kormany.hu",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Az Európai Tengerügyi, Halászati és Akvakultúra-alap (ETHAA)",
+            "Magyar Halgazdálkodási Operatív Program Plusz (MAHOP Plusz)",
+            "Az Agrárminisztérium a MAHOP Plusz-3.1.1-24-2024-00001 azonosítószámú",
+            "MAHOP Plusz pályázati felhívások"
+          ]
+        },
+        {
+          "url": "https://halaszat.kormany.hu/magyar-halgazdalkodasi-operativ-program-plusz-2021-2027",
+          "title": "Magyar Halgazdálkodási Operatív Program Plusz 2021-2027, halaszat.kormany.hu",
+          "consultedOn": "2026-12-27",
+          "quotes": ["Magyar Halgazdálkodási Operatív Program Plusz 2021-2027", "MAHOP Plusz pályázati felhívások"]
+        }
+      ]
     }
   ],
   "news": [],

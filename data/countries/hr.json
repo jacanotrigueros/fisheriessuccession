@@ -3,7 +3,7 @@
   "schemaId": "country-snapshot",
   "country": "HR",
   "officialName": "Hrvatska",
-  "published": "2026-12-26",
+  "published": "2026-12-27",
   "summary": "Ovdje ćeš pronaći potporu za mlade ribare pri prvoj kupnji ribarskog plovila, pravila o prijenosu povlastice za gospodarski ribolov na moru kad se plovilo proda, daruje ili naslijedi te kako se dobiva povlastica za gospodarski ribolov u kopnenim vodama. Tu je i stručno osposobljavanje za gospodarski ribolov na moru.",
   "coverage": {
     "status": "PARTIAL",
@@ -31,6 +31,13 @@
         "tool": "CLAUDE",
         "model": "claude-sonnet-5-6",
         "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
       }
     ]
@@ -310,6 +317,50 @@
             "checkedOn": "2026-12-26",
             "method": "BROWSER"
           }
+        }
+      ]
+    },
+    {
+      "id": "hr-portal-eu-ribarstvo",
+      "generatorId": "claude-regions-2026-12-27",
+      "name": "EU Ribarstvo",
+      "metaTitle": "Hrvatska: portal EU Ribarstvo",
+      "metaDescription": "Službeni portal Uprave ribarstva o Programu za ribarstvo i akvakulturu: mjere, pravilnici i natječaji.",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministarstvo poljoprivrede, šumarstva i ribarstva, Uprava ribarstva",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Portal Uprave ribarstva objavljuje Program za ribarstvo i akvakulturu, mjere, pravilnike i natječaje. Sredstva dolaze iz EFPRA-e.",
+      "whoCanUseIt": "Uvjete određuje pojedini natječaj.",
+      "howToAccess": "Na portalu otvorite mjere ili otvorene natječaje.",
+      "accessUrl": "https://euribarstvo.hr/",
+      "languages": ["hr"],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "EFPRA",
+          "sourceUrl": "https://euribarstvo.hr/o-programu/"
+        }
+      ],
+      "calls": [],
+      "sources": [
+        {
+          "url": "https://euribarstvo.hr/o-programu/",
+          "title": "O programu, EU Ribarstvo",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "koristi sredstva iz Europskog fonda za pomorstvo, ribarstvo i akvakulturu (EFPRA)",
+            "Program za ribarstvo i akvakulturu Republike Hrvatske za programsko razdoblje 2021."
+          ]
+        },
+        {
+          "url": "https://euribarstvo.hr/",
+          "title": "EU Ribarstvo, Uprava ribarstva",
+          "consultedOn": "2026-12-27",
+          "quotes": ["Otvoreni natječaji", "Ministarstvo poljoprivrede, šumarstva i ribarstva – Uprava ribarstva"]
         }
       ]
     }
