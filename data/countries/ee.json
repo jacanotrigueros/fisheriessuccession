@@ -304,6 +304,46 @@
         }
       ],
       "whoCanUseIt": "Toetust sai taotleda füüsilisest isikust ettevõtja või äriühing, kelle põhitegevusala on vesiviljelustoodete tootmine, samuti kalandusturu korraldamise seaduse § 12 alusel tunnustatud vesiviljelussektori tootjaorganisatsioon. Äriühingust taotleja pidi olema mikro-, väike- või keskmise suurusega ettevõtja."
+    },
+    {
+      "generatorId": "claude-regions-2026-12-27",
+      "kind": "ADVICE",
+      "status": "ACTIVE",
+      "operatorType": "UNKNOWN",
+      "calls": [],
+      "id": "ee-kalanduse-teabekeskus",
+      "name": "Kalanduse teabekeskus",
+      "metaTitle": "Eesti: kalanduse teabekeskus",
+      "metaDescription": "Kalanduse teabekeskus jagab kalapüügi ja vesiviljeluse ettevõtjatele teavet ja nõuandeid ning korraldab koolitusi.",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Kalanduse teabekeskus",
+      "whatItOffers": "Teabekeskus kogub ja analüüsib valdkondlikke andmeid, korraldab koolitusi ja uuringuid ning levitab teavet, nõuandeid ja häid tavasid.",
+      "whoCanUseIt": "Kalapüügi, vesiviljeluse ning vee-elusressursside väärindamise valdkonnas tegutsevad ettevõtjad.",
+      "howToAccess": "Avage teabekeskuse leht.",
+      "accessUrl": "https://www.kalateave.ee/et/ktk/teabekeskusest",
+      "languages": ["et"],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "Euroopa Merendus-, Kalandus-, ja Vesiviljelusfondi",
+          "sourceUrl": "https://www.kalateave.ee/et/ktk/teabekeskusest"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.kalateave.ee/et/ktk/teabekeskusest",
+          "title": "Kalanduse teabekeskus",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "kalapüügi, vesiviljeluse ning vee-elusressursside väärindamise valdkonnas tegutsevate ettevõtjate teadmiste taseme tõstmisse",
+            "kogutakse ja analüüsitakse valdkondlikke andmeid, korraldatakse ja koordineeritakse valdkondliku majandustegevusega seotud koolitusi, uuringuid ja katseprojekte",
+            "levitatakse valdkondlikku teavet, nõuandeid ja häid tavasid",
+            "Euroopa Merendus-, Kalandus-, ja Vesiviljelusfondi rakenduskava 2021–2027"
+          ]
+        }
+      ]
     }
   ],
   "news": [],

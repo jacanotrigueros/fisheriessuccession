@@ -111,6 +111,17 @@
       "foundBy": "ee-vessel",
       "checkedOn": "2026-12-27",
       "resourceId": "ee-vesiviljeluse-investeeringutoetus-taastuvenergia"
+    },
+    {
+      "id": "lead-ee-kalanduse-teabekeskus",
+      "name": "Kalanduse teabekeskus",
+      "url": "https://www.kalateave.ee/et/ktk/teabekeskusest",
+      "kind": "ADVICE",
+      "status": "ADMITTED",
+      "reason": "Lisati kalanduse teabekeskus kui nõustamise kontaktpunkt.",
+      "foundBy": "ee-vessel",
+      "checkedOn": "2026-12-27",
+      "resourceId": "ee-kalanduse-teabekeskus"
     }
   ],
   "expectedInstruments": [
@@ -164,6 +175,11 @@
       "date": "2026-12-27",
       "by": "CLAUDE",
       "summary": "Lisatud PRIA vesiviljeluse taastuvenergia toetus koos suletud taotlusvooruga."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE",
+      "summary": "Lisati kalanduse teabekeskus kui nõustamise kontaktpunkt."
     }
   ]
 }

@@ -113,6 +113,17 @@
       "reason": "Ministrijas oficiālā lapa, izlasīta pārlūkā.",
       "checkedOn": "2026-12-26",
       "resourceId": "lv-programma-zivsaimniecibas-attistibai"
+    },
+    {
+      "id": "lead-lv-llkc-zivsaimniecibas-konsultacijas",
+      "name": "LLKC zivsaimniecības konsultācijas",
+      "url": "https://llkc.lv/zivsaimnieciba/konsultacijas/",
+      "kind": "ADVICE",
+      "status": "ADMITTED",
+      "reason": "Pievienotas LLKC zivsaimniecības konsultācijas.",
+      "foundBy": "lv-vessel",
+      "checkedOn": "2026-12-27",
+      "resourceId": "lv-llkc-zivsaimniecibas-konsultacijas"
     }
   ],
   "expectedInstruments": [
@@ -160,6 +171,11 @@
       "date": "2026-12-27",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Added to the skipper qualification record the two training providers listed for the basic course in the maritime administration list."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE",
+      "summary": "Pievienotas LLKC zivsaimniecības konsultācijas."
     }
   ]
 }
