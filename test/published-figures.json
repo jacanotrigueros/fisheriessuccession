@@ -81,6 +81,10 @@
     "visagino-zarasu-visagino-zrvvg-bivp-1|AID_PER_BENEFICIARY_MAX|70000|2026-01-20|https://zarasuzrvvg.lt/wp-content/uploads/2025/12/1-priedas.-Kvietimo-forma.pdf",
     "visagino-zarasu-visagino-zrvvg-bivp-1|BUDGET_TOTAL|140000|2026-01-20|https://zarasuzrvvg.lt/wp-content/uploads/2025/12/1-priedas.-Kvietimo-forma.pdf"
   ],
+  "regions/lt/zarasu-rajonas.json": [
+    "zarasu-rajonas-zarasu-visagino-zrvvg-bivp-1|AID_PER_BENEFICIARY_MAX|70000|2026-01-20|https://zarasuzrvvg.lt/wp-content/uploads/2025/12/1-priedas.-Kvietimo-forma.pdf",
+    "zarasu-rajonas-zarasu-visagino-zrvvg-bivp-1|BUDGET_TOTAL|140000|2026-01-20|https://zarasuzrvvg.lt/wp-content/uploads/2025/12/1-priedas.-Kvietimo-forma.pdf"
+  ],
   "regions/lv/limbazu.json": [
     "lv-limbazu-jurkante-piekrastes-uznemumi|BUDGET_TOTAL|954125.81|2026-12-27|https://www.lad.gov.lv/lv/media/17657/download"
   ],
