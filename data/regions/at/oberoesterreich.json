@@ -4,15 +4,23 @@
   "country": "AT",
   "region": "oberoesterreich",
   "officialName": "Oberösterreich",
-  "published": "2026-12-05",
-  "summary": "Hier finden Sie den Landeszuschuss für Fischteiche und Hälterbecken sowie die Angebote des Bundes und der EU.",
+  "published": "2026-12-27",
+  "summary": "Änderungen eines Fischereirechts zum Fischereibuch anzeigen, dazu der Landeszuschuss für Fischteiche und die EMFAF-Förderung für Aquakultur.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Am 5. Dezember 2026 wurde die Förderseite „Bäuerliche Fischproduktion“ des Landes geprüft. Weitere Landesquellen sind noch nicht ausgewertet.",
+    "note": "Geprüft wurden die Landesseiten zum Fischereibuch, zur bäuerlichen Fischproduktion und zur EMFAF-Maßnahme M 4. Ein Verfahren zur Übernahme einer Fischzucht wurde nicht gefunden.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://www.land-oberoesterreich.gv.at/14496.htm"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.land-oberoesterreich.gv.at/19756.htm"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.land-oberoesterreich.gv.at/291054.htm"
       }
     ]
   },
@@ -25,6 +33,13 @@
         "tool": "CLAUDE",
         "model": "Claude Opus 5.5",
         "processedAt": "2026-12-05",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
       }
     ]
@@ -66,6 +81,74 @@
             "Die Antragstellung hat im Nachhinein zu erfolgen",
             "sämtliche notwendigen Bewilligungen müssen vorliegen",
             "über einen Zeitraum von mindestens fünf Jahren"
+          ]
+        }
+      ]
+    },
+    {
+      "generatorId": "claude-regions-2026-12-27",
+      "id": "oberoesterreich-fischereibuch-aenderungsanzeige",
+      "name": "Oberösterreich: Änderungen eines Fischereirechts zum Fischereibuch anzeigen",
+      "metaTitle": "Oberösterreich: Fischereirecht vererbt oder verkauft",
+      "metaDescription": "Verkauf, Schenkung oder Vererbung eines Fischereirechts ist binnen vier Wochen der Bezirksverwaltungsbehörde anzuzeigen.",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Bezirksverwaltungsbehörden in Oberösterreich",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Das Fischereibuch ist ein öffentliches Verzeichnis von Fischwässern, Fischereirechten und Berechtigten. Änderungen wie Verpachtung, Verkauf, Schenkung oder Vererbung, die Eintragungen betreffen, sind dort zur Berichtigung anzuzeigen.",
+      "whoCanUseIt": "Eigentümerinnen und Eigentümer eines Fischereirechts. Die Seite betrifft Fischereirechte an Gewässern und regelt nicht die Übernahme einer Fischzucht.",
+      "howToAccess": "Die Änderung binnen vier Wochen mit den Beweismitteln bei der Bezirksverwaltungsbehörde anzeigen, in deren Sprengel das Gewässer liegt.",
+      "accessUrl": "https://www.land-oberoesterreich.gv.at/19756.htm",
+      "languages": ["de"],
+      "sources": [
+        {
+          "url": "https://www.land-oberoesterreich.gv.at/19756.htm",
+          "title": "Fischereibuch, Land Oberösterreich",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Die Fischereiberechtigten (Eigentümerinnen und Eigentümer eines Fischereirechts) haben ihre Rechte sowie alle Änderungen (Verpachtung, Verkauf, Schenkung, Vererbung etc.), die Eintragungen ins Fischereibuch betreffen, binnen vier Wochen der Bezirksverwaltungsbehörde unter Vorlage der bezüglichen Beweismittel zur Änderung der Eintragungen anzuzeigen.",
+            "Es wird von jener Bezirksverwaltungsbehörde geführt, in deren Sprengel das Fischwasser (Gewässer) gelegen ist, und ist öffentlich."
+          ]
+        }
+      ]
+    },
+    {
+      "generatorId": "claude-regions-2026-12-27",
+      "id": "oberoesterreich-emfaf-aquakultur-m4",
+      "name": "Oberösterreich: EMFAF-Investitionen und Innovationen in der Aquakultur (M 4)",
+      "metaTitle": "Oberösterreich: EMFAF-Förderung Aquakultur",
+      "metaDescription": "Das Land beschreibt die EMFAF-Förderung für neue, erweiterte oder modernisierte Aquakulturanlagen in Österreich.",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Land Oberösterreich",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Förderung produktiver Investitionen in die Aquakultur, etwa die Neuerrichtung, Erweiterung oder Modernisierung bestehender Anlagen, nach der Sonderrichtlinie zum EMFAF-Programm Österreich.",
+      "whoCanUseIt": "Natürliche Personen, bestimmte juristische Personen und Personengesellschaften sowie deren Zusammenschlüsse mit Niederlassung in Österreich, nach den Bedingungen der Sonderrichtlinie. Die Seite ist keine Zusage.",
+      "howToAccess": "Die Seite des Landes und die beigefügte Sonderrichtlinie lesen; Stichtage der Auswahl vor einem Antrag prüfen.",
+      "accessUrl": "https://www.land-oberoesterreich.gv.at/291054.htm",
+      "languages": ["de"],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "Europäischen Meeres-, Fischerei- und Aquakulturfonds",
+          "sourceUrl": "https://www.land-oberoesterreich.gv.at/291054.htm"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.land-oberoesterreich.gv.at/291054.htm",
+          "title": "EMFAF 2021-2027 Investitionen und Innovationen in der Aquakultur - M 4, Land Oberösterreich",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Im Rahmen des Europäischen Meeres-, Fischerei- und Aquakulturfonds besteht die Möglichkeit im Bereich der Investitionen und Innovationen in der Aquakultur Projekte zu fördern.",
+            "Produktive Investitionen in die Aquakultur wie z. B. Neuerrichtung bzw. Erweiterung und/oder Modernisierung bestehender Aquakulturanlagen",
+            "mit Niederlassung in Österreich"
           ]
         }
       ]
