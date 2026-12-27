@@ -6,7 +6,9 @@
   },
   "language": "cs",
   "updatedOn": "2026-12-27",
-  "context": ["Sportovní rybolov je mimo rozsah."],
+  "context": [
+    "Sportovní rybolov je mimo rozsah."
+  ],
   "portals": [
     {
       "name": "Ministerstvo zemědělství",
@@ -19,22 +21,33 @@
     {
       "id": "cz-vessel",
       "query": "Česko převod povolení výkonu rybářského práva rybník",
-      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+      "kinds": [
+        "POLICY",
+        "SUCCESSION_SERVICE"
+      ]
     },
     {
       "id": "cz-aquaculture",
       "query": "Česko koupě rybníka akvakultura chovatel",
-      "kinds": ["POLICY", "ADVICE"]
+      "kinds": [
+        "POLICY",
+        "ADVICE"
+      ]
     },
     {
       "id": "cz-support",
       "query": "Česko dotace začínající rybníkář",
-      "kinds": ["FINANCIAL_SUPPORT"]
+      "kinds": [
+        "FINANCIAL_SUPPORT"
+      ]
     },
     {
       "id": "cz-training",
       "query": "Česko rybářství školení poradenství",
-      "kinds": ["TRAINING", "ADVICE"]
+      "kinds": [
+        "TRAINING",
+        "ADVICE"
+      ]
     }
   ],
   "leads": [
@@ -111,6 +124,16 @@
       "foundBy": "cz-vessel",
       "checkedOn": "2026-12-27",
       "resourceId": "cz-portal-op-rybarstvi"
+    },
+    {
+      "id": "cz-registrace-zarizeni-akvakultury-lead",
+      "name": "Schválení nebo registrace zařízení akvakultury (veterinární správa)",
+      "url": "https://portal.gov.cz/sluzby-vs/S11492",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Stránka popisuje veterinární schválení nebo registraci zařízení akvakultury; o převodu ani dědění se nezmiňuje.",
+      "checkedOn": "2026-12-27",
+      "resourceId": "cz-registrace-zarizeni-akvakultury"
     }
   ],
   "expectedInstruments": [
@@ -118,19 +141,25 @@
       "id": "cz-expected-1",
       "name": "Dědění",
       "lookFor": "Pravidlo pro povolení při dědění nebo převodu podniku.",
-      "kinds": ["POLICY"]
+      "kinds": [
+        "POLICY"
+      ]
     },
     {
       "id": "cz-expected-2",
       "name": "Veterinární registrace",
       "lookFor": "Registrace chovu ryb a její převod na nového chovatele.",
-      "kinds": ["POLICY"]
+      "kinds": [
+        "POLICY"
+      ]
     },
     {
       "id": "cz-expected-3",
       "name": "Vzdělávání",
       "lookFor": "Odborné vzdělávání pro rybníkáře.",
-      "kinds": ["TRAINING"]
+      "kinds": [
+        "TRAINING"
+      ]
     }
   ],
   "log": [
@@ -158,6 +187,11 @@
       "date": "2026-12-27",
       "by": "CLAUDE",
       "summary": "Doplněna oficiální stránka Operačního programu Rybářství."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "27. 12. 2026: přečtena stránka portal.gov.cz o schválení nebo registraci zařízení akvakultury a přidán celostátní záznam."
     }
   ]
 }

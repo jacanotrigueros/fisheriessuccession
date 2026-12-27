@@ -47,6 +47,13 @@
         "model": "claude-sonnet-5-6",
         "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27b",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "2.1.0"
       }
     ]
   },
@@ -68,7 +75,9 @@
       "whoCanUseIt": "Okruh oprávněných žadatelů stanoví zákon; podmínky je třeba ověřit podle druhu rybářského revíru.",
       "howToAccess": "Výkon rybářského práva povoluje příslušný rybářský orgán. U něj si ověřte náležitosti žádosti.",
       "accessUrl": "https://e-sbirka.gov.cz/sb/2004/99",
-      "languages": ["cs"],
+      "languages": [
+        "cs"
+      ],
       "calls": [],
       "notes": "Koupě rybníka nebo pozemku sama povolení nepřevádí. Přechod povolení na právního nástupce zákon v přečtených ustanoveních výslovně neupravuje.",
       "sources": [
@@ -102,7 +111,9 @@
       "whoCanUseIt": "Vlastníci rybníků a zvláštních rybochovných zařízení a jejich nájemci s písemnou nájemní smlouvou uzavřenou s vlastníkem za účelem rybníkářství.",
       "howToAccess": "Při převzetí cizího rybníka uzavřete s vlastníkem písemnou nájemní smlouvu za účelem rybníkářství.",
       "accessUrl": "https://e-sbirka.gov.cz/sb/2004/99",
-      "languages": ["cs"],
+      "languages": [
+        "cs"
+      ],
       "calls": [],
       "notes": "Jiné předpisy, například veterinární nebo vodoprávní, nebyly zkoumány.",
       "sources": [
@@ -134,7 +145,9 @@
       "whoCanUseIt": "Podpora je určena také novým chovatelům ryb. Není určena pro obce, svazky obcí a kraje.",
       "howToAccess": "Podmínky a termíny stanoví pravidla jednotlivých výzev; zkontrolujte na stránce ministerstva, zda je výzva otevřená.",
       "accessUrl": "https://mze.gov.cz/public/portal/mze/dotace/operacni-program-rybarstvi-na-obdobi-2021-2027/aktivity/x2-1-2-investice-do-akvakultury",
-      "languages": ["cs"],
+      "languages": [
+        "cs"
+      ],
       "calls": [],
       "notes": "Uvedení aktivity neznamená, že je právě otevřena výzva.",
       "sources": [
@@ -160,8 +173,12 @@
         }
       ],
       "instrumentType": "GRANT",
-      "purposes": ["INVESTMENT"],
-      "targetProfiles": ["NEW_ENTRANT"],
+      "purposes": [
+        "INVESTMENT"
+      ],
+      "targetProfiles": [
+        "NEW_ENTRANT"
+      ],
       "implements": [
         {
           "resourceId": "eu-emfaf",
@@ -218,7 +235,9 @@
       "whatItOffers": "Stránka ministerstva shrnuje Operační program Rybářství, jeho aktivity, harmonogram výzev a formuláře. Program čerpá z fondu ENRAF a je zaměřen na sladkovodní akvakulturu.",
       "howToAccess": "Na stránce otevřete aktivity a harmonogram výzev.",
       "accessUrl": "https://mze.gov.cz/public/portal/mze/dotace/operacni-program-rybarstvi-na-obdobi-2021-2027",
-      "languages": ["cs"],
+      "languages": [
+        "cs"
+      ],
       "implements": [
         {
           "resourceId": "eu-emfaf",
@@ -241,6 +260,44 @@
           ]
         }
       ]
+    },
+    {
+      "id": "cz-registrace-zarizeni-akvakultury",
+      "name": "Schválení nebo registrace zařízení akvakultury (veterinární správa)",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Státní veterinární správa (krajské veterinární správy)",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Provozovatel zařízení akvakultury nebo skupiny zařízení musí požádat krajskou veterinární správu o schválení nebo registraci před zahájením činnosti. Správní poplatek je 200 Kč.",
+      "whoCanUseIt": "Provozovatelé zařízení akvakultury nebo skupiny zařízení akvakultury.",
+      "howToAccess": "Žádost se podává Státní veterinární správě přes klientský portál nebo datovou schránkou.",
+      "accessUrl": "https://portal.gov.cz/sluzby-vs/S11492",
+      "languages": [
+        "cs"
+      ],
+      "calls": [],
+      "notes": "Stránka neříká, zda registrace přechází při převodu nebo dědění zařízení. Nástupce se má zeptat krajské veterinární správy.",
+      "sources": [
+        {
+          "url": "https://portal.gov.cz/sluzby-vs/S11492",
+          "title": "Žádost o schválení nebo registraci produkčního podniku akvakultury či rybochovného zařízení - gov.cz",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "žádost o schválení nebo registraci zařízení akvakultury nebo skupiny zařízení akvakultury krajské veterinární správě.",
+            "máte povinnost požádat krajskou veterinární správu o schválení nebo registraci.",
+            "před zahájením činnosti vašeho zařízení.",
+            "Správní poplatek ve výši 200 Kč"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ],
+      "generatorId": "claude-regions-2026-12-27b"
     }
   ],
   "news": [],

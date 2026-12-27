@@ -2957,6 +2957,31 @@
         "extract": "UNKNOWN"
       },
       "quote": "Svi sadržaji objavljeni na ovim internetskim stranicama zaštićeni su autorskim pravom i mogu se koristiti samo pod uvjetima propisanim Zakonom."
+    },
+    {
+      "host": "portal.gov.cz",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://portal.gov.cz/sluzby-vs/S11492",
+      "readOn": "2026-12-27",
+      "finding": "Footer names the Digital and Information Agency and Act 106/1999 on free access to information; no ban on quoting or linking seen.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      },
+      "quote": "Informace jsou poskytovány v souladu se zákonem č. 106/1999 Sb., o svobodném přístupu k informacím."
+    },
+    {
+      "host": "mendelu.cz",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://mendelu.cz/mapa-stranek/",
+      "readOn": "2026-12-27",
+      "finding": "The programme page footer carries no reuse condition; only accessibility, personal data and cookie links.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
