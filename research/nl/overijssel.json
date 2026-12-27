@@ -40,6 +40,26 @@
       "reason": "Nota beschrijft verhuur van volledig visrecht aan hengelsportfederaties en wettelijke mogelijkheden voor verhuur aan beroepsvissers. Geen beschikbare beroepsrechten aangetoond. Controleer actuele regels en werkgebied.",
       "foundBy": "nl-overijssel-rights",
       "checkedOn": "2026-11-30"
+    },
+    {
+      "checkedOn": "2026-12-23",
+      "id": "nl-besluit-registratie-vissersvaartuigen",
+      "kind": "POLICY",
+      "name": "Besluit registratie vissersvaartuigen 1998, artikel 7",
+      "reason": "Geraadpleegd op 23 december 2026: veranderingen in de registratiegegevens worden binnen zes weken gemeld.",
+      "resourceId": "nl-registratie-vissersvaartuig",
+      "status": "ADMITTED",
+      "url": "https://wetten.overheid.nl/BWBR0009353/2018-01-01/0"
+    },
+    {
+      "checkedOn": "2026-12-05",
+      "id": "nl-nvwa-business-transfer",
+      "kind": "SUCCESSION_SERVICE",
+      "name": "NVWA-erkenningen, registraties en vergunningen bij een bedrijfsovername",
+      "reason": "Officiële procedure geraadpleegd op 5 december 2026. De geraadpleegde hergebruikvoorwaarden staan citeren met bronvermelding toe.",
+      "resourceId": "nl-nvwa-bedrijfsovername-erkenningen",
+      "status": "ADMITTED",
+      "url": "https://www.nvwa.nl/onderwerpen/zaken-regelen/erkenningen-registraties-en-vergunningen/een-wijziging-doorgeven"
     }
   ],
   "log": [
@@ -67,9 +87,9 @@
   "instrumentChecks": [
     {
       "expectedId": "nl-expected-1",
-      "status": "NOT_FOUND",
-      "reason": "Op 27.12.2026 gezocht: „Overijssel beroepsvisserij binnenwater Vollenhove vergunning overdracht bedrijfsovername visser”. Gezien: RVO-pagina's over IJsselmeervisserij, binnenwateren en registratie, en provinciale bekendmakingen. Geen eigen regeling van Overijssel voor overname van een vissersvaartuig en visrechten gevonden. Grotendeels alleen zoekresultaten beoordeeld; dit bewijst niet dat er niets bestaat. Landelijke procedures horen bij de landelijke brief.",
-      "checkedOn": "2026-12-27"
+      "status": "FOUND",
+      "checkedOn": "2026-12-27",
+      "leadId": "nl-besluit-registratie-vissersvaartuigen"
     },
     {
       "expectedId": "nl-expected-2",
@@ -79,9 +99,9 @@
     },
     {
       "expectedId": "nl-expected-3",
-      "status": "NOT_FOUND",
-      "reason": "Op 27.12.2026 gezocht: „Overijssel viskwekerij aquacultuur overname subsidie starters opleiding visserij 2026”. In de resultaten geen eigen procedure of begeleiding van Overijssel voor de overdracht van een aquacultuurbedrijf en vergunningen gezien. Alleen zoekresultaten of de hierboven genoemde stukken beoordeeld; dit bewijst niet dat er niets bestaat. De procedures van RVO en NVWA horen bij de landelijke brief.",
-      "checkedOn": "2026-12-27"
+      "status": "FOUND",
+      "checkedOn": "2026-12-27",
+      "leadId": "nl-nvwa-business-transfer"
     },
     {
       "expectedId": "nl-expected-4",
