@@ -190,9 +190,9 @@
       },
       "operator": "Τμήμα Αλιείας και Θαλασσίων Ερευνών",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Στήριξη παραγωγικών επενδύσεων σε υφιστάμενες ή νέες μονάδες υδατοκαλλιέργειας. Η πρόσκληση είχε προϋπολογισμό €2.600.000 και ποσοστό χρηματοδότησης 60% για πολύ μικρές, μικρές και μεσαίες επιχειρήσεις. Δεν πρόκειται για ενίσχυση ειδικά για την ανάληψη μιας μονάδας.",
+      "whatItOffers": "Στήριξη παραγωγικών επενδύσεων σε υφιστάμενες ή νέες μονάδες υδατοκαλλιέργειας. Η πρόσκληση είχε προϋπολογισμό €2.600.000 και ποσοστό χρηματοδότησης 60% για πολύ μικρές, μικρές και μεσαίες επιχειρήσεις.",
       "whoCanUseIt": "Φυσικά ή νομικά πρόσωπα, ενώσεις, συνεταιρισμοί ή άλλοι οργανισμοί που ασκούν ή σκοπεύουν να ασκήσουν υδατοκαλλιέργεια εσωτερικών υδάτων ή θαλάσσια υδατοκαλλιέργεια, με τους όρους του Σχεδίου και του Οδηγού.",
-      "howToAccess": "Η πρόσκληση εμφανίζεται στις κλειστές: δεν μπορείτε να υποβάλετε αίτηση σε αυτήν. Οι ηλεκτρονικές αιτήσεις άνοιξαν τον Οκτώβριο του 2024. Ρωτήστε το Τμήμα Αλιείας και Θαλασσίων Ερευνών αν θα υπάρξει νέα πρόσκληση.",
+      "howToAccess": "Η 1η πρόσκληση έχει κλείσει. Οι αιτήσεις υποβάλλονταν ηλεκτρονικά από τις 31 Οκτωβρίου 2024 έως τις 31 Οκτωβρίου 2025. Για τυχόν νέα πρόσκληση, απευθυνθείτε στο Τμήμα Αλιείας και Θαλασσίων Ερευνών.",
       "accessUrl": "https://www.gov.cy/moa-dfmr-emfaf/en/documents/projects/calls-of-proposals/moa-dfmr-emfaf-closed/schedia-chorigion/moa-dfmr-emfaf-drasi-211-ayxisi-tis-paragogis-kai-eksygchronismos-ton-monadon/",
       "languages": ["en", "el"],
       "implements": [
@@ -208,8 +208,9 @@
           "name": "1η Πρόσκληση",
           "state": "CLOSED",
           "opens": "2024-10-31",
-          "sourceUrl": "https://www.gov.cy/moa-dfmr-emfaf/en/documents/projects/calls-of-proposals/moa-dfmr-emfaf-closed/schedia-chorigion/",
-          "consultedOn": "2026-12-27"
+          "sourceUrl": "https://www.gov.cy/moa-dfmr-emfaf/documents/erga-schedia/prokiryxeis/moa-dfmr-emfaf-kleistes/schedia-chorigion/moa-dfmr-emfaf-drasi-211-ayxisi-tis-paragogis-kai-eksygchronismos-ton-monadon/",
+          "consultedOn": "2026-12-27",
+          "closes": "2025-10-31"
         }
       ],
       "sources": [
@@ -223,7 +224,8 @@
             "The total budget of the Call amounts to €2,600,000.",
             "70% is financed by the European Maritime, Fisheries and Aquaculture Fund (EMFAF)",
             "The funding rate is 60% (public expenditure) for micro, small and medium-sized enterprises",
-            "Applications may be submitted electronically from Thursday, 31 October 2024"
+            "Applications may be submitted electronically from Thursday, 31 October 2024",
+            "increasing the production of existing aquaculture facilities"
           ]
         },
         {
@@ -233,6 +235,12 @@
           "quotes": [
             "ACTION 2.1.1 – Increasing Production and Modernising Aquaculture Facilities “Grant Scheme for Investments in the Aquaculture Sector”"
           ]
+        },
+        {
+          "url": "https://www.gov.cy/moa-dfmr-emfaf/documents/erga-schedia/prokiryxeis/moa-dfmr-emfaf-kleistes/schedia-chorigion/moa-dfmr-emfaf-drasi-211-ayxisi-tis-paragogis-kai-eksygchronismos-ton-monadon/",
+          "title": "ΔΡΑΣΗ 2.1.1 – Σχέδιο Χορηγιών για επενδύσεις στην υδατοκαλλιέργεια, gov.cy",
+          "consultedOn": "2026-12-27",
+          "quotes": ["από την Πέμπτη 31 Οκτωβρίου 2024 μέχρι την Παρασκευή 31 Οκτωβρίου 2025"]
         }
       ]
     }

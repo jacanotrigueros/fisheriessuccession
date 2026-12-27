@@ -268,7 +268,7 @@
       },
       "operator": "MADR – DGP AM POPAM",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Sprijin pentru investiții în acvacultură: intensitate publică de până la 60% pentru IMM-uri și până la 75% pentru operațiuni inovatoare și organizații de producători; valoare eligibilă pe cerere între 5.000 și 6.000.000 de euro. Nu este un sprijin pentru preluarea unei ferme.",
+      "whatItOffers": "Sprijin pentru investiții în acvacultură: intensitate publică de până la 60% pentru IMM-uri și până la 75% pentru operațiuni inovatoare și organizații de producători; valoare eligibilă pe cerere între 5.000 și 6.000.000 de euro.",
       "whoCanUseIt": "Întreprinderi și organizații care practică acvacultura (cod CAEN 0321 sau 0322), în condițiile ghidului solicitantului. O singură cerere pe solicitant.",
       "howToAccess": "Cererile se depun online, în MySMIS2021, între 8 decembrie 2026, ora 17:00, și 31 ianuarie 2027, ora 17:00 (ora României). Citiți ghidul solicitantului înainte.",
       "accessUrl": "https://www.ampeste.ro/pap-2021-2027/apeluri/2-1-1-apel-4",
@@ -306,7 +306,8 @@
             "(5.000 – 6.000.000 euro)",
             "una singură",
             "online, în MySMIS2021",
-            "Programul pentru Acvacultură și Pescuit 2021-2027 este cofinanțat de Uniunea Europeană prin FEAMPA."
+            "Programul pentru Acvacultură și Pescuit 2021-2027 este cofinanțat de Uniunea Europeană prin FEAMPA.",
+            "ora României"
           ]
         }
       ]
