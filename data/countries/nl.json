@@ -711,6 +711,38 @@
           ]
         }
       ]
+    },
+    {
+      "generatorId": "claude-regions-2026-12-27",
+      "kind": "ADVICE",
+      "status": "ACTIVE",
+      "operatorType": "PUBLIC",
+      "calls": [],
+      "id": "nl-rvo-contact-visserij-aquacultuur",
+      "name": "Contact over visserij en aquacultuur",
+      "metaTitle": "Nederland: vragen over visserij en aquacultuur",
+      "metaDescription": "RVO heeft contactpunten voor vragen over registratie, vergunning of subsidie voor de visserij.",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Rijksdienst voor Ondernemend Nederland",
+      "whatItOffers": "Afdelingen van RVO beantwoorden vragen over registratie, vergunningen, ontheffingen en over Europese en nationale subsidies.",
+      "howToAccess": "Open de pagina en kies het contactpunt dat bij uw vraag past.",
+      "accessUrl": "https://www.rvo.nl/onderwerpen/contact-visserij-aquacultuur",
+      "languages": ["nl"],
+      "sources": [
+        {
+          "url": "https://www.rvo.nl/onderwerpen/contact-visserij-aquacultuur",
+          "title": "Contact over visserij en aquacultuur, RVO",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Heeft u vragen over uw registratie, vergunning of subsidie voor de visserij?",
+            "We hebben verschillende afdelingen die hiervoor werken.",
+            "Heeft u vragen over vergunningen, ontheffingen of uw registratie?",
+            "Heeft u vragen over Europese en nationale subsidies?"
+          ]
+        }
+      ]
     }
   ],
   "news": [],

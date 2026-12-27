@@ -2885,6 +2885,18 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "anetel.com",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://www.anetel.com/page.php?id=7&lng=GR",
+      "readOn": "2026-12-27",
+      "finding": "The terms allow personal, non-commercial use only and require prior written permission to republish website content.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
