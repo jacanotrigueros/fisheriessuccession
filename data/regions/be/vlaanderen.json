@@ -163,6 +163,38 @@
           ]
         }
       ]
+    },
+    {
+      "id": "be-aquacultuur-omgevingsvergunning",
+      "generatorId": "claude-regions-2026-12-27",
+      "name": "Omgevingsvergunning voor aquacultuur",
+      "metaTitle": "Vlaanderen: omgevingsvergunning en aquacultuur",
+      "metaDescription": "Aquacultuurbedrijven in Vlaanderen vallen onder de milieu- en ruimtelijke wetgeving; de omgevingsvergunning loopt via het omgevingsloket.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Departement Omgeving",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Aquacultuurbedrijven zijn onderworpen aan de milieu-, water-, mest- en natuurwetgeving en aan de regels voor ruimtelijke ordening. De bouw- en milieuvergunning zijn samengevoegd tot de omgevingsvergunning. De pagina zegt niet hoe een vergunning bij overname overgaat.",
+      "howToAccess": "Een omgevingsdossier wordt ingediend en opgevolgd via het omgevingsloket.",
+      "accessUrl": "https://www.aquacultuurvlaanderen.be/nl/wettelijk-en-institutioneel-kader",
+      "languages": ["nl"],
+      "calls": [],
+      "sources": [
+        {
+          "url": "https://www.aquacultuurvlaanderen.be/nl/wettelijk-en-institutioneel-kader",
+          "title": "Wettelijk en institutioneel kader, Aquacultuur Vlaanderen",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "ook aquacultuurbedrijven onderworpen aan de milieu-, water-, mest- en natuurwetgeving en de wetgeving inzake ruimtelijke ordening",
+            "de bouwvergunning en milieuvergunning samengevoegd tot de ‘omgevingsvergunning’",
+            "een omgevingsdossier kan worden ingediend, opgevolgd en behandeld via één centraal loket, het omgevingsloket",
+            "In Vlaanderen is het Departement Omgeving bevoegd voor deze materie."
+          ]
+        }
+      ]
     }
   ],
   "news": [],

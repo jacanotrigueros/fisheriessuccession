@@ -73,6 +73,17 @@
       "foundBy": "be-vlaanderen-vessel",
       "checkedOn": "2026-12-27",
       "resourceId": "be-infoloket-aquacultuur"
+    },
+    {
+      "id": "lead-be-aquacultuur-omgevingsvergunning",
+      "name": "Omgevingsvergunning voor aquacultuur",
+      "url": "https://www.aquacultuurvlaanderen.be/nl/wettelijk-en-institutioneel-kader",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "De pagina beschrijft de vergunningsregels voor aquacultuur in Vlaanderen.",
+      "foundBy": "be-vlaanderen-vessel",
+      "checkedOn": "2026-12-27",
+      "resourceId": "be-aquacultuur-omgevingsvergunning"
     }
   ],
   "log": [
@@ -85,6 +96,20 @@
       "date": "2026-12-27",
       "by": "CLAUDE",
       "summary": "Het infoloket aquacultuur is toegevoegd als aanspreekpunt voor advies."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "be-expected-2",
+      "status": "FOUND",
+      "leadId": "lead-be-aquacultuur-omgevingsvergunning",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "be-expected-3",
+      "status": "NOT_APPLICABLE",
+      "reason": "Deze verwachting betreft Waalse regels en steun, niet Vlaanderen.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }
