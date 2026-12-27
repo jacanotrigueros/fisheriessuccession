@@ -43,8 +43,8 @@
       "operator": "Pietvakarių Lietuvos žuvininkystės regiono vietos veiklos grupė",
       "metaTitle": "Alytaus r.: žuvininkystės parama, kvietimas Nr. 16",
       "metaDescription": "Parama žuvininkystės verslui (Alytaus rajono savivaldybė): Pietvakarių ŽVVG kvietimas Nr. 16, paraiškos iki 2027-01-08.",
-      "whatItOffers": "Dotacija vietos projektams, kurie papildo ar įvairina žuvininkystės veiklą: be kita ko, produktyvioms investicijoms į akvakultūrą ir akvakultūros ūkiams modernizuoti, taip pat naujiems tvenkiniams kasti. Tai nėra vien jauniems žmonėms skirta parama. Naudotų prekių ir nekilnojamojo turto įsigijimo išlaidos nefinansuojamos. Finansuojama iki 50 % tinkamų finansuoti privataus verslo projekto išlaidų; iki 75 % – žuvininkystės verslui plėtoti ar pradėti skirtam projektui, jei įrodoma, kad jis inovatyvus vietos lygiu.",
-      "whoCanUseIt": "Labai mažos, mažos ir vidutinės įmonės, įregistravusios ir vykdančios žuvininkystės veiklą ŽVVG teritorijoje, ir fiziniai asmenys, ne jaunesni nei 18 metų. Teritorija apima Alytaus, Kazlų Rūdos, Lazdijų ir Prienų rajono savivaldybes. Projektas įgyvendinamas šioje teritorijoje; juo turi būti sukurta viena darbo vieta ir išsaugota viena darbo vieta. Kitas sąlygas nustato finansavimo sąlygų aprašas; ar pareiškėjas tinka, sprendžiama vertinant paraišką.",
+      "whatItOffers": "Dotacija vietos projektams, kurie papildo ar įvairina žuvininkystės veiklą: be kita ko, produktyvioms investicijoms į akvakultūrą ir akvakultūros ūkiams modernizuoti, taip pat naujiems tvenkiniams kasti. Tai nėra vien jauniems žmonėms skirta parama. Naudotų prekių ir nekilnojamojo turto įsigijimo išlaidos nefinansuojamos. Finansuojama iki 50 % tinkamų finansuoti privataus verslo projekto išlaidų; iki 75 % – žuvininkystės verslui plėtoti ar pradėti skirtam projektui, jei pareiškėjas įrodo, kad projektas inovatyvus vietos lygiu; be to, visuomenei turi būti suteikta galimybė susipažinti su projekto veiksmais ir rezultatais.",
+      "whoCanUseIt": "Labai mažos, mažos ir vidutinės įmonės, įregistravusios ir vykdančios žuvininkystės veiklą ŽVVG teritorijoje, ir fiziniai asmenys, ne jaunesni nei 18 metų. Fizinio asmens projektas pagal finansavimo sąlygų aprašą laikomas privataus žuvininkystės verslo projektu, kai paraiškos pateikimo dieną arba projekto įgyvendinimo metu asmuo veikia pagal verslo liudijimą arba individualios veiklos pažymą, leidžiančią užsiimti žuvininkystės verslu. Teritorija apima Alytaus, Kazlų Rūdos, Lazdijų ir Prienų rajono savivaldybes. Projektas įgyvendinamas šioje teritorijoje; juo turi būti sukurta viena darbo vieta ir išsaugota viena darbo vieta. Kitas sąlygas nustato finansavimo sąlygų aprašas; ar pareiškėjas tinka, sprendžiama vertinant paraišką.",
       "howToAccess": "Vietos projekto paraiška teikiama per ŽŪMIS (https://zumis.lt) pranešimų siuntimo funkcionalumu iki 2027-01-08 17.00 val. Dėl paraiškos pildymo pareiškėjus konsultuoja VVG darbuotojai.",
       "contactPoints": [
         {
@@ -145,7 +145,10 @@
             "Projektu sukuriama viena darbo vieta ir išsaugota viena darbo vieta.",
             "Naujų tvenkinių kasimo darbai",
             "nekilnojamojo turto įsigijimo išlaidos;",
-            "naudotų prekių įsigijimo išlaidos;"
+            "naudotų prekių įsigijimo išlaidos;",
+            "veikiančių pagal verslo liudijimą arba individualios veiklos pažymą, leidžiančią užsiimti žuvininkystės verslu.",
+            "vietos projekto paraiškos pateikimo dieną arba vietos projekto įgyvendinimo metu",
+            "Visuomenei turi būti suteikiama galimybė susipažinti su vietos projekto veiksmais ir rezultatais."
           ],
           "verification": {
             "checkedOn": "2026-12-27",
