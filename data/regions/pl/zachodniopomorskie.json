@@ -4,12 +4,17 @@
   "country": "PL",
   "region": "zachodniopomorskie",
   "officialName": "Zachodniopomorskie",
-  "published": "2026-12-05",
-  "summary": "Ta edycja nie zawiera zasobów rybackich ani akwakulturowych właściwych dla tego województwa. Poniżej znajdziesz zasoby krajowe i unijne.",
+  "published": "2026-12-27",
+  "summary": "Zachodniopomorski Uniwersytet Technologiczny w Szczecinie ma w ofercie studia na kierunku Ichtiologia i akwakultura.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Przegląd źródeł dotyczących tego województwa pozostaje do wykonania.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Dla tego zapisu przeczytano informator uczelni; pozostałe źródła województwa nie zostały w pełni sprawdzone.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.zut.edu.pl/fileadmin/pliki/informator/INFORMATOR_2027_2028_OFERTA_ZUT_resize.pdf"
+      }
+    ]
   },
   "metadata": {
     "language": "pl",
@@ -20,10 +25,60 @@
         "tool": "OTHER",
         "model": "Territorial catalogue",
         "promptVersion": "1.0.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27b",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "2.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "id": "zachodniopomorskie-zut-ichtiologia",
+      "name": "Ichtiologia i akwakultura – studia I stopnia na ZUT w Szczecinie",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Zachodniopomorski Uniwersytet Technologiczny w Szczecinie, Wydział Nauk o Żywności i Rybactwa",
+      "operatorType": "UNKNOWN",
+      "whatItOffers": "Studia inżynierskie na kierunku Ichtiologia i akwakultura, 7 semestrów, z zajęciami w terenowej stacji doświadczalnej. Informator na rok akademicki 2027/2028 obejmuje ten kierunek.",
+      "whoCanUseIt": "Kandydaci na studia I stopnia; podstawą przyjęcia jest świadectwo dojrzałości lub dokument równoważny wymieniony w informatorze.",
+      "howToAccess": "Rejestracja w systemie IRK uczelni. Dla pozostałych kierunków studiów stacjonarnych, do których należy ten kierunek, informator podaje termin 17.05-13.07.2027.",
+      "accessUrl": "https://www.zut.edu.pl/fileadmin/pliki/informator/INFORMATOR_2027_2028_OFERTA_ZUT_resize.pdf",
+      "languages": [
+        "pl"
+      ],
+      "calls": [],
+      "notes": "Są to studia, a nie doradztwo dla nowych przedsiębiorców. Dyplom nie daje zezwolenia połowowego ani uprawnienia do prowadzenia gospodarstwa rybackiego.",
+      "sources": [
+        {
+          "url": "https://www.zut.edu.pl/fileadmin/pliki/informator/INFORMATOR_2027_2028_OFERTA_ZUT_resize.pdf",
+          "title": "Informator ZUT: oferta edukacyjna na rok akademicki 2027/2028",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Oferta edukacyjna na rok akademicki 2027/2028",
+            "Ichtiologia i akwakultura",
+            "Nauk o Żywności",
+            "7 semestrów",
+            "zajęciach praktycznych w terenowej stacji",
+            "projektować obiekty hodowlane i prowadzić rozród ryb.",
+            "świadectwa dojrzałości",
+            "17.05-13.07.2027"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ],
+      "generatorId": "claude-regions-2026-12-27b"
+    }
+  ],
   "news": [],
   "limitations": []
 }
