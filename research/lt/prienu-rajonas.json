@@ -49,6 +49,17 @@
       "reason": "Kvietimas, sąlygų aprašas ir strategijos teritorija perskaityti naršyklėje.",
       "foundBy": "lt-prienu-rajonas-support",
       "checkedOn": "2026-12-27"
+    },
+    {
+      "id": "lt-vidaus-vandenu-zvejybos-kvotos-perleidimas-saltinis",
+      "name": "Žvejybos kvotos perleidimas vidaus vandenyse",
+      "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.104591/asr",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Šalies įrašas, galiojantis ir šioje savivaldybėje.",
+      "foundBy": "lt-prienu-rajonas-inland",
+      "checkedOn": "2026-12-27",
+      "resourceId": "lt-vidaus-vandenu-zvejybos-kvotos-perleidimas"
     }
   ],
   "log": [
@@ -66,13 +77,19 @@
       "date": "2026-12-27",
       "by": "CLAUDE (Claude Code)",
       "summary": "Naršyklėje perskaitytas Pietvakarių žuvininkystės VVG kvietimas Nr. 16; įtraukta parama. Strategija rodo, kad teritorija apima Alytaus, Kazlų Rūdos, Lazdijų ir Prienų rajono savivaldybes."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "lt-expected-1 susieta su šalies Žuvininkystės įstatymo įrašu dėl žvejybos kvotos perleidimo vidaus vandenyse."
     }
   ],
   "instrumentChecks": [
     {
       "expectedId": "lt-expected-1",
-      "status": "NOT_FOUND",
-      "reason": "2026-12-27 (Prienų rajonas) WebSearch užklausa: „Prienų rajonas verslinė žvejyba Kauno marios Nemunas akvakultūra žvejybos teisių perleidimas“. Matyti rezultatų pavadinimai ir nuorodos, puslapiai neatidaryti. Rezultatuose: e-seimas.lrs.lt teisės aktai ir lrv.lt dokumentai, zuv.lrv.lt dokumentai. Šiai teritorijai skirtos teisių ar kvotų perleidimo tvarkos nepastebėta.",
+      "status": "FOUND",
+      "leadId": "lt-vidaus-vandenu-zvejybos-kvotos-perleidimas-saltinis",
+      "reason": "Šalies įraše pateiktos Žuvininkystės įstatymo nuostatos, kada galima perleisti žvejybos kvotą vidaus vandenyse; jos galioja visoje Lietuvoje. Atskiras žemės ūkio ministro tvarkos aprašas neperskaitytas: e-seimas.lrs.lt parodė žmogaus patikrinimą, kuris nebuvo atliekamas.",
       "checkedOn": "2026-12-27"
     },
     {

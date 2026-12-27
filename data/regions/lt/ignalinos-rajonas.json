@@ -4,12 +4,17 @@
   "country": "LT",
   "region": "ignalinos-rajonas",
   "officialName": "Ignalinos rajono savivaldybė",
-  "published": "2026-12-22",
-  "summary": "Šios teritorijos šaltiniai dar neskaityti (Ignalinos rajono savivaldybė). Žiūrėkite Lietuvos šalies informaciją.",
+  "published": "2026-12-27",
+  "summary": "Ignalinos rajono savivaldybė: įrašyta Ignalinos rajono VVG parama (BIVP-1). Grafike numatytas 2027 m. kvietimas. Galioja ir nacionaliniai bei Europos ištekliai.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Šioje teritorijoje paieška neatlikta.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Perskaityta Ignalinos rajono VVG verslo priemonė ir jos kvietimai. Veiklos perėmimo konsultacijų šiai teritorijai nedokumentuota.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.irvvg.lt/Ignalinos-rajono-uvininkyst-s-pl-tros-strategija-2023-2029-m/"
+      }
+    ]
   },
   "metadata": {
     "language": "lt",
@@ -20,10 +25,135 @@
         "tool": "OTHER",
         "model": "Territorial catalogue",
         "promptVersion": "1.0.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "2.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "generatorId": "claude-regions-2026-12-27",
+      "status": "ACTIVE",
+      "operatorType": "NONPROFIT",
+      "id": "ignalinos-rajonas-ignalinos-zvvg-bivp-1",
+      "name": "Ignalinos rajono VVG: Mėlynojo turizmo paslaugų kūrimas ir plėtra (BIVP-1)",
+      "kind": "FINANCIAL_SUPPORT",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Ignalinos rajono vietos veiklos grupė",
+      "metaTitle": "Ignalinos r.: parama mėlynajam turizmui",
+      "metaDescription": "Ignalinos rajono savivaldybė: Ignalinos rajono VVG parama (BIVP-1), kvietimas 2027-07-12–2027-08-30 (planuojamas).",
+      "whatItOffers": "Ignalinos rajono žuvininkystės plėtros strategijos priemonė BIVP-1 – mėlynojo turizmo paslaugų kūrimas ir plėtra. Tai turizmo paslaugų verslo parama, o ne parama žvejybos ar akvakultūros veiklai perimti. Grafike numatytas 2027 m. kvietimas; lėšų likutis gali keistis.",
+      "whoCanUseIt": "Labai mažos, mažos ir vidutinės įmonės bei fiziniai asmenys. Kitas sąlygas nustato kvietimo sąlygų aprašas; ar pareiškėjas tinka, sprendžiama vertinant paraišką.",
+      "howToAccess": "Sekite grupės kvietimų grafikus ir kvietimų puslapius; informaciją teikia Ignalinos rajono vietos veiklos grupė.",
+      "accessUrl": "https://www.irvvg.lt/Ignalinos-rajono-uvininkyst-s-pl-tros-strategija-2023-2029-m/Kvietim-grafikai/",
+      "instrumentType": "GRANT",
+      "purposes": ["INVESTMENT"],
+      "languages": ["lt"],
+      "calls": [
+        {
+          "id": "2026-5",
+          "name": "Kvietimas Nr. IGNA-ŽVPS-5",
+          "state": "CLOSED",
+          "opens": "2026-02-09",
+          "closes": "2026-03-23",
+          "sourceUrl": "https://www.irvvg.lt/Ignalinos-rajono-uvininkyst-s-pl-tros-strategija-2023-2029-m/Kvietimas-Nr-5-M-lynasis-turizmas/",
+          "consultedOn": "2026-12-27"
+        },
+        {
+          "id": "2027",
+          "name": "2027 m. kvietimas: Mėlynojo turizmo paslaugų kūrimas ir plėtra",
+          "state": "UPCOMING",
+          "opens": "2027-07-12",
+          "closes": "2027-08-30",
+          "sourceUrl": "https://www.irvvg.lt/Ignalinos-rajono-uvininkyst-s-pl-tros-strategija-2023-2029-m/Kvietim-grafikai/",
+          "consultedOn": "2026-12-27",
+          "amounts": [
+            {
+              "measure": "BUDGET_TOTAL",
+              "label": "Grafike nurodyta kvietimo suma",
+              "value": 97819,
+              "unit": "EUR",
+              "asOf": "2026-12-15",
+              "sourceUrl": "https://www.irvvg.lt/Ignalinos-rajono-uvininkyst-s-pl-tros-strategija-2023-2029-m/Kvietim-grafikai/"
+            },
+            {
+              "measure": "AID_PER_BENEFICIARY_MAX",
+              "label": "Suma vienam projektui",
+              "value": 90000,
+              "unit": "EUR",
+              "asOf": "2026-12-15",
+              "sourceUrl": "https://www.irvvg.lt/Ignalinos-rajono-uvininkyst-s-pl-tros-strategija-2023-2029-m/Kvietim-grafikai/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.irvvg.lt/Ignalinos-rajono-uvininkyst-s-pl-tros-strategija-2023-2029-m/",
+          "title": "Ignalinos rajono žuvininkystės plėtros strategija 2023–2029 m.",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "1 priemonė „Mėlynojo turizmo paslaugų kūrimas ir plėtra“ (pelno)",
+            "Ignalinos rajono žuvininkystės plėtros strategijai 2023–2029 m. įgyvendinti skirta 600 807 Eur parama",
+            "vvg@ignalina.lt",
+            "0 620 81 580"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://www.irvvg.lt/Ignalinos-rajono-uvininkyst-s-pl-tros-strategija-2023-2029-m/Kvietimas-Nr-5-M-lynasis-turizmas/",
+          "title": "Kvietimas Nr. 5 (Mėlynasis turizmas)",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Kvietimas Nr. IGNA-ŽVPS-5 pagal priemonę „Mėlynojo turizmo paslaugų kūrimas ir plėtra“, kodas BIVP-1.",
+            "Galimi pareiškėjai – labai mažos, mažos ir vidutinės įmonės bei fiziniai asmenys.",
+            "Kvietimas teikti vietos projektų įgyvendinimo planus (PĮP) galiojo nuo 2026-02-09 0:00 val. iki 2026-03-23 24 val."
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://www.irvvg.lt/Ignalinos-rajono-uvininkyst-s-pl-tros-strategija-2023-2029-m/Kvietim-grafikai/",
+          "title": "Ignalinos rajono žuvininkystės strategijos kvietimų grafikai",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Mėlynojo turizmo paslaugų kūrimas ir plėtra 2027 m. liepos 12 d. – 2027 m. rugpjūčio 30 d. 97 819* 90 000",
+            "Lėšų likutis paskaičiuotas 2026-12-15 dienos situacijai ir metų eigoje gali didėti."
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ],
+      "contactPoints": [
+        {
+          "channel": "EMAIL",
+          "label": "Ignalinos rajono vietos veiklos grupė",
+          "value": "vvg@ignalina.lt",
+          "sourceUrl": "https://www.irvvg.lt/Ignalinos-rajono-uvininkyst-s-pl-tros-strategija-2023-2029-m/"
+        },
+        {
+          "channel": "PHONE",
+          "label": "Ignalinos rajono vietos veiklos grupė",
+          "value": "0 620 81 580",
+          "sourceUrl": "https://www.irvvg.lt/Ignalinos-rajono-uvininkyst-s-pl-tros-strategija-2023-2029-m/"
+        }
+      ]
+    }
+  ],
   "news": [],
   "limitations": []
 }

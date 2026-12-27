@@ -3292,6 +3292,110 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "klaipedosgrupe.lt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://klaipedosgrupe.lt/kvietimai/",
+      "readOn": "2026-12-27",
+      "finding": "No legal notice or terms page is linked on the site; its footer carries only \"Copyright © 2026\" and a privacy policy link. Records quote briefly, with attribution and a link.",
+      "route": "Short attributed quotes and a link; withdraw on request.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "vidmares.lt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://vidmares.lt/kvietimai-vykstantys/",
+      "readOn": "2026-12-27",
+      "finding": "No legal notice or terms page is linked on the site; its footer carries only the general line \"© 2018 Asociacija “Vidmarės” Visos teisės saugomos.\". Records quote briefly, with attribution and a link.",
+      "route": "Short attributed quotes and a link; withdraw on request.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "irvvg.lt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.irvvg.lt/Ignalinos-rajono-uvininkyst-s-pl-tros-strategija-2023-2029-m/",
+      "readOn": "2026-12-27",
+      "finding": "No legal notice or terms page is linked on the site; the pages read carry no rights line. Records quote briefly, with attribution and a link.",
+      "route": "Short attributed quotes and a link; withdraw on request.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "zuvejukrastas.lt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.zuvejukrastas.lt/kvietimai",
+      "readOn": "2026-12-27",
+      "finding": "No legal notice or terms page is linked on the site; its footer carries only \"© „Žuvėjų kraštas“, 2018-2026\" and a privacy policy link. Records quote briefly, with attribution and a link.",
+      "route": "Short attributed quotes and a link; withdraw on request.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "sventosioszrvvg.lt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.sventosioszrvvg.lt/kvietimas-teikti-vietos-projektus-nr-8-2/",
+      "readOn": "2026-12-27",
+      "finding": "No legal notice or terms page is linked on the site; its footer carries only the general copyright line of the association for 2026. Records quote briefly, with attribution and a link.",
+      "route": "Short attributed quotes and a link; withdraw on request.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "vlzvvg.lt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://vlzvvg.lt/?page_id=495",
+      "readOn": "2026-12-27",
+      "finding": "No legal notice or terms page is linked on the site; its footer carries only \"Copyright 2023\". Records quote briefly, with attribution and a link.",
+      "route": "Short attributed quotes and a link; withdraw on request.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "zarasuzrvvg.lt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://zarasuzrvvg.lt/iv-kvietimas/",
+      "readOn": "2026-12-27",
+      "finding": "No legal notice or terms page is linked on the site; its footer carries only the general copyright line of the group for 2026. Records quote briefly, with attribution and a link.",
+      "route": "Short attributed quotes and a link; withdraw on request.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "vilkauda.lt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://vilkauda.lt/kvietimas-nr-8-2/",
+      "readOn": "2026-12-27",
+      "finding": "No legal notice or terms page is linked on the site; its footer carries only the general line \"© 2021 VILKAUDA. Visos teisės saugomos\" and a privacy policy link. Records quote briefly, with attribution and a link.",
+      "route": "Short attributed quotes and a link; withdraw on request.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

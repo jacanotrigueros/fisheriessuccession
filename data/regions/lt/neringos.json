@@ -4,12 +4,17 @@
   "country": "LT",
   "region": "neringos",
   "officialName": "Neringos savivaldybė",
-  "published": "2026-12-22",
-  "summary": "Šios teritorijos šaltiniai dar neskaityti (Neringos savivaldybė). Žiūrėkite Lietuvos šalies informaciją.",
+  "published": "2026-12-27",
+  "summary": "Neringos savivaldybė: įrašyta VVG „Vidmarės“ parama (BIVP-1). Perskaityti kvietimai jau baigti. Galioja ir nacionaliniai bei Europos ištekliai.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Šioje teritorijoje paieška neatlikta.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Perskaityta VVG „Vidmarės“ verslo priemonė ir jos kvietimai. Veiklos perėmimo konsultacijų šiai teritorijai nedokumentuota.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://vidmares.lt/"
+      }
+    ]
   },
   "metadata": {
     "language": "lt",
@@ -20,10 +25,81 @@
         "tool": "OTHER",
         "model": "Territorial catalogue",
         "promptVersion": "1.0.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "2.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "generatorId": "claude-regions-2026-12-27",
+      "status": "ACTIVE",
+      "operatorType": "NONPROFIT",
+      "id": "neringos-vidmares-bivp-1",
+      "name": "VVG „Vidmarės“: Mėlynosios ekonomikos verslo kūrimasis ir plėtra (BIVP-1)",
+      "kind": "FINANCIAL_SUPPORT",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Neringos žuvininkystės regiono vietos veiklos grupė asociacija „Vidmarės“",
+      "metaTitle": "Neringa: parama mėlynosios ekonomikos verslui",
+      "metaDescription": "Neringos savivaldybė: VVG „Vidmarės“ parama (BIVP-1), kvietimas 2026-11-06–2026-12-21, baigtas.",
+      "whatItOffers": "VVG „Vidmarės“ priemonė BIVP-1 – skatinti verslo, grįsto mėlynosios ekonomikos elementais, kūrimąsi ir plėtrą. Strategija numato iki 150 000,00 Eur paramą ir iki 50 % tinkamų finansuoti privataus žuvininkystės verslo projekto išlaidų arba iki 75 %, kai projektas skirtas žuvininkystės verslui plėtoti ar pradėti ir yra inovatyvus vietos lygiu. Tai nėra vien jauniems žmonėms skirta parama.",
+      "whoCanUseIt": "Labai mažos, mažos ar vidutinės įmonės ir fiziniai asmenys, ne jaunesni nei 18 metų amžiaus; pareiškėjas turi būti registruotas ir vykdyti veiklą Neringos ŽVVG teritorijoje. Ar pareiškėjas tinka, sprendžiama vertinant paraišką.",
+      "howToAccess": "Sekite grupės vykstančių kvietimų puslapį: jame skelbiami kvietimo terminai ir sąlygų aprašai.",
+      "accessUrl": "https://vidmares.lt/kvietimai-vykstantys/",
+      "instrumentType": "GRANT",
+      "purposes": ["INVESTMENT"],
+      "languages": ["lt"],
+      "calls": [
+        {
+          "id": "2026-10",
+          "name": "10 kvietimas (2026-11-06 – 2026-12-21)",
+          "state": "CLOSED",
+          "opens": "2026-11-06",
+          "closes": "2026-12-21",
+          "sourceUrl": "https://vidmares.lt/kvietimai-vykstantys/",
+          "consultedOn": "2026-12-27"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://vidmares.lt/kvietimai-vykstantys/",
+          "title": "VVG „Vidmarės“ kvietimai",
+          "consultedOn": "2026-12-27",
+          "quotes": ["10 kvietimas (2026-11-06 – 2026-12-21)", "10 kvietimas FSA BIVP-1"],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://vidmares.lt/wp-content/uploads/2018/04/Neringos-ZVVG-vietos-pletros-strategija-2023-2029-m-2025-03-26.pdf",
+          "title": "Neringos ŽVVG 2023–2029 m. vietos plėtros strategija",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Neringos žuvininkystės regiono vietos veiklos grupė asociacija “Vidmarės”",
+            "VPS priemonė „Skatinti verslo, grįsto mėlynosios ekonomikos elementais kūrimąsi ir plėtrą“ (kodas BIVP-1)",
+            "fizinis asmuo, ne jaunesnis nei 18 metų amžiaus",
+            "pareiškėjas yra registruotas ir veiklą vykdo Neringos ŽVVG teritorijoje;",
+            "iki 150 000,00 Eur",
+            "iki 50 proc. tinkamų finansuoti išlaidų, kai vietos projektas yra privataus žuvininkystės verslo pobūdžio",
+            "skirtas žuvininkystės verslui plėtoti arba pradėti ir yra inovatyvus vietos lygiu.",
+            "iki 75 proc."
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ]
+    }
+  ],
   "news": [],
   "limitations": []
 }
