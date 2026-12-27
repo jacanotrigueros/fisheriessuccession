@@ -2892,7 +2892,7 @@
       "termsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
       "readOn": "2026-12-05",
       "quote": "Gesetze, Verordnungen, amtliche Erlasse und Bekanntmachungen sowie Entscheidungen und amtlich verfaßte Leitsätze zu Entscheidungen genießen keinen urheberrechtlichen Schutz.",
-      "finding": "The FAOLEX database of FAO is cited here only for the wording of German Land fishery laws, which section 5 of the Copyright Act places outside protection; the host's own terms were not read, and nothing else on it is covered by this reading.",
+      "finding": "The FAOLEX database of FAO is cited here only for the wording of legislation: German Land fishery laws, which section 5 of the German Copyright Act places outside protection (quoted here), and Walloon decrees, which article XI.172(2) of the Belgian Code of Economic Law places outside copyright (read at https://www.wipo.int/wipolex/en/legislation/details/19264). The host's own terms were not read, and nothing else on it is covered by this reading.",
       "uses": {
         "quote": "PERMITTED",
         "link": "PERMITTED",
@@ -2961,6 +2961,19 @@
       "uses": {
         "quote": "UNKNOWN",
         "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "permis-environnement.spw.wallonie.be",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://www.wipo.int/wipolex/en/legislation/details/19264",
+      "readOn": "2026-12-27",
+      "quote": "Les actes officiels de l'autorité ne donnent pas lieu au droit d'auteur.",
+      "finding": "Article XI.172(2) of the Belgian Code of Economic Law (text updated to 19 December 2014, read on WIPO Lex) places official acts outside copyright. Only the wording of headings of the official list of classed installations is cited from this host; its own terms (on wallonie.be) could not be read, and nothing else on it is covered.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
         "extract": "UNKNOWN"
       }
     }
