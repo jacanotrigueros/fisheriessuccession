@@ -71,6 +71,28 @@
       "reason": "Sivu luettu selaimessa 27.12.2026: nimeää neuvonnasta vastaavat yhdistykset.",
       "checkedOn": "2026-12-27",
       "resourceId": "fi-ahvenanmaa-kalatalousneuvonta"
+    },
+    {
+      "id": "fi-ahvenanmaa-alusrekisteri",
+      "name": "Landskapsförordning (2015:50) om register för fiskerinäringen",
+      "url": "https://www.regeringen.ax/alandsk-lagstiftning/alex/201550",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Ålex-teksti ja maakunnan hallituksen rekisteröintisivu luettu selaimessa 27.12.2026.",
+      "foundBy": "fi-ahvenanmaa-vessel",
+      "checkedOn": "2026-12-27",
+      "resourceId": "fi-ahvenanmaa-kalastusaluksen-omistajanvaihdos"
+    },
+    {
+      "id": "fi-ahvenanmaa-luvan-siirto",
+      "name": "Landskapslag (2008:124) om miljöskydd, tillståndets överlåtelse",
+      "url": "https://www.regeringen.ax/alandsk-lagstiftning/alex/2008124",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Ålex-tekstit (laki 2008:124 ja asetus 2008:130, liite 1) luettu selaimessa 27.12.2026.",
+      "foundBy": "fi-ahvenanmaa-aquaculture",
+      "checkedOn": "2026-12-27",
+      "resourceId": "fi-ahvenanmaa-ymparistoluvan-siirto"
     }
   ],
   "log": [
@@ -93,6 +115,11 @@
       "date": "2026-12-27",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Stöd.ax luettu. Aluksen ja vesiviljelylaitoksen siirto (fi-expected-1 ja -2) jää avoimeksi: regeringen.ax esti selaimen 27.12.2026, eikä muuta virallista siirtoa koskevaa lähdettä luettu."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Aluksen rekisteröintiä ja ympäristöluvan siirtoa koskevat Ålex-säädökset luettu Chrome-selaimessa; fi-expected-1 ja -2 suljettu."
     }
   ],
   "instrumentChecks": [
@@ -106,6 +133,18 @@
       "expectedId": "fi-expected-4",
       "status": "FOUND",
       "leadId": "fi-ahvenanmaa-radgivning",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fi-expected-1",
+      "status": "FOUND",
+      "leadId": "fi-ahvenanmaa-alusrekisteri",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fi-expected-2",
+      "status": "FOUND",
+      "leadId": "fi-ahvenanmaa-luvan-siirto",
       "checkedOn": "2026-12-27"
     }
   ]
