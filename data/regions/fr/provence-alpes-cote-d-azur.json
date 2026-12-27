@@ -103,6 +103,13 @@
             "Les demandes doivent être visées par le CRPMEM ou l’OP à laquelle l’armateur a déclaré adhérer."
           ]
         }
+      ],
+      "implements": [
+        {
+          "resourceId": "fr-demande-transfert-eligibilite-aep",
+          "named": "transfert d’éligibilité",
+          "sourceUrl": "https://www.dirm.mediterranee.developpement-durable.gouv.fr/les-autorisations-europeennes-de-peche-a-e-p-a1633.html"
+        }
       ]
     }
   ],
