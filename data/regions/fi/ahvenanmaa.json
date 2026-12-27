@@ -16,7 +16,7 @@
       },
       {
         "method": "KNOWN_SOURCE",
-        "detail": "https://www.stod.ax/sites/default/files/attachments/page/Principer%20f%C3%B6r%20genomf%C3%B6rande%202021%20-%202027%20version%201%201.pdf"
+        "detail": "https://www.stod.ax/sites/default/files/attachments/page/St%C3%B6dprinciper%20EHFVF%20november%202026.pdf"
       }
     ]
   },
@@ -53,7 +53,7 @@
       },
       "operator": "Ålands landskapsregering",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Euroopan meri-, kalatalous- ja vesiviljelyrahaston (EHFVF) tukea ammattikalastuksen tuotantoon liittyviin investointeihin, mukaan lukien investoinnit uusille kalastajille, sekä tukea vesiviljelyyn. Ammattikalastuksen investointihankkeissa tuki on enintään 40 prosenttia tukikelpoisista kustannuksista, ja sitä voidaan nostaa sivulla mainituin ehdoin. Asetuksen 17, 18 tai 19 artiklan mukaisessa tuessa ammattikalastajille tuki on enintään 40 prosenttia.",
+      "whatItOffers": "Euroopan meri-, kalatalous- ja vesiviljelyrahaston (EHFVF) tukea ammattikalastuksen tuotantoon liittyviin investointeihin, mukaan lukien investoinnit uusille kalastajille, sekä tukea vesiviljelyyn. Ammattikalastuksen investointihankkeissa tuki on enintään 40 prosenttia tukikelpoisista kustannuksista ja enintään 600 000 euroa, ja prosenttiosuutta voidaan nostaa sivulla mainituin ehdoin. Asetuksen 17, 18 tai 19 artiklan mukaisessa tuessa ammattikalastajille tuki on enintään 40 prosenttia.",
       "whoCanUseIt": "Ammattikalastuksessa tuensaajan on oltava ammattikalastajarekisterissä, omistettava kalastusalusrekisteriin merkitty vene ja täytettävä ammattikalastajan kriteerit. Uudessa toiminnassa kriteerien täyttymisen edellytykset arvioidaan hakijan laatiman kehittämissuunnitelman perusteella. Vesiviljelyssä ja kalanjalostuksessa yrittäjän on harjoitettava toimintaa kokoaikaisena tai pääasiallisena työnä.",
       "howToAccess": "Haku tehdään sähköisesti Hyrrä-palvelussa. Tukea voi hakea jatkuvasti tai määräaikaisissa hauissa, jotka maakunnan hallitus ilmoittaa erikseen. Kustannukset ovat tukikelpoisia vasta, kun hakemus on jätetty.",
       "accessUrl": "https://www.stod.ax/fiskeri/hallbart-fiske/investeringar-fiske",
@@ -77,15 +77,16 @@
           }
         },
         {
-          "url": "https://www.stod.ax/sites/default/files/attachments/page/Principer%20f%C3%B6r%20genomf%C3%B6rande%202021%20-%202027%20version%201%201.pdf",
-          "title": "Principer för genomförande av EHFVF:s program 2021-2027, Ålands landskapsregering",
+          "url": "https://www.stod.ax/sites/default/files/attachments/page/St%C3%B6dprinciper%20EHFVF%20november%202026.pdf",
+          "title": "Principer för genomförande av EHFVF:s program 2021-2027 (reviderat 25.11.2026), Ålands landskapsregering",
           "consultedOn": "2026-12-27",
           "quotes": [
             "Stöd kan sökas kontinuerligt eller genom ett tidsbundet ansökningsförfarande.",
             "Stöd till enskilda näringsidkare eller företag inom yrkesfisket kan beviljas endast om stödtagaren finns registrerad i yrkesfiskarregistret, har en båt registrerad i fiskefartygsregistret",
-            "Vid nyetablering bedöms förutsättningarna att uppnå kriterierna för egentlig yrkesfiskare på basen av en utvecklingsplan"
+            "Vid nyetablering eller utveckling av verksamheten bedöms förutsättningarna att uppnå kriterierna för egentlig yrkesfiskare på basen av en utvecklingsplan",
+            "För investeringsprojekt inom yrkesfisket är stödbeloppet högst 40 procent av investeringens stödberättigade kostnader, dock högst 600 000 euro."
           ],
-          "locator": "s. 3-4 (PDF), luvut 3 ja 4",
+          "locator": "s. 3-5 (PDF), luvut 3, 4 ja 5",
           "verification": {
             "checkedOn": "2026-12-27",
             "method": "BROWSER"
