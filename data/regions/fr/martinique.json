@@ -50,7 +50,7 @@
       "operator": "Direction de la Mer de la Martinique",
       "operatorType": "PUBLIC",
       "whatItOffers": "Une présentation de la Direction de la Mer décrit la concession aquacole sur le domaine public maritime : dépôt de la demande, enquêtes, avis de la commission des cultures marines et décision du préfet. La concession est accordée à titre personnel, pour 35 ans au plus : elle ne passe pas à un repreneur avec l’exploitation. La partie sur les aides renvoie à un ancien programme européen (FEAMP) et ne signale aucune aide ouverte aujourd’hui.",
-      "whoCanUseIt": "Personnes physiques ou morales qui demandent une concession en Martinique. La présentation cite des conditions de nationalité, de formation et d’activité principale.",
+      "whoCanUseIt": "Personnes physiques ou morales qui demandent une concession en Martinique. La présentation de la Direction de la Mer cite la nationalité française ou d’un pays de l’Union européenne, une formation (bac « cultures marines » ou équivalent, avec des dérogations possibles) et les cultures marines comme activité principale, soit plus de 50 % des revenus et du temps de travail. Elle ne détaille pas les conditions propres aux sociétés : les demander à la Direction de la Mer avant une reprise.",
       "howToAccess": "Déposer une demande de concession auprès de la Direction de la Mer et lui demander les règles en vigueur avant toute reprise.",
       "accessUrl": "https://www.dm.martinique.developpement-durable.gouv.fr/IMG/pdf/installation_en_aquaculture_-_direction_de_la_mer.pdf",
       "languages": ["fr"],
@@ -67,7 +67,11 @@
             "délivrance de l'acte de concession par le Préfet",
             "pour une certaine durée (35 ans max.)",
             "→ à titre personnel",
-            "Aides publiques aux investissements en aquaculture :"
+            "Aides publiques aux investissements en aquaculture :",
+            "1. nationalité : Fr/UE",
+            "bac « cultures marines » / équivalent",
+            "N.B. Dérogations possibles :",
+            "culture marine (> 50 % des revenus et du temps de travail)"
           ],
           "verification": {
             "checkedOn": "2026-12-27",
