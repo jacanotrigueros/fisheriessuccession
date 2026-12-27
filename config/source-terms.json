@@ -2669,6 +2669,19 @@
       "readOn": "2026-12-26",
       "termsUrl": "https://boc.cantabria.es/boces/mostrarHipervinculo.do?idLink=148",
       "route": "A notice that requires authorisation to quote or link, or a request from the operator, would keep the host out."
+    },
+    {
+      "host": "iisda.government.bg",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://iisda.government.bg/",
+      "readOn": "2026-12-27",
+      "finding": "The home page of the Administrative Register links no terms of use or copyright notice. The document cited is the text of a statute.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
