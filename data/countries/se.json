@@ -3,7 +3,7 @@
   "schemaId": "country-snapshot",
   "country": "SE",
   "officialName": "Sverige",
-  "published": "2026-12-26",
+  "published": "2026-12-27",
   "summary": "Här hittar du information från officiella källor om fiskelicens, byte av licensinnehavare vid generationsskifte, ägarbyte av fiskebåt, överlåtelse av fiskerättigheter och fiskemöjligheter, fiskearrende och startstöd för vattenbruk.",
   "coverage": {
     "status": "PARTIAL",
@@ -387,6 +387,47 @@
       "notes": "Efter godkänd kurs registrerar Kustens resultatet hos Transportstyrelsen, och du ansöker sedan om certifikatet. Certifikatet gäller i fem år och måste därefter förnyas. Kursen gäller säkerhet ombord, inte fiskelicens.",
       "metaTitle": "Säkerhetsutbildning för fiskare i Sverige",
       "metaDescription": "Grundläggande säkerhetskurs för fiskare hos Kustens. Den som tjänstgör på fiskefartyg om 5 meter eller mer ska enligt sidan ha certifikat."
+    },
+    {
+      "id": "se-alfisketillstand-generationsvaxling",
+      "generatorId": "claude-training-se-2026-12-26",
+      "name": "Ålfisketillstånd och generationsskifte",
+      "metaTitle": "Generationsskifte i ålfisket i Sverige",
+      "metaDescription": "Inga nya ålfisketillstånd beviljas, och Havs- och vattenmyndigheten bedömer att generationsskifte av tillstånden inte är lämpligt.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Havs- och vattenmyndigheten",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Myndighetens besked om ålfisket: det finns ingen möjlighet att nyetablera sig, och en utredning om överlåtelse av ålfisketillstånd inom familjen slutar med bedömningen att ett generationsskifte inte är lämpligt med hänsyn till ålbeståndets läge.",
+      "whoCanUseIt": "Berör den som har ett ålfisketillstånd och den som planerar att ta över ett fiske där ålfiske ingår.",
+      "howToAccess": "Räkna inte med att ålfisket följer med vid ett övertagande. Kontrollera de aktuella reglerna hos Havs- och vattenmyndigheten.",
+      "accessUrl": "https://www.havochvatten.se/fiske-och-handel/licenser-och-fisketillstand/fisketillstand/fisketillstand-for-fiske-efter-al.html",
+      "languages": ["sv"],
+      "calls": [],
+      "notes": "Utredningen är ett underlag till regeringen. Ett senare politiskt beslut kan ändra läget.",
+      "sources": [
+        {
+          "url": "https://www.havochvatten.se/fiske-och-handel/licenser-och-fisketillstand/fisketillstand/fisketillstand-for-fiske-efter-al.html",
+          "title": "Fisketillstånd för fiske efter ål - Havs- och vattenmyndigheten",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Det finns i dagsläget ingen möjlighet att beviljas nyetablering inom ålfiske.",
+            "Tillståndet förnyas automatiskt om tillståndet har nyttjats föregående år."
+          ]
+        },
+        {
+          "url": "https://www.havochvatten.se/download/18.490866ab1995d917e0ddeca7/1759390353802/ru-2024-1-delrapport-generationsvaxling.pdf",
+          "title": "Utredning om förutsättningarna att tillåta generationsväxling inom ålfisket, delrapport (HaV)",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Ett generationsskifte skulle innebära att ålfisketillstånd kan överlåtas inom familjen.",
+            "Havs- och vattenmyndighetens sammantagna bedömning är att generationsskifte av ålfisketillstånd, som kan bidra till bevarande av kulturarvet, inte är lämpligt utifrån den kritiska beståndssituationen för ål."
+          ]
+        }
+      ]
     }
   ],
   "news": [],
