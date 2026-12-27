@@ -2672,16 +2672,16 @@
     },
     {
       "host": "alieia.hcg.gr",
-      "ground": "UNRESERVED",
-      "termsUrl": "https://alieia.hcg.gr/",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://opi.gr/vivliothiki/nomos-2121-1993/",
       "readOn": "2026-12-27",
-      "finding": "The home page links no terms of use or copyright notice, only a personal-data policy. The document cited is the text of a statute.",
-      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "finding": "The host displays an all-rights-reserved notice. Article 2(5) of Greek Law 2121/1993 (read at termsUrl) excludes official legislative texts from protection, and only the text of a statute is cited.",
       "uses": {
-        "quote": "UNKNOWN",
-        "link": "UNKNOWN",
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
         "extract": "UNKNOWN"
-      }
+      },
+      "quote": "Η προστασία του παρόντος νόμου δεν εκτείνεται σε επίσημα κείμενα"
     }
   ]
 }
