@@ -5,7 +5,7 @@
     "country": "LT"
   },
   "language": "lt",
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-27",
   "context": [
     "Atskirkite laivo nuosavybę, žvejybos pajėgumą, teisę į žvejybos galimybes, kvotą ir leidimą.",
     "Akvakultūros žuvų nuosavybė nėra leidimas vykdyti veiklą."
@@ -42,6 +42,11 @@
     {
       "id": "lt-training",
       "query": "akvakultūros žvejybos profesinis mokymas",
+      "kinds": ["TRAINING"]
+    },
+    {
+      "id": "lt-training-fishing-officers",
+      "query": "Lietuvos jūreivystės akademija žvejybos laivo kursai",
       "kinds": ["TRAINING"]
     }
   ],
@@ -100,6 +105,17 @@
       "foundBy": "lt-training",
       "checkedOn": "2026-12-26",
       "resourceId": "lt-akvakulturos-ukio-darbuotojo-mokymas-silute"
+    },
+    {
+      "id": "lt-zvejybos-laivu-denio-vadovu-kursai-lead",
+      "name": "Žvejybos laivų denio tarnybos vadovaujančių specialistų kursai (Lietuvos jūreivystės akademija)",
+      "url": "https://vilniustech.lt/lietuvos-jureivystes-akademija/jurininkams/stcw-kursai-jurininkams/",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Jūrininkų mokymo centro programų sąraše yra žvejybos laivų denio vadovų kursai.",
+      "foundBy": "lt-training-fishing-officers",
+      "checkedOn": "2026-12-27",
+      "resourceId": "lt-zvejybos-laivu-denio-vadovu-kursai"
     }
   ],
   "expectedInstruments": [
@@ -142,6 +158,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Mokymas: pridėtas akvakultūros ūkio darbuotojo mokymas Šilutės profesinio mokymo centre."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Added the maritime academy programme for deck officers of fishing vessels of 24 metres and over. The maritime authority exam page showed a bot check and was not read."
     }
   ]
 }
