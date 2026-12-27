@@ -51,6 +51,17 @@
       "foundBy": "it-veneto-aqua",
       "checkedOn": "2026-12-14",
       "resourceId": "veneto-premio-giovani-acquacoltori"
+    },
+    {
+      "id": "it-veneto-subingresso-acquacoltura",
+      "name": "Subingresso nelle concessioni marittime di acquacoltura del Veneto",
+      "url": "https://www.regione.veneto.it/documents/6757143/11213018/Dgr_1115_24_AllegatoB.pdf/fb0f1435-8567-4d67-b08c-f67a0ca243d6",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Allegato B della delibera letto nel browser sul sito della Regione.",
+      "foundBy": "it-veneto-aqua",
+      "checkedOn": "2026-12-27",
+      "resourceId": "veneto-subingresso-concessioni-acquacoltura"
     }
   ],
   "log": [
@@ -95,8 +106,8 @@
     },
     {
       "expectedId": "it-aquaculture-succession",
-      "status": "NOT_FOUND",
-      "reason": "Il 27/12/2026 è stato cercato il subentro in imprese o impianti di acquacoltura. Il premio del bando FEAMPA 2025 riguarda il primo insediamento e non descrive un subentro.",
+      "status": "FOUND",
+      "leadId": "it-veneto-subingresso-acquacoltura",
       "checkedOn": "2026-12-27"
     },
     {

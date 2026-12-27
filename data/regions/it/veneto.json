@@ -8,11 +8,15 @@
   "summary": "In Veneto il bando FEAMPA del 2025 ha offerto un contributo per il primo acquisto di un peschereccio e un premio per i giovani acquacoltori; è scaduto il 29/01/2026. Valgono anche le risorse nazionali ed europee di questa pagina.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "È stato verificato il bando FEAMPA 2025 della Regione del Veneto per giovani pescatori e acquacoltori. Trasferimenti di licenze e formazione non sono documentati.",
+    "note": "Sono stati verificati il bando FEAMPA 2025 per giovani pescatori e acquacoltori e le regole sul subingresso nelle concessioni marittime di acquacoltura. Trasferimenti di licenze di pesca e formazione non sono documentati.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=12523"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.regione.veneto.it/documents/6757143/11213018/Dgr_1115_24_AllegatoB.pdf/fb0f1435-8567-4d67-b08c-f67a0ca243d6"
       }
     ]
   },
@@ -25,6 +29,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.5",
         "processedAt": "2026-12-14",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
       }
     ]
@@ -193,6 +204,39 @@
           "resourceId": "eu-emfaf",
           "named": "FEAMPA",
           "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=12523"
+        }
+      ]
+    },
+    {
+      "id": "veneto-subingresso-concessioni-acquacoltura",
+      "generatorId": "claude-regions-2026-12-27",
+      "name": "Subingresso nelle concessioni marittime di acquacoltura del Veneto",
+      "metaTitle": "Veneto: subingresso nelle concessioni di acquacoltura",
+      "metaDescription": "Quando in Veneto si può subentrare in una concessione marittima per acquacoltura: morte del titolare o cessione dell'impresa.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Regione del Veneto",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "I criteri regionali per le concessioni marittime a scopo di acquacoltura consentono il subingresso solo in caso di morte del titolare o di cessione dell'attività d'impresa risultante da un atto scritto depositato per l'iscrizione nel registro delle imprese.",
+      "whoCanUseIt": "Chi subentra deve possedere la qualifica di imprenditore ittico. Riguarda le concessioni demaniali marittime, non le acque interne.",
+      "howToAccess": "Chiedere prima l'autorizzazione all'Autorità concedente, ai sensi dell'art. 46 del Codice della Navigazione. L'allegato B della delibera riporta i criteri.",
+      "accessUrl": "https://www.regione.veneto.it/documents/6757143/11213018/Dgr_1115_24_AllegatoB.pdf/fb0f1435-8567-4d67-b08c-f67a0ca243d6",
+      "languages": ["it"],
+      "sources": [
+        {
+          "url": "https://www.regione.veneto.it/documents/6757143/11213018/Dgr_1115_24_AllegatoB.pdf/fb0f1435-8567-4d67-b08c-f67a0ca243d6",
+          "title": "DGR n. 1115 del 23 settembre 2024, Allegato B",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "DGR n. 1115 del 23 settembre 2024",
+            "Criteri per il rinnovo e il rilascio delle concessioni marittime a scopo di acquacoltura",
+            "l’eventuale subingresso nella concessione è consentito, previa autorizzazione dell’Autorità concedente ai sensi dell’art. 46 del Codice della Navigazione,",
+            "esclusivamente nel caso di morte del titolare o di cessione dell’attività d’impresa determinata da specifico atto scritto depositato per l’iscrizione nel registro delle imprese,",
+            "purché il soggetto subentrante possegga la qualifica di imprenditore ittico di cui all’articolo 4 del D. Lgs. n. 4/2012;"
+          ]
         }
       ]
     }

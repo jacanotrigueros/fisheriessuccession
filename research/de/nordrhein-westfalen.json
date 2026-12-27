@@ -51,6 +51,17 @@
       "foundBy": "de-nordrhein-westfalen-rights",
       "checkedOn": "2026-12-27",
       "resourceId": "nordrhein-westfalen-uebertragung-fischereirechte"
+    },
+    {
+      "id": "de-fischwirt-ausbildung-nrw",
+      "name": "Ausbildung zum Fischwirt und zur Fischwirtin (FischwAusbV)",
+      "url": "https://www.gesetze-im-internet.de/fischwausbv/BJNR031200016.html",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Bundesweit geltende Ausbildungsordnung, im Originaltext gelesen.",
+      "foundBy": "de-nordrhein-westfalen-entry",
+      "checkedOn": "2026-12-27",
+      "resourceId": "de-fischwirt-ausbildungsverordnung"
     }
   ],
   "log": [
@@ -96,8 +107,8 @@
     },
     {
       "expectedId": "de-expected-4",
-      "status": "NOT_FOUND",
-      "reason": "Am 27.12.2026 wurde nach Beratung und Ausbildung für Neueinsteiger gesucht. Gefunden wurden Hinweise zur Fischwirt-Ausbildung und zur fachlichen Beratung, aber keine Seite wurde mit geprüften Nutzungsbedingungen als Datensatz aufgenommen.",
+      "status": "FOUND",
+      "leadId": "de-fischwirt-ausbildung-nrw",
       "checkedOn": "2026-12-27"
     }
   ]

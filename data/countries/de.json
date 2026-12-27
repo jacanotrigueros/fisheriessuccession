@@ -3,7 +3,7 @@
   "schemaId": "country-snapshot",
   "country": "DE",
   "officialName": "Deutschland",
-  "published": "2026-12-26",
+  "published": "2026-12-27",
   "summary": "Hier finden Sie die bundesweite Regelung zum Übergang wasserrechtlicher Erlaubnisse und Bewilligungen und die Anlaufstelle für den Wandel der Küstenfischerei. Vier Länder haben eigene Einträge zur Förderung.",
   "metaTitle": "Deutschland: Wasserrecht, Fischerei und Aquakultur",
   "metaDescription": "Wann Wasserrechte bei einer Übernahme übergehen und welche Förderangebote es für Fischerei und Aquakultur in vier Bundesländern gibt.",
@@ -48,6 +48,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
       }
     ]
@@ -274,6 +281,38 @@
       "notes": "Der Abschluss eines Lehrgangs allein macht nicht zum Kapitän BK oder BG: Dafür sind zusätzlich 24 Monate als Nautischer Wachoffizier in der jeweiligen Hochseefischerei nachzuweisen. Kapitän BKü gilt für Fischereifahrzeuge unter 24 Metern Länge in der Küstenfischerei und wird auf Antrag erteilt. Die BG-Kursseite nennt 48 Monate Decksdienst, bei Netzmachern 24 Monate, davon mindestens 18 Monate in der Hochseefischerei. Das Antragsformular nennt dagegen 24 Monate Hochseefischerei. § 34 Abs. 1 See-BV regelt den Erwerb des BGW-Zeugnisses. Klären Sie die Zulassung vorab mit der Schule. Der Lehrgang ist keine Fanglizenz.",
       "metaTitle": "Kapitän in der Seefischerei werden: Lehrgänge in Cuxhaven",
       "metaDescription": "Lehrgänge BKü, BKW und BGW der Seefahrtschule Cuxhaven: Zulassung, Dauer, nächste Termine, Anmeldung und weitere Schritte zum Kapitän."
+    },
+    {
+      "id": "de-fischwirt-ausbildungsverordnung",
+      "generatorId": "claude-regions-2026-12-27",
+      "name": "Ausbildung zum Fischwirt und zur Fischwirtin (FischwAusbV)",
+      "metaTitle": "Deutschland: Ausbildung zum Fischwirt",
+      "metaDescription": "Die Fischwirtausbildungsverordnung regelt den anerkannten Ausbildungsberuf mit den Fachrichtungen Binnen- und Küstenfischerei.",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Bundesrepublik Deutschland",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Die Verordnung erkennt den Beruf Fischwirt und Fischwirtin staatlich an. Die Ausbildung dauert drei Jahre und hat die Fachrichtungen Aquakultur und Binnenfischerei oder Küstenfischerei und Kleine Hochseefischerei.",
+      "whoCanUseIt": "Wer eine Berufsausbildung in der Fischerei oder Aquakultur sucht. Ausbildungsplätze und Termine regelt die Verordnung nicht.",
+      "howToAccess": "Die Verordnung auf Gesetze im Internet lesen und sich bei einem Ausbildungsbetrieb oder der zuständigen Stelle des Landes informieren.",
+      "accessUrl": "https://www.gesetze-im-internet.de/fischwausbv/BJNR031200016.html",
+      "languages": ["de"],
+      "sources": [
+        {
+          "url": "https://www.gesetze-im-internet.de/fischwausbv/BJNR031200016.html",
+          "title": "Verordnung über die Berufsausbildung zum Fischwirt und zur Fischwirtin (FischwAusbV)",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Der Ausbildungsberuf des Fischwirtes und der Fischwirtin wird nach § 4 Absatz 1 des Berufsbildungsgesetzes staatlich anerkannt.",
+            "Die Berufsausbildung dauert drei Jahre.",
+            "Aquakultur und Binnenfischerei oder",
+            "Küstenfischerei und Kleine Hochseefischerei,"
+          ]
+        }
+      ]
     }
   ],
   "news": [],

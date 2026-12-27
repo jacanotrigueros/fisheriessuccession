@@ -106,6 +106,17 @@
       "foundBy": "de-niedersachsen-entry",
       "checkedOn": "2026-12-06",
       "resourceId": "niedersachsen-ersterwerb-fischereifahrzeug-binnenfischerei"
+    },
+    {
+      "id": "de-ni-fischg-erbfall",
+      "name": "Selbstständige Fischereirechte beim Tod des Berechtigten (Nds. FischG)",
+      "url": "https://voris.wolterskluwer-online.de/browse/source/csh-da-filter%21a52e918e-8a02-41f8-8b62-1c4b6a92ff6a--WKDE_LTR_0000003520%23ea87c3d919bc321992e80918365e8fe9",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Gesetzestext in NI-VORIS im Browser gelesen. Das Portal behält sich nur Text- und Data-Mining vor; Gesetze sind nach § 5 UrhG gemeinfrei.",
+      "foundBy": "de-niedersachsen-rights",
+      "checkedOn": "2026-12-27",
+      "resourceId": "niedersachsen-fischereirechte-erbfall"
     }
   ],
   "log": [
@@ -139,8 +150,8 @@
     },
     {
       "expectedId": "de-expected-2",
-      "status": "NOT_FOUND",
-      "reason": "Am 27.12.2026 wurde nach der Übertragung selbständiger Fischereirechte gesucht. Das Niedersächsische Fischereigesetz steht auf NI-VORIS, das einen Nutzungsvorbehalt erklärt; keine Bestimmung wurde gelesen oder aufgenommen.",
+      "status": "FOUND",
+      "leadId": "de-ni-fischg-erbfall",
       "checkedOn": "2026-12-27"
     },
     {

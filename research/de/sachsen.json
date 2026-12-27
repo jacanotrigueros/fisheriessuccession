@@ -51,6 +51,17 @@
       "foundBy": "de-sachsen-rights",
       "checkedOn": "2026-12-27",
       "resourceId": "sachsen-uebertragung-fischereirechte"
+    },
+    {
+      "id": "de-fischwirt-ausbildung-sn",
+      "name": "Ausbildung zum Fischwirt und zur Fischwirtin (FischwAusbV)",
+      "url": "https://www.gesetze-im-internet.de/fischwausbv/BJNR031200016.html",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Bundesweit geltende Ausbildungsordnung, im Originaltext gelesen.",
+      "foundBy": "de-sachsen-entry",
+      "checkedOn": "2026-12-27",
+      "resourceId": "de-fischwirt-ausbildungsverordnung"
     }
   ],
   "log": [
@@ -96,8 +107,8 @@
     },
     {
       "expectedId": "de-expected-4",
-      "status": "NOT_FOUND",
-      "reason": "Am 27.12.2026 wurde nach Beratung und Ausbildung gesucht. Die Fischwirt-Informationen des LfULG wurden gesehen, aber nicht mit geprüften Nutzungsbedingungen als Datensatz aufgenommen.",
+      "status": "FOUND",
+      "leadId": "de-fischwirt-ausbildung-sn",
       "checkedOn": "2026-12-27"
     }
   ]

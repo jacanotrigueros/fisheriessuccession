@@ -111,7 +111,7 @@
       "generatorId": "claude-regions-2026-12-27",
       "name": "Übertragung selbständiger Fischereirechte (Landesfischereigesetz NRW)",
       "metaTitle": "NRW: Übertragung von Fischereirechten",
-      "metaDescription": "Regeln des Landesfischereigesetzes NRW zur Übertragung selbständiger Fischereirechte: ungeteilt, mit notarieller Beurkundung und Einschränkungen.",
+      "metaDescription": "Das Landesfischereigesetz NRW regelt die Übertragung selbständiger Fischereirechte und die dafür geltenden Einschränkungen.",
       "kind": "POLICY",
       "status": "ACTIVE",
       "scope": {
@@ -119,9 +119,9 @@
       },
       "operator": "Land Nordrhein-Westfalen",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Das Landesfischereigesetz regelt in den Paragrafen 8 und 9, wie selbständige Fischereirechte übertragen werden können. Nicht beschränkte Rechte gehen grundsätzlich nur ungeteilt über; beschränkte Rechte können durch Vertrag nur an bestimmte Personen übertragen werden.",
+      "whatItOffers": "Nicht beschränkte selbständige Fischereirechte können grundsätzlich nur ungeteilt übertragen werden. Eine Ausnahme gilt bei der Übertragung an den Eigentümer des belasteten Gewässergrundstücks. Bestehen mehrere solche Rechte an denselben Gewässergrundstücken, gelten zusätzliche Einschränkungen; eine Erbengemeinschaft kann ein solches Recht auch auf einen Miterben übertragen. Für beschränkte Rechte gelten die Voraussetzungen des Paragrafen 9.",
       "whoCanUseIt": "Wer in Nordrhein-Westfalen ein selbständiges Fischereirecht übergeben oder erwerben möchte. Pachtverträge und Fischereischeine sind hier nicht beschrieben.",
-      "howToAccess": "Den geltenden Gesetzestext im Landesrechtsportal lesen. Die Übertragung eines nicht beschränkten Rechts bedarf der notariellen Beurkundung.",
+      "howToAccess": "Den Gesetzestext im Landesrechtsportal lesen. Der Vertrag über die Übertragung eines nicht beschränkten selbständigen Fischereirechts und der Vertrag, mit dem sich der Berechtigte dazu verpflichtet, bedürfen der notariellen Beurkundung.",
       "accessUrl": "https://recht.nrw.de/lrgv/gesetz/01072026-landesfischereigesetz-bekanntmachung-der-neufassung/",
       "languages": ["de"],
       "sources": [
@@ -132,7 +132,10 @@
           "quotes": [
             "Ein nicht beschränktes selbständiges Fischereirecht kann nur ungeteilt übertragen werden, es sei denn, die Übertragung erfolgt an den Eigentümer des belasteten Gewässergrundstücks.",
             "Der Vertrag bedarf der notariellen Beurkundung.",
-            "so kann es durch Vertrag nur auf den Eigentümer des belasteten Gewässergrundstücks oder auf den Inhaber eines nicht beschränkten selbständigen Fischereirechts an demselben Gewässergrundstück und nur ungeteilt übertragen werden."
+            "so kann es durch Vertrag nur auf den Eigentümer des belasteten Gewässergrundstücks oder auf den Inhaber eines nicht beschränkten selbständigen Fischereirechts an demselben Gewässergrundstück und nur ungeteilt übertragen werden.",
+            "Das gleiche gilt für einen Vertrag, durch den der Berechtigte sich zur Übertragung des Fischereirechts verpflichtet.",
+            "kann nur auf den Eigentümer des Gewässergrundstücks oder auf einen Inhaber eines nicht beschränkten selbständigen Fischereirechts an diesem Gewässergrundstück übertragen werden.",
+            "Eine Erbengemeinschaft kann ein solches Recht auch auf einen Miterben übertragen."
           ]
         }
       ]

@@ -119,7 +119,7 @@
       },
       "operator": "Freistaat Sachsen",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Paragraf 9 des Sächsischen Fischereigesetzes regelt Übertragung, Vereinigung und Aufhebung selbstständiger Fischereirechte. Ein solches Recht wird nicht geteilt und kann durch Rechtsgeschäft nur an den Eigentümer des belasteten Grundstücks gehen.",
+      "whatItOffers": "Paragraf 9 des Sächsischen Fischereigesetzes regelt Übertragung, Vereinigung und Aufhebung selbstständiger Fischereirechte. Grundsätzlich kann ein solches Recht nur ungeteilt und durch Rechtsgeschäft nur an den Eigentümer des belasteten Grundstücks übertragen werden. Erstreckt es sich auf die Gewässerstrecke mehrerer Eigentümer, ist es entsprechend der Lage der Gewässergrundstücke zu teilen und an deren Eigentümer zu veräußern.",
       "whoCanUseIt": "Wer in Sachsen mit einem selbstständigen Fischereirecht zu tun hat, etwa bei einer Betriebsübergabe. Pachtverträge und Fischereischeine sind hier nicht beschrieben.",
       "howToAccess": "Den Gesetzestext auf dem amtlichen Rechtsportal REVOSax lesen. Die rechtsgeschäftliche Übertragung bedarf der notariellen Beurkundung.",
       "accessUrl": "https://www.recht.sachsen.de/vorschrift/9553-Saechsisches-Fischereigesetz",
@@ -132,7 +132,8 @@
           "quotes": [
             "Ein selbstständiges Fischereirecht kann nur ungeteilt übertragen werden.",
             "Die rechtsgeschäftliche Übertragung eines selbstständigen Fischereirechts ist nur an den Eigentümer des mit dem selbstständigen Fischereirecht belasteten Grundstücks zulässig.",
-            "Sie bedarf der notariellen Beurkundung."
+            "Sie bedarf der notariellen Beurkundung.",
+            "Soweit sich das selbstständige Fischereirecht auf die Gewässerstrecke mehrerer Eigentümer erstreckt, ist es abweichend von Absatz 1 entsprechend der Lage der Gewässergrundstücke zu teilen und an die Eigentümer der Gewässergrundstücke zu veräußern."
           ]
         }
       ]
