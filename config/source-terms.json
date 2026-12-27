@@ -2883,6 +2883,30 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "uni-mate.hu",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://uni-mate.hu/",
+      "readOn": "2026-12-27",
+      "finding": "A képzési oldal lábléce «© MATE 2026»; a láblécben és a menüben nem láttunk a tartalom felhasználásáról szóló feltételt.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "mek.unideb.hu",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://mek.unideb.hu/technikai-informaciok",
+      "readOn": "2026-12-27",
+      "finding": "A lábléc «Copyright © 2026 Unideb»; a technikai információk oldala nem tartalmaz felhasználási feltételt.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
