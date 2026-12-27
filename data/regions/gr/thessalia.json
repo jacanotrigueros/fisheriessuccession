@@ -5,14 +5,18 @@
   "region": "thessalia",
   "officialName": "Θεσσαλία",
   "published": "2026-12-27",
-  "summary": "Στη Θεσσαλία, η Περιφέρεια δημοσιεύει τα έντυπα για την έγκριση μεταβίβασης αλιευτικού σκάφους. Ισχύουν επίσης οι εθνικές καταχωρίσεις και οι καταχωρίσεις της ΕΕ που εμφανίζονται εδώ.",
+  "summary": "Στη Θεσσαλία, η Περιφέρεια δημοσιεύει έντυπα για τη μεταβίβαση αλιευτικού σκάφους και το Πανεπιστήμιο Θεσσαλίας προσφέρει σπουδές ιχθυολογίας. Ισχύουν επίσης οι εθνικές καταχωρίσεις και οι καταχωρίσεις της ΕΕ.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Ελέγχθηκε η σελίδα της Περιφέρειας Θεσσαλίας με τα έντυπα μεταβίβασης. Το περιεχόμενο των εντύπων, οι ενισχύσεις και η κατάρτιση δεν έχουν τεκμηριωθεί.",
+    "note": "Ελέγχθηκαν η σελίδα των εντύπων μεταβίβασης και η σελίδα του πανεπιστημιακού τμήματος. Το περιεχόμενο των εντύπων και οι ενισχύσεις δεν έχουν τεκμηριωθεί.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://www.thessaly.gov.gr/exipiretisipoliton/219"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.uth.gr/en/spoydes/proptychiakes/schools-departments/school-agricultural-sciences/department-ichthyology-and-aquatic-environment"
       }
     ]
   },
@@ -26,6 +30,13 @@
         "model": "Claude Sonnet 5.5",
         "processedAt": "2026-12-14",
         "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27b",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "2.1.0"
       }
     ]
   },
@@ -72,6 +83,41 @@
         }
       ],
       "notes": "Η σελίδα φέρει ημερομηνία Δεκεμβρίου 2024 και δεν δείχνει αν η διαδικασία εφαρμόζεται σήμερα. Ρωτήστε την Περιφέρεια."
+    },
+    {
+      "status": "ACTIVE",
+      "operatorType": "PUBLIC",
+      "id": "thessalia-tmima-ichthyologias-ydatinou-perivallontos",
+      "name": "Τμήμα Ιχθυολογίας και Υδάτινου Περιβάλλοντος (Πανεπιστήμιο Θεσσαλίας)",
+      "kind": "TRAINING",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Πανεπιστήμιο Θεσσαλίας",
+      "metaTitle": "Θεσσαλία: σπουδές ιχθυολογίας στο Πανεπιστήμιο",
+      "metaDescription": "Πανεπιστημιακές σπουδές στους υδρόβιους πόρους, με υδατοκαλλιέργεια και αλιεία, στο Πανεπιστήμιο Θεσσαλίας.",
+      "whatItOffers": "Πανεπιστημιακό πρόγραμμα ενιαίου μεταπτυχιακού τίτλου στους υδρόβιους ζωντανούς πόρους, με έμφαση στην υδατοκαλλιέργεια, την αλιεία και τη βιολογία διατήρησης. Πρόκειται για σπουδές, όχι για άδεια αλιείας.",
+      "howToAccess": "Επικοινωνήστε με το τμήμα μέσω της σελίδας του Πανεπιστημίου για τους όρους εισαγωγής.",
+      "accessUrl": "https://www.uth.gr/en/spoydes/proptychiakes/schools-departments/school-agricultural-sciences/department-ichthyology-and-aquatic-environment",
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "url": "https://www.uth.gr/en/spoydes/proptychiakes/schools-departments/school-agricultural-sciences/department-ichthyology-and-aquatic-environment",
+          "title": "Department of Ichthyology and Aquatic Environment | University Of Thessaly",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "offers an integrated master degree on aquatic living resources upon successful completion of 10 semesters taught courses",
+            "scientific issues mainly related to aquaculture, fisheries and conservation biology"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ],
+      "generatorId": "claude-regions-2026-12-27b"
     }
   ],
   "news": [],
