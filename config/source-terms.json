@@ -2591,6 +2591,19 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "cfpdr.eu",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://www.cfpdr.eu/termeni-si-conditii/",
+      "readOn": "2026-12-26",
+      "finding": "Chapters 9 and 10 expressly prohibit full or partial reproduction of website information, including non-commercial use, without prior written permission.",
+      "route": "Request written permission from the provider before publishing.",
+      "uses": {
+        "quote": "NOT_PERMITTED",
+        "link": "UNKNOWN",
+        "extract": "NOT_PERMITTED"
+      }
     }
   ]
 }
