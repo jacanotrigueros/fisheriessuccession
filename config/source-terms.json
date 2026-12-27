@@ -2541,6 +2541,19 @@
       }
     },
     {
+      "host": "emazores.pt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.emazores.pt/",
+      "readOn": "2026-12-26",
+      "finding": "Pages and footers carry a general copyright line and no restriction on quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the school, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
       "host": "iptl.pt",
       "ground": "UNRESERVED",
       "termsUrl": "https://iptl.pt/formacao_maritima/marinheiro-pescador/",
