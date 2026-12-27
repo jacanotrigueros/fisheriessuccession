@@ -2784,6 +2784,42 @@
         "extract": "UNKNOWN"
       },
       "termsUrl": "https://peartas.gov.gr/index.php/2024-12-08-12-33-41/deltia-typou/deltio-typou-gia-to-programma-ependyseis-sta-alieutika-skaphe-choris-auxese-tes-alieutikes-tous-ikanotetas"
+    },
+    {
+      "host": "aquacultuurvlaanderen.be",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.aquacultuurvlaanderen.be/nl/infoloket-aquacultuur",
+      "readOn": "2026-12-27",
+      "finding": "The footer links a privacy and cookie policy only; no terms on reuse were found.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "kalateave.ee",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.kalateave.ee/et/",
+      "readOn": "2026-12-27",
+      "finding": "The page and its footer state no terms and no reservation of reuse.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "llkc.lv",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://llkc.lv/",
+      "readOn": "2026-12-27",
+      "finding": "Only a general rights-reserved line and privacy and cookie policies: a general reservation, not a ban on quoting.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

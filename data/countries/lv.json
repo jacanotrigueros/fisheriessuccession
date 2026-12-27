@@ -40,6 +40,13 @@
         "model": "claude-sonnet-5-6",
         "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "1.1.0"
       }
     ]
   },
@@ -285,6 +292,44 @@
             "checkedOn": "2026-12-26",
             "method": "BROWSER"
           }
+        }
+      ]
+    },
+    {
+      "generatorId": "claude-regions-2026-12-27",
+      "kind": "ADVICE",
+      "status": "ACTIVE",
+      "operatorType": "UNKNOWN",
+      "calls": [],
+      "id": "lv-llkc-zivsaimniecibas-konsultacijas",
+      "name": "LLKC zivsaimniecības konsultācijas",
+      "metaTitle": "Latvija: LLKC konsultācijas zivsaimniecībā",
+      "metaDescription": "LLKC konsultē tos, kuri vēlas attīstīt akvakultūru vai uzsākt darbību zivsaimniecības nozarē, visā Latvijā.",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Latvijas Lauku konsultāciju un izglītības centrs",
+      "whatItOffers": "Konsultācijas par akvakultūras uzsākšanu, dīķu izbūvi, zivju audzēšanu un ūdens kvalitāti, kā arī palīdzība dokumentu sagatavošanā un finansējuma piesaistē.",
+      "whoCanUseIt": "Ikviens, kurš vēlas attīstīt akvakultūru vai uzsākt darbību zivsaimniecības nozarē.",
+      "howToAccess": "Atveriet konsultāciju lapu un piesakieties vajadzīgajai tēmai.",
+      "accessUrl": "https://llkc.lv/zivsaimnieciba/konsultacijas/",
+      "languages": ["lv"],
+      "sources": [
+        {
+          "url": "https://llkc.lv/zivsaimnieciba/konsultacijas/",
+          "title": "Konsultācijas, Zivsaimniecība, LLKC",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Atbalsts ikvienam, kurš vēlas attīstīt akvakultūru vai uzsākt darbību zivsaimniecības nozarē.",
+            "Profesionālas konsultācijas visā Latvijas teritorijā.",
+            "Akvakultūras uzsākšana",
+            "Dīķu izbūve un meniķu konstrukcijas",
+            "Ūdens vides kvalitāte dīķos",
+            "Zivju audzēšana piemājas dīķī",
+            "Dokumentu un pieteikumu sagatavošana",
+            "Finansējuma piesaiste un uzņēmuma attīstība",
+            "Latvijas Lauku konsultāciju un izglītības centrs (LLKC)"
+          ]
         }
       ]
     }

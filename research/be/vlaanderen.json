@@ -6,7 +6,7 @@
     "region": "vlaanderen"
   },
   "language": "nl",
-  "updatedOn": "2026-12-23",
+  "updatedOn": "2026-12-27",
   "context": [
     "Zeevisserij en aquacultuur zijn gewestelijke bevoegdheden in de gelezen teksten; de drie gewesten zijn de onderzoekseenheden."
   ],
@@ -62,6 +62,17 @@
       "foundBy": "be-vlaanderen-vessel",
       "checkedOn": "2026-12-23",
       "resourceId": "be-fiva-efmzva-steunmogelijkheden"
+    },
+    {
+      "id": "lead-be-infoloket-aquacultuur",
+      "name": "Infoloket aquacultuur",
+      "url": "https://www.aquacultuurvlaanderen.be/nl/infoloket-aquacultuur",
+      "kind": "ADVICE",
+      "status": "ADMITTED",
+      "reason": "Het infoloket aquacultuur is toegevoegd als aanspreekpunt voor advies.",
+      "foundBy": "be-vlaanderen-vessel",
+      "checkedOn": "2026-12-27",
+      "resourceId": "be-infoloket-aquacultuur"
     }
   ],
   "log": [
@@ -69,6 +80,11 @@
       "date": "2026-12-23",
       "by": "CLAUDE (claude-sonnet-5-6)",
       "summary": "Eerste lezing van Vlaamse regelgeving en het VLAIO-overzicht."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE",
+      "summary": "Het infoloket aquacultuur is toegevoegd als aanspreekpunt voor advies."
     }
   ]
 }

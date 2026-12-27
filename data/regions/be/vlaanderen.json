@@ -4,7 +4,7 @@
   "country": "BE",
   "region": "vlaanderen",
   "officialName": "Vlaanderen",
-  "published": "2026-12-23",
+  "published": "2026-12-27",
   "summary": "Wat de Vlaamse teksten zeggen over de visvergunning bij verkoop van een vaartuig en over steun voor een eerste vissersvaartuig en aquacultuur in België.",
   "coverage": {
     "status": "PARTIAL",
@@ -33,6 +33,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-23",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
       }
     ]
@@ -123,6 +130,36 @@
             "opstartsteun voor jonge reders",
             "Investeringen in duurzame aquacultuur",
             "De voorwaarden en doelgroep verschillen naargelang de maatregel waarvoor je een aanvraag indient."
+          ]
+        }
+      ]
+    },
+    {
+      "generatorId": "claude-regions-2026-12-27",
+      "kind": "ADVICE",
+      "status": "ACTIVE",
+      "operatorType": "PUBLIC",
+      "calls": [],
+      "id": "be-infoloket-aquacultuur",
+      "name": "Infoloket aquacultuur",
+      "metaTitle": "Vlaanderen: infoloket aquacultuur",
+      "metaDescription": "Het infoloket aquacultuur van het Agentschap Landbouw en Zeevisserij neemt alle vragen over aquacultuur aan.",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Agentschap Landbouw en Zeevisserij",
+      "whatItOffers": "Met alle vragen over aquacultuur kunt u bij het infoloket terecht.",
+      "howToAccess": "Open de pagina en neem contact op met het infoloket.",
+      "accessUrl": "https://www.aquacultuurvlaanderen.be/nl/infoloket-aquacultuur",
+      "languages": ["nl"],
+      "sources": [
+        {
+          "url": "https://www.aquacultuurvlaanderen.be/nl/infoloket-aquacultuur",
+          "title": "Infoloket aquacultuur, Aquacultuur Vlaanderen",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Voor alle aquacultuur gerelateerde vragen kan u contact opnemen met het infoloket via:",
+            "Agentschap Landbouw en Zeevisserij"
           ]
         }
       ]
