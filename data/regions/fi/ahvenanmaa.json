@@ -4,12 +4,21 @@
   "country": "FI",
   "region": "ahvenanmaa",
   "officialName": "Ahvenanmaa",
-  "published": "2026-12-05",
-  "summary": "Tällä sivulla näkyvät valtakunnalliset palvelut eivät lähteidensä mukaan koske Ahvenanmaata. Ahvenanmaan omia lähteitä ei ole vielä luettu.",
+  "published": "2026-12-27",
+  "summary": "Ahvenanmaan omista lähteistä tällä sivulla on maakunnan hallituksen kalataloustuki yrityksille ja uusille kalastajille sekä tieto siitä, kuka hoitaa kalatalouden neuvontaa.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Ahvenanmaan omien lähteiden tarkistus tätä hakemistoa varten on vielä kesken.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "27. joulukuuta 2026 luettiin Stöd.ax-sivuston kalataloussivuja ja EHFVF-ohjelman toteutusperiaatteet. Aluksen, kalastusyrityksen tai vesiviljelylaitoksen siirtoa ei ole selvitetty.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.stod.ax/fiskeri"
+      },
+      {
+        "method": "KNOWN_SOURCE",
+        "detail": "https://www.stod.ax/sites/default/files/attachments/page/Principer%20f%C3%B6r%20genomf%C3%B6rande%202021%20-%202027%20version%201%201.pdf"
+      }
+    ]
   },
   "metadata": {
     "language": "fi",
@@ -20,10 +29,118 @@
         "tool": "OTHER",
         "model": "Territorial catalogue",
         "promptVersion": "1.0.0"
+      },
+      {
+        "id": "claude-fi-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "2.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "id": "fi-ahvenanmaa-ehfvf-uudet-yrittajat",
+      "generatorId": "claude-fi-2026-12-27",
+      "name": "Ahvenanmaan EHFVF-tuki yrityksille ja uusille kalastajille",
+      "metaTitle": "Ahvenanmaa: EHFVF-tuki aloittavalle kalastajalle",
+      "metaDescription": "Ahvenanmaan maakunnan hallituksen EHFVF-tuki kalastuksen ja vesiviljelyn yrityksille: ehdot uusille yrittäjille, tukitaso ja hakutapa.",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Ålands landskapsregering",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Euroopan meri-, kalatalous- ja vesiviljelyrahaston (EHFVF) tukea ammattikalastuksen tuotantoon liittyviin investointeihin, mukaan lukien investoinnit uusille kalastajille, sekä tukea vesiviljelyyn. Ammattikalastuksen investointihankkeissa tuki on enintään 40 prosenttia tukikelpoisista kustannuksista, ja sitä voidaan nostaa sivulla mainituin ehdoin. Asetuksen 17, 18 tai 19 artiklan mukaisessa tuessa ammattikalastajille tuki on enintään 40 prosenttia.",
+      "whoCanUseIt": "Ammattikalastuksessa tuensaajan on oltava ammattikalastajarekisterissä, omistettava kalastusalusrekisteriin merkitty vene ja täytettävä ammattikalastajan kriteerit. Uudessa toiminnassa kriteerien täyttymisen edellytykset arvioidaan hakijan laatiman kehittämissuunnitelman perusteella. Vesiviljelyssä ja kalanjalostuksessa yrittäjän on harjoitettava toimintaa kokoaikaisena tai pääasiallisena työnä.",
+      "howToAccess": "Haku tehdään sähköisesti Hyrrä-palvelussa. Tukea voi hakea jatkuvasti tai määräaikaisissa hauissa, jotka maakunnan hallitus ilmoittaa erikseen. Kustannukset ovat tukikelpoisia vasta, kun hakemus on jätetty.",
+      "accessUrl": "https://www.stod.ax/fiskeri/hallbart-fiske/investeringar-fiske",
+      "languages": ["sv"],
+      "calls": [],
+      "notes": "Sivu ei kerro, että jokin määräaikainen haku olisi juuri nyt auki. Tuki ei ole vain nuorille. Maakunnan hallitus päättää tuesta.",
+      "sources": [
+        {
+          "url": "https://www.stod.ax/fiskeri/hallbart-fiske/investeringar-fiske",
+          "title": "Investeringar i fiske, Stöd.ax",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "investeringar för nya fiskare och åtgärder för att förbättra energieffektiviteten inom fisket.",
+            "För investeringsprojekt inom yrkesfisket är stödbeloppet högst 40 procent av investeringens stödberättigade kostnader.",
+            "För stöd till yrkesfiskare enligt artikel 17, 18 eller 19 i EHFVF-förordningen är stödet högst 40 procent."
+          ],
+          "locator": "Stödnivåer och villkor",
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://www.stod.ax/sites/default/files/attachments/page/Principer%20f%C3%B6r%20genomf%C3%B6rande%202021%20-%202027%20version%201%201.pdf",
+          "title": "Principer för genomförande av EHFVF:s program 2021-2027, Ålands landskapsregering",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Stöd kan sökas kontinuerligt eller genom ett tidsbundet ansökningsförfarande.",
+            "Stöd till enskilda näringsidkare eller företag inom yrkesfisket kan beviljas endast om stödtagaren finns registrerad i yrkesfiskarregistret, har en båt registrerad i fiskefartygsregistret",
+            "Vid nyetablering bedöms förutsättningarna att uppnå kriterierna för egentlig yrkesfiskare på basen av en utvecklingsplan"
+          ],
+          "locator": "s. 3-4 (PDF), luvut 3 ja 4",
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://www.stod.ax/fiskeri",
+          "title": "Fiskeri, Stöd.ax",
+          "consultedOn": "2026-12-27",
+          "quotes": ["Observera att kostnader är stödberättigade först efter att ansökan skickats in via Hyrrä."],
+          "locator": "Så här ansöker du om EHFVF-stöd",
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fi-ahvenanmaa-kalatalousneuvonta",
+      "generatorId": "claude-fi-2026-12-27",
+      "name": "Kalastuksen ja kalanviljelyn neuvonta Ahvenanmaalla",
+      "metaTitle": "Ahvenanmaa: kalastuksen ja kalanviljelyn neuvonta",
+      "metaDescription": "Ahvenanmaan maakunnan hallituksen tukisivuston mukaan Ålands fiskare ja Ålands fiskodlarförening hoitavat kalatalouden neuvontaa.",
+      "kind": "ADVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Ålands fiskare ja Ålands fiskodlarförening",
+      "operatorType": "UNKNOWN",
+      "whatItOffers": "Maakunnan hallituksen kalataloustukien sivu ohjaa neuvontaa tarvitsevat näille kahdelle yhdistykselle.",
+      "howToAccess": "Ota yhteyttä Ålands fiskare -järjestöön tai Ålands fiskodlarförening -yhdistykseen.",
+      "accessUrl": "https://www.stod.ax/fiskeri",
+      "languages": ["sv"],
+      "calls": [],
+      "notes": "Lähde ei kerro neuvonnan sisältöä, hintaa eikä koulutustarjontaa, eikä erottele sisävesikalastusta.",
+      "sources": [
+        {
+          "url": "https://www.stod.ax/fiskeri",
+          "title": "Fiskeri, Stöd.ax",
+          "consultedOn": "2026-12-27",
+          "quotes": ["Ålands fiskare och Ålands fiskodlarförening har hand om rådgivning."],
+          "locator": "För rådgivning",
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ]
+    }
+  ],
   "news": [],
-  "limitations": ["Valtakunnalliset palvelut, jotka näkyvät tällä sivulla, eivät lähteidensä mukaan koske Ahvenanmaata."]
+  "limitations": [
+    "Valtakunnallisten palvelujen ja säädösten ei pidä olettaa koskevan Ahvenanmaata.",
+    "Ahvenanmaan omaa aluksen, kalastusyrityksen tai vesiviljelylaitoksen siirron menettelyä ei ole vielä dokumentoitu."
+  ]
 }

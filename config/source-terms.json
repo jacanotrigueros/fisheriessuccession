@@ -2820,6 +2820,19 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "stod.ax",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.stod.ax/sekretesspolicy",
+      "readOn": "2026-12-27",
+      "finding": "The footer pages and the privacy page read carry no copyright or reuse notice; the privacy page covers cookies only.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
