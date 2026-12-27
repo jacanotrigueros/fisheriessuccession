@@ -4,27 +4,66 @@
   "country": "DE",
   "region": "hamburg",
   "officialName": "Hamburg",
-  "published": "2026-12-05",
-  "summary": "Für die gewerbliche Fischerei und Aquakultur in Hamburg gibt es hier die nachgewiesenen Angebote des Bundes und der EU. Eigene Einträge des Landes liegen noch nicht vor.",
+  "published": "2026-12-27",
+  "summary": "Für Hamburg ist die gesetzliche Regel zur Übertragung oder Pacht von Fischereirechten erfasst.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Die Prüfung landeseigener Quellen für dieses Verzeichnis steht noch aus.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Geprüft wurde vor allem das Fischereigesetz. Die übrigen Angebote des Landes sind nur teilweise untersucht.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.lexaris.de/book/version/documentflat/head/1336147"
+      }
+    ]
   },
-  "metaDescription": "Bundesweite und europäische Informationen für die gewerbliche Fischerei und Aquakultur in Hamburg, mit Links zu den amtlichen Quellen.",
+  "metaDescription": "Gesetzliche Regeln zu Fischereirechten in Hamburg sowie Informationen des Bundes und der EU für Fischerei und Aquakultur.",
   "metadata": {
     "language": "de",
     "sourcePolicy": "PUBLIC_SOURCES_ONLY",
     "generatedBy": [
       {
-        "id": "catalogue",
-        "tool": "OTHER",
-        "model": "Territorial catalogue",
-        "promptVersion": "1.0.0"
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "1.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "id": "hamburg-fischereirechte-uebertragung",
+      "generatorId": "claude-regions-2026-12-27",
+      "name": "Fischereirechte: Übertragung nach dem Hamburgischen Fischerei- und Angelgesetz",
+      "metaTitle": "Hamburg: Übertragung von Fischereirechten",
+      "metaDescription": "Was das Hamburgische Fischerei- und Angelgesetz zur Übertragung von Fischereirechten in Hamburg regelt, mit Wortlaut und Link zum Gesetzestext.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Land Hamburg",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Bestehende persönliche Fischereirechte können weder vererbt noch übertragen werden. Das Fischereirecht des Gewässereigentümers ist mit dem Eigentum verbunden; die Ausübung kann an Dritte verpachtet, aber nicht unterverpachtet werden.",
+      "whoCanUseIt": "Wer in Hamburg ein Fischereirecht übernimmt, erbt oder abgibt. Der Kauf oder das Erbe eines Betriebs überträgt damit keine Genehmigung oder Fangerlaubnis; diese sind gesondert zu prüfen.",
+      "howToAccess": "Den verlinkten Gesetzestext lesen und die aktuell geltende Fassung bei der zuständigen Fischereibehörde bestätigen.",
+      "accessUrl": "https://www.lexaris.de/book/version/documentflat/head/1336147",
+      "languages": ["de"],
+      "sources": [
+        {
+          "url": "https://www.lexaris.de/book/version/documentflat/head/1336147",
+          "title": "Hamburgisches Fischerei- und Angelgesetz (HmbFAnG)",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Bestehende persönliche Fischereirechte sind weder vererbbar noch übertragbar.",
+            "Es ist untrennbar mit dem Eigentum verbunden und kann nicht Gegenstand besonderer Rechte sein.",
+            "Die Ausübung des Fischereirechts kann durch die Eigentümerin oder den Eigentümer an Dritte verpachtet werden. Eine Unterverpachtung ist unzulässig."
+          ]
+        }
+      ]
+    }
+  ],
   "news": [],
-  "limitations": []
+  "limitations": [],
+  "metaTitle": "Hamburg: Fischerei und Nachfolge"
 }
