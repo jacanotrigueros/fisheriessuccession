@@ -6,7 +6,7 @@
     "region": "sibensko-kninska"
   },
   "language": "hr",
-  "updatedOn": "2026-12-06",
+  "updatedOn": "2026-12-27",
   "context": ["Za područje Šibensko-kninska županija još nije potvrđena posebna mjera za prijenos ribarskog ili akvakulturnog poslovanja."],
   "portals": [],
   "openData": [],
@@ -49,6 +49,37 @@
       "date": "2026-11-30",
       "by": "RESEARCHER",
       "summary": "Ciljano pretraživanje i pregled službenih stranica; provjera svih instrumenata i prava nije dovršena. Nijedan novi resurs nije prihvaćen."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Očekivani instrumenti provjereni pretragama usmjerenima na županiju i FLAG koji je pokriva; za županiju nije pronađen poseban instrument za ono što je ovdje odgovoreno."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "hr-instrument-1",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Traženo (ribarstvo, plovilo): pročitani napisi o županijskim potporama ribarstvu i marikulturi za 2026. (oprema, promocija, prerada; rok 16.12.2026.), koje ne navode kupnju plovila. Nacionalne mjere i propisi obrađuju se na razini države.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-2",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Traženo (prijenos povlastice): u rezultatima i pročitanim napisima o županijskom programu nije naveden prijenos povlastice ili savjetovanje o njemu. Nacionalne mjere i propisi obrađuju se na razini države.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-3",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Traženo (uzgajalište, koncesija, prijenos): napisi o županijskom programu 2026. ne navode prijenos dozvole ili uzgajališta; poseban postupak nije pronađen. Nacionalne mjere i propisi obrađuju se na razini države.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-4",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Županiju pokrivaju FLAG-ovi Galeb i Lanterna. Galebova mjera 2.2 (natječaj 2025.) educira lokalne dionike, a Lanternina 2.3 dionike i djecu; nijedna nije obuka za ulazak u ribarstvo. Županijska potpora 2026. za promociju i edukacije namijenjena je postojećim subjektima i udrugama.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

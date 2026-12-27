@@ -28,9 +28,9 @@ A country brief lists the instruments a region of that country usually has, and 
 - **Помощ за започващи** — 0 found, 20 looked for and not found, of 20 territories that answered.
 - **Водни разрешителни** — 0 found, 20 looked for and not found, of 20 territories that answered.
 - **Консултации при приемственост** — 0 found, 20 looked for and not found, of 20 territories that answered.
-- **Μεταβίβαση αλιευτικού σκάφους** — 0 found, 1 looked for and not found, of 1 territory that answered.
-- **Θάνατος του κατόχου** — 0 found, 1 looked for and not found, of 1 territory that answered.
-- **Ενισχύσεις** — 0 found, 1 looked for and not found, of 1 territory that answered.
+- **Μεταβίβαση αλιευτικού σκάφους** — 0 found, 4 looked for and not found, of 4 territories that answered.
+- **Θάνατος του κατόχου** — 0 found, 4 looked for and not found, of 4 territories that answered.
+- **Ενισχύσεις** — 0 found, 4 looked for and not found, of 4 territories that answered.
 - **Dědění** — 0 found, 5 looked for and not found, of 5 territories that answered.
 - **Veterinární registrace** — 0 found, 5 looked for and not found, of 5 territories that answered.
 - **Vzdělávání** — 0 found, 5 looked for and not found, of 5 territories that answered.
@@ -42,10 +42,10 @@ A country brief lists the instruments a region of that country usually has, and 
 - **Støtte til nye i erhvervet** — 0 found, of 0 territories that answered.
 - **Erhvervsuddannelse** — 0 found, of 0 territories that answered.
 - **Rådgivning om generationsskifte** — 0 found, of 0 territories that answered.
-- **Loa või omaniku vahetus** — 0 found, of 0 territories that answered.
-- **Toetus alustajale** — 0 found, of 0 territories that answered.
-- **Kutseõpe** — 0 found, of 0 territories that answered.
-- **Nõustamine põlvkondade vahetusel** — 0 found, of 0 territories that answered.
+- **Loa või omaniku vahetus** — 0 found, 13 looked for and not found, of 13 territories that answered.
+- **Toetus alustajale** — 0 found, 13 looked for and not found, of 13 territories that answered.
+- **Kutseõpe** — 0 found, 13 looked for and not found, of 13 territories that answered.
+- **Nõustamine põlvkondade vahetusel** — 0 found, 13 looked for and not found, of 13 territories that answered.
 - **Kalastusaluksen tai kalastusyrityksen luovutus** — 0 found, 5 looked for and not found, of 5 territories that answered.
 - **Vesiviljelylaitoksen siirto** — 0 found, 5 looked for and not found, of 5 territories that answered.
 - **Uusien yrittäjien rahoitus** — 0 found, 5 looked for and not found, of 5 territories that answered.
@@ -58,10 +58,10 @@ A country brief lists the instruments a region of that country usually has, and 
 - **Μεταβίβαση δικαιωμάτων ή αδειών αλιείας** — 0 found, 3 looked for and not found, of 3 territories that answered.
 - **Άδεια και μεταβίβαση μονάδας υδατοκαλλιέργειας** — 0 found, 3 looked for and not found, of 3 territories that answered.
 - **Κατάρτιση και καθοδήγηση για νέους επαγγελματίες** — 0 found, 3 looked for and not found, of 3 territories that answered.
-- **Prva kupnja ribarskog plovila za profesionalnu djelatnost** — 0 found, 2 looked for and not found, of 2 territories that answered.
-- **Prijenos povlastice i ribolovnih prava** — 0 found, 2 looked for and not found, of 2 territories that answered.
-- **Prijenos dozvole za akvakulturu ili uzgajalište** — 0 found, 2 looked for and not found, of 2 territories that answered.
-- **Obrazovanje i podrška ulasku u djelatnost** — 0 found, 2 looked for and not found, of 2 territories that answered.
+- **Prva kupnja ribarskog plovila za profesionalnu djelatnost** — 0 found, 16 looked for and not found, of 16 territories that answered.
+- **Prijenos povlastice i ribolovnih prava** — 0 found, 16 looked for and not found, of 16 territories that answered.
+- **Prijenos dozvole za akvakulturu ili uzgajalište** — 0 found, 16 looked for and not found, of 16 territories that answered.
+- **Obrazovanje i podrška ulasku u djelatnost** — 0 found, 16 looked for and not found, of 16 territories that answered.
 - **Öröklés** — 0 found, 17 looked for and not found, of 17 territories that answered.
 - **Haltermelő telep átvétele** — 0 found, 17 looked for and not found, of 17 territories that answered.
 - **Képzés** — 0 found, 17 looked for and not found, of 17 territories that answered.
@@ -69,10 +69,10 @@ A country brief lists the instruments a region of that country usually has, and 
 - **Aquaculture business transfer** — 0 found, 12 looked for and not found, of 12 territories that answered.
 - **New entrant and investment support** — 0 found, 12 looked for and not found, of 12 territories that answered.
 - **Professional inland fishing and training** — 0 found, 12 looked for and not found, of 12 territories that answered.
-- **Aiuto alla prima acquisizione di un peschereccio** — 1 found, 1 looked for and not found, of 2 territories that answered.
-- **Trasferimento della titolarità e dei diritti di pesca** — 0 found, 2 looked for and not found, of 2 territories that answered.
-- **Subentro in un'impresa o impianto di acquacoltura** — 1 found, 1 looked for and not found, of 2 territories that answered.
-- **Formazione o consulenza per l'ingresso nel settore** — 0 found, 2 looked for and not found, of 2 territories that answered.
+- **Aiuto alla prima acquisizione di un peschereccio** — 1 found, 9 looked for and not found, of 10 territories that answered.
+- **Trasferimento della titolarità e dei diritti di pesca** — 0 found, 10 looked for and not found, of 10 territories that answered.
+- **Subentro in un'impresa o impianto di acquacoltura** — 1 found, 9 looked for and not found, of 10 territories that answered.
+- **Formazione o consulenza per l'ingresso nel settore** — 0 found, 10 looked for and not found, of 10 territories that answered.
 - **Perleidimo tvarkos aprašai** — 0 found, of 0 territories that answered.
 - **Parama pradedantiesiems** — 0 found, of 0 territories that answered.
 - **Konsultacijos perimantiems** — 0 found, of 0 territories that answered.
@@ -89,10 +89,10 @@ A country brief lists the instruments a region of that country usually has, and 
 - **Overdracht van een beroepsvisvergunning** — 0 found, 6 looked for and not found, of 6 territories that answered.
 - **Overdracht van een aquacultuurbedrijf en vergunningen** — 0 found, 6 looked for and not found, of 6 territories that answered.
 - **Subsidies en begeleiding voor nieuwe ondernemers** — 0 found, 6 looked for and not found, of 6 territories that answered.
-- **Pierwszy zakup jednostki połowowej przez młodego rybaka** — 0 found, 8 looked for and not found, of 8 territories that answered.
-- **Przeniesienie uprawnień rybackich i zezwoleń** — 0 found, 8 looked for and not found, of 8 territories that answered.
-- **Przejęcie gospodarstwa akwakultury i pozwoleń** — 0 found, 8 looked for and not found, of 8 territories that answered.
-- **Doradztwo oraz szkolenia dla osób rozpoczynających działalność** — 0 found, 8 looked for and not found, of 8 territories that answered.
+- **Pierwszy zakup jednostki połowowej przez młodego rybaka** — 0 found, 10 looked for and not found, of 10 territories that answered.
+- **Przeniesienie uprawnień rybackich i zezwoleń** — 0 found, 10 looked for and not found, of 10 territories that answered.
+- **Przejęcie gospodarstwa akwakultury i pozwoleń** — 0 found, 10 looked for and not found, of 10 territories that answered.
+- **Doradztwo oraz szkolenia dla osób rozpoczynających działalność** — 0 found, 10 looked for and not found, of 10 territories that answered.
 - **Primeira aquisição de embarcação de pesca profissional** — 0 found, of 0 territories that answered.
 - **Transmissão de licença e direitos de pesca** — 0 found, of 0 territories that answered.
 - **Transmissão de estabelecimento e licença aquícola** — 0 found, of 0 territories that answered.
@@ -958,6 +958,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Prva kupnja ribarskog plovila za profesionalnu djelatnost — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (povlastica, mladi ribari, potpora, plovilo) za Bjelovarsko-bilogorsku županiju; pročitan županijski javni poziv za poljoprivredu 2026. (bbz.hr), koji ne obuhvaća ribarstvo ni akvakulturu. Nije pronađena županijska potpora za prvu kupnju ribarskog plovila. Nacionalne mjere i propisi obrađuju se na razini države.
+- Prijenos povlastice i ribolovnih prava — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (prijenos povlastice, gospodarski ribolov) za Bjelovarsko-bilogorsku županiju: u rezultatima (propisi, županijske stranice) nije pronađen poseban županijski postupak ili savjetovanje za prijenos povlastice i ribolovnih prava. Nacionalne mjere i propisi obrađuju se na razini države.
+- Prijenos dozvole za akvakulturu ili uzgajalište — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (akvakultura, uzgajalište, ribnjak, prijenos dozvole) za Bjelovarsko-bilogorsku županiju: u rezultatima nije pronađen poseban županijski postupak ili usluga za prijenos dozvole ili uzgajališta. Pregledani su uglavnom samo rezultati pretrage. Nacionalne mjere i propisi obrađuju se na razini države.
+- Obrazovanje i podrška ulasku u djelatnost — **looked for, not found**: Pretraga 27. prosinca 2026. Na popisu FLAG-ova 2021.–2027. (flagmreza.hr, pročitan putem alata; općine dijelom sažete) nisam našao FLAG koji navodi mjesta ove županije. U rezultatima nije pronađena županijska obuka ili savjetovanje za ulazak u ribarstvo ili akvakulturu.
+
 ### Blekinge län — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -1032,6 +1039,13 @@ Publishes 1 record:
 ### Brodsko-posavska županija — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Prva kupnja ribarskog plovila za profesionalnu djelatnost — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (ribarstvo, potpora, natječaj): pregledani rezultati s bpz.hr (dokumenti koje sam otvorio nisu bili čitljivi) i strategija FLAG-a Savski vez; nije pronađena županijska potpora za prvu kupnju ribarskog plovila. Nacionalne mjere i propisi obrađuju se na razini države.
+- Prijenos povlastice i ribolovnih prava — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (prijenos povlastice, slatkovodni gospodarski ribolov): u rezultatima nije pronađen poseban županijski postupak ili savjetovanje za prijenos povlastice. Nacionalne mjere i propisi obrađuju se na razini države.
+- Prijenos dozvole za akvakulturu ili uzgajalište — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (akvakultura, ribnjaci, prijenos dozvole): strategija FLAG-a Savski vez spominje mogućnost novih ribnjaka i razvoj novih subjekata, ali ne opisuje prijenos dozvole ili uzgajališta. Nacionalne mjere i propisi obrađuju se na razini države.
+- Obrazovanje i podrška ulasku u djelatnost — **looked for, not found**: Pretraga 27. prosinca 2026. Županiju pokriva FLAG Savski vez; pročitana je njegova strategija 2021.–2027.: edukacija je samo aktivnost unutar mjere M 1.1, bez posebne mjere ili usluge za ulazak u ribarstvo ili akvakulturu.
 
 ### Brussel — region
 
@@ -1357,6 +1371,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Prva kupnja ribarskog plovila za profesionalnu djelatnost — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (mladi ribari, prva kupnja plovila): u rezultatima nije pronađena županijska potpora; u rezultatima se pojavljuje objava FLAG-a Malo misto o nacionalnoj mjeri I.4 (samo naslov, stranica nije pročitana). Nacionalne mjere i propisi obrađuju se na razini države.
+- Prijenos povlastice i ribolovnih prava — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (povlastica, plovilo): u rezultatima nije pronađen poseban županijski postupak ili savjetovanje za prijenos povlastice. Nacionalne mjere i propisi obrađuju se na razini države.
+- Prijenos dozvole za akvakulturu ili uzgajalište — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (marikultura, koncesija, uzgajalište, prijenos): samo rezultati pretrage; nije pronađen poseban županijski postupak ili usluga za prijenos dozvole ili uzgajališta. Nacionalne mjere i propisi obrađuju se na razini države.
+- Obrazovanje i podrška ulasku u djelatnost — **looked for, not found**: Pretraga 27. prosinca 2026. Županiju pokrivaju FLAG-ovi Južni Jadran, Malo misto i Šabakun. Pročitan dio strategije FLAG-a Šabakun: nema posebne mjere za obuku ili ulazak u ribarstvo. Strategije druga dva nisu pročitane; nije pronađena usluga ili obuka za nove ribare.
+
 Still open:
 
 - Prijedlog srednjoročnog plana davanja koncesija na pomorskom dobru za razdoblje 2027.–2029. — Savjetovanje 27.10.–27.11.2026., ne natječaj za koncesiju. Provjeriti usvojeni plan, postupke akvakulture i prava; prilog nije pregledan.
@@ -1469,6 +1490,13 @@ Against the checklist:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Aiuto alla prima acquisizione di un peschereccio — **looked for, not found**: Ricerca del 27 dicembre 2026. Cercati «FEAMPA primo acquisto peschereccio giovani pescatori»: solo risultati di ricerca (regione.fvg.it, europa.regione.fvg.it, bandi di altre regioni); nessun bando del Friuli-Venezia Giulia per la prima acquisizione identificato.
+- Trasferimento della titolarità e dei diritti di pesca — **looked for, not found**: Ricerca del 27 dicembre 2026. Cercati «passaggio di proprietà», «licenza di pesca», «cambio armatore»: nei risultati di ricerca nessuna procedura regionale per il trasferimento di un peschereccio o della licenza.
+- Subentro in un'impresa o impianto di acquacoltura — **looked for, not found**: Ricerca del 27 dicembre 2026. Cercati «subentro», «voltura», «subingresso» per acquacoltura e molluschicoltura: le pagine di regione.fvg.it sulla pesca e la loro modulistica non sono state lette (accesso automatico non riuscito); nei soli risultati nessuna procedura di subentro identificata.
+- Formazione o consulenza per l'ingresso nel settore — **looked for, not found**: Ricerca del 27 dicembre 2026. Cercati formazione e corsi GALPA FVG: letta la pagina GALPA FVG di vg.camcom.it, che non menziona formazione né nuovi operatori; per il resto solo risultati di ricerca.
+
 Considered and left out — 1 lead:
 
 - Pescaturismo — La pagina descrive la diversificazione turistica di imprese e pescatori già operanti. Non documenta un servizio di ingresso o successione: esclusa come scheda autonoma; continuare con licenze e concessioni acquicole.
@@ -1560,6 +1588,13 @@ Against the checklist:
 ### Grad Zagreb — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Prva kupnja ribarskog plovila za profesionalnu djelatnost — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (ribarstvo, potpora) za Grad Zagreb: u rezultatima (zagreb.hr: potpore poljoprivredi, obrtima) nije pronađena gradska potpora za prvu kupnju ribarskog plovila. Samo rezultati pretrage. Nacionalne mjere i propisi obrađuju se na razini države.
+- Prijenos povlastice i ribolovnih prava — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (povlastica, slatkovodni ribolov): u rezultatima nije pronađen poseban gradski postupak za prijenos povlastice. Nacionalne mjere i propisi obrađuju se na razini države.
+- Prijenos dozvole za akvakulturu ili uzgajalište — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (akvakultura, uzgajalište): u rezultatima nije pronađen poseban gradski postupak ili usluga za prijenos dozvole ili uzgajališta. Samo rezultati pretrage. Nacionalne mjere i propisi obrađuju se na razini države.
+- Obrazovanje i podrška ulasku u djelatnost — **looked for, not found**: Pretraga 27. prosinca 2026. Traženi su tečajevi osposobljavanja u Zagrebu: rezultati upućuju na nacionalne pravilnike o osposobljavanju; na pročitanom popisu FLAG-ova nisam našao FLAG za Zagreb, niti posebnu gradsku uslugu za ulazak u djelatnost.
 
 ### Grand Est — region
 
@@ -1772,6 +1807,13 @@ Still open:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Loa või omaniku vahetus — **looked for, not found**: 27.12.2026 otsiti (Harju maakond; märksõnad: omaniku vahetus, püügiluba, tegevusluba, üleandmine). Otsingutulemustes ei leitud selle maakonna kohta loa või omaniku vahetuse reeglit ega vormi. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Toetus alustajale — **looked for, not found**: 27.12.2026 otsiti (Harju maakond; märksõnad: toetus, alustaja, noor kalur, taotlusvoor). Otsingutulemustes ei leitud selle maakonna kohta toetust alustavale või noorele kalurile ega vesiviljelejale. Kalanduspiirkonna tegevusrühm: Harjumaa kalanduspiirkond. Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Kutseõpe — **looked for, not found**: 27.12.2026 otsiti (Harju maakond; märksõnad: koolitus, kutseõpe, kalakasvatus). Otsingutulemustes ei leitud selle maakonna kohta kutseõpet ega koolitust. Kalanduspiirkonna tegevusrühm: Harjumaa kalanduspiirkond. Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Nõustamine põlvkondade vahetusel — **looked for, not found**: 27.12.2026 otsiti (Harju maakond; märksõnad: nõustamine, põlvkondade vahetus, võrgustik). Otsingutulemustes ei leitud selle maakonna kohta põlvkondade vahetuse nõustamist ega võrgustikku. Kalanduspiirkonna tegevusrühm: Harjumaa kalanduspiirkond. Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+
 ### Hauts-de-France — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -1822,6 +1864,13 @@ Against the checklist:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Loa või omaniku vahetus — **looked for, not found**: 27.12.2026 otsiti (Hiiu maakond; märksõnad: omaniku vahetus, püügiluba, tegevusluba, üleandmine). Otsingutulemustes ei leitud selle maakonna kohta loa või omaniku vahetuse reeglit ega vormi. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Toetus alustajale — **looked for, not found**: 27.12.2026 otsiti (Hiiu maakond; märksõnad: toetus, alustaja, noor kalur, taotlusvoor). Otsingutulemustes ei leitud selle maakonna kohta toetust alustavale või noorele kalurile ega vesiviljelejale. Kalanduspiirkonna tegevusrühm: Hiiumaa kalanduspiirkond (MTÜ Hiiukala). Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Kutseõpe — **looked for, not found**: 27.12.2026 otsiti (Hiiu maakond; märksõnad: koolitus, kutseõpe, kalakasvatus). Otsingutulemustes ei leitud selle maakonna kohta kutseõpet ega koolitust. Kalanduspiirkonna tegevusrühm: Hiiumaa kalanduspiirkond (MTÜ Hiiukala). Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Nõustamine põlvkondade vahetusel — **looked for, not found**: 27.12.2026 otsiti (Hiiu maakond; märksõnad: nõustamine, põlvkondade vahetus, võrgustik). Otsingutulemustes ei leitud selle maakonna kohta põlvkondade vahetuse nõustamist ega võrgustikku. Kalanduspiirkonna tegevusrühm: Hiiumaa kalanduspiirkond (MTÜ Hiiukala). Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+
 ### Hlavní město Praha — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -1835,6 +1884,13 @@ Against the checklist:
 ### Ida-Viru maakond — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Loa või omaniku vahetus — **looked for, not found**: 27.12.2026 otsiti (Ida-Viru maakond; märksõnad: omaniku vahetus, püügiluba, tegevusluba, üleandmine). Otsingutulemustes ei leitud selle maakonna kohta loa või omaniku vahetuse reeglit ega vormi. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Toetus alustajale — **looked for, not found**: 27.12.2026 otsiti (Ida-Viru maakond; märksõnad: toetus, alustaja, noor kalur, taotlusvoor). Otsingutulemustes ei leitud selle maakonna kohta toetust alustavale või noorele kalurile ega vesiviljelejale. Kalanduspiirkonna tegevusrühm: Virumaa kalanduspiirkond; Peipsi ääres võib olla ka Peipsi piirkond. Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Kutseõpe — **looked for, not found**: 27.12.2026 otsiti (Ida-Viru maakond; märksõnad: koolitus, kutseõpe, kalakasvatus). Otsingutulemustes ei leitud selle maakonna kohta kutseõpet ega koolitust. Kalanduspiirkonna tegevusrühm: Virumaa kalanduspiirkond; Peipsi ääres võib olla ka Peipsi piirkond. Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Nõustamine põlvkondade vahetusel — **looked for, not found**: 27.12.2026 otsiti (Ida-Viru maakond; märksõnad: nõustamine, põlvkondade vahetus, võrgustik). Otsingutulemustes ei leitud selle maakonna kohta põlvkondade vahetuse nõustamist ega võrgustikku. Kalanduspiirkonna tegevusrühm: Virumaa kalanduspiirkond; Peipsi ääres võib olla ka Peipsi piirkond. Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
 
 ### Ignalinos rajono savivaldybė — region
 
@@ -2073,6 +2129,13 @@ Against the checklist:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Prva kupnja ribarskog plovila za profesionalnu djelatnost — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (mladi ribari, prva kupnja plovila): u rezultatima nije pronađena županijska potpora (stranica Pinna nobilis iz razdoblja 2014.–2020. imala je takvu podmjeru, što je proteklo razdoblje). Nacionalne mjere i propisi obrađuju se na razini države.
+- Prijenos povlastice i ribolovnih prava — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (prijenos povlastice): u rezultatima (istra-istria.hr, propisi) nije pronađen poseban županijski postupak ili savjetovanje. Nacionalne mjere i propisi obrađuju se na razini države.
+- Prijenos dozvole za akvakulturu ili uzgajalište — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (uzgajalište, Lim, koncesija, prijenos): samo rezultati pretrage; nije pronađen županijski postupak za prijenos dozvole ili uzgajališta. Nacionalne mjere i propisi obrađuju se na razini države.
+- Obrazovanje i podrška ulasku u djelatnost — **looked for, not found**: Pretraga 27. prosinca 2026. Istru pokrivaju FLAG-ovi Alba, Istarska batana, Istarski švoj i Pinna nobilis. Pročitana strategija FLAG-a Istarski švoj nema posebne mjere za obuku ili ulazak novih ribara; kod Pinna nobilis pročitana je samo strategija 2014.–2020. Strategije Albe i Istarske batane nisu pročitane.
+
 Still open:
 
 - Srednjoročni plan davanja koncesija – Istarska županija — Rezultat pretraživanja upućuje na koncesiju za uzgoj školjkaša u Limskom zaljevu. PDF nije otvoren niti pregledan; provjeriti aktualni natječaj, datume i prava.
@@ -2196,6 +2259,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 ### Jõgeva maakond — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Loa või omaniku vahetus — **looked for, not found**: 27.12.2026 otsiti (Jõgeva maakond; märksõnad: omaniku vahetus, püügiluba, tegevusluba, üleandmine). Otsingutulemustes ei leitud selle maakonna kohta loa või omaniku vahetuse reeglit ega vormi. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Toetus alustajale — **looked for, not found**: 27.12.2026 otsiti (Jõgeva maakond; märksõnad: toetus, alustaja, noor kalur, taotlusvoor). Otsingutulemustes ei leitud selle maakonna kohta toetust alustavale või noorele kalurile ega vesiviljelejale. Kalanduspiirkonna tegevusrühm: Peipsi kalanduspiirkond (seos nime ja järve asukoha põhjal). Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Kutseõpe — **looked for, not found**: 27.12.2026 otsiti (Jõgeva maakond; märksõnad: koolitus, kutseõpe, kalakasvatus). Otsingutulemustes ei leitud selle maakonna kohta kutseõpet ega koolitust. Kalanduspiirkonna tegevusrühm: Peipsi kalanduspiirkond (seos nime ja järve asukoha põhjal). Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Nõustamine põlvkondade vahetusel — **looked for, not found**: 27.12.2026 otsiti (Jõgeva maakond; märksõnad: nõustamine, põlvkondade vahetus, võrgustik). Otsingutulemustes ei leitud selle maakonna kohta põlvkondade vahetuse nõustamist ega võrgustikku. Kalanduspiirkonna tegevusrühm: Peipsi kalanduspiirkond (seos nime ja järve asukoha põhjal). Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
 
 ### Jonavos rajono savivaldybė — region
 
@@ -2669,6 +2739,13 @@ Still open:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Prva kupnja ribarskog plovila za profesionalnu djelatnost — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (povlastica, mladi ribari, potpora, plovilo) za Karlovačku županiju; u rezultatima (kazup.hr) takva potpora nije pronađena. Nije pronađena županijska potpora za prvu kupnju ribarskog plovila. Nacionalne mjere i propisi obrađuju se na razini države.
+- Prijenos povlastice i ribolovnih prava — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (prijenos povlastice, gospodarski ribolov) za Karlovačku županiju: u rezultatima (propisi, županijske stranice) nije pronađen poseban županijski postupak ili savjetovanje za prijenos povlastice i ribolovnih prava. Nacionalne mjere i propisi obrađuju se na razini države.
+- Prijenos dozvole za akvakulturu ili uzgajalište — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (akvakultura, uzgajalište, ribnjak, prijenos dozvole) za Karlovačku županiju: u rezultatima nije pronađen poseban županijski postupak ili usluga za prijenos dozvole ili uzgajališta. Pregledani su uglavnom samo rezultati pretrage. Nacionalne mjere i propisi obrađuju se na razini države.
+- Obrazovanje i podrška ulasku u djelatnost — **looked for, not found**: Pretraga 27. prosinca 2026. Županiju pokriva FLAG Četiri rijeke; pročitana je njegova strategija 2021.–2027.: edukacija je aktivnost unutar mjera M1.1, M1.2 i M2.1, bez posebne mjere ili usluge za ulazak u ribarstvo ili akvakulturu.
+
 ### Karlovarský kraj — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -2783,6 +2860,13 @@ Against the checklist:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Prva kupnja ribarskog plovila za profesionalnu djelatnost — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (povlastica, mladi ribari, potpora, plovilo) za Koprivničko-križevačku županiju; u rezultatima (kckzz.hr) takva potpora nije pronađena. Nije pronađena županijska potpora za prvu kupnju ribarskog plovila. Nacionalne mjere i propisi obrađuju se na razini države.
+- Prijenos povlastice i ribolovnih prava — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (prijenos povlastice, gospodarski ribolov) za Koprivničko-križevačku županiju: u rezultatima (propisi, županijske stranice) nije pronađen poseban županijski postupak ili savjetovanje za prijenos povlastice i ribolovnih prava. Nacionalne mjere i propisi obrađuju se na razini države.
+- Prijenos dozvole za akvakulturu ili uzgajalište — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (akvakultura, uzgajalište, ribnjak, prijenos dozvole) za Koprivničko-križevačku županiju: u rezultatima nije pronađen poseban županijski postupak ili usluga za prijenos dozvole ili uzgajališta. Pregledani su uglavnom samo rezultati pretrage. Nacionalne mjere i propisi obrađuju se na razini države.
+- Obrazovanje i podrška ulasku u djelatnost — **looked for, not found**: Pretraga 27. prosinca 2026. Na popisu FLAG-ova 2021.–2027. (flagmreza.hr, pročitan putem alata; općine dijelom sažete) nisam našao FLAG koji navodi mjesta ove županije. U rezultatima nije pronađena županijska obuka ili savjetovanje za ulazak u ribarstvo ili akvakulturu.
+
 ### Koroška regija — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -2808,6 +2892,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 ### Krapinsko-zagorska županija — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Prva kupnja ribarskog plovila za profesionalnu djelatnost — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (povlastica, mladi ribari, potpora, plovilo) za Krapinsko-zagorsku županiju; u rezultatima pretrage takva potpora nije pronađena. Nije pronađena županijska potpora za prvu kupnju ribarskog plovila. Nacionalne mjere i propisi obrađuju se na razini države.
+- Prijenos povlastice i ribolovnih prava — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (prijenos povlastice, gospodarski ribolov) za Krapinsko-zagorsku županiju: u rezultatima (propisi, županijske stranice) nije pronađen poseban županijski postupak ili savjetovanje za prijenos povlastice i ribolovnih prava. Nacionalne mjere i propisi obrađuju se na razini države.
+- Prijenos dozvole za akvakulturu ili uzgajalište — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (akvakultura, uzgajalište, ribnjak, prijenos dozvole) za Krapinsko-zagorsku županiju: u rezultatima nije pronađen poseban županijski postupak ili usluga za prijenos dozvole ili uzgajališta. Pregledani su uglavnom samo rezultati pretrage. Nacionalne mjere i propisi obrađuju se na razini države.
+- Obrazovanje i podrška ulasku u djelatnost — **looked for, not found**: Pretraga 27. prosinca 2026. Na popisu FLAG-ova 2021.–2027. (flagmreza.hr, pročitan putem alata; općine dijelom sažete) nisam našao FLAG koji navodi mjesta ove županije. U rezultatima nije pronađena županijska obuka ili savjetovanje za ulazak u ribarstvo ili akvakulturu.
 
 Considered and left out — 1 lead:
 
@@ -2985,9 +3076,23 @@ Considered and left out — 1 lead:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Loa või omaniku vahetus — **looked for, not found**: 27.12.2026 otsiti (Lääne maakond; märksõnad: omaniku vahetus, püügiluba, tegevusluba, üleandmine). Otsingutulemustes ei leitud selle maakonna kohta loa või omaniku vahetuse reeglit ega vormi. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Toetus alustajale — **looked for, not found**: 27.12.2026 otsiti (Lääne maakond; märksõnad: toetus, alustaja, noor kalur, taotlusvoor). Otsingutulemustes ei leitud selle maakonna kohta toetust alustavale või noorele kalurile ega vesiviljelejale. Kalanduspiirkonna tegevusrühm: Läänemaa kalanduspiirkond. Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Kutseõpe — **looked for, not found**: 27.12.2026 otsiti (Lääne maakond; märksõnad: koolitus, kutseõpe, kalakasvatus). Otsingutulemustes ei leitud selle maakonna kohta kutseõpet ega koolitust. Kalanduspiirkonna tegevusrühm: Läänemaa kalanduspiirkond. Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Nõustamine põlvkondade vahetusel — **looked for, not found**: 27.12.2026 otsiti (Lääne maakond; märksõnad: nõustamine, põlvkondade vahetus, võrgustik). Otsingutulemustes ei leitud selle maakonna kohta põlvkondade vahetuse nõustamist ega võrgustikku. Kalanduspiirkonna tegevusrühm: Läänemaa kalanduspiirkond. Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+
 ### Lääne-Viru maakond — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Loa või omaniku vahetus — **looked for, not found**: 27.12.2026 otsiti (Lääne-Viru maakond; märksõnad: omaniku vahetus, püügiluba, tegevusluba, üleandmine). Otsingutulemustes ei leitud selle maakonna kohta loa või omaniku vahetuse reeglit ega vormi. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Toetus alustajale — **looked for, not found**: 27.12.2026 otsiti (Lääne-Viru maakond; märksõnad: toetus, alustaja, noor kalur, taotlusvoor). Otsingutulemustes ei leitud selle maakonna kohta toetust alustavale või noorele kalurile ega vesiviljelejale. Kalanduspiirkonna tegevusrühm: Virumaa kalanduspiirkond. Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Kutseõpe — **looked for, not found**: 27.12.2026 otsiti (Lääne-Viru maakond; märksõnad: koolitus, kutseõpe, kalakasvatus). Otsingutulemustes ei leitud selle maakonna kohta kutseõpet ega koolitust. Kalanduspiirkonna tegevusrühm: Virumaa kalanduspiirkond. Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Nõustamine põlvkondade vahetusel — **looked for, not found**: 27.12.2026 otsiti (Lääne-Viru maakond; märksõnad: nõustamine, põlvkondade vahetus, võrgustik). Otsingutulemustes ei leitud selle maakonna kohta põlvkondade vahetuse nõustamist ega võrgustikku. Kalanduspiirkonna tegevusrühm: Virumaa kalanduspiirkond. Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
 
 ### Laois — region
 
@@ -3020,6 +3125,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Aiuto alla prima acquisizione di un peschereccio — **looked for, not found**: Ricerca del 27 dicembre 2026. Cercato «FEAMPA primo acquisto peschereccio giovani pescatori»: letti la scheda G04853/2026 (investimenti a bordo e nei porti) e l'avviso G10874/2026 (indennizzi); nessuno finanzia la prima acquisizione. Non letti gli altri avvisi emersi.
+- Trasferimento della titolarità e dei diritti di pesca — **looked for, not found**: Ricerca del 27 dicembre 2026. Cercati «subentro licenza» e «pesca professionale»: letta la pagina regionale sulla licenza di pesca professionale di tipo A, che non tratta subentro o trasferimento e non riguarda il trasferimento di un peschereccio.
+- Subentro in un'impresa o impianto di acquacoltura — **looked for, not found**: Ricerca del 27 dicembre 2026. Cercati «subentro concessione acquacoltura»: nei risultati di ricerca e nella pagina regionale sulla pesca professionale letta non compare una procedura di subentro.
+- Formazione o consulenza per l'ingresso nel settore — **looked for, not found**: Ricerca del 27 dicembre 2026. Cercati corsi GALPA/FLAG Lazio e ARSIAL: la pagina formazione ARSIAL letta cita corsi per guardie giurate ittiche volontarie, non per l'ingresso nella pesca o acquacoltura; nessun altro servizio identificato.
+
 Still open:
 
 - Pesca professionale — rilascio e rinnovo della licenza — La Regione indica domanda all'Area Decentrata Agricoltura competente, licenza A di sei anni rinnovabile e documentazione dell'impresa. Verificare normativa e note legali dello stesso host; nessuna trasferibilità automatica.
@@ -3046,6 +3158,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 ### Ličko-senjska županija — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Prva kupnja ribarskog plovila za profesionalnu djelatnost — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (mladi ribari, plovilo): pročitan članak o natječaju FLAG-a Tramuntana (2025.) za radionice plovila, opremu i alate, ne za prvu kupnju; nije pronađena županijska potpora. Nacionalne mjere i propisi obrađuju se na razini države.
+- Prijenos povlastice i ribolovnih prava — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (povlastica, plovilo): u rezultatima nije pronađen poseban županijski postupak ili savjetovanje za prijenos povlastice. Nacionalne mjere i propisi obrađuju se na razini države.
+- Prijenos dozvole za akvakulturu ili uzgajalište — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (pastrva, marikultura, koncesija, prijenos): samo rezultati pretrage; nije pronađen poseban županijski postupak ili usluga za prijenos dozvole ili uzgajališta. Nacionalne mjere i propisi obrađuju se na razini države.
+- Obrazovanje i podrška ulasku u djelatnost — **looked for, not found**: Pretraga 27. prosinca 2026. Županiju pokrivaju FLAG-ovi Tramuntana i Četiri rijeke (Otočac). Pročitane su njihove strategije 2021.–2027. (dijelom): nema posebne mjere za obuku ili ulazak novih ribara; edukacija je samo aktivnost unutar drugih mjera.
 
 Still open:
 
@@ -3206,6 +3325,13 @@ Still open:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Aiuto alla prima acquisizione di un peschereccio — **looked for, not found**: Ricerca del 27 dicembre 2026. Letto il calendario FEAMPA della Regione Marche (versione 31.12.2025): non elenca il primo acquisto di un peschereccio per giovani (111602). Letti anche due decreti 2026 di sostegno alle imprese: non lo riguardano.
+- Trasferimento della titolarità e dei diritti di pesca — **looked for, not found**: Ricerca del 27 dicembre 2026. Cercati «licenza di pesca», «cambio armatore», «trasferimento»: nei risultati di ricerca (bandi.regione.marche.it, normativa) nessuna procedura regionale.
+- Subentro in un'impresa o impianto di acquacoltura — **looked for, not found**: Ricerca del 27 dicembre 2026. Cercati «subingresso», «voltura» per acquacoltura e mitilicoltura: solo risultati di ricerca; nessuna procedura regionale identificata.
+- Formazione o consulenza per l'ingresso nel settore — **looked for, not found**: Ricerca del 27 dicembre 2026. Letta la pagina regionale CLLD-GAL Pesca (GALPA Marche): nessun bando di formazione o per nuovi operatori; il calendario FEAMPA letto non ne elenca. Nessun corso identificato nei risultati.
+
 Considered and left out — 1 lead:
 
 - FAQ sulle licenze di pesca nelle acque interne — Domanda generale sulle licenze nelle acque interne, senza il percorso professionale.
@@ -3309,6 +3435,13 @@ What this file does not cover:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Prva kupnja ribarskog plovila za profesionalnu djelatnost — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (povlastica, mladi ribari, potpora, plovilo) za Međimursku županiju; u rezultatima pretrage takva potpora nije pronađena. Nije pronađena županijska potpora za prvu kupnju ribarskog plovila. Nacionalne mjere i propisi obrađuju se na razini države.
+- Prijenos povlastice i ribolovnih prava — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (prijenos povlastice, gospodarski ribolov) za Međimursku županiju: u rezultatima (propisi, županijske stranice) nije pronađen poseban županijski postupak ili savjetovanje za prijenos povlastice i ribolovnih prava. Nacionalne mjere i propisi obrađuju se na razini države.
+- Prijenos dozvole za akvakulturu ili uzgajalište — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (akvakultura, uzgajalište, ribnjak, prijenos dozvole) za Međimursku županiju: u rezultatima nije pronađen poseban županijski postupak ili usluga za prijenos dozvole ili uzgajališta. Pregledani su uglavnom samo rezultati pretrage. Nacionalne mjere i propisi obrađuju se na razini države.
+- Obrazovanje i podrška ulasku u djelatnost — **looked for, not found**: Pretraga 27. prosinca 2026. Na popisu FLAG-ova 2021.–2027. (flagmreza.hr, pročitan putem alata; općine dijelom sažete) nisam našao FLAG koji navodi mjesta ove županije. U rezultatima nije pronađena županijska obuka ili savjetovanje za ulazak u ribarstvo ili akvakulturu.
+
 ### Melilla — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -3334,6 +3467,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 ### Molise — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Aiuto alla prima acquisizione di un peschereccio — **looked for, not found**: Ricerca del 27 dicembre 2026. Cercato «FEAMPA giovani pescatori primo peschereccio Molise»: solo risultati di ricerca, quasi tutti di altre regioni; nessun bando molisano identificato.
+- Trasferimento della titolarità e dei diritti di pesca — **looked for, not found**: Ricerca del 27 dicembre 2026. Cercati «licenza di pesca», «cambio armatore», «Termoli»: nei risultati di ricerca nessuna procedura regionale.
+- Subentro in un'impresa o impianto di acquacoltura — **looked for, not found**: Ricerca del 27 dicembre 2026. Cercati «subentro», «voltura» di concessioni per acquacoltura: nei risultati di ricerca nessuna procedura molisana.
+- Formazione o consulenza per l'ingresso nel settore — **looked for, not found**: Ricerca del 27 dicembre 2026. Letto un articolo (primonumero.it, marzo 2026) sulla strategia del GAL Mare Molise Costiero, che annuncia percorsi di formazione e consulenza per le imprese; nessun corso o servizio aperto a nuovi operatori è stato identificato.
 
 Still open:
 
@@ -3612,6 +3752,13 @@ Against the checklist:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Prva kupnja ribarskog plovila za profesionalnu djelatnost — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (povlastica, mladi ribari, potpora, plovilo) za Osječko-baranjsku županiju; u rezultatima takva potpora nije pronađena. Nije pronađena županijska potpora za prvu kupnju ribarskog plovila. Nacionalne mjere i propisi obrađuju se na razini države.
+- Prijenos povlastice i ribolovnih prava — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (prijenos povlastice, gospodarski ribolov) za Osječko-baranjsku županiju: u rezultatima (propisi, županijske stranice) nije pronađen poseban županijski postupak ili savjetovanje za prijenos povlastice i ribolovnih prava. Nacionalne mjere i propisi obrađuju se na razini države.
+- Prijenos dozvole za akvakulturu ili uzgajalište — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (akvakultura, uzgajalište, ribnjak, prijenos dozvole) za Osječko-baranjsku županiju: u rezultatima nije pronađen poseban županijski postupak ili usluga za prijenos dozvole ili uzgajališta. Pregledani su uglavnom samo rezultati pretrage. Nacionalne mjere i propisi obrađuju se na razini države.
+- Obrazovanje i podrška ulasku u djelatnost — **looked for, not found**: Pretraga 27. prosinca 2026. Županiju pokriva FLAG Pannonia; pročitana je njegova strategija 2021.–2027.: edukacija je samo prihvatljiv trošak u mjerama 1.2 i 2.2, bez posebne mjere ili usluge za nove ribare ili uzgajivače.
+
 ### Osrednjeslovenska regija — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -3699,6 +3846,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Loa või omaniku vahetus — **looked for, not found**: 27.12.2026 otsiti (Pärnu maakond; märksõnad: omaniku vahetus, püügiluba, tegevusluba, üleandmine). Otsingutulemustes ei leitud selle maakonna kohta loa või omaniku vahetuse reeglit ega vormi. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Toetus alustajale — **looked for, not found**: 27.12.2026 otsiti (Pärnu maakond; märksõnad: toetus, alustaja, noor kalur, taotlusvoor). Otsingutulemustes ei leitud selle maakonna kohta toetust alustavale või noorele kalurile ega vesiviljelejale. Kalanduspiirkonna tegevusrühm: Pärnumaa kalanduspiirkond (Liivi Lahe Kalanduskogu). Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Kutseõpe — **looked for, not found**: 27.12.2026 otsiti (Pärnu maakond; märksõnad: koolitus, kutseõpe, kalakasvatus). Otsingutulemustes ei leitud selle maakonna kohta kutseõpet ega koolitust. Kalanduspiirkonna tegevusrühm: Pärnumaa kalanduspiirkond (Liivi Lahe Kalanduskogu). Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Nõustamine põlvkondade vahetusel — **looked for, not found**: 27.12.2026 otsiti (Pärnu maakond; märksõnad: nõustamine, põlvkondade vahetus, võrgustik). Otsingutulemustes ei leitud selle maakonna kohta põlvkondade vahetuse nõustamist ega võrgustikku. Kalanduspiirkonna tegevusrühm: Pärnumaa kalanduspiirkond (Liivi Lahe Kalanduskogu). Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+
 ### Pasvalio rajono savivaldybė — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -3737,6 +3891,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 ### Piemonte — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Aiuto alla prima acquisizione di un peschereccio — **looked for, not found**: Ricerca del 27 dicembre 2026. Letta la pagina FEAMPA 2021-2027 di Regione Piemonte: i sei bandi elencati (scaduti) non riguardano la prima acquisizione di un peschereccio.
+- Trasferimento della titolarità e dei diritti di pesca — **looked for, not found**: Ricerca del 27 dicembre 2026. Cercati «subentro licenza», «pesca professionale»: la pagina regionale sulla licenza di pesca non è stata letta (accesso automatico non riuscito); nei soli risultati nessuna procedura di trasferimento di barca o licenza.
+- Subentro in un'impresa o impianto di acquacoltura — **looked for, not found**: Ricerca del 27 dicembre 2026. Cercati «voltura concessione impianto», «subentro» per piscicoltura: solo risultati di ricerca (bollettino regionale); nessuna procedura di subentro in un impianto di acquacoltura identificata.
+- Formazione o consulenza per l'ingresso nel settore — **looked for, not found**: Ricerca del 27 dicembre 2026. Cercati corsi per nuovi operatori: la pagina FEAMPA letta non elenca formazione professionale (solo laboratori gastronomici); nessun corso identificato nei risultati.
 
 Still open:
 
@@ -3846,6 +4007,13 @@ Still open:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Loa või omaniku vahetus — **looked for, not found**: 27.12.2026 otsiti (Põlva maakond; märksõnad: omaniku vahetus, püügiluba, tegevusluba, üleandmine). Otsingutulemustes ei leitud selle maakonna kohta loa või omaniku vahetuse reeglit ega vormi. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Toetus alustajale — **looked for, not found**: 27.12.2026 otsiti (Põlva maakond; märksõnad: toetus, alustaja, noor kalur, taotlusvoor). Otsingutulemustes ei leitud selle maakonna kohta toetust alustavale või noorele kalurile ega vesiviljelejale. Kalanduspiirkonna tegevusrühm: Peipsi kalanduspiirkond (seos nime ja järve asukoha põhjal). Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Kutseõpe — **looked for, not found**: 27.12.2026 otsiti (Põlva maakond; märksõnad: koolitus, kutseõpe, kalakasvatus). Otsingutulemustes ei leitud selle maakonna kohta kutseõpet ega koolitust. Kalanduspiirkonna tegevusrühm: Peipsi kalanduspiirkond (seos nime ja järve asukoha põhjal). Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Nõustamine põlvkondade vahetusel — **looked for, not found**: 27.12.2026 otsiti (Põlva maakond; märksõnad: nõustamine, põlvkondade vahetus, võrgustik). Otsingutulemustes ei leitud selle maakonna kohta põlvkondade vahetuse nõustamist ega võrgustikku. Kalanduspiirkonna tegevusrühm: Peipsi kalanduspiirkond (seos nime ja järve asukoha põhjal). Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+
 ### Pomorskie — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -3871,6 +4039,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Prva kupnja ribarskog plovila za profesionalnu djelatnost — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (povlastica, mladi ribari, potpora, plovilo) za Požeško-slavonsku županiju; u rezultatima (pszupanija.hr) takva potpora nije pronađena. Nije pronađena županijska potpora za prvu kupnju ribarskog plovila. Nacionalne mjere i propisi obrađuju se na razini države.
+- Prijenos povlastice i ribolovnih prava — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (prijenos povlastice, gospodarski ribolov) za Požeško-slavonsku županiju: u rezultatima (propisi, županijske stranice) nije pronađen poseban županijski postupak ili savjetovanje za prijenos povlastice i ribolovnih prava. Nacionalne mjere i propisi obrađuju se na razini države.
+- Prijenos dozvole za akvakulturu ili uzgajalište — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (akvakultura, uzgajalište, ribnjak, prijenos dozvole) za Požeško-slavonsku županiju: u rezultatima nije pronađen poseban županijski postupak ili usluga za prijenos dozvole ili uzgajališta. Pregledani su uglavnom samo rezultati pretrage. Nacionalne mjere i propisi obrađuju se na razini države.
+- Obrazovanje i podrška ulasku u djelatnost — **looked for, not found**: Pretraga 27. prosinca 2026. Na popisu FLAG-ova 2021.–2027. (flagmreza.hr, pročitan putem alata; općine dijelom sažete) nisam našao FLAG koji navodi mjesta ove županije. U rezultatima nije pronađena županijska obuka ili savjetovanje za ulazak u ribarstvo ili akvakulturu. Strategija susjednog FLAG-a Savski vez obuhvaća samo Brodsko-posavsku županiju.
+
 ### Preiļu novads — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -3892,6 +4067,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 ### Primorsko-goranska županija — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Prva kupnja ribarskog plovila za profesionalnu djelatnost — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (mladi ribari, plovilo): pročitan natječaj FLAG-a Kvarner za mjeru 1 (2026.), namijenjen postojećim subjektima; nije pronađena županijska potpora za prvu kupnju plovila. Nacionalne mjere i propisi obrađuju se na razini države.
+- Prijenos povlastice i ribolovnih prava — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (prijenos povlastice): u rezultatima nije pronađen poseban županijski postupak ili savjetovanje. Nacionalne mjere i propisi obrađuju se na razini države.
+- Prijenos dozvole za akvakulturu ili uzgajalište — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (marikultura, koncesija, prijenos): samo rezultati pretrage; nije pronađen poseban županijski postupak ili usluga za prijenos dozvole ili uzgajališta. Nacionalne mjere i propisi obrađuju se na razini države.
+- Obrazovanje i podrška ulasku u djelatnost — **looked for, not found**: Pretraga 27. prosinca 2026. Županiju pokrivaju FLAG-ovi Kvarner, Tunera i Vela vrata. Pročitani dijelovi strategija Kvarnera i Vela vrata nemaju posebnu mjeru za obuku ili ulazak novih ribara (Vela vrata: tek uključivanje mladih u projektima suradnje). Strategija Tunere nije pročitana.
 
 Considered and left out — 1 lead:
 
@@ -3938,6 +4120,13 @@ Still open:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Aiuto alla prima acquisizione di un peschereccio — **looked for, not found**: Ricerca del 27 dicembre 2026. Cercato «FEAMPA primo acquisto» per il Trentino: nei risultati (provincia.tn.it) compaiono bandi FEAMPA per l'acquacoltura, nessuno per la prima acquisizione di un peschereccio. Solo risultati di ricerca.
+- Trasferimento della titolarità e dei diritti di pesca — **looked for, not found**: Ricerca del 27 dicembre 2026. Letta la pagina provinciale sulla domanda di licenza di pesca: cita la licenza di tipo A per professionisti ma non il suo trasferimento né quello di imbarcazioni.
+- Subentro in un'impresa o impianto di acquacoltura — **looked for, not found**: Ricerca del 27 dicembre 2026. Cercati «subentro», «voltura» di concessioni per troticoltura: solo risultati di ricerca; nessuna procedura di subentro identificata.
+- Formazione o consulenza per l'ingresso nel settore — **looked for, not found**: Ricerca del 27 dicembre 2026. Letti un comunicato provinciale sull'acquacoltura (richiama formazione e nuovi ingressi, senza un servizio specifico) e il programma dei corsi di abilitazione alla pesca FEM 2026 (non indica un percorso professionale). Nessun servizio di ingresso identificato.
+
 Considered and left out — 1 lead:
 
 - FEAMPA — acquacoltura sostenibile, bando 2026 — Bando chiuso il 16 settembre 2026. Finanziava investimenti ambientali di imprese di acquacoltura già attive e non documentava il subentro o il primo insediamento.
@@ -3957,6 +4146,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 ### Rapla maakond — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Loa või omaniku vahetus — **looked for, not found**: 27.12.2026 otsiti (Rapla maakond; märksõnad: omaniku vahetus, püügiluba, tegevusluba, üleandmine). Otsingutulemustes ei leitud selle maakonna kohta loa või omaniku vahetuse reeglit ega vormi. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Toetus alustajale — **looked for, not found**: 27.12.2026 otsiti (Rapla maakond; märksõnad: toetus, alustaja, noor kalur, taotlusvoor). Otsingutulemustes ei leitud selle maakonna kohta toetust alustavale või noorele kalurile ega vesiviljelejale. PRIA voldikus loetletud kaheksa kalanduspiirkonna nimede seas ei ole Raplamaad; piirkonnapiire kontrollitud ei ole. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Kutseõpe — **looked for, not found**: 27.12.2026 otsiti (Rapla maakond; märksõnad: koolitus, kutseõpe, kalakasvatus). Otsingutulemustes ei leitud selle maakonna kohta kutseõpet ega koolitust. PRIA voldikus loetletud kaheksa kalanduspiirkonna nimede seas ei ole Raplamaad; piirkonnapiire kontrollitud ei ole. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Nõustamine põlvkondade vahetusel — **looked for, not found**: 27.12.2026 otsiti (Rapla maakond; märksõnad: nõustamine, põlvkondade vahetus, võrgustik). Otsingutulemustes ei leitud selle maakonna kohta põlvkondade vahetuse nõustamist ega võrgustikku. PRIA voldikus loetletud kaheksa kalanduspiirkonna nimede seas ei ole Raplamaad; piirkonnapiire kontrollitud ei ole. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
 
 ### Raseinių rajono savivaldybė — region
 
@@ -4094,6 +4290,13 @@ Still open:
 ### Saare maakond — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Loa või omaniku vahetus — **looked for, not found**: 27.12.2026 otsiti (Saare maakond; märksõnad: omaniku vahetus, püügiluba, tegevusluba, üleandmine). Otsingutulemustes ei leitud selle maakonna kohta loa või omaniku vahetuse reeglit ega vormi. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Toetus alustajale — **looked for, not found**: 27.12.2026 otsiti (Saare maakond; märksõnad: toetus, alustaja, noor kalur, taotlusvoor). Otsingutulemustes ei leitud selle maakonna kohta toetust alustavale või noorele kalurile ega vesiviljelejale. Kalanduspiirkonna tegevusrühm: Saaremaa kalanduspiirkond. Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Kutseõpe — **looked for, not found**: 27.12.2026 otsiti (Saare maakond; märksõnad: koolitus, kutseõpe, kalakasvatus). Otsingutulemustes ei leitud selle maakonna kohta kutseõpet ega koolitust. Kalanduspiirkonna tegevusrühm: Saaremaa kalanduspiirkond. Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Nõustamine põlvkondade vahetusel — **looked for, not found**: 27.12.2026 otsiti (Saare maakond; märksõnad: nõustamine, põlvkondade vahetus, võrgustik). Otsingutulemustes ei leitud selle maakonna kohta põlvkondade vahetuse nõustamist ega võrgustikku. Kalanduspiirkonna tegevusrühm: Saaremaa kalanduspiirkond. Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
 
 ### Saarland — region
 
@@ -4278,6 +4481,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Prva kupnja ribarskog plovila za profesionalnu djelatnost — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (ribarstvo, plovilo): pročitani napisi o županijskim potporama ribarstvu i marikulturi za 2026. (oprema, promocija, prerada; rok 16.12.2026.), koje ne navode kupnju plovila. Nacionalne mjere i propisi obrađuju se na razini države.
+- Prijenos povlastice i ribolovnih prava — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (prijenos povlastice): u rezultatima i pročitanim napisima o županijskom programu nije naveden prijenos povlastice ili savjetovanje o njemu. Nacionalne mjere i propisi obrađuju se na razini države.
+- Prijenos dozvole za akvakulturu ili uzgajalište — **looked for, not found**: Pretraga 27. prosinca 2026. Traženo (uzgajalište, koncesija, prijenos): napisi o županijskom programu 2026. ne navode prijenos dozvole ili uzgajališta; poseban postupak nije pronađen. Nacionalne mjere i propisi obrađuju se na razini države.
+- Obrazovanje i podrška ulasku u djelatnost — **looked for, not found**: Pretraga 27. prosinca 2026. Županiju pokrivaju FLAG-ovi Galeb i Lanterna. Galebova mjera 2.2 (natječaj 2025.) educira lokalne dionike, a Lanternina 2.3 dionike i djecu; nijedna nije obuka za ulazak u ribarstvo. Županijska potpora 2026. za promociju i edukacije namijenjena je postojećim subjektima i udrugama.
+
 Still open:
 
 - Javni natječaj za prijave po programu razvoja ribarstva i marikulture za 2026. godinu — Poziv 16.11.–16.12.2026. Mjere 1 i 2 uključuju ovlaštenike gospodarskog ribolova ili nositelje dozvole za akvakulturu. Prijave e-SKŽ ili pisarnica/pošta. Provjeriti relevantnost za sukcesiju, iznose i uvjete uporabe; nije potvrđena prva kupnja.
@@ -4334,6 +4544,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 ### Śląskie — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Pierwszy zakup jednostki połowowej przez młodego rybaka — **looked for, not found**: 27.12.2026 wyszukano dla województwa śląskie (hasła: młody rybak, pierwszy statek, lokalna grupa rybacka, nabór 2026). W wynikach nie znaleziono regionalnego instrumentu dotyczącego pierwszego zakupu statku przez młodego rybaka. Wyniki wskazują na Stowarzyszenie Rybackie Żabi Kraj i Bielską Krainę; ich ogłoszeń o naborach nie odczytano. Poza wskazanymi stronami widziano tylko wyniki wyszukiwania.
+- Przeniesienie uprawnień rybackich i zezwoleń — **looked for, not found**: 27.12.2026 wyszukano dla województwa śląskie (hasła: przeniesienie pozwolenia wodnoprawnego i licencji połowowej). W wynikach nie znaleziono regionalnego instrumentu dotyczącego przeniesienia uprawnień rybackich i zezwoleń. Wyniki wskazują na Stowarzyszenie Rybackie Żabi Kraj i Bielską Krainę; ich ogłoszeń o naborach nie odczytano. Poza wskazanymi stronami widziano tylko wyniki wyszukiwania.
+- Przejęcie gospodarstwa akwakultury i pozwoleń — **looked for, not found**: 27.12.2026 wyszukano dla województwa śląskie (hasła: przejęcie gospodarstwa rybackiego/stawowego, pozwolenia). W wynikach nie znaleziono regionalnego instrumentu dotyczącego przejęcia gospodarstwa akwakultury i pozwoleń. Wyniki wskazują na Stowarzyszenie Rybackie Żabi Kraj i Bielską Krainę; ich ogłoszeń o naborach nie odczytano. Poza wskazanymi stronami widziano tylko wyniki wyszukiwania.
+- Doradztwo oraz szkolenia dla osób rozpoczynających działalność — **looked for, not found**: 27.12.2026 wyszukano dla województwa śląskie (hasła: szkolenie, doradztwo, kurs rybacki, lokalna grupa rybacka). W wynikach nie znaleziono regionalnego instrumentu dotyczącego doradztwa lub szkoleń dla rozpoczynających działalność. Wyniki wskazują na Stowarzyszenie Rybackie Żabi Kraj i Bielską Krainę; ich ogłoszeń o naborach nie odczytano. Poza wskazanymi stronami widziano tylko wyniki wyszukiwania.
 
 Still open:
 
@@ -4407,6 +4624,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 ### Świętokrzyskie — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Pierwszy zakup jednostki połowowej przez młodego rybaka — **looked for, not found**: 27.12.2026 wyszukano dla województwa świętokrzyskie (hasła: młody rybak, pierwszy statek, lokalna grupa rybacka, nabór 2026). W wynikach nie znaleziono regionalnego instrumentu dotyczącego pierwszego zakupu statku przez młodego rybaka. Przeczytano ogłoszenie swietokrzyskalgr.eu (nabór FEDR.03.01-IW.21-002/26, planowany 4–21.12.2026 r.): dotyczy m.in. dywersyfikacji, przekwalifikowania i lokalnej przedsiębiorczości; nie opisuje zakupu statku, przeniesienia zezwoleń, przejęcia gospodarstwa ani doradztwa dla rozpoczynających. Poza wskazanymi stronami widziano tylko wyniki wyszukiwania.
+- Przeniesienie uprawnień rybackich i zezwoleń — **looked for, not found**: 27.12.2026 wyszukano dla województwa świętokrzyskie (hasła: przeniesienie pozwolenia wodnoprawnego i licencji połowowej). W wynikach nie znaleziono regionalnego instrumentu dotyczącego przeniesienia uprawnień rybackich i zezwoleń. Przeczytano ogłoszenie swietokrzyskalgr.eu (nabór FEDR.03.01-IW.21-002/26, planowany 4–21.12.2026 r.): dotyczy m.in. dywersyfikacji, przekwalifikowania i lokalnej przedsiębiorczości; nie opisuje zakupu statku, przeniesienia zezwoleń, przejęcia gospodarstwa ani doradztwa dla rozpoczynających. Poza wskazanymi stronami widziano tylko wyniki wyszukiwania.
+- Przejęcie gospodarstwa akwakultury i pozwoleń — **looked for, not found**: 27.12.2026 wyszukano dla województwa świętokrzyskie (hasła: przejęcie gospodarstwa rybackiego/stawowego, pozwolenia). W wynikach nie znaleziono regionalnego instrumentu dotyczącego przejęcia gospodarstwa akwakultury i pozwoleń. Przeczytano ogłoszenie swietokrzyskalgr.eu (nabór FEDR.03.01-IW.21-002/26, planowany 4–21.12.2026 r.): dotyczy m.in. dywersyfikacji, przekwalifikowania i lokalnej przedsiębiorczości; nie opisuje zakupu statku, przeniesienia zezwoleń, przejęcia gospodarstwa ani doradztwa dla rozpoczynających. Poza wskazanymi stronami widziano tylko wyniki wyszukiwania.
+- Doradztwo oraz szkolenia dla osób rozpoczynających działalność — **looked for, not found**: 27.12.2026 wyszukano dla województwa świętokrzyskie (hasła: szkolenie, doradztwo, kurs rybacki, lokalna grupa rybacka). W wynikach nie znaleziono regionalnego instrumentu dotyczącego doradztwa lub szkoleń dla rozpoczynających działalność. Przeczytano ogłoszenie swietokrzyskalgr.eu (nabór FEDR.03.01-IW.21-002/26, planowany 4–21.12.2026 r.): dotyczy m.in. dywersyfikacji, przekwalifikowania i lokalnej przedsiębiorczości; nie opisuje zakupu statku, przeniesienia zezwoleń, przejęcia gospodarstwa ani doradztwa dla rozpoczynających. Poza wskazanymi stronami widziano tylko wyniki wyszukiwania.
 
 Still open:
 
@@ -4561,6 +4785,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Aiuto alla prima acquisizione di un peschereccio — **looked for, not found**: Ricerca del 27 dicembre 2026. Cercato «FEAMPA primo acquisto imbarcazione Trasimeno»: solo risultati di ricerca; nessun bando umbro attuale per la prima acquisizione identificato.
+- Trasferimento della titolarità e dei diritti di pesca — **looked for, not found**: Ricerca del 27 dicembre 2026. Cercati «licenza di pesca professionale subentro trasferimento»: la pagina regionale su pesca professionale e acquacoltura non è stata letta (accesso automatico non riuscito); nei soli risultati nessuna procedura di trasferimento.
+- Subentro in un'impresa o impianto di acquacoltura — **looked for, not found**: Ricerca del 27 dicembre 2026. Letto il documento regionale sulle autorizzazioni degli impianti di acquacoltura (rilascio, rinnovo, ampliamento): non menziona voltura, subentro o trasferimento.
+- Formazione o consulenza per l'ingresso nel settore — **looked for, not found**: Ricerca del 27 dicembre 2026. Letto il piano regionale pesca e acquacoltura 2009-2014, che prevedeva formazione e premi ai giovani: è relativo a un periodo concluso. Nessun corso o servizio attuale identificato nei risultati.
+
 Still open:
 
 - Rilascio licenza di pesca professionale — Le modalità regionali rinviano alla DGR 674/2018. Le note legali del medesimo portale riservano l'uso personale e non commerciale; non riprodurre la fonte senza autorizzazione o altra fonte ufficiale compatibile. Verificare anche il testo vigente.
@@ -4625,6 +4856,13 @@ Still open:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Loa või omaniku vahetus — **looked for, not found**: 27.12.2026 otsiti (Valga maakond; märksõnad: omaniku vahetus, püügiluba, tegevusluba, üleandmine). Otsingutulemustes ei leitud selle maakonna kohta loa või omaniku vahetuse reeglit ega vormi. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Toetus alustajale — **looked for, not found**: 27.12.2026 otsiti (Valga maakond; märksõnad: toetus, alustaja, noor kalur, taotlusvoor). Otsingutulemustes ei leitud selle maakonna kohta toetust alustavale või noorele kalurile ega vesiviljelejale. Kalanduspiirkonna tegevusrühm: Võrtsjärve kalanduspiirkond (seos nime ja järve asukoha põhjal). Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Kutseõpe — **looked for, not found**: 27.12.2026 otsiti (Valga maakond; märksõnad: koolitus, kutseõpe, kalakasvatus). Otsingutulemustes ei leitud selle maakonna kohta kutseõpet ega koolitust. Kalanduspiirkonna tegevusrühm: Võrtsjärve kalanduspiirkond (seos nime ja järve asukoha põhjal). Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Nõustamine põlvkondade vahetusel — **looked for, not found**: 27.12.2026 otsiti (Valga maakond; märksõnad: nõustamine, põlvkondade vahetus, võrgustik). Otsingutulemustes ei leitud selle maakonna kohta põlvkondade vahetuse nõustamist ega võrgustikku. Kalanduspiirkonna tegevusrühm: Võrtsjärve kalanduspiirkond (seos nime ja järve asukoha põhjal). Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+
 ### Valkas novads — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -4638,6 +4876,13 @@ Against the checklist:
 ### Valle d’Aosta / Vallée d’Aoste — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Aiuto alla prima acquisizione di un peschereccio — **looked for, not found**: Ricerca del 27 dicembre 2026. Cercati «FEAMPA», «acquisto imbarcazione da pesca»: solo risultati di ricerca; nessun bando valdostano identificato.
+- Trasferimento della titolarità e dei diritti di pesca — **looked for, not found**: Ricerca del 27 dicembre 2026. Cercato «licenza di pesca professionale trasferimento»: letto il calendario ittico 2026, che regola la pesca ricreativa e non menziona la pesca professionale né trasferimenti.
+- Subentro in un'impresa o impianto di acquacoltura — **looked for, not found**: Ricerca del 27 dicembre 2026. Cercati «troticoltura concessione voltura»: solo risultati di ricerca; nessuna procedura di subentro identificata.
+- Formazione o consulenza per l'ingresso nel settore — **looked for, not found**: Ricerca del 27 dicembre 2026. Cercati corsi per pesca professionale e acquacoltura: nei risultati nessun servizio identificato; della delibera FSE+ (Avviso Occupabilità 2026/2028), che cita l'acquacoltura, è stata letta solo la prima parte.
 
 ### Valmieras novads — region
 
@@ -4774,6 +5019,13 @@ Against the checklist:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Loa või omaniku vahetus — **looked for, not found**: 27.12.2026 otsiti (Viljandi maakond; märksõnad: omaniku vahetus, püügiluba, tegevusluba, üleandmine). Otsingutulemustes ei leitud selle maakonna kohta loa või omaniku vahetuse reeglit ega vormi. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Toetus alustajale — **looked for, not found**: 27.12.2026 otsiti (Viljandi maakond; märksõnad: toetus, alustaja, noor kalur, taotlusvoor). Otsingutulemustes ei leitud selle maakonna kohta toetust alustavale või noorele kalurile ega vesiviljelejale. Kalanduspiirkonna tegevusrühm: Võrtsjärve kalanduspiirkond (MTÜ Võrtsjärve Kalanduspiirkond). Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Kutseõpe — **looked for, not found**: 27.12.2026 otsiti (Viljandi maakond; märksõnad: koolitus, kutseõpe, kalakasvatus). Otsingutulemustes ei leitud selle maakonna kohta kutseõpet ega koolitust. Kalanduspiirkonna tegevusrühm: Võrtsjärve kalanduspiirkond (MTÜ Võrtsjärve Kalanduspiirkond). Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Nõustamine põlvkondade vahetusel — **looked for, not found**: 27.12.2026 otsiti (Viljandi maakond; märksõnad: nõustamine, põlvkondade vahetus, võrgustik). Otsingutulemustes ei leitud selle maakonna kohta põlvkondade vahetuse nõustamist ega võrgustikku. Kalanduspiirkonna tegevusrühm: Võrtsjärve kalanduspiirkond (MTÜ Võrtsjärve Kalanduspiirkond). Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+
 ### Vilkaviškio rajono savivaldybė — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -4839,6 +5091,13 @@ Still open:
 ### Võru maakond — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Loa või omaniku vahetus — **looked for, not found**: 27.12.2026 otsiti (Võru maakond; märksõnad: omaniku vahetus, püügiluba, tegevusluba, üleandmine). Otsingutulemustes ei leitud selle maakonna kohta loa või omaniku vahetuse reeglit ega vormi. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Toetus alustajale — **looked for, not found**: 27.12.2026 otsiti (Võru maakond; märksõnad: toetus, alustaja, noor kalur, taotlusvoor). Otsingutulemustes ei leitud selle maakonna kohta toetust alustavale või noorele kalurile ega vesiviljelejale. PRIA voldikus loetletud kaheksa kalanduspiirkonna nimede seas ei ole Võrumaad; piirkonnapiire kontrollitud ei ole. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Kutseõpe — **looked for, not found**: 27.12.2026 otsiti (Võru maakond; märksõnad: koolitus, kutseõpe, kalakasvatus). Otsingutulemustes ei leitud selle maakonna kohta kutseõpet ega koolitust. PRIA voldikus loetletud kaheksa kalanduspiirkonna nimede seas ei ole Võrumaad; piirkonnapiire kontrollitud ei ole. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
+- Nõustamine põlvkondade vahetusel — **looked for, not found**: 27.12.2026 otsiti (Võru maakond; märksõnad: nõustamine, põlvkondade vahetus, võrgustik). Otsingutulemustes ei leitud selle maakonna kohta põlvkondade vahetuse nõustamist ega võrgustikku. PRIA voldikus loetletud kaheksa kalanduspiirkonna nimede seas ei ole Võrumaad; piirkonnapiire kontrollitud ei ole. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.
 
 ### Vukovarsko-srijemska županija — region
 
@@ -5095,9 +5354,21 @@ What this file does not cover:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Μεταβίβαση αλιευτικού σκάφους — **looked for, not found**: Αναζήτηση στις 27/12/2026 για τη Λάρνακα: μεταβίβαση άδειας αλιευτικού σκάφους. Δεν βρέθηκε ξεχωριστός επαρχιακός κανόνας ή διαδικασία· είδαμε μόνο τίτλους αποτελεσμάτων (π.χ. cylaw.org, moa.gov.cy, mitos.gov.gr, το τελευταίο για την Ελλάδα). Ο παγκύπριος κανόνας καταγράφεται στο αρχείο της χώρας.
+- Θάνατος του κατόχου — **looked for, not found**: Αναζήτηση στις 27/12/2026 για τη Λάρνακα: άδεια σε περίπτωση θανάτου του κατόχου και κληρονομική διαδοχή. Δεν βρέθηκε σχετικός κανόνας· είδαμε μόνο τίτλους αποτελεσμάτων (π.χ. cylaw.org, moa.gov.cy) και τα κείμενα των αποτελεσμάτων δεν διαβάστηκαν.
+- Ενισχύσεις — **looked for, not found**: Αναζήτηση στις 27/12/2026 για τη Λάρνακα: ενισχύσεις για νέους ψαράδες και υδατοκαλλιέργεια (ΘΑλΥ 2021-2027, τοπική ομάδα δράσης αλιείας). Δεν βρέθηκε ενίσχυση ειδικά για νέους. Η Αναπτυξιακή Εταιρεία Λάρνακας και Αμμοχώστου εφαρμόζει στρατηγική αλιευτικών περιοχών 2021-2027 (διαβάστηκε άρθρο του Cyprus Mail για κατάρτιση ψαράδων)· σε αυτό δεν αναφέρεται ενίσχυση για νέους.
+
 ### Λεμεσός — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Μεταβίβαση αλιευτικού σκάφους — **looked for, not found**: Αναζήτηση στις 27/12/2026 για τη Λεμεσό: μεταβίβαση άδειας αλιευτικού σκάφους. Δεν βρέθηκε ξεχωριστός επαρχιακός κανόνας ή διαδικασία· είδαμε μόνο τίτλους αποτελεσμάτων (π.χ. cylaw.org, moa.gov.cy, mitos.gov.gr, το τελευταίο για την Ελλάδα). Ο παγκύπριος κανόνας καταγράφεται στο αρχείο της χώρας.
+- Θάνατος του κατόχου — **looked for, not found**: Αναζήτηση στις 27/12/2026 για τη Λεμεσό: άδεια σε περίπτωση θανάτου του κατόχου και κληρονομική διαδοχή. Δεν βρέθηκε σχετικός κανόνας· είδαμε μόνο τίτλους αποτελεσμάτων (π.χ. cylaw.org, moa.gov.cy) και τα κείμενα των αποτελεσμάτων δεν διαβάστηκαν.
+- Ενισχύσεις — **looked for, not found**: Αναζήτηση στις 27/12/2026 για τη Λεμεσό: ενισχύσεις για νέους ψαράδες και υδατοκαλλιέργεια (ΘΑλΥ 2021-2027, τοπική ομάδα δράσης αλιείας). Δεν βρέθηκε ενίσχυση ειδικά για νέους. Για τη Λεμεσό διαβάστηκε μόνο παρουσίαση της τοπικής στρατηγικής αλιείας 2014-2020 (ΑΝΕΛΕΜ)· πρόσκληση 2021-2027 της τοπικής ομάδας δεν βρέθηκε.
 
 ### Νότιο Αιγαίο — region
 
@@ -5120,6 +5391,12 @@ Against the checklist:
 ### Πάφος — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Μεταβίβαση αλιευτικού σκάφους — **looked for, not found**: Αναζήτηση στις 27/12/2026 για τη Πάφο: μεταβίβαση άδειας αλιευτικού σκάφους. Δεν βρέθηκε ξεχωριστός επαρχιακός κανόνας ή διαδικασία· είδαμε μόνο τίτλους αποτελεσμάτων (π.χ. cylaw.org, moa.gov.cy, mitos.gov.gr, το τελευταίο για την Ελλάδα). Ο παγκύπριος κανόνας καταγράφεται στο αρχείο της χώρας.
+- Θάνατος του κατόχου — **looked for, not found**: Αναζήτηση στις 27/12/2026 για τη Πάφο: άδεια σε περίπτωση θανάτου του κατόχου και κληρονομική διαδοχή. Δεν βρέθηκε σχετικός κανόνας· είδαμε μόνο τίτλους αποτελεσμάτων (π.χ. cylaw.org, moa.gov.cy) και τα κείμενα των αποτελεσμάτων δεν διαβάστηκαν.
+- Ενισχύσεις — **looked for, not found**: Αναζήτηση στις 27/12/2026 για τη Πάφο: ενισχύσεις για νέους ψαράδες και υδατοκαλλιέργεια (ΘΑλΥ 2021-2027, τοπική ομάδα δράσης αλιείας). Δεν βρέθηκε ενίσχυση ειδικά για νέους. Ομάδα αλιείας της Πάφου (Αναπτυξιακή «Αφροδίτη») εμφανίζεται σε έγγραφο για την περίοδο 2014-2020· πρόσκληση 2021-2027 δεν βρέθηκε.
 
 ### Πελοπόννησος — region
 
