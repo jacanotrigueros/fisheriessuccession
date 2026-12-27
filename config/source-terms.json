@@ -2820,6 +2820,19 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "lad.gov.lv",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.lad.gov.lv/lv",
+      "readOn": "2026-12-27",
+      "finding": "The service's pages carry a general all-rights-reserved line in the footer and no notice on quoting or linking was read.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      },
+      "quote": "publicētā satura visas tiesības aizsargātas"
     }
   ]
 }
