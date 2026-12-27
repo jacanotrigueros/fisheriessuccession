@@ -6,7 +6,7 @@
     "region": "kuldigas"
   },
   "language": "lv",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-27",
   "context": ["Teritorija ir ģeogrāfiska meklēšanas vienība. Iestādes kompetenci pārbauda avotos."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,31 @@
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Sagatavota ģeogrāfiskā struktūra un meklēšanas vaicājumi. Šīs teritorijas avoti nav lasīti."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "2026-12-27: meklēta kvotu nodošana, atbalsts iesācējiem un konsultācijas pārņemšanā."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "lv-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27 meklēts: „Kuldīgas novads zveja tiesību noma nodošana jaunie zvejnieki konsultācijas uzņēmuma pārņemšana akvakultūra”. Rezultātos likumi.lv un vestnesis.lv akti (tostarp licencētās makšķerēšanas nolikums), tukums.lv un lvportals.lv lapas; novadam paredzēta kvotu nodošanas kārtība rezultātu nosaukumos nav pamanīta. Apskatīti tikai meklēšanas rezultāti.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "lv-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27 meklēts „Kuldīgas novads zveja tiesību noma nodošana jaunie zvejnieki konsultācijas uzņēmuma pārņemšana akvakultūra” un „Kuldīgas novada vietējā rīcības grupa zivsaimniecības pasākums Jūrkalne Gudenieki EJZAF stratēģija 2023-2027 \"Darīsim paši\"”. Izlasīta biedrības „Darīsim paši!” stratēģija (automātisks kopsavilkums): zvejas uzņēmumu pārņemšanas konsultācijas vai tīkls tajā nav minēts.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "lv-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27 meklēts „Kuldīgas novads zivsaimniecība atbalsts piekrastes zvejniekiem uzņēmējdarbības uzsākšana vietējā rīcības grupa Gudenieku pagasts”, „Kuldīgas novads zveja tiesību noma nodošana jaunie zvejnieki konsultācijas uzņēmuma pārņemšana akvakultūra” un „Kuldīgas novada vietējā rīcības grupa zivsaimniecības pasākums Jūrkalne Gudenieki EJZAF stratēģija 2023-2027 \"Darīsim paši\"”. Izlasītajā biedrības „Darīsim paši!” stratēģijā (automātisks kopsavilkums) nav zivsaimniecības fonda daļas vai atbalsta jaunajiem zvejniekiem; lad.gov.lv rezultātu saites bez nosaukumiem nav lasītas.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

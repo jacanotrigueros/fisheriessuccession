@@ -6,7 +6,7 @@
     "region": "satakunta"
   },
   "language": "fi",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": ["Alue on maantieteellinen hakuyksikkö. Viranomaisen toimivalta ja ammatillinen käyttö on tarkistettava lähteistä."],
   "portals": [],
   "openData": [],
@@ -54,6 +54,37 @@
       "date": "2026-11-30",
       "by": "RESEARCHER",
       "summary": "Paikallinen tai jaettu kalatalousryhmän lähde löydetty; ei vahvistettua kattavuutta, hakua tai käyttöoikeutta eikä hyväksyttyä resurssia."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Satakunta: maakuntakohtaiset haut tehtiin 27.12.2026; odotettujen välineiden tulokset kirjattiin."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "fi-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "Haettu 27.12.2026: ”Satakunta … alus omistajanvaihdos”. Tuloksissa oli Rauman kaupungin yleinen yrityksen omistajanvaihdossivu ja kalasatamakartoitus, mutta ei Satakunnan omaa kalastusaluksen tai kalastusyrityksen luovutuksen menettelyä tai palvelua. Vain hakutulokset tarkasteltiin, sivuja ei luettu.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fi-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "Haettu 27.12.2026: ”Satakunta vesiviljely kalankasvatus yritys sukupolvenvaihdos ympäristölupa siirto”. Tuloksissa oli kalankasvatuksen lupa- ja YVA-asiakirjoja (useita Varsinais-Suomesta) sekä maatalouden sukupolvenvaihdosaineistoa, ei vesiviljelylaitoksen siirtoa koskevaa Satakunnan ohjetta. Vain hakutulokset tarkasteltiin.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fi-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "Haettu 27.12.2026: ”…aloittava kalastaja tuki … Kalaleader”. Tuloksissa näkyi yleisiä starttiraha- ja hankesivuja, mutta ei Satakunnan omaa avointa hakua kaupallisen kalastuksen tai vesiviljelyn uusille yrittäjille. Kalaleader-ryhmän omia sivuja ei noussut hakuun eikä luettu.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fi-expected-4",
+      "status": "NOT_FOUND",
+      "reason": "Haettu 27.12.2026: ”…koulutus”, ”…sisävesikalastus” ja kalatalouden koulutus Satakunnassa. Satakunnan omaa ammattikalastuksen koulutusta tai neuvontaa ei näkynyt hakutuloksissa; sivuja ei luettu.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

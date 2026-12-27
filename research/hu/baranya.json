@@ -6,7 +6,7 @@
     "region": "baranya"
   },
   "language": "hu",
-  "updatedOn": "2026-12-23",
+  "updatedOn": "2026-12-27",
   "context": ["A vármegyék és a főváros a kutatási egységek; a szabályokat országos törvény határozza meg."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,31 @@
       "date": "2026-12-23",
       "by": "CLAUDE",
       "summary": "A területi szerkezet és a keresőkérdések előkészítve. Helyi forrást nem olvastunk."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "2026.12.27.: öröklés, telepátvétel és képzés: a címek alapján vármegyei kínálatot vagy útmutatót nem láttunk."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "hu-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "2026.12.27.: keresések: «Baranya halastó haltermelő telep átvétel vízjogi engedély átruházás halgazdálkodási jog öröklés 2026»; «Baranya halászati szakképzés haltenyésztő halász képzés Pécs tanfolyam 2026»; «\"halászvizsga\" 2026 Bács-Kiskun vármegyei kormányhivatal OR Baranya vármegyei kormányhivatal halászvizsga tájékoztató jelentkezés». Csak a találatok címeit és webcímeit láttuk, az oldalakat nem olvastuk. A találatok között a Baranya Vármegyei Kormányhivatal közleményei (kormanyhivatalok.hu) és katasztrofavedelem.hu hirdetmények voltak; egyik cím sem jelzett öröklési tájékoztatót. Az országos törvény a nemzeti kutatásban szerepel.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hu-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "2026.12.27.: keresések: «Baranya halastó haltermelő telep átvétel vízjogi engedély átruházás halgazdálkodási jog öröklés 2026»; «Baranya halászati szakképzés haltenyésztő halász képzés Pécs tanfolyam 2026»; «\"halászvizsga\" 2026 Bács-Kiskun vármegyei kormányhivatal OR Baranya vármegyei kormányhivatal halászvizsga tájékoztató jelentkezés». Csak a találatok címeit és webcímeit láttuk, az oldalakat nem olvastuk. Megjelentek egyedi halastavakra vonatkozó vízjogi közlemények a kormanyhivatalok.hu oldalon, de a címek alapján egyik sem általános útmutató a telep átvételéről; tartalmukat nem vizsgáltuk.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hu-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "2026.12.27.: keresések: «Baranya halastó haltermelő telep átvétel vízjogi engedély átruházás halgazdálkodási jog öröklés 2026»; «Baranya halászati szakképzés haltenyésztő halász képzés Pécs tanfolyam 2026»; «\"halászvizsga\" 2026 Bács-Kiskun vármegyei kormányhivatal OR Baranya vármegyei kormányhivatal halászvizsga tájékoztató jelentkezés». Csak a találatok címeit és webcímeit láttuk, az oldalakat nem olvastuk. A találatok között pte.hu, kormanyhivatalok.hu és mek.unideb.hu oldalak voltak; Baranya vármegyében meghirdetett halgazdálkodási szakképzést nem jelzett egyik cím sem. A debreceni és az országos képzések nem vármegyei kínálat.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

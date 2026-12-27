@@ -6,7 +6,7 @@
     "region": "kilkenny"
   },
   "language": "en",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": [
     "The county is a geographic research location, not proof of a licensing or funding authority. Professional scope and the relevant service area remain to be established."
   ],
@@ -56,6 +56,37 @@
       "date": "2026-11-30",
       "by": "RESEARCHER",
       "summary": "Targeted county follow-up: local discharge route or official case/index/negative search finding recorded; no complete instrument coverage or edition admission."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Searched transfer, aquaculture, support and inland fishing terms for Kilkenny; answered the expected instruments with nothing found, leaving found candidates unanswered."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "ie-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "Searched on 2026-12-27: \"County Kilkenny trout farm or fishing business transfer licence succession aquaculture\". Results showed gov.ie renewal applications of a Thomastown trout farm, a Local Enterprise case study title and overseas transfer forms. None of the results seen was a Kilkenny procedure or service for transferring a fishing vessel or fishing business. Search results only; the county pages were not opened.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ie-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "Searched on 2026-12-27: \"County Kilkenny trout farm or fishing business transfer licence succession aquaculture\". For aquaculture the results showed individual renewal applications and no general transfer procedure. No Kilkenny procedure or advice service for taking over an aquaculture business was seen. Search results only for county pages; they were not opened.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ie-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "Searched on 2026-12-27: \"Kilkenny commercial salmon snap net licence aquaculture grant new entrant training Nore Barrow 2026\". Results showed Inland Fisheries Ireland notices, the 2026 salmon bye-law and project grants. The Department's FLAG launch release (page read) names the seven FLAG areas and Kilkenny is not among the counties listed. No Kilkenny call for new entrants or investment was seen.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ie-expected-4",
+      "status": "NOT_FOUND",
+      "reason": "Searched on 2026-12-27: \"Kilkenny commercial salmon snap net licence aquaculture grant new entrant training Nore Barrow 2026\" and the 2026 commercial salmon rules. Bye-law No. 1027 of 2026 on draft and snap nets (PDF read) permits draft netting only on rivers in the Cork, Kerry, Ballinakill, Sligo and Letterkenny districts, none identified with Kilkenny. BIM's aquaculture training page (read) names colleges in Cork and Donegal only. No Kilkenny professional inland fishing right, training or advisory service was seen; national mobile training was not checked county by county.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

@@ -6,7 +6,7 @@
     "region": "paola"
   },
   "language": "mt",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-27",
   "context": ["It-territorju huwa unità ġeografika tat-tiftix. Il-kompetenza tal-awtorità tiġi ċċekkjata fis-sorsi."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,31 @@
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Tħejjiet l-istruttura ġeografika u l-mistoqsijiet tat-tiftix. Is-sorsi ta’ dan it-territorju ma nqrawx."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Saru tfittxijiet għal Paola dwar il-wirt tal-liċenzja, l-għajnuna għal min jibda u l-parir dwar is-suċċessjoni; ma nstab xejn speċifiku għal-lokalità."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "mt-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "Fit-2026-12-27 saru t-tfittxijiet «Raħal Ġdid Paola sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Paola Malta fishermen young fishers grant fishing licence succession advice». Dehru, fost l-oħrajn, minuti ta’ paolalc.gov.mt, gazzetti, artikli nazzjonali u ċentru ta’ informazzjoni li jinsab fi Franza (paġna tal-Kummissjoni Ewropea li nqrat). Il-minuti ma nqrawx. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal Paola dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "mt-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "Fit-2026-12-27 saru t-tfittxijiet «Raħal Ġdid Paola sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Paola Malta fishermen young fishers grant fishing licence succession advice». Dehru, fost l-oħrajn, minuti ta’ paolalc.gov.mt, gazzetti, artikli nazzjonali u ċentru ta’ informazzjoni li jinsab fi Franza (paġna tal-Kummissjoni Ewropea li nqrat). Il-minuti ma nqrawx. Fir-riżultati ma dehret l-ebda sejħa speċifika għal Paola, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "mt-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "Fit-2026-12-27 saru t-tfittxijiet «Raħal Ġdid Paola sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Paola Malta fishermen young fishers grant fishing licence succession advice». Dehru, fost l-oħrajn, minuti ta’ paolalc.gov.mt, gazzetti, artikli nazzjonali u ċentru ta’ informazzjoni li jinsab fi Franza (paġna tal-Kummissjoni Ewropea li nqrat). Il-minuti ma nqrawx. Fir-riżultati ma dehret l-ebda paġna ta’ servizz ta’ parir jew netwerk speċifiku għal Paola għal min jieħu f’idejh jew jgħaddi attività tas-sajd.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

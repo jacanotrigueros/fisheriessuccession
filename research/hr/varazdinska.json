@@ -6,7 +6,7 @@
     "region": "varazdinska"
   },
   "language": "hr",
-  "updatedOn": "2026-12-06",
+  "updatedOn": "2026-12-27",
   "context": ["Za područje Varaždinska županija još nije potvrđena posebna mjera za prijenos ribarskog ili akvakulturnog poslovanja."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,37 @@
       "date": "2026-11-30",
       "by": "RESEARCHER",
       "summary": "Ciljano pretraživanje nije dovelo do pregledane posebne lokalne mjere za profesionalnu sukcesiju; to ne dokazuje da mjera ne postoji. Potrebna daljnja provjera županijskih izvora."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "27. prosinca 2026.: pretražene sve četiri teme; nije viđena posebna županijska ili FLAG mjera."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "hr-instrument-1",
+      "status": "NOT_FOUND",
+      "reason": "27. prosinca 2026.: pretrage «Varaždinska županija ribarstvo akvakultura 2026 javni natječaj potpora ribnjak prijenos dozvole edukacija», «LAGUR Varaždinska Virovitičko-podravska Međimurje ribarski LAG 2021-2027 područje ribnjaci», «Varaždinska županija ribnjačarstvo mladi ribari edukacija savjetovanje prijenos ribnjaka FLAG 2026». Među rezultatima su bili varazdinska-zupanija.hr, vzz.hr, varazdin.hr, apprrr.hr i vzaktualno.hr. Iz pretraga su viđeni samo naslovi i adrese rezultata. Pročitani članak (tportal.hr, 2023.) navodi 4 kontinentalna FLAG-a; u pronađenim dokumentima tih skupina (4 rijeke, Dunav-Sava, Pannonia, Savski vez) pročitani dijelovi o području ne navode ovu županiju. Ribarski FLAG za nju nije utvrđen. Nije viđena regionalna potpora za prvu kupnju ribarskog plovila.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-2",
+      "status": "NOT_FOUND",
+      "reason": "27. prosinca 2026.: pretrage «Varaždinska županija ribarstvo akvakultura 2026 javni natječaj potpora ribnjak prijenos dozvole edukacija», «LAGUR Varaždinska Virovitičko-podravska Međimurje ribarski LAG 2021-2027 područje ribnjaci», «Varaždinska županija ribnjačarstvo mladi ribari edukacija savjetovanje prijenos ribnjaka FLAG 2026». Među rezultatima su bili varazdinska-zupanija.hr, vzz.hr, varazdin.hr, apprrr.hr i vzaktualno.hr. Iz pretraga su viđeni samo naslovi i adrese rezultata. Pročitani članak (tportal.hr, 2023.) navodi 4 kontinentalna FLAG-a; u pronađenim dokumentima tih skupina (4 rijeke, Dunav-Sava, Pannonia, Savski vez) pročitani dijelovi o području ne navode ovu županiju. Ribarski FLAG za nju nije utvrđen. Nije viđena županijska mjera ni uputa o prijenosu povlastice ili ribolovnih prava.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-3",
+      "status": "NOT_FOUND",
+      "reason": "27. prosinca 2026.: pretrage «Varaždinska županija ribarstvo akvakultura 2026 javni natječaj potpora ribnjak prijenos dozvole edukacija», «LAGUR Varaždinska Virovitičko-podravska Međimurje ribarski LAG 2021-2027 područje ribnjaci», «Varaždinska županija ribnjačarstvo mladi ribari edukacija savjetovanje prijenos ribnjaka FLAG 2026». Među rezultatima su bili varazdinska-zupanija.hr, vzz.hr, varazdin.hr, apprrr.hr i vzaktualno.hr. Iz pretraga su viđeni samo naslovi i adrese rezultata. Pročitani članak (tportal.hr, 2023.) navodi 4 kontinentalna FLAG-a; u pronađenim dokumentima tih skupina (4 rijeke, Dunav-Sava, Pannonia, Savski vez) pročitani dijelovi o području ne navode ovu županiju. Ribarski FLAG za nju nije utvrđen. Nije viđen postupak ni usluga za prijenos dozvole za akvakulturu ili ribnjaka.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-4",
+      "status": "NOT_FOUND",
+      "reason": "27. prosinca 2026.: pretrage «Varaždinska županija ribarstvo akvakultura 2026 javni natječaj potpora ribnjak prijenos dozvole edukacija», «LAGUR Varaždinska Virovitičko-podravska Međimurje ribarski LAG 2021-2027 područje ribnjaci», «Varaždinska županija ribnjačarstvo mladi ribari edukacija savjetovanje prijenos ribnjaka FLAG 2026». Među rezultatima su bili varazdinska-zupanija.hr, vzz.hr, varazdin.hr, apprrr.hr i vzaktualno.hr. Iz pretraga su viđeni samo naslovi i adrese rezultata. Pročitani članak (tportal.hr, 2023.) navodi 4 kontinentalna FLAG-a; u pronađenim dokumentima tih skupina (4 rijeke, Dunav-Sava, Pannonia, Savski vez) pročitani dijelovi o području ne navode ovu županiju. Ribarski FLAG za nju nije utvrđen. Nije viđeno obrazovanje ni podrška ulasku u ribarstvo ili akvakulturu posebna za ovu županiju.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

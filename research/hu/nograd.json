@@ -6,7 +6,7 @@
     "region": "nograd"
   },
   "language": "hu",
-  "updatedOn": "2026-12-23",
+  "updatedOn": "2026-12-27",
   "context": ["A vármegyék és a főváros a kutatási egységek; a szabályokat országos törvény határozza meg."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,31 @@
       "date": "2026-12-23",
       "by": "CLAUDE",
       "summary": "A területi szerkezet és a keresőkérdések előkészítve. Helyi forrást nem olvastunk."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Keresés az öröklés, a telepátvétel és a képzés témájában (Nógrád); helyi forrást nem vettünk fel."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "hu-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27-én kerestünk (WebSearch): „Nógrád vármegye halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási haszonbérlet öröklés”. A találatok: országos jogszabályok és a halaszat.kormany.hu víztározó-haszonbérleti pályázati felhívásai (pl. Nagyoroszi-patak). A haszonbérlet vagy engedély jogosultjának halálára vonatkozó, Nógrád területéhez kötött szabályt vagy útmutatót nem azonosítottunk. Csak a találati listát néztük, az oldalakat ehhez a régióhoz nem olvastuk.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hu-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27-én kerestünk (WebSearch): „Nógrád vármegye halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási haszonbérlet öröklés”. A találatok: országos jogszabályok és a halaszat.kormany.hu víztározó-haszonbérleti pályázati felhívásai (pl. Nagyoroszi-patak). Haltermelő telep átvételére (vízjogi engedély, regisztráció átruházása) szóló, Nógrád területéhez kötött eljárási útmutatót nem azonosítottunk; az országos szabályokat az országos kutatás kezeli. Csak a találati listát néztük, az oldalakat nem olvastuk.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hu-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27-én kerestünk (WebSearch): „Nógrád vármegye halgazdálkodási szakképzés haltenyésztő halász tanfolyam Salgótarján Balassagyarmat 2026”. A találatok: állásbörze- és pályaválasztási hírek, álláskereső-képzési dokumentumok (nem olvastuk); halászati képzés a címek között nem látszott. Nógrád területén halgazdálkodási szakképzést nem azonosítottunk; ez nem jelenti, hogy nincs.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

@@ -6,7 +6,7 @@
     "region": "jelgavas"
   },
   "language": "lv",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-27",
   "context": ["Teritorija ir ģeogrāfiska meklēšanas vienība. Iestādes kompetenci pārbauda avotos."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,31 @@
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Sagatavota ģeogrāfiskā struktūra un meklēšanas vaicājumi. Šīs teritorijas avoti nav lasīti."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "2026-12-27: meklēta kvotu nodošana, atbalsts iesācējiem un konsultācijas pārņemšanā; šai teritorijai paredzēti avoti meklēšanas rezultātos nav pamanīti."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "lv-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27 meklēts: „Jelgavas novads zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem zivsaimniecības rīcības grupa projektu konkurss”. Rezultātos redzami lad.gov.lv un zm.gov.lv dokumenti un likumi.lv akti; Jelgavas novadam paredzēta kvotu nodošanas kārtība rezultātu nosaukumos un saitēs nav pamanīta. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "lv-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27 meklēts „Jelgavas novads zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem zivsaimniecības rīcības grupa projektu konkurss” un „Jelgavas novads zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (lad.gov.lv un zm.gov.lv dokumenti un likumi.lv akti; jauns.lv un lvportals.lv ziņas, ted.europa.eu un op.europa.eu iepirkumi, jelgavasnovads.lv un lad.gov.lv dokumenti) Jelgavas novadam paredzēts uzsaukums pirmajam kuģim vai jaunajiem zvejniekiem nav pamanīts. Apskatīti tikai nosaukumi un saites; dokumentu saturs nav lasīts.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "lv-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27 meklēts: „Jelgavas novads zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (jauns.lv un lvportals.lv ziņas, ted.europa.eu un op.europa.eu iepirkumi, jelgavasnovads.lv un lad.gov.lv dokumenti) Jelgavas novadam paredzētas konsultācijas vai tīkls tiem, kas pārņem vai nodod zvejas vai akvakultūras uzņēmumu, nav pamanīts. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

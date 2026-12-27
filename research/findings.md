@@ -24,16 +24,16 @@ A country brief lists the instruments a region of that country usually has, and 
 - **Erfopvolging** — 0 found, 1 looked for and not found, of 1 territory that answered.
 - **Aquacultuurvergunning** — 1 found, of 1 territory that answered.
 - **Wallonië** — 0 found, 1 not applicable, of 1 territory that answered.
-- **Смяна на собственик или титуляр** — 0 found, of 0 territories that answered.
-- **Помощ за започващи** — 0 found, of 0 territories that answered.
-- **Водни разрешителни** — 0 found, of 0 territories that answered.
-- **Консултации при приемственост** — 0 found, of 0 territories that answered.
-- **Μεταβίβαση αλιευτικού σκάφους** — 0 found, of 0 territories that answered.
-- **Θάνατος του κατόχου** — 0 found, of 0 territories that answered.
-- **Ενισχύσεις** — 0 found, of 0 territories that answered.
-- **Dědění** — 0 found, of 0 territories that answered.
-- **Veterinární registrace** — 0 found, of 0 territories that answered.
-- **Vzdělávání** — 0 found, of 0 territories that answered.
+- **Смяна на собственик или титуляр** — 0 found, 20 looked for and not found, of 20 territories that answered.
+- **Помощ за започващи** — 0 found, 20 looked for and not found, of 20 territories that answered.
+- **Водни разрешителни** — 0 found, 20 looked for and not found, of 20 territories that answered.
+- **Консултации при приемственост** — 0 found, 20 looked for and not found, of 20 territories that answered.
+- **Μεταβίβαση αλιευτικού σκάφους** — 0 found, 1 looked for and not found, of 1 territory that answered.
+- **Θάνατος του κατόχου** — 0 found, 1 looked for and not found, of 1 territory that answered.
+- **Ενισχύσεις** — 0 found, 1 looked for and not found, of 1 territory that answered.
+- **Dědění** — 0 found, 5 looked for and not found, of 5 territories that answered.
+- **Veterinární registrace** — 0 found, 5 looked for and not found, of 5 territories that answered.
+- **Vzdělávání** — 0 found, 5 looked for and not found, of 5 territories that answered.
 - **Erste Übernahme oder Gründung eines Fischereibetriebs** — 3 found, of 3 territories that answered.
 - **Übertragung von Fischereiberechtigungen und Genehmigungen** — 3 found, of 3 territories that answered.
 - **Übernahme von Aquakulturanlagen und Gewässernutzung** — 0 found, 3 looked for and not found, of 3 territories that answered.
@@ -46,65 +46,65 @@ A country brief lists the instruments a region of that country usually has, and 
 - **Toetus alustajale** — 0 found, of 0 territories that answered.
 - **Kutseõpe** — 0 found, of 0 territories that answered.
 - **Nõustamine põlvkondade vahetusel** — 0 found, of 0 territories that answered.
-- **Kalastusaluksen tai kalastusyrityksen luovutus** — 0 found, of 0 territories that answered.
-- **Vesiviljelylaitoksen siirto** — 0 found, of 0 territories that answered.
-- **Uusien yrittäjien rahoitus** — 0 found, of 0 territories that answered.
-- **Kaupallinen sisävesikalastus ja koulutus** — 0 found, of 0 territories that answered.
-- **Première acquisition d'un navire de pêche professionnelle** — 0 found, 1 found and not publishable, of 1 territory that answered.
-- **Transmission de licences et droits de pêche** — 1 found, of 1 territory that answered.
-- **Autorisation et reprise d'une exploitation aquacole** — 1 found, of 1 territory that answered.
-- **Accompagnement et formation à l'installation** — 0 found, 1 looked for and not found, of 1 territory that answered.
-- **Πρώτη απόκτηση επαγγελματικού αλιευτικού σκάφους** — 0 found, of 0 territories that answered.
-- **Μεταβίβαση δικαιωμάτων ή αδειών αλιείας** — 0 found, of 0 territories that answered.
-- **Άδεια και μεταβίβαση μονάδας υδατοκαλλιέργειας** — 0 found, of 0 territories that answered.
-- **Κατάρτιση και καθοδήγηση για νέους επαγγελματίες** — 0 found, of 0 territories that answered.
-- **Prva kupnja ribarskog plovila za profesionalnu djelatnost** — 0 found, of 0 territories that answered.
-- **Prijenos povlastice i ribolovnih prava** — 0 found, of 0 territories that answered.
-- **Prijenos dozvole za akvakulturu ili uzgajalište** — 0 found, of 0 territories that answered.
-- **Obrazovanje i podrška ulasku u djelatnost** — 0 found, of 0 territories that answered.
-- **Öröklés** — 0 found, of 0 territories that answered.
-- **Haltermelő telep átvétele** — 0 found, of 0 territories that answered.
-- **Képzés** — 0 found, of 0 territories that answered.
-- **Fishing vessel or business transfer** — 0 found, of 0 territories that answered.
-- **Aquaculture business transfer** — 0 found, of 0 territories that answered.
-- **New entrant and investment support** — 0 found, of 0 territories that answered.
-- **Professional inland fishing and training** — 0 found, of 0 territories that answered.
-- **Aiuto alla prima acquisizione di un peschereccio** — 1 found, of 1 territory that answered.
-- **Trasferimento della titolarità e dei diritti di pesca** — 0 found, 1 looked for and not found, of 1 territory that answered.
-- **Subentro in un'impresa o impianto di acquacoltura** — 1 found, of 1 territory that answered.
-- **Formazione o consulenza per l'ingresso nel settore** — 0 found, 1 looked for and not found, of 1 territory that answered.
+- **Kalastusaluksen tai kalastusyrityksen luovutus** — 0 found, 5 looked for and not found, of 5 territories that answered.
+- **Vesiviljelylaitoksen siirto** — 0 found, 5 looked for and not found, of 5 territories that answered.
+- **Uusien yrittäjien rahoitus** — 0 found, 5 looked for and not found, of 5 territories that answered.
+- **Kaupallinen sisävesikalastus ja koulutus** — 0 found, 5 looked for and not found, of 5 territories that answered.
+- **Première acquisition d'un navire de pêche professionnelle** — 0 found, 1 found and not publishable, 2 looked for and not found, of 3 territories that answered.
+- **Transmission de licences et droits de pêche** — 1 found, 2 looked for and not found, of 3 territories that answered.
+- **Autorisation et reprise d'une exploitation aquacole** — 1 found, 2 looked for and not found, of 3 territories that answered.
+- **Accompagnement et formation à l'installation** — 0 found, 3 looked for and not found, of 3 territories that answered.
+- **Πρώτη απόκτηση επαγγελματικού αλιευτικού σκάφους** — 0 found, 3 looked for and not found, of 3 territories that answered.
+- **Μεταβίβαση δικαιωμάτων ή αδειών αλιείας** — 0 found, 3 looked for and not found, of 3 territories that answered.
+- **Άδεια και μεταβίβαση μονάδας υδατοκαλλιέργειας** — 0 found, 3 looked for and not found, of 3 territories that answered.
+- **Κατάρτιση και καθοδήγηση για νέους επαγγελματίες** — 0 found, 3 looked for and not found, of 3 territories that answered.
+- **Prva kupnja ribarskog plovila za profesionalnu djelatnost** — 0 found, 2 looked for and not found, of 2 territories that answered.
+- **Prijenos povlastice i ribolovnih prava** — 0 found, 2 looked for and not found, of 2 territories that answered.
+- **Prijenos dozvole za akvakulturu ili uzgajalište** — 0 found, 2 looked for and not found, of 2 territories that answered.
+- **Obrazovanje i podrška ulasku u djelatnost** — 0 found, 2 looked for and not found, of 2 territories that answered.
+- **Öröklés** — 0 found, 17 looked for and not found, of 17 territories that answered.
+- **Haltermelő telep átvétele** — 0 found, 17 looked for and not found, of 17 territories that answered.
+- **Képzés** — 0 found, 17 looked for and not found, of 17 territories that answered.
+- **Fishing vessel or business transfer** — 0 found, 12 looked for and not found, of 12 territories that answered.
+- **Aquaculture business transfer** — 0 found, 12 looked for and not found, of 12 territories that answered.
+- **New entrant and investment support** — 0 found, 12 looked for and not found, of 12 territories that answered.
+- **Professional inland fishing and training** — 0 found, 12 looked for and not found, of 12 territories that answered.
+- **Aiuto alla prima acquisizione di un peschereccio** — 1 found, 1 looked for and not found, of 2 territories that answered.
+- **Trasferimento della titolarità e dei diritti di pesca** — 0 found, 2 looked for and not found, of 2 territories that answered.
+- **Subentro in un'impresa o impianto di acquacoltura** — 1 found, 1 looked for and not found, of 2 territories that answered.
+- **Formazione o consulenza per l'ingresso nel settore** — 0 found, 2 looked for and not found, of 2 territories that answered.
 - **Perleidimo tvarkos aprašai** — 0 found, of 0 territories that answered.
 - **Parama pradedantiesiems** — 0 found, of 0 territories that answered.
 - **Konsultacijos perimantiems** — 0 found, of 0 territories that answered.
-- **Changement d’exploitant** — 0 found, of 0 territories that answered.
-- **Règlement d’exécution de l’aide** — 0 found, of 0 territories that answered.
-- **Pêche professionnelle** — 0 found, of 0 territories that answered.
-- **Kvotu nodošana** — 0 found, of 0 territories that answered.
-- **Atbalsts iesācējiem** — 0 found, of 0 territories that answered.
-- **Konsultācijas pārņemšanā** — 0 found, of 0 territories that answered.
-- **Wirt tal-liċenzja** — 0 found, of 0 territories that answered.
-- **Għajnuna għal min jibda** — 0 found, of 0 territories that answered.
-- **Parir dwar is-suċċessjoni** — 0 found, of 0 territories that answered.
-- **Overname van een beroepsvissersvaartuig en visrechten** — 0 found, of 0 territories that answered.
-- **Overdracht van een beroepsvisvergunning** — 0 found, of 0 territories that answered.
-- **Overdracht van een aquacultuurbedrijf en vergunningen** — 0 found, of 0 territories that answered.
-- **Subsidies en begeleiding voor nieuwe ondernemers** — 0 found, of 0 territories that answered.
-- **Pierwszy zakup jednostki połowowej przez młodego rybaka** — 0 found, of 0 territories that answered.
-- **Przeniesienie uprawnień rybackich i zezwoleń** — 0 found, of 0 territories that answered.
-- **Przejęcie gospodarstwa akwakultury i pozwoleń** — 0 found, of 0 territories that answered.
-- **Doradztwo oraz szkolenia dla osób rozpoczynających działalność** — 0 found, of 0 territories that answered.
+- **Changement d’exploitant** — 0 found, 12 looked for and not found, of 12 territories that answered.
+- **Règlement d’exécution de l’aide** — 0 found, 12 looked for and not found, of 12 territories that answered.
+- **Pêche professionnelle** — 0 found, 12 looked for and not found, of 12 territories that answered.
+- **Kvotu nodošana** — 0 found, 31 looked for and not found, of 31 territories that answered.
+- **Atbalsts iesācējiem** — 0 found, 31 looked for and not found, of 31 territories that answered.
+- **Konsultācijas pārņemšanā** — 0 found, 31 looked for and not found, of 31 territories that answered.
+- **Wirt tal-liċenzja** — 0 found, 68 looked for and not found, of 68 territories that answered.
+- **Għajnuna għal min jibda** — 0 found, 68 looked for and not found, of 68 territories that answered.
+- **Parir dwar is-suċċessjoni** — 0 found, 68 looked for and not found, of 68 territories that answered.
+- **Overname van een beroepsvissersvaartuig en visrechten** — 0 found, 6 looked for and not found, of 6 territories that answered.
+- **Overdracht van een beroepsvisvergunning** — 0 found, 6 looked for and not found, of 6 territories that answered.
+- **Overdracht van een aquacultuurbedrijf en vergunningen** — 0 found, 6 looked for and not found, of 6 territories that answered.
+- **Subsidies en begeleiding voor nieuwe ondernemers** — 0 found, 6 looked for and not found, of 6 territories that answered.
+- **Pierwszy zakup jednostki połowowej przez młodego rybaka** — 0 found, 8 looked for and not found, of 8 territories that answered.
+- **Przeniesienie uprawnień rybackich i zezwoleń** — 0 found, 8 looked for and not found, of 8 territories that answered.
+- **Przejęcie gospodarstwa akwakultury i pozwoleń** — 0 found, 8 looked for and not found, of 8 territories that answered.
+- **Doradztwo oraz szkolenia dla osób rozpoczynających działalność** — 0 found, 8 looked for and not found, of 8 territories that answered.
 - **Primeira aquisição de embarcação de pesca profissional** — 0 found, of 0 territories that answered.
 - **Transmissão de licença e direitos de pesca** — 0 found, of 0 territories that answered.
 - **Transmissão de estabelecimento e licença aquícola** — 0 found, of 0 territories that answered.
 - **Formação e acompanhamento de novos profissionais** — 0 found, of 0 territories that answered.
-- **Licență nouă după schimbarea proprietarului** — 0 found, of 0 territories that answered.
-- **Ordinul privind licența de acvacultură** — 0 found, of 0 territories that answered.
-- **Sprijin pentru începători** — 0 found, of 0 territories that answered.
-- **Consultanță la succesiune** — 0 found, of 0 territories that answered.
-- **Byte av innehavare eller ägare** — 0 found, of 0 territories that answered.
-- **Startstöd för nya i yrket** — 0 found, of 0 territories that answered.
-- **Yrkesutbildning** — 0 found, of 0 territories that answered.
-- **Rådgivning vid generationsskifte** — 0 found, of 0 territories that answered.
+- **Licență nouă după schimbarea proprietarului** — 0 found, 36 looked for and not found, of 36 territories that answered.
+- **Ordinul privind licența de acvacultură** — 0 found, 36 looked for and not found, of 36 territories that answered.
+- **Sprijin pentru începători** — 0 found, 36 looked for and not found, of 36 territories that answered.
+- **Consultanță la succesiune** — 0 found, 36 looked for and not found, of 36 territories that answered.
+- **Byte av innehavare eller ägare** — 0 found, 16 looked for and not found, of 16 territories that answered.
+- **Startstöd för nya i yrket** — 0 found, 16 looked for and not found, of 16 territories that answered.
+- **Yrkesutbildning** — 0 found, 16 looked for and not found, of 16 territories that answered.
+- **Rådgivning vid generationsskifte** — 0 found, 16 looked for and not found, of 16 territories that answered.
 - **Dedenie** — 0 found, of 0 territories that answered.
 - **Veterinárna registrácia** — 0 found, of 0 territories that answered.
 - **Podpora začínajúcich** — 0 found, of 0 territories that answered.
@@ -759,6 +759,12 @@ What this file does not cover:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Kvotu nodošana — **looked for, not found**: 2026-12-27 meklēts: „Aizkraukles novads zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem zivsaimniecības rīcības grupa projektu konkurss”. Rezultātos redzami lad.gov.lv un aizkraukle.lv dokumenti un likumi.lv akti; Aizkraukles novadam paredzēta kvotu nodošanas kārtība rezultātu nosaukumos un saitēs nav pamanīta. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.
+- Atbalsts iesācējiem — **looked for, not found**: 2026-12-27 meklēts „Aizkraukles novads zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem zivsaimniecības rīcības grupa projektu konkurss” un „Aizkraukles novads zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (lad.gov.lv un aizkraukle.lv dokumenti un likumi.lv akti; ted.europa.eu un op.europa.eu iepirkumi un viens likumi.lv akts) Aizkraukles novadam paredzēts uzsaukums pirmajam kuģim vai jaunajiem zvejniekiem nav pamanīts. Apskatīti tikai nosaukumi un saites; dokumentu saturs nav lasīts.
+- Konsultācijas pārņemšanā — **looked for, not found**: 2026-12-27 meklēts: „Aizkraukles novads zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (ted.europa.eu un op.europa.eu iepirkumi un viens likumi.lv akts) Aizkraukles novadam paredzētas konsultācijas vai tīkls tiem, kas pārņem vai nodod zvejas vai akvakultūras uzņēmumu, nav pamanīts. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.
+
 ### Akmenės rajono savivaldybė — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -790,6 +796,12 @@ What this file does not cover:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Kvotu nodošana — **looked for, not found**: 2026-12-27 meklēts: „Alūksnes novads zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem zivsaimniecības rīcības grupa projektu konkurss”. Rezultātos redzami lad.gov.lv un zm.gov.lv dokumenti un likumi.lv akti; Alūksnes novadam paredzēta kvotu nodošanas kārtība rezultātu nosaukumos un saitēs nav pamanīta. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.
+- Atbalsts iesācējiem — **looked for, not found**: 2026-12-27 meklēts „Alūksnes novads zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem zivsaimniecības rīcības grupa projektu konkurss” un „Alūksnes novads zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (lad.gov.lv un zm.gov.lv dokumenti un likumi.lv akti; ted.europa.eu iepirkumi, lvportals.lv un lsm.lv ziņas, aluksne.lv izdevumi un likumi.lv akti) Alūksnes novadam paredzēts uzsaukums pirmajam kuģim vai jaunajiem zvejniekiem nav pamanīts. Apskatīti tikai nosaukumi un saites; dokumentu saturs nav lasīts.
+- Konsultācijas pārņemšanā — **looked for, not found**: 2026-12-27 meklēts: „Alūksnes novads zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (ted.europa.eu iepirkumi, lvportals.lv un lsm.lv ziņas, aluksne.lv izdevumi un likumi.lv akti) Alūksnes novadam paredzētas konsultācijas vai tīkls tiem, kas pārņem vai nodod zvejas vai akvakultūras uzņēmumu, nav pamanīts. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.
+
 ### Alytaus miesto savivaldybė — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -820,6 +832,12 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 ### Augšdaugavas novads — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Kvotu nodošana — **looked for, not found**: 2026-12-27 meklēts: „Augšdaugavas novads zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem zivsaimniecības rīcības grupa projektu konkurss”. Rezultātos redzami daugavpilsnovads.lv, lad.gov.lv un zm.gov.lv dokumenti un likumi.lv akti; Augšdaugavas novadam paredzēta kvotu nodošanas kārtība rezultātu nosaukumos un saitēs nav pamanīta. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.
+- Atbalsts iesācējiem — **looked for, not found**: 2026-12-27 meklēts „Augšdaugavas novads zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem zivsaimniecības rīcības grupa projektu konkurss” un „Augšdaugavas novads zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (daugavpilsnovads.lv, lad.gov.lv un zm.gov.lv dokumenti un likumi.lv akti; ted.europa.eu iepirkumi, lad.gov.lv, liaa.gov.lv un zm.gov.lv dokumenti, lvportals.lv ziņas un licencētās makšķerēšanas nolikums) Augšdaugavas novadam paredzēts uzsaukums pirmajam kuģim vai jaunajiem zvejniekiem nav pamanīts. Apskatīti tikai nosaukumi un saites; dokumentu saturs nav lasīts.
+- Konsultācijas pārņemšanā — **looked for, not found**: 2026-12-27 meklēts: „Augšdaugavas novads zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (ted.europa.eu iepirkumi, lad.gov.lv, liaa.gov.lv un zm.gov.lv dokumenti, lvportals.lv ziņas un licencētās makšķerēšanas nolikums) Augšdaugavas novadam paredzētas konsultācijas vai tīkls tiem, kas pārņem vai nodod zvejas vai akvakultūras uzņēmumu, nav pamanīts. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.
 
 ### Auvergne-Rhône-Alpes — region
 
@@ -854,9 +872,22 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Öröklés — **looked for, not found**: 2026.12.27.: keresések: «Baranya halastó haltermelő telep átvétel vízjogi engedély átruházás halgazdálkodási jog öröklés 2026»; «Baranya halászati szakképzés haltenyésztő halász képzés Pécs tanfolyam 2026»; «"halászvizsga" 2026 Bács-Kiskun vármegyei kormányhivatal OR Baranya vármegyei kormányhivatal halászvizsga tájékoztató jelentkezés». Csak a találatok címeit és webcímeit láttuk, az oldalakat nem olvastuk. A találatok között a Baranya Vármegyei Kormányhivatal közleményei (kormanyhivatalok.hu) és katasztrofavedelem.hu hirdetmények voltak; egyik cím sem jelzett öröklési tájékoztatót. Az országos törvény a nemzeti kutatásban szerepel.
+- Haltermelő telep átvétele — **looked for, not found**: 2026.12.27.: keresések: «Baranya halastó haltermelő telep átvétel vízjogi engedély átruházás halgazdálkodási jog öröklés 2026»; «Baranya halászati szakképzés haltenyésztő halász képzés Pécs tanfolyam 2026»; «"halászvizsga" 2026 Bács-Kiskun vármegyei kormányhivatal OR Baranya vármegyei kormányhivatal halászvizsga tájékoztató jelentkezés». Csak a találatok címeit és webcímeit láttuk, az oldalakat nem olvastuk. Megjelentek egyedi halastavakra vonatkozó vízjogi közlemények a kormanyhivatalok.hu oldalon, de a címek alapján egyik sem általános útmutató a telep átvételéről; tartalmukat nem vizsgáltuk.
+- Képzés — **looked for, not found**: 2026.12.27.: keresések: «Baranya halastó haltermelő telep átvétel vízjogi engedély átruházás halgazdálkodási jog öröklés 2026»; «Baranya halászati szakképzés haltenyésztő halász képzés Pécs tanfolyam 2026»; «"halászvizsga" 2026 Bács-Kiskun vármegyei kormányhivatal OR Baranya vármegyei kormányhivatal halászvizsga tájékoztató jelentkezés». Csak a találatok címeit és webcímeit láttuk, az oldalakat nem olvastuk. A találatok között pte.hu, kormanyhivatalok.hu és mek.unideb.hu oldalak voltak; Baranya vármegyében meghirdetett halgazdálkodási szakképzést nem jelzett egyik cím sem. A debreceni és az országos képzések nem vármegyei kínálat.
+
 ### Basilicata — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Aiuto alla prima acquisizione di un peschereccio — **looked for, not found**: Ricerca del 27 dicembre 2026: «Basilicata FEAMPA 2021-2027 giovani pescatori primo peschereccio bando 2026». I risultati mostravano il programma operativo regionale, presentazioni FEAMPA della Basilicata sull'acquacoltura (letta quella del premio ai giovani acquacoltori, che non riguarda pescherecci) e bandi di altre regioni. Nessun bando lucano per il primo peschereccio visto.
+- Trasferimento della titolarità e dei diritti di pesca — **looked for, not found**: Ricerca del 27 dicembre 2026: «Basilicata subentro concessione acquacoltura voltura licenza di pesca professionale Regione Basilicata». I risultati mostravano una legge regionale del 2024 (solo titolo), bandi FEAMP e FEAMPA lucani e pagine di Friuli-Venezia Giulia, Lazio ed Emilia-Romagna; nessuna procedura lucana di cambio titolare della licenza vista. Solo risultati di ricerca.
+- Subentro in un'impresa o impianto di acquacoltura — **looked for, not found**: Ricerca del 27 dicembre 2026: «Basilicata subentro concessione acquacoltura voltura licenza di pesca professionale Regione Basilicata». Visti bandi e presentazioni FEAMPA sull'acquacoltura e pagine di altre regioni; nessuna regola della Basilicata su subentro o voltura di impianti o concessioni. Solo risultati di ricerca per queste regole.
+- Formazione o consulenza per l'ingresso nel settore — **looked for, not found**: Ricerca del 27 dicembre 2026: «Basilicata pesca professionale acquacoltura corso di formazione consulenza giovani operatori». I risultati mostravano il premio ai giovani imprenditori in acquacoltura (non è un corso né una consulenza), guide e avvisi FEAMP, formazione per cassintegrati non riferita alla pesca nel titolo e pagine di altre regioni. Nessun corso o sportello lucano per nuovi pescatori visto.
 
 Considered and left out — 1 lead:
 
@@ -865,6 +896,12 @@ Considered and left out — 1 lead:
 ### Bauskas novads — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Kvotu nodošana — **looked for, not found**: 2026-12-27 meklēts: „Bauskas novads zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem zivsaimniecības rīcības grupa projektu konkurss”. Rezultātos redzami lad.gov.lv un bauskasnovads.lv dokumenti; Bauskas novadam paredzēta kvotu nodošanas kārtība rezultātu nosaukumos un saitēs nav pamanīta. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.
+- Atbalsts iesācējiem — **looked for, not found**: 2026-12-27 meklēts „Bauskas novads zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem zivsaimniecības rīcības grupa projektu konkurss” un „Bauskas novads zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (lad.gov.lv un bauskasnovads.lv dokumenti; ted.europa.eu iepirkumi, bauskasnovads.lv un lm.gov.lv dokumenti un lvportals.lv ziņa) Bauskas novadam paredzēts uzsaukums pirmajam kuģim vai jaunajiem zvejniekiem nav pamanīts. Apskatīti tikai nosaukumi un saites; dokumentu saturs nav lasīts.
+- Konsultācijas pārņemšanā — **looked for, not found**: 2026-12-27 meklēts: „Bauskas novads zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (ted.europa.eu iepirkumi, bauskasnovads.lv un lm.gov.lv dokumenti un lvportals.lv ziņa) Bauskas novadam paredzētas konsultācijas vai tīkls tiem, kas pārņem vai nodod zvejas vai akvakultūras uzņēmumu, nav pamanīts. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.
 
 ### Bayern — region
 
@@ -879,6 +916,12 @@ Still open:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Öröklés — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Békés vármegye halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási haszonbérlet öröklés”. A találatok: országos jogszabály-találatok (njt.jog.gov.hu, halgazdálkodási törvény) és Békés vármegyei kormányhivatali közlemények, köztük egy 2026. évi haltelepítés elhagyásáról szóló határozat. A haszonbérlet vagy engedély jogosultjának halálára vonatkozó, Békés területéhez kötött szabályt vagy útmutatót nem azonosítottunk. Csak a találati listát néztük, az oldalakat ehhez a régióhoz nem olvastuk.
+- Haltermelő telep átvétele — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Békés vármegye halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási haszonbérlet öröklés”. A találatok: országos jogszabály-találatok (njt.jog.gov.hu, halgazdálkodási törvény) és Békés vármegyei kormányhivatali közlemények, köztük egy 2026. évi haltelepítés elhagyásáról szóló határozat. Haltermelő telep átvételére (vízjogi engedély, regisztráció átruházása) szóló, Békés területéhez kötött eljárási útmutatót nem azonosítottunk; az országos szabályokat az országos kutatás kezeli. Csak a találati listát néztük, az oldalakat nem olvastuk.
+- Képzés — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Békés vármegye halgazdálkodási szakképzés haltenyésztő technikus iskola Szarvas 2026”. A találatok: kormányhivatali hírek és a Debreceni Egyetem (nem Békés vármegyei) halgazdálkodási tájékoztatója; egy további, szarvasi MATE/HAKI keresés szakmai kiadványokat adott, képzési oldalt nem. Békés területén halgazdálkodási szakképzést nem azonosítottunk; ez nem jelenti, hogy nincs.
+
 ### Berlin — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -887,6 +930,12 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: 27/12/2026: tfittxija fuq il-web bit-termini «Birkirkara liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru dokumenti ta’ parlament.mt, um.edu.mt, gov.mt u faolex, l-istrateġija nazzjonali fuq dfa.gov.mt u aħbarijiet nazzjonali (maltadaily.mt, maltabusinessweekly.com). Rajt it-titoli u l-indirizzi biss, mhux il-kontenut ta’ dawn il-paġni; fosthom ma deher l-ebda titlu dwar wirt ta’ liċenzja tas-sajd speċifiku għal Birkirkara.
+- Għajnuna għal min jibda — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Birkirkara liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru dokumenti ta’ parlament.mt, um.edu.mt, gov.mt u faolex, l-istrateġija nazzjonali fuq dfa.gov.mt u aħbarijiet nazzjonali (maltadaily.mt, maltabusinessweekly.com). Ma deher l-ebda titlu ta’ sejħa għall-ewwel bastiment jew għal sajjieda żgħażagħ speċifika għal Birkirkara. Inqraw żewġ artikli nazzjonali li ħarġu fi tfittxija oħra tal-istess ġurnata (maltadaily.mt u maltabusinessweekly.com, 2024): it-tieni jsemmi konsultazzjonijiet futuri dwar appoġġ għaż-żgħażagħ, mingħajr skema miftuħa. Mir-riżultati ta’ din it-tfittxija, lil hinn minn dawn iż-żewġ artikli, rajt it-titoli u l-indirizzi biss.
+- Parir dwar is-suċċessjoni — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Birkirkara sajjieda parir suċċessjoni netwerk kooperattiva tas-sajd». Fir-riżultati dehru aħbarijiet ta’ theshiftnews.com dwar il-kooperattiva tas-sajjieda, cooperatives-malta.coop, paġni ta’ aquaculture.ec.europa.eu u riżultati sportivi. Ma deher l-ebda titlu ta’ servizz ta’ parir jew netwerk dwar is-suċċessjoni speċifiku għal Birkirkara. Rajt it-titoli u l-indirizzi biss; dawn il-paġni ma nqrawx.
+
 ### Birštono savivaldybė — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -894,6 +943,12 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 ### Birżebbuġa — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: 27/12/2026: tfittxija fuq il-web bit-termini «Birżebbuġa liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru paġni ta’ transport.gov.mt dwar xogħlijiet marittimi f’Birżebbuġa, minuti u rapporti ta’ birzebbugalc.gov.mt u aħbarijiet lokali. Rajt it-titoli u l-indirizzi biss, mhux il-kontenut ta’ dawn il-paġni; fosthom ma deher l-ebda titlu dwar wirt ta’ liċenzja tas-sajd speċifiku għal Birżebbuġa.
+- Għajnuna għal min jibda — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Birżebbuġa liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru paġni ta’ transport.gov.mt dwar xogħlijiet marittimi f’Birżebbuġa, minuti u rapporti ta’ birzebbugalc.gov.mt u aħbarijiet lokali. Ma deher l-ebda titlu ta’ sejħa għall-ewwel bastiment jew għal sajjieda żgħażagħ speċifika għal Birżebbuġa. Inqraw żewġ artikli nazzjonali li ħarġu fi tfittxija oħra tal-istess ġurnata (maltadaily.mt u maltabusinessweekly.com, 2024): it-tieni jsemmi konsultazzjonijiet futuri dwar appoġġ għaż-żgħażagħ, mingħajr skema miftuħa. Il-pilastri tad-dawl u l-ilma għas-sajjieda f’Birżebbuġa (maltadaily.mt) huma infrastruttura, mhux għajnuna għal min jibda. Mir-riżultati ta’ din it-tfittxija, lil hinn minn dawn iż-żewġ artikli, rajt it-titoli u l-indirizzi biss.
+- Parir dwar is-suċċessjoni — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Birżebbuġa sajjieda parir suċċessjoni netwerk kooperattiva tas-sajd». Fir-riżultati dehru minuti u rapporti ta’ birzebbugalc.gov.mt, publicworksdepartment.gov.mt, theshiftnews.com u paġna antika tal-FAO dwar is-sajd f’Birżebbuġa. Ma deher l-ebda titlu ta’ servizz ta’ parir jew netwerk dwar is-suċċessjoni speċifiku għal Birżebbuġa. Rajt it-titoli u l-indirizzi biss; dawn il-paġni ma nqrawx.
 
 ### Biržų rajono savivaldybė — region
 
@@ -907,13 +962,32 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Byte av innehavare eller ägare — **looked for, not found**: 2026-12-27: sökningar «Blekinge län yrkesfiske generationsskifte startstöd unga fiskare rådgivning Leader Blekinge fiske 2026» / «Blekinge utbildning yrkesfiskare vattenbruk fiskodling; länsstyrelsen Blekinge fiske ägarbyte tillstånd vattenbruk». Träffar bl.a. från lansstyrelsen.se, regeringen.se och mynewsdesk.com; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte byte av ägare eller licensinnehavare. Ingen länsspecifik regel eller blankett för överlåtelse sågs; de nationella reglerna finns i den nationella kartläggningen.
+- Startstöd för nya i yrket — **looked for, not found**: 2026-12-27: sökningar «Blekinge län yrkesfiske generationsskifte startstöd unga fiskare rådgivning Leader Blekinge fiske 2026» / «Blekinge utbildning yrkesfiskare vattenbruk fiskodling; länsstyrelsen Blekinge fiske ägarbyte tillstånd vattenbruk». Träffar bl.a. från lansstyrelsen.se, regeringen.se och mynewsdesk.com; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte stöd riktat till nya yrkesfiskare. Det enda startstödet där är det nationella för vattenbruk hos Jordbruksverket, som redan finns i den nationella kartläggningen. Inget länseget eller Leader-baserat startstöd för fiske eller vattenbruk sågs.
+- Yrkesutbildning — **looked for, not found**: 2026-12-27: sökningar «Blekinge län yrkesfiske generationsskifte startstöd unga fiskare rådgivning Leader Blekinge fiske 2026» / «Blekinge utbildning yrkesfiskare vattenbruk fiskodling; länsstyrelsen Blekinge fiske ägarbyte tillstånd vattenbruk». Träffar bl.a. från lansstyrelsen.se, regeringen.se och mynewsdesk.com; av dem sågs titlar och adresser. Länsstyrelsens fiskerinäringssida lästes och anger ingen utbildning i länet. Ingen yrkesutbildning i yrkesfiske eller vattenbruk med plats i länet sågs.
+- Rådgivning vid generationsskifte — **looked for, not found**: 2026-12-27: sökningar «Blekinge län yrkesfiske generationsskifte startstöd unga fiskare rådgivning Leader Blekinge fiske 2026» / «Blekinge utbildning yrkesfiskare vattenbruk fiskodling; länsstyrelsen Blekinge fiske ägarbyte tillstånd vattenbruk». Träffar bl.a. från lansstyrelsen.se, regeringen.se och mynewsdesk.com; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte generationsskifte eller rådgivning om det. Ingen rådgivning eller nätverk för ägar- eller generationsskifte i fiske eller vattenbruk i länet sågs.
+
 ### Bormla — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: 27/12/2026: tfittxija fuq il-web bit-termini «Bormla liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru minuti tal-kunsill (bormlalc.gov.mt), parlament.mt, dfa.gov.mt, theshiftnews.com u data.consilium.europa.eu. Rajt it-titoli u l-indirizzi biss, mhux il-kontenut ta’ dawn il-paġni; fosthom ma deher l-ebda titlu dwar wirt ta’ liċenzja tas-sajd speċifiku għal Bormla.
+- Għajnuna għal min jibda — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Bormla liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru minuti tal-kunsill (bormlalc.gov.mt), parlament.mt, dfa.gov.mt, theshiftnews.com u data.consilium.europa.eu. Ma deher l-ebda titlu ta’ sejħa għall-ewwel bastiment jew għal sajjieda żgħażagħ speċifika għal Bormla. Inqraw żewġ artikli nazzjonali li ħarġu fi tfittxija oħra tal-istess ġurnata (maltadaily.mt u maltabusinessweekly.com, 2024): it-tieni jsemmi konsultazzjonijiet futuri dwar appoġġ għaż-żgħażagħ, mingħajr skema miftuħa. Mir-riżultati ta’ din it-tfittxija, lil hinn minn dawn iż-żewġ artikli, rajt it-titoli u l-indirizzi biss.
+- Parir dwar is-suċċessjoni — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Bormla sajjieda parir suċċessjoni netwerk kooperattiva tas-sajd». Fir-riżultati dehru theshiftnews.com dwar il-kooperattiva tas-sajjieda, minuti ta’ bormlalc.gov.mt, um.edu.mt u cooperatives-malta.coop. Ma deher l-ebda titlu ta’ servizz ta’ parir jew netwerk dwar is-suċċessjoni speċifiku għal Bormla. Rajt it-titoli u l-indirizzi biss; dawn il-paġni ma nqrawx.
+
 ### Borsod-Abaúj-Zemplén — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Öröklés — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Borsod-Abaúj-Zemplén halastó átvétel vízjogi üzemeltetési engedély átírás halgazdálkodási haszonbérlet öröklés”. A találatok: országos jogszabályi szövegek, parlamenti irományok és vármegyei hatósági közlemények PDF-jei. A haszonbérlet vagy engedély jogosultjának halálára vonatkozó, Borsod-Abaúj-Zemplén területéhez kötött szabályt vagy útmutatót nem azonosítottunk. Csak a találati listát néztük, az oldalakat ehhez a régióhoz nem olvastuk.
+- Haltermelő telep átvétele — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Borsod-Abaúj-Zemplén halastó átvétel vízjogi üzemeltetési engedély átírás halgazdálkodási haszonbérlet öröklés”. A találatok: országos jogszabályi szövegek, parlamenti irományok és vármegyei hatósági közlemények PDF-jei. Haltermelő telep átvételére (vízjogi engedély, regisztráció átruházása) szóló, Borsod-Abaúj-Zemplén területéhez kötött eljárási útmutatót nem azonosítottunk; az országos szabályokat az országos kutatás kezeli. Csak a találati listát néztük, az oldalakat nem olvastuk.
+- Képzés — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Borsod-Abaúj-Zemplén halászati halgazdálkodási szakképzés halász haltenyésztő iskola Miskolc 2026”. A találatok: pályaválasztási hírek, Miskolci Egyetem oldalai és a Debreceni Egyetem (nem borsodi) halgazdálkodási anyagai. Borsod-Abaúj-Zemplén területén halgazdálkodási szakképzést nem azonosítottunk; ez nem jelenti, hogy nincs.
 
 ### Bourgogne-Franche-Comté — region
 
@@ -966,6 +1040,12 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 ### Budapest — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Öröklés — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Budapest halgazdálkodási jog haszonbérlet öröklés haltermelő telep átvétel engedély kormányhivatal”. A találatok: országos jogszabályok (njt.jog.gov.hu, net.jogtar.hu) és a halaszat.kormany.hu víztározó-haszonbérleti pályázati felhívásai. A haszonbérlet vagy engedély jogosultjának halálára vonatkozó, Budapest területéhez kötött szabályt vagy útmutatót nem azonosítottunk. Csak a találati listát néztük, az oldalakat ehhez a régióhoz nem olvastuk.
+- Haltermelő telep átvétele — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Budapest halgazdálkodási jog haszonbérlet öröklés haltermelő telep átvétel engedély kormányhivatal”. A találatok: országos jogszabályok (njt.jog.gov.hu, net.jogtar.hu) és a halaszat.kormany.hu víztározó-haszonbérleti pályázati felhívásai. Haltermelő telep átvételére (vízjogi engedély, regisztráció átruházása) szóló, Budapest területéhez kötött eljárási útmutatót nem azonosítottunk; az országos szabályokat az országos kutatás kezeli. Csak a találati listát néztük, az oldalakat nem olvastuk.
+- Képzés — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Budapest halgazdálkodási technikus haltenyésztő szakképzés tanfolyam 2026”. A találatok: a Debreceni Egyetem és a MATE (nem budapesti helyszínként azonosított) képzései, valamint az Állatorvostudományi Egyetem halegészségügyi szakállatorvos-képzésének anyaga, amely állatorvosoknak szóló szakirány és nem haltermelői szakképzés. Budapest területén halgazdálkodási szakképzést nem azonosítottunk; ez nem jelenti, hogy nincs.
 
 ### Burgenland — region
 
@@ -1020,9 +1100,22 @@ What this file does not cover:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Changement d’exploitant — **looked for, not found**: Recherche du 27.12.2026 : « Capellen pisciculture aquaculture autorisation reprise changement d'exploitant aide ». Résultats : des textes français et wallons, sans page sur une exploitation du canton. Aucune règle sur le changement d’exploitant aquacole propre au canton de Capellen n’a été repérée. Résultats de recherche seulement consultés pour ce point, sauf mention contraire. La règle nationale relève de la fiche pays.
+- Règlement d’exécution de l’aide — **looked for, not found**: Recherche du 27.12.2026 : « Capellen pisciculture aquaculture autorisation reprise changement d'exploitant aide » et, pour l’ensemble du pays, « Luxembourg-Ville canton aquaculture pisciculture règlement grand-ducal exécution aide loi 2 août 2023 aquaculture ». Aucun règlement d’exécution de l’aide à l’aquaculture ni modalité de demande propre au canton de Capellen n’a été repéré dans les résultats ; le projet du dossier 62331, ouvert, ne concerne pas l’aquaculture. La question reste à examiner au niveau national.
+- Pêche professionnelle — **looked for, not found**: Recherche du 27.12.2026 : « canton de Capellen pêche professionnelle droit de pêche eaux intérieures Eisch Mamer ». Résultats : guichet.public.lu (permis de pêche), conseil-etat.public.lu, chd.lu. Aucun droit de pêche professionnelle ni règle de transmission propre au canton de Capellen n’a été repéré. Résultats de recherche seulement, pages non lues. Cela ne signifie pas qu’un tel droit n’existe pas.
+
 ### Carlow — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Fishing vessel or business transfer — **looked for, not found**: Searched on 2026-12-27: "County Carlow fishing boat or fish farm business transfer licence succession aquaculture". Results showed the gov.ie index of aquaculture/foreshore applications for Carlow, pages on Kilkenny trout farm applications, the national Sea Fisheries Administration page, Northern Ireland (DAERA) vessel licence pages. None of the results seen was a Carlow procedure or service for transferring a fishing vessel or fishing business. Search results only; the county pages were not opened.
+- Aquaculture business transfer — **looked for, not found**: Searched on 2026-12-27: "County Carlow fishing boat or fish farm business transfer licence succession aquaculture". For aquaculture the results showed a county application index and individual applications elsewhere. No Carlow procedure or advice service for taking over an aquaculture business was seen. Search results only for county pages; they were not opened.
+- New entrant and investment support — **looked for, not found**: Searched on 2026-12-27: "Carlow commercial inland fishing new entrant grant aquaculture training advisory 2026". Results showed Inland Fisheries Ireland funding calls (river habitat, angling), the Department's Young Fisher Scheme and other national EMFAF releases. The Department's FLAG launch release (page read) names the seven FLAG areas and Carlow is not among the counties listed. No Carlow call for new entrants or investment was seen.
+- Professional inland fishing and training — **looked for, not found**: Searched on 2026-12-27: "Carlow commercial inland fishing new entrant grant aquaculture training advisory 2026" and the 2026 commercial salmon rules. Bye-law No. 1027 of 2026 on draft and snap nets (PDF read) permits draft netting only on rivers in the Cork, Kerry, Ballinakill, Sligo and Letterkenny districts, none identified with Carlow. BIM's aquaculture training page (read) names colleges in Cork and Donegal only. No Carlow professional inland fishing right, training or advisory service was seen; national mobile training was not checked county by county.
 
 Still open:
 
@@ -1056,6 +1149,13 @@ What this file does not cover:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Fishing vessel or business transfer — **looked for, not found**: Searched on 2026-12-27: "County Cavan fish farm or fishing business transfer licence succession aquaculture". Results showed the gov.ie land-based aquaculture licence collection, Northern Ireland (DAERA, gov.uk) licensing pages and overseas pages. None of the results seen was a Cavan procedure or service for transferring a fishing vessel or fishing business. Search results only; the county pages were not opened.
+- Aquaculture business transfer — **looked for, not found**: Searched on 2026-12-27: "County Cavan fish farm or fishing business transfer licence succession aquaculture". For aquaculture the results showed national licensing pages and pages from other jurisdictions. No Cavan procedure or advice service for taking over an aquaculture business was seen. Search results only for county pages; they were not opened.
+- New entrant and investment support — **looked for, not found**: Searched on 2026-12-27: "Cavan commercial inland fishing new entrant aquaculture grant training advisory 2026". Results showed Inland Fisheries Ireland funding calls (river habitat, angling), the Department's Young Fisher Scheme and other national EMFAF releases, and an Anglo-Celt item on fisheries funding for local projects. The Department's FLAG launch release (page read) names the seven FLAG areas and Cavan is not among the counties listed. No Cavan call for new entrants or investment was seen.
+- Professional inland fishing and training — **looked for, not found**: Searched on 2026-12-27: "Cavan commercial inland fishing new entrant aquaculture grant training advisory 2026" and the 2026 commercial salmon rules. Bye-law No. 1027 of 2026 on draft and snap nets (PDF read) permits draft netting only on rivers in the Cork, Kerry, Ballinakill, Sligo and Letterkenny districts, none identified with Cavan. BIM's aquaculture training page (read) names colleges in Cork and Donegal only. No Cavan professional inland fishing right, training or advisory service was seen; national mobile training was not checked county by county.
+
 Still open:
 
 - Cavan County Council – Discharge Licences — Page opened: surface/groundwater section 4 application forms and licence reviews, sewer discharge referred to Uisce Éireann. General environmental permission relevant to land-based aquaculture only where applicable; no aquaculture succession-specific scheme found. Verify exact host reuse terms and qualifying browser reading before admission.
@@ -1063,6 +1163,13 @@ Still open:
 ### Centre-Val de Loire — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Première acquisition d'un navire de pêche professionnelle — **looked for, not found**: Recherche du 27.12.2026 : « Centre-Val de Loire pêche professionnelle Loire installation aide FEAMPA ». Aucune aide régionale à l'acquisition d'un premier bateau de pêche n'est apparue ; les aides trouvées concernaient les Pays de la Loire et la Normandie. Seuls les résultats de recherche ont été examinés.
+- Transmission de licences et droits de pêche — **looked for, not found**: Recherche du 27.12.2026 : « licence domaine public fluvial Centre-Val de Loire ». Apparus : des cahiers des charges de baux de pêche 2023-2027 (dont Indre-et-Loire), non lus ; aucun dispositif de transmission de licences ou de droits de pêche à un repreneur n'a été identifié.
+- Autorisation et reprise d'une exploitation aquacole — **looked for, not found**: Recherche du 27.12.2026 : « pisciculture reprise transmission autorisation Sologne Brenne ». La fiche « pisciculture » du guide des aides de la Région (centre-valdeloire.fr), déjà notée comme piste, n'a livré aucun contenu à la lecture : son objet reste inconnu. Aucune procédure de reprise ou d'autorisation n'a été identifiée.
+- Accompagnement et formation à l'installation — **looked for, not found**: Recherche du 27.12.2026 : « formation aquaculture pêche professionnelle Centre-Val de Loire ». Lu le programme régional de l'enseignement agricole 2025-2030 (DRAAF) : il ne mentionne ni pisciculture ni pêche professionnelle. Aucune formation ni accompagnement propre à la région n'est apparu.
 
 Still open:
 
@@ -1081,6 +1188,12 @@ Still open:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Kvotu nodošana — **looked for, not found**: 2026-12-27 meklēts: „Cēsu novads zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem zivsaimniecības rīcības grupa projektu konkurss”. Rezultātos redzami zm.gov.lv, lad.gov.lv un cesis.lv dokumenti un ziņas; Cēsu novadam paredzēta kvotu nodošanas kārtība rezultātu nosaukumos un saitēs nav pamanīta. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.
+- Atbalsts iesācējiem — **looked for, not found**: 2026-12-27 meklēts „Cēsu novads zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem zivsaimniecības rīcības grupa projektu konkurss” un „Cēsu novads zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (zm.gov.lv, lad.gov.lv un cesis.lv dokumenti un ziņas; cesis.lv ziņas un dokumenti (tostarp seminārs par finansējuma piesaisti zivsaimniecībai), ted.europa.eu iepirkumi un llkc.lv programma) Cēsu novadam paredzēts uzsaukums pirmajam kuģim vai jaunajiem zvejniekiem nav pamanīts. Apskatīti tikai nosaukumi un saites; dokumentu saturs nav lasīts.
+- Konsultācijas pārņemšanā — **looked for, not found**: 2026-12-27 meklēts: „Cēsu novads zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (cesis.lv ziņas un dokumenti (tostarp seminārs par finansējuma piesaisti zivsaimniecībai), ted.europa.eu iepirkumi un llkc.lv programma) Cēsu novadam paredzētas konsultācijas vai tīkls tiem, kas pārņem vai nodod zvejas vai akvakultūras uzņēmumu, nav pamanīts. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.
+
 ### Ceuta — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -1096,6 +1209,12 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 ### Clervaux — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Changement d’exploitant — **looked for, not found**: Recherche du 27.12.2026 : « Clervaux pisciculture Troisvierges aquaculture changement d'exploitant autorisation aide ». Résultats : des documents communaux de clervaux.lu et troisvierges.lu et un arrêté sur enquetes-download.public.lu, dont les titres n'indiquent pas de pisciculture. Aucune règle sur le changement d’exploitant aquacole propre au canton de Clervaux n’a été repérée. Résultats de recherche seulement consultés pour ce point, sauf mention contraire. La règle nationale relève de la fiche pays.
+- Règlement d’exécution de l’aide — **looked for, not found**: Recherche du 27.12.2026 : « Clervaux pisciculture Troisvierges aquaculture changement d'exploitant autorisation aide » et, pour l’ensemble du pays, « Luxembourg-Ville canton aquaculture pisciculture règlement grand-ducal exécution aide loi 2 août 2023 aquaculture ». Aucun règlement d’exécution de l’aide à l’aquaculture ni modalité de demande propre au canton de Clervaux n’a été repéré dans les résultats ; le projet du dossier 62331, ouvert, ne concerne pas l’aquaculture. La question reste à examiner au niveau national.
+- Pêche professionnelle — **looked for, not found**: Recherche du 27.12.2026 : « canton de Clervaux pêche professionnelle Our Clerve droit de pêche transmission ». Résultats : guichet.public.lu (permis de pêche), luxtoday.lu, chd.lu. Aucun droit de pêche professionnelle ni règle de transmission propre au canton de Clervaux n’a été repéré. Résultats de recherche seulement, pages non lues. Cela ne signifie pas qu’un tel droit n’existe pas.
 
 ### Comunidad de Madrid — region
 
@@ -1141,9 +1260,22 @@ What this file does not cover:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Öröklés — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Csongrád-Csanád halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási haszonbérlet öröklés Fehértó Szegedfish”. A találatok: katasztrófavédelmi és kormányhivatali vízügyi hirdetmények, országos jogszabályok és egy előadás a szegedi tükörpontyról. A haszonbérlet vagy engedély jogosultjának halálára vonatkozó, Csongrád-Csanád területéhez kötött szabályt vagy útmutatót nem azonosítottunk. Csak a találati listát néztük, az oldalakat ehhez a régióhoz nem olvastuk.
+- Haltermelő telep átvétele — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Csongrád-Csanád halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási haszonbérlet öröklés Fehértó Szegedfish”. A találatok: katasztrófavédelmi és kormányhivatali vízügyi hirdetmények, országos jogszabályok és egy előadás a szegedi tükörpontyról. Haltermelő telep átvételére (vízjogi engedély, regisztráció átruházása) szóló, Csongrád-Csanád területéhez kötött eljárási útmutatót nem azonosítottunk; az országos szabályokat az országos kutatás kezeli. Csak a találati listát néztük, az oldalakat nem olvastuk.
+- Képzés — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Csongrád-Csanád vármegye haltenyésztő halgazdálkodási képzés Szeged Hódmezővásárhely technikum halászat 2026”. A találatok: kormányhivatali és szegedi egyetemi oldalak; a megnyitott SZTE agrár-szakképzési oldal (sci.u-szeged.hu, aaszc 2025 2026 ős) nem említ halászati képzést. Csongrád-Csanád területén halgazdálkodási szakképzést nem azonosítottunk; ez nem jelenti, hogy nincs.
+
 ### Dalarnas län — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Byte av innehavare eller ägare — **looked for, not found**: 2026-12-27: sökningar «Dalarnas län vattenbruk fiskodling yrkesfiske startstöd generationsskifte rådgivning Leader Dalarna 2026» / «Dalarna utbildning fiskodling vattenbruk yrkesfiske; länsstyrelsen Dalarna fiskodling tillstånd överlåtelse ny ägare». Träffar bl.a. från lansstyrelsen.se, regeringen.se och jordbruksverket.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte byte av ägare eller licensinnehavare. Ingen länsspecifik regel eller blankett för överlåtelse sågs; de nationella reglerna finns i den nationella kartläggningen.
+- Startstöd för nya i yrket — **looked for, not found**: 2026-12-27: sökningar «Dalarnas län vattenbruk fiskodling yrkesfiske startstöd generationsskifte rådgivning Leader Dalarna 2026» / «Dalarna utbildning fiskodling vattenbruk yrkesfiske; länsstyrelsen Dalarna fiskodling tillstånd överlåtelse ny ägare». Träffar bl.a. från lansstyrelsen.se, regeringen.se och jordbruksverket.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte stöd riktat till nya yrkesfiskare. Det enda startstödet där är det nationella för vattenbruk hos Jordbruksverket, som redan finns i den nationella kartläggningen. Inget länseget eller Leader-baserat startstöd för fiske eller vattenbruk sågs.
+- Yrkesutbildning — **looked for, not found**: 2026-12-27: sökningar «Dalarnas län vattenbruk fiskodling yrkesfiske startstöd generationsskifte rådgivning Leader Dalarna 2026» / «Dalarna utbildning fiskodling vattenbruk yrkesfiske; länsstyrelsen Dalarna fiskodling tillstånd överlåtelse ny ägare». Träffar bl.a. från lansstyrelsen.se, regeringen.se och jordbruksverket.se; av dem sågs titlar och adresser. Länsstyrelsens fiskerinäringssida lästes och anger ingen utbildning i länet. Ingen yrkesutbildning i yrkesfiske eller vattenbruk med plats i länet sågs.
+- Rådgivning vid generationsskifte — **looked for, not found**: 2026-12-27: sökningar «Dalarnas län vattenbruk fiskodling yrkesfiske startstöd generationsskifte rådgivning Leader Dalarna 2026» / «Dalarna utbildning fiskodling vattenbruk yrkesfiske; länsstyrelsen Dalarna fiskodling tillstånd överlåtelse ny ägare». Träffar bl.a. från lansstyrelsen.se, regeringen.se och jordbruksverket.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte generationsskifte eller rådgivning om det. Ingen rådgivning eller nätverk för ägar- eller generationsskifte i fiske eller vattenbruk i länet sågs.
 
 ### Danmark — region
 
@@ -1153,9 +1285,21 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Kvotu nodošana — **looked for, not found**: 2026-12-27 meklēts: „Daugavpils zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem zivsaimniecības rīcības grupa pilsēta”. Rezultātos redzami lad.gov.lv, zm.gov.lv un daugavpils.lv dokumenti; Daugavpils valstspilsētai paredzēta kvotu nodošanas kārtība rezultātu nosaukumos un saitēs nav pamanīta. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.
+- Atbalsts iesācējiem — **looked for, not found**: 2026-12-27 meklēts „Daugavpils zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem zivsaimniecības rīcības grupa pilsēta” un „Daugavpils pilsēta zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (lad.gov.lv, zm.gov.lv un daugavpils.lv dokumenti; lvportals.lv ziņas, ted.europa.eu iepirkumi un daugavpils.lv uzņēmējdarbības atbalsta dokuments) Daugavpils valstspilsētai paredzēts uzsaukums pirmajam kuģim vai jaunajiem zvejniekiem nav pamanīts. Apskatīti tikai nosaukumi un saites; dokumentu saturs nav lasīts.
+- Konsultācijas pārņemšanā — **looked for, not found**: 2026-12-27 meklēts: „Daugavpils pilsēta zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (lvportals.lv ziņas, ted.europa.eu iepirkumi un daugavpils.lv uzņēmējdarbības atbalsta dokuments) Daugavpils valstspilsētai paredzētas konsultācijas vai tīkls tiem, kas pārņem vai nodod zvejas vai akvakultūras uzņēmumu, nav pamanīts. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.
+
 ### Diekirch — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Changement d’exploitant — **looked for, not found**: Recherche du 27.12.2026 : « Diekirch pisciculture reprise autorisation établissement aquacole aide règlement ». Résultats : des textes étrangers et des enquêtes publiques sans rapport apparent. Aucune règle sur le changement d’exploitant aquacole propre au canton de Diekirch n’a été repérée. Résultats de recherche seulement consultés pour ce point, sauf mention contraire. La règle nationale relève de la fiche pays.
+- Règlement d’exécution de l’aide — **looked for, not found**: Recherche du 27.12.2026 : « Diekirch pisciculture reprise autorisation établissement aquacole aide règlement » et, pour l’ensemble du pays, « Luxembourg-Ville canton aquaculture pisciculture règlement grand-ducal exécution aide loi 2 août 2023 aquaculture ». Aucun règlement d’exécution de l’aide à l’aquaculture ni modalité de demande propre au canton de Diekirch n’a été repéré dans les résultats ; le projet du dossier 62331, ouvert, ne concerne pas l’aquaculture. La question reste à examiner au niveau national.
+- Pêche professionnelle — **looked for, not found**: Recherche du 27.12.2026 : « canton de Diekirch pêche professionnelle droit de pêche Sûre Diekirch pêcheur professionnel ». Résultats : guichet.public.lu, visit-diekirch.lu, cc.lu. Aucun droit de pêche professionnelle ni règle de transmission propre au canton de Diekirch n’a été repéré. Résultats de recherche seulement, pages non lues. Cela ne signifie pas qu’un tel droit n’existe pas.
 
 ### Dienvidkurzemes novads — region
 
@@ -1165,9 +1309,22 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Kvotu nodošana — **looked for, not found**: 2026-12-27 meklēts: „Dobeles novads zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem zivsaimniecības rīcības grupa projektu konkurss”. Rezultātos redzami lad.gov.lv un zm.gov.lv dokumenti un likumi.lv akti; Dobeles novadam paredzēta kvotu nodošanas kārtība rezultātu nosaukumos un saitēs nav pamanīta. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.
+- Atbalsts iesācējiem — **looked for, not found**: 2026-12-27 meklēts „Dobeles novads zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem zivsaimniecības rīcības grupa projektu konkurss” un „Dobeles novads zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (lad.gov.lv un zm.gov.lv dokumenti un likumi.lv akti; ted.europa.eu iepirkumi, lad.gov.lv, dobele.lv, lm.gov.lv un zm.gov.lv dokumenti) Dobeles novadam paredzēts uzsaukums pirmajam kuģim vai jaunajiem zvejniekiem nav pamanīts. Apskatīti tikai nosaukumi un saites; dokumentu saturs nav lasīts.
+- Konsultācijas pārņemšanā — **looked for, not found**: 2026-12-27 meklēts: „Dobeles novads zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (ted.europa.eu iepirkumi, lad.gov.lv, dobele.lv, lm.gov.lv un zm.gov.lv dokumenti) Dobeles novadam paredzētas konsultācijas vai tīkls tiem, kas pārņem vai nodod zvejas vai akvakultūras uzņēmumu, nav pamanīts. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.
+
 ### Dolnośląskie — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Pierwszy zakup jednostki połowowej przez młodego rybaka — **looked for, not found**: Wyszukiwanie z 27.12.2026: hasła o województwie dolnośląskim, młodym rybaku i zakupie statku lub łodzi. Widziano tylko tytuły wyników (gov.pl, ELI i inne), stron nie czytano; nie znaleziono regionalnego wsparcia pierwszego zakupu jednostki.
+- Przeniesienie uprawnień rybackich i zezwoleń — **looked for, not found**: Wyszukiwanie z 27.12.2026: hasła o województwie dolnośląskim, obwodzie rybackim i przeniesieniu zezwoleń. Zanotowana wcześniej strona RZGW o obwodach rybackich nie była dziś czytana. Widziano tylko tytuły wyników; nie znaleziono procedury przeniesienia uprawnień właściwej dla tego województwa.
+- Przejęcie gospodarstwa akwakultury i pozwoleń — **looked for, not found**: Wyszukiwanie z 27.12.2026: hasła o województwie dolnośląskim, akwakulturze, przejęciu gospodarstwa rybackiego i pozwoleniach. Widziano tylko tytuły wyników; nie znaleziono regionalnej procedury ani usługi przejęcia gospodarstwa.
+- Doradztwo oraz szkolenia dla osób rozpoczynających działalność — **looked for, not found**: Wyszukiwanie z 27.12.2026: hasła o województwie dolnośląskim, doradztwie i szkoleniach rybackich. Widziano tylko tytuły wyników, stron nie czytano. Materiały PO Ryby na umwd.dolnyslask.pl dotyczą poprzedniego programu i nie były czytane. Nie znaleziono regionalnej oferty dla osób rozpoczynających działalność.
 
 Still open:
 
@@ -1180,6 +1337,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 ### Drenthe — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Overname van een beroepsvissersvaartuig en visrechten — **looked for, not found**: Op 27.12.2026 gezocht: „Drenthe beroepsvisserij vergunning bedrijfsoverdracht aquacultuur kwekerij overname provincie Drenthe”. Gezien: RVO-pagina's (vaste vistuigen, IJsselmeer), provinciale bladen en een uitvoeringsprogramma VTH van provincie.drenthe.nl (titels, niet geopend). Geen eigen regeling van Drenthe voor overname van een vissersvaartuig en visrechten gevonden. Grotendeels alleen zoekresultaten beoordeeld; dit bewijst niet dat er niets bestaat. Landelijke procedures horen bij de landelijke brief.
+- Overdracht van een beroepsvisvergunning — **looked for, not found**: Op 27.12.2026 gezocht: „Drenthe beroepsvisserij vergunning bedrijfsoverdracht aquacultuur kwekerij overname provincie Drenthe”. Gezien: RVO-pagina's (vaste vistuigen, IJsselmeer), provinciale bladen en een uitvoeringsprogramma VTH van provincie.drenthe.nl (titels, niet geopend). Geen eigen regeling van Drenthe voor overdracht van een beroepsvisvergunning gevonden. Grotendeels alleen zoekresultaten beoordeeld; dit bewijst niet dat er niets bestaat. Landelijke procedures horen bij de landelijke brief.
+- Overdracht van een aquacultuurbedrijf en vergunningen — **looked for, not found**: Op 27.12.2026 gezocht: „Drenthe beroepsvisserij vergunning bedrijfsoverdracht aquacultuur kwekerij overname provincie Drenthe”. In de resultaten geen eigen procedure of begeleiding van Drenthe voor de overdracht van een aquacultuurbedrijf en vergunningen gezien. Alleen zoekresultaten of de hierboven genoemde stukken beoordeeld; dit bewijst niet dat er niets bestaat. De procedures van RVO en NVWA horen bij de landelijke brief.
+- Subsidies en begeleiding voor nieuwe ondernemers — **looked for, not found**: Op 27.12.2026 gezocht: „Drenthe subsidie starters visserij viskwekerij opleiding nieuwe ondernemer 2026” en, landelijk, „Nederland EMFAF 2021-2027 visserijgroep FLAG CLLD lokale actiegroep visserij provincie jonge vissers”. Gezien: RVO-subsidiepagina's en algemene provinciale regelingen; niets gericht op visserij in Drenthe. Geen subsidie of begeleiding van Drenthe voor nieuwe ondernemers in visserij of aquacultuur gevonden; geen FLAG-groep in de resultaten gezien. Alleen zoekresultaten beoordeeld; dit bewijst niet dat er niets bestaat.
 
 ### Druskininkų savivaldybė — region
 
@@ -1201,6 +1365,12 @@ Still open:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Changement d’exploitant — **looked for, not found**: Recherche du 27.12.2026 : « Echternach pisciculture Fischzucht reprise autorisation changement d'exploitant aide aquaculture ». Résultats : des textes wallons et français, des pages de permis de pêche et des enquêtes publiques. Aucune règle sur le changement d’exploitant aquacole propre au canton d'Echternach n’a été repérée. Résultats de recherche seulement consultés pour ce point, sauf mention contraire. La règle nationale relève de la fiche pays.
+- Règlement d’exécution de l’aide — **looked for, not found**: Recherche du 27.12.2026 : « Echternach pisciculture Fischzucht reprise autorisation changement d'exploitant aide aquaculture » et, pour l’ensemble du pays, « Luxembourg-Ville canton aquaculture pisciculture règlement grand-ducal exécution aide loi 2 août 2023 aquaculture ». Aucun règlement d’exécution de l’aide à l’aquaculture ni modalité de demande propre au canton d'Echternach n’a été repéré dans les résultats ; le projet du dossier 62331, ouvert, ne concerne pas l’aquaculture. La question reste à examiner au niveau national.
+- Pêche professionnelle — **looked for, not found**: Recherche du 27.12.2026 : « canton d'Echternach Sûre pêche professionnelle droit de pêche Echternach Berufsfischer Sauer ». Résultats : guichet.public.lu (permis de pêche, eaux frontalières), eau.gouvernement.lu, mullerthal.lu. Aucun droit de pêche professionnelle ni règle de transmission propre au canton d'Echternach n’a été repéré. Résultats de recherche seulement, pages non lues. Cela ne signifie pas qu’un tel droit n’existe pas.
+
 ### Elektrėnų savivaldybė — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -1218,6 +1388,12 @@ What this file does not cover:
 ### Esch-sur-Alzette — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Changement d’exploitant — **looked for, not found**: Recherche du 27.12.2026 : « Esch-sur-Alzette Belval aquaculture pisciculture en circuit fermé autorisation aide changement d'exploitant ». Résultats : des arrêtés et enquêtes publiques sur enquetes-download.public.lu, dont les titres n'indiquent pas d'aquaculture, et des textes étrangers. Aucune règle sur le changement d’exploitant aquacole propre au canton d'Esch-sur-Alzette n’a été repérée. Résultats de recherche seulement consultés pour ce point, sauf mention contraire. La règle nationale relève de la fiche pays.
+- Règlement d’exécution de l’aide — **looked for, not found**: Recherche du 27.12.2026 : « Esch-sur-Alzette Belval aquaculture pisciculture en circuit fermé autorisation aide changement d'exploitant » et, pour l’ensemble du pays, « Luxembourg-Ville canton aquaculture pisciculture règlement grand-ducal exécution aide loi 2 août 2023 aquaculture ». Aucun règlement d’exécution de l’aide à l’aquaculture ni modalité de demande propre au canton d'Esch-sur-Alzette n’a été repéré dans les résultats ; le projet du dossier 62331, ouvert, ne concerne pas l’aquaculture. La question reste à examiner au niveau national.
+- Pêche professionnelle — **looked for, not found**: Recherche du 27.12.2026 : « Esch-sur-Alzette pêche professionnelle droit de pêche canton d'Esch eaux intérieures ». Résultats : guichet.public.lu, chd.lu, conseil-etat.public.lu, cc.lu. Aucun droit de pêche professionnelle ni règle de transmission propre au canton d'Esch-sur-Alzette n’a été repéré. Résultats de recherche seulement, pages non lues. Cela ne signifie pas qu’un tel droit n’existe pas.
 
 ### Etelä-Karjala — region
 
@@ -1261,6 +1437,12 @@ What this file does not cover:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Öröklés — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Fejér vármegye halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási jog haszonbérlet öröklés”. A találatok: Fejér vármegyei vízügyi hatósági határozatok és országos jogszabályok. A haszonbérlet vagy engedély jogosultjának halálára vonatkozó, Fejér területéhez kötött szabályt vagy útmutatót nem azonosítottunk. Csak a találati listát néztük, az oldalakat ehhez a régióhoz nem olvastuk.
+- Haltermelő telep átvétele — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Fejér vármegye halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási jog haszonbérlet öröklés”. A találatok: Fejér vármegyei vízügyi hatósági határozatok és országos jogszabályok. Haltermelő telep átvételére (vízjogi engedély, regisztráció átruházása) szóló, Fejér területéhez kötött eljárási útmutatót nem azonosítottunk; az országos szabályokat az országos kutatás kezeli. Csak a találati listát néztük, az oldalakat nem olvastuk.
+- Képzés — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Fejér vármegye halgazdálkodási szakképzés haltenyésztő tanfolyam Székesfehérvár 2026”. A találatok: pályaválasztási hírek; egy halászvizsga-tájékoztató (kormanyhivatalok.hu, docx) nem volt olvasható, a szervező megyéje nem ismert; a megnyitott AKI-cikk a Dinnyési Halgazdaságnál tartott, AKI-munkatársaknak szóló adatgyűjtési gyakorlatról szól, nem nyilvános képzésről. Fejér területén halgazdálkodási szakképzést nem azonosítottunk; ez nem jelenti, hogy nincs.
+
 ### Flevoland — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -1276,6 +1458,12 @@ Still open:
 ### Floriana — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: 27/12/2026: tfittxija fuq il-web bit-termini «Floriana liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru minuti tal-kunsill (florianalc.gov.mt), parlament.mt, um.edu.mt, dfa.gov.mt, faolex u data.consilium.europa.eu. Rajt it-titoli u l-indirizzi biss, mhux il-kontenut ta’ dawn il-paġni; fosthom ma deher l-ebda titlu dwar wirt ta’ liċenzja tas-sajd speċifiku għal Floriana.
+- Għajnuna għal min jibda — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Floriana liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru minuti tal-kunsill (florianalc.gov.mt), parlament.mt, um.edu.mt, dfa.gov.mt, faolex u data.consilium.europa.eu. Ma deher l-ebda titlu ta’ sejħa għall-ewwel bastiment jew għal sajjieda żgħażagħ speċifika għal Floriana. Inqraw żewġ artikli nazzjonali li ħarġu fi tfittxija oħra tal-istess ġurnata (maltadaily.mt u maltabusinessweekly.com, 2024): it-tieni jsemmi konsultazzjonijiet futuri dwar appoġġ għaż-żgħażagħ, mingħajr skema miftuħa. Mir-riżultati ta’ din it-tfittxija, lil hinn minn dawn iż-żewġ artikli, rajt it-titoli u l-indirizzi biss.
+- Parir dwar is-suċċessjoni — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Floriana sajjieda parir suċċessjoni netwerk kooperattiva tas-sajd». Fir-riżultati dehru cooperatives-malta.coop, aħbar tal-Osservatorju tal-Ekonomija Blu dwar kooperattiva fl-Adrijatiku u riżultati sportivi. Ma deher l-ebda titlu ta’ servizz ta’ parir jew netwerk dwar is-suċċessjoni speċifiku għal Floriana. Rajt it-titoli u l-indirizzi biss; dawn il-paġni ma nqrawx.
 
 ### Friuli-Venezia Giulia — region
 
@@ -1318,9 +1506,23 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Byte av innehavare eller ägare — **looked for, not found**: 2026-12-27: sökningar «Gävleborg yrkesfiske generationsskifte nya yrkesfiskare startstöd rådgivning Leader Gästrikebygden Hälsingebygden fiske 2026» / «Gävleborgs län utbildning yrkesfiskare vattenbruk fiskodling; länsstyrelsen Gävleborg yrkesfiske ägarbyte». Träffar bl.a. från lansstyrelsen.se, svt.se, jordbruksverket.se och regeringen.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte byte av ägare eller licensinnehavare. Ingen länsspecifik regel eller blankett för överlåtelse sågs; de nationella reglerna finns i den nationella kartläggningen.
+- Startstöd för nya i yrket — **looked for, not found**: 2026-12-27: sökningar «Gävleborg yrkesfiske generationsskifte nya yrkesfiskare startstöd rådgivning Leader Gästrikebygden Hälsingebygden fiske 2026» / «Gävleborgs län utbildning yrkesfiskare vattenbruk fiskodling; länsstyrelsen Gävleborg yrkesfiske ägarbyte». Träffar bl.a. från lansstyrelsen.se, svt.se, jordbruksverket.se och regeringen.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte stöd riktat till nya yrkesfiskare. Det enda startstödet där är det nationella för vattenbruk hos Jordbruksverket, som redan finns i den nationella kartläggningen. Inget länseget eller Leader-baserat startstöd för fiske eller vattenbruk sågs.
+- Yrkesutbildning — **looked for, not found**: 2026-12-27: sökningar «Gävleborg yrkesfiske generationsskifte nya yrkesfiskare startstöd rådgivning Leader Gästrikebygden Hälsingebygden fiske 2026» / «Gävleborgs län utbildning yrkesfiskare vattenbruk fiskodling; länsstyrelsen Gävleborg yrkesfiske ägarbyte». Träffar bl.a. från lansstyrelsen.se, svt.se, jordbruksverket.se och regeringen.se; av dem sågs titlar och adresser. Länsstyrelsens fiskerinäringssida lästes och anger ingen utbildning i länet. Ingen yrkesutbildning i yrkesfiske eller vattenbruk med plats i länet sågs.
+- Rådgivning vid generationsskifte — **looked for, not found**: 2026-12-27: sökningar «Gävleborg yrkesfiske generationsskifte nya yrkesfiskare startstöd rådgivning Leader Gästrikebygden Hälsingebygden fiske 2026» / «Gävleborgs län utbildning yrkesfiskare vattenbruk fiskodling; länsstyrelsen Gävleborg yrkesfiske ägarbyte». Träffar bl.a. från lansstyrelsen.se, svt.se, jordbruksverket.se och regeringen.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte generationsskifte eller rådgivning om det. Ingen rådgivning eller nätverk för ägar- eller generationsskifte i fiske eller vattenbruk i länet sågs.
+
 ### Gelderland — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Overname van een beroepsvissersvaartuig en visrechten — **looked for, not found**: Op 27.12.2026 gezocht: „Gelderland beroepsvisser binnenvisserij rivieren vergunning overdracht bedrijfsovername provincie Gelderland visserij”. Gezien: RVO-pagina's over binnenvisserij en visrecht, een pagina over een visserijbedrijf op de Gelderse rivieren en data.overheid.nl. Geen eigen regeling van Gelderland voor overname van een vissersvaartuig en visrechten gevonden. Grotendeels alleen zoekresultaten beoordeeld; dit bewijst niet dat er niets bestaat. Landelijke procedures horen bij de landelijke brief.
+- Overdracht van een beroepsvisvergunning — **looked for, not found**: Op 27.12.2026 gezocht: „Gelderland beroepsvisser binnenvisserij rivieren vergunning overdracht bedrijfsovername provincie Gelderland visserij”. Gezien: RVO-pagina's over binnenvisserij en visrecht, een pagina over een visserijbedrijf op de Gelderse rivieren en data.overheid.nl. Geen eigen regeling van Gelderland voor overdracht van een beroepsvisvergunning gevonden. Grotendeels alleen zoekresultaten beoordeeld; dit bewijst niet dat er niets bestaat. Landelijke procedures horen bij de landelijke brief.
+- Overdracht van een aquacultuurbedrijf en vergunningen — **looked for, not found**: Op 27.12.2026 gezocht: „Gelderland viskwekerij aquacultuur overname subsidie starters opleiding visserij 2026”. In de resultaten geen eigen procedure of begeleiding van Gelderland voor de overdracht van een aquacultuurbedrijf en vergunningen gezien. Alleen zoekresultaten of de hierboven genoemde stukken beoordeeld; dit bewijst niet dat er niets bestaat. De procedures van RVO en NVWA horen bij de landelijke brief.
+- Subsidies en begeleiding voor nieuwe ondernemers — **looked for, not found**: Op 27.12.2026 gezocht: „Gelderland viskwekerij aquacultuur overname subsidie starters opleiding visserij 2026” en, landelijk, „Nederland EMFAF 2021-2027 visserijgroep FLAG CLLD lokale actiegroep visserij provincie jonge vissers”. Gezien: alleen landelijke RVO-regelingen, Kamerstukken en Vlaamse pagina's. Geen subsidie of begeleiding van Gelderland voor nieuwe ondernemers in visserij of aquacultuur gevonden; geen FLAG-groep in de resultaten gezien. Alleen zoekresultaten beoordeeld; dit bewijst niet dat er niets bestaat.
 
 Still open:
 
@@ -1329,6 +1531,12 @@ Still open:
 ### Għajnsielem — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: 27/12/2026: tfittxija fuq il-web bit-termini «Għajnsielem Mġarr Għawdex liċenzja tas-sajd wirt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru paġni ta’ transport.gov.mt u ghajnsielemlc.gov.mt, aħbarijiet dwar il-port tal-Imġarr, gov.mt, dfa.gov.mt u kultura.gov.mt (dgħajjes tradizzjonali). Rajt it-titoli u l-indirizzi biss, mhux il-kontenut ta’ dawn il-paġni; fosthom ma deher l-ebda titlu dwar wirt ta’ liċenzja tas-sajd speċifiku għal Għajnsielem.
+- Għajnuna għal min jibda — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Għajnsielem Mġarr Għawdex liċenzja tas-sajd wirt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru paġni ta’ transport.gov.mt u ghajnsielemlc.gov.mt, aħbarijiet dwar il-port tal-Imġarr, gov.mt, dfa.gov.mt u kultura.gov.mt (dgħajjes tradizzjonali). Ma deher l-ebda titlu ta’ sejħa għall-ewwel bastiment jew għal sajjieda żgħażagħ speċifika għal Għajnsielem. Inqraw żewġ artikli nazzjonali li ħarġu fi tfittxija oħra tal-istess ġurnata (maltadaily.mt u maltabusinessweekly.com, 2024): it-tieni jsemmi konsultazzjonijiet futuri dwar appoġġ għaż-żgħażagħ, mingħajr skema miftuħa. Mir-riżultati ta’ din it-tfittxija, lil hinn minn dawn iż-żewġ artikli, rajt it-titoli u l-indirizzi biss.
+- Parir dwar is-suċċessjoni — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Għajnsielem sajjieda Għawdex parir suċċessjoni netwerk kooperattiva tas-sajd». Fir-riżultati dehru theshiftnews.com, parlament.mt, um.edu.mt, fao.org u innovationandgreening-gozo.gov.mt. Ma deher l-ebda titlu ta’ servizz ta’ parir jew netwerk dwar is-suċċessjoni speċifiku għal Għajnsielem. Rajt it-titoli u l-indirizzi biss; dawn il-paġni ma nqrawx.
 
 ### Gorenjska regija — region
 
@@ -1341,6 +1549,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 ### Gotlands län — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Byte av innehavare eller ägare — **looked for, not found**: 2026-12-27: sökningar «Gotland yrkesfiske generationsskifte ung fiskare startstöd rådgivning Leader Gute fiske vattenbruk 2026» / «Gotland utbildning vattenbruk yrkesfiske Gotlands Grönt centrum fiskodling tillstånd ny ägare länsstyrelsen Gotland». Träffar bl.a. från lansstyrelsen.se, uu.se, dokument.gotland.se och oceans-and-fisheries.ec.europa.eu; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte byte av ägare eller licensinnehavare. Ingen länsspecifik regel eller blankett för överlåtelse sågs; de nationella reglerna finns i den nationella kartläggningen.
+- Startstöd för nya i yrket — **looked for, not found**: 2026-12-27: sökningar «Gotland yrkesfiske generationsskifte ung fiskare startstöd rådgivning Leader Gute fiske vattenbruk 2026» / «Gotland utbildning vattenbruk yrkesfiske Gotlands Grönt centrum fiskodling tillstånd ny ägare länsstyrelsen Gotland». Träffar bl.a. från lansstyrelsen.se, uu.se, dokument.gotland.se och oceans-and-fisheries.ec.europa.eu; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte stöd riktat till nya yrkesfiskare. Det enda startstödet där är det nationella för vattenbruk hos Jordbruksverket, som redan finns i den nationella kartläggningen. Inget länseget eller Leader-baserat startstöd för fiske eller vattenbruk sågs. Uppsala universitets sida nämner att Leader Gute kan stödja vattenbruksprojekt, men inget startstöd.
+- Yrkesutbildning — **looked for, not found**: 2026-12-27: sökningar «Gotland yrkesfiske generationsskifte ung fiskare startstöd rådgivning Leader Gute fiske vattenbruk 2026» / «Gotland utbildning vattenbruk yrkesfiske Gotlands Grönt centrum fiskodling tillstånd ny ägare länsstyrelsen Gotland». Träffar bl.a. från lansstyrelsen.se, uu.se, dokument.gotland.se och oceans-and-fisheries.ec.europa.eu; av dem sågs titlar och adresser. Länsstyrelsens fiskerinäringssida lästes och anger ingen utbildning i länet. Uppsala universitets sida om vattenbruk (uu.se) lästes: utbildningarna som listas ges inte på Gotland. Ingen yrkesutbildning i yrkesfiske eller vattenbruk med plats i länet sågs.
+- Rådgivning vid generationsskifte — **looked for, not found**: 2026-12-27: sökningar «Gotland yrkesfiske generationsskifte ung fiskare startstöd rådgivning Leader Gute fiske vattenbruk 2026» / «Gotland utbildning vattenbruk yrkesfiske Gotlands Grönt centrum fiskodling tillstånd ny ägare länsstyrelsen Gotland». Träffar bl.a. från lansstyrelsen.se, uu.se, dokument.gotland.se och oceans-and-fisheries.ec.europa.eu; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte generationsskifte eller rådgivning om det. Ingen rådgivning eller nätverk för ägar- eller generationsskifte i fiske eller vattenbruk i länet sågs.
 
 ### Grad Zagreb — region
 
@@ -1366,6 +1581,12 @@ Still open:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Changement d’exploitant — **looked for, not found**: Recherche du 27.12.2026 : « Grevenmacher pisciculture aquaculture changement d'exploitant aide règlement d'exécution 2026 ». Résultats : des textes étrangers, des documents parlementaires et la page gouvernement.lu sur la pisciculture de l'État à Lintgen. Aucune règle sur le changement d’exploitant aquacole propre au canton de Grevenmacher n’a été repérée. Résultats de recherche seulement consultés pour ce point, sauf mention contraire. La règle nationale relève de la fiche pays.
+- Règlement d’exécution de l’aide — **looked for, not found**: Recherche du 27.12.2026 : « Grevenmacher pisciculture aquaculture changement d'exploitant aide règlement d'exécution 2026 » et, pour l’ensemble du pays, « Luxembourg-Ville canton aquaculture pisciculture règlement grand-ducal exécution aide loi 2 août 2023 aquaculture ». Aucun règlement d’exécution de l’aide à l’aquaculture ni modalité de demande propre au canton de Grevenmacher n’a été repéré dans les résultats ; le projet du dossier 62331, ouvert, ne concerne pas l’aquaculture. La question reste à examiner au niveau national.
+- Pêche professionnelle — **looked for, not found**: Recherche du 27.12.2026 : « canton de Grevenmacher pêche professionnelle Moselle droit de pêche cession Berufsfischerei Grevenmacher ». Résultats : guichet.public.lu (permis de pêche, eaux frontalières), faolex.fao.org, conseil-etat.public.lu. Aucun droit de pêche professionnelle ni règle de transmission propre au canton de Grevenmacher n’a été repéré. Résultats de recherche seulement, pages non lues. Cela ne signifie pas qu’un tel droit n’existe pas.
+
 ### Groningen — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -1390,6 +1611,12 @@ Still open:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Kvotu nodošana — **looked for, not found**: 2026-12-27 meklēts: „Gulbenes novads zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem zivsaimniecības rīcības grupa projektu konkurss”. Rezultātos redzami gulbene.lv, lad.gov.lv un zm.gov.lv dokumenti; Gulbenes novadam paredzēta kvotu nodošanas kārtība rezultātu nosaukumos un saitēs nav pamanīta. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.
+- Atbalsts iesācējiem — **looked for, not found**: 2026-12-27 meklēts „Gulbenes novads zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem zivsaimniecības rīcības grupa projektu konkurss” un „Gulbenes novads zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (gulbene.lv, lad.gov.lv un zm.gov.lv dokumenti; gulbene.lv un zm.gov.lv dokumenti, ted.europa.eu iepirkumi un vestnesis.lv akts) Gulbenes novadam paredzēts uzsaukums pirmajam kuģim vai jaunajiem zvejniekiem nav pamanīts. Apskatīti tikai nosaukumi un saites; dokumentu saturs nav lasīts.
+- Konsultācijas pārņemšanā — **looked for, not found**: 2026-12-27 meklēts: „Gulbenes novads zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (gulbene.lv un zm.gov.lv dokumenti, ted.europa.eu iepirkumi un vestnesis.lv akts) Gulbenes novadam paredzētas konsultācijas vai tīkls tiem, kas pārņem vai nodod zvejas vai akvakultūras uzņēmumu, nav pamanīts. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.
+
 ### Guyane — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -1402,13 +1629,31 @@ Still open:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Öröklés — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Győr-Moson-Sopron halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási haszonbérlet öröklés”. A találatok: vármegyei vízjogi engedélyezési közlemények (kormanyhivatalok.hu, gyor.katasztrofavedelem.hu) és országos jogszabályok. A haszonbérlet vagy engedély jogosultjának halálára vonatkozó, Győr-Moson-Sopron területéhez kötött szabályt vagy útmutatót nem azonosítottunk. Csak a találati listát néztük, az oldalakat ehhez a régióhoz nem olvastuk.
+- Haltermelő telep átvétele — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Győr-Moson-Sopron halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási haszonbérlet öröklés”. A találatok: vármegyei vízjogi engedélyezési közlemények (kormanyhivatalok.hu, gyor.katasztrofavedelem.hu) és országos jogszabályok. Haltermelő telep átvételére (vízjogi engedély, regisztráció átruházása) szóló, Győr-Moson-Sopron területéhez kötött eljárási útmutatót nem azonosítottunk; az országos szabályokat az országos kutatás kezeli. Csak a találati listát néztük, az oldalakat nem olvastuk.
+- Képzés — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Győr-Moson-Sopron halász haltenyésztő halgazdálkodás szakképzés technikum Győr Mosonmagyaróvár 2026”. A találatok: a Széchenyi István Egyetem mosonmagyaróvári karának bemutatója, győri technikumokról szóló hírek és a Debreceni Egyetem (nem helyi) anyagai; helyi halászati képzés a találati címek között nem látszott. Győr-Moson-Sopron területén halgazdálkodási szakképzést nem azonosítottunk; ez nem jelenti, hogy nincs.
+
 ### Ħ’Attard — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: 27/12/2026: tfittxija fuq il-web bit-termini «Ħ'Attard liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru parlament.mt, il-Gazzetta tal-Gvern fuq gov.mt, faolex, um.edu.mt, food.gov.mt u minuti ta’ hattardlc.gov.mt. Rajt it-titoli u l-indirizzi biss, mhux il-kontenut ta’ dawn il-paġni; fosthom ma deher l-ebda titlu dwar wirt ta’ liċenzja tas-sajd speċifiku għal Ħ’Attard.
+- Għajnuna għal min jibda — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Ħ'Attard liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru parlament.mt, il-Gazzetta tal-Gvern fuq gov.mt, faolex, um.edu.mt, food.gov.mt u minuti ta’ hattardlc.gov.mt. Ma deher l-ebda titlu ta’ sejħa għall-ewwel bastiment jew għal sajjieda żgħażagħ speċifika għal Ħ’Attard. Inqraw żewġ artikli nazzjonali li ħarġu fi tfittxija oħra tal-istess ġurnata (maltadaily.mt u maltabusinessweekly.com, 2024): it-tieni jsemmi konsultazzjonijiet futuri dwar appoġġ għaż-żgħażagħ, mingħajr skema miftuħa. Mir-riżultati ta’ din it-tfittxija, lil hinn minn dawn iż-żewġ artikli, rajt it-titoli u l-indirizzi biss.
+- Parir dwar is-suċċessjoni — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Attard sajjieda parir suċċessjoni netwerk kooperattiva tas-sajd». Fir-riżultati dehru theshiftnews.com, um.edu.mt, food.gov.mt, dfa.gov.mt u paġni ta’ aquaculture.ec.europa.eu. Ma deher l-ebda titlu ta’ servizz ta’ parir jew netwerk dwar is-suċċessjoni speċifiku għal Ħ’Attard. Rajt it-titoli u l-indirizzi biss; dawn il-paġni ma nqrawx.
+
 ### Ħad-Dingli — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: 27/12/2026: tfittxija fuq il-web bit-termini «Ħad-Dingli liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru um.edu.mt, parlament.mt, food.gov.mt, kultura.gov.mt, dfa.gov.mt, faolex u minuti ta’ dinglilc.gov.mt. Rajt it-titoli u l-indirizzi biss, mhux il-kontenut ta’ dawn il-paġni; fosthom ma deher l-ebda titlu dwar wirt ta’ liċenzja tas-sajd speċifiku għal Ħad-Dingli.
+- Għajnuna għal min jibda — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Ħad-Dingli liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru um.edu.mt, parlament.mt, food.gov.mt, kultura.gov.mt, dfa.gov.mt, faolex u minuti ta’ dinglilc.gov.mt. Ma deher l-ebda titlu ta’ sejħa għall-ewwel bastiment jew għal sajjieda żgħażagħ speċifika għal Ħad-Dingli. Inqraw żewġ artikli nazzjonali li ħarġu fi tfittxija oħra tal-istess ġurnata (maltadaily.mt u maltabusinessweekly.com, 2024): it-tieni jsemmi konsultazzjonijiet futuri dwar appoġġ għaż-żgħażagħ, mingħajr skema miftuħa. Mir-riżultati ta’ din it-tfittxija, lil hinn minn dawn iż-żewġ artikli, rajt it-titoli u l-indirizzi biss.
+- Parir dwar is-suċċessjoni — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Had-Dingli sajjieda parir suċċessjoni netwerk kooperattiva tas-sajd». Fir-riżultati dehru theshiftnews.com, um.edu.mt, dfa.gov.mt u paġni Ewropej dwar netwerks tas-sajd u l-akkwakultura. Ma deher l-ebda titlu ta’ servizz ta’ parir jew netwerk dwar is-suċċessjoni speċifiku għal Ħad-Dingli. Rajt it-titoli u l-indirizzi biss; dawn il-paġni ma nqrawx.
 
 ### Hajdú-Bihar — region
 
@@ -1418,41 +1663,102 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: 27/12/2026: tfittxija fuq il-web bit-termini «Ħal Balzan liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru parlament.mt, um.edu.mt, gov.mt, faolex, dfa.gov.mt u minuti u rapporti ta’ balzanlc.gov.mt. Rajt it-titoli u l-indirizzi biss, mhux il-kontenut ta’ dawn il-paġni; fosthom ma deher l-ebda titlu dwar wirt ta’ liċenzja tas-sajd speċifiku għal Ħal Balzan.
+- Għajnuna għal min jibda — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Ħal Balzan liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru parlament.mt, um.edu.mt, gov.mt, faolex, dfa.gov.mt u minuti u rapporti ta’ balzanlc.gov.mt. Ma deher l-ebda titlu ta’ sejħa għall-ewwel bastiment jew għal sajjieda żgħażagħ speċifika għal Ħal Balzan. Inqraw żewġ artikli nazzjonali li ħarġu fi tfittxija oħra tal-istess ġurnata (maltadaily.mt u maltabusinessweekly.com, 2024): it-tieni jsemmi konsultazzjonijiet futuri dwar appoġġ għaż-żgħażagħ, mingħajr skema miftuħa. Mir-riżultati ta’ din it-tfittxija, lil hinn minn dawn iż-żewġ artikli, rajt it-titoli u l-indirizzi biss.
+- Parir dwar is-suċċessjoni — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Ħal Balzan sajjieda parir suċċessjoni netwerk kooperattiva tas-sajd». Fir-riżultati dehru theshiftnews.com, fiskerforum.com, rapporti ta’ balzanlc.gov.mt u paġni ta’ aquaculture.ec.europa.eu. Ma deher l-ebda titlu ta’ servizz ta’ parir jew netwerk dwar is-suċċessjoni speċifiku għal Ħal Balzan. Rajt it-titoli u l-indirizzi biss; dawn il-paġni ma nqrawx.
+
 ### Ħal Għargħur — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: 27/12/2026: tfittxija fuq il-web bit-termini «Ħal Għargħur liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru minuti u rapporti ta’ gharghurlc.gov.mt, food.gov.mt, parlament.mt, um.edu.mt u gov.mt. Rajt it-titoli u l-indirizzi biss, mhux il-kontenut ta’ dawn il-paġni; fosthom ma deher l-ebda titlu dwar wirt ta’ liċenzja tas-sajd speċifiku għal Ħal Għargħur.
+- Għajnuna għal min jibda — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Ħal Għargħur liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru minuti u rapporti ta’ gharghurlc.gov.mt, food.gov.mt, parlament.mt, um.edu.mt u gov.mt. Ma deher l-ebda titlu ta’ sejħa għall-ewwel bastiment jew għal sajjieda żgħażagħ speċifika għal Ħal Għargħur. Inqraw żewġ artikli nazzjonali li ħarġu fi tfittxija oħra tal-istess ġurnata (maltadaily.mt u maltabusinessweekly.com, 2024): it-tieni jsemmi konsultazzjonijiet futuri dwar appoġġ għaż-żgħażagħ, mingħajr skema miftuħa. Mir-riżultati ta’ din it-tfittxija, lil hinn minn dawn iż-żewġ artikli, rajt it-titoli u l-indirizzi biss.
+- Parir dwar is-suċċessjoni — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Ħal Għargħur sajjieda parir suċċessjoni netwerk kooperattiva tas-sajd». Fir-riżultati dehru rapporti u minuti ta’ gharghurlc.gov.mt, paġni Ewropej, um.edu.mt dwar is-sajd rikreattiv u theshiftnews.com. Ma deher l-ebda titlu ta’ servizz ta’ parir jew netwerk dwar is-suċċessjoni speċifiku għal Ħal Għargħur. Rajt it-titoli u l-indirizzi biss; dawn il-paġni ma nqrawx.
 
 ### Ħal Għaxaq — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: 27/12/2026: tfittxija fuq il-web bit-termini «Ħal Għaxaq liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru minuti ta’ ghaxaqlc.gov.mt, parlament.mt, food.gov.mt, um.edu.mt, dfa.gov.mt, maltadaily.mt u corrieredimalta.com. Rajt it-titoli u l-indirizzi biss, mhux il-kontenut ta’ dawn il-paġni; fosthom ma deher l-ebda titlu dwar wirt ta’ liċenzja tas-sajd speċifiku għal Ħal Għaxaq.
+- Għajnuna għal min jibda — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Ħal Għaxaq liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru minuti ta’ ghaxaqlc.gov.mt, parlament.mt, food.gov.mt, um.edu.mt, dfa.gov.mt, maltadaily.mt u corrieredimalta.com. Ma deher l-ebda titlu ta’ sejħa għall-ewwel bastiment jew għal sajjieda żgħażagħ speċifika għal Ħal Għaxaq. Inqraw żewġ artikli nazzjonali li ħarġu fi tfittxijiet oħra tal-istess ġurnata (maltadaily.mt u maltabusinessweekly.com, 2024): it-tieni jsemmi konsultazzjonijiet futuri dwar appoġġ għaż-żgħażagħ, mingħajr skema miftuħa. Mir-riżultati ta’ din it-tfittxija, lil hinn minn dawn iż-żewġ artikli, rajt it-titoli u l-indirizzi biss.
+- Parir dwar is-suċċessjoni — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Ħal Għaxaq sajjieda parir suċċessjoni netwerk kooperattiva tas-sajd». Fir-riżultati dehru theshiftnews.com, studju fuq um.edu.mt dwar Ħal Għaxaq, minuti ta’ ghaxaqlc.gov.mt u paġni ta’ aquaculture.ec.europa.eu. Ma deher l-ebda titlu ta’ servizz ta’ parir jew netwerk dwar is-suċċessjoni speċifiku għal Ħal Għaxaq. Rajt it-titoli u l-indirizzi biss; dawn il-paġni ma nqrawx.
+
 ### Ħal Kirkop — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: 27/12/2026: tfittxija fuq il-web bit-termini «Ħal Kirkop liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru minuti ta’ kirkoplc.gov.mt, parlament.mt, um.edu.mt, gov.mt u faolex. Rajt it-titoli u l-indirizzi biss, mhux il-kontenut ta’ dawn il-paġni; fosthom ma deher l-ebda titlu dwar wirt ta’ liċenzja tas-sajd speċifiku għal Ħal Kirkop.
+- Għajnuna għal min jibda — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Ħal Kirkop liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru minuti ta’ kirkoplc.gov.mt, parlament.mt, um.edu.mt, gov.mt u faolex. Ma deher l-ebda titlu ta’ sejħa għall-ewwel bastiment jew għal sajjieda żgħażagħ speċifika għal Ħal Kirkop. Inqraw żewġ artikli nazzjonali li ħarġu fi tfittxijiet oħra tal-istess ġurnata (maltadaily.mt u maltabusinessweekly.com, 2024): it-tieni jsemmi konsultazzjonijiet futuri dwar appoġġ għaż-żgħażagħ, mingħajr skema miftuħa. Mir-riżultati ta’ din it-tfittxija, lil hinn minn dawn iż-żewġ artikli, rajt it-titoli u l-indirizzi biss.
+- Parir dwar is-suċċessjoni — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Ħal Kirkop sajjieda parir suċċessjoni netwerk kooperattiva tas-sajd». Fir-riżultati dehru theshiftnews.com, minuti ta’ kirkoplc.gov.mt, um.edu.mt, cooperatives-malta.coop u l-istrateġija fuq dfa.gov.mt. Ma deher l-ebda titlu ta’ servizz ta’ parir jew netwerk dwar is-suċċessjoni speċifiku għal Ħal Kirkop. Rajt it-titoli u l-indirizzi biss; dawn il-paġni ma nqrawx.
 
 ### Ħal Lija — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: 27/12/2026: tfittxija fuq il-web bit-termini «Ħal Lija liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru servizzcms.gov.mt (trasport marittimu), parlament.mt, dfa.gov.mt, um.edu.mt, maltatoday.com.mt u minuti ta’ lijalc.gov.mt. Rajt it-titoli u l-indirizzi biss, mhux il-kontenut ta’ dawn il-paġni; fosthom ma deher l-ebda titlu dwar wirt ta’ liċenzja tas-sajd speċifiku għal Ħal Lija.
+- Għajnuna għal min jibda — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Ħal Lija liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru servizzcms.gov.mt (trasport marittimu), parlament.mt, dfa.gov.mt, um.edu.mt, maltatoday.com.mt u minuti ta’ lijalc.gov.mt. Ma deher l-ebda titlu ta’ sejħa għall-ewwel bastiment jew għal sajjieda żgħażagħ speċifika għal Ħal Lija. Inqraw żewġ artikli nazzjonali li ħarġu fi tfittxijiet oħra tal-istess ġurnata (maltadaily.mt u maltabusinessweekly.com, 2024): it-tieni jsemmi konsultazzjonijiet futuri dwar appoġġ għaż-żgħażagħ, mingħajr skema miftuħa. Mir-riżultati ta’ din it-tfittxija, lil hinn minn dawn iż-żewġ artikli, rajt it-titoli u l-indirizzi biss.
+- Parir dwar is-suċċessjoni — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Ħal Lija sajjieda parir suċċessjoni netwerk kooperattiva tas-sajd». Fir-riżultati dehru theshiftnews.com, maltatoday.com.mt, minuti ta’ lijalc.gov.mt, independent.com.mt u paġni Ewropej dwar netwerks. Ma deher l-ebda titlu ta’ servizz ta’ parir jew netwerk dwar is-suċċessjoni speċifiku għal Ħal Lija. Rajt it-titoli u l-indirizzi biss; dawn il-paġni ma nqrawx.
+
 ### Ħal Luqa — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: 27/12/2026: tfittxija fuq il-web bit-termini «Ħal Luqa liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru minuti u rapport ta’ luqalc.gov.mt, parlament.mt, food.gov.mt, businessnow.mt, um.edu.mt, gov.mt u faolex. Rajt it-titoli u l-indirizzi biss, mhux il-kontenut ta’ dawn il-paġni; fosthom ma deher l-ebda titlu dwar wirt ta’ liċenzja tas-sajd speċifiku għal Ħal Luqa.
+- Għajnuna għal min jibda — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Ħal Luqa liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru minuti u rapport ta’ luqalc.gov.mt, parlament.mt, food.gov.mt, businessnow.mt, um.edu.mt, gov.mt u faolex. Ma deher l-ebda titlu ta’ sejħa għall-ewwel bastiment jew għal sajjieda żgħażagħ speċifika għal Ħal Luqa. Inqraw żewġ artikli nazzjonali li ħarġu fi tfittxijiet oħra tal-istess ġurnata (maltadaily.mt u maltabusinessweekly.com, 2024): it-tieni jsemmi konsultazzjonijiet futuri dwar appoġġ għaż-żgħażagħ, mingħajr skema miftuħa. Mir-riżultati ta’ din it-tfittxija, lil hinn minn dawn iż-żewġ artikli, rajt it-titoli u l-indirizzi biss.
+- Parir dwar is-suċċessjoni — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Ħal Luqa sajjieda parir suċċessjoni netwerk kooperattiva tas-sajd». Fir-riżultati dehru theshiftnews.com, rapport u minuti ta’ luqalc.gov.mt, dfa.gov.mt, um.edu.mt u paġni Ewropej dwar netwerks. Ma deher l-ebda titlu ta’ servizz ta’ parir jew netwerk dwar is-suċċessjoni speċifiku għal Ħal Luqa. Rajt it-titoli u l-indirizzi biss; dawn il-paġni ma nqrawx.
 
 ### Ħal Qormi — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: 27/12/2026: tfittxija fuq il-web bit-termini «Ħal Qormi liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru aħbarijiet ta’ pulizija.gov.mt, minuti ta’ qormilc.gov.mt, parlament.mt, um.edu.mt u gov.mt. Rajt it-titoli u l-indirizzi biss, mhux il-kontenut ta’ dawn il-paġni; fosthom ma deher l-ebda titlu dwar wirt ta’ liċenzja tas-sajd speċifiku għal Ħal Qormi.
+- Għajnuna għal min jibda — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Ħal Qormi liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru aħbarijiet ta’ pulizija.gov.mt, minuti ta’ qormilc.gov.mt, parlament.mt, um.edu.mt u gov.mt. Ma deher l-ebda titlu ta’ sejħa għall-ewwel bastiment jew għal sajjieda żgħażagħ speċifika għal Ħal Qormi. Inqraw żewġ artikli nazzjonali li ħarġu fi tfittxijiet oħra tal-istess ġurnata (maltadaily.mt u maltabusinessweekly.com, 2024): it-tieni jsemmi konsultazzjonijiet futuri dwar appoġġ għaż-żgħażagħ, mingħajr skema miftuħa. Mir-riżultati ta’ din it-tfittxija, lil hinn minn dawn iż-żewġ artikli, rajt it-titoli u l-indirizzi biss.
+- Parir dwar is-suċċessjoni — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Ħal Qormi sajjieda parir suċċessjoni netwerk kooperattiva tas-sajd». Fir-riżultati dehru minuti ta’ qormilc.gov.mt, cooperatives-malta.coop, theshiftnews.com u Wikipedia. Ma deher l-ebda titlu ta’ servizz ta’ parir jew netwerk dwar is-suċċessjoni speċifiku għal Ħal Qormi. Rajt it-titoli u l-indirizzi biss; dawn il-paġni ma nqrawx.
+
 ### Ħal Safi — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: 27/12/2026: tfittxija fuq il-web bit-termini «Ħal Safi liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru l-aktar minuti u dokumenti finanzjarji ta’ safilc.gov.mt, parlament.mt, aħbarijiet dwar is-sigurtà fuq il-baħar u artiklu dwar Safi fil-Marokk. Rajt it-titoli u l-indirizzi biss, mhux il-kontenut ta’ dawn il-paġni; fosthom ma deher l-ebda titlu dwar wirt ta’ liċenzja tas-sajd speċifiku għal Ħal Safi.
+- Għajnuna għal min jibda — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Ħal Safi liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru l-aktar minuti u dokumenti finanzjarji ta’ safilc.gov.mt, parlament.mt, aħbarijiet dwar is-sigurtà fuq il-baħar u artiklu dwar Safi fil-Marokk. Ma deher l-ebda titlu ta’ sejħa għall-ewwel bastiment jew għal sajjieda żgħażagħ speċifika għal Ħal Safi. Inqraw żewġ artikli nazzjonali li ħarġu fi tfittxijiet oħra tal-istess ġurnata (maltadaily.mt u maltabusinessweekly.com, 2024): it-tieni jsemmi konsultazzjonijiet futuri dwar appoġġ għaż-żgħażagħ, mingħajr skema miftuħa. Mir-riżultati ta’ din it-tfittxija, lil hinn minn dawn iż-żewġ artikli, rajt it-titoli u l-indirizzi biss.
+- Parir dwar is-suċċessjoni — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Ħal Safi sajjieda parir suċċessjoni netwerk kooperattiva tas-sajd». Fir-riżultati dehru theshiftnews.com, minuti u paġna ta’ kuntatt ta’ safilc.gov.mt, independent.com.mt u enicbcmed.eu. Ma deher l-ebda titlu ta’ servizz ta’ parir jew netwerk dwar is-suċċessjoni speċifiku għal Ħal Safi. Rajt it-titoli u l-indirizzi biss; dawn il-paġni ma nqrawx.
 
 ### Ħal Tarxien — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: 27/12/2026: tfittxija fuq il-web bit-termini «Ħal Tarxien liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru aħbarijiet lokali, parlament.mt, um.edu.mt, food.gov.mt, gov.mt, dfa.gov.mt u faolex. Rajt it-titoli u l-indirizzi biss, mhux il-kontenut ta’ dawn il-paġni; fosthom ma deher l-ebda titlu dwar wirt ta’ liċenzja tas-sajd speċifiku għal Ħal Tarxien.
+- Għajnuna għal min jibda — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Ħal Tarxien liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru aħbarijiet lokali, parlament.mt, um.edu.mt, food.gov.mt, gov.mt, dfa.gov.mt u faolex. Ma deher l-ebda titlu ta’ sejħa għall-ewwel bastiment jew għal sajjieda żgħażagħ speċifika għal Ħal Tarxien. Inqraw żewġ artikli nazzjonali li ħarġu fi tfittxijiet oħra tal-istess ġurnata (maltadaily.mt u maltabusinessweekly.com, 2024): it-tieni jsemmi konsultazzjonijiet futuri dwar appoġġ għaż-żgħażagħ, mingħajr skema miftuħa. Mir-riżultati ta’ din it-tfittxija, lil hinn minn dawn iż-żewġ artikli, rajt it-titoli u l-indirizzi biss.
+- Parir dwar is-suċċessjoni — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Ħal Tarxien sajjieda parir suċċessjoni netwerk kooperattiva tas-sajd». Fir-riżultati dehru theshiftnews.com, tarxienlc.gov.mt (proġetti u pjan), um.edu.mt, dfa.gov.mt u paġni ta’ aquaculture.ec.europa.eu. Ma deher l-ebda titlu ta’ servizz ta’ parir jew netwerk dwar is-suċċessjoni speċifiku għal Ħal Tarxien. Rajt it-titoli u l-indirizzi biss; dawn il-paġni ma nqrawx.
+
 ### Hallands län — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Byte av innehavare eller ägare — **looked for, not found**: 2026-12-27: sökningar «Halland yrkesfiske generationsskifte nya fiskare stöd rådgivning lokalt ledd utveckling fiskeområde Halland 2026» / «Halland utbildning yrkesfiskare vattenbruk; länsstyrelsen Halland yrkesfiske ägarbyte fiskebåt vattenbruk tillstånd överlåtelse». Träffar bl.a. från lansstyrelsen.se, havochvatten.se, gu.se och regeringen.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte byte av ägare eller licensinnehavare. Ingen länsspecifik regel eller blankett för överlåtelse sågs; de nationella reglerna finns i den nationella kartläggningen.
+- Startstöd för nya i yrket — **looked for, not found**: 2026-12-27: sökningar «Halland yrkesfiske generationsskifte nya fiskare stöd rådgivning lokalt ledd utveckling fiskeområde Halland 2026» / «Halland utbildning yrkesfiskare vattenbruk; länsstyrelsen Halland yrkesfiske ägarbyte fiskebåt vattenbruk tillstånd överlåtelse». Träffar bl.a. från lansstyrelsen.se, havochvatten.se, gu.se och regeringen.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte stöd riktat till nya yrkesfiskare. Det enda startstödet där är det nationella för vattenbruk hos Jordbruksverket, som redan finns i den nationella kartläggningen. Inget länseget eller Leader-baserat startstöd för fiske eller vattenbruk sågs.
+- Yrkesutbildning — **looked for, not found**: 2026-12-27: sökningar «Halland yrkesfiske generationsskifte nya fiskare stöd rådgivning lokalt ledd utveckling fiskeområde Halland 2026» / «Halland utbildning yrkesfiskare vattenbruk; länsstyrelsen Halland yrkesfiske ägarbyte fiskebåt vattenbruk tillstånd överlåtelse». Träffar bl.a. från lansstyrelsen.se, havochvatten.se, gu.se och regeringen.se; av dem sågs titlar och adresser. Länsstyrelsens fiskerinäringssida lästes och anger ingen utbildning i länet. Ingen yrkesutbildning i yrkesfiske eller vattenbruk med plats i länet sågs.
+- Rådgivning vid generationsskifte — **looked for, not found**: 2026-12-27: sökningar «Halland yrkesfiske generationsskifte nya fiskare stöd rådgivning lokalt ledd utveckling fiskeområde Halland 2026» / «Halland utbildning yrkesfiskare vattenbruk; länsstyrelsen Halland yrkesfiske ägarbyte fiskebåt vattenbruk tillstånd överlåtelse». Träffar bl.a. från lansstyrelsen.se, havochvatten.se, gu.se och regeringen.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte generationsskifte eller rådgivning om det. Ingen rådgivning eller nätverk för ägar- eller generationsskifte i fiske eller vattenbruk i länet sågs.
 
 ### Hamburg — region
 
@@ -1478,9 +1784,21 @@ Still open:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: 27/12/2026: tfittxija fuq il-web bit-termini «Ħaż-Żabbar liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru aħbarijiet ta’ pulizija.gov.mt, parlament.mt, um.edu.mt, dfa.gov.mt, food.gov.mt, gov.mt u faolex. Rajt it-titoli u l-indirizzi biss, mhux il-kontenut ta’ dawn il-paġni; fosthom ma deher l-ebda titlu dwar wirt ta’ liċenzja tas-sajd speċifiku għal Ħaż-Żabbar.
+- Għajnuna għal min jibda — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Ħaż-Żabbar liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru aħbarijiet ta’ pulizija.gov.mt, parlament.mt, um.edu.mt, dfa.gov.mt, food.gov.mt, gov.mt u faolex. Ma deher l-ebda titlu ta’ sejħa għall-ewwel bastiment jew għal sajjieda żgħażagħ speċifika għal Ħaż-Żabbar. Inqraw żewġ artikli nazzjonali li ħarġu fi tfittxijiet oħra tal-istess ġurnata (maltadaily.mt u maltabusinessweekly.com, 2024): it-tieni jsemmi konsultazzjonijiet futuri dwar appoġġ għaż-żgħażagħ, mingħajr skema miftuħa. Mir-riżultati ta’ din it-tfittxija, lil hinn minn dawn iż-żewġ artikli, rajt it-titoli u l-indirizzi biss.
+- Parir dwar is-suċċessjoni — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Ħaż-Żabbar sajjieda parir suċċessjoni netwerk kooperattiva tas-sajd». Fir-riżultati dehru theshiftnews.com, baġit u aġendi ta’ zabbarlc.gov.mt, paġni Ewropej dwar kooperattivi u netwerks tas-sajd u dfa.gov.mt. Ma deher l-ebda titlu ta’ servizz ta’ parir jew netwerk dwar is-suċċessjoni speċifiku għal Ħaż-Żabbar. Rajt it-titoli u l-indirizzi biss; dawn il-paġni ma nqrawx.
+
 ### Ħaż-Żebbuġ — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: 27/12/2026: tfittxija fuq il-web bit-termini «Ħaż-Żebbuġ Malta liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru minuti ta’ zebbugmaltalc.gov.mt, theshiftnews.com, um.edu.mt, parlament.mt, dfa.gov.mt u faolex. Rajt it-titoli u l-indirizzi biss, mhux il-kontenut ta’ dawn il-paġni; fosthom ma deher l-ebda titlu dwar wirt ta’ liċenzja tas-sajd speċifiku għal Ħaż-Żebbuġ.
+- Għajnuna għal min jibda — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Ħaż-Żebbuġ Malta liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru minuti ta’ zebbugmaltalc.gov.mt, theshiftnews.com, um.edu.mt, parlament.mt, dfa.gov.mt u faolex. Ma deher l-ebda titlu ta’ sejħa għall-ewwel bastiment jew għal sajjieda żgħażagħ speċifika għal Ħaż-Żebbuġ. Inqraw żewġ artikli nazzjonali li ħarġu fi tfittxijiet oħra tal-istess ġurnata (maltadaily.mt u maltabusinessweekly.com, 2024): it-tieni jsemmi konsultazzjonijiet futuri dwar appoġġ għaż-żgħażagħ, mingħajr skema miftuħa. Mir-riżultati ta’ din it-tfittxija, lil hinn minn dawn iż-żewġ artikli, rajt it-titoli u l-indirizzi biss.
+- Parir dwar is-suċċessjoni — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Ħaż-Żebbuġ sajjieda parir suċċessjoni netwerk kooperattiva tas-sajd». Fir-riżultati dehru theshiftnews.com, minuti ta’ zebbugmaltalc.gov.mt, cooperatives-malta.coop, agriculture.gov.mt u dfa.gov.mt. Ma deher l-ebda titlu ta’ servizz ta’ parir jew netwerk dwar is-suċċessjoni speċifiku għal Ħaż-Żebbuġ. Rajt it-titoli u l-indirizzi biss; dawn il-paġni ma nqrawx.
 
 ### Hessen — region
 
@@ -1494,6 +1812,12 @@ Still open:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Öröklés — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Heves vármegye halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási haszonbérlet öröklés”. A találatok: Heves vármegyei környezetvédelmi dokumentumok halastavakról (pl. Kisköre) és országos jogszabályok. A haszonbérlet vagy engedély jogosultjának halálára vonatkozó, Heves területéhez kötött szabályt vagy útmutatót nem azonosítottunk. Csak a találati listát néztük, az oldalakat ehhez a régióhoz nem olvastuk.
+- Haltermelő telep átvétele — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Heves vármegye halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási haszonbérlet öröklés”. A találatok: Heves vármegyei környezetvédelmi dokumentumok halastavakról (pl. Kisköre) és országos jogszabályok. Haltermelő telep átvételére (vízjogi engedély, regisztráció átruházása) szóló, Heves területéhez kötött eljárási útmutatót nem azonosítottunk; az országos szabályokat az országos kutatás kezeli. Csak a találati listát néztük, az oldalakat nem olvastuk.
+- Képzés — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Heves vármegye halgazdálkodási szakképzés haltenyésztő halász tanfolyam Eger 2026”. A találatok: kormányhivatali képzési hírek; halász vagy haltenyésztő képzés nem, csak halőrvizsga-felhívások (ezek a halőri feladatra, nem haltermelésre vonatkoznak). Heves területén halgazdálkodási szakképzést nem azonosítottunk; ez nem jelenti, hogy nincs.
+
 ### Hiiu maakond — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -1501,6 +1825,12 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 ### Hlavní město Praha — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Dědění — **looked for, not found**: 27.12.2026 hledáno: „Praha rybník dědění povolení výkonu rybářského práva registrace chovu ryb změna chovatele Krajská veterinární správa pro hlavní město Prahu“. Ve výsledcích (portal.gov.cz, mze.gov.cz, sbirkapp.gov.cz a další) nebylo nalezeno pravidlo pro dědění či převod povolení specifické pro území Praha. Stránky k dědění nebyly otevřeny, posouzeny jen výsledky hledání. Celostátní pravidla se posuzují v národním zadání.
+- Veterinární registrace — **looked for, not found**: 27.12.2026 hledáno: „Praha rybník dědění povolení výkonu rybářského práva registrace chovu ryb změna chovatele Krajská veterinární správa pro hlavní město Prahu“. Výsledky nepřinesly zvláštní postup registrace chovu ryb ani jejího převodu pro území Praha; objevily se nanejvýš celostátní služby na portal.gov.cz. Posouzeny jen výsledky hledání, stránky veterinární správy nebyly čteny.
+- Vzdělávání — **looked for, not found**: 27.12.2026 hledáno: „Praha rybářství rybníkář odborné vzdělávání školení obor rybář 2026 střední škola Praha“. Ve výsledcích (nsp.cz, narodnikvalifikace.cz, edu.cz a další) nebyla nalezena odborná nabídka pro rybníkáře na území Praha. Doplňkově hledán obor 41-53-H/01 v tomto území. Nejde o úplný soupis škol a kurzů.
 
 ### Ida-Viru maakond — region
 
@@ -1514,61 +1844,152 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: 27/12/2026: tfittxija fuq il-web bit-termini «Il-Belt Valletta liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru parlament.mt, dfa.gov.mt (fosthom it-tiġdid tal-liċenzja tal-bastiment), transport.gov.mt, coordinationandimplementation.gov.mt u aħbarijiet. Rajt it-titoli u l-indirizzi biss, mhux il-kontenut ta’ dawn il-paġni; fosthom ma deher l-ebda titlu dwar wirt ta’ liċenzja tas-sajd speċifiku għal il-Belt Valletta.
+- Għajnuna għal min jibda — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Il-Belt Valletta liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru parlament.mt, dfa.gov.mt (fosthom it-tiġdid tal-liċenzja tal-bastiment), transport.gov.mt, coordinationandimplementation.gov.mt u aħbarijiet. Ma deher l-ebda titlu ta’ sejħa għall-ewwel bastiment jew għal sajjieda żgħażagħ speċifika għal il-Belt Valletta. Inqraw żewġ artikli nazzjonali li ħarġu fi tfittxija oħra tal-istess ġurnata (maltadaily.mt u maltabusinessweekly.com, 2024): it-tieni jsemmi konsultazzjonijiet futuri dwar appoġġ għaż-żgħażagħ, mingħajr skema miftuħa. Mir-riżultati ta’ din it-tfittxija, lil hinn minn dawn iż-żewġ artikli, rajt it-titoli u l-indirizzi biss.
+- Parir dwar is-suċċessjoni — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Il-Belt Valletta sajjieda parir suċċessjoni netwerk kooperattiva tas-sajd». Fir-riżultati dehru aħbarijiet ta’ italpress.com, l-istrateġija fuq dfa.gov.mt, aquaculture.ec.europa.eu, rapport ta’ beltvallettalc.gov.mt u aquaticresources.gov.mt. Ma deher l-ebda titlu ta’ servizz ta’ parir jew netwerk dwar is-suċċessjoni speċifiku għal il-Belt Valletta. Rajt it-titoli u l-indirizzi biss; dawn il-paġni ma nqrawx.
+
 ### Il-Birgu — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: 27/12/2026: tfittxija fuq il-web bit-termini «Il-Birgu liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru um.edu.mt, parlament.mt, minuti ta’ birgulc.gov.mt, dfa.gov.mt, faolex u gov.mt. Rajt it-titoli u l-indirizzi biss, mhux il-kontenut ta’ dawn il-paġni; fosthom ma deher l-ebda titlu dwar wirt ta’ liċenzja tas-sajd speċifiku għal il-Birgu.
+- Għajnuna għal min jibda — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Il-Birgu liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru um.edu.mt, parlament.mt, minuti ta’ birgulc.gov.mt, dfa.gov.mt, faolex u gov.mt. Ma deher l-ebda titlu ta’ sejħa għall-ewwel bastiment jew għal sajjieda żgħażagħ speċifika għal il-Birgu. Inqraw żewġ artikli nazzjonali li ħarġu fi tfittxijiet oħra tal-istess ġurnata (maltadaily.mt u maltabusinessweekly.com, 2024): it-tieni jsemmi konsultazzjonijiet futuri dwar appoġġ għaż-żgħażagħ, mingħajr skema miftuħa. Mir-riżultati ta’ din it-tfittxija, lil hinn minn dawn iż-żewġ artikli, rajt it-titoli u l-indirizzi biss.
+- Parir dwar is-suċċessjoni — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Il-Birgu Vittoriosa sajjieda parir suċċessjoni netwerk kooperattiva tas-sajd». Fir-riżultati dehru Wikipedia, um.edu.mt, paġni antiki tal-FAO dwar is-sajd fil-Birgu (Kalkara Creek), aħbarijiet tar-regatta u theshiftnews.com. Ma deher l-ebda titlu ta’ servizz ta’ parir jew netwerk dwar is-suċċessjoni speċifiku għal il-Birgu. Rajt it-titoli u l-indirizzi biss; dawn il-paġni ma nqrawx.
 
 ### Il-Fgura — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: 27/12/2026: tfittxija fuq il-web bit-termini «Il-Fgura liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru parlament.mt, dfa.gov.mt, data.consilium.europa.eu, maltabusinessweekly.com, kultura.gov.mt (dgħajjes tradizzjonali), businessnow.mt u faolex. Rajt it-titoli u l-indirizzi biss, mhux il-kontenut ta’ dawn il-paġni; fosthom ma deher l-ebda titlu dwar wirt ta’ liċenzja tas-sajd speċifiku għal il-Fgura.
+- Għajnuna għal min jibda — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Il-Fgura liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru parlament.mt, dfa.gov.mt, data.consilium.europa.eu, maltabusinessweekly.com, kultura.gov.mt (dgħajjes tradizzjonali), businessnow.mt u faolex. Ma deher l-ebda titlu ta’ sejħa għall-ewwel bastiment jew għal sajjieda żgħażagħ speċifika għal il-Fgura. Inqraw żewġ artikli nazzjonali li ħarġu fi tfittxijiet oħra tal-istess ġurnata (maltadaily.mt u maltabusinessweekly.com, 2024): it-tieni jsemmi konsultazzjonijiet futuri dwar appoġġ għaż-żgħażagħ, mingħajr skema miftuħa. Mir-riżultati ta’ din it-tfittxija, lil hinn minn dawn iż-żewġ artikli, rajt it-titoli u l-indirizzi biss.
+- Parir dwar is-suċċessjoni — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Il-Fgura sajjieda parir suċċessjoni netwerk kooperattiva tas-sajd». Fir-riżultati dehru theshiftnews.com, dfa.gov.mt, europarl.europa.eu, data.consilium.europa.eu u thefishsite.com. Ma deher l-ebda titlu ta’ servizz ta’ parir jew netwerk dwar is-suċċessjoni speċifiku għal il-Fgura. Rajt it-titoli u l-indirizzi biss; dawn il-paġni ma nqrawx.
+
 ### Il-Fontana — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: 27/12/2026: tfittxija fuq il-web bit-termini «Il-Fontana Għawdex liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru minuti u dokumenti ta’ fontanalc.gov.mt, parlament.mt, dfa.gov.mt u regjunghawdex.gov.mt. Rajt it-titoli u l-indirizzi biss, mhux il-kontenut ta’ dawn il-paġni; fosthom ma deher l-ebda titlu dwar wirt ta’ liċenzja tas-sajd speċifiku għal il-Fontana.
+- Għajnuna għal min jibda — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Il-Fontana Għawdex liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru minuti u dokumenti ta’ fontanalc.gov.mt, parlament.mt, dfa.gov.mt u regjunghawdex.gov.mt. Ma deher l-ebda titlu ta’ sejħa għall-ewwel bastiment jew għal sajjieda żgħażagħ speċifika għal il-Fontana. Inqraw żewġ artikli nazzjonali li ħarġu fi tfittxijiet oħra tal-istess ġurnata (maltadaily.mt u maltabusinessweekly.com, 2024): it-tieni jsemmi konsultazzjonijiet futuri dwar appoġġ għaż-żgħażagħ, mingħajr skema miftuħa. Mir-riżultati ta’ din it-tfittxija, lil hinn minn dawn iż-żewġ artikli, rajt it-titoli u l-indirizzi biss.
+- Parir dwar is-suċċessjoni — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Il-Fontana Għawdex sajjieda parir suċċessjoni netwerk kooperattiva tas-sajd». Fir-riżultati dehru minuti u paġni ta’ fontanalc.gov.mt, theshiftnews.com, aquaculture.ec.europa.eu, Wikipedia u dfa.gov.mt. Ma deher l-ebda titlu ta’ servizz ta’ parir jew netwerk dwar is-suċċessjoni speċifiku għal il-Fontana. Rajt it-titoli u l-indirizzi biss; dawn il-paġni ma nqrawx.
 
 ### Il-Gudja — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: 27/12/2026: tfittxija fuq il-web bit-termini «Il-Gudja liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru theshiftnews.com, parlament.mt, dfa.gov.mt, um.edu.mt, kultura.gov.mt, maltabusinessweekly.com, data.consilium.europa.eu u faolex. Rajt it-titoli u l-indirizzi biss, mhux il-kontenut ta’ dawn il-paġni; fosthom ma deher l-ebda titlu dwar wirt ta’ liċenzja tas-sajd speċifiku għal il-Gudja.
+- Għajnuna għal min jibda — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Il-Gudja liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru theshiftnews.com, parlament.mt, dfa.gov.mt, um.edu.mt, kultura.gov.mt, maltabusinessweekly.com, data.consilium.europa.eu u faolex. Ma deher l-ebda titlu ta’ sejħa għall-ewwel bastiment jew għal sajjieda żgħażagħ speċifika għal il-Gudja. Inqraw żewġ artikli nazzjonali li ħarġu fi tfittxijiet oħra tal-istess ġurnata (maltadaily.mt u maltabusinessweekly.com, 2024): it-tieni jsemmi konsultazzjonijiet futuri dwar appoġġ għaż-żgħażagħ, mingħajr skema miftuħa. Mir-riżultati ta’ din it-tfittxija, lil hinn minn dawn iż-żewġ artikli, rajt it-titoli u l-indirizzi biss.
+- Parir dwar is-suċċessjoni — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Il-Gudja sajjieda parir suċċessjoni netwerk kooperattiva tas-sajd». Fir-riżultati dehru theshiftnews.com, maltatoday.com.mt, independent.com.mt, fiskerforum.com, europarl.europa.eu u dfa.gov.mt. Ma deher l-ebda titlu ta’ servizz ta’ parir jew netwerk dwar is-suċċessjoni speċifiku għal il-Gudja. Rajt it-titoli u l-indirizzi biss; dawn il-paġni ma nqrawx.
+
 ### Il-Gżira — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: 27/12/2026: tfittxija fuq il-web bit-termini «Il-Gżira liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru pulizija.gov.mt, parlament.mt, dfa.gov.mt, um.edu.mt, food.gov.mt, maltabusinessweekly.com u minuti ta’ gziralc.gov.mt. Rajt it-titoli u l-indirizzi biss, mhux il-kontenut ta’ dawn il-paġni; fosthom ma deher l-ebda titlu dwar wirt ta’ liċenzja tas-sajd speċifiku għal il-Gżira.
+- Għajnuna għal min jibda — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Il-Gżira liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru pulizija.gov.mt, parlament.mt, dfa.gov.mt, um.edu.mt, food.gov.mt, maltabusinessweekly.com u minuti ta’ gziralc.gov.mt. Ma deher l-ebda titlu ta’ sejħa għall-ewwel bastiment jew għal sajjieda żgħażagħ speċifika għal il-Gżira. Inqraw żewġ artikli nazzjonali li ħarġu fi tfittxijiet oħra tal-istess ġurnata (maltadaily.mt u maltabusinessweekly.com, 2024): it-tieni jsemmi konsultazzjonijiet futuri dwar appoġġ għaż-żgħażagħ, mingħajr skema miftuħa. Mir-riżultati ta’ din it-tfittxija, lil hinn minn dawn iż-żewġ artikli, rajt it-titoli u l-indirizzi biss.
+- Parir dwar is-suċċessjoni — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Il-Gżira sajjieda parir suċċessjoni netwerk kooperattiva tas-sajd». Fir-riżultati dehru aħbarijiet dwar tindif tal-kosta fil-Gżira, theshiftnews.com, minuti ta’ gziralc.gov.mt u aħbar tal-Osservatorju tal-Ekonomija Blu. Ma deher l-ebda titlu ta’ servizz ta’ parir jew netwerk dwar is-suċċessjoni speċifiku għal il-Gżira. Rajt it-titoli u l-indirizzi biss; dawn il-paġni ma nqrawx.
 
 ### Il-Ħamrun — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: 27/12/2026: tfittxija fuq il-web bit-termini «Il-Ħamrun liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru independent.com.mt, parlament.mt, dfa.gov.mt, um.edu.mt, maltadaily.mt (kumpens għall-ħsara tal-maltempata Harry), transport.gov.mt u corrieredimalta.com. Rajt it-titoli u l-indirizzi biss, mhux il-kontenut ta’ dawn il-paġni; fosthom ma deher l-ebda titlu dwar wirt ta’ liċenzja tas-sajd speċifiku għal il-Ħamrun.
+- Għajnuna għal min jibda — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Il-Ħamrun liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru independent.com.mt, parlament.mt, dfa.gov.mt, um.edu.mt, maltadaily.mt (kumpens għall-ħsara tal-maltempata Harry), transport.gov.mt u corrieredimalta.com. Ma deher l-ebda titlu ta’ sejħa għall-ewwel bastiment jew għal sajjieda żgħażagħ speċifika għal il-Ħamrun. Inqraw żewġ artikli nazzjonali li ħarġu fi tfittxijiet oħra tal-istess ġurnata (maltadaily.mt u maltabusinessweekly.com, 2024): it-tieni jsemmi konsultazzjonijiet futuri dwar appoġġ għaż-żgħażagħ, mingħajr skema miftuħa. Mir-riżultati ta’ din it-tfittxija, lil hinn minn dawn iż-żewġ artikli, rajt it-titoli u l-indirizzi biss.
+- Parir dwar is-suċċessjoni — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Il-Ħamrun sajjieda parir suċċessjoni netwerk kooperattiva tas-sajd». Fir-riżultati dehru theshiftnews.com, dfa.gov.mt, paġni ta’ aquaculture.ec.europa.eu, agriculture.gov.mt u riżultati sportivi. Ma deher l-ebda titlu ta’ servizz ta’ parir jew netwerk dwar is-suċċessjoni speċifiku għal il-Ħamrun. Rajt it-titoli u l-indirizzi biss; dawn il-paġni ma nqrawx.
+
 ### Il-Kalkara — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: 27/12/2026: tfittxija fuq il-web bit-termini «Il-Kalkara liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru aħbarijiet, avviżi ta’ transport.gov.mt dwar xogħlijiet fil-Kalkara, um.edu.mt, parlament.mt, dfa.gov.mt u wirtilkalkara.com. Rajt it-titoli u l-indirizzi biss, mhux il-kontenut ta’ dawn il-paġni; fosthom ma deher l-ebda titlu dwar wirt ta’ liċenzja tas-sajd speċifiku għal il-Kalkara.
+- Għajnuna għal min jibda — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Il-Kalkara liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru aħbarijiet, avviżi ta’ transport.gov.mt dwar xogħlijiet fil-Kalkara, um.edu.mt, parlament.mt, dfa.gov.mt u wirtilkalkara.com. Ma deher l-ebda titlu ta’ sejħa għall-ewwel bastiment jew għal sajjieda żgħażagħ speċifika għal il-Kalkara. Inqraw żewġ artikli nazzjonali li ħarġu fi tfittxijiet oħra tal-istess ġurnata (maltadaily.mt u maltabusinessweekly.com, 2024): it-tieni jsemmi konsultazzjonijiet futuri dwar appoġġ għaż-żgħażagħ, mingħajr skema miftuħa. Il-pilastri tad-dawl u l-ilma għas-sajjieda fil-Kalkara (maltadaily.mt) huma infrastruttura, mhux għajnuna għal min jibda. Mir-riżultati ta’ din it-tfittxija, lil hinn minn dawn iż-żewġ artikli, rajt it-titoli u l-indirizzi biss.
+- Parir dwar is-suċċessjoni — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Il-Kalkara sajjieda parir suċċessjoni netwerk kooperattiva tas-sajd». Fir-riżultati dehru wirtilkalkara.com u lovinmalta.com (proġetti ambjentali), paġni antiki tal-FAO dwar is-sajd fil-Kalkara Creek u dfa.gov.mt. Ma deher l-ebda titlu ta’ servizz ta’ parir jew netwerk dwar is-suċċessjoni speċifiku għal il-Kalkara. Rajt it-titoli u l-indirizzi biss; dawn il-paġni ma nqrawx.
 
 ### Il-Marsa — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: 27/12/2026: tfittxija fuq il-web bit-termini «Il-Marsa liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru parlament.mt, dfa.gov.mt, transport.gov.mt, gov.mt, aħbar ta’ maltatoday.com.mt dwar il-post tal-ħatt tal-ħut fil-Marsa, minuti ta’ marsalc.gov.mt u data.consilium.europa.eu. Rajt it-titoli u l-indirizzi biss, mhux il-kontenut ta’ dawn il-paġni; fosthom ma deher l-ebda titlu dwar wirt ta’ liċenzja tas-sajd speċifiku għal il-Marsa.
+- Għajnuna għal min jibda — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Il-Marsa liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru parlament.mt, dfa.gov.mt, transport.gov.mt, gov.mt, aħbar ta’ maltatoday.com.mt dwar il-post tal-ħatt tal-ħut fil-Marsa, minuti ta’ marsalc.gov.mt u data.consilium.europa.eu. Ma deher l-ebda titlu ta’ sejħa għall-ewwel bastiment jew għal sajjieda żgħażagħ speċifika għal il-Marsa. Inqraw żewġ artikli nazzjonali li ħarġu fi tfittxijiet oħra tal-istess ġurnata (maltadaily.mt u maltabusinessweekly.com, 2024): it-tieni jsemmi konsultazzjonijiet futuri dwar appoġġ għaż-żgħażagħ, mingħajr skema miftuħa. Mir-riżultati ta’ din it-tfittxija, lil hinn minn dawn iż-żewġ artikli, rajt it-titoli u l-indirizzi biss.
+- Parir dwar is-suċċessjoni — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Il-Marsa sajjieda parir suċċessjoni netwerk kooperattiva tas-sajd pitkalija tal-ħut». Fir-riżultati dehru victorborg.com, theshiftnews.com, dfa.gov.mt, europarl.europa.eu, data.consilium.europa.eu u commission.europa.eu. Ma deher l-ebda titlu ta’ servizz ta’ parir jew netwerk dwar is-suċċessjoni speċifiku għal il-Marsa. Rajt it-titoli u l-indirizzi biss; dawn il-paġni ma nqrawx.
+
 ### Il-Mellieħa — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: 27/12/2026: tfittxija fuq il-web bit-termini «Il-Mellieħa liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru aħbarijiet lokali, avviżi ta’ transport.gov.mt, pulizija.gov.mt, um.edu.mt, dfa.gov.mt u minuti ta’ melliehalc.gov.mt. Rajt it-titoli u l-indirizzi biss, mhux il-kontenut ta’ dawn il-paġni; fosthom ma deher l-ebda titlu dwar wirt ta’ liċenzja tas-sajd speċifiku għal il-Mellieħa.
+- Għajnuna għal min jibda — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Il-Mellieħa liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru aħbarijiet lokali, avviżi ta’ transport.gov.mt, pulizija.gov.mt, um.edu.mt, dfa.gov.mt u minuti ta’ melliehalc.gov.mt. Ma deher l-ebda titlu ta’ sejħa għall-ewwel bastiment jew għal sajjieda żgħażagħ speċifika għal il-Mellieħa. Inqraw żewġ artikli nazzjonali li ħarġu fi tfittxijiet oħra tal-istess ġurnata (maltadaily.mt u maltabusinessweekly.com, 2024): it-tieni jsemmi konsultazzjonijiet futuri dwar appoġġ għaż-żgħażagħ, mingħajr skema miftuħa. Mir-riżultati ta’ din it-tfittxija, lil hinn minn dawn iż-żewġ artikli, rajt it-titoli u l-indirizzi biss.
+- Parir dwar is-suċċessjoni — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Il-Mellieħa sajjieda parir suċċessjoni netwerk kooperattiva tas-sajd». Fir-riżultati dehru l-aktar minuti ta’ melliehalc.gov.mt, aħbarijiet ta’ maltadaily.mt, Wikipedia, theshiftnews.com u dfa.gov.mt. Ma deher l-ebda titlu ta’ servizz ta’ parir jew netwerk dwar is-suċċessjoni speċifiku għal il-Mellieħa. Rajt it-titoli u l-indirizzi biss; dawn il-paġni ma nqrawx.
 
 ### Il-Mosta — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: 27/12/2026: tfittxija fuq il-web bit-termini «Il-Mosta liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru dfa.gov.mt, parlament.mt, theshiftnews.com, um.edu.mt, faolex, un.org, data.consilium.europa.eu u maltadaily.mt. Rajt it-titoli u l-indirizzi biss, mhux il-kontenut ta’ dawn il-paġni; fosthom ma deher l-ebda titlu dwar wirt ta’ liċenzja tas-sajd speċifiku għal il-Mosta.
+- Għajnuna għal min jibda — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Il-Mosta liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru dfa.gov.mt, parlament.mt, theshiftnews.com, um.edu.mt, faolex, un.org, data.consilium.europa.eu u maltadaily.mt. Ma deher l-ebda titlu ta’ sejħa għall-ewwel bastiment jew għal sajjieda żgħażagħ speċifika għal il-Mosta. Inqraw żewġ artikli nazzjonali li ħarġu fi tfittxijiet oħra tal-istess ġurnata (maltadaily.mt u maltabusinessweekly.com, 2024): it-tieni jsemmi konsultazzjonijiet futuri dwar appoġġ għaż-żgħażagħ, mingħajr skema miftuħa. Mir-riżultati ta’ din it-tfittxija, lil hinn minn dawn iż-żewġ artikli, rajt it-titoli u l-indirizzi biss.
+- Parir dwar is-suċċessjoni — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Il-Mosta sajjieda parir suċċessjoni netwerk kooperattiva tas-sajd». Fir-riżultati dehru theshiftnews.com, maltatoday.com.mt, italpress.com, dfa.gov.mt u paġni Ewropej dwar netwerks. Ma deher l-ebda titlu ta’ servizz ta’ parir jew netwerk dwar is-suċċessjoni speċifiku għal il-Mosta. Rajt it-titoli u l-indirizzi biss; dawn il-paġni ma nqrawx.
+
 ### Il-Munxar — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: 27/12/2026: tfittxija fuq il-web bit-termini «Il-Munxar Xlendi Għawdex liċenzja tas-sajd wirt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru minuti ta’ munxarlc.gov.mt, avviżi ta’ transport.gov.mt dwar ix-Xlendi, dfa.gov.mt, parlament.mt, regjunghawdex.gov.mt u gozo.gov.mt. Rajt it-titoli u l-indirizzi biss, mhux il-kontenut ta’ dawn il-paġni; fosthom ma deher l-ebda titlu dwar wirt ta’ liċenzja tas-sajd speċifiku għal il-Munxar.
+- Għajnuna għal min jibda — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Il-Munxar Xlendi Għawdex liċenzja tas-sajd wirt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru minuti ta’ munxarlc.gov.mt, avviżi ta’ transport.gov.mt dwar ix-Xlendi, dfa.gov.mt, parlament.mt, regjunghawdex.gov.mt u gozo.gov.mt. Ma deher l-ebda titlu ta’ sejħa għall-ewwel bastiment jew għal sajjieda żgħażagħ speċifika għal il-Munxar. Inqraw żewġ artikli nazzjonali li ħarġu fi tfittxijiet oħra tal-istess ġurnata (maltadaily.mt u maltabusinessweekly.com, 2024): it-tieni jsemmi konsultazzjonijiet futuri dwar appoġġ għaż-żgħażagħ, mingħajr skema miftuħa. Mir-riżultati ta’ din it-tfittxija, lil hinn minn dawn iż-żewġ artikli, rajt it-titoli u l-indirizzi biss.
+- Parir dwar is-suċċessjoni — **looked for, not found**: 27/12/2026: tfittxija bit-termini «Il-Munxar Xlendi sajjieda parir suċċessjoni netwerk kooperattiva tas-sajd». Fir-riżultati dehru maltatoday.com.mt, theshiftnews.com, paġna antika tal-FAO dwar is-sajd fix-Xlendi, eu-cap-network (kooperazzjoni bejn gruppi ta’ azzjoni lokali) u um.edu.mt. Ma deher l-ebda titlu ta’ servizz ta’ parir jew netwerk dwar is-suċċessjoni speċifiku għal il-Munxar. Rajt it-titoli u l-indirizzi biss; dawn il-paġni ma nqrawx.
 
 ### Il-Qala — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Il-Qala Għawdex sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ ewwel bastiment» u «Qala Gozo fishers succession advice network young fishermen first vessel grant licence inheritance». Dehru, fost l-oħrajn, links ta’ qalalc.gov.mt, l-Istrateġija Nazzjonali 2026–2036 u artikli nazzjonali. Inqraw il-paġna qalalc.gov.mt/en/?p=1575 (ħlasijiet u permessi, xejn dwar is-sajd) u artiklu ta’ maltadaily.mt dwar faċilitajiet għas-sajjieda; il-bqija ma nqrawx. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal Il-Qala dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.
+- Għajnuna għal min jibda — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Il-Qala Għawdex sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ ewwel bastiment» u «Qala Gozo fishers succession advice network young fishermen first vessel grant licence inheritance». Dehru, fost l-oħrajn, links ta’ qalalc.gov.mt, l-Istrateġija Nazzjonali 2026–2036 u artikli nazzjonali. Inqraw il-paġna qalalc.gov.mt/en/?p=1575 (ħlasijiet u permessi, xejn dwar is-sajd) u artiklu ta’ maltadaily.mt dwar faċilitajiet għas-sajjieda; il-bqija ma nqrawx. Fir-riżultati ma dehret l-ebda sejħa speċifika għal Il-Qala, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Il-Qala Għawdex sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ ewwel bastiment» u «Qala Gozo fishers succession advice network young fishermen first vessel grant licence inheritance». Dehru, fost l-oħrajn, links ta’ qalalc.gov.mt, l-Istrateġija Nazzjonali 2026–2036 u artikli nazzjonali. Inqraw il-paġna qalalc.gov.mt/en/?p=1575 (ħlasijiet u permessi, xejn dwar is-sajd) u artiklu ta’ maltadaily.mt dwar faċilitajiet għas-sajjieda; il-bqija ma nqrawx. Fir-riżultati ma dehret l-ebda paġna ta’ servizz ta’ parir jew netwerk speċifiku għal Il-Qala għal min jieħu f’idejh jew jgħaddi attività tas-sajd.
+
 ### Il-Qrendi — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Il-Qrendi sajjieda liċenzja tas-sajd wirt għajnuna ewwel bastiment sajjieda żgħażagħ parir suċċessjoni» u «Qrendi Wied iż-Żurrieq fishermen grant young fishers licence succession advice». Dehru, fost l-oħrajn, dokumenti ta’ qrendilc.gov.mt, paġna ta’ dfa.gov.mt dwar it-tiġdid tal-liċenzja tal-bastiment u artikli nazzjonali. Intwerew it-titli u l-links; dawn il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal Il-Qrendi dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.
+- Għajnuna għal min jibda — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Il-Qrendi sajjieda liċenzja tas-sajd wirt għajnuna ewwel bastiment sajjieda żgħażagħ parir suċċessjoni» u «Qrendi Wied iż-Żurrieq fishermen grant young fishers licence succession advice». Dehru, fost l-oħrajn, dokumenti ta’ qrendilc.gov.mt, paġna ta’ dfa.gov.mt dwar it-tiġdid tal-liċenzja tal-bastiment u artikli nazzjonali. Intwerew it-titli u l-links; dawn il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda sejħa speċifika għal Il-Qrendi, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Il-Qrendi sajjieda liċenzja tas-sajd wirt għajnuna ewwel bastiment sajjieda żgħażagħ parir suċċessjoni» u «Qrendi Wied iż-Żurrieq fishermen grant young fishers licence succession advice». Dehru, fost l-oħrajn, dokumenti ta’ qrendilc.gov.mt, paġna ta’ dfa.gov.mt dwar it-tiġdid tal-liċenzja tal-bastiment u artikli nazzjonali. Intwerew it-titli u l-links; dawn il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda paġna ta’ servizz ta’ parir jew netwerk speċifiku għal Il-Qrendi għal min jieħu f’idejh jew jgħaddi attività tas-sajd.
+
 ### Île-de-France — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Première acquisition d'un navire de pêche professionnelle — **looked for, not found**: Recherche du 27.12.2026 : « Île-de-France pêche professionnelle Seine aide installation FEAMPA ». Aucune aide régionale à l'acquisition d'un premier navire ou bateau de pêche n'est apparue ; les fiches trouvées concernaient d'autres régions. Seuls les résultats de recherche ont été examinés.
+- Transmission de licences et droits de pêche — **looked for, not found**: Recherche du 27.12.2026 : « licence eau douce transmission Île-de-France ». Apparus : des arrêtés de la DRIEAT sur la pêche et un cahier des charges 2023-2027, non lus ; la page DRIEAT d'encadrement de la pêche n'a pas pu être chargée. Aucun dispositif de transmission n'a été identifié.
+- Autorisation et reprise d'une exploitation aquacole — **looked for, not found**: Recherche du 27.12.2026 : « Île-de-France aquaculture pisciculture installation reprise ». Apparus : une page d'aide iledefrance.fr (n° 832), qui n'a pas pu être lue, et un article sur une ferme aquaponique ; aucune procédure régionale d'autorisation ou de reprise n'a été identifiée.
+- Accompagnement et formation à l'installation — **looked for, not found**: Recherche du 27.12.2026 : « formation aquaculture pêche professionnelle Île-de-France ». Aucune formation ni accompagnement à l'installation propre à la région n'est apparu ; les résultats portaient sur des diplômes nationaux et d'autres régions. Seuls les résultats de recherche ont été examinés.
 
 Still open:
 
@@ -1592,25 +2013,61 @@ What this file does not cover:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «In-Nadur Għawdex sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Nadur Gozo fishermen young fishers first vessel grant licence inheritance advice». Dehru, fost l-oħrajn, minuti ta’ nadurlc.gov.mt, artikli nazzjonali u l-paġna gozo.gov.mt/?p=26909. Din tal-aħħar inqrat: tiddeskrivi s-Sezzjoni tas-Sajd f’Għawdex (slipways, winches, cards tal-pilastri), bla għajnuna jew parir dwar is-suċċessjoni. Il-minuti ma nqrawx. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal In-Nadur dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.
+- Għajnuna għal min jibda — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «In-Nadur Għawdex sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Nadur Gozo fishermen young fishers first vessel grant licence inheritance advice». Dehru, fost l-oħrajn, minuti ta’ nadurlc.gov.mt, artikli nazzjonali u l-paġna gozo.gov.mt/?p=26909. Din tal-aħħar inqrat: tiddeskrivi s-Sezzjoni tas-Sajd f’Għawdex (slipways, winches, cards tal-pilastri), bla għajnuna jew parir dwar is-suċċessjoni. Il-minuti ma nqrawx. Fir-riżultati ma dehret l-ebda sejħa speċifika għal In-Nadur, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «In-Nadur Għawdex sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Nadur Gozo fishermen young fishers first vessel grant licence inheritance advice». Dehru, fost l-oħrajn, minuti ta’ nadurlc.gov.mt, artikli nazzjonali u l-paġna gozo.gov.mt/?p=26909. Din tal-aħħar inqrat: tiddeskrivi s-Sezzjoni tas-Sajd f’Għawdex (slipways, winches, cards tal-pilastri), bla għajnuna jew parir dwar is-suċċessjoni. Il-minuti ma nqrawx. Fir-riżultati ma dehret l-ebda paġna ta’ servizz ta’ parir jew netwerk speċifiku għal In-Nadur għal min jieħu f’idejh jew jgħaddi attività tas-sajd.
+
 ### In-Naxxar — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «In-Naxxar sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Naxxar fishermen young fishers first vessel grant fishing licence succession advice Malta». Dehru, fost l-oħrajn, dokumenti u minuti ta’ naxxarlc.gov.mt, l-Istrateġija Nazzjonali 2026–2036 u artikli nazzjonali dwar is-sajd. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal In-Naxxar dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.
+- Għajnuna għal min jibda — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «In-Naxxar sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Naxxar fishermen young fishers first vessel grant fishing licence succession advice Malta». Dehru, fost l-oħrajn, dokumenti u minuti ta’ naxxarlc.gov.mt, l-Istrateġija Nazzjonali 2026–2036 u artikli nazzjonali dwar is-sajd. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda sejħa speċifika għal In-Naxxar, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «In-Naxxar sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Naxxar fishermen young fishers first vessel grant fishing licence succession advice Malta». Dehru, fost l-oħrajn, dokumenti u minuti ta’ naxxarlc.gov.mt, l-Istrateġija Nazzjonali 2026–2036 u artikli nazzjonali dwar is-sajd. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda paġna ta’ servizz ta’ parir jew netwerk speċifiku għal In-Naxxar għal min jieħu f’idejh jew jgħaddi attività tas-sajd.
 
 ### Ir-Rabat — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Ir-Rabat Malta sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Rabat Malta local council fishermen young fishers grant fishing licence succession advice». Dehru, fost l-oħrajn, l-Istrateġija Nazzjonali 2026–2036, il-liġijiet dwar is-sajd, paġni ta’ dfa.gov.mt, artikli nazzjonali u dokument tal-kunsill tar-Rabat ta’ Għawdex (mhux din il-lokalità). Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal Ir-Rabat dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.
+- Għajnuna għal min jibda — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Ir-Rabat Malta sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Rabat Malta local council fishermen young fishers grant fishing licence succession advice». Dehru, fost l-oħrajn, l-Istrateġija Nazzjonali 2026–2036, il-liġijiet dwar is-sajd, paġni ta’ dfa.gov.mt, artikli nazzjonali u dokument tal-kunsill tar-Rabat ta’ Għawdex (mhux din il-lokalità). Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda sejħa speċifika għal Ir-Rabat, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Ir-Rabat Malta sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Rabat Malta local council fishermen young fishers grant fishing licence succession advice». Dehru, fost l-oħrajn, l-Istrateġija Nazzjonali 2026–2036, il-liġijiet dwar is-sajd, paġni ta’ dfa.gov.mt, artikli nazzjonali u dokument tal-kunsill tar-Rabat ta’ Għawdex (mhux din il-lokalità). Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda paġna ta’ servizz ta’ parir jew netwerk speċifiku għal Ir-Rabat għal min jieħu f’idejh jew jgħaddi attività tas-sajd.
+
 ### Ir-Rabat, Għawdex — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Ir-Rabat Għawdex Victoria sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir» u «Victoria Gozo fishers cooperative young fishermen grant fishing licence succession advice» u «Għawdex sajjieda skema Ministeru għal Għawdex għajnuna sajjieda Għawdxin liċenzja bastiment 2026». Dehru dokumenti KLR ta’ rabatghawdexlc.gov.mt, artikli nazzjonali u gozo.gov.mt/?p=26909. Din tal-aħħar inqrat: tiddeskrivi s-Sezzjoni tas-Sajd f’Għawdex (slipways, winches, cards tal-pilastri), bla għajnuna jew parir dwar is-suċċessjoni. Id-dokumenti KLR ma nqrawx. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal Ir-Rabat, Għawdex dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.
+- Għajnuna għal min jibda — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Ir-Rabat Għawdex Victoria sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir» u «Victoria Gozo fishers cooperative young fishermen grant fishing licence succession advice» u «Għawdex sajjieda skema Ministeru għal Għawdex għajnuna sajjieda Għawdxin liċenzja bastiment 2026». Dehru dokumenti KLR ta’ rabatghawdexlc.gov.mt, artikli nazzjonali u gozo.gov.mt/?p=26909. Din tal-aħħar inqrat: tiddeskrivi s-Sezzjoni tas-Sajd f’Għawdex (slipways, winches, cards tal-pilastri), bla għajnuna jew parir dwar is-suċċessjoni. Id-dokumenti KLR ma nqrawx. Fir-riżultati ma dehret l-ebda sejħa speċifika għal Ir-Rabat, Għawdex, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Ir-Rabat Għawdex Victoria sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir» u «Victoria Gozo fishers cooperative young fishermen grant fishing licence succession advice» u «Għawdex sajjieda skema Ministeru għal Għawdex għajnuna sajjieda Għawdxin liċenzja bastiment 2026». Dehru dokumenti KLR ta’ rabatghawdexlc.gov.mt, artikli nazzjonali u gozo.gov.mt/?p=26909. Din tal-aħħar inqrat: tiddeskrivi s-Sezzjoni tas-Sajd f’Għawdex (slipways, winches, cards tal-pilastri), bla għajnuna jew parir dwar is-suċċessjoni. Id-dokumenti KLR ma nqrawx. Fir-riżultati ma dehret l-ebda paġna ta’ servizz ta’ parir jew netwerk speċifiku għal Ir-Rabat, Għawdex għal min jieħu f’idejh jew jgħaddi attività tas-sajd.
 
 ### Is-Siġġiewi — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Is-Siġġiewi Għar Lapsi sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir» u «Siggiewi Ghar Lapsi fishermen young fishers grant fishing licence succession advice». Dehru, fost l-oħrajn, minuti ta’ siggiewilc.gov.mt, kummenti ta’ BirdLife dwar konsultazzjoni fuq Għar Lapsi u artikli nazzjonali dwar is-sajd. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal Is-Siġġiewi dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.
+- Għajnuna għal min jibda — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Is-Siġġiewi Għar Lapsi sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir» u «Siggiewi Ghar Lapsi fishermen young fishers grant fishing licence succession advice». Dehru, fost l-oħrajn, minuti ta’ siggiewilc.gov.mt, kummenti ta’ BirdLife dwar konsultazzjoni fuq Għar Lapsi u artikli nazzjonali dwar is-sajd. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda sejħa speċifika għal Is-Siġġiewi, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Is-Siġġiewi Għar Lapsi sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir» u «Siggiewi Ghar Lapsi fishermen young fishers grant fishing licence succession advice». Dehru, fost l-oħrajn, minuti ta’ siggiewilc.gov.mt, kummenti ta’ BirdLife dwar konsultazzjoni fuq Għar Lapsi u artikli nazzjonali dwar is-sajd. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda paġna ta’ servizz ta’ parir jew netwerk speċifiku għal Is-Siġġiewi għal min jieħu f’idejh jew jgħaddi attività tas-sajd.
+
 ### Is-Swieqi — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Is-Swieqi sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Swieqi fishermen young fishers first vessel grant fishing licence succession advice». Dehru dokumenti nazzjonali u tal-UE dwar is-sajd u, bit-tieni tfittxija, fil-biċċa l-kbira paġni dwar pajjiżi oħra. Ma deher l-ebda sit tal-Kunsill Lokali tas-Swieqi. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal Is-Swieqi dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.
+- Għajnuna għal min jibda — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Is-Swieqi sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Swieqi fishermen young fishers first vessel grant fishing licence succession advice». Dehru dokumenti nazzjonali u tal-UE dwar is-sajd u, bit-tieni tfittxija, fil-biċċa l-kbira paġni dwar pajjiżi oħra. Ma deher l-ebda sit tal-Kunsill Lokali tas-Swieqi. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda sejħa speċifika għal Is-Swieqi, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Is-Swieqi sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Swieqi fishermen young fishers first vessel grant fishing licence succession advice». Dehru dokumenti nazzjonali u tal-UE dwar is-sajd u, bit-tieni tfittxija, fil-biċċa l-kbira paġni dwar pajjiżi oħra. Ma deher l-ebda sit tal-Kunsill Lokali tas-Swieqi. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda paġna ta’ servizz ta’ parir jew netwerk speċifiku għal Is-Swieqi għal min jieħu f’idejh jew jgħaddi attività tas-sajd.
 
 ### Istarska županija — region
 
@@ -1624,25 +2081,61 @@ Still open:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Ix-Xagħra Għawdex sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Xaghra Gozo fishermen young fishers first vessel grant licence inheritance advice». Dehru, fost l-oħrajn, minuti ta’ xaghralc.gov.mt u tar-Reġjun Għawdex, artikli nazzjonali u paġni dwar pajjiżi oħra. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal Ix-Xagħra dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.
+- Għajnuna għal min jibda — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Ix-Xagħra Għawdex sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Xaghra Gozo fishermen young fishers first vessel grant licence inheritance advice». Dehru, fost l-oħrajn, minuti ta’ xaghralc.gov.mt u tar-Reġjun Għawdex, artikli nazzjonali u paġni dwar pajjiżi oħra. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda sejħa speċifika għal Ix-Xagħra, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Ix-Xagħra Għawdex sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Xaghra Gozo fishermen young fishers first vessel grant licence inheritance advice». Dehru, fost l-oħrajn, minuti ta’ xaghralc.gov.mt u tar-Reġjun Għawdex, artikli nazzjonali u paġni dwar pajjiżi oħra. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda paġna ta’ servizz ta’ parir jew netwerk speċifiku għal Ix-Xagħra għal min jieħu f’idejh jew jgħaddi attività tas-sajd.
+
 ### Ix-Xewkija — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Ix-Xewkija Għawdex sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Xewkija Gozo fishing community young fishermen grant fishing licence succession advice». Dehru, fost l-oħrajn, dokumenti tal-Parlament, minuti tar-Reġjun Għawdex, paġni ta’ era.org.mt, artikli nazzjonali dwar is-sajd u forum f’Għawdex dwar is-suċċessjoni f’negozji tal-familja (mit-titlu, mhux dwar is-sajd). Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal Ix-Xewkija dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.
+- Għajnuna għal min jibda — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Ix-Xewkija Għawdex sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Xewkija Gozo fishing community young fishermen grant fishing licence succession advice». Dehru, fost l-oħrajn, dokumenti tal-Parlament, minuti tar-Reġjun Għawdex, paġni ta’ era.org.mt, artikli nazzjonali dwar is-sajd u forum f’Għawdex dwar is-suċċessjoni f’negozji tal-familja (mit-titlu, mhux dwar is-sajd). Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda sejħa speċifika għal Ix-Xewkija, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Ix-Xewkija Għawdex sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Xewkija Gozo fishing community young fishermen grant fishing licence succession advice». Dehru, fost l-oħrajn, dokumenti tal-Parlament, minuti tar-Reġjun Għawdex, paġni ta’ era.org.mt, artikli nazzjonali dwar is-sajd u forum f’Għawdex dwar is-suċċessjoni f’negozji tal-familja (mit-titlu, mhux dwar is-sajd). Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda paġna ta’ servizz ta’ parir jew netwerk speċifiku għal Ix-Xewkija għal min jieħu f’idejh jew jgħaddi attività tas-sajd.
 
 ### Ix-Xgħajra — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Ix-Xgħajra sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Xghajra fishermen young fishers first vessel grant fishing licence succession advice». Dehru dokumenti nazzjonali u tal-UE u, bit-tieni tfittxija, fil-biċċa l-kbira skemi ta’ pajjiżi oħra bħall-Irlanda. Ma deher l-ebda sit tal-Kunsill Lokali tax-Xgħajra. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal Ix-Xgħajra dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.
+- Għajnuna għal min jibda — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Ix-Xgħajra sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Xghajra fishermen young fishers first vessel grant fishing licence succession advice». Dehru dokumenti nazzjonali u tal-UE u, bit-tieni tfittxija, fil-biċċa l-kbira skemi ta’ pajjiżi oħra bħall-Irlanda. Ma deher l-ebda sit tal-Kunsill Lokali tax-Xgħajra. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda sejħa speċifika għal Ix-Xgħajra, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Ix-Xgħajra sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Xghajra fishermen young fishers first vessel grant fishing licence succession advice». Dehru dokumenti nazzjonali u tal-UE u, bit-tieni tfittxija, fil-biċċa l-kbira skemi ta’ pajjiżi oħra bħall-Irlanda. Ma deher l-ebda sit tal-Kunsill Lokali tax-Xgħajra. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda paġna ta’ servizz ta’ parir jew netwerk speċifiku għal Ix-Xgħajra għal min jieħu f’idejh jew jgħaddi attività tas-sajd.
+
 ### Iż-Żebbuġ — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Iż-Żebbuġ sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni Marsalforn» u «Zebbug Malta fishermen young fishers first vessel grant fishing licence succession advice». Dehru, fost l-oħrajn, minuti ta’ zebbugmaltalc.gov.mt (lokalità oħra, f’Malta), artiklu dwar il-breakwater ta’ Marsalforn, il-linji gwida tal-Fond tal-Akkwakultura u artikli nazzjonali. Intwerew it-titli u l-links; il-paġni dwar din il-lokalità ma nqrawx. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal Iż-Żebbuġ dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.
+- Għajnuna għal min jibda — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Iż-Żebbuġ sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni Marsalforn» u «Zebbug Malta fishermen young fishers first vessel grant fishing licence succession advice». Dehru, fost l-oħrajn, minuti ta’ zebbugmaltalc.gov.mt (lokalità oħra, f’Malta), artiklu dwar il-breakwater ta’ Marsalforn, il-linji gwida tal-Fond tal-Akkwakultura u artikli nazzjonali. Intwerew it-titli u l-links; il-paġni dwar din il-lokalità ma nqrawx. Fir-riżultati ma dehret l-ebda sejħa speċifika għal Iż-Żebbuġ, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Iż-Żebbuġ sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni Marsalforn» u «Zebbug Malta fishermen young fishers first vessel grant fishing licence succession advice». Dehru, fost l-oħrajn, minuti ta’ zebbugmaltalc.gov.mt (lokalità oħra, f’Malta), artiklu dwar il-breakwater ta’ Marsalforn, il-linji gwida tal-Fond tal-Akkwakultura u artikli nazzjonali. Intwerew it-titli u l-links; il-paġni dwar din il-lokalità ma nqrawx. Fir-riżultati ma dehret l-ebda paġna ta’ servizz ta’ parir jew netwerk speċifiku għal Iż-Żebbuġ għal min jieħu f’idejh jew jgħaddi attività tas-sajd.
 
 ### Iż-Żejtun — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Iż-Żejtun sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Zejtun fishermen young fishers first vessel grant fishing licence succession advice». Dehru, fost l-oħrajn, minuti u rapporti annwali ta’ zejtunlc.gov.mt u, bit-tieni tfittxija, skemi ta’ pajjiżi oħra. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal Iż-Żejtun dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.
+- Għajnuna għal min jibda — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Iż-Żejtun sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Zejtun fishermen young fishers first vessel grant fishing licence succession advice». Dehru, fost l-oħrajn, minuti u rapporti annwali ta’ zejtunlc.gov.mt u, bit-tieni tfittxija, skemi ta’ pajjiżi oħra. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda sejħa speċifika għal Iż-Żejtun, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Iż-Żejtun sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Zejtun fishermen young fishers first vessel grant fishing licence succession advice». Dehru, fost l-oħrajn, minuti u rapporti annwali ta’ zejtunlc.gov.mt u, bit-tieni tfittxija, skemi ta’ pajjiżi oħra. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda paġna ta’ servizz ta’ parir jew netwerk speċifiku għal Iż-Żejtun għal min jieħu f’idejh jew jgħaddi attività tas-sajd.
+
 ### Iż-Żurrieq — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Iż-Żurrieq Wied iż-Żurrieq sajjieda liċenzja tas-sajd għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Zurrieq fishermen boathouse Wied iz-Zurrieq fishing licence inheritance young fishers support». Dehru, fost l-oħrajn, pjanijiet u seduti ta’ zurrieqlc.gov.mt, artikli dwar xogħlijiet u boathouses f’Wied iż-Żurrieq u paġni ta’ dfa.gov.mt (winch rooms, pilastri). Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal Iż-Żurrieq dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.
+- Għajnuna għal min jibda — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Iż-Żurrieq Wied iż-Żurrieq sajjieda liċenzja tas-sajd għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Zurrieq fishermen boathouse Wied iz-Zurrieq fishing licence inheritance young fishers support». Dehru, fost l-oħrajn, pjanijiet u seduti ta’ zurrieqlc.gov.mt, artikli dwar xogħlijiet u boathouses f’Wied iż-Żurrieq u paġni ta’ dfa.gov.mt (winch rooms, pilastri). Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda sejħa speċifika għal Iż-Żurrieq, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Iż-Żurrieq Wied iż-Żurrieq sajjieda liċenzja tas-sajd għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Zurrieq fishermen boathouse Wied iz-Zurrieq fishing licence inheritance young fishers support». Dehru, fost l-oħrajn, pjanijiet u seduti ta’ zurrieqlc.gov.mt, artikli dwar xogħlijiet u boathouses f’Wied iż-Żurrieq u paġni ta’ dfa.gov.mt (winch rooms, pilastri). Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda paġna ta’ servizz ta’ parir jew netwerk speċifiku għal Iż-Żurrieq għal min jieħu f’idejh jew jgħaddi attività tas-sajd.
 
 ### Jämtlands län — region
 
@@ -1656,17 +2149,41 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Öröklés — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Jász-Nagykun-Szolnok halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási haszonbérlet öröklés”. A találatok: vármegyei katasztrófavédelmi és kormányhivatali vízügyi hirdetmények, országos jogszabályok. A haszonbérlet vagy engedély jogosultjának halálára vonatkozó, Jász-Nagykun-Szolnok területéhez kötött szabályt vagy útmutatót nem azonosítottunk. Csak a találati listát néztük, az oldalakat ehhez a régióhoz nem olvastuk.
+- Haltermelő telep átvétele — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Jász-Nagykun-Szolnok halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási haszonbérlet öröklés”. A találatok: vármegyei katasztrófavédelmi és kormányhivatali vízügyi hirdetmények, országos jogszabályok. Haltermelő telep átvételére (vízjogi engedély, regisztráció átruházása) szóló, Jász-Nagykun-Szolnok területéhez kötött eljárási útmutatót nem azonosítottunk; az országos szabályokat az országos kutatás kezeli. Csak a találati listát néztük, az oldalakat nem olvastuk.
+- Képzés — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Jász-Nagykun-Szolnok halgazdálkodási szakképzés haltenyésztő technikus Tiszafüred Szolnok Karcag 2026”. A találatok: kormányhivatali és közbeszerzési dokumentumok, valamint a Debreceni Egyetem (nem helyi) képzési anyagai; helyi halászati képzés nem látszott. Jász-Nagykun-Szolnok területén halgazdálkodási szakképzést nem azonosítottunk; ez nem jelenti, hogy nincs.
+
 ### Jēkabpils novads — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Kvotu nodošana — **looked for, not found**: 2026-12-27 meklēts: „Jēkabpils novads zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem zivsaimniecības rīcības grupa projektu konkurss”. Rezultātos redzami lad.gov.lv, zm.gov.lv un jekabpils.lv dokumenti; Jēkabpils novadam paredzēta kvotu nodošanas kārtība rezultātu nosaukumos un saitēs nav pamanīta. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.
+- Atbalsts iesācējiem — **looked for, not found**: 2026-12-27 meklēts „Jēkabpils novads zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem zivsaimniecības rīcības grupa projektu konkurss” un „Jēkabpils novads zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (lad.gov.lv, zm.gov.lv un jekabpils.lv dokumenti; ted.europa.eu iepirkumi, lad.gov.lv un jekabpils.lv dokumenti un ezera licencētās makšķerēšanas noteikumi) Jēkabpils novadam paredzēts uzsaukums pirmajam kuģim vai jaunajiem zvejniekiem nav pamanīts. Apskatīti tikai nosaukumi un saites; dokumentu saturs nav lasīts.
+- Konsultācijas pārņemšanā — **looked for, not found**: 2026-12-27 meklēts: „Jēkabpils novads zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (ted.europa.eu iepirkumi, lad.gov.lv un jekabpils.lv dokumenti un ezera licencētās makšķerēšanas noteikumi) Jēkabpils novadam paredzētas konsultācijas vai tīkls tiem, kas pārņem vai nodod zvejas vai akvakultūras uzņēmumu, nav pamanīts. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.
 
 ### Jelgava — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Kvotu nodošana — **looked for, not found**: 2026-12-27 meklēts: „Jelgava valstspilsēta zveja atbalsts jaunajiem zvejniekiem zivsaimniecības projektu konkurss tiesību nodošana”. Rezultātos redzami jelgava.lv, lad.gov.lv un zm.gov.lv dokumenti; Jelgavas valstspilsētai paredzēta kvotu nodošanas kārtība rezultātu nosaukumos un saitēs nav pamanīta. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.
+- Atbalsts iesācējiem — **looked for, not found**: 2026-12-27 meklēts „Jelgava valstspilsēta zveja atbalsts jaunajiem zvejniekiem zivsaimniecības projektu konkurss tiesību nodošana” un „Jelgava pilsēta zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (jelgava.lv, lad.gov.lv un zm.gov.lv dokumenti; ted.europa.eu iepirkumi, jauns.lv un lvportals.lv ziņas, tostarp par zivsaimniecības konferenci) Jelgavas valstspilsētai paredzēts uzsaukums pirmajam kuģim vai jaunajiem zvejniekiem nav pamanīts. Apskatīti tikai nosaukumi un saites; dokumentu saturs nav lasīts.
+- Konsultācijas pārņemšanā — **looked for, not found**: 2026-12-27 meklēts: „Jelgava pilsēta zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (ted.europa.eu iepirkumi, jauns.lv un lvportals.lv ziņas, tostarp par zivsaimniecības konferenci) Jelgavas valstspilsētai paredzētas konsultācijas vai tīkls tiem, kas pārņem vai nodod zvejas vai akvakultūras uzņēmumu, nav pamanīts. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.
+
 ### Jelgavas novads — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Kvotu nodošana — **looked for, not found**: 2026-12-27 meklēts: „Jelgavas novads zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem zivsaimniecības rīcības grupa projektu konkurss”. Rezultātos redzami lad.gov.lv un zm.gov.lv dokumenti un likumi.lv akti; Jelgavas novadam paredzēta kvotu nodošanas kārtība rezultātu nosaukumos un saitēs nav pamanīta. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.
+- Atbalsts iesācējiem — **looked for, not found**: 2026-12-27 meklēts „Jelgavas novads zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem zivsaimniecības rīcības grupa projektu konkurss” un „Jelgavas novads zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (lad.gov.lv un zm.gov.lv dokumenti un likumi.lv akti; jauns.lv un lvportals.lv ziņas, ted.europa.eu un op.europa.eu iepirkumi, jelgavasnovads.lv un lad.gov.lv dokumenti) Jelgavas novadam paredzēts uzsaukums pirmajam kuģim vai jaunajiem zvejniekiem nav pamanīts. Apskatīti tikai nosaukumi un saites; dokumentu saturs nav lasīts.
+- Konsultācijas pārņemšanā — **looked for, not found**: 2026-12-27 meklēts: „Jelgavas novads zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (jauns.lv un lvportals.lv ziņas, ted.europa.eu un op.europa.eu iepirkumi, jelgavasnovads.lv un lad.gov.lv dokumenti) Jelgavas novadam paredzētas konsultācijas vai tīkls tiem, kas pārņem vai nodod zvejas vai akvakultūras uzņēmumu, nav pamanīts. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.
 
 ### Jihočeský kraj — region
 
@@ -1692,6 +2209,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Byte av innehavare eller ägare — **looked for, not found**: 2026-12-27: sökningar «Jönköpings län yrkesfiske Vättern Vänern generationsskifte rådgivning startstöd Leader fiske 2026» / «Jönköpings län utbildning yrkesfiskare vattenbruk fiskodling ny ägare tillstånd länsstyrelsen Jönköping». Träffar bl.a. från lansstyrelsen.se, vattern.org, havochvatten.se och regeringen.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte byte av ägare eller licensinnehavare. Ingen länsspecifik regel eller blankett för överlåtelse sågs; de nationella reglerna finns i den nationella kartläggningen.
+- Startstöd för nya i yrket — **looked for, not found**: 2026-12-27: sökningar «Jönköpings län yrkesfiske Vättern Vänern generationsskifte rådgivning startstöd Leader fiske 2026» / «Jönköpings län utbildning yrkesfiskare vattenbruk fiskodling ny ägare tillstånd länsstyrelsen Jönköping». Träffar bl.a. från lansstyrelsen.se, vattern.org, havochvatten.se och regeringen.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte stöd riktat till nya yrkesfiskare. Det enda startstödet där är det nationella för vattenbruk hos Jordbruksverket, som redan finns i den nationella kartläggningen. Inget länseget eller Leader-baserat startstöd för fiske eller vattenbruk sågs.
+- Yrkesutbildning — **looked for, not found**: 2026-12-27: sökningar «Jönköpings län yrkesfiske Vättern Vänern generationsskifte rådgivning startstöd Leader fiske 2026» / «Jönköpings län utbildning yrkesfiskare vattenbruk fiskodling ny ägare tillstånd länsstyrelsen Jönköping». Träffar bl.a. från lansstyrelsen.se, vattern.org, havochvatten.se och regeringen.se; av dem sågs titlar och adresser. Länsstyrelsens fiskerinäringssida lästes: den nämner krav på sjösäkerhetsutbildning men ingen anordnare eller utbildning i länet. Ingen yrkesutbildning i yrkesfiske eller vattenbruk med plats i länet sågs.
+- Rådgivning vid generationsskifte — **looked for, not found**: 2026-12-27: sökningar «Jönköpings län yrkesfiske Vättern Vänern generationsskifte rådgivning startstöd Leader fiske 2026» / «Jönköpings län utbildning yrkesfiskare vattenbruk fiskodling ny ägare tillstånd länsstyrelsen Jönköping». Träffar bl.a. från lansstyrelsen.se, vattern.org, havochvatten.se och regeringen.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte generationsskifte eller rådgivning om det. Ingen rådgivning eller nätverk för ägar- eller generationsskifte i fiske eller vattenbruk i länet sågs.
+
 ### Județul Alba — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -1699,6 +2223,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 ### Județul Arad — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: La 27.12.2026 am căutat „județul Arad pescuit comercial licență nouă schimbare proprietar cote; ordin licență de acvacultură ROUA”. Rezultatele arată acte și proiecte de acte naționale (faolex.fao.org, senat.ro, cdep.ro, legeaz.net) sau pagini fără legătură; nu am găsit un ordin ori formular propriu pentru județul Arad privind noua licență sau cotele după schimbarea proprietarului. Am văzut doar rezultatele căutării, nu am citit actele.
+- Ordinul privind licența de acvacultură — **looked for, not found**: La 27.12.2026 am căutat „județul Arad fermă piscicolă preluare licență de acvacultură schimbare titular consultanță” și „județul Arad pescuit comercial licență nouă schimbare proprietar cote; ordin licență de acvacultură ROUA”. Am văzut: presă economică despre apelurile naționale de acvacultură; rezultate cu acte naționale. Nu am găsit un ordin sau o procedură proprie pentru județul Arad privind ROUA ori licența de acvacultură. Ordinul național nu a fost identificat sau citit în această căutare; paginile din rezultate nu au fost deschise.
+- Sprijin pentru începători — **looked for, not found**: La 27.12.2026 am căutat „județul Arad acvacultură pescuit sprijin fermieri noi apel finanțare”. Rezultatele arată presă și documente despre apeluri naționale PAP (acvacultură), fără un ajutor pentru pescari sau fermieri noi specific pentru județul Arad. Am citit lista grupurilor FLAG POPAM 2014–2020 (copie pe flagbazinulmuresului.ro), care nu include acest teritoriu; pentru 2021–2027 nu am citit o listă. Articolele din rezultate nu au fost citite.
+- Consultanță la succesiune — **looked for, not found**: La 27.12.2026 am căutat „județul Arad fermă piscicolă preluare licență de acvacultură schimbare titular consultanță” și „județul Arad acvacultură pescuit sprijin fermieri noi apel finanțare”. Ferme și consultanță în acvacultură doar la nivel național sau din alte state. Nu am găsit o consultanță sau o rețea în județul Arad pentru cine preia sau predă o fermă ori o navă. Aceasta nu dovedește că nu există.
 
 ### Județul Argeș — region
 
@@ -1708,6 +2239,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: La 27.12.2026 am căutat „județul Bacău pescuit comercial licență nouă schimbare proprietar cote; ordin licență de acvacultură ROUA”. Rezultatele arată acte și proiecte de acte naționale (faolex.fao.org, senat.ro, cdep.ro, legeaz.net) sau pagini fără legătură; nu am găsit un ordin ori formular propriu pentru județul Bacău privind noua licență sau cotele după schimbarea proprietarului. Am văzut doar rezultatele căutării, nu am citit actele.
+- Ordinul privind licența de acvacultură — **looked for, not found**: La 27.12.2026 am căutat „județul Bacău fermă piscicolă preluare licență de acvacultură schimbare titular consultanță” și „județul Bacău pescuit comercial licență nouă schimbare proprietar cote; ordin licență de acvacultură ROUA”. Am văzut: presă despre amenajări piscicole, documente csjbacau.ro și anunțuri TED; rezultate cu acte naționale. Nu am găsit un ordin sau o procedură proprie pentru județul Bacău privind ROUA ori licența de acvacultură. Ordinul național nu a fost identificat sau citit în această căutare; paginile din rezultate nu au fost deschise.
+- Sprijin pentru începători — **looked for, not found**: La 27.12.2026 am căutat „județul Bacău acvacultură pescuit sprijin fermieri noi apel finanțare”. Rezultatele arată presă și documente despre apeluri naționale PAP (acvacultură), fără un ajutor pentru pescari sau fermieri noi specific pentru județul Bacău. Am citit lista grupurilor FLAG POPAM 2014–2020 (copie pe flagbazinulmuresului.ro), care nu include acest teritoriu; pentru 2021–2027 nu am citit o listă. Articolele din rezultate nu au fost citite.
+- Consultanță la succesiune — **looked for, not found**: La 27.12.2026 am căutat „județul Bacău fermă piscicolă preluare licență de acvacultură schimbare titular consultanță” și „județul Bacău acvacultură pescuit sprijin fermieri noi apel finanțare”. Nimic despre preluarea unei ferme din județ. Nu am găsit o consultanță sau o rețea în județul Bacău pentru cine preia sau predă o fermă ori o navă. Aceasta nu dovedește că nu există.
+
 ### Județul Bihor — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -1715,6 +2253,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 ### Județul Bistrița-Năsăud — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: La 27.12.2026 am căutat „județul Bistrița-Năsăud pescuit comercial licență nouă schimbare proprietar cote; ordin licență de acvacultură ROUA”. Rezultatele arată acte și proiecte de acte naționale (faolex.fao.org, senat.ro, cdep.ro, legeaz.net) sau pagini fără legătură; nu am găsit un ordin ori formular propriu pentru județul Bistrița-Năsăud privind noua licență sau cotele după schimbarea proprietarului. Am văzut doar rezultatele căutării, nu am citit actele.
+- Ordinul privind licența de acvacultură — **looked for, not found**: La 27.12.2026 am căutat „județul Bistrița-Năsăud fermă piscicolă preluare licență de acvacultură schimbare titular consultanță” și „județul Bistrița-Năsăud pescuit comercial licență nouă schimbare proprietar cote; ordin licență de acvacultură ROUA”. Am văzut: anunțuri TED, site-uri de firme și strategii locale; rezultate cu acte naționale. Nu am găsit un ordin sau o procedură proprie pentru județul Bistrița-Năsăud privind ROUA ori licența de acvacultură. Ordinul național nu a fost identificat sau citit în această căutare; paginile din rezultate nu au fost deschise.
+- Sprijin pentru începători — **looked for, not found**: La 27.12.2026 am căutat „județul Bistrița-Năsăud acvacultură pescuit sprijin fermieri noi apel finanțare”. Rezultatele arată presă și documente despre apeluri naționale PAP (acvacultură), fără un ajutor pentru pescari sau fermieri noi specific pentru județul Bistrița-Năsăud. Am citit lista grupurilor FLAG POPAM 2014–2020 (copie pe flagbazinulmuresului.ro), care nu include acest teritoriu; pentru 2021–2027 nu am citit o listă. Articolele din rezultate nu au fost citite.
+- Consultanță la succesiune — **looked for, not found**: La 27.12.2026 am căutat „județul Bistrița-Năsăud fermă piscicolă preluare licență de acvacultură schimbare titular consultanță” și „județul Bistrița-Năsăud acvacultură pescuit sprijin fermieri noi apel finanțare”. Nimic despre preluarea unei ferme din județ. Nu am găsit o consultanță sau o rețea în județul Bistrița-Năsăud pentru cine preia sau predă o fermă ori o navă. Aceasta nu dovedește că nu există.
 
 ### Județul Botoșani — region
 
@@ -1732,129 +2277,353 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: 27.12.2026, județul Buzău: căutare «Buzău fermă piscicolă preluare licență de acvacultură schimbare proprietar navă de pescuit licență nouă consultanță succesiune». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org) și o știre profit.ro despre preluarea unei participații la o firmă piscicolă. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ordin sau formular propriu acestui județ pentru o licență nouă după schimbarea proprietarului.
+- Ordinul privind licența de acvacultură — **looked for, not found**: 27.12.2026, județul Buzău: căutare «Buzău fermă piscicolă preluare licență de acvacultură schimbare proprietar navă de pescuit licență nouă consultanță succesiune». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), termene.ro (firme) și o știre profit.ro despre o fermă piscicolă. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele o regulă județeană privind licența de acvacultură sau înscrierea în ROUA.
+- Sprijin pentru începători — **looked for, not found**: 27.12.2026, județul Buzău: căutare «județul Buzău pescuit acvacultură sprijin fermieri piscicoli tineri începători apel finanțare 2021-2027 GALP». Au apărut programul național PAP (mmediu.ro) și știri naționale despre apeluri (economica.net, capital.ro), ghiduri PAP de pe adrcentru.ro și un document ANOFM Buzău despre formare. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ajutor propriu județului pentru pescari sau fermieri piscicoli începători.
+- Consultanță la succesiune — **looked for, not found**: 27.12.2026, județul Buzău: căutări «județul Buzău pescuit acvacultură sprijin fermieri piscicoli tineri începători apel finanțare 2021-2027 GALP» și «Buzău fermă piscicolă preluare licență de acvacultură schimbare proprietar navă de pescuit licență nouă consultanță succesiune». Au apărut legislație națională, programul PAP și știri. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un serviciu sau o rețea din județ pentru cine preia sau predă o activitate.
+
 ### Județul Călărași — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: 27.12.2026, județul Călărași: căutare «Călărași fermă de acvacultură licență schimbare proprietar pescuit Dunăre navă consultanță preluare afacere piscicolă». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), pagini termene.ro despre firme și articole de presă (europalibera.org, agerpres.ro). Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ordin sau formular propriu acestui județ pentru o licență nouă după schimbarea proprietarului.
+- Ordinul privind licența de acvacultură — **looked for, not found**: 27.12.2026, județul Călărași: căutare «Călărași fermă de acvacultură licență schimbare proprietar pescuit Dunăre navă consultanță preluare afacere piscicolă». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org) și pagini despre firme piscicole; nu despre reguli ale județului. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele o regulă județeană privind licența de acvacultură sau înscrierea în ROUA.
+- Sprijin pentru începători — **looked for, not found**: 27.12.2026, județul Călărași: căutare «județul Călărași pescuit acvacultură sprijin pescari tineri începători apel finanțare 2021-2027 grup de acțiune locală pescăresc». Au apărut programul național PAP (mmediu.ro) și știri naționale despre apeluri (economica.net, capital.ro) și strategiile de dezvoltare ale județului (calarasi.ro), pe care nu le-am citit. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ajutor propriu județului pentru pescari sau fermieri piscicoli începători.
+- Consultanță la succesiune — **looked for, not found**: 27.12.2026, județul Călărași: căutări «județul Călărași pescuit acvacultură sprijin pescari tineri începători apel finanțare 2021-2027 grup de acțiune locală pescăresc» și «Călărași fermă de acvacultură licență schimbare proprietar pescuit Dunăre navă consultanță preluare afacere piscicolă». Au apărut strategiile județene de pe calarasi.ro (necitite), programul PAP și legislație națională. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un serviciu sau o rețea din județ pentru cine preia sau predă o activitate.
 
 ### Județul Caraș-Severin — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: 27.12.2026, județul Caraș-Severin: căutare «Caraș-Severin fermă piscicolă licență de acvacultură schimbare titular pescuit Dunăre permis consultanță succesiune». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), anunțuri ted.europa.eu și o pagină aquaculture.ec.europa.eu despre un centru de consultanță. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ordin sau formular propriu acestui județ pentru o licență nouă după schimbarea proprietarului.
+- Ordinul privind licența de acvacultură — **looked for, not found**: 27.12.2026, județul Caraș-Severin: căutare «Caraș-Severin fermă piscicolă licență de acvacultură schimbare titular pescuit Dunăre permis consultanță succesiune». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org) și anunțuri ted.europa.eu. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele o regulă județeană privind licența de acvacultură sau înscrierea în ROUA.
+- Sprijin pentru începători — **looked for, not found**: 27.12.2026, județul Caraș-Severin: căutare «județul Caraș-Severin pescuit comercial acvacultură păstrăvărie sprijin tineri începători finanțare apel 2021-2027». Au apărut programul național PAP (mmediu.ro) și știri naționale despre apeluri (economica.net, capital.ro) și articole startupcafe.ro și adrvest.ro despre întreprinderi noi în general. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ajutor propriu județului pentru pescari sau fermieri piscicoli începători.
+- Consultanță la succesiune — **looked for, not found**: 27.12.2026, județul Caraș-Severin: căutări «județul Caraș-Severin pescuit comercial acvacultură păstrăvărie sprijin tineri începători finanțare apel 2021-2027» și «Caraș-Severin fermă piscicolă licență de acvacultură schimbare titular pescuit Dunăre permis consultanță succesiune». A apărut o pagină aquaculture.ec.europa.eu despre un centru de consultanță pentru fermieri piscicoli, fără indicii în titlu că ar ține de acest județ. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un serviciu sau o rețea din județ pentru cine preia sau predă o activitate.
+
 ### Județul Cluj — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: 27.12.2026, județul Cluj: căutare «Cluj licență de acvacultură schimbare proprietar fermă piscicolă preluare consultanță piscicultori Transilvania». Au apărut legislație (senat.ro, faolex.fao.org), documente ale primăriei Apahida despre Piscicola 6 Lacuri SRL și pagini usamvcluj.ro. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ordin sau formular propriu acestui județ pentru o licență nouă după schimbarea proprietarului.
+- Ordinul privind licența de acvacultură — **looked for, not found**: 27.12.2026, județul Cluj: căutare «Cluj licență de acvacultură schimbare proprietar fermă piscicolă preluare consultanță piscicultori Transilvania». Documentele primăriei Apahida despre Piscicola 6 Lacuri SRL par să privească conducerea societății; celelalte rezultate erau legislație și pagini despre firme. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele o regulă județeană privind licența de acvacultură sau înscrierea în ROUA.
+- Sprijin pentru începători — **looked for, not found**: 27.12.2026, județul Cluj: căutare «județul Cluj acvacultură fermă piscicolă sprijin tineri fermieri începători pescuit finanțare apel 2021-2027». Au apărut programul național PAP (mmediu.ro) și știri naționale despre apeluri (economica.net, capital.ro) și un comunicat ANOFM Cluj despre tineri. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ajutor propriu județului pentru pescari sau fermieri piscicoli începători.
+- Consultanță la succesiune — **looked for, not found**: 27.12.2026, județul Cluj: căutări «județul Cluj acvacultură fermă piscicolă sprijin tineri fermieri începători pescuit finanțare apel 2021-2027» și «Cluj licență de acvacultură schimbare proprietar fermă piscicolă preluare consultanță piscicultori Transilvania». Au apărut pagini usamvcluj.ro, o știre actualdecluj.ro despre un studiu asupra păstrăvilor și o pagină europeană despre consultanță în acvacultură. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un serviciu sau o rețea din județ pentru cine preia sau predă o activitate.
 
 ### Județul Constanța — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: 27.12.2026, județul Constanța: căutare «Constanța navă de pescuit Marea Neagră schimbare proprietar licență de pescuit fermă acvacultură consultanță preluare succesiune». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org) și articole (euronews.ro, economica.net, puterea.ro) despre pescuit și perimetre de acvacultură la Marea Neagră. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ordin sau formular propriu acestui județ pentru o licență nouă după schimbarea proprietarului.
+- Ordinul privind licența de acvacultură — **looked for, not found**: 27.12.2026, județul Constanța: căutare «Constanța navă de pescuit Marea Neagră schimbare proprietar licență de pescuit fermă acvacultură consultanță preluare succesiune». Au apărut legislație națională și articole despre închirierea de ape la Marea Neagră pentru ferme de scoici și pești, fără a fi citite. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele o regulă județeană privind licența de acvacultură sau înscrierea în ROUA.
+- Sprijin pentru începători — **looked for, not found**: 27.12.2026, județul Constanța: căutare «județul Constanța pescari tineri sprijin începere activitate FLAG GALP Constanța apel 2021-2027 pescuit acvacultură». Au apărut programul național PAP (mmediu.ro) și știri naționale despre apeluri (economica.net, capital.ro) și articole despre FLAG Delta Dunării, care în titlu privesc Tulcea. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ajutor propriu județului pentru pescari sau fermieri piscicoli începători.
+- Consultanță la succesiune — **looked for, not found**: 27.12.2026, județul Constanța: căutări «județul Constanța pescari tineri sprijin începere activitate FLAG GALP Constanța apel 2021-2027 pescuit acvacultură» și «Constanța navă de pescuit Marea Neagră schimbare proprietar licență de pescuit fermă acvacultură consultanță preluare succesiune». Au apărut programul PAP, articole despre pescuitul la Marea Neagră și legislație națională. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un serviciu sau o rețea din județ pentru cine preia sau predă o activitate.
+
 ### Județul Covasna — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: 27.12.2026, județul Covasna: căutare «Covasna fermă piscicolă păstrăv licență de acvacultură schimbare proprietar consultanță preluare succesiune pescuit». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), pagini despre firme (termene.ro, listafirme.eu) și documente de la Apahida (Cluj). Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ordin sau formular propriu acestui județ pentru o licență nouă după schimbarea proprietarului.
+- Ordinul privind licența de acvacultură — **looked for, not found**: 27.12.2026, județul Covasna: căutare «Covasna fermă piscicolă păstrăv licență de acvacultură schimbare proprietar consultanță preluare succesiune pescuit». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org) și pagini despre firme piscicole, fără reguli proprii județului Covasna. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele o regulă județeană privind licența de acvacultură sau înscrierea în ROUA.
+- Sprijin pentru începători — **looked for, not found**: 27.12.2026, județul Covasna: căutare «județul Covasna păstrăvărie acvacultură sprijin tineri începători pescuit finanțare apel 2021-2027». Au apărut programul național PAP (mmediu.ro) și știri naționale despre apeluri (economica.net, capital.ro), ghiduri PAP de pe adrcentru.ro și documente ANOFM Covasna. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ajutor propriu județului pentru pescari sau fermieri piscicoli începători.
+- Consultanță la succesiune — **looked for, not found**: 27.12.2026, județul Covasna: căutări «județul Covasna păstrăvărie acvacultură sprijin tineri începători pescuit finanțare apel 2021-2027» și «Covasna fermă piscicolă păstrăv licență de acvacultură schimbare proprietar consultanță preluare succesiune pescuit». Au apărut legislație națională, pagini despre firme, programul PAP și știri fără legătură în titlu cu preluarea unei ferme. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un serviciu sau o rețea din județ pentru cine preia sau predă o activitate.
 
 ### Județul Dâmbovița — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: 27.12.2026, județul Dâmbovița: căutare «Dâmbovița fermă piscicolă Nucet licență de acvacultură schimbare titular consultanță piscicultori preluare afacere pescuit». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org) și articole despre stațiunea piscicolă Nucet și despre alte ferme. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ordin sau formular propriu acestui județ pentru o licență nouă după schimbarea proprietarului.
+- Ordinul privind licența de acvacultură — **looked for, not found**: 27.12.2026, județul Dâmbovița: căutare «Dâmbovița fermă piscicolă Nucet licență de acvacultură schimbare titular consultanță piscicultori preluare afacere pescuit». Au apărut legislație națională, o știre bursa.ro despre un proiect al stațiunii piscicole Nucet și articole g4media.ro despre o fermă anume. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele o regulă județeană privind licența de acvacultură sau înscrierea în ROUA.
+- Sprijin pentru începători — **looked for, not found**: 27.12.2026, județul Dâmbovița: căutare «județul Dâmbovița acvacultură pescuit sprijin fermieri piscicoli tineri începători finanțare apel 2021-2027». Au apărut programul național PAP (mmediu.ro) și știri naționale despre apeluri (economica.net, capital.ro) și ghiduri PAP (adrcentru.ro). Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ajutor propriu județului pentru pescari sau fermieri piscicoli începători.
+- Consultanță la succesiune — **looked for, not found**: 27.12.2026, județul Dâmbovița: căutări «județul Dâmbovița acvacultură pescuit sprijin fermieri piscicoli tineri începători finanțare apel 2021-2027» și «Dâmbovița fermă piscicolă Nucet licență de acvacultură schimbare titular consultanță piscicultori preluare afacere pescuit». Au apărut o pagină europeană despre un centru de consultanță în acvacultură și știrea despre stațiunea Nucet (proiect, după titlu, nu consultanță la preluare). Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un serviciu sau o rețea din județ pentru cine preia sau predă o activitate.
+
 ### Județul Dolj — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: 27.12.2026, județul Dolj: căutare «Dolj licență de pescuit comercial navă Dunăre schimbare proprietar fermă de acvacultură licență consultanță preluare». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), legeaz.net și o știre ted.europa.eu. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ordin sau formular propriu acestui județ pentru o licență nouă după schimbarea proprietarului.
+- Ordinul privind licența de acvacultură — **looked for, not found**: 27.12.2026, județul Dolj: căutare «Dolj licență de pescuit comercial navă Dunăre schimbare proprietar fermă de acvacultură licență consultanță preluare». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org) și anexa unui ordin MADR din 2016 (legeaz.net). Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele o regulă județeană privind licența de acvacultură sau înscrierea în ROUA.
+- Sprijin pentru începători — **looked for, not found**: 27.12.2026, județul Dolj: căutare «județul Dolj pescari Dunăre sprijin tineri începere activitate pescuit acvacultură apel finanțare 2021-2027». Au apărut programul național PAP (mmediu.ro) și știri naționale despre apeluri (economica.net, capital.ro), un articol capital.ro despre propunerea de sprijin pentru tineri pescari și o listă de proiecte a Consiliului Județean Dolj (cjdolj.ro). Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ajutor propriu județului pentru pescari sau fermieri piscicoli începători.
+- Consultanță la succesiune — **looked for, not found**: 27.12.2026, județul Dolj: căutări «județul Dolj pescari Dunăre sprijin tineri începere activitate pescuit acvacultură apel finanțare 2021-2027» și «Dolj licență de pescuit comercial navă Dunăre schimbare proprietar fermă de acvacultură licență consultanță preluare». Au apărut legislație națională, programul PAP și lista de proiecte cjdolj.ro (necitită). Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un serviciu sau o rețea din județ pentru cine preia sau predă o activitate.
 
 ### Județul Galați — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: 27.12.2026, județul Galați: căutare «Galați navă de pescuit Dunăre licență schimbare proprietar fermă piscicolă preluare consultanță pescari succesiune». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org) și știri despre o navă de agrement a Consiliului Județean Galați, fără legătură cu pescuitul comercial. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ordin sau formular propriu acestui județ pentru o licență nouă după schimbarea proprietarului.
+- Ordinul privind licența de acvacultură — **looked for, not found**: 27.12.2026, județul Galați: căutare «Galați navă de pescuit Dunăre licență schimbare proprietar fermă piscicolă preluare consultanță pescari succesiune». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org) și un regulament de pe ugal.ro despre pescuit (după titlu). Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele o regulă județeană privind licența de acvacultură sau înscrierea în ROUA.
+- Sprijin pentru începători — **looked for, not found**: 27.12.2026, județul Galați: căutare «județul Galați pescari tineri sprijin GALP FLAG Galați apel 2021-2027 pescuit Dunăre acvacultură începători». Au apărut programul național PAP (mmediu.ro) și știri naționale despre apeluri (economica.net, capital.ro) și o știre agerpres.ro din 2020 despre promovarea zonei pescărești Prut-Dunăre (promovare, nu ajutor pentru începători, după titlu). Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ajutor propriu județului pentru pescari sau fermieri piscicoli începători.
+- Consultanță la succesiune — **looked for, not found**: 27.12.2026, județul Galați: căutări «județul Galați pescari tineri sprijin GALP FLAG Galați apel 2021-2027 pescuit Dunăre acvacultură începători» și «Galați navă de pescuit Dunăre licență schimbare proprietar fermă piscicolă preluare consultanță pescari succesiune». Au apărut legislație națională, programul PAP și articole despre FLAG-uri din perioada anterioară. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un serviciu sau o rețea din județ pentru cine preia sau predă o activitate.
+
 ### Județul Giurgiu — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: 27.12.2026, județul Giurgiu: căutare «Giurgiu fermă de acvacultură licență schimbare proprietar pescuit comercial consultanță preluare succesiune». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), pagini despre firme (termene.ro) și un articol europalibera.org. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ordin sau formular propriu acestui județ pentru o licență nouă după schimbarea proprietarului.
+- Ordinul privind licența de acvacultură — **looked for, not found**: 27.12.2026, județul Giurgiu: căutare «Giurgiu fermă de acvacultură licență schimbare proprietar pescuit comercial consultanță preluare succesiune». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), pagini despre firme și o procedură de pe edirect.e-guvernare.ro (necitită). Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele o regulă județeană privind licența de acvacultură sau înscrierea în ROUA.
+- Sprijin pentru începători — **looked for, not found**: 27.12.2026, județul Giurgiu: căutare «județul Giurgiu pescuit Dunăre acvacultură sprijin pescari tineri începători finanțare apel 2021-2027». Au apărut programul național PAP (mmediu.ro) și știri naționale despre apeluri (economica.net, capital.ro) și documente ale Poliției de Frontieră despre un proiect, fără legătură în titlu cu începătorii. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ajutor propriu județului pentru pescari sau fermieri piscicoli începători.
+- Consultanță la succesiune — **looked for, not found**: 27.12.2026, județul Giurgiu: căutări «județul Giurgiu pescuit Dunăre acvacultură sprijin pescari tineri începători finanțare apel 2021-2027» și «Giurgiu fermă de acvacultură licență schimbare proprietar pescuit comercial consultanță preluare succesiune». Au apărut legislație națională, pagini despre firme și programul PAP. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un serviciu sau o rețea din județ pentru cine preia sau predă o activitate.
 
 ### Județul Gorj — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: 27.12.2026, județul Gorj: căutare «Gorj păstrăvărie iaz piscicol licență de acvacultură schimbare proprietar consultanță preluare succesiune». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), pagini despre o firmă (listafirme.ro, termene.ro) și un articol puterea.ro despre o păstrăvărie fără avize. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ordin sau formular propriu acestui județ pentru o licență nouă după schimbarea proprietarului.
+- Ordinul privind licența de acvacultură — **looked for, not found**: 27.12.2026, județul Gorj: căutare «Gorj păstrăvărie iaz piscicol licență de acvacultură schimbare proprietar consultanță preluare succesiune». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), documente de la Apahida (Cluj) și pagini despre firme. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele o regulă județeană privind licența de acvacultură sau înscrierea în ROUA.
+- Sprijin pentru începători — **looked for, not found**: 27.12.2026, județul Gorj: căutare «județul Gorj acvacultură fermă piscicolă sprijin tineri începători pescuit finanțare apel 2021-2027». Au apărut programul național PAP (mmediu.ro), ghiduri PAP și știri naționale despre apeluri (economica.net, capital.ro), un document ANOFM Gorj despre proiectul GORJ CONNECT și un plan european pentru tranziția justă în Gorj (necitite). Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ajutor propriu județului pentru pescari sau fermieri piscicoli începători.
+- Consultanță la succesiune — **looked for, not found**: 27.12.2026, județul Gorj: căutări «județul Gorj acvacultură fermă piscicolă sprijin tineri începători pescuit finanțare apel 2021-2027» și «Gorj păstrăvărie iaz piscicol licență de acvacultură schimbare proprietar consultanță preluare succesiune». Au apărut legislație națională, știri și documente despre ocupare și tranziția justă, fără legătură în titlu cu preluarea unei ferme. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un serviciu sau o rețea din județ pentru cine preia sau predă o activitate.
+
 ### Județul Harghita — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: 27.12.2026, județul Harghita: căutare «Harghita crescătorie de păstrăvi licență de acvacultură schimbare titular consultanță preluare fermă piscicolă succesiune». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), pagini despre firme piscicole și documente din Republica Moldova, care nu se aplică aici. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ordin sau formular propriu acestui județ pentru o licență nouă după schimbarea proprietarului.
+- Ordinul privind licența de acvacultură — **looked for, not found**: 27.12.2026, județul Harghita: căutare «Harghita crescătorie de păstrăvi licență de acvacultură schimbare titular consultanță preluare fermă piscicolă succesiune». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), pagini despre firme și un articol euronews.ro despre creșterea păstrăvului. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele o regulă județeană privind licența de acvacultură sau înscrierea în ROUA.
+- Sprijin pentru începători — **looked for, not found**: 27.12.2026, județul Harghita: căutare «județul Harghita păstrăvărie acvacultură sprijin tineri fermieri începători pescuit finanțare program Consiliul Județean». Au apărut programul național PAP (mmediu.ro), ghiduri PAP și știri naționale despre apeluri (economica.net, capital.ro), ghiduri de finanțare ale Consiliului Județean (hargitamegye.ro, necitite; titlurile nu indică pescuitul) și un articol agerpres.ro despre programul educativ «Micul pescar». Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ajutor propriu județului pentru pescari sau fermieri piscicoli începători.
+- Consultanță la succesiune — **looked for, not found**: 27.12.2026, județul Harghita: căutări «județul Harghita păstrăvărie acvacultură sprijin tineri fermieri începători pescuit finanțare program Consiliul Județean» și «Harghita crescătorie de păstrăvi licență de acvacultură schimbare titular consultanță preluare fermă piscicolă succesiune». Au apărut o pagină europeană despre un centru de consultanță în acvacultură și programul educativ «Micul pescar», care în titlu se adresează elevilor. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un serviciu sau o rețea din județ pentru cine preia sau predă o activitate.
 
 ### Județul Hunedoara — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: 27.12.2026, județul Hunedoara: căutare «Hunedoara fermă piscicolă păstrăv licență de acvacultură schimbare proprietar consultanță preluare afacere piscicolă». Au apărut legislație națională (senat.ro, faolex.fao.org), știri despre păstrăvării și liste de firme. S-au văzut doar titlurile și adresele. Nu s-a găsit în ele un ordin sau formular propriu județului pentru o licență nouă după schimbarea proprietarului.
+- Ordinul privind licența de acvacultură — **looked for, not found**: 27.12.2026, județul Hunedoara: căutare «Hunedoara fermă piscicolă păstrăv licență de acvacultură schimbare proprietar consultanță preluare afacere piscicolă». Au apărut legislație națională și știri despre păstrăvării anume, printre care o amendă pentru o alimentare cu apă. S-au văzut doar titlurile și adresele. Nu s-a găsit o regulă județeană privind licența de acvacultură sau ROUA.
+- Sprijin pentru începători — **looked for, not found**: 27.12.2026, județul Hunedoara: căutări «județul Hunedoara acvacultură păstrăvărie sprijin tineri începători pescuit finanțare apel 2021-2027» și «GALP bazinul Mureșului și Secașelor Hunedoara Geoagiu Romoș pescuit apel tineri fermieri piscicoli începători». Citite pe alba24.ro: un GALP coordonat de Ciugud (Alba) include orașul Geoagiu și comunele Romoș, Turdaș și Rapoltu Mare; un apel din 2019 (infrastructură și servicii) s-a închis la 15.03.2019. Paginile citite nu menționează un sprijin pentru pescari sau fermieri începători. Celelalte rezultate: doar titluri.
+- Consultanță la succesiune — **looked for, not found**: 27.12.2026, județul Hunedoara: căutări «județul Hunedoara acvacultură păstrăvărie sprijin tineri începători pescuit finanțare apel 2021-2027» și «Hunedoara fermă piscicolă păstrăv licență de acvacultură schimbare proprietar consultanță preluare afacere piscicolă». Au apărut programul PAP, anunțuri ANOFM Hunedoara, o pagină europeană despre un centru de consultanță și știri despre GALP-ul din perioada anterioară. Nu s-a găsit în ce s-a văzut un serviciu pentru cine preia sau predă o fermă piscicolă.
+
 ### Județul Ialomița — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: 27.12.2026, județul Ialomița: căutare «Ialomița amenajare piscicolă licență de acvacultură schimbare proprietar pescuit Dunăre Borcea consultanță preluare». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), anunțuri ted.europa.eu și un articol europalibera.org. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ordin sau formular propriu acestui județ pentru o licență nouă după schimbarea proprietarului.
+- Ordinul privind licența de acvacultură — **looked for, not found**: 27.12.2026, județul Ialomița: căutare «Ialomița amenajare piscicolă licență de acvacultură schimbare proprietar pescuit Dunăre Borcea consultanță preluare». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org) și anunțuri ted.europa.eu. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele o regulă județeană privind licența de acvacultură sau înscrierea în ROUA.
+- Sprijin pentru începători — **looked for, not found**: 27.12.2026, județul Ialomița: căutare «județul Ialomița acvacultură pescuit sprijin fermieri piscicoli tineri începători finanțare apel 2021-2027». Au apărut programul național PAP (mmediu.ro), ghiduri PAP și știri naționale despre apeluri (economica.net, capital.ro); nimic cu Ialomița în titlu. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ajutor propriu județului pentru pescari sau fermieri piscicoli începători.
+- Consultanță la succesiune — **looked for, not found**: 27.12.2026, județul Ialomița: căutări «județul Ialomița acvacultură pescuit sprijin fermieri piscicoli tineri începători finanțare apel 2021-2027» și «Ialomița amenajare piscicolă licență de acvacultură schimbare proprietar pescuit Dunăre Borcea consultanță preluare». Au apărut legislație națională, programul PAP și știri, niciun serviciu cu Ialomița în titlu. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un serviciu sau o rețea din județ pentru cine preia sau predă o activitate.
 
 ### Județul Iași — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: 27.12.2026, județul Iași: căutare «Iași fermă piscicolă iaz licență de acvacultură schimbare proprietar consultanță piscicultori preluare succesiune Moldova». Au apărut legislație națională (senat.ro), articole bzi.ro și euronews.ro și documente din Republica Moldova, care nu se aplică aici. Pentru acest subiect s-au văzut doar titlurile. Nu s-a găsit un ordin sau formular propriu județului pentru o licență nouă.
+- Ordinul privind licența de acvacultură — **looked for, not found**: 27.12.2026, județul Iași: căutare «Iași fermă piscicolă iaz licență de acvacultură schimbare proprietar consultanță piscicultori preluare succesiune Moldova». Au apărut un articol bzi.ro despre chiria plătită de piscicultori și legislație națională sau moldovenească. S-au văzut doar titlurile. Nu s-a găsit o regulă județeană privind licența de acvacultură sau ROUA.
+- Sprijin pentru începători — **looked for, not found**: 27.12.2026, județul Iași: căutare «județul Iași piscicultură acvacultură sprijin tineri începători pescuit finanțare apel 2021-2027 iazuri». Citit articolul bzi.ro din 29.05.2023 despre o reducere de acciză la motorină pentru acvacultură în 2023–2025: schema era națională, pentru întreprinderi deja active, nu pentru începători. Celelalte rezultate (PAP, știri naționale): doar titluri. Nu s-a găsit un ajutor județean pentru începători.
+- Consultanță la succesiune — **looked for, not found**: 27.12.2026, județul Iași: căutări «județul Iași piscicultură acvacultură sprijin tineri începători pescuit finanțare apel 2021-2027 iazuri» și «Iași fermă piscicolă iaz licență de acvacultură schimbare proprietar consultanță piscicultori preluare succesiune Moldova». Au apărut programul PAP, articole bzi.ro, un proiect pe keep.eu despre piscicultură ecologică și legislație. Nu s-a găsit în titluri un serviciu sau o rețea din județ pentru cine preia sau predă o fermă.
+
 ### Județul Ilfov — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: 27.12.2026, județul Ilfov: căutare «Ilfov lac piscicol fermă licență de acvacultură schimbare proprietar consultanță preluare afacere pescuit». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), pagini listafirme.eu și o știre profit.ro despre o firmă piscicolă. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ordin sau formular propriu acestui județ pentru o licență nouă după schimbarea proprietarului.
+- Ordinul privind licența de acvacultură — **looked for, not found**: 27.12.2026, județul Ilfov: căutare «Ilfov lac piscicol fermă licență de acvacultură schimbare proprietar consultanță preluare afacere pescuit». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), o pagină capital.ro cu Legea 192/2001 (veche) și liste de firme. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele o regulă județeană privind licența de acvacultură sau înscrierea în ROUA.
+- Sprijin pentru începători — **looked for, not found**: 27.12.2026, județul Ilfov: căutare «județul Ilfov acvacultură fermă piscicolă sprijin tineri începători pescuit finanțare apel 2021-2027». Au apărut programul național PAP (mmediu.ro), ghiduri PAP și știri naționale despre apeluri (economica.net, capital.ro); nimic cu Ilfov în titlu. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ajutor propriu județului pentru pescari sau fermieri piscicoli începători.
+- Consultanță la succesiune — **looked for, not found**: 27.12.2026, județul Ilfov: căutări «județul Ilfov acvacultură fermă piscicolă sprijin tineri începători pescuit finanțare apel 2021-2027» și «Ilfov lac piscicol fermă licență de acvacultură schimbare proprietar consultanță preluare afacere pescuit». Au apărut legislație națională, liste de firme și programul PAP. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un serviciu sau o rețea din județ pentru cine preia sau predă o activitate.
 
 ### Județul Maramureș — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: 27.12.2026, județul Maramureș: căutare «Maramureș crescătorie păstrăv licență de acvacultură schimbare proprietar consultanță preluare succesiune pescuit». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), multe pagini despre firme (termene.ro) și un document cjmaramures.ro despre proprietate în planul de amenajare. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ordin sau formular propriu acestui județ pentru o licență nouă după schimbarea proprietarului.
+- Ordinul privind licența de acvacultură — **looked for, not found**: 27.12.2026, județul Maramureș: căutare «Maramureș crescătorie păstrăv licență de acvacultură schimbare proprietar consultanță preluare succesiune pescuit». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org) și pagini despre firme piscicole. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele o regulă județeană privind licența de acvacultură sau înscrierea în ROUA.
+- Sprijin pentru începători — **looked for, not found**: 27.12.2026, județul Maramureș: căutare «județul Maramureș păstrăvărie acvacultură sprijin tineri începători pescuit finanțare apel 2021-2027». Au apărut programul național PAP (mmediu.ro), ghiduri PAP și știri naționale despre apeluri (economica.net, capital.ro) și documente ANOFM Maramureș despre ocuparea tinerilor în general. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ajutor propriu județului pentru pescari sau fermieri piscicoli începători.
+- Consultanță la succesiune — **looked for, not found**: 27.12.2026, județul Maramureș: căutări «județul Maramureș păstrăvărie acvacultură sprijin tineri începători pescuit finanțare apel 2021-2027» și «Maramureș crescătorie păstrăv licență de acvacultură schimbare proprietar consultanță preluare succesiune pescuit». A apărut o pagină aquaculture.ec.europa.eu despre un centru de consultanță, fără indicii în titlu că ar ține de Maramureș. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un serviciu sau o rețea din județ pentru cine preia sau predă o activitate.
+
 ### Județul Mehedinți — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: 27.12.2026, județul Mehedinți: căutare «Mehedinți pescuit comercial Dunăre navă schimbare proprietar licență fermă de acvacultură consultanță preluare». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), anexe de ordine MADR (legeaz.net) și știri despre Dunăre. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ordin sau formular propriu acestui județ pentru o licență nouă după schimbarea proprietarului.
+- Ordinul privind licența de acvacultură — **looked for, not found**: 27.12.2026, județul Mehedinți: căutare «Mehedinți pescuit comercial Dunăre navă schimbare proprietar licență fermă de acvacultură consultanță preluare». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), anexe de ordine MADR (legeaz.net) și documente din Republica Moldova. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele o regulă județeană privind licența de acvacultură sau înscrierea în ROUA.
+- Sprijin pentru începători — **looked for, not found**: 27.12.2026, județul Mehedinți: căutare «județul Mehedinți pescari Dunăre Porțile de Fier sprijin tineri acvacultură finanțare apel 2021-2027». Au apărut programul național PAP (mmediu.ro), ghiduri PAP și știri naționale despre apeluri (economica.net, capital.ro), materiale promehedinti.ro (necitite; titlurile nu arată conținutul) și un articol despre Congresul dunărenilor. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ajutor propriu județului pentru pescari sau fermieri piscicoli începători.
+- Consultanță la succesiune — **looked for, not found**: 27.12.2026, județul Mehedinți: căutări «județul Mehedinți pescari Dunăre Porțile de Fier sprijin tineri acvacultură finanțare apel 2021-2027» și «Mehedinți pescuit comercial Dunăre navă schimbare proprietar licență fermă de acvacultură consultanță preluare». Au apărut legislație națională, programul PAP și materiale promehedinti.ro necitite. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un serviciu sau o rețea din județ pentru cine preia sau predă o activitate.
 
 ### Județul Mureș — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: 27.12.2026, județul Mureș: căutare «Mureș crescătorie de pești iaz licență de acvacultură schimbare proprietar consultanță preluare succesiune Târgu Mureș». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), pagini despre firme (termene.ro) și documente din Republica Moldova. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ordin sau formular propriu acestui județ pentru o licență nouă după schimbarea proprietarului.
+- Ordinul privind licența de acvacultură — **looked for, not found**: 27.12.2026, județul Mureș: căutare «Mureș crescătorie de pești iaz licență de acvacultură schimbare proprietar consultanță preluare succesiune Târgu Mureș». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org) și pagini despre firme piscicole din zonă. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele o regulă județeană privind licența de acvacultură sau înscrierea în ROUA.
+- Sprijin pentru începători — **looked for, not found**: 27.12.2026, județul Mureș: căutare «județul Mureș acvacultură fermă piscicolă sprijin tineri începători pescuit finanțare apel 2021-2027». Au apărut programul național PAP (mmediu.ro), ghiduri PAP și știri naționale despre apeluri (economica.net, capital.ro); nimic cu județul Mureș în titlu. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ajutor propriu județului pentru pescari sau fermieri piscicoli începători.
+- Consultanță la succesiune — **looked for, not found**: 27.12.2026, județul Mureș: căutări «județul Mureș acvacultură fermă piscicolă sprijin tineri începători pescuit finanțare apel 2021-2027» și «Mureș crescătorie de pești iaz licență de acvacultură schimbare proprietar consultanță preluare succesiune Târgu Mureș». Au apărut legislație națională, pagini despre firme și o știre despre un proiect Romgaz de protecție a peștilor. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un serviciu sau o rețea din județ pentru cine preia sau predă o activitate.
+
 ### Județul Neamț — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: 27.12.2026, județul Neamț: căutare «Neamț păstrăvărie licență de acvacultură schimbare proprietar consultanță preluare fermă piscicolă succesiune». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), pagini despre firme (termene.ro) și anunțuri ted.europa.eu. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ordin sau formular propriu acestui județ pentru o licență nouă după schimbarea proprietarului.
+- Ordinul privind licența de acvacultură — **looked for, not found**: 27.12.2026, județul Neamț: căutare «Neamț păstrăvărie licență de acvacultură schimbare proprietar consultanță preluare fermă piscicolă succesiune». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), un ordin MADR din 2025 (legeaz.net, necitit) și pagini despre firme. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele o regulă județeană privind licența de acvacultură sau înscrierea în ROUA.
+- Sprijin pentru începători — **looked for, not found**: 27.12.2026, județul Neamț: căutare «județul Neamț păstrăvărie acvacultură sprijin tineri începători pescuit finanțare apel 2021-2027 lacul Bicaz». Au apărut programul național PAP (mmediu.ro), ghiduri PAP și știri naționale despre apeluri (economica.net, capital.ro); nimic cu Neamț în titlu. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ajutor propriu județului pentru pescari sau fermieri piscicoli începători.
+- Consultanță la succesiune — **looked for, not found**: 27.12.2026, județul Neamț: căutări «județul Neamț păstrăvărie acvacultură sprijin tineri începători pescuit finanțare apel 2021-2027 lacul Bicaz» și «Neamț păstrăvărie licență de acvacultură schimbare proprietar consultanță preluare fermă piscicolă succesiune». Au apărut legislație națională, pagini despre firme și știri despre tranzacții, niciun serviciu cu Neamț în titlu. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un serviciu sau o rețea din județ pentru cine preia sau predă o activitate.
 
 ### Județul Olt — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: 27.12.2026, județul Olt: căutare «Olt amenajare piscicolă lac de acumulare licență de acvacultură schimbare proprietar pescuit comercial consultanță preluare Slatina». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), rapoarte ABA Olt (olt.rowater.ro) și o știre profit.ro despre interzicerea pescuitului de noapte pe lacurile Oltului. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ordin sau formular propriu acestui județ pentru o licență nouă după schimbarea proprietarului.
+- Ordinul privind licența de acvacultură — **looked for, not found**: 27.12.2026, județul Olt: căutare «Olt amenajare piscicolă lac de acumulare licență de acvacultură schimbare proprietar pescuit comercial consultanță preluare Slatina». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org) și documente ale Administrației Bazinale de Apă Olt despre gestionarea apelor. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele o regulă județeană privind licența de acvacultură sau înscrierea în ROUA.
+- Sprijin pentru începători — **looked for, not found**: 27.12.2026, județul Olt: căutare «județul Olt pescuit Dunăre acvacultură sprijin pescari tineri începători finanțare apel 2021-2027». Au apărut programul național PAP (mmediu.ro), ghiduri PAP și știri naționale despre apeluri (economica.net, capital.ro), un document cjolt.ro (necitit) și o pagină europeană despre colaborarea pescarilor cu municipalitățile. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ajutor propriu județului pentru pescari sau fermieri piscicoli începători.
+- Consultanță la succesiune — **looked for, not found**: 27.12.2026, județul Olt: căutări «județul Olt pescuit Dunăre acvacultură sprijin pescari tineri începători finanțare apel 2021-2027» și «Olt amenajare piscicolă lac de acumulare licență de acvacultură schimbare proprietar pescuit comercial consultanță preluare Slatina». Au apărut legislație națională, programul PAP și documente despre ape, niciun serviciu de preluare cu Olt în titlu. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un serviciu sau o rețea din județ pentru cine preia sau predă o activitate.
+
 ### Județul Prahova — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: 27.12.2026, județul Prahova: căutare «Prahova iaz piscicol păstrăvărie licență de acvacultură schimbare proprietar consultanță preluare afacere Ploiești». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), pagini despre firme din Prahova (termene.ro, dnb.com) și un site de vânzare de afaceri (smergers.com). Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ordin sau formular propriu acestui județ pentru o licență nouă după schimbarea proprietarului.
+- Ordinul privind licența de acvacultură — **looked for, not found**: 27.12.2026, județul Prahova: căutare «Prahova iaz piscicol păstrăvărie licență de acvacultură schimbare proprietar consultanță preluare afacere Ploiești». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org) și pagini despre firme. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele o regulă județeană privind licența de acvacultură sau înscrierea în ROUA.
+- Sprijin pentru începători — **looked for, not found**: 27.12.2026, județul Prahova: căutare «județul Prahova acvacultură fermă piscicolă sprijin tineri începători pescuit finanțare apel 2021-2027». Au apărut programul național PAP (mmediu.ro), ghiduri PAP și știri naționale despre apeluri (economica.net, capital.ro); nimic cu Prahova în titlu. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ajutor propriu județului pentru pescari sau fermieri piscicoli începători.
+- Consultanță la succesiune — **looked for, not found**: 27.12.2026, județul Prahova: căutări «județul Prahova acvacultură fermă piscicolă sprijin tineri începători pescuit finanțare apel 2021-2027» și «Prahova iaz piscicol păstrăvărie licență de acvacultură schimbare proprietar consultanță preluare afacere Ploiești». Au apărut liste de firme de consultanță generală (dnb.com) și anunțuri comerciale, fără indicii că ar fi un serviciu public pentru preluarea fermelor piscicole. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un serviciu sau o rețea din județ pentru cine preia sau predă o activitate.
 
 ### Județul Sălaj — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: 27.12.2026, județul Sălaj: căutare «Sălaj Zalău iaz piscicol licență de acvacultură schimbare proprietar consultanță preluare succesiune pescuit». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), documente de la Apahida (Cluj) și o pagină infocontact.ro despre licența de acvacultură pentru bălți. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ordin sau formular propriu acestui județ pentru o licență nouă după schimbarea proprietarului.
+- Ordinul privind licența de acvacultură — **looked for, not found**: 27.12.2026, județul Sălaj: căutare «Sălaj Zalău iaz piscicol licență de acvacultură schimbare proprietar consultanță preluare succesiune pescuit». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), pagina infocontact.ro despre licență și un studiu de oportunitate cjsj.ro despre o concesionare (necitite). Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele o regulă județeană privind licența de acvacultură sau înscrierea în ROUA.
+- Sprijin pentru începători — **looked for, not found**: 27.12.2026, județul Sălaj: căutare «județul Sălaj acvacultură fermă piscicolă sprijin tineri începători pescuit finanțare apel 2021-2027». Au apărut programul național PAP (mmediu.ro), ghiduri PAP și știri naționale despre apeluri (economica.net, capital.ro), un articol ANOFM Sălaj despre tineri în general și o hotărâre a Consiliului Județean (cjsj.ro, necitită). Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ajutor propriu județului pentru pescari sau fermieri piscicoli începători.
+- Consultanță la succesiune — **looked for, not found**: 27.12.2026, județul Sălaj: căutări «județul Sălaj acvacultură fermă piscicolă sprijin tineri începători pescuit finanțare apel 2021-2027» și «Sălaj Zalău iaz piscicol licență de acvacultură schimbare proprietar consultanță preluare succesiune pescuit». Au apărut legislație națională, documente cjsj.ro despre concesionare și un material despre tineri, nimic în titlu despre preluarea unei ferme. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un serviciu sau o rețea din județ pentru cine preia sau predă o activitate.
+
 ### Județul Satu Mare — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: 27.12.2026, județul Satu Mare: căutare «Satu Mare fermă piscicolă Tisa Someș licență de acvacultură schimbare proprietar consultanță preluare succesiune». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), știri despre o investiție într-o firmă piscicolă și caiete de sarcini ale administrației de ape Someș-Tisa. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ordin sau formular propriu acestui județ pentru o licență nouă după schimbarea proprietarului.
+- Ordinul privind licența de acvacultură — **looked for, not found**: 27.12.2026, județul Satu Mare: căutare «Satu Mare fermă piscicolă Tisa Someș licență de acvacultură schimbare proprietar consultanță preluare succesiune». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), o pagină europeană despre cum se începe o activitate de acvacultură și anunțuri ted.europa.eu. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele o regulă județeană privind licența de acvacultură sau înscrierea în ROUA.
+- Sprijin pentru începători — **looked for, not found**: 27.12.2026, județul Satu Mare: căutare «județul Satu Mare acvacultură fermă piscicolă sprijin tineri începători pescuit finanțare apel 2021-2027». Au apărut programul național PAP (mmediu.ro), ghiduri PAP și știri naționale despre apeluri (economica.net, capital.ro); nimic cu Satu Mare în titlu. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ajutor propriu județului pentru pescari sau fermieri piscicoli începători.
+- Consultanță la succesiune — **looked for, not found**: 27.12.2026, județul Satu Mare: căutări «județul Satu Mare acvacultură fermă piscicolă sprijin tineri începători pescuit finanțare apel 2021-2027» și «Satu Mare fermă piscicolă Tisa Someș licență de acvacultură schimbare proprietar consultanță preluare succesiune». Au apărut pagini europene generale despre consultanță și începerea activității în acvacultură, fără indicii că ar ține de acest județ. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un serviciu sau o rețea din județ pentru cine preia sau predă o activitate.
 
 ### Județul Sibiu — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: 27.12.2026, județul Sibiu: căutare «Sibiu fermă piscicolă păstrăv licență de acvacultură schimbare proprietar consultanță preluare succesiune». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), anunțuri ted.europa.eu și articole despre o păstrăvărie de pe lacul Oașa. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ordin sau formular propriu acestui județ pentru o licență nouă după schimbarea proprietarului.
+- Ordinul privind licența de acvacultură — **looked for, not found**: 27.12.2026, județul Sibiu: căutare «Sibiu fermă piscicolă păstrăv licență de acvacultură schimbare proprietar consultanță preluare succesiune». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), anunțuri ted.europa.eu și articole despre ferme anume. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele o regulă județeană privind licența de acvacultură sau înscrierea în ROUA.
+- Sprijin pentru începători — **looked for, not found**: 27.12.2026, județul Sibiu: căutare «județul Sibiu păstrăvărie acvacultură sprijin tineri începători pescuit finanțare apel 2021-2027». Au apărut programul național PAP (mmediu.ro), ghiduri PAP și știri naționale despre apeluri (economica.net, capital.ro) și un document de pe comunaorlat.ro (necitit). Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ajutor propriu județului pentru pescari sau fermieri piscicoli începători.
+- Consultanță la succesiune — **looked for, not found**: 27.12.2026, județul Sibiu: căutări «județul Sibiu păstrăvărie acvacultură sprijin tineri începători pescuit finanțare apel 2021-2027» și «Sibiu fermă piscicolă păstrăv licență de acvacultură schimbare proprietar consultanță preluare succesiune». Au apărut legislație națională, știri despre ferme și programul PAP, niciun serviciu cu Sibiu în titlu. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un serviciu sau o rețea din județ pentru cine preia sau predă o activitate.
+
 ### Județul Suceava — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: 27.12.2026, județul Suceava: căutare «Suceava păstrăvărie licență de acvacultură schimbare proprietar consultanță preluare fermă piscicolă succesiune». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), anunțuri ted.europa.eu și pagini despre firme. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ordin sau formular propriu acestui județ pentru o licență nouă după schimbarea proprietarului.
+- Ordinul privind licența de acvacultură — **looked for, not found**: 27.12.2026, județul Suceava: căutare «Suceava păstrăvărie licență de acvacultură schimbare proprietar consultanță preluare fermă piscicolă succesiune». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), o pagină aquaculture.ec.europa.eu despre un centru de consultanță și anunțuri ted.europa.eu. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele o regulă județeană privind licența de acvacultură sau înscrierea în ROUA.
+- Sprijin pentru începători — **looked for, not found**: 27.12.2026, județul Suceava: căutare «județul Suceava păstrăvărie acvacultură sprijin tineri începători pescuit finanțare apel 2021-2027 Bucovina». Au apărut programul național PAP (mmediu.ro), ghiduri PAP și știri naționale despre apeluri (economica.net, capital.ro); nimic cu Suceava în titlu. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ajutor propriu județului pentru pescari sau fermieri piscicoli începători.
+- Consultanță la succesiune — **looked for, not found**: 27.12.2026, județul Suceava: căutări «județul Suceava păstrăvărie acvacultură sprijin tineri începători pescuit finanțare apel 2021-2027 Bucovina» și «Suceava păstrăvărie licență de acvacultură schimbare proprietar consultanță preluare fermă piscicolă succesiune». A apărut o pagină europeană despre un centru de consultanță în acvacultură, fără indicii în titlu că ar ține de Suceava. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un serviciu sau o rețea din județ pentru cine preia sau predă o activitate.
 
 ### Județul Teleorman — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: 27.12.2026, județul Teleorman: căutare «Teleorman amenajare piscicolă licență de acvacultură schimbare proprietar pescuit comercial consultanță preluare Zimnicea Turnu Măgurele». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), documente cjteleorman.ro și liste de firme (dnb.com). Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ordin sau formular propriu acestui județ pentru o licență nouă după schimbarea proprietarului.
+- Ordinul privind licența de acvacultură — **looked for, not found**: 27.12.2026, județul Teleorman: căutare «Teleorman amenajare piscicolă licență de acvacultură schimbare proprietar pescuit comercial consultanță preluare Zimnicea Turnu Măgurele». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), liste de firme și anunțuri ted.europa.eu. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele o regulă județeană privind licența de acvacultură sau înscrierea în ROUA.
+- Sprijin pentru începători — **looked for, not found**: 27.12.2026, județul Teleorman: căutare «județul Teleorman pescuit Dunăre acvacultură sprijin pescari tineri începători finanțare apel 2021-2027». Au apărut programul național PAP (mmediu.ro), ghiduri PAP și știri naționale despre apeluri (economica.net, capital.ro), strategia de dezvoltare și materiale cjteleorman.ro (necitite). Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ajutor propriu județului pentru pescari sau fermieri piscicoli începători.
+- Consultanță la succesiune — **looked for, not found**: 27.12.2026, județul Teleorman: căutări «județul Teleorman pescuit Dunăre acvacultură sprijin pescari tineri începători finanțare apel 2021-2027» și «Teleorman amenajare piscicolă licență de acvacultură schimbare proprietar pescuit comercial consultanță preluare Zimnicea Turnu Măgurele». Au apărut strategia județeană și materiale cjteleorman.ro (necitite), liste de firme și programul PAP. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un serviciu sau o rețea din județ pentru cine preia sau predă o activitate.
+
 ### Județul Timiș — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: 27.12.2026, județul Timiș: căutare «Timiș Timișoara fermă piscicolă licență de acvacultură schimbare proprietar consultanță preluare succesiune pescuit». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org) și documente cjtimis.ro și aquatim.ro fără legătură în titlu cu pescuitul. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ordin sau formular propriu acestui județ pentru o licență nouă după schimbarea proprietarului.
+- Ordinul privind licența de acvacultură — **looked for, not found**: 27.12.2026, județul Timiș: căutare «Timiș Timișoara fermă piscicolă licență de acvacultură schimbare proprietar consultanță preluare succesiune pescuit». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), o pagină europeană despre începerea unei activități de acvacultură și pagini despre firme. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele o regulă județeană privind licența de acvacultură sau înscrierea în ROUA.
+- Sprijin pentru începători — **looked for, not found**: 27.12.2026, județul Timiș: căutare «județul Timiș acvacultură fermă piscicolă sprijin tineri începători pescuit finanțare apel 2021-2027». Au apărut programul național PAP (mmediu.ro), ghiduri PAP și știri naționale despre apeluri (economica.net, capital.ro), strategia de tineret a Consiliului Județean și un anunț ANOFM Timiș (necitite). Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ajutor propriu județului pentru pescari sau fermieri piscicoli începători.
+- Consultanță la succesiune — **looked for, not found**: 27.12.2026, județul Timiș: căutări «județul Timiș acvacultură fermă piscicolă sprijin tineri începători pescuit finanțare apel 2021-2027» și «Timiș Timișoara fermă piscicolă licență de acvacultură schimbare proprietar consultanță preluare succesiune pescuit». A apărut o pagină europeană despre un centru de consultanță în acvacultură și legislație națională, nimic cu Timiș în titlu. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un serviciu sau o rețea din județ pentru cine preia sau predă o activitate.
 
 ### Județul Tulcea — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: 27.12.2026, județul Tulcea: căutare «Tulcea Delta Dunării pescar comercial autorizație navă schimbare proprietar licență fermă piscicolă consultanță preluare». Au apărut legislație, articole despre autorizațiile pescarilor din Deltă (adevarul.ro, digi24.ro, doar titluri) și un comunicat ARBDD, citit: privește nominalizarea punctelor de debarcare și a centrelor de primă vânzare pentru 2025. Nu s-a găsit un ordin sau formular pentru o licență nouă după schimbarea proprietarului.
+- Ordinul privind licența de acvacultură — **looked for, not found**: 27.12.2026, județul Tulcea: căutare «Tulcea Delta Dunării pescar comercial autorizație navă schimbare proprietar licență fermă piscicolă consultanță preluare». Au apărut legislație națională și un reportaj agerpres.ro despre declinul pisciculturii din Deltă (doar titlu). Nu s-a găsit în cele văzute o regulă a județului sau a Deltei privind licența de acvacultură sau ROUA.
+- Sprijin pentru începători — **looked for, not found**: 27.12.2026, județul Tulcea: căutări «tulcea finanțări europene puncte de debarcare adăposturi pescărești 2026 pescari tineri sprijin ITI Delta Dunării» și «FLAG Delta Dunării Tulcea măsură pescari tineri afacere nouă apel strategie pescărească». Citite: agerpres.ro 2023 despre FLAG Delta Dunării și agerpres.ro 28.01.2026 despre apeluri PAP pentru puncte de debarcare și adăposturi (autorități publice și IMM-uri). Niciunul dintre articole nu menționează un ajutor pentru pescari sau fermieri începători. Ghidurile și strategiile FLAG nu au fost citite.
+- Consultanță la succesiune — **looked for, not found**: 27.12.2026, județul Tulcea: căutări «tulcea finanțări europene puncte de debarcare adăposturi pescărești 2026 pescari tineri sprijin ITI Delta Dunării», «Tulcea Delta Dunării pescar comercial autorizație navă schimbare proprietar licență fermă piscicolă consultanță preluare» și «FLAG Delta Dunării Tulcea măsură pescari tineri afacere nouă apel strategie pescărească». Au apărut anunțuri ANOFM Tulcea (proiectul STEA, consiliere profesională, doar titlu) și articole despre ITI Delta Dunării; articolele agerpres.ro citite nu descriu consultanță la preluarea unei activități. Nu s-a găsit o rețea pentru cine preia sau predă.
+
 ### Județul Vâlcea — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: 27.12.2026, județul Vâlcea: căutare «Vâlcea fermă piscicolă păstrăv licență de acvacultură schimbare proprietar consultanță preluare succesiune». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), anunțuri ted.europa.eu și articole despre păstrăvării din alte locuri. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ordin sau formular propriu acestui județ pentru o licență nouă după schimbarea proprietarului.
+- Ordinul privind licența de acvacultură — **looked for, not found**: 27.12.2026, județul Vâlcea: căutare «Vâlcea fermă piscicolă păstrăv licență de acvacultură schimbare proprietar consultanță preluare succesiune». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), anunțuri ted.europa.eu și știri despre ferme anume. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele o regulă județeană privind licența de acvacultură sau înscrierea în ROUA.
+- Sprijin pentru începători — **looked for, not found**: 27.12.2026, județul Vâlcea: căutare «județul Vâlcea păstrăvărie acvacultură sprijin tineri începători pescuit finanțare apel 2021-2027 Olt». Au apărut programul național PAP (mmediu.ro), ghiduri PAP și știri naționale despre apeluri (economica.net, capital.ro) și un comunicat ANOFM Vâlcea (necitit). Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ajutor propriu județului pentru pescari sau fermieri piscicoli începători.
+- Consultanță la succesiune — **looked for, not found**: 27.12.2026, județul Vâlcea: căutări «județul Vâlcea păstrăvărie acvacultură sprijin tineri începători pescuit finanțare apel 2021-2027 Olt» și «Vâlcea fermă piscicolă păstrăv licență de acvacultură schimbare proprietar consultanță preluare succesiune». Au apărut legislație națională, anunțuri de achiziții și programul PAP, niciun serviciu cu Vâlcea în titlu. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un serviciu sau o rețea din județ pentru cine preia sau predă o activitate.
 
 ### Județul Vaslui — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: La 27.12.2026 am căutat „Județul Vaslui acvacultură fermă piscicolă licență titular nou pescuit comercial Prut consultanță preluare 2026”. Am văzut doar rezultatele căutării: bzi.ro (licitație de lacuri pentru piscicultură în Iași și Vaslui), anunțuri TED, termene.ro și acte naționale sau străine. Nu am găsit un ordin sau formular propriu pentru județul Vaslui privind noua licență de pescuit sau cotele după schimbarea proprietarului.
+- Ordinul privind licența de acvacultură — **looked for, not found**: La 27.12.2026 am căutat „Județul Vaslui acvacultură fermă piscicolă licență titular nou pescuit comercial Prut consultanță preluare 2026”. Am văzut doar rezultatele căutării: bzi.ro (licitație de lacuri pentru piscicultură în Iași și Vaslui), anunțuri TED, termene.ro și acte naționale sau străine. Nu am găsit un ordin sau o procedură proprie pentru județul Vaslui privind înscrierea în ROUA sau o nouă licență de acvacultură.
+- Sprijin pentru începători — **looked for, not found**: La 27.12.2026 am căutat „Județul Vaslui FLAG grup de acțiune locală pescăresc sprijin pescari noi acvacultură apel finanțare” și liste FLAG 2021-2027 pentru Vrancea/Vaslui. Nu am găsit un FLAG despre care să se spună că acoperă județul Vaslui, nici un ajutor județean pentru pescari sau fermieri noi. Am citit un articol foodbiz.ro (04.07.2025) despre apelul național FLAG, fără județe numite. Lista FLAG de pe ampeste.ro nu a putut fi citită. Aceasta nu dovedește că nu există.
+- Consultanță la succesiune — **looked for, not found**: La 27.12.2026 am căutat „Județul Vaslui acvacultură fermă piscicolă licență titular nou pescuit comercial Prut consultanță preluare 2026” și „Județul Vaslui FLAG grup de acțiune locală pescăresc sprijin pescari noi acvacultură apel finanțare”. Rezultate văzute: bzi.ro (licitație de lacuri pentru piscicultură în Iași și Vaslui), anunțuri TED, termene.ro și acte naționale sau străine; pagini despre programul PAP și FLAG-uri din alte zone. Nu am găsit o consultanță sau o rețea în județul Vaslui pentru cine preia sau predă o fermă ori o navă. Aceasta nu dovedește că nu există.
+
 ### Județul Vrancea — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: La 27.12.2026 am căutat „Județul Vrancea acvacultură fermă piscicolă licență titular nou pescuit comercial consultanță preluare 2026”. Am văzut doar rezultatele căutării: termene.ro (firme), agerpres.ro, anunțuri TED și proiecte de acte pe senat.ro, cdep.ro, faolex.fao.org. Nu am găsit un ordin sau formular propriu pentru județul Vrancea privind noua licență de pescuit sau cotele după schimbarea proprietarului.
+- Ordinul privind licența de acvacultură — **looked for, not found**: La 27.12.2026 am căutat „Județul Vrancea acvacultură fermă piscicolă licență titular nou pescuit comercial consultanță preluare 2026”. Am văzut doar rezultatele căutării: termene.ro (firme), agerpres.ro, anunțuri TED și proiecte de acte pe senat.ro, cdep.ro, faolex.fao.org. Nu am găsit un ordin sau o procedură proprie pentru județul Vrancea privind înscrierea în ROUA sau o nouă licență de acvacultură.
+- Sprijin pentru începători — **looked for, not found**: La 27.12.2026 am căutat „Județul Vrancea FLAG grup de acțiune locală pescăresc sprijin pescari noi acvacultură apel finanțare” și liste FLAG 2021-2027 pentru Vrancea/Vaslui. Nu am găsit un FLAG despre care să se spună că acoperă județul Vrancea, nici un ajutor județean pentru pescari sau fermieri noi. Am citit un articol foodbiz.ro (04.07.2025) despre apelul național FLAG, fără județe numite, și o fișă de acțiune flagdunareadesud.ro, care nu numește județul Vrancea. Lista FLAG de pe ampeste.ro nu a putut fi citită. Aceasta nu dovedește că nu există.
+- Consultanță la succesiune — **looked for, not found**: La 27.12.2026 am căutat „Județul Vrancea acvacultură fermă piscicolă licență titular nou pescuit comercial consultanță preluare 2026” și „Județul Vrancea FLAG grup de acțiune locală pescăresc sprijin pescari noi acvacultură apel finanțare”. Rezultate văzute: termene.ro (firme), agerpres.ro, anunțuri TED și proiecte de acte pe senat.ro, cdep.ro, faolex.fao.org; pagini despre programul PAP și FLAG-uri din alte zone. Nu am găsit o consultanță sau o rețea în județul Vrancea pentru cine preia sau predă o fermă ori o navă. Aceasta nu dovedește că nu există.
 
 ### Jugovzhodna Slovenija — region
 
@@ -1932,6 +2701,12 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Kvotu nodošana — **looked for, not found**: 2026-12-27 meklēts: „Ķekavas novads zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem "Jūras Zeme" zivsaimniecība projektu konkurss”. Rezultātos redzami likumi.lv un vestnesis.lv pašvaldības konkursu nolikumi un lad.gov.lv dokumenti; Ķekavas novadam paredzēta kvotu nodošanas kārtība rezultātu nosaukumos un saitēs nav pamanīta. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.
+- Atbalsts iesācējiem — **looked for, not found**: 2026-12-27 meklēts „Ķekavas novads zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem "Jūras Zeme" zivsaimniecība projektu konkurss” un „Ķekavas novads zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (likumi.lv un vestnesis.lv pašvaldības konkursu nolikumi un lad.gov.lv dokumenti; ted.europa.eu iepirkumi, lvportals.lv ziņas, kekava.lv un zm.gov.lv dokumenti) Ķekavas novadam paredzēts uzsaukums pirmajam kuģim vai jaunajiem zvejniekiem nav pamanīts. Apskatīti tikai nosaukumi un saites; dokumentu saturs nav lasīts.
+- Konsultācijas pārņemšanā — **looked for, not found**: 2026-12-27 meklēts: „Ķekavas novads zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (ted.europa.eu iepirkumi, lvportals.lv ziņas, kekava.lv un zm.gov.lv dokumenti) Ķekavas novadam paredzētas konsultācijas vai tīkls tiem, kas pārņem vai nodod zvejas vai akvakultūras uzņēmumu, nav pamanīts. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.
+
 ### Kelmės rajono savivaldybė — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -1960,6 +2735,13 @@ Still open:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Fishing vessel or business transfer — **looked for, not found**: Searched on 2026-12-27: "County Kildare fish farm business transfer licence succession aquaculture". Results showed the gov.ie land-based licence collection, individual applications in Kilkenny and Offaly, Northern Ireland (DAERA, gov.uk) licensing pages. None of the results seen was a Kildare procedure or service for transferring a fishing vessel or fishing business. Search results only; the county pages were not opened.
+- Aquaculture business transfer — **looked for, not found**: Searched on 2026-12-27: "County Kildare fish farm business transfer licence succession aquaculture". For aquaculture the results showed national pages and applications in other counties. No Kildare procedure or advice service for taking over an aquaculture business was seen. Search results only for county pages; they were not opened.
+- New entrant and investment support — **looked for, not found**: Searched on 2026-12-27: "Kildare commercial inland fishing new entrant aquaculture grant training advisory 2026". Results showed Inland Fisheries Ireland funding calls (river habitat, angling), the Department's Young Fisher Scheme and other national EMFAF releases. The Department's FLAG launch release (page read) names the seven FLAG areas and Kildare is not among the counties listed. No Kildare call for new entrants or investment was seen.
+- Professional inland fishing and training — **looked for, not found**: Searched on 2026-12-27: "Kildare commercial inland fishing new entrant aquaculture grant training advisory 2026" and the 2026 commercial salmon rules. Bye-law No. 1027 of 2026 on draft and snap nets (PDF read) permits draft netting only on rivers in the Cork, Kerry, Ballinakill, Sligo and Letterkenny districts, none identified with Kildare. BIM's aquaculture training page (read) names colleges in Cork and Donegal only. No Kildare professional inland fishing right, training or advisory service was seen; national mobile training was not checked county by county.
+
 Still open:
 
 - Kildare County Council – Planning — Generic planning search hit; original page retrieval failed. No sector-specific measure verified; national aquaculture licensing and conditional local permissions remain the starting point. Verify exact host reuse terms and qualifying browser reading before admission.
@@ -1967,6 +2749,13 @@ Still open:
 ### Kilkenny — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Fishing vessel or business transfer — **looked for, not found**: Searched on 2026-12-27: "County Kilkenny trout farm or fishing business transfer licence succession aquaculture". Results showed gov.ie renewal applications of a Thomastown trout farm, a Local Enterprise case study title and overseas transfer forms. None of the results seen was a Kilkenny procedure or service for transferring a fishing vessel or fishing business. Search results only; the county pages were not opened.
+- Aquaculture business transfer — **looked for, not found**: Searched on 2026-12-27: "County Kilkenny trout farm or fishing business transfer licence succession aquaculture". For aquaculture the results showed individual renewal applications and no general transfer procedure. No Kilkenny procedure or advice service for taking over an aquaculture business was seen. Search results only for county pages; they were not opened.
+- New entrant and investment support — **looked for, not found**: Searched on 2026-12-27: "Kilkenny commercial salmon snap net licence aquaculture grant new entrant training Nore Barrow 2026". Results showed Inland Fisheries Ireland notices, the 2026 salmon bye-law and project grants. The Department's FLAG launch release (page read) names the seven FLAG areas and Kilkenny is not among the counties listed. No Kilkenny call for new entrants or investment was seen.
+- Professional inland fishing and training — **looked for, not found**: Searched on 2026-12-27: "Kilkenny commercial salmon snap net licence aquaculture grant new entrant training Nore Barrow 2026" and the 2026 commercial salmon rules. Bye-law No. 1027 of 2026 on draft and snap nets (PDF read) permits draft netting only on rivers in the Cork, Kerry, Ballinakill, Sligo and Letterkenny districts, none identified with Kilkenny. BIM's aquaculture training page (read) names colleges in Cork and Donegal only. No Kilkenny professional inland fishing right, training or advisory service was seen; national mobile training was not checked county by county.
 
 Still open:
 
@@ -1984,6 +2773,12 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Öröklés — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Komárom-Esztergom halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási haszonbérlet öröklés”. A találatok: országos jogszabályok, egy cikk a tatai halászatról és földárverési hirdetmény. A haszonbérlet vagy engedély jogosultjának halálára vonatkozó, Komárom-Esztergom területéhez kötött szabályt vagy útmutatót nem azonosítottunk. Csak a találati listát néztük, az oldalakat ehhez a régióhoz nem olvastuk.
+- Haltermelő telep átvétele — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Komárom-Esztergom halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási haszonbérlet öröklés”. A találatok: országos jogszabályok, egy cikk a tatai halászatról és földárverési hirdetmény. Haltermelő telep átvételére (vízjogi engedély, regisztráció átruházása) szóló, Komárom-Esztergom területéhez kötött eljárási útmutatót nem azonosítottunk; az országos szabályokat az országos kutatás kezeli. Csak a találati listát néztük, az oldalakat nem olvastuk.
+- Képzés — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Komárom-Esztergom halgazdálkodási szakképzés haltenyésztő tanfolyam Tata halgazdaság 2026”. A találatok: a vármegyei jóváhagyott képzési irányok 2026 dokumentuma (nem olvastuk), cégkatalógus-oldalak és más megyék képzései. Komárom-Esztergom területén halgazdálkodási szakképzést nem azonosítottunk; ez nem jelenti, hogy nincs.
+
 ### Koprivničko-križevačka županija — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -1999,6 +2794,12 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 ### Kraj Vysočina — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Dědění — **looked for, not found**: 27.12.2026 hledáno: „Kraj Vysočina rybníkář dědění rybníka povolení rybářského práva registrace chovu ryb veterinární správa Vysočina“. Ve výsledcích (portal.gov.cz, mze.gov.cz, sbirkapp.gov.cz a další) nebylo nalezeno pravidlo pro dědění či převod povolení specifické pro území Kraj Vysočina. Stránky k dědění nebyly otevřeny, posouzeny jen výsledky hledání. Celostátní pravidla se posuzují v národním zadání.
+- Veterinární registrace — **looked for, not found**: 27.12.2026 hledáno: „Kraj Vysočina rybníkář dědění rybníka povolení rybářského práva registrace chovu ryb veterinární správa Vysočina“. Výsledky nepřinesly zvláštní postup registrace chovu ryb ani jejího převodu pro území Kraj Vysočina; objevily se nanejvýš celostátní služby na portal.gov.cz. Posouzeny jen výsledky hledání, stránky veterinární správy nebyly čteny.
+- Vzdělávání — **looked for, not found**: 27.12.2026 hledáno: „Kraj Vysočina rybářství odborné vzdělávání rybníkářů kurz střední škola obor rybář“. Ve výsledcích (nsp.cz, narodnikvalifikace.cz, edu.cz a další) nebyla nalezena odborná nabídka pro rybníkáře na území Kraj Vysočina. Přečtena brožura středních škol Kraje Vysočina na extranet.kr-vysocina.cz: obor Rybář ani Rybářství v ní uveden není (brožura nepokrývá kurzy mimo tyto školy). Nejde o úplný soupis škol a kurzů.
 
 ### Královéhradecký kraj — region
 
@@ -2016,6 +2817,12 @@ Considered and left out — 1 lead:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Kvotu nodošana — **looked for, not found**: 2026-12-27 meklēts: „Krāslavas novads zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem zivsaimniecības rīcības grupa projektu konkurss”. Rezultātos redzami lad.gov.lv un zm.gov.lv dokumenti; Krāslavas novadam paredzēta kvotu nodošanas kārtība rezultātu nosaukumos un saitēs nav pamanīta. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.
+- Atbalsts iesācējiem — **looked for, not found**: 2026-12-27 meklēts „Krāslavas novads zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem zivsaimniecības rīcības grupa projektu konkurss” un „Krāslavas novads zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (lad.gov.lv un zm.gov.lv dokumenti; lad.gov.lv, kraslava.lv un zm.gov.lv dokumenti, lvportals.lv ziņas un ted.europa.eu iepirkumi) Krāslavas novadam paredzēts uzsaukums pirmajam kuģim vai jaunajiem zvejniekiem nav pamanīts. Apskatīti tikai nosaukumi un saites; dokumentu saturs nav lasīts.
+- Konsultācijas pārņemšanā — **looked for, not found**: 2026-12-27 meklēts: „Krāslavas novads zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (lad.gov.lv, kraslava.lv un zm.gov.lv dokumenti, lvportals.lv ziņas un ted.europa.eu iepirkumi) Krāslavas novadam paredzētas konsultācijas vai tīkls tiem, kas pārņem vai nodod zvejas vai akvakultūras uzņēmumu, nav pamanīts. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.
+
 ### Kretingos rajono savivaldybė — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -2024,9 +2831,23 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Byte av innehavare eller ägare — **looked for, not found**: 2026-12-27: sökningar «Kronobergs län insjöfiske yrkesfiske generationsskifte startstöd fiskodling rådgivning Leader 2026» / «Kronoberg utbildning yrkesfiske vattenbruk fiskodling tillstånd överlåtelse länsstyrelsen Kronoberg». Träffar bl.a. från lansstyrelsen.se, jordbruksverket.se och regeringen.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte byte av ägare eller licensinnehavare. Ingen länsspecifik regel eller blankett för överlåtelse sågs; de nationella reglerna finns i den nationella kartläggningen.
+- Startstöd för nya i yrket — **looked for, not found**: 2026-12-27: sökningar «Kronobergs län insjöfiske yrkesfiske generationsskifte startstöd fiskodling rådgivning Leader 2026» / «Kronoberg utbildning yrkesfiske vattenbruk fiskodling tillstånd överlåtelse länsstyrelsen Kronoberg». Träffar bl.a. från lansstyrelsen.se, jordbruksverket.se och regeringen.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte stöd riktat till nya yrkesfiskare. Det enda startstödet där är det nationella för vattenbruk hos Jordbruksverket, som redan finns i den nationella kartläggningen. Inget länseget eller Leader-baserat startstöd för fiske eller vattenbruk sågs.
+- Yrkesutbildning — **looked for, not found**: 2026-12-27: sökningar «Kronobergs län insjöfiske yrkesfiske generationsskifte startstöd fiskodling rådgivning Leader 2026» / «Kronoberg utbildning yrkesfiske vattenbruk fiskodling tillstånd överlåtelse länsstyrelsen Kronoberg». Träffar bl.a. från lansstyrelsen.se, jordbruksverket.se och regeringen.se; av dem sågs titlar och adresser. Länsstyrelsens fiskerinäringssida lästes och anger ingen utbildning i länet. Ingen yrkesutbildning i yrkesfiske eller vattenbruk med plats i länet sågs.
+- Rådgivning vid generationsskifte — **looked for, not found**: 2026-12-27: sökningar «Kronobergs län insjöfiske yrkesfiske generationsskifte startstöd fiskodling rådgivning Leader 2026» / «Kronoberg utbildning yrkesfiske vattenbruk fiskodling tillstånd överlåtelse länsstyrelsen Kronoberg». Träffar bl.a. från lansstyrelsen.se, jordbruksverket.se och regeringen.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte generationsskifte eller rådgivning om det. Ingen rådgivning eller nätverk för ägar- eller generationsskifte i fiske eller vattenbruk i länet sågs.
+
 ### Kujawsko-pomorskie — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Pierwszy zakup jednostki połowowej przez młodego rybaka — **looked for, not found**: Wyszukiwanie z 27.12.2026: hasła o województwie kujawsko-pomorskim, młodym rybaku i zakupie statku lub łodzi. Widziano tylko tytuły wyników (gov.pl, ELI i inne), stron nie czytano; nie znaleziono regionalnego wsparcia pierwszego zakupu jednostki.
+- Przeniesienie uprawnień rybackich i zezwoleń — **looked for, not found**: Wyszukiwanie z 27.12.2026: hasła o województwie kujawsko-pomorskim, obwodzie rybackim i przeniesieniu zezwoleń. Zanotowana wcześniej strona RZGW o obwodach rybackich nie była dziś czytana. Widziano tylko tytuły wyników; nie znaleziono procedury przeniesienia uprawnień właściwej dla tego województwa.
+- Przejęcie gospodarstwa akwakultury i pozwoleń — **looked for, not found**: Wyszukiwanie z 27.12.2026: hasła o województwie kujawsko-pomorskim, akwakulturze, przejęciu gospodarstwa rybackiego i pozwoleniach. Widziano tylko tytuły wyników; nie znaleziono regionalnej procedury ani usługi przejęcia gospodarstwa.
+- Doradztwo oraz szkolenia dla osób rozpoczynających działalność — **looked for, not found**: Wyszukiwanie z 27.12.2026: hasła o województwie kujawsko-pomorskim, doradztwie i szkoleniach rybackich. Przeczytano dokument WUP Toruń, według którego kwalifikacji technika rybactwa śródlądowego nie można zdobyć w województwie; doradztwa dla nowych gospodarzy w wynikach (tytuły) nie znaleziono. Nie znaleziono regionalnej oferty dla osób rozpoczynających działalność.
 
 Still open:
 
@@ -2035,6 +2856,12 @@ Still open:
 ### Kuldīgas novads — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Kvotu nodošana — **looked for, not found**: 2026-12-27 meklēts: „Kuldīgas novads zveja tiesību noma nodošana jaunie zvejnieki konsultācijas uzņēmuma pārņemšana akvakultūra”. Rezultātos likumi.lv un vestnesis.lv akti (tostarp licencētās makšķerēšanas nolikums), tukums.lv un lvportals.lv lapas; novadam paredzēta kvotu nodošanas kārtība rezultātu nosaukumos nav pamanīta. Apskatīti tikai meklēšanas rezultāti.
+- Konsultācijas pārņemšanā — **looked for, not found**: 2026-12-27 meklēts „Kuldīgas novads zveja tiesību noma nodošana jaunie zvejnieki konsultācijas uzņēmuma pārņemšana akvakultūra” un „Kuldīgas novada vietējā rīcības grupa zivsaimniecības pasākums Jūrkalne Gudenieki EJZAF stratēģija 2023-2027 "Darīsim paši"”. Izlasīta biedrības „Darīsim paši!” stratēģija (automātisks kopsavilkums): zvejas uzņēmumu pārņemšanas konsultācijas vai tīkls tajā nav minēts.
+- Atbalsts iesācējiem — **looked for, not found**: 2026-12-27 meklēts „Kuldīgas novads zivsaimniecība atbalsts piekrastes zvejniekiem uzņēmējdarbības uzsākšana vietējā rīcības grupa Gudenieku pagasts”, „Kuldīgas novads zveja tiesību noma nodošana jaunie zvejnieki konsultācijas uzņēmuma pārņemšana akvakultūra” un „Kuldīgas novada vietējā rīcības grupa zivsaimniecības pasākums Jūrkalne Gudenieki EJZAF stratēģija 2023-2027 "Darīsim paši"”. Izlasītajā biedrības „Darīsim paši!” stratēģijā (automātisks kopsavilkums) nav zivsaimniecības fonda daļas vai atbalsta jaunajiem zvejniekiem; lad.gov.lv rezultātu saites bez nosaukumiem nav lasītas.
 
 ### Kupiškio rajono savivaldybė — region
 
@@ -2052,37 +2879,91 @@ Still open:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «L-Għarb Għawdex sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Gharb Gozo fishermen young fishers first vessel grant fishing licence succession advice». Dehru, fost l-oħrajn, dokumenti ta’ gozo.gov.mt dwar liċenzji u testijiet, minuti tar-Reġjun Għawdex u, bit-tieni tfittxija, fil-biċċa l-kbira skemi ta’ pajjiżi oħra. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal L-Għarb dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.
+- Għajnuna għal min jibda — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «L-Għarb Għawdex sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Gharb Gozo fishermen young fishers first vessel grant fishing licence succession advice». Dehru, fost l-oħrajn, dokumenti ta’ gozo.gov.mt dwar liċenzji u testijiet, minuti tar-Reġjun Għawdex u, bit-tieni tfittxija, fil-biċċa l-kbira skemi ta’ pajjiżi oħra. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda sejħa speċifika għal L-Għarb, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «L-Għarb Għawdex sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Gharb Gozo fishermen young fishers first vessel grant fishing licence succession advice». Dehru, fost l-oħrajn, dokumenti ta’ gozo.gov.mt dwar liċenzji u testijiet, minuti tar-Reġjun Għawdex u, bit-tieni tfittxija, fil-biċċa l-kbira skemi ta’ pajjiżi oħra. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda paġna ta’ servizz ta’ parir jew netwerk speċifiku għal L-Għarb għal min jieħu f’idejh jew jgħaddi attività tas-sajd.
+
 ### L-Għasri — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «L-Għasri Wied il-Għasri sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir» u «Ghasri Gozo fishermen young fishers grant fishing licence inheritance advice network». Dehru, fost l-oħrajn, minuti ta’ ghasrilc.gov.mt, l-Istrateġija Nazzjonali 2026–2036 u artikli nazzjonali jew internazzjonali dwar is-sajd. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal L-Għasri dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.
+- Għajnuna għal min jibda — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «L-Għasri Wied il-Għasri sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir» u «Ghasri Gozo fishermen young fishers grant fishing licence inheritance advice network». Dehru, fost l-oħrajn, minuti ta’ ghasrilc.gov.mt, l-Istrateġija Nazzjonali 2026–2036 u artikli nazzjonali jew internazzjonali dwar is-sajd. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda sejħa speċifika għal L-Għasri, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «L-Għasri Wied il-Għasri sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir» u «Ghasri Gozo fishermen young fishers grant fishing licence inheritance advice network». Dehru, fost l-oħrajn, minuti ta’ ghasrilc.gov.mt, l-Istrateġija Nazzjonali 2026–2036 u artikli nazzjonali jew internazzjonali dwar is-sajd. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda paġna ta’ servizz ta’ parir jew netwerk speċifiku għal L-Għasri għal min jieħu f’idejh jew jgħaddi attività tas-sajd.
 
 ### L-Iklin — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «L-Iklin sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Iklin fishermen young fishers first vessel grant fishing licence succession advice Malta». Dehru dokument wieħed ta’ iklinlc.gov.mt (seduta tal-2022), dokumenti nazzjonali u tal-UE dwar is-sajd u artikli nazzjonali. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal L-Iklin dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.
+- Għajnuna għal min jibda — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «L-Iklin sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Iklin fishermen young fishers first vessel grant fishing licence succession advice Malta». Dehru dokument wieħed ta’ iklinlc.gov.mt (seduta tal-2022), dokumenti nazzjonali u tal-UE dwar is-sajd u artikli nazzjonali. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda sejħa speċifika għal L-Iklin, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «L-Iklin sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Iklin fishermen young fishers first vessel grant fishing licence succession advice Malta». Dehru dokument wieħed ta’ iklinlc.gov.mt (seduta tal-2022), dokumenti nazzjonali u tal-UE dwar is-sajd u artikli nazzjonali. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda paġna ta’ servizz ta’ parir jew netwerk speċifiku għal L-Iklin għal min jieħu f’idejh jew jgħaddi attività tas-sajd.
+
 ### L-Imdina — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «L-Imdina sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Mdina Malta fishermen young fishers grant fishing licence succession advice». Dehru l-Istrateġija Nazzjonali 2026–2036, liġijiet, dokumenti tal-baġit, artikli nazzjonali u internazzjonali u paġna ta’ dfa.gov.mt; l-ebda sit tal-Kunsill Lokali tal-Imdina. Intwerew it-titli u l-links; il-paġni dwar din il-lokalità ma nqrawx. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal L-Imdina dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.
+- Għajnuna għal min jibda — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «L-Imdina sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Mdina Malta fishermen young fishers grant fishing licence succession advice». Dehru l-Istrateġija Nazzjonali 2026–2036, liġijiet, dokumenti tal-baġit, artikli nazzjonali u internazzjonali u paġna ta’ dfa.gov.mt; l-ebda sit tal-Kunsill Lokali tal-Imdina. Intwerew it-titli u l-links; il-paġni dwar din il-lokalità ma nqrawx. Fir-riżultati ma dehret l-ebda sejħa speċifika għal L-Imdina, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «L-Imdina sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Mdina Malta fishermen young fishers grant fishing licence succession advice». Dehru l-Istrateġija Nazzjonali 2026–2036, liġijiet, dokumenti tal-baġit, artikli nazzjonali u internazzjonali u paġna ta’ dfa.gov.mt; l-ebda sit tal-Kunsill Lokali tal-Imdina. Intwerew it-titli u l-links; il-paġni dwar din il-lokalità ma nqrawx. Fir-riżultati ma dehret l-ebda paġna ta’ servizz ta’ parir jew netwerk speċifiku għal L-Imdina għal min jieħu f’idejh jew jgħaddi attività tas-sajd.
 
 ### L-Imġarr — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «L-Imġarr Ġnejna sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Mgarr Gnejna fishermen young fishers first vessel grant fishing licence succession advice». Dehru, fost l-oħrajn, artiklu dwar xogħlijiet fil-port tal-Ġnejna, il-linji gwida tal-Fond tal-Akkwakultura, dokumenti nazzjonali u skemi ta’ pajjiżi oħra. Il-linji gwida tal-Fond inqraw: l-applikanti huma entitajiet pubbliċi, studenti u organizzazzjonijiet volontarji, u ma jsemmux lokalitajiet. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal L-Imġarr dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.
+- Għajnuna għal min jibda — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «L-Imġarr Ġnejna sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Mgarr Gnejna fishermen young fishers first vessel grant fishing licence succession advice». Dehru, fost l-oħrajn, artiklu dwar xogħlijiet fil-port tal-Ġnejna, il-linji gwida tal-Fond tal-Akkwakultura, dokumenti nazzjonali u skemi ta’ pajjiżi oħra. Il-linji gwida tal-Fond inqraw: l-applikanti huma entitajiet pubbliċi, studenti u organizzazzjonijiet volontarji, u ma jsemmux lokalitajiet. Fir-riżultati ma dehret l-ebda sejħa speċifika għal L-Imġarr, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «L-Imġarr Ġnejna sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Mgarr Gnejna fishermen young fishers first vessel grant fishing licence succession advice». Dehru, fost l-oħrajn, artiklu dwar xogħlijiet fil-port tal-Ġnejna, il-linji gwida tal-Fond tal-Akkwakultura, dokumenti nazzjonali u skemi ta’ pajjiżi oħra. Il-linji gwida tal-Fond inqraw: l-applikanti huma entitajiet pubbliċi, studenti u organizzazzjonijiet volontarji, u ma jsemmux lokalitajiet. Fir-riżultati ma dehret l-ebda paġna ta’ servizz ta’ parir jew netwerk speċifiku għal L-Imġarr għal min jieħu f’idejh jew jgħaddi attività tas-sajd.
+
 ### L-Imqabba — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «L-Imqabba sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Mqabba fishermen young fishers grant fishing licence succession advice Malta». Dehru dokumenti nazzjonali u tal-UE dwar is-sajd, il-linji gwida tal-Fond tal-Akkwakultura u artikli nazzjonali; l-ebda sit tal-Kunsill Lokali tal-Imqabba. Intwerew it-titli u l-links; il-paġni dwar din il-lokalità ma nqrawx. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal L-Imqabba dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.
+- Għajnuna għal min jibda — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «L-Imqabba sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Mqabba fishermen young fishers grant fishing licence succession advice Malta». Dehru dokumenti nazzjonali u tal-UE dwar is-sajd, il-linji gwida tal-Fond tal-Akkwakultura u artikli nazzjonali; l-ebda sit tal-Kunsill Lokali tal-Imqabba. Intwerew it-titli u l-links; il-paġni dwar din il-lokalità ma nqrawx. Fir-riżultati ma dehret l-ebda sejħa speċifika għal L-Imqabba, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «L-Imqabba sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Mqabba fishermen young fishers grant fishing licence succession advice Malta». Dehru dokumenti nazzjonali u tal-UE dwar is-sajd, il-linji gwida tal-Fond tal-Akkwakultura u artikli nazzjonali; l-ebda sit tal-Kunsill Lokali tal-Imqabba. Intwerew it-titli u l-links; il-paġni dwar din il-lokalità ma nqrawx. Fir-riżultati ma dehret l-ebda paġna ta’ servizz ta’ parir jew netwerk speċifiku għal L-Imqabba għal min jieħu f’idejh jew jgħaddi attività tas-sajd.
 
 ### L-Imsida — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «L-Imsida sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Msida fishermen young fishers first vessel grant fishing licence succession advice». Dehru dokumenti nazzjonali u tal-UE dwar is-sajd u, bit-tieni tfittxija, fil-biċċa l-kbira skemi ta’ pajjiżi oħra; l-ebda sit tal-Kunsill Lokali tal-Imsida. Intwerew it-titli u l-links; il-paġni dwar din il-lokalità ma nqrawx. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal L-Imsida dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.
+- Għajnuna għal min jibda — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «L-Imsida sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Msida fishermen young fishers first vessel grant fishing licence succession advice». Dehru dokumenti nazzjonali u tal-UE dwar is-sajd u, bit-tieni tfittxija, fil-biċċa l-kbira skemi ta’ pajjiżi oħra; l-ebda sit tal-Kunsill Lokali tal-Imsida. Intwerew it-titli u l-links; il-paġni dwar din il-lokalità ma nqrawx. Fir-riżultati ma dehret l-ebda sejħa speċifika għal L-Imsida, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «L-Imsida sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Msida fishermen young fishers first vessel grant fishing licence succession advice». Dehru dokumenti nazzjonali u tal-UE dwar is-sajd u, bit-tieni tfittxija, fil-biċċa l-kbira skemi ta’ pajjiżi oħra; l-ebda sit tal-Kunsill Lokali tal-Imsida. Intwerew it-titli u l-links; il-paġni dwar din il-lokalità ma nqrawx. Fir-riżultati ma dehret l-ebda paġna ta’ servizz ta’ parir jew netwerk speċifiku għal L-Imsida għal min jieħu f’idejh jew jgħaddi attività tas-sajd.
+
 ### L-Imtarfa — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «L-Imtarfa sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Mtarfa fishermen young fishers grant fishing licence succession advice Malta». Dehru dokumenti nazzjonali u tal-UE, skemi mhux dwar is-sajd u artikli nazzjonali; l-ebda sit tal-Kunsill Lokali tal-Imtarfa. Intwerew it-titli u l-links; il-paġni dwar din il-lokalità ma nqrawx. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal L-Imtarfa dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.
+- Għajnuna għal min jibda — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «L-Imtarfa sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Mtarfa fishermen young fishers grant fishing licence succession advice Malta». Dehru dokumenti nazzjonali u tal-UE, skemi mhux dwar is-sajd u artikli nazzjonali; l-ebda sit tal-Kunsill Lokali tal-Imtarfa. Intwerew it-titli u l-links; il-paġni dwar din il-lokalità ma nqrawx. Fir-riżultati ma dehret l-ebda sejħa speċifika għal L-Imtarfa, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «L-Imtarfa sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Mtarfa fishermen young fishers grant fishing licence succession advice Malta». Dehru dokumenti nazzjonali u tal-UE, skemi mhux dwar is-sajd u artikli nazzjonali; l-ebda sit tal-Kunsill Lokali tal-Imtarfa. Intwerew it-titli u l-links; il-paġni dwar din il-lokalità ma nqrawx. Fir-riżultati ma dehret l-ebda paġna ta’ servizz ta’ parir jew netwerk speċifiku għal L-Imtarfa għal min jieħu f’idejh jew jgħaddi attività tas-sajd.
+
 ### L-Isla — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «L-Isla Senglea sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Senglea Isla fishermen young fishers first vessel grant fishing licence succession advice». Dehru, fost l-oħrajn, minuti u skedi ta’ pagamenti ta’ islalc.gov.mt, paġni mhux dwar is-sajd u, bit-tieni tfittxija, skemi ta’ pajjiżi oħra. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal L-Isla dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.
+- Għajnuna għal min jibda — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «L-Isla Senglea sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Senglea Isla fishermen young fishers first vessel grant fishing licence succession advice». Dehru, fost l-oħrajn, minuti u skedi ta’ pagamenti ta’ islalc.gov.mt, paġni mhux dwar is-sajd u, bit-tieni tfittxija, skemi ta’ pajjiżi oħra. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda sejħa speċifika għal L-Isla, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «L-Isla Senglea sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Senglea Isla fishermen young fishers first vessel grant fishing licence succession advice». Dehru, fost l-oħrajn, minuti u skedi ta’ pagamenti ta’ islalc.gov.mt, paġni mhux dwar is-sajd u, bit-tieni tfittxija, skemi ta’ pajjiżi oħra. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda paġna ta’ servizz ta’ parir jew netwerk speċifiku għal L-Isla għal min jieħu f’idejh jew jgħaddi attività tas-sajd.
 
 ### La Réunion — region
 
@@ -2112,6 +2993,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Fishing vessel or business transfer — **looked for, not found**: Searched on 2026-12-27: "County Laois fish farm or fishing business transfer licence succession aquaculture". Results showed the national aquaculture licence application page, overseas transfer forms and an Inland Fisheries Ireland angling lake licence notice (Bog Lake, opened and found to be angling). None of the results seen was a Laois procedure or service for transferring a fishing vessel or fishing business. Search results only; the county pages were not opened.
+- Aquaculture business transfer — **looked for, not found**: Searched on 2026-12-27: "County Laois fish farm or fishing business transfer licence succession aquaculture". For aquaculture the results showed the national application route and pages from other jurisdictions. No Laois procedure or advice service for taking over an aquaculture business was seen. Search results only for county pages; they were not opened.
+- New entrant and investment support — **looked for, not found**: Searched on 2026-12-27: "Laois commercial inland fishing aquaculture new entrant grant training advisory 2026". Results showed Inland Fisheries Ireland funding calls (river habitat, angling), the Department's Young Fisher Scheme and other national EMFAF releases. The Department's FLAG launch release (page read) names the seven FLAG areas and Laois is not among the counties listed. No Laois call for new entrants or investment was seen.
+- Professional inland fishing and training — **looked for, not found**: Searched on 2026-12-27: "Laois commercial inland fishing aquaculture new entrant grant training advisory 2026" and the 2026 commercial salmon rules. Bye-law No. 1027 of 2026 on draft and snap nets (PDF read) permits draft netting only on rivers in the Cork, Kerry, Ballinakill, Sligo and Letterkenny districts, none identified with Laois. BIM's aquaculture training page (read) names colleges in Cork and Donegal only. No Laois professional inland fishing right, training or advisory service was seen; national mobile training was not checked county by county.
+
 Still open:
 
 - Laois County Council – Discharge to Waters Licence — Page opened: separate local authority surface/groundwater route and Uisce Éireann sewer route. Conditional relevance to land-based aquaculture; no succession-specific scheme. Verify exact host reuse terms and qualifying browser reading before admission.
@@ -2139,6 +3027,13 @@ Still open:
 ### Leitrim — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Fishing vessel or business transfer — **looked for, not found**: Searched on 2026-12-27: "County Leitrim fish farm or fishing business transfer licence succession aquaculture". Results showed the gov.ie land-based licence collection, Northern Ireland (DAERA, gov.uk) licensing pages and overseas transfer forms. None of the results seen was a Leitrim procedure or service for transferring a fishing vessel or fishing business. Search results only; the county pages were not opened.
+- Aquaculture business transfer — **looked for, not found**: Searched on 2026-12-27: "County Leitrim fish farm or fishing business transfer licence succession aquaculture". For aquaculture the results showed national and foreign pages only. No Leitrim procedure or advice service for taking over an aquaculture business was seen. Search results only for county pages; they were not opened.
+- New entrant and investment support — **looked for, not found**: Searched on 2026-12-27: "Leitrim commercial inland fishing eel aquaculture new entrant grant training 2026". Results showed Inland Fisheries Ireland funding calls (river habitat, angling), the Department's Young Fisher Scheme and other national EMFAF releases. The Department's FLAG launch release (page read) names the seven FLAG areas and Leitrim is not among the counties listed. No Leitrim call for new entrants or investment was seen.
+- Professional inland fishing and training — **looked for, not found**: Searched on 2026-12-27: "Leitrim commercial inland fishing eel aquaculture new entrant grant training 2026" and the 2026 commercial salmon rules. Bye-law No. 1027 of 2026 on draft and snap nets (PDF read) permits draft netting only on rivers in the Cork, Kerry, Ballinakill, Sligo and Letterkenny districts, none identified with Leitrim. BIM's aquaculture training page (read) names colleges in Cork and Donegal only. No Leitrim professional inland fishing right, training or advisory service was seen; national mobile training was not checked county by county.
 
 Still open:
 
@@ -2176,6 +3071,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Overname van een beroepsvissersvaartuig en visrechten — **looked for, not found**: Op 27.12.2026 gezocht: „Limburg beroepsvisserij Maas visrechten overdracht bedrijfsovername provincie Limburg Nederland”. Gezien: RVO-pagina's, rapporten op edepot.wur.nl, sportvisserijpagina's en provinciale bekendmakingen. Geen eigen regeling van Limburg voor overname van een vissersvaartuig en visrechten gevonden. Grotendeels alleen zoekresultaten beoordeeld; dit bewijst niet dat er niets bestaat. Landelijke procedures horen bij de landelijke brief.
+- Overdracht van een beroepsvisvergunning — **looked for, not found**: Op 27.12.2026 gezocht: „Limburg beroepsvisserij Maas visrechten overdracht bedrijfsovername provincie Limburg Nederland”. Gezien: RVO-pagina's, rapporten op edepot.wur.nl, sportvisserijpagina's en provinciale bekendmakingen. Geen eigen regeling van Limburg voor overdracht van een beroepsvisvergunning gevonden. Grotendeels alleen zoekresultaten beoordeeld; dit bewijst niet dat er niets bestaat. Landelijke procedures horen bij de landelijke brief.
+- Overdracht van een aquacultuurbedrijf en vergunningen — **looked for, not found**: Op 27.12.2026 gezocht: „Nederlands Limburg viskwekerij aquacultuur overname subsidie starters opleiding 2026”. In de resultaten geen eigen procedure of begeleiding van Limburg voor de overdracht van een aquacultuurbedrijf en vergunningen gezien. Alleen zoekresultaten of de hierboven genoemde stukken beoordeeld; dit bewijst niet dat er niets bestaat. De procedures van RVO en NVWA horen bij de landelijke brief.
+- Subsidies en begeleiding voor nieuwe ondernemers — **looked for, not found**: Op 27.12.2026 gezocht: „Nederlands Limburg viskwekerij aquacultuur overname subsidie starters opleiding 2026” en, landelijk, „Nederland EMFAF 2021-2027 visserijgroep FLAG CLLD lokale actiegroep visserij provincie jonge vissers”. Gezien: landelijke RVO-regelingen en algemene regelingen van waterschap en gemeente; niets gericht op visserij in Limburg. Geen subsidie of begeleiding van Limburg voor nieuwe ondernemers in visserij of aquacultuur gevonden; geen FLAG-groep in de resultaten gezien. Alleen zoekresultaten beoordeeld; dit bewijst niet dat er niets bestaat.
+
 Considered and left out — 1 lead:
 
 - Beleidsregels vergunningverlening Waterschap Limburg — Gelezen passage over uitgifte van visrechten betreft hengelsport, geen aangetoonde beroepsopvolgingsprocedure. Afgewezen als professionele kaart; zoek afzonderlijke beroepsvisserijbron.
@@ -2188,9 +3090,22 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Kvotu nodošana — **looked for, not found**: 2026-12-27 meklēts: „Līvānu novads zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem zivsaimniecības rīcības grupa projektu konkurss”. Rezultātos redzami lad.gov.lv, zm.gov.lv un livani.lv dokumenti; Līvānu novadam paredzēta kvotu nodošanas kārtība rezultātu nosaukumos un saitēs nav pamanīta. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.
+- Atbalsts iesācējiem — **looked for, not found**: 2026-12-27 meklēts „Līvānu novads zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem zivsaimniecības rīcības grupa projektu konkurss” un „Līvānu novads zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (lad.gov.lv, zm.gov.lv un livani.lv dokumenti; livani.lv dokumenti, wise.lu.lv projekta ziņas, ted.europa.eu iepirkumi un vestnesis.lv akti) Līvānu novadam paredzēts uzsaukums pirmajam kuģim vai jaunajiem zvejniekiem nav pamanīts. Apskatīti tikai nosaukumi un saites; dokumentu saturs nav lasīts.
+- Konsultācijas pārņemšanā — **looked for, not found**: 2026-12-27 meklēts: „Līvānu novads zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (livani.lv dokumenti, wise.lu.lv projekta ziņas, ted.europa.eu iepirkumi un vestnesis.lv akti) Līvānu novadam paredzētas konsultācijas vai tīkls tiem, kas pārņem vai nodod zvejas vai akvakultūras uzņēmumu, nav pamanīts. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.
+
 ### Łódzkie — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Pierwszy zakup jednostki połowowej przez młodego rybaka — **looked for, not found**: Wyszukiwanie z 27.12.2026: hasła o województwie łódzkim, młodym rybaku i zakupie statku lub łodzi. Widziano tylko tytuły wyników (gov.pl, ELI i inne), stron nie czytano; nie znaleziono regionalnego wsparcia pierwszego zakupu jednostki.
+- Przeniesienie uprawnień rybackich i zezwoleń — **looked for, not found**: Wyszukiwanie z 27.12.2026: hasła o województwie łódzkim, obwodzie rybackim i przeniesieniu zezwoleń. Widziano tylko tytuły wyników; nie znaleziono procedury przeniesienia uprawnień właściwej dla tego województwa.
+- Przejęcie gospodarstwa akwakultury i pozwoleń — **looked for, not found**: Wyszukiwanie z 27.12.2026: hasła o województwie łódzkim, akwakulturze, przejęciu gospodarstwa rybackiego i pozwoleniach. Widziano tylko tytuły wyników; nie znaleziono regionalnej procedury ani usługi przejęcia gospodarstwa.
+- Doradztwo oraz szkolenia dla osób rozpoczynających działalność — **looked for, not found**: Wyszukiwanie z 27.12.2026: hasła o województwie łódzkim, doradztwie i szkoleniach rybackich. Widziano tylko tytuły wyników, stron nie czytano. Zanotowana wcześniej RLGD Z Ikrą nie była dziś czytana. Nie znaleziono regionalnej oferty dla osób rozpoczynających działalność.
 
 Still open:
 
@@ -2208,6 +3123,13 @@ Still open:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Fishing vessel or business transfer — **looked for, not found**: Searched on 2026-12-27: "County Longford fish farm or fishing business transfer licence succession aquaculture". Results showed the gov.ie land-based licence collection, EPA licence files and Northern Ireland (DAERA, gov.uk) licensing pages. None of the results seen was a Longford procedure or service for transferring a fishing vessel or fishing business. Search results only; the county pages were not opened.
+- Aquaculture business transfer — **looked for, not found**: Searched on 2026-12-27: "County Longford fish farm or fishing business transfer licence succession aquaculture". For aquaculture the results showed national and foreign pages only. No Longford procedure or advice service for taking over an aquaculture business was seen. Search results only for county pages; they were not opened.
+- New entrant and investment support — **looked for, not found**: Searched on 2026-12-27: "Longford commercial inland fishing eel aquaculture new entrant grant training 2026". Results showed Inland Fisheries Ireland funding calls (river habitat, angling), the Department's Young Fisher Scheme and other national EMFAF releases. The Department's FLAG launch release (page read) names the seven FLAG areas and Longford is not among the counties listed. No Longford call for new entrants or investment was seen.
+- Professional inland fishing and training — **looked for, not found**: Searched on 2026-12-27: "Longford commercial inland fishing eel aquaculture new entrant grant training 2026" and the 2026 commercial salmon rules. Bye-law No. 1027 of 2026 on draft and snap nets (PDF read) permits draft netting only on rivers in the Cork, Kerry, Ballinakill, Sligo and Letterkenny districts, none identified with Longford. BIM's aquaculture training page (read) names colleges in Cork and Donegal only. No Longford professional inland fishing right, training or advisory service was seen; national mobile training was not checked county by county.
+
 Considered and left out — 1 lead:
 
 - Longford County Council – Planning — General planning page opened; no professional fisheries or aquaculture-specific transfer or funding procedure established. National aquaculture guidance says planning may be required for land-based operations. Generic portal is not an eligible standalone fisheries resource.
@@ -2219,6 +3141,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 ### Lubelskie — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Pierwszy zakup jednostki połowowej przez młodego rybaka — **looked for, not found**: Wyszukiwanie z 27.12.2026: hasła o województwie lubelskim, młodym rybaku i zakupie statku lub łodzi. Widziano tylko tytuły wyników (gov.pl, ELI i inne), stron nie czytano; nie znaleziono regionalnego wsparcia pierwszego zakupu jednostki.
+- Przeniesienie uprawnień rybackich i zezwoleń — **looked for, not found**: Wyszukiwanie z 27.12.2026: hasła o województwie lubelskim, obwodzie rybackim i przeniesieniu zezwoleń. Zanotowany wcześniej konkurs ofert na obwód jeziora Ściegienne (oddanie w użytkowanie, nie przeniesienie) nie był dziś czytany. Widziano tylko tytuły wyników; nie znaleziono procedury przeniesienia uprawnień właściwej dla tego województwa.
+- Przejęcie gospodarstwa akwakultury i pozwoleń — **looked for, not found**: Wyszukiwanie z 27.12.2026: hasła o województwie lubelskim, akwakulturze, przejęciu gospodarstwa rybackiego i pozwoleniach. Widziano tylko tytuły wyników; nie znaleziono regionalnej procedury ani usługi przejęcia gospodarstwa.
+- Doradztwo oraz szkolenia dla osób rozpoczynających działalność — **looked for, not found**: Wyszukiwanie z 27.12.2026: hasła o województwie lubelskim, doradztwie i szkoleniach rybackich. Widziano tylko tytuły wyników, stron nie czytano. Nie znaleziono regionalnej oferty dla osób rozpoczynających działalność.
 
 Still open:
 
@@ -2232,17 +3161,42 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Kvotu nodošana — **looked for, not found**: 2026-12-27 meklēts: „Ludzas novads zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem zivsaimniecības rīcības grupa projektu konkurss”. Rezultātos redzami lad.gov.lv un ludzasnovads.lv dokumenti un pašvaldības līdzdalības budžeta nolikums likumi.lv; Ludzas novadam paredzēta kvotu nodošanas kārtība rezultātu nosaukumos un saitēs nav pamanīta. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.
+- Atbalsts iesācējiem — **looked for, not found**: 2026-12-27 meklēts „Ludzas novads zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem zivsaimniecības rīcības grupa projektu konkurss” un „Ludzas novads zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (lad.gov.lv un ludzasnovads.lv dokumenti un pašvaldības līdzdalības budžeta nolikums likumi.lv; licencētās makšķerēšanas noteikumi, lad.gov.lv un zm.gov.lv dokumenti, lvportals.lv ziņas un op.europa.eu iepirkums) Ludzas novadam paredzēts uzsaukums pirmajam kuģim vai jaunajiem zvejniekiem nav pamanīts. Apskatīti tikai nosaukumi un saites; dokumentu saturs nav lasīts.
+- Konsultācijas pārņemšanā — **looked for, not found**: 2026-12-27 meklēts: „Ludzas novads zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (licencētās makšķerēšanas noteikumi, lad.gov.lv un zm.gov.lv dokumenti, lvportals.lv ziņas un op.europa.eu iepirkums) Ludzas novadam paredzētas konsultācijas vai tīkls tiem, kas pārņem vai nodod zvejas vai akvakultūras uzņēmumu, nav pamanīts. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.
+
 ### Luxembourg — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Changement d’exploitant — **looked for, not found**: Recherche du 27.12.2026 : « Luxembourg-Ville canton aquaculture pisciculture règlement grand-ducal exécution aide loi 2 août 2023 aquaculture ». Résultats : des projets de règlements sur conseil-etat.public.lu et chd.lu; celui ouvert (dossier 62331) porte sur des aides aux surfaces agricoles, pas sur l'aquaculture. Aucune règle sur le changement d’exploitant aquacole propre au canton de Luxembourg n’a été repérée. Résultats de recherche seulement consultés pour ce point, sauf mention contraire. La règle nationale relève de la fiche pays.
+- Règlement d’exécution de l’aide — **looked for, not found**: Recherche du 27.12.2026 : « Luxembourg-Ville canton aquaculture pisciculture règlement grand-ducal exécution aide loi 2 août 2023 aquaculture » et, pour l’ensemble du pays, « Luxembourg-Ville canton aquaculture pisciculture règlement grand-ducal exécution aide loi 2 août 2023 aquaculture ». Aucun règlement d’exécution de l’aide à l’aquaculture ni modalité de demande propre au canton de Luxembourg n’a été repéré dans les résultats ; le projet du dossier 62331, ouvert, ne concerne pas l’aquaculture. La question reste à examiner au niveau national.
+- Pêche professionnelle — **looked for, not found**: Recherche du 27.12.2026 : « canton de Luxembourg pêche professionnelle droit de pêche Alzette pêcheur professionnel transmission ». Résultats : guichet.public.lu (permis de pêche), conseil-etat.public.lu, chd.lu, cc.lu. Aucun droit de pêche professionnelle ni règle de transmission propre au canton de Luxembourg n’a été repéré. Résultats de recherche seulement, pages non lues. Cela ne signifie pas qu’un tel droit n’existe pas.
 
 ### Madonas novads — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Kvotu nodošana — **looked for, not found**: 27.12.2026. meklēts “Madonas novads zvejas kvotu nodošana zvejas tiesības pārņemšana zivju audzētava konsultācijas zvejniekiem”. Redzēts: vestnesis.lv un likumi.lv akti, madona.lv domes lēmumu pielikumi (t. sk. par zvejniecības un medību tiesību komisiju). Šai teritorijai īpaša zvejas kvotu nodošanas kārtība netika atrasta. Rezultātos redzētie akti netika atvērti, tāpēc to saturs attiecībā uz tiesību vai limitu nodošanu nav pārbaudīts.
+- Atbalsts iesācējiem — **looked for, not found**: 27.12.2026. meklēts “Madonas novads zvejniecība akvakultūra atbalsts jaunajiem uzņēmējiem projektu konkurss zivsaimniecība”. Redzēts: madona.lv konkursu dokumenti un LAD faili. Izlasīta LAD EJZAF vietējo rīcības grupu rezultātu lapa (sešas grupas) un LV portāla raksts par 2026. gada valsts uzsaukumiem (t. sk. jaunā zvejnieka pirmā kuģa iegādei), kas nav īpaši šai teritorijai. Šai teritorijai īpašs uzsaukums netika atrasts; citas rezultātu lapas netika atvērtas.
+- Konsultācijas pārņemšanā — **looked for, not found**: 27.12.2026. meklēts “Madonas novads zvejas kvotu nodošana zvejas tiesības pārņemšana zivju audzētava konsultācijas zvejniekiem” un “Madonas novads zvejniecība akvakultūra atbalsts jaunajiem uzņēmējiem projektu konkurss zivsaimniecība”. Redzēts: vestnesis.lv un likumi.lv akti, madona.lv domes lēmumu pielikumi (t. sk. par zvejniecības un medību tiesību komisiju). Netika atrastas konsultācijas vai tīkls, kas šajā teritorijā būtu īpaši domāts zvejas vai zivju audzēšanas uzņēmuma pārņēmējiem vai nodevējiem. Skatīti galvenokārt meklēšanas rezultāti, tāpēc tas neapliecina, ka šādas palīdzības nav.
+
 ### Małopolskie — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Pierwszy zakup jednostki połowowej przez młodego rybaka — **looked for, not found**: Wyszukiwanie z 27.12.2026: hasła o województwie małopolskim, młodym rybaku i zakupie statku lub łodzi. Widziano tylko tytuły wyników (gov.pl, ELI i inne), stron nie czytano; nie znaleziono regionalnego wsparcia pierwszego zakupu jednostki.
+- Przeniesienie uprawnień rybackich i zezwoleń — **looked for, not found**: Wyszukiwanie z 27.12.2026: hasła o województwie małopolskim, obwodzie rybackim i przeniesieniu zezwoleń. Zanotowana wcześniej strona RZGW o obwodach rybackich nie była dziś czytana. Widziano tylko tytuły wyników; nie znaleziono procedury przeniesienia uprawnień właściwej dla tego województwa.
+- Przejęcie gospodarstwa akwakultury i pozwoleń — **looked for, not found**: Wyszukiwanie z 27.12.2026: hasła o województwie małopolskim, akwakulturze, przejęciu gospodarstwa rybackiego i pozwoleniach. Widziano tylko tytuły wyników; nie znaleziono regionalnej procedury ani usługi przejęcia gospodarstwa.
+- Doradztwo oraz szkolenia dla osób rozpoczynających działalność — **looked for, not found**: Wyszukiwanie z 27.12.2026: hasła o województwie małopolskim, doradztwie i szkoleniach rybackich. Widziano tylko tytuły wyników, stron nie czytano. Nie znaleziono regionalnej oferty dla osób rozpoczynających działalność.
 
 Still open:
 
@@ -2264,9 +3218,21 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Marsaskala sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Marsaskala fishermen young fishers grant first boat fishing licence succession advice cooperative». Dehru, fost l-oħrajn, minuti u rapport ta’ marsaskalalc.gov.mt, artikli dwar il-breakwater u l-kmamar tal-winch, u artikolu ta’ maltadaily.mt li nqara (winches f’Marsaskala u pilastri, xejn dwar is-suċċessjoni jew għajnuna għal min jibda). Il-minuti ma nqrawx. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal Marsaskala dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.
+- Għajnuna għal min jibda — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Marsaskala sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Marsaskala fishermen young fishers grant first boat fishing licence succession advice cooperative». Dehru, fost l-oħrajn, minuti u rapport ta’ marsaskalalc.gov.mt, artikli dwar il-breakwater u l-kmamar tal-winch, u artikolu ta’ maltadaily.mt li nqara (winches f’Marsaskala u pilastri, xejn dwar is-suċċessjoni jew għajnuna għal min jibda). Il-minuti ma nqrawx. Fir-riżultati ma dehret l-ebda sejħa speċifika għal Marsaskala, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Marsaskala sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Marsaskala fishermen young fishers grant first boat fishing licence succession advice cooperative». Dehru, fost l-oħrajn, minuti u rapport ta’ marsaskalalc.gov.mt, artikli dwar il-breakwater u l-kmamar tal-winch, u artikolu ta’ maltadaily.mt li nqara (winches f’Marsaskala u pilastri, xejn dwar is-suċċessjoni jew għajnuna għal min jibda). Il-minuti ma nqrawx. Fir-riżultati ma dehret l-ebda paġna ta’ servizz ta’ parir jew netwerk speċifiku għal Marsaskala għal min jieħu f’idejh jew jgħaddi attività tas-sajd.
+
 ### Marsaxlokk — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Marsaxlokk sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni kooperattiva» u «Marsaxlokk fishermen succession young fishers cooperative advice first vessel grant licence inheritance». Dehru, fost l-oħrajn, minuti ta’ marsaxlokklc.gov.mt, teżijiet u studji dwar is-sajd u artikli nazzjonali. Inqrat ukoll il-paġna dfa.gov.mt/en/?p=5105 (uffiċċju tad-DFA f’Marsaxlokk, inkluż trasferiment ta’ bastimenti; xejn dwar wirt tal-liċenzja jew għajnuna għall-ewwel bastiment). Il-minuti ma nqrawx. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal Marsaxlokk dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.
+- Għajnuna għal min jibda — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Marsaxlokk sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni kooperattiva» u «Marsaxlokk fishermen succession young fishers cooperative advice first vessel grant licence inheritance». Dehru, fost l-oħrajn, minuti ta’ marsaxlokklc.gov.mt, teżijiet u studji dwar is-sajd u artikli nazzjonali. Inqrat ukoll il-paġna dfa.gov.mt/en/?p=5105 (uffiċċju tad-DFA f’Marsaxlokk, inkluż trasferiment ta’ bastimenti; xejn dwar wirt tal-liċenzja jew għajnuna għall-ewwel bastiment). Il-minuti ma nqrawx. Fir-riżultati ma dehret l-ebda sejħa speċifika għal Marsaxlokk, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.
+- Parir dwar is-suċċessjoni — **looked for, not found**: 27/12/2026: tfittxija għal Marsaxlokk u qari ta’ https://dfa.gov.mt/en/?p=5105. Il-paġna ssemmi uffiċċju tad-DFA fil-port ta’ Marsaxlokk li joffri servizzi bħat-trasferiment ta’ bastimenti, ir-reġistrazzjoni tal-irkaptu u l-ġbir tal-liċenzji. Ma ssemmi ebda parir dwar is-suċċessjoni, wirt jew netwerk għal min jieħu f’idejh attività, għalhekk ma tgħoddx bħala dan is-servizz.
 
 ### Martinique — region
 
@@ -2283,6 +3249,12 @@ Still open:
 ### Mārupes novads — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Kvotu nodošana — **looked for, not found**: 27.12.2026. meklēts “Mārupes novads zvejas kvotu nodošana zvejas tiesību noma pārņemšana konsultācijas zvejniekiem”. Redzēts: likumi.lv un vestnesis.lv zvejas tiesību nomas noteikumi, ZM dokumenti, marupe.lv lēmumi. Šai teritorijai īpaša zvejas kvotu nodošanas kārtība netika atrasta. Rezultātos redzētie akti netika atvērti, tāpēc to saturs attiecībā uz tiesību vai limitu nodošanu nav pārbaudīts.
+- Atbalsts iesācējiem — **looked for, not found**: 27.12.2026. meklēts “Mārupes novads zvejniecība akvakultūra atbalsts jaunajiem uzņēmējiem biedrība zivsaimniecības projektu konkurss”. Redzēts: marupe.lv uzņēmējdarbības konkursu un LEADER dokumenti, LAD faili. Izlasīta LAD EJZAF vietējo rīcības grupu rezultātu lapa (sešas grupas) un LV portāla raksts par 2026. gada valsts uzsaukumiem (t. sk. jaunā zvejnieka pirmā kuģa iegādei), kas nav īpaši šai teritorijai. Šai teritorijai īpašs uzsaukums netika atrasts; citas rezultātu lapas netika atvērtas.
+- Konsultācijas pārņemšanā — **looked for, not found**: 27.12.2026. meklēts “Mārupes novads zvejas kvotu nodošana zvejas tiesību noma pārņemšana konsultācijas zvejniekiem” un “Mārupes novads zvejniecība akvakultūra atbalsts jaunajiem uzņēmējiem biedrība zivsaimniecības projektu konkurss”. Redzēts: likumi.lv un vestnesis.lv zvejas tiesību nomas noteikumi, ZM dokumenti, marupe.lv lēmumi. Netika atrastas konsultācijas vai tīkls, kas šajā teritorijā būtu īpaši domāts zvejas vai zivju audzēšanas uzņēmuma pārņēmējiem vai nodevējiem. Skatīti galvenokārt meklēšanas rezultāti, tāpēc tas neapliecina, ka šādas palīdzības nav.
 
 ### Mayo — region
 
@@ -2303,6 +3275,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 ### Mazowieckie — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Pierwszy zakup jednostki połowowej przez młodego rybaka — **looked for, not found**: Wyszukiwanie z 27.12.2026: hasła o województwie mazowieckim, młodym rybaku i zakupie statku lub łodzi. Widziano tylko tytuły wyników (gov.pl, ELI i inne), stron nie czytano; nie znaleziono regionalnego wsparcia pierwszego zakupu jednostki.
+- Przeniesienie uprawnień rybackich i zezwoleń — **looked for, not found**: Wyszukiwanie z 27.12.2026: hasła o województwie mazowieckim, obwodzie rybackim i przeniesieniu zezwoleń. Zanotowana wcześniej strona RZGW o obwodach rybackich nie była dziś czytana. Widziano tylko tytuły wyników; nie znaleziono procedury przeniesienia uprawnień właściwej dla tego województwa.
+- Przejęcie gospodarstwa akwakultury i pozwoleń — **looked for, not found**: Wyszukiwanie z 27.12.2026: hasła o województwie mazowieckim, akwakulturze, przejęciu gospodarstwa rybackiego i pozwoleniach. Widziano tylko tytuły wyników; nie znaleziono regionalnej procedury ani usługi przejęcia gospodarstwa.
+- Doradztwo oraz szkolenia dla osób rozpoczynających działalność — **looked for, not found**: Wyszukiwanie z 27.12.2026: hasła o województwie mazowieckim, doradztwie i szkoleniach rybackich. Widziano tylko tytuły wyników, stron nie czytano. Nie znaleziono regionalnej oferty dla osób rozpoczynających działalność.
 
 Still open:
 
@@ -2342,6 +3321,12 @@ Still open:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Changement d’exploitant — **looked for, not found**: Recherche du 27.12.2026 : « Mersch pisciculture Lintgen aquaculture reprise autorisation aide aquaculture ». Résultats : la pisciculture de l'État à Lintgen (gouvernement.lu, chronicle.lu) et des enquêtes publiques; rien sur la reprise par un exploitant privé. Aucune règle sur le changement d’exploitant aquacole propre au canton de Mersch n’a été repérée. Résultats de recherche seulement consultés pour ce point, sauf mention contraire. La règle nationale relève de la fiche pays.
+- Règlement d’exécution de l’aide — **looked for, not found**: Recherche du 27.12.2026 : « Mersch pisciculture Lintgen aquaculture reprise autorisation aide aquaculture » et, pour l’ensemble du pays, « Luxembourg-Ville canton aquaculture pisciculture règlement grand-ducal exécution aide loi 2 août 2023 aquaculture ». Aucun règlement d’exécution de l’aide à l’aquaculture ni modalité de demande propre au canton de Mersch n’a été repéré dans les résultats ; le projet du dossier 62331, ouvert, ne concerne pas l’aquaculture. La question reste à examiner au niveau national.
+- Pêche professionnelle — **looked for, not found**: Recherche du 27.12.2026 : « canton de Mersch pêche professionnelle droit de pêche Alzette transmission ». Résultats : guichet.public.lu (permis de pêche), conseil-etat.public.lu, chd.lu, cc.lu. Aucun droit de pêche professionnelle ni règle de transmission propre au canton de Mersch n’a été repéré. Résultats de recherche seulement, pages non lues. Cela ne signifie pas qu’un tel droit n’existe pas.
+
 ### Molėtų rajono savivaldybė — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -2358,6 +3343,13 @@ Still open:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Fishing vessel or business transfer — **looked for, not found**: Searched on 2026-12-27: "County Monaghan fish farm or fishing business transfer licence succession aquaculture". Results showed an Inland Fisheries Ireland tender for Emy Lough (opened and found to be angling) and Northern Ireland (DAERA, gov.uk) licensing pages. None of the results seen was a Monaghan procedure or service for transferring a fishing vessel or fishing business. Search results only; the county pages were not opened.
+- Aquaculture business transfer — **looked for, not found**: Searched on 2026-12-27: "County Monaghan fish farm or fishing business transfer licence succession aquaculture". For aquaculture the results showed national and Northern Ireland pages only. No Monaghan procedure or advice service for taking over an aquaculture business was seen. Search results only for county pages; they were not opened.
+- New entrant and investment support — **looked for, not found**: Searched on 2026-12-27: "Monaghan commercial inland fishing aquaculture new entrant grant training advisory 2026". Results showed Inland Fisheries Ireland funding calls (river habitat, angling), the Department's Young Fisher Scheme and other national EMFAF releases. The Department's FLAG launch release (page read) names the seven FLAG areas and Monaghan is not among the counties listed. No Monaghan call for new entrants or investment was seen.
+- Professional inland fishing and training — **looked for, not found**: Searched on 2026-12-27: "Monaghan commercial inland fishing aquaculture new entrant grant training advisory 2026" and the 2026 commercial salmon rules. Bye-law No. 1027 of 2026 on draft and snap nets (PDF read) permits draft netting only on rivers in the Cork, Kerry, Ballinakill, Sligo and Letterkenny districts, none identified with Monaghan. BIM's aquaculture training page (read) names colleges in Cork and Donegal only. No Monaghan professional inland fishing right, training or advisory service was seen; national mobile training was not checked county by county.
+
 Still open:
 
 - Monaghan County Council – Discharge Licences — Search surfaced section 4 licence process; direct page returned a browser challenge. Government service index also lists the procedure. No sector-specific measure verified. Verify exact host reuse terms and qualifying browser reading before admission.
@@ -2369,6 +3361,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 ### Municipiul București — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Licență nouă după schimbarea proprietarului — **looked for, not found**: La 27.12.2026 am căutat „București ANPA ordin licență de pescuit comercial schimbare proprietar navă cote; ordin licență de acvacultură ROUA”. Rezultatele arată acte și proiecte de acte naționale (faolex.fao.org, senat.ro, cdep.ro, legeaz.net) sau pagini fără legătură; nu am găsit un ordin ori formular propriu pentru Municipiul București privind noua licență sau cotele după schimbarea proprietarului. Am văzut doar rezultatele căutării, nu am citit actele.
+- Ordinul privind licența de acvacultură — **looked for, not found**: La 27.12.2026 am căutat „Municipiul București licență de acvacultură schimbare titular ANPA consultanță preluare fermă piscicolă” și „București ANPA ordin licență de pescuit comercial schimbare proprietar navă cote; ordin licență de acvacultură ROUA”. Am văzut: acte pe faolex.fao.org, senat.ro, cdep.ro și anunțuri TED; rezultate cu acte naționale. Nu am găsit un ordin sau o procedură proprie pentru Municipiul București privind ROUA ori licența de acvacultură. Ordinul național nu a fost identificat sau citit în această căutare; paginile din rezultate nu au fost deschise.
+- Sprijin pentru începători — **looked for, not found**: La 27.12.2026 am căutat „București acvacultură pescuit sprijin fermieri noi apel finanțare FEAMPA 2026”. Rezultatele arată presă și documente despre apeluri naționale PAP (acvacultură), fără un ajutor pentru pescari sau fermieri noi specific pentru Municipiul București. Am citit lista grupurilor FLAG POPAM 2014–2020 (copie pe flagbazinulmuresului.ro), care nu include acest teritoriu; pentru 2021–2027 nu am citit o listă. Articolele din rezultate nu au fost citite.
+- Consultanță la succesiune — **looked for, not found**: La 27.12.2026 am căutat „Municipiul București licență de acvacultură schimbare titular ANPA consultanță preluare fermă piscicolă” și „București acvacultură pescuit sprijin fermieri noi apel finanțare FEAMPA 2026”. Nimic specific pentru București. Nu am găsit o consultanță sau o rețea în Municipiul București pentru cine preia sau predă o fermă ori o navă. Aceasta nu dovedește că nu există.
 
 ### Neringos savivaldybė — region
 
@@ -2413,9 +3412,22 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Öröklés — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Nógrád vármegye halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási haszonbérlet öröklés”. A találatok: országos jogszabályok és a halaszat.kormany.hu víztározó-haszonbérleti pályázati felhívásai (pl. Nagyoroszi-patak). A haszonbérlet vagy engedély jogosultjának halálára vonatkozó, Nógrád területéhez kötött szabályt vagy útmutatót nem azonosítottunk. Csak a találati listát néztük, az oldalakat ehhez a régióhoz nem olvastuk.
+- Haltermelő telep átvétele — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Nógrád vármegye halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási haszonbérlet öröklés”. A találatok: országos jogszabályok és a halaszat.kormany.hu víztározó-haszonbérleti pályázati felhívásai (pl. Nagyoroszi-patak). Haltermelő telep átvételére (vízjogi engedély, regisztráció átruházása) szóló, Nógrád területéhez kötött eljárási útmutatót nem azonosítottunk; az országos szabályokat az országos kutatás kezeli. Csak a találati listát néztük, az oldalakat nem olvastuk.
+- Képzés — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Nógrád vármegye halgazdálkodási szakképzés haltenyésztő halász tanfolyam Salgótarján Balassagyarmat 2026”. A találatok: állásbörze- és pályaválasztási hírek, álláskereső-képzési dokumentumok (nem olvastuk); halászati képzés a címek között nem látszott. Nógrád területén halgazdálkodási szakképzést nem azonosítottunk; ez nem jelenti, hogy nincs.
+
 ### Noord-Brabant — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Overname van een beroepsvissersvaartuig en visrechten — **looked for, not found**: Op 27.12.2026 gezocht: „Noord-Brabant beroepsvisserij binnenwater vergunning overdracht bedrijfsovername visser Biesbosch”. Gezien: RVO-lijsten van beroepsvissers op de binnenwateren, een Zuid-Hollandse beantwoording over de Biesbosch en provinciale bekendmakingen. Geen eigen regeling van Noord-Brabant voor overname van een vissersvaartuig en visrechten gevonden. Grotendeels alleen zoekresultaten beoordeeld; dit bewijst niet dat er niets bestaat. Landelijke procedures horen bij de landelijke brief.
+- Overdracht van een beroepsvisvergunning — **looked for, not found**: Op 27.12.2026 gezocht: „Noord-Brabant beroepsvisserij binnenwater vergunning overdracht bedrijfsovername visser Biesbosch”. Gezien: RVO-lijsten van beroepsvissers op de binnenwateren, een Zuid-Hollandse beantwoording over de Biesbosch en provinciale bekendmakingen. Geen eigen regeling van Noord-Brabant voor overdracht van een beroepsvisvergunning gevonden. Grotendeels alleen zoekresultaten beoordeeld; dit bewijst niet dat er niets bestaat. Landelijke procedures horen bij de landelijke brief.
+- Overdracht van een aquacultuurbedrijf en vergunningen — **looked for, not found**: Op 27.12.2026 gezocht: „Noord-Brabant viskwekerij aquacultuur overname vergunning subsidie nieuwe ondernemers opleiding”. In de resultaten geen eigen procedure of begeleiding van Noord-Brabant voor de overdracht van een aquacultuurbedrijf en vergunningen gezien. Alleen zoekresultaten of de hierboven genoemde stukken beoordeeld; dit bewijst niet dat er niets bestaat. De procedures van RVO en NVWA horen bij de landelijke brief.
+- Subsidies en begeleiding voor nieuwe ondernemers — **looked for, not found**: Op 27.12.2026 gezocht: „Noord-Brabant viskwekerij aquacultuur overname vergunning subsidie nieuwe ondernemers opleiding” en, landelijk, „Nederland EMFAF 2021-2027 visserijgroep FLAG CLLD lokale actiegroep visserij provincie jonge vissers”. Gezien: RVO-pagina's, het NVWA-register van aquacultuurbedrijven en provinciale stukken (titels); niets gericht op nieuwe ondernemers in de visserij. Geen subsidie of begeleiding van Noord-Brabant voor nieuwe ondernemers in visserij of aquacultuur gevonden; geen FLAG-groep in de resultaten gezien. Alleen zoekresultaten beoordeeld; dit bewijst niet dat er niets bestaat.
 
 Considered and left out — 1 lead:
 
@@ -2466,6 +3478,13 @@ Still open:
 ### Norrbottens län — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Byte av innehavare eller ägare — **looked for, not found**: 2026-12-27: sökningar «Norrbottens län yrkesfiske generationsskifte siklöja nya fiskare startstöd rådgivning Leader Norrbotten kustfiske 2026» / «Norrbotten utbildning yrkesfiske vattenbruk fiskodling Kalix OR Älvsbyn OR Arjeplog utbildning 2026». Träffar bl.a. från lansstyrelsen.se, jordbruksverket.se, folkhogskola.nu (fiskeguideutbildning) och gu.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte byte av ägare eller licensinnehavare. Ingen länsspecifik regel eller blankett för överlåtelse sågs; de nationella reglerna finns i den nationella kartläggningen.
+- Startstöd för nya i yrket — **looked for, not found**: 2026-12-27: sökningar «Norrbottens län yrkesfiske generationsskifte siklöja nya fiskare startstöd rådgivning Leader Norrbotten kustfiske 2026» / «Norrbotten utbildning yrkesfiske vattenbruk fiskodling Kalix OR Älvsbyn OR Arjeplog utbildning 2026». Träffar bl.a. från lansstyrelsen.se, jordbruksverket.se, folkhogskola.nu (fiskeguideutbildning) och gu.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte stöd riktat till nya yrkesfiskare. Det enda startstödet där är det nationella för vattenbruk hos Jordbruksverket, som redan finns i den nationella kartläggningen. Inget länseget eller Leader-baserat startstöd för fiske eller vattenbruk sågs.
+- Yrkesutbildning — **looked for, not found**: 2026-12-27: sökningar «Norrbottens län yrkesfiske generationsskifte siklöja nya fiskare startstöd rådgivning Leader Norrbotten kustfiske 2026» / «Norrbotten utbildning yrkesfiske vattenbruk fiskodling Kalix OR Älvsbyn OR Arjeplog utbildning 2026». Träffar bl.a. från lansstyrelsen.se, jordbruksverket.se, folkhogskola.nu (fiskeguideutbildning) och gu.se; av dem sågs titlar och adresser. Länsstyrelsens fiskerinäringssida lästes och anger ingen utbildning i länet. Ingen yrkesutbildning i yrkesfiske eller vattenbruk med plats i länet sågs. Fiskeguideutbildningen i Kiruna gäller guidning, inte yrkesfiske.
+- Rådgivning vid generationsskifte — **looked for, not found**: 2026-12-27: sökningar «Norrbottens län yrkesfiske generationsskifte siklöja nya fiskare startstöd rådgivning Leader Norrbotten kustfiske 2026» / «Norrbotten utbildning yrkesfiske vattenbruk fiskodling Kalix OR Älvsbyn OR Arjeplog utbildning 2026». Träffar bl.a. från lansstyrelsen.se, jordbruksverket.se, folkhogskola.nu (fiskeguideutbildning) och gu.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte generationsskifte eller rådgivning om det. Ingen rådgivning eller nätverk för ägar- eller generationsskifte i fiske eller vattenbruk i länet sågs. En förstudie (jordbruksverket.se, ovr779, 2025) om insjöfisket i länet nämner utebliven generationsväxling men lästes inte som en befintlig tjänst; den föreslår åtgärder.
 
 ### Norte — region
 
@@ -2528,6 +3547,13 @@ Still open:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Fishing vessel or business transfer — **looked for, not found**: Searched on 2026-12-27: "County Offaly fish farm or fishing business transfer licence succession aquaculture". Results showed gov.ie pages on an individual ornamental fish farm application at Rhode, Offaly application and decision collections and overseas transfer forms. None of the results seen was a Offaly procedure or service for transferring a fishing vessel or fishing business. Search results only; the county pages were not opened.
+- Aquaculture business transfer — **looked for, not found**: Searched on 2026-12-27: "County Offaly fish farm or fishing business transfer licence succession aquaculture". For aquaculture the results showed an individual application and county collections. No Offaly procedure or advice service for taking over an aquaculture business was seen. Search results only for county pages; they were not opened.
+- New entrant and investment support — **looked for, not found**: Searched on 2026-12-27: "Offaly commercial inland fishing aquaculture new entrant grant training advisory 2026". Results showed Inland Fisheries Ireland funding calls (river habitat, angling), the Department's Young Fisher Scheme and other national EMFAF releases. The Department's FLAG launch release (page read) names the seven FLAG areas and Offaly is not among the counties listed. No Offaly call for new entrants or investment was seen.
+- Professional inland fishing and training — **looked for, not found**: Searched on 2026-12-27: "Offaly commercial inland fishing aquaculture new entrant grant training advisory 2026" and the 2026 commercial salmon rules. Bye-law No. 1027 of 2026 on draft and snap nets (PDF read) permits draft netting only on rivers in the Cork, Kerry, Ballinakill, Sligo and Letterkenny districts, none identified with Offaly. BIM's aquaculture training page (read) names colleges in Cork and Donegal only. No Offaly professional inland fishing right, training or advisory service was seen; national mobile training was not checked county by county.
+
 Considered and left out — 1 lead:
 
 - DAFM – aquaculture application case T25-004 — Official index/search hit concerns an individual application for ornamental fish in Rhode. Not a general access or succession service; no personal details recorded. Exclude from public directory.
@@ -2536,9 +3562,21 @@ Considered and left out — 1 lead:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Kvotu nodošana — **looked for, not found**: 27.12.2026. meklēts “Ogres novads zvejas kvotu nodošana rūpnieciskā zveja tiesību nodošana konsultācijas zivju audzētājiem”. Redzēts: likumi.lv akti, t. sk. Ogres novada saistošie noteikumi par rūpnieciskās zvejas tiesību iznomāšanu (likumi.lv/ta/id/351028, redzēts tikai rezultātos). Šai teritorijai īpaša zvejas kvotu nodošanas kārtība netika atrasta. Rezultātos redzētie akti netika atvērti, tāpēc to saturs attiecībā uz tiesību vai limitu nodošanu nav pārbaudīts.
+- Atbalsts iesācējiem — **looked for, not found**: 27.12.2026. meklēts “Ogres novads zvejniecība akvakultūra atbalsts jaunajiem uzņēmējiem zivsaimniecības rīcības grupa”. Redzēts: LAD un ZM dokumenti. Izlasīta LAD EJZAF vietējo rīcības grupu rezultātu lapa (sešas grupas) un LV portāla raksts par 2026. gada valsts uzsaukumiem (t. sk. jaunā zvejnieka pirmā kuģa iegādei), kas nav īpaši šai teritorijai. Šai teritorijai īpašs uzsaukums netika atrasts; citas rezultātu lapas netika atvērtas.
+- Konsultācijas pārņemšanā — **looked for, not found**: 27.12.2026. meklēts “Ogres novads zvejas kvotu nodošana rūpnieciskā zveja tiesību nodošana konsultācijas zivju audzētājiem” un “Ogres novads zvejniecība akvakultūra atbalsts jaunajiem uzņēmējiem zivsaimniecības rīcības grupa”. Redzēts: likumi.lv akti, t. sk. Ogres novada saistošie noteikumi par rūpnieciskās zvejas tiesību iznomāšanu (likumi.lv/ta/id/351028, redzēts tikai rezultātos). Netika atrastas konsultācijas vai tīkls, kas šajā teritorijā būtu īpaši domāts zvejas vai zivju audzēšanas uzņēmuma pārņēmējiem vai nodevējiem. Skatīti galvenokārt meklēšanas rezultāti, tāpēc tas neapliecina, ka šādas palīdzības nav.
+
 ### Olaines novads — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Kvotu nodošana — **looked for, not found**: 27.12.2026. meklēts “Olaines novads zvejas kvotu nodošana zvejas tiesības konsultācijas zivju audzētava pārņemšana”. Redzēts: olaine.lv ūdenstilpju apsaimniekošanas plāni un likumi.lv zvejas noteikumi. Šai teritorijai īpaša zvejas kvotu nodošanas kārtība netika atrasta. Rezultātos redzētie akti netika atvērti, tāpēc to saturs attiecībā uz tiesību vai limitu nodošanu nav pārbaudīts.
+- Atbalsts iesācējiem — **looked for, not found**: 27.12.2026. meklēts “Olaines novads zvejniecība akvakultūra atbalsts jaunajiem uzņēmējiem grantu konkurss zivsaimniecība”. Redzēts: olaine.lv 2026. gada konkursa nolikums un izdevumi, LAD faili. Izlasīta LAD EJZAF vietējo rīcības grupu rezultātu lapa (sešas grupas) un LV portāla raksts par 2026. gada valsts uzsaukumiem (t. sk. jaunā zvejnieka pirmā kuģa iegādei), kas nav īpaši šai teritorijai. Šai teritorijai īpašs uzsaukums netika atrasts; citas rezultātu lapas netika atvērtas.
+- Konsultācijas pārņemšanā — **looked for, not found**: 27.12.2026. meklēts “Olaines novads zvejas kvotu nodošana zvejas tiesības konsultācijas zivju audzētava pārņemšana” un “Olaines novads zvejniecība akvakultūra atbalsts jaunajiem uzņēmējiem grantu konkurss zivsaimniecība”. Redzēts: olaine.lv ūdenstilpju apsaimniekošanas plāni un likumi.lv zvejas noteikumi. Netika atrastas konsultācijas vai tīkls, kas šajā teritorijā būtu īpaši domāts zvejas vai zivju audzēšanas uzņēmuma pārņēmējiem vai nodevējiem. Skatīti galvenokārt meklēšanas rezultāti, tāpēc tas neapliecina, ka šādas palīdzības nav.
 
 ### Olomoucký kraj — region
 
@@ -2548,6 +3586,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Pierwszy zakup jednostki połowowej przez młodego rybaka — **looked for, not found**: Wyszukiwanie z 27.12.2026: hasła o województwie opolskim, młodym rybaku i zakupie statku lub łodzi. Widziano tylko tytuły wyników (gov.pl, ELI i inne), stron nie czytano; nie znaleziono regionalnego wsparcia pierwszego zakupu jednostki.
+- Przeniesienie uprawnień rybackich i zezwoleń — **looked for, not found**: Wyszukiwanie z 27.12.2026: hasła o województwie opolskim, obwodzie rybackim i przeniesieniu zezwoleń. Widziano tylko tytuły wyników; nie znaleziono procedury przeniesienia uprawnień właściwej dla tego województwa.
+- Przejęcie gospodarstwa akwakultury i pozwoleń — **looked for, not found**: Wyszukiwanie z 27.12.2026: hasła o województwie opolskim, akwakulturze, przejęciu gospodarstwa rybackiego i pozwoleniach. Widziano tylko tytuły wyników; nie znaleziono regionalnej procedury ani usługi przejęcia gospodarstwa.
+- Doradztwo oraz szkolenia dla osób rozpoczynających działalność — **looked for, not found**: Wyszukiwanie z 27.12.2026: hasła o województwie opolskim, doradztwie i szkoleniach rybackich. Widziano tylko tytuły wyników, stron nie czytano. Strony Wód Polskich w Gliwicach o spotkaniu branżowym w Niemodlinie nie udało się pobrać. Nie znaleziono regionalnej oferty dla osób rozpoczynających działalność.
+
 Still open:
 
 - Harmonogram naborów – Grupa Rybacka Opolszczyzna — Wersja harmonogramu od 31.08.2026; brak odczytu załącznika. Odszukać właściwy nabór dla nowych podmiotów rybackich i zakres LSR. Nie jest potwierdzeniem otwartego naboru.
@@ -2555,6 +3600,13 @@ Still open:
 ### Örebro län — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Byte av innehavare eller ägare — **looked for, not found**: 2026-12-27: sökningar «Örebro län yrkesfiske Hjälmaren Vänern generationsskifte startstöd rådgivning Leader fiske 2026» / «Örebro län utbildning yrkesfiskare vattenbruk fiskodling tillstånd ny ägare länsstyrelsen Örebro». Träffar bl.a. från lansstyrelsen.se, havochvatten.se och arboga.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte byte av ägare eller licensinnehavare. Ingen länsspecifik regel eller blankett för överlåtelse sågs; de nationella reglerna finns i den nationella kartläggningen.
+- Startstöd för nya i yrket — **looked for, not found**: 2026-12-27: sökningar «Örebro län yrkesfiske Hjälmaren Vänern generationsskifte startstöd rådgivning Leader fiske 2026» / «Örebro län utbildning yrkesfiskare vattenbruk fiskodling tillstånd ny ägare länsstyrelsen Örebro». Träffar bl.a. från lansstyrelsen.se, havochvatten.se och arboga.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte stöd riktat till nya yrkesfiskare. Det enda startstödet där är det nationella för vattenbruk hos Jordbruksverket, som redan finns i den nationella kartläggningen. Inget länseget eller Leader-baserat startstöd för fiske eller vattenbruk sågs.
+- Yrkesutbildning — **looked for, not found**: 2026-12-27: sökningar «Örebro län yrkesfiske Hjälmaren Vänern generationsskifte startstöd rådgivning Leader fiske 2026» / «Örebro län utbildning yrkesfiskare vattenbruk fiskodling tillstånd ny ägare länsstyrelsen Örebro». Träffar bl.a. från lansstyrelsen.se, havochvatten.se och arboga.se; av dem sågs titlar och adresser. Länsstyrelsens fiskerinäringssida lästes och anger ingen utbildning i länet. Ingen yrkesutbildning i yrkesfiske eller vattenbruk med plats i länet sågs.
+- Rådgivning vid generationsskifte — **looked for, not found**: 2026-12-27: sökningar «Örebro län yrkesfiske Hjälmaren Vänern generationsskifte startstöd rådgivning Leader fiske 2026» / «Örebro län utbildning yrkesfiskare vattenbruk fiskodling tillstånd ny ägare länsstyrelsen Örebro». Träffar bl.a. från lansstyrelsen.se, havochvatten.se och arboga.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte generationsskifte eller rådgivning om det. Ingen rådgivning eller nätverk för ägar- eller generationsskifte i fiske eller vattenbruk i länet sågs.
 
 ### Osječko-baranjska županija — region
 
@@ -2568,9 +3620,23 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Byte av innehavare eller ägare — **looked for, not found**: 2026-12-27: sökningar «Östergötlands län yrkesfiske skärgård Vättern generationsskifte startstöd rådgivning Leader fiske 2026» / «Östergötland utbildning yrkesfiske vattenbruk fiskodling ägarbyte länsstyrelsen Östergötland». Träffar bl.a. från lansstyrelsen.se, gu.se och regeringen.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte byte av ägare eller licensinnehavare. Ingen länsspecifik regel eller blankett för överlåtelse sågs; de nationella reglerna finns i den nationella kartläggningen.
+- Startstöd för nya i yrket — **looked for, not found**: 2026-12-27: sökningar «Östergötlands län yrkesfiske skärgård Vättern generationsskifte startstöd rådgivning Leader fiske 2026» / «Östergötland utbildning yrkesfiske vattenbruk fiskodling ägarbyte länsstyrelsen Östergötland». Träffar bl.a. från lansstyrelsen.se, gu.se och regeringen.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte stöd riktat till nya yrkesfiskare. Det enda startstödet där är det nationella för vattenbruk hos Jordbruksverket, som redan finns i den nationella kartläggningen. Inget länseget eller Leader-baserat startstöd för fiske eller vattenbruk sågs.
+- Yrkesutbildning — **looked for, not found**: 2026-12-27: sökningar «Östergötlands län yrkesfiske skärgård Vättern generationsskifte startstöd rådgivning Leader fiske 2026» / «Östergötland utbildning yrkesfiske vattenbruk fiskodling ägarbyte länsstyrelsen Östergötland». Träffar bl.a. från lansstyrelsen.se, gu.se och regeringen.se; av dem sågs titlar och adresser. Länsstyrelsens fiskerinäringssida lästes och anger ingen utbildning i länet. Ingen yrkesutbildning i yrkesfiske eller vattenbruk med plats i länet sågs.
+- Rådgivning vid generationsskifte — **looked for, not found**: 2026-12-27: sökningar «Östergötlands län yrkesfiske skärgård Vättern generationsskifte startstöd rådgivning Leader fiske 2026» / «Östergötland utbildning yrkesfiske vattenbruk fiskodling ägarbyte länsstyrelsen Östergötland». Träffar bl.a. från lansstyrelsen.se, gu.se och regeringen.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte generationsskifte eller rådgivning om det. Ingen rådgivning eller nätverk för ägar- eller generationsskifte i fiske eller vattenbruk i länet sågs.
+
 ### Overijssel — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Overname van een beroepsvissersvaartuig en visrechten — **looked for, not found**: Op 27.12.2026 gezocht: „Overijssel beroepsvisserij binnenwater Vollenhove vergunning overdracht bedrijfsovername visser”. Gezien: RVO-pagina's over IJsselmeervisserij, binnenwateren en registratie, en provinciale bekendmakingen. Geen eigen regeling van Overijssel voor overname van een vissersvaartuig en visrechten gevonden. Grotendeels alleen zoekresultaten beoordeeld; dit bewijst niet dat er niets bestaat. Landelijke procedures horen bij de landelijke brief.
+- Overdracht van een beroepsvisvergunning — **looked for, not found**: Op 27.12.2026 gezocht: „Overijssel beroepsvisserij binnenwater Vollenhove vergunning overdracht bedrijfsovername visser”. Gezien: RVO-pagina's over IJsselmeervisserij, binnenwateren en registratie, en provinciale bekendmakingen. Geen eigen regeling van Overijssel voor overdracht van een beroepsvisvergunning gevonden. Grotendeels alleen zoekresultaten beoordeeld; dit bewijst niet dat er niets bestaat. Landelijke procedures horen bij de landelijke brief.
+- Overdracht van een aquacultuurbedrijf en vergunningen — **looked for, not found**: Op 27.12.2026 gezocht: „Overijssel viskwekerij aquacultuur overname subsidie starters opleiding visserij 2026”. In de resultaten geen eigen procedure of begeleiding van Overijssel voor de overdracht van een aquacultuurbedrijf en vergunningen gezien. Alleen zoekresultaten of de hierboven genoemde stukken beoordeeld; dit bewijst niet dat er niets bestaat. De procedures van RVO en NVWA horen bij de landelijke brief.
+- Subsidies en begeleiding voor nieuwe ondernemers — **looked for, not found**: Op 27.12.2026 gezocht: „Overijssel viskwekerij aquacultuur overname subsidie starters opleiding visserij 2026” en, landelijk, „Nederland EMFAF 2021-2027 visserijgroep FLAG CLLD lokale actiegroep visserij provincie jonge vissers”. Gezien: landelijke RVO-regelingen en het algemene Uitvoeringsbesluit subsidies Overijssel 2022 (niet geopend). Geen subsidie of begeleiding van Overijssel voor nieuwe ondernemers in visserij of aquacultuur gevonden; geen FLAG-groep in de resultaten gezien. Alleen zoekresultaten beoordeeld; dit bewijst niet dat er niets bestaat.
 
 Still open:
 
@@ -2619,6 +3685,12 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Raħal Ġdid Paola sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Paola Malta fishermen young fishers grant fishing licence succession advice». Dehru, fost l-oħrajn, minuti ta’ paolalc.gov.mt, gazzetti, artikli nazzjonali u ċentru ta’ informazzjoni li jinsab fi Franza (paġna tal-Kummissjoni Ewropea li nqrat). Il-minuti ma nqrawx. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal Paola dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.
+- Għajnuna għal min jibda — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Raħal Ġdid Paola sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Paola Malta fishermen young fishers grant fishing licence succession advice». Dehru, fost l-oħrajn, minuti ta’ paolalc.gov.mt, gazzetti, artikli nazzjonali u ċentru ta’ informazzjoni li jinsab fi Franza (paġna tal-Kummissjoni Ewropea li nqrat). Il-minuti ma nqrawx. Fir-riżultati ma dehret l-ebda sejħa speċifika għal Paola, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Raħal Ġdid Paola sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Paola Malta fishermen young fishers grant fishing licence succession advice». Dehru, fost l-oħrajn, minuti ta’ paolalc.gov.mt, gazzetti, artikli nazzjonali u ċentru ta’ informazzjoni li jinsab fi Franza (paġna tal-Kummissjoni Ewropea li nqrat). Il-minuti ma nqrawx. Fir-riżultati ma dehret l-ebda paġna ta’ servizz ta’ parir jew netwerk speċifiku għal Paola għal min jieħu f’idejh jew jgħaddi attività tas-sajd.
+
 ### Pardubický kraj — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -2643,6 +3715,12 @@ Still open:
 ### Pembroke — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Pembroke Malta sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Pembroke Malta local council fishermen young fishers fishing licence succession advice grant». Dehru, fost l-oħrajn, minuti ta’ pembrokelc.gov.mt, gazzetti, artikli nazzjonali dwar is-sajd u skema għal negozji tal-familja (mit-titlu, mhux dwar is-sajd). Intwerew it-titli u l-links; il-minuti ma nqrawx. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal Pembroke dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.
+- Għajnuna għal min jibda — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Pembroke Malta sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Pembroke Malta local council fishermen young fishers fishing licence succession advice grant». Dehru, fost l-oħrajn, minuti ta’ pembrokelc.gov.mt, gazzetti, artikli nazzjonali dwar is-sajd u skema għal negozji tal-familja (mit-titlu, mhux dwar is-sajd). Intwerew it-titli u l-links; il-minuti ma nqrawx. Fir-riżultati ma dehret l-ebda sejħa speċifika għal Pembroke, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «Pembroke Malta sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Pembroke Malta local council fishermen young fishers fishing licence succession advice grant». Dehru, fost l-oħrajn, minuti ta’ pembrokelc.gov.mt, gazzetti, artikli nazzjonali dwar is-sajd u skema għal negozji tal-familja (mit-titlu, mhux dwar is-sajd). Intwerew it-titli u l-links; il-minuti ma nqrawx. Fir-riżultati ma dehret l-ebda paġna ta’ servizz ta’ parir jew netwerk speċifiku għal Pembroke għal min jieħu f’idejh jew jgħaddi attività tas-sajd.
 
 ### Península de Setúbal — region
 
@@ -2696,6 +3774,13 @@ Still open:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Pierwszy zakup jednostki połowowej przez młodego rybaka — **looked for, not found**: Wyszukiwanie z 27.12.2026: hasła o województwie podlaskim, młodym rybaku i zakupie statku lub łodzi. Widziano tylko tytuły wyników (gov.pl, ELI i inne), stron nie czytano; nie znaleziono regionalnego wsparcia pierwszego zakupu jednostki.
+- Przeniesienie uprawnień rybackich i zezwoleń — **looked for, not found**: Wyszukiwanie z 27.12.2026: hasła o województwie podlaskim, obwodzie rybackim i przeniesieniu zezwoleń. Zanotowana wcześniej strona RZGW o obwodach rybackich nie była dziś czytana. Widziano tylko tytuły wyników; nie znaleziono procedury przeniesienia uprawnień właściwej dla tego województwa.
+- Przejęcie gospodarstwa akwakultury i pozwoleń — **looked for, not found**: Wyszukiwanie z 27.12.2026: hasła o województwie podlaskim, akwakulturze, przejęciu gospodarstwa rybackiego i pozwoleniach. Widziano tylko tytuły wyników; nie znaleziono regionalnej procedury ani usługi przejęcia gospodarstwa.
+- Doradztwo oraz szkolenia dla osób rozpoczynających działalność — **looked for, not found**: Wyszukiwanie z 27.12.2026: hasła o województwie podlaskim, doradztwie i szkoleniach rybackich. Widziano tylko tytuły wyników, stron nie czytano. Nie znaleziono regionalnej oferty dla osób rozpoczynających działalność.
+
 Still open:
 
 - Obwody rybackie – RZGW w Białymstoku — Wykaz z 06.11.2026 oraz ogłoszenia konkursów m.in. jeziora Wiżajny. Załączniki i terminy nieodczytane; sprawdzić każdy konkurs oraz dokładny zasięg wód, nie przypisywać wszystkich do Podlaskiego.
@@ -2708,6 +3793,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Kalastusaluksen tai kalastusyrityksen luovutus — **looked for, not found**: Haettu 27.12.2026: ”Pohjanmaa kaupallinen kalastus kalastusaluksen omistajanvaihdos…” sekä ruotsiksi Aktion Österbotten / yrkesfiskare, generationsväxling, fiskefartyg. Hakutuloksissa oli yleisiä omistajanvaihdos-, hanke- ja valtakunnallisia sivuja. Pohjanmaan omaa aluksen tai kalastusyrityksen luovutuksen menettelyä tai palvelua ei näkynyt. Aktion Österbottenin Leader-esite luettiin: se mainitsee sukupolvenvaihdokset vain yrityksille yleisesti, ei kalastukselle. Valtakunnalliset tietueet eivät ole tämän maakunnan omia välineitä.
+- Vesiviljelylaitoksen siirto — **looked for, not found**: Haettu 27.12.2026: ”Pohjanmaa vesiviljely kalankasvatuslaitos sukupolvenvaihdos ympäristölupa siirto…”. Hakutuloksissa oli kalankasvatuksen lupapäätöksiä, valvontasuunnitelma ja tilastoja, mutta ei Pohjanmaan omaa laitoksen siirtoa koskevaa ohjetta tai neuvontapalvelua. Tulokset arvioitiin pääosin otsikoiden perusteella, sivuja ei luettu tältä osin.
+- Uusien yrittäjien rahoitus — **looked for, not found**: Haettu 27.12.2026: ”…aloittava kalastaja tuki Kalaleader” ja ”Aktion Österbotten fiskeriaktionsgrupp … nybörjare stöd”. Luettiin Aktion Österbottenin Leader-esite (maaseutu.fi): rahoitustaulukossa on Fiske-Leader ja viitteenä Pohjanmaan kalaleader-strategia 2021–2027, mutta aloittaville kalastajille suunnattua hakua, ehtoja tai päivämääriä esite ei kuvaa. Muuta maakunnallista rahoitusta uusille yrittäjille ei näkynyt hakutuloksissa.
+- Kaupallinen sisävesikalastus ja koulutus — **looked for, not found**: Haettu 27.12.2026: ”…koulutus”, ”…sisävesikalastus neuvonta” ja ”…utbildning Österbotten”. Pohjanmaan omaa ammattikalastuksen koulutusta tai neuvontapalvelua ei näkynyt hakutuloksissa. Luettu Aktion Österbottenin esite mainitsee vain yleisen, ei kalastuskohtaisen koulutuksen.
+
 Still open:
 
 - Pohjanmaan Kalaleader — Sivu avattu: rannikko Kristiinankaupungista Kokkolaan; yleishyödyllinen kehitys ja investoinnit kalastukseen ja vesiviljelyyn. Ei koko maakunnan kattavuutta eikä yritysoston tukea vahvistettu. Käyttöehdot ja oikea selainlukeminen avoinna.
@@ -2716,6 +3808,13 @@ Still open:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Kalastusaluksen tai kalastusyrityksen luovutus — **looked for, not found**: Haettu 27.12.2026: ”Pohjois-Karjala … kalastusaluksen omistajanvaihdos”. Hakutuloksissa oli vanha elinkeinokalatalouden kehittämisohjelma (vuoteen 2015), ELY-keskuksen uutiskirjeitä ja avustuslistoja sekä yleisiä yrityskauppasivuja, mutta ei maakunnan omaa aluksen tai kalastusyrityksen luovutuksen menettelyä tai palvelua. Vain hakutulokset tarkasteltiin, sivuja ei luettu.
+- Vesiviljelylaitoksen siirto — **looked for, not found**: Haettu 27.12.2026: ”Pohjois-Karjala vesiviljely kalanviljelylaitos yrityskauppa sukupolvenvaihdos ympäristölupa siirto”. Tuloksissa oli yrittäjäjärjestön yrityskauppasivuja, vesienhoidon muistioita ja voimalaitosten kalatalousvelvoitteita, ei vesiviljelylaitoksen siirtoa koskevaa maakunnallista ohjetta. Vain hakutulokset tarkasteltiin.
+- Uusien yrittäjien rahoitus — **looked for, not found**: Haettu 27.12.2026: ”…aloittava kalastaja tuki … kalatalousryhmä” ja ”Kalanvuoksi kalatalousryhmä aloittava kalastaja tuki”. Tuloksissa oli kalastonhoitomaksuvaroista myönnettyjä avustuksia ja vanhoja uutiskirjeitä, mutta ei avointa maakunnallista hakua uusille kaupallisen kalastuksen tai vesiviljelyn yrittäjille. Kalanvuoksi-ryhmän omia sivuja ei noussut hakuun eikä niitä luettu.
+- Kaupallinen sisävesikalastus ja koulutus — **looked for, not found**: Haettu 27.12.2026: ”…koulutus kalatalousryhmä” ja ”…kaupalliset kalastajat koulutus hanke”. Pohjois-Karjalan omaa ammattikalastuksen koulutusta tai neuvontapalvelua ei näkynyt hakutuloksissa; tuloksia ei avattu.
+
 Still open:
 
 - Itä-Suomen Kalaleader — Säännöt nimeävät Pohjois-Karjalan pois lukien Lieksan. Tarkista nykyinen toiminta-alue, haku ja käyttöehdot.
@@ -2723,6 +3822,13 @@ Still open:
 ### Pohjois-Pohjanmaa — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Kalastusaluksen tai kalastusyrityksen luovutus — **looked for, not found**: Haettu 27.12.2026: ”Pohjois-Pohjanmaa … alus sukupolvenvaihdos”. Luettu Kalevan juttu Omistajanvaihdosinfo-sivustosta koskee yritysten omistajanvaihdoksia yleisesti eikä mainitse kalastusta. Muissa hakutuloksissa ei näkynyt maakunnan omaa kalastusaluksen tai kalastusyrityksen luovutuksen menettelyä tai palvelua.
+- Vesiviljelylaitoksen siirto — **looked for, not found**: Haettu 27.12.2026: ”Pohjois-Pohjanmaa vesiviljely kalankasvatus yrityksen siirto sukupolvenvaihdos ympäristölupa”. Tuloksissa oli voimalaitosten kalatalousvelvoitteita, vesienhoitohankkeita, istutusten tarjouspyyntö ja yleisiä yrityskauppauutisia, ei laitoksen siirtoa koskevaa maakunnallista ohjetta. Vain hakutulokset tarkasteltiin.
+- Uusien yrittäjien rahoitus — **looked for, not found**: Haettu 27.12.2026: ”…aloittava kalastaja tuki … kalatalousryhmä” ja ”Perämeren kalaleader”. Hakutuloksissa ei näkynyt maakunnan omaa avointa hakua, ehtoja tai päivämääriä uusille yrittäjille; paikallisen kalaleader-ryhmän omia sivuja ei noussut hakuun eikä luettu.
+- Kaupallinen sisävesikalastus ja koulutus — **looked for, not found**: Haettu 27.12.2026: ”…koulutus kalatalousryhmä”, ”…sisävesikalastus” ja kalatalouden koulutus Pohjois-Pohjanmaalla. Maakunnan omaa ammattikalastuksen koulutusta tai neuvontaa ei näkynyt hakutuloksissa; sivuja ei luettu tältä osin.
 
 Still open:
 
@@ -2768,6 +3874,12 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 ### Preiļu novads — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Kvotu nodošana — **looked for, not found**: 27.12.2026. meklēts “Preiļu novads ezeri zveja kvotu nodošana tiesību noma konsultācijas zvejniekiem zivju audzētājiem”. Redzēts: likumi.lv Preiļu novada noteikumi par rūpnieciskās zvejas tiesību iznomāšanu (likumi.lv/ta/id/332781) un preili.lv dokumenti. Šai teritorijai īpaša zvejas kvotu nodošanas kārtība netika atrasta. Rezultātos redzētie akti netika atvērti, tāpēc to saturs attiecībā uz tiesību vai limitu nodošanu nav pārbaudīts.
+- Atbalsts iesācējiem — **looked for, not found**: 27.12.2026. meklēts “Preiļu novads zvejniecība akvakultūra atbalsts jaunajiem uzņēmējiem zivsaimniecības projektu konkurss”. Redzēts: preili.lv dokumenti, LSM raksts par novada pašvaldības atbalstu uzņēmējiem (2023), LAD faili. Izlasīta LAD EJZAF vietējo rīcības grupu rezultātu lapa (sešas grupas) un LV portāla raksts par 2026. gada valsts uzsaukumiem (t. sk. jaunā zvejnieka pirmā kuģa iegādei), kas nav īpaši šai teritorijai. Šai teritorijai īpašs uzsaukums netika atrasts; citas rezultātu lapas netika atvērtas.
+- Konsultācijas pārņemšanā — **looked for, not found**: 27.12.2026. meklēts “Preiļu novads ezeri zveja kvotu nodošana tiesību noma konsultācijas zvejniekiem zivju audzētājiem” un “Preiļu novads zvejniecība akvakultūra atbalsts jaunajiem uzņēmējiem zivsaimniecības projektu konkurss”. Redzēts: likumi.lv Preiļu novada noteikumi par rūpnieciskās zvejas tiesību iznomāšanu (likumi.lv/ta/id/332781) un preili.lv dokumenti. Netika atrastas konsultācijas vai tīkls, kas šajā teritorijā būtu īpaši domāts zvejas vai zivju audzēšanas uzņēmuma pārņēmējiem vai nodevējiem. Skatīti galvenokārt meklēšanas rezultāti, tāpēc tas neapliecina, ka šādas palīdzības nav.
 
 ### Prešovský kraj — region
 
@@ -2854,6 +3966,12 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Changement d’exploitant — **looked for, not found**: Recherche du 27.12.2026 : « Redange-sur-Attert pisciculture aquaculture autorisation changement d'exploitant aide ». Résultats : des enquêtes publiques sur l'eau et un document de redange.lu intitulé « poissonneries », non ouvert. Aucune règle sur le changement d’exploitant aquacole propre au canton de Redange n’a été repérée. Résultats de recherche seulement consultés pour ce point, sauf mention contraire. La règle nationale relève de la fiche pays.
+- Règlement d’exécution de l’aide — **looked for, not found**: Recherche du 27.12.2026 : « Redange-sur-Attert pisciculture aquaculture autorisation changement d'exploitant aide » et, pour l’ensemble du pays, « Luxembourg-Ville canton aquaculture pisciculture règlement grand-ducal exécution aide loi 2 août 2023 aquaculture ». Aucun règlement d’exécution de l’aide à l’aquaculture ni modalité de demande propre au canton de Redange n’a été repéré dans les résultats ; le projet du dossier 62331, ouvert, ne concerne pas l’aquaculture. La question reste à examiner au niveau national.
+- Pêche professionnelle — **looked for, not found**: Recherche du 27.12.2026 : « canton de Redange Attert Sûre pêche professionnelle droit de pêche cession ». Résultats : guichet.public.lu (permis de pêche), conseil-etat.public.lu, chd.lu, data.legilux.public.lu (mémorial de 1927, non ouvert). Aucun droit de pêche professionnelle ni règle de transmission propre au canton de Redange n’a été repéré. Résultats de recherche seulement, pages non lues. Cela ne signifie pas qu’un tel droit n’existe pas.
+
 ### Região Autónoma da Madeira — region
 
 Publishes 1 record:
@@ -2892,13 +4010,31 @@ What this file does not cover:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Changement d’exploitant — **looked for, not found**: Recherche du 27.12.2026 : « Remich pisciculture reprise d'exploitation autorisation changement d'exploitant aide aquaculture règlement grand-ducal ». Résultats : des textes étrangers et des documents parlementaires. Aucune règle sur le changement d’exploitant aquacole propre au canton de Remich n’a été repérée. Résultats de recherche seulement consultés pour ce point, sauf mention contraire. La règle nationale relève de la fiche pays.
+- Règlement d’exécution de l’aide — **looked for, not found**: Recherche du 27.12.2026 : « Remich pisciculture reprise d'exploitation autorisation changement d'exploitant aide aquaculture règlement grand-ducal » et, pour l’ensemble du pays, « Luxembourg-Ville canton aquaculture pisciculture règlement grand-ducal exécution aide loi 2 août 2023 aquaculture ». Aucun règlement d’exécution de l’aide à l’aquaculture ni modalité de demande propre au canton de Remich n’a été repéré dans les résultats ; le projet du dossier 62331, ouvert, ne concerne pas l’aquaculture. La question reste à examiner au niveau national.
+- Pêche professionnelle — **looked for, not found**: Recherche du 27.12.2026 : « canton de Remich Moselle pêche professionnelle droit de pêche transmission pêcheur professionnel Luxembourg eaux frontalières ». Résultats : guichet.public.lu (permis de pêche, eaux frontalières), conseil-etat.public.lu, cc.lu. Aucun droit de pêche professionnelle ni règle de transmission propre au canton de Remich n’a été repéré. Résultats de recherche seulement, pages non lues. Cela ne signifie pas qu’un tel droit n’existe pas.
+
 ### Rēzekne — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Kvotu nodošana — **looked for, not found**: 27.12.2026. meklēts “Rēzekne pilsēta zvejas kvotu nodošana zvejas tiesības konsultācijas zivju audzētavas pārņemšana”. Redzēts: likumi.lv Kovšu ezera (Rēzeknes pilsēta) ekspluatācijas noteikumi un citi zvejas akti. Šai teritorijai īpaša zvejas kvotu nodošanas kārtība netika atrasta. Rezultātos redzētie akti netika atvērti, tāpēc to saturs attiecībā uz tiesību vai limitu nodošanu nav pārbaudīts.
+- Atbalsts iesācējiem — **looked for, not found**: 27.12.2026. meklēts “Rēzekne valstspilsēta zvejniecība akvakultūra atbalsts jaunajiem uzņēmējiem projektu konkurss 2026”. Redzēts: rsez.lv un rezeknesnovads.lv uzņēmējdarbības konkursu lapas, LAD un ZM dokumenti. Izlasīta LAD EJZAF vietējo rīcības grupu rezultātu lapa (sešas grupas) un LV portāla raksts par 2026. gada valsts uzsaukumiem (t. sk. jaunā zvejnieka pirmā kuģa iegādei), kas nav īpaši šai teritorijai. Šai teritorijai īpašs uzsaukums netika atrasts; citas rezultātu lapas netika atvērtas.
+- Konsultācijas pārņemšanā — **looked for, not found**: 27.12.2026. meklēts “Rēzekne pilsēta zvejas kvotu nodošana zvejas tiesības konsultācijas zivju audzētavas pārņemšana” un “Rēzekne valstspilsēta zvejniecība akvakultūra atbalsts jaunajiem uzņēmējiem projektu konkurss 2026”. Redzēts: likumi.lv Kovšu ezera (Rēzeknes pilsēta) ekspluatācijas noteikumi un citi zvejas akti. Netika atrastas konsultācijas vai tīkls, kas šajā teritorijā būtu īpaši domāts zvejas vai zivju audzēšanas uzņēmuma pārņēmējiem vai nodevējiem. Skatīti galvenokārt meklēšanas rezultāti, tāpēc tas neapliecina, ka šādas palīdzības nav.
+
 ### Rēzeknes novads — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Kvotu nodošana — **looked for, not found**: 27.12.2026. meklēts “Rēzeknes novads ezeri zvejas kvotu nodošana rūpnieciskās zvejas tiesības konsultācijas zvejniekiem”. Redzēts: rezeknesnovads.lv ziņa par brīvajiem pašpatēriņa zvejas limitiem pašvaldības ūdeņos (tikai rezultātos) un likumi.lv akti. Šai teritorijai īpaša zvejas kvotu nodošanas kārtība netika atrasta. Rezultātos redzētie akti netika atvērti, tāpēc to saturs attiecībā uz tiesību vai limitu nodošanu nav pārbaudīts.
+- Atbalsts iesācējiem — **looked for, not found**: 27.12.2026. meklēts “Rēzeknes novads zvejniecība akvakultūra atbalsts jaunajiem zvejniekiem uzņēmējiem zivsaimniecība”. Redzēts: rezeknesnovads.lv ezeru zivju krājumu projekti, LAD faili; izlasīta biedrības “Rēzeknes partnerība” SVVA stratēģija, kurā finansējums ir ELFLA, ne EJZAF. Izlasīta LAD EJZAF vietējo rīcības grupu rezultātu lapa (sešas grupas) un LV portāla raksts par 2026. gada valsts uzsaukumiem (t. sk. jaunā zvejnieka pirmā kuģa iegādei), kas nav īpaši šai teritorijai. Šai teritorijai īpašs uzsaukums netika atrasts; citas rezultātu lapas netika atvērtas.
+- Konsultācijas pārņemšanā — **looked for, not found**: 27.12.2026. meklēts “Rēzeknes novads ezeri zvejas kvotu nodošana rūpnieciskās zvejas tiesības konsultācijas zvejniekiem” un “Rēzeknes novads zvejniecība akvakultūra atbalsts jaunajiem zvejniekiem uzņēmējiem zivsaimniecība”. Redzēts: rezeknesnovads.lv ziņa par brīvajiem pašpatēriņa zvejas limitiem pašvaldības ūdeņos (tikai rezultātos) un likumi.lv akti. Netika atrastas konsultācijas vai tīkls, kas šajā teritorijā būtu īpaši domāts zvejas vai zivju audzēšanas uzņēmuma pārņēmējiem vai nodevējiem. Skatīti galvenokārt meklēšanas rezultāti, tāpēc tas neapliecina, ka šādas palīdzības nav.
 
 ### Rheinland-Pfalz — region
 
@@ -2920,6 +4056,12 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Kvotu nodošana — **looked for, not found**: 27.12.2026. meklēts “Rīgas zvejnieki zvejas kvotu nodošana zvejas tiesību pārņemšana konsultācijas Rīgas pilsēta”. Redzēts: riga.lv pakalpojums par rūpnieciskās zvejas tiesību nomu (tikai rezultātos) un likumi.lv akti. Šai teritorijai īpaša zvejas kvotu nodošanas kārtība netika atrasta. Rezultātos redzētie akti netika atvērti, tāpēc to saturs attiecībā uz tiesību vai limitu nodošanu nav pārbaudīts.
+- Atbalsts iesācējiem — **looked for, not found**: 27.12.2026. meklēts “Rīga zvejnieki EJZAF vietējā rīcības grupa projektu kārta 2026 Rīgas pilsēta zivsaimniecība atbalsts jaunajiem zvejniekiem”. Redzēts: LAD un ZM dokumenti, LV portāla raksti. Izlasīta LAD EJZAF vietējo rīcības grupu rezultātu lapa (sešas grupas) un LV portāla raksts par 2026. gada valsts uzsaukumiem (t. sk. jaunā zvejnieka pirmā kuģa iegādei), kas nav īpaši šai teritorijai. Šai teritorijai īpašs uzsaukums netika atrasts; citas rezultātu lapas netika atvērtas.
+- Konsultācijas pārņemšanā — **looked for, not found**: 27.12.2026. meklēts “Rīgas zvejnieki zvejas kvotu nodošana zvejas tiesību pārņemšana konsultācijas Rīgas pilsēta” un “Rīga zvejnieki EJZAF vietējā rīcības grupa projektu kārta 2026 Rīgas pilsēta zivsaimniecība atbalsts jaunajiem zvejniekiem”. Redzēts: riga.lv pakalpojums par rūpnieciskās zvejas tiesību nomu (tikai rezultātos) un likumi.lv akti. Netika atrastas konsultācijas vai tīkls, kas šajā teritorijā būtu īpaši domāts zvejas vai zivju audzēšanas uzņēmuma pārņēmējiem vai nodevējiem. Skatīti galvenokārt meklēšanas rezultāti, tāpēc tas neapliecina, ka šādas palīdzības nav.
+
 ### Rokiškio rajono savivaldybė — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -2928,9 +4070,22 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Kvotu nodošana — **looked for, not found**: 27.12.2026. meklēts “Ropažu novads zvejas kvotu nodošana zvejas tiesības konsultācijas zvejniekiem pārņemšana”. Redzēts: ropazi.lv dokumenti un likumi.lv zvejas noteikumi. Šai teritorijai īpaša zvejas kvotu nodošanas kārtība netika atrasta. Rezultātos redzētie akti netika atvērti, tāpēc to saturs attiecībā uz tiesību vai limitu nodošanu nav pārbaudīts.
+- Atbalsts iesācējiem — **looked for, not found**: 27.12.2026. meklēts “Ropažu novads zvejniecība akvakultūra atbalsts jaunajiem uzņēmējiem zivju audzētava”. Redzēts: LAD dokumenti, LV portāla raksti par Pierīgas reemigrantu grantiem; izlasīts “Ropažu Salaspils partnerības” 5. kārtas sludinājums (ELFLA, zivsaimniecība nav minēta). Izlasīta LAD EJZAF vietējo rīcības grupu rezultātu lapa (sešas grupas) un LV portāla raksts par 2026. gada valsts uzsaukumiem (t. sk. jaunā zvejnieka pirmā kuģa iegādei), kas nav īpaši šai teritorijai. Šai teritorijai īpašs uzsaukums netika atrasts; citas rezultātu lapas netika atvērtas.
+- Konsultācijas pārņemšanā — **looked for, not found**: 27.12.2026. meklēts “Ropažu novads zvejas kvotu nodošana zvejas tiesības konsultācijas zvejniekiem pārņemšana” un “Ropažu novads zvejniecība akvakultūra atbalsts jaunajiem uzņēmējiem zivju audzētava”. Redzēts: ropazi.lv dokumenti un likumi.lv zvejas noteikumi. Netika atrastas konsultācijas vai tīkls, kas šajā teritorijā būtu īpaši domāts zvejas vai zivju audzēšanas uzņēmuma pārņēmējiem vai nodevējiem. Skatīti galvenokārt meklēšanas rezultāti, tāpēc tas neapliecina, ka šādas palīdzības nav.
+
 ### Roscommon — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Fishing vessel or business transfer — **looked for, not found**: Searched on 2026-12-27: "County Roscommon fish farm or fishing business transfer licence succession aquaculture". Results showed the gov.ie land-based licence collection, a news item on an Inland Fisheries Ireland base and Northern Ireland (DAERA, gov.uk) licensing pages. None of the results seen was a Roscommon procedure or service for transferring a fishing vessel or fishing business. Search results only; the county pages were not opened.
+- Aquaculture business transfer — **looked for, not found**: Searched on 2026-12-27: "County Roscommon fish farm or fishing business transfer licence succession aquaculture". For aquaculture the results showed national and foreign pages only. No Roscommon procedure or advice service for taking over an aquaculture business was seen. Search results only for county pages; they were not opened.
+- New entrant and investment support — **looked for, not found**: Searched on 2026-12-27: "Roscommon commercial inland fishing eel aquaculture new entrant grant training 2026". Results showed Inland Fisheries Ireland funding calls (river habitat, angling), the Department's Young Fisher Scheme and other national EMFAF releases. The Department's FLAG launch release (page read) names the seven FLAG areas and Roscommon is not among the counties listed. No Roscommon call for new entrants or investment was seen.
+- Professional inland fishing and training — **looked for, not found**: Searched on 2026-12-27: "Roscommon commercial inland fishing eel aquaculture new entrant grant training 2026" and the 2026 commercial salmon rules. Bye-law No. 1027 of 2026 on draft and snap nets (PDF read) permits draft netting only on rivers in the Cork, Kerry, Ballinakill, Sligo and Letterkenny districts, none identified with Roscommon. BIM's aquaculture training page (read) names colleges in Cork and Donegal only. No Roscommon professional inland fishing right, training or advisory service was seen; national mobile training was not checked county by county.
 
 Still open:
 
@@ -2982,6 +4137,12 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Kvotu nodošana — **looked for, not found**: 27.12.2026. meklēts “Salaspils novads Daugava zveja kvotu nodošana zvejas tiesības konsultācijas zvejniekiem”. Redzēts: likumi.lv akti un citu novadu dokumenti. Šai teritorijai īpaša zvejas kvotu nodošanas kārtība netika atrasta. Rezultātos redzētie akti netika atvērti, tāpēc to saturs attiecībā uz tiesību vai limitu nodošanu nav pārbaudīts.
+- Atbalsts iesācējiem — **looked for, not found**: 27.12.2026. meklēts “Salaspils novads zvejniecība akvakultūra atbalsts jaunajiem uzņēmējiem grantu konkurss zivsaimniecība”. Redzēts: remigrācijas konkursa nolikums, LV portāla raksti, LAD faili; izlasīts “Ropažu Salaspils partnerības” 5. kārtas sludinājums (ELFLA, zivsaimniecība nav minēta). Izlasīta LAD EJZAF vietējo rīcības grupu rezultātu lapa (sešas grupas) un LV portāla raksts par 2026. gada valsts uzsaukumiem (t. sk. jaunā zvejnieka pirmā kuģa iegādei), kas nav īpaši šai teritorijai. Šai teritorijai īpašs uzsaukums netika atrasts; citas rezultātu lapas netika atvērtas.
+- Konsultācijas pārņemšanā — **looked for, not found**: 27.12.2026. meklēts “Salaspils novads Daugava zveja kvotu nodošana zvejas tiesības konsultācijas zvejniekiem” un “Salaspils novads zvejniecība akvakultūra atbalsts jaunajiem uzņēmējiem grantu konkurss zivsaimniecība”. Redzēts: likumi.lv akti un citu novadu dokumenti. Netika atrastas konsultācijas vai tīkls, kas šajā teritorijā būtu īpaši domāts zvejas vai zivju audzēšanas uzņēmuma pārņēmējiem vai nodevējiem. Skatīti galvenokārt meklēšanas rezultāti, tāpēc tas neapliecina, ka šādas palīdzības nav.
+
 ### Šalčininkų rajono savivaldybė — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -2989,6 +4150,12 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 ### Saldus novads — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Kvotu nodošana — **looked for, not found**: 27.12.2026. meklēts “Saldus novads zvejas kvotu nodošana zvejas tiesības konsultācijas zivju audzētājiem pārņemšana”. Redzēts: likumi.lv licencētās makšķerēšanas un zvejas noteikumi. Šai teritorijai īpaša zvejas kvotu nodošanas kārtība netika atrasta. Rezultātos redzētie akti netika atvērti, tāpēc to saturs attiecībā uz tiesību vai limitu nodošanu nav pārbaudīts.
+- Atbalsts iesācējiem — **looked for, not found**: 27.12.2026. meklēts “Saldus novads zvejniecība akvakultūra atbalsts jaunajiem uzņēmējiem zivju audzētava projektu konkurss”. Redzēts: LAD faili un Saldus novada līdzdalības budžeta nolikums. Izlasīta LAD EJZAF vietējo rīcības grupu rezultātu lapa (sešas grupas) un LV portāla raksts par 2026. gada valsts uzsaukumiem (t. sk. jaunā zvejnieka pirmā kuģa iegādei), kas nav īpaši šai teritorijai. Šai teritorijai īpašs uzsaukums netika atrasts; citas rezultātu lapas netika atvērtas.
+- Konsultācijas pārņemšanā — **looked for, not found**: 27.12.2026. meklēts “Saldus novads zvejas kvotu nodošana zvejas tiesības konsultācijas zivju audzētājiem pārņemšana” un “Saldus novads zvejniecība akvakultūra atbalsts jaunajiem uzņēmējiem zivju audzētava projektu konkurss”. Redzēts: likumi.lv licencētās makšķerēšanas un zvejas noteikumi. Netika atrastas konsultācijas vai tīkls, kas šajā teritorijā būtu īpaši domāts zvejas vai zivju audzēšanas uzņēmuma pārņēmējiem vai nodevējiem. Skatīti galvenokārt meklēšanas rezultāti, tāpēc tas neapliecina, ka šādas palīdzības nav.
 
 ### Salzburg — region
 
@@ -3002,25 +4169,61 @@ Still open:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «San Ġiljan Spinola Bay sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir» u «St Julian's Spinola fishermen young fishers grant fishing licence succession advice». Dehru, fost l-oħrajn, minuti ta’ sangiljanlc.gov.mt, artikli dwar l-ippjanar u l-baħar u, bit-tieni tfittxija, skemi ta’ pajjiżi oħra. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal San Ġiljan dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.
+- Għajnuna għal min jibda — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «San Ġiljan Spinola Bay sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir» u «St Julian's Spinola fishermen young fishers grant fishing licence succession advice». Dehru, fost l-oħrajn, minuti ta’ sangiljanlc.gov.mt, artikli dwar l-ippjanar u l-baħar u, bit-tieni tfittxija, skemi ta’ pajjiżi oħra. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda sejħa speċifika għal San Ġiljan, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «San Ġiljan Spinola Bay sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir» u «St Julian's Spinola fishermen young fishers grant fishing licence succession advice». Dehru, fost l-oħrajn, minuti ta’ sangiljanlc.gov.mt, artikli dwar l-ippjanar u l-baħar u, bit-tieni tfittxija, skemi ta’ pajjiżi oħra. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda paġna ta’ servizz ta’ parir jew netwerk speċifiku għal San Ġiljan għal min jieħu f’idejh jew jgħaddi attività tas-sajd.
+
 ### San Ġwann — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «San Ġwann sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «San Gwann Malta fishermen young fishers grant fishing licence succession advice». Dehru, fost l-oħrajn, dokumenti ta’ sangwannlc.gov.mt u ta’ sangiljanlc.gov.mt (lokalità oħra), dokumenti uffiċjali u artikli nazzjonali dwar is-sajd. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal San Ġwann dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.
+- Għajnuna għal min jibda — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «San Ġwann sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «San Gwann Malta fishermen young fishers grant fishing licence succession advice». Dehru, fost l-oħrajn, dokumenti ta’ sangwannlc.gov.mt u ta’ sangiljanlc.gov.mt (lokalità oħra), dokumenti uffiċjali u artikli nazzjonali dwar is-sajd. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda sejħa speċifika għal San Ġwann, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «San Ġwann sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «San Gwann Malta fishermen young fishers grant fishing licence succession advice». Dehru, fost l-oħrajn, dokumenti ta’ sangwannlc.gov.mt u ta’ sangiljanlc.gov.mt (lokalità oħra), dokumenti uffiċjali u artikli nazzjonali dwar is-sajd. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda paġna ta’ servizz ta’ parir jew netwerk speċifiku għal San Ġwann għal min jieħu f’idejh jew jgħaddi attività tas-sajd.
 
 ### San Lawrenz — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «San Lawrenz Dwejra sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «San Lawrenz Dwejra Gozo fishermen young fishers grant fishing licence succession advice». Dehru, fost l-oħrajn, paġni dwar il-protezzjoni tad-Dwejra, dokument ta’ sanlawrenzlc.gov.mt, artikli nazzjonali u gozo.gov.mt/?p=26909. Din tal-aħħar inqrat: tiddeskrivi s-Sezzjoni tas-Sajd f’Għawdex (slipways, winches, cards tal-pilastri), bla għajnuna jew parir dwar is-suċċessjoni. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal San Lawrenz dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.
+- Għajnuna għal min jibda — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «San Lawrenz Dwejra sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «San Lawrenz Dwejra Gozo fishermen young fishers grant fishing licence succession advice». Dehru, fost l-oħrajn, paġni dwar il-protezzjoni tad-Dwejra, dokument ta’ sanlawrenzlc.gov.mt, artikli nazzjonali u gozo.gov.mt/?p=26909. Din tal-aħħar inqrat: tiddeskrivi s-Sezzjoni tas-Sajd f’Għawdex (slipways, winches, cards tal-pilastri), bla għajnuna jew parir dwar is-suċċessjoni. Fir-riżultati ma dehret l-ebda sejħa speċifika għal San Lawrenz, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fit-2026-12-27 saru t-tfittxijiet «San Lawrenz Dwejra sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «San Lawrenz Dwejra Gozo fishermen young fishers grant fishing licence succession advice». Dehru, fost l-oħrajn, paġni dwar il-protezzjoni tad-Dwejra, dokument ta’ sanlawrenzlc.gov.mt, artikli nazzjonali u gozo.gov.mt/?p=26909. Din tal-aħħar inqrat: tiddeskrivi s-Sezzjoni tas-Sajd f’Għawdex (slipways, winches, cards tal-pilastri), bla għajnuna jew parir dwar is-suċċessjoni. Fir-riżultati ma dehret l-ebda paġna ta’ servizz ta’ parir jew netwerk speċifiku għal San Lawrenz għal min jieħu f’idejh jew jgħaddi attività tas-sajd.
+
 ### San Pawl il-Baħar — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fis-27/12/2026 saru żewġ tfittxijiet fil-web dwar San Pawl il-Baħar: «San Pawl il-Baħar sajjieda liċenzja tas-sajd wirt wara l-mewt Kunsill Lokali» u «San Pawl il-Baħar għajnuna sajjieda żgħażagħ l-ewwel bastiment parir suċċessjoni». Riżultati tal-ewwel: minuti u rapport annwali tal-Kunsill Lokali (sanpawlilbaharlc.gov.mt). Tat-tieni: minuti tal-Kunsill Lokali, dokumenti ta' um.edu.mt dwar l-istorja tal-lokalità u avviż ta' transport.gov.mt dwar logħob tan-nar. Fit-titli ma deher ebda regola ta' San Pawl il-Baħar dwar il-liċenzja tas-sajd wara l-mewt tad-detentur. Inqraw biss it-titli u l-indirizzi tar-riżultati; ebda paġna ma nfetħet.
+- Għajnuna għal min jibda — **looked for, not found**: Fis-27/12/2026 saru żewġ tfittxijiet fil-web dwar San Pawl il-Baħar: «San Pawl il-Baħar sajjieda liċenzja tas-sajd wirt wara l-mewt Kunsill Lokali» u «San Pawl il-Baħar għajnuna sajjieda żgħażagħ l-ewwel bastiment parir suċċessjoni». Riżultati tal-ewwel: minuti u rapport annwali tal-Kunsill Lokali (sanpawlilbaharlc.gov.mt). Tat-tieni: minuti tal-Kunsill Lokali, dokumenti ta' um.edu.mt dwar l-istorja tal-lokalità u avviż ta' transport.gov.mt dwar logħob tan-nar. Fit-titli ma deher ebda sejħa jew għajnuna speċifika għal San Pawl il-Baħar għall-ewwel bastiment jew għal sajjieda żgħażagħ. Inqraw biss it-titli u l-indirizzi tar-riżultati; ebda paġna ma nfetħet.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fis-27/12/2026 saru żewġ tfittxijiet fil-web dwar San Pawl il-Baħar: «San Pawl il-Baħar sajjieda liċenzja tas-sajd wirt wara l-mewt Kunsill Lokali» u «San Pawl il-Baħar għajnuna sajjieda żgħażagħ l-ewwel bastiment parir suċċessjoni». Riżultati tal-ewwel: minuti u rapport annwali tal-Kunsill Lokali (sanpawlilbaharlc.gov.mt). Tat-tieni: minuti tal-Kunsill Lokali, dokumenti ta' um.edu.mt dwar l-istorja tal-lokalità u avviż ta' transport.gov.mt dwar logħob tan-nar. Fit-titli ma deher ebda servizz ta' parir jew netwerk ta' San Pawl il-Baħar dwar it-teħid jew il-għoti ta' attività tas-sajd. Inqraw biss it-titli u l-indirizzi tar-riżultati; ebda paġna ma nfetħet.
 
 ### Santa Luċija — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fis-27/12/2026 saru żewġ tfittxijiet fil-web dwar Santa Luċija: «Santa Luċija Malta sajjieda liċenzja tas-sajd wirt wara l-mewt» u «Santa Luċija Kunsill Lokali għajnuna sajjieda żgħażagħ parir suċċessjoni sajd». Riżultati tal-ewwel: minuti tal-Kunsill Lokali (santalucijalc.gov.mt), liġijiet nazzjonali fuq parlament.mt u faolex, dokumenti tad-Dipartiment tas-Sajd (dfa.gov.mt, qualityofservice.gov.mt). Tat-tieni: kważi biss minuti tal-Kunsill Lokali (santalucijalc.gov.mt). Fit-titli ma deher ebda regola ta' Santa Luċija dwar il-liċenzja tas-sajd wara l-mewt tad-detentur. Inqraw biss it-titli u l-indirizzi tar-riżultati; ebda paġna ma nfetħet.
+- Għajnuna għal min jibda — **looked for, not found**: Fis-27/12/2026 saru żewġ tfittxijiet fil-web dwar Santa Luċija: «Santa Luċija Malta sajjieda liċenzja tas-sajd wirt wara l-mewt» u «Santa Luċija Kunsill Lokali għajnuna sajjieda żgħażagħ parir suċċessjoni sajd». Riżultati tal-ewwel: minuti tal-Kunsill Lokali (santalucijalc.gov.mt), liġijiet nazzjonali fuq parlament.mt u faolex, dokumenti tad-Dipartiment tas-Sajd (dfa.gov.mt, qualityofservice.gov.mt). Tat-tieni: kważi biss minuti tal-Kunsill Lokali (santalucijalc.gov.mt). Fit-titli ma deher ebda sejħa jew għajnuna speċifika għal Santa Luċija għall-ewwel bastiment jew għal sajjieda żgħażagħ. Inqraw biss it-titli u l-indirizzi tar-riżultati; ebda paġna ma nfetħet.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fis-27/12/2026 saru żewġ tfittxijiet fil-web dwar Santa Luċija: «Santa Luċija Malta sajjieda liċenzja tas-sajd wirt wara l-mewt» u «Santa Luċija Kunsill Lokali għajnuna sajjieda żgħażagħ parir suċċessjoni sajd». Riżultati tal-ewwel: minuti tal-Kunsill Lokali (santalucijalc.gov.mt), liġijiet nazzjonali fuq parlament.mt u faolex, dokumenti tad-Dipartiment tas-Sajd (dfa.gov.mt, qualityofservice.gov.mt). Tat-tieni: kważi biss minuti tal-Kunsill Lokali (santalucijalc.gov.mt). Fit-titli ma deher ebda servizz ta' parir jew netwerk ta' Santa Luċija dwar it-teħid jew il-għoti ta' attività tas-sajd. Inqraw biss it-titli u l-indirizzi tar-riżultati; ebda paġna ma nfetħet.
+
 ### Santa Venera — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fis-27/12/2026 saru żewġ tfittxijiet fil-web dwar Santa Venera: «Santa Venera sajjieda liċenzja tas-sajd wirt wara l-mewt» u «Santa Venera għajnuna sajjieda żgħażagħ l-ewwel bastiment parir suċċessjoni». Riżultati tal-ewwel: minuti tal-Kunsill Lokali (santaveneralc.gov.mt), liġijiet nazzjonali fuq parlament.mt u faolex u strateġija fuq dfa.gov.mt. Tat-tieni: minuti tal-Kunsill Lokali, paġni ta' education.gov.mt u dokumenti ta' um.edu.mt dwar suġġetti oħra. Fit-titli ma deher ebda regola ta' Santa Venera dwar il-liċenzja tas-sajd wara l-mewt tad-detentur. Inqraw biss it-titli u l-indirizzi tar-riżultati; ebda paġna ma nfetħet.
+- Għajnuna għal min jibda — **looked for, not found**: Fis-27/12/2026 saru żewġ tfittxijiet fil-web dwar Santa Venera: «Santa Venera sajjieda liċenzja tas-sajd wirt wara l-mewt» u «Santa Venera għajnuna sajjieda żgħażagħ l-ewwel bastiment parir suċċessjoni». Riżultati tal-ewwel: minuti tal-Kunsill Lokali (santaveneralc.gov.mt), liġijiet nazzjonali fuq parlament.mt u faolex u strateġija fuq dfa.gov.mt. Tat-tieni: minuti tal-Kunsill Lokali, paġni ta' education.gov.mt u dokumenti ta' um.edu.mt dwar suġġetti oħra. Fit-titli ma deher ebda sejħa jew għajnuna speċifika għal Santa Venera għall-ewwel bastiment jew għal sajjieda żgħażagħ. Inqraw biss it-titli u l-indirizzi tar-riżultati; ebda paġna ma nfetħet.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fis-27/12/2026 saru żewġ tfittxijiet fil-web dwar Santa Venera: «Santa Venera sajjieda liċenzja tas-sajd wirt wara l-mewt» u «Santa Venera għajnuna sajjieda żgħażagħ l-ewwel bastiment parir suċċessjoni». Riżultati tal-ewwel: minuti tal-Kunsill Lokali (santaveneralc.gov.mt), liġijiet nazzjonali fuq parlament.mt u faolex u strateġija fuq dfa.gov.mt. Tat-tieni: minuti tal-Kunsill Lokali, paġni ta' education.gov.mt u dokumenti ta' um.edu.mt dwar suġġetti oħra. Fit-titli ma deher ebda servizz ta' parir jew netwerk ta' Santa Venera dwar it-teħid jew il-għoti ta' attività tas-sajd. Inqraw biss it-titli u l-indirizzi tar-riżultati; ebda paġna ma nfetħet.
 
 ### Sardegna — region
 
@@ -3033,6 +4236,13 @@ Still open:
 ### Satakunta — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Kalastusaluksen tai kalastusyrityksen luovutus — **looked for, not found**: Haettu 27.12.2026: ”Satakunta … alus omistajanvaihdos”. Tuloksissa oli Rauman kaupungin yleinen yrityksen omistajanvaihdossivu ja kalasatamakartoitus, mutta ei Satakunnan omaa kalastusaluksen tai kalastusyrityksen luovutuksen menettelyä tai palvelua. Vain hakutulokset tarkasteltiin, sivuja ei luettu.
+- Vesiviljelylaitoksen siirto — **looked for, not found**: Haettu 27.12.2026: ”Satakunta vesiviljely kalankasvatus yritys sukupolvenvaihdos ympäristölupa siirto”. Tuloksissa oli kalankasvatuksen lupa- ja YVA-asiakirjoja (useita Varsinais-Suomesta) sekä maatalouden sukupolvenvaihdosaineistoa, ei vesiviljelylaitoksen siirtoa koskevaa Satakunnan ohjetta. Vain hakutulokset tarkasteltiin.
+- Uusien yrittäjien rahoitus — **looked for, not found**: Haettu 27.12.2026: ”…aloittava kalastaja tuki … Kalaleader”. Tuloksissa näkyi yleisiä starttiraha- ja hankesivuja, mutta ei Satakunnan omaa avointa hakua kaupallisen kalastuksen tai vesiviljelyn uusille yrittäjille. Kalaleader-ryhmän omia sivuja ei noussut hakuun eikä luettu.
+- Kaupallinen sisävesikalastus ja koulutus — **looked for, not found**: Haettu 27.12.2026: ”…koulutus”, ”…sisävesikalastus” ja kalatalouden koulutus Satakunnassa. Satakunnan omaa ammattikalastuksen koulutusta tai neuvontaa ei näkynyt hakutuloksissa; sivuja ei luettu.
 
 Still open:
 
@@ -3084,6 +4294,12 @@ Still open:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Kvotu nodošana — **looked for, not found**: 27.12.2026. meklēts “Siguldas novads zvejas kvotu nodošana zvejas tiesības konsultācijas zvejniekiem pārņemšana”. Redzēts: likumi.lv un vestnesis.lv zvejas akti. Šai teritorijai īpaša zvejas kvotu nodošanas kārtība netika atrasta. Rezultātos redzētie akti netika atvērti, tāpēc to saturs attiecībā uz tiesību vai limitu nodošanu nav pārbaudīts.
+- Atbalsts iesācējiem — **looked for, not found**: 27.12.2026. meklēts “Siguldas novads zvejniecība akvakultūra atbalsts jaunajiem uzņēmējiem zivju audzētava konkurss”. Redzēts: sigulda.lv uzņēmēju konkursu dokumenti, LAD faili. Izlasīta LAD EJZAF vietējo rīcības grupu rezultātu lapa (sešas grupas) un LV portāla raksts par 2026. gada valsts uzsaukumiem (t. sk. jaunā zvejnieka pirmā kuģa iegādei), kas nav īpaši šai teritorijai. Šai teritorijai īpašs uzsaukums netika atrasts; citas rezultātu lapas netika atvērtas.
+- Konsultācijas pārņemšanā — **looked for, not found**: 27.12.2026. meklēts “Siguldas novads zvejas kvotu nodošana zvejas tiesības konsultācijas zvejniekiem pārņemšana” un “Siguldas novads zvejniecība akvakultūra atbalsts jaunajiem uzņēmējiem zivju audzētava konkurss”. Redzēts: likumi.lv un vestnesis.lv zvejas akti. Netika atrastas konsultācijas vai tīkls, kas šajā teritorijā būtu īpaši domāts zvejas vai zivju audzēšanas uzņēmuma pārņēmējiem vai nodevējiem. Skatīti galvenokārt meklēšanas rezultāti, tāpēc tas neapliecina, ka šādas palīdzības nav.
+
 ### Šilalės rajono savivaldybė — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -3103,6 +4319,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 ### Skåne län — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Byte av innehavare eller ägare — **looked for, not found**: 2026-12-27: sökningar «Skåne yrkesfiske generationsskifte unga fiskare stöd rådgivning Leader fiskeområde Österlen Sydkusten 2026» / «Skåne utbildning yrkesfiskare vattenbruk Simrishamn Marint centrum fiskodling tillstånd överlåtelse länsstyrelsen Skåne». Träffar bl.a. från lansstyrelsen.se, simrishamn.se, gu.se och riksdagen.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte byte av ägare eller licensinnehavare. Ingen länsspecifik regel eller blankett för överlåtelse sågs; de nationella reglerna finns i den nationella kartläggningen.
+- Startstöd för nya i yrket — **looked for, not found**: 2026-12-27: sökningar «Skåne yrkesfiske generationsskifte unga fiskare stöd rådgivning Leader fiskeområde Österlen Sydkusten 2026» / «Skåne utbildning yrkesfiskare vattenbruk Simrishamn Marint centrum fiskodling tillstånd överlåtelse länsstyrelsen Skåne». Träffar bl.a. från lansstyrelsen.se, simrishamn.se, gu.se och riksdagen.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte stöd riktat till nya yrkesfiskare. Sidan nämner EU-stöd till investeringar men inget startstöd. Inget länseget eller Leader-baserat startstöd för fiske eller vattenbruk sågs.
+- Yrkesutbildning — **looked for, not found**: 2026-12-27: sökningar «Skåne yrkesfiske generationsskifte unga fiskare stöd rådgivning Leader fiskeområde Österlen Sydkusten 2026» / «Skåne utbildning yrkesfiskare vattenbruk Simrishamn Marint centrum fiskodling tillstånd överlåtelse länsstyrelsen Skåne». Träffar bl.a. från lansstyrelsen.se, simrishamn.se, gu.se och riksdagen.se; av dem sågs titlar och adresser. Länsstyrelsens fiskerinäringssida lästes och anger ingen utbildning i länet. Ingen yrkesutbildning i yrkesfiske eller vattenbruk med plats i länet sågs.
+- Rådgivning vid generationsskifte — **looked for, not found**: 2026-12-27: sökningar «Skåne yrkesfiske generationsskifte unga fiskare stöd rådgivning Leader fiskeområde Österlen Sydkusten 2026» / «Skåne utbildning yrkesfiskare vattenbruk Simrishamn Marint centrum fiskodling tillstånd överlåtelse länsstyrelsen Skåne». Träffar bl.a. från lansstyrelsen.se, simrishamn.se, gu.se och riksdagen.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte generationsskifte eller rådgivning om det. Ingen rådgivning eller nätverk för ägar- eller generationsskifte i fiske eller vattenbruk i länet sågs.
 
 ### Skuodo rajono savivaldybė — region
 
@@ -3124,13 +4347,32 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Kvotu nodošana — **looked for, not found**: 27.12.2026. meklēts “Smiltenes novads zvejas kvotu nodošana zvejas tiesības konsultācijas zvejniekiem pārņemšana”. Redzēts: likumi.lv zvejas noteikumi un smiltenesnovads.lv dokumenti. Šai teritorijai īpaša zvejas kvotu nodošanas kārtība netika atrasta. Rezultātos redzētie akti netika atvērti, tāpēc to saturs attiecībā uz tiesību vai limitu nodošanu nav pārbaudīts.
+- Atbalsts iesācējiem — **looked for, not found**: 27.12.2026. meklēts “Smiltenes novads zvejniecība akvakultūra atbalsts jaunajiem uzņēmējiem zivju audzētava konkurss”. Redzēts: smiltenesnovads.lv, ZM un LAD dokumenti. Izlasīta LAD EJZAF vietējo rīcības grupu rezultātu lapa (sešas grupas) un LV portāla raksts par 2026. gada valsts uzsaukumiem (t. sk. jaunā zvejnieka pirmā kuģa iegādei), kas nav īpaši šai teritorijai. Šai teritorijai īpašs uzsaukums netika atrasts; citas rezultātu lapas netika atvērtas.
+- Konsultācijas pārņemšanā — **looked for, not found**: 27.12.2026. meklēts “Smiltenes novads zvejas kvotu nodošana zvejas tiesības konsultācijas zvejniekiem pārņemšana” un “Smiltenes novads zvejniecība akvakultūra atbalsts jaunajiem uzņēmējiem zivju audzētava konkurss”. Redzēts: likumi.lv zvejas noteikumi un smiltenesnovads.lv dokumenti. Netika atrastas konsultācijas vai tīkls, kas šajā teritorijā būtu īpaši domāts zvejas vai zivju audzēšanas uzņēmuma pārņēmējiem vai nodevējiem. Skatīti galvenokārt meklēšanas rezultāti, tāpēc tas neapliecina, ka šādas palīdzības nav.
+
 ### Södermanlands län — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Byte av innehavare eller ägare — **looked for, not found**: 2026-12-27: sökningar «Södermanlands län yrkesfiske skärgård Mälaren Hjälmaren generationsskifte startstöd rådgivning Leader 2026» / «Södermanland utbildning yrkesfiske vattenbruk fiskodling ny ägare länsstyrelsen Södermanland fiskerinäring». Träffar bl.a. från lansstyrelsen.se, gu.se och ifiske.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte byte av ägare eller licensinnehavare. Ingen länsspecifik regel eller blankett för överlåtelse sågs; de nationella reglerna finns i den nationella kartläggningen.
+- Startstöd för nya i yrket — **looked for, not found**: 2026-12-27: sökningar «Södermanlands län yrkesfiske skärgård Mälaren Hjälmaren generationsskifte startstöd rådgivning Leader 2026» / «Södermanland utbildning yrkesfiske vattenbruk fiskodling ny ägare länsstyrelsen Södermanland fiskerinäring». Träffar bl.a. från lansstyrelsen.se, gu.se och ifiske.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte stöd riktat till nya yrkesfiskare. Det enda startstödet där är det nationella för vattenbruk hos Jordbruksverket, som redan finns i den nationella kartläggningen. Inget länseget eller Leader-baserat startstöd för fiske eller vattenbruk sågs.
+- Yrkesutbildning — **looked for, not found**: 2026-12-27: sökningar «Södermanlands län yrkesfiske skärgård Mälaren Hjälmaren generationsskifte startstöd rådgivning Leader 2026» / «Södermanland utbildning yrkesfiske vattenbruk fiskodling ny ägare länsstyrelsen Södermanland fiskerinäring». Träffar bl.a. från lansstyrelsen.se, gu.se och ifiske.se; av dem sågs titlar och adresser. Länsstyrelsens fiskerinäringssida lästes och anger ingen utbildning i länet. Ingen yrkesutbildning i yrkesfiske eller vattenbruk med plats i länet sågs.
+- Rådgivning vid generationsskifte — **looked for, not found**: 2026-12-27: sökningar «Södermanlands län yrkesfiske skärgård Mälaren Hjälmaren generationsskifte startstöd rådgivning Leader 2026» / «Södermanland utbildning yrkesfiske vattenbruk fiskodling ny ägare länsstyrelsen Södermanland fiskerinäring». Träffar bl.a. från lansstyrelsen.se, gu.se och ifiske.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte generationsskifte eller rådgivning om det. Ingen rådgivning eller nätverk för ägar- eller generationsskifte i fiske eller vattenbruk i länet sågs.
+
 ### Somogy — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Öröklés — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Somogy halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási haszonbérlet öröklés”. A találatok: a baranyai és vasi hatóságok halastavi üzemeltetési engedélyezési közleményei (köztük somogyi helyszínűnek tűnő ügyek) és a halgazdálkodási törvény angol fordítása; átvételi útmutató a címek között nem volt. A haszonbérlet vagy engedély jogosultjának halálára vonatkozó, Somogy területéhez kötött szabályt vagy útmutatót nem azonosítottunk. Csak a találati listát néztük, az oldalakat ehhez a régióhoz nem olvastuk.
+- Haltermelő telep átvétele — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Somogy halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási haszonbérlet öröklés”. A találatok: a baranyai és vasi hatóságok halastavi üzemeltetési engedélyezési közleményei (köztük somogyi helyszínűnek tűnő ügyek) és a halgazdálkodási törvény angol fordítása; átvételi útmutató a címek között nem volt. Haltermelő telep átvételére (vízjogi engedély, regisztráció átruházása) szóló, Somogy területéhez kötött eljárási útmutatót nem azonosítottunk; az országos szabályokat az országos kutatás kezeli. Csak a találati listát néztük, az oldalakat nem olvastuk.
+- Képzés — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Somogy vármegye halgazdálkodási szakképzés haltenyésztő technikus Kaposvár halászat 2026”. A találatok: egy kaposvári egyetemi halnevelő kutatóbázisról szóló hír, felnőttoktatási tájékoztatók (egészségügyi) és egy nem olvasható halászvizsga-tájékoztató (docx, a megye nem ismert). Somogy területén halgazdálkodási szakképzést nem azonosítottunk; ez nem jelenti, hogy nincs.
 
 ### Splitsko-dalmatinska županija — region
 
@@ -3152,6 +4394,12 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Dědění — **looked for, not found**: 27.12.2026 hledáno: „Středočeský kraj rybníkářství dědictví rybníka povolení výkonu rybářského práva registrace akvakultury krajská veterinární správa“. Ve výsledcích (portal.gov.cz, mze.gov.cz, sbirkapp.gov.cz a další) nebylo nalezeno pravidlo pro dědění či převod povolení specifické pro území Středočeský kraj. Stránky k dědění nebyly otevřeny, posouzeny jen výsledky hledání. Celostátní pravidla se posuzují v národním zadání.
+- Veterinární registrace — **looked for, not found**: 27.12.2026 hledáno: „Středočeský kraj rybníkářství dědictví rybníka povolení výkonu rybářského práva registrace akvakultury krajská veterinární správa“. Výsledky nepřinesly zvláštní postup registrace chovu ryb ani jejího převodu pro území Středočeský kraj; objevily se nanejvýš celostátní služby na portal.gov.cz. Posouzeny jen výsledky hledání, stránky veterinární správy nebyly čteny.
+- Vzdělávání — **looked for, not found**: 27.12.2026 hledáno: „Středočeský kraj rybář rybníkář střední odborné učiliště rybářství vzdělávání kurz chov ryb“. Ve výsledcích (nsp.cz, narodnikvalifikace.cz, edu.cz a další) nebyla nalezena odborná nabídka pro rybníkáře na území Středočeský kraj. Doplňkově hledán obor 41-53-H/01 v tomto území. Nejde o úplný soupis škol a kurzů.
+
 ### Švenčionių rajono savivaldybė — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -3168,21 +4416,51 @@ Still open:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Öröklés — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Szabolcs-Szatmár-Bereg halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási haszonbérlet öröklés”. A találatok: országos jogszabályok, vízgazdálkodási fellebbezési tájékoztató és halgazdálkodási terv jóváhagyásáról szóló dokumentum. A haszonbérlet vagy engedély jogosultjának halálára vonatkozó, Szabolcs-Szatmár-Bereg területéhez kötött szabályt vagy útmutatót nem azonosítottunk. Csak a találati listát néztük, az oldalakat ehhez a régióhoz nem olvastuk.
+- Haltermelő telep átvétele — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Szabolcs-Szatmár-Bereg halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási haszonbérlet öröklés”. A találatok: országos jogszabályok, vízgazdálkodási fellebbezési tájékoztató és halgazdálkodási terv jóváhagyásáról szóló dokumentum. Haltermelő telep átvételére (vízjogi engedély, regisztráció átruházása) szóló, Szabolcs-Szatmár-Bereg területéhez kötött eljárási útmutatót nem azonosítottunk; az országos szabályokat az országos kutatás kezeli. Csak a találati listát néztük, az oldalakat nem olvastuk.
+- Képzés — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Szabolcs-Szatmár-Bereg halgazdálkodási szakképzés haltenyésztő tanfolyam Nyíregyháza 2026”. A találatok: pályaválasztási rendezvények hírei és a Debreceni Egyetem (nem helyi) képzési anyagai; helyi halászati képzés nem látszott. Szabolcs-Szatmár-Bereg területén halgazdálkodási szakképzést nem azonosítottunk; ez nem jelenti, hogy nincs.
+
 ### Ta’ Kerċem — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fis-27/12/2026 saru żewġ tfittxijiet fil-web dwar Ta' Kerċem: «Ta' Kerċem Għawdex sajjieda liċenzja tas-sajd wirt wara l-mewt» u «Ta' Kerċem Għawdex għajnuna sajjieda żgħażagħ parir suċċessjoni EMFAF». Riżultati tal-ewwel: minuti tal-Kunsill Lokali (kercemlc.gov.mt), avviżi ta' transport.gov.mt u liġi nazzjonali fuq parlament.mt. Tat-tieni: skemi għall-għaqdiet f'Għawdex (gozo.gov.mt) u skemi għaż-żgħażagħ (edukazzjoni.gov.mt, Erasmus+), li mit-titli tagħhom mhumiex dwar is-sajd. Fit-titli ma deher ebda regola ta' Ta' Kerċem dwar il-liċenzja tas-sajd wara l-mewt tad-detentur. Inqraw biss it-titli u l-indirizzi tar-riżultati; ebda paġna ma nfetħet.
+- Għajnuna għal min jibda — **looked for, not found**: Fis-27/12/2026 saru żewġ tfittxijiet fil-web dwar Ta' Kerċem: «Ta' Kerċem Għawdex sajjieda liċenzja tas-sajd wirt wara l-mewt» u «Ta' Kerċem Għawdex għajnuna sajjieda żgħażagħ parir suċċessjoni EMFAF». Riżultati tal-ewwel: minuti tal-Kunsill Lokali (kercemlc.gov.mt), avviżi ta' transport.gov.mt u liġi nazzjonali fuq parlament.mt. Tat-tieni: skemi għall-għaqdiet f'Għawdex (gozo.gov.mt) u skemi għaż-żgħażagħ (edukazzjoni.gov.mt, Erasmus+), li mit-titli tagħhom mhumiex dwar is-sajd. Fit-titli ma deher ebda sejħa jew għajnuna speċifika għal Ta' Kerċem għall-ewwel bastiment jew għal sajjieda żgħażagħ. Inqraw biss it-titli u l-indirizzi tar-riżultati; ebda paġna ma nfetħet.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fis-27/12/2026 saru żewġ tfittxijiet fil-web dwar Ta' Kerċem: «Ta' Kerċem Għawdex sajjieda liċenzja tas-sajd wirt wara l-mewt» u «Ta' Kerċem Għawdex għajnuna sajjieda żgħażagħ parir suċċessjoni EMFAF». Riżultati tal-ewwel: minuti tal-Kunsill Lokali (kercemlc.gov.mt), avviżi ta' transport.gov.mt u liġi nazzjonali fuq parlament.mt. Tat-tieni: skemi għall-għaqdiet f'Għawdex (gozo.gov.mt) u skemi għaż-żgħażagħ (edukazzjoni.gov.mt, Erasmus+), li mit-titli tagħhom mhumiex dwar is-sajd. Fit-titli ma deher ebda servizz ta' parir jew netwerk ta' Ta' Kerċem dwar it-teħid jew il-għoti ta' attività tas-sajd. Inqraw biss it-titli u l-indirizzi tar-riżultati; ebda paġna ma nfetħet.
 
 ### Ta’ Sannat — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fis-27/12/2026 saru żewġ tfittxijiet fil-web dwar Ta' Sannat: «Ta' Sannat Għawdex sajjieda liċenzja tas-sajd wirt wara l-mewt» u «Ta' Sannat Għawdex għajnuna sajjieda żgħażagħ parir suċċessjoni sajd». Riżultati tal-ewwel: minuti tal-Kunsill Lokali (sannatlc.gov.mt), strateġija fuq dfa.gov.mt u avviż ta' transport.gov.mt. Tat-tieni: minuti tal-Kunsill Lokali, skemi għaż-żgħażagħ (edukazzjoni.gov.mt) u skemi għall-għaqdiet (gozo.gov.mt), li mit-titli tagħhom mhumiex dwar is-sajd. Fit-titli ma deher ebda regola ta' Ta' Sannat dwar il-liċenzja tas-sajd wara l-mewt tad-detentur. Inqraw biss it-titli u l-indirizzi tar-riżultati; ebda paġna ma nfetħet.
+- Għajnuna għal min jibda — **looked for, not found**: Fis-27/12/2026 saru żewġ tfittxijiet fil-web dwar Ta' Sannat: «Ta' Sannat Għawdex sajjieda liċenzja tas-sajd wirt wara l-mewt» u «Ta' Sannat Għawdex għajnuna sajjieda żgħażagħ parir suċċessjoni sajd». Riżultati tal-ewwel: minuti tal-Kunsill Lokali (sannatlc.gov.mt), strateġija fuq dfa.gov.mt u avviż ta' transport.gov.mt. Tat-tieni: minuti tal-Kunsill Lokali, skemi għaż-żgħażagħ (edukazzjoni.gov.mt) u skemi għall-għaqdiet (gozo.gov.mt), li mit-titli tagħhom mhumiex dwar is-sajd. Fit-titli ma deher ebda sejħa jew għajnuna speċifika għal Ta' Sannat għall-ewwel bastiment jew għal sajjieda żgħażagħ. Inqraw biss it-titli u l-indirizzi tar-riżultati; ebda paġna ma nfetħet.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fis-27/12/2026 saru żewġ tfittxijiet fil-web dwar Ta' Sannat: «Ta' Sannat Għawdex sajjieda liċenzja tas-sajd wirt wara l-mewt» u «Ta' Sannat Għawdex għajnuna sajjieda żgħażagħ parir suċċessjoni sajd». Riżultati tal-ewwel: minuti tal-Kunsill Lokali (sannatlc.gov.mt), strateġija fuq dfa.gov.mt u avviż ta' transport.gov.mt. Tat-tieni: minuti tal-Kunsill Lokali, skemi għaż-żgħażagħ (edukazzjoni.gov.mt) u skemi għall-għaqdiet (gozo.gov.mt), li mit-titli tagħhom mhumiex dwar is-sajd. Fit-titli ma deher ebda servizz ta' parir jew netwerk ta' Ta' Sannat dwar it-teħid jew il-għoti ta' attività tas-sajd. Inqraw biss it-titli u l-indirizzi tar-riżultati; ebda paġna ma nfetħet.
+
 ### Ta’ Xbiex — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fis-27/12/2026 saru żewġ tfittxijiet fil-web dwar Ta' Xbiex: «Ta' Xbiex sajjieda liċenzja tas-sajd wirt wara l-mewt» u «Ta' Xbiex għajnuna sajjieda żgħażagħ l-ewwel bastiment parir suċċessjoni». Riżultati tal-ewwel: liġijiet nazzjonali (parlament.mt, faolex), paġna tal-FAO dwar is-sajd artiġjanali f'Ta' Xbiex (Msida Creek), seduti tal-Kunsill Lokali (taxbiexlc.gov.mt) u aħbarijiet lokali. Tat-tieni: seduti tal-Kunsill Lokali, dokumenti ta' um.edu.mt dwar il-lokalità u aħbarijiet mhux dwar is-sajd. Fit-titli ma deher ebda regola ta' Ta' Xbiex dwar il-liċenzja tas-sajd wara l-mewt tad-detentur. Inqraw biss it-titli u l-indirizzi tar-riżultati; ebda paġna ma nfetħet.
+- Għajnuna għal min jibda — **looked for, not found**: Fis-27/12/2026 saru żewġ tfittxijiet fil-web dwar Ta' Xbiex: «Ta' Xbiex sajjieda liċenzja tas-sajd wirt wara l-mewt» u «Ta' Xbiex għajnuna sajjieda żgħażagħ l-ewwel bastiment parir suċċessjoni». Riżultati tal-ewwel: liġijiet nazzjonali (parlament.mt, faolex), paġna tal-FAO dwar is-sajd artiġjanali f'Ta' Xbiex (Msida Creek), seduti tal-Kunsill Lokali (taxbiexlc.gov.mt) u aħbarijiet lokali. Tat-tieni: seduti tal-Kunsill Lokali, dokumenti ta' um.edu.mt dwar il-lokalità u aħbarijiet mhux dwar is-sajd. Fit-titli ma deher ebda sejħa jew għajnuna speċifika għal Ta' Xbiex għall-ewwel bastiment jew għal sajjieda żgħażagħ. Inqraw biss it-titli u l-indirizzi tar-riżultati; ebda paġna ma nfetħet.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fis-27/12/2026 saru żewġ tfittxijiet fil-web dwar Ta' Xbiex: «Ta' Xbiex sajjieda liċenzja tas-sajd wirt wara l-mewt» u «Ta' Xbiex għajnuna sajjieda żgħażagħ l-ewwel bastiment parir suċċessjoni». Riżultati tal-ewwel: liġijiet nazzjonali (parlament.mt, faolex), paġna tal-FAO dwar is-sajd artiġjanali f'Ta' Xbiex (Msida Creek), seduti tal-Kunsill Lokali (taxbiexlc.gov.mt) u aħbarijiet lokali. Tat-tieni: seduti tal-Kunsill Lokali, dokumenti ta' um.edu.mt dwar il-lokalità u aħbarijiet mhux dwar is-sajd. Fit-titli ma deher ebda servizz ta' parir jew netwerk ta' Ta' Xbiex dwar it-teħid jew il-għoti ta' attività tas-sajd. Inqraw biss it-titli u l-indirizzi tar-riżultati; ebda paġna ma nfetħet.
+
 ### Tal-Pietà — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fis-27/12/2026 saru żewġ tfittxijiet fil-web dwar Tal-Pietà: «Tal-Pietà Malta sajjieda liċenzja tas-sajd wirt wara l-mewt» u «Tal-Pietà Kunsill Lokali għajnuna sajjieda żgħażagħ parir suċċessjoni sajd». Riżultati tal-ewwel: liġijiet nazzjonali (parlament.mt, faolex, un.org), avviżi ta' transport.gov.mt u dokumenti tad-Dipartiment tas-Sajd (dfa.gov.mt, qualityofservice.gov.mt). Tat-tieni: biss minuti tal-Kunsill Lokali (pietalc.gov.mt). Fit-titli ma deher ebda regola ta' Tal-Pietà dwar il-liċenzja tas-sajd wara l-mewt tad-detentur. Inqraw biss it-titli u l-indirizzi tar-riżultati; ebda paġna ma nfetħet.
+- Għajnuna għal min jibda — **looked for, not found**: Fis-27/12/2026 saru żewġ tfittxijiet fil-web dwar Tal-Pietà: «Tal-Pietà Malta sajjieda liċenzja tas-sajd wirt wara l-mewt» u «Tal-Pietà Kunsill Lokali għajnuna sajjieda żgħażagħ parir suċċessjoni sajd». Riżultati tal-ewwel: liġijiet nazzjonali (parlament.mt, faolex, un.org), avviżi ta' transport.gov.mt u dokumenti tad-Dipartiment tas-Sajd (dfa.gov.mt, qualityofservice.gov.mt). Tat-tieni: biss minuti tal-Kunsill Lokali (pietalc.gov.mt). Fit-titli ma deher ebda sejħa jew għajnuna speċifika għal Tal-Pietà għall-ewwel bastiment jew għal sajjieda żgħażagħ. Inqraw biss it-titli u l-indirizzi tar-riżultati; ebda paġna ma nfetħet.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fis-27/12/2026 saru żewġ tfittxijiet fil-web dwar Tal-Pietà: «Tal-Pietà Malta sajjieda liċenzja tas-sajd wirt wara l-mewt» u «Tal-Pietà Kunsill Lokali għajnuna sajjieda żgħażagħ parir suċċessjoni sajd». Riżultati tal-ewwel: liġijiet nazzjonali (parlament.mt, faolex, un.org), avviżi ta' transport.gov.mt u dokumenti tad-Dipartiment tas-Sajd (dfa.gov.mt, qualityofservice.gov.mt). Tat-tieni: biss minuti tal-Kunsill Lokali (pietalc.gov.mt). Fit-titli ma deher ebda servizz ta' parir jew netwerk ta' Tal-Pietà dwar it-teħid jew il-għoti ta' attività tas-sajd. Inqraw biss it-titli u l-indirizzi tar-riżultati; ebda paġna ma nfetħet.
 
 ### Talsu novads — region
 
@@ -3195,6 +4473,12 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 ### Tas-Sliema — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Wirt tal-liċenzja — **looked for, not found**: Fis-27/12/2026 saru żewġ tfittxijiet fil-web dwar Tas-Sliema: «Tas-Sliema sajjieda liċenzja tas-sajd wirt wara l-mewt» u «Tas-Sliema għajnuna sajjieda żgħażagħ l-ewwel bastiment parir suċċessjoni». Riżultati tal-ewwel: minuti tal-Kunsill Lokali (sliemalc.gov.mt), avviż ta' transport.gov.mt dwar dgħajsa mgħarrqa, test fuq faolex u aħbarijiet mhux dwar is-sajd. Tat-tieni: minuti tal-Kunsill Lokali, dokumenti ta' um.edu.mt dwar festi u sport u artikli dwar proġetti għaż-żgħażagħ mhux dwar is-sajd. Fit-titli ma deher ebda regola ta' Tas-Sliema dwar il-liċenzja tas-sajd wara l-mewt tad-detentur. Inqraw biss it-titli u l-indirizzi tar-riżultati; ebda paġna ma nfetħet.
+- Għajnuna għal min jibda — **looked for, not found**: Fis-27/12/2026 saru żewġ tfittxijiet fil-web dwar Tas-Sliema: «Tas-Sliema sajjieda liċenzja tas-sajd wirt wara l-mewt» u «Tas-Sliema għajnuna sajjieda żgħażagħ l-ewwel bastiment parir suċċessjoni». Riżultati tal-ewwel: minuti tal-Kunsill Lokali (sliemalc.gov.mt), avviż ta' transport.gov.mt dwar dgħajsa mgħarrqa, test fuq faolex u aħbarijiet mhux dwar is-sajd. Tat-tieni: minuti tal-Kunsill Lokali, dokumenti ta' um.edu.mt dwar festi u sport u artikli dwar proġetti għaż-żgħażagħ mhux dwar is-sajd. Fit-titli ma deher ebda sejħa jew għajnuna speċifika għal Tas-Sliema għall-ewwel bastiment jew għal sajjieda żgħażagħ. Inqraw biss it-titli u l-indirizzi tar-riżultati; ebda paġna ma nfetħet.
+- Parir dwar is-suċċessjoni — **looked for, not found**: Fis-27/12/2026 saru żewġ tfittxijiet fil-web dwar Tas-Sliema: «Tas-Sliema sajjieda liċenzja tas-sajd wirt wara l-mewt» u «Tas-Sliema għajnuna sajjieda żgħażagħ l-ewwel bastiment parir suċċessjoni». Riżultati tal-ewwel: minuti tal-Kunsill Lokali (sliemalc.gov.mt), avviż ta' transport.gov.mt dwar dgħajsa mgħarrqa, test fuq faolex u aħbarijiet mhux dwar is-sajd. Tat-tieni: minuti tal-Kunsill Lokali, dokumenti ta' um.edu.mt dwar festi u sport u artikli dwar proġetti għaż-żgħażagħ mhux dwar is-sajd. Fit-titli ma deher ebda servizz ta' parir jew netwerk ta' Tas-Sliema dwar it-teħid jew il-għoti ta' attività tas-sajd. Inqraw biss it-titli u l-indirizzi tar-riżultati; ebda paġna ma nfetħet.
 
 ### Tauragės rajono savivaldybė — region
 
@@ -3216,6 +4500,13 @@ Still open:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Fishing vessel or business transfer — **looked for, not found**: Searched on 2026-12-27: "County Tipperary fish farm or fishing business transfer licence succession aquaculture". Results showed gov.ie individual aquaculture applications at Roscrea and Parteen, Tipperary decisions and overseas transfer forms. None of the results seen was a Tipperary procedure or service for transferring a fishing vessel or fishing business. Search results only; the county pages were not opened.
+- Aquaculture business transfer — **looked for, not found**: Searched on 2026-12-27: "County Tipperary fish farm or fishing business transfer licence succession aquaculture". For aquaculture the results showed individual applications, not a transfer procedure. No Tipperary procedure or advice service for taking over an aquaculture business was seen. Search results only for county pages; they were not opened.
+- New entrant and investment support — **looked for, not found**: Searched on 2026-12-27: "Tipperary commercial salmon snap net inland fishing aquaculture grant new entrant training 2026". Results showed Inland Fisheries Ireland funding calls (river habitat, angling), the Department's Young Fisher Scheme and other national EMFAF releases. The Department's FLAG launch release (page read) names the seven FLAG areas and Tipperary is not among the counties listed. No Tipperary call for new entrants or investment was seen.
+- Professional inland fishing and training — **looked for, not found**: Searched on 2026-12-27: "Tipperary commercial salmon snap net inland fishing aquaculture grant new entrant training 2026" and the 2026 commercial salmon rules. Bye-law No. 1027 of 2026 on draft and snap nets (PDF read) permits draft netting only on rivers in the Cork, Kerry, Ballinakill, Sligo and Letterkenny districts, none identified with Tipperary. BIM's aquaculture training page (read) names colleges in Cork and Donegal only. No Tipperary professional inland fishing right, training or advisory service was seen; national mobile training was not checked county by county.
+
 Considered and left out — 1 lead:
 
 - DAFM – aquaculture application case T26-013 — Official search result concerns a trout licence application in Roscrea. Not a general transfer procedure or scheme. IFI commercial salmon application notice separately lists Clonmel office, not county-wide entitlement.
@@ -3231,6 +4522,12 @@ Still open:
 ### Tolna — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Öröklés — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Tolna halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási haszonbérlet öröklés”. A találatok: országos jogszabályok és baranyai, vasi halastavi engedélyezési közlemények. A haszonbérlet vagy engedély jogosultjának halálára vonatkozó, Tolna területéhez kötött szabályt vagy útmutatót nem azonosítottunk. Csak a találati listát néztük, az oldalakat ehhez a régióhoz nem olvastuk.
+- Haltermelő telep átvétele — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Tolna halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási haszonbérlet öröklés”. A találatok: országos jogszabályok és baranyai, vasi halastavi engedélyezési közlemények. Haltermelő telep átvételére (vízjogi engedély, regisztráció átruházása) szóló, Tolna területéhez kötött eljárási útmutatót nem azonosítottunk; az országos szabályokat az országos kutatás kezeli. Csak a találati listát néztük, az oldalakat nem olvastuk.
+- Képzés — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Tolna vármegye halgazdálkodási szakképzés haltenyésztő tanfolyam Szekszárd halászat 2026”. A találatok: a kormányhivatal más szakmákra szóló képzési felhívásai, halőrvizsgára felkészítő anyagok, egy halászati ügyintézői álláshirdetés és egy nem olvasható halászvizsga-tájékoztató (docx, a megye nem ismert). Tolna területén halgazdálkodási szakképzést nem azonosítottunk; ez nem jelenti, hogy nincs.
 
 ### Toscana — region
 
@@ -3273,9 +4570,22 @@ Still open:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Byte av innehavare eller ägare — **looked for, not found**: 2026-12-27: sökningar «Uppsala län yrkesfiske generationsskifte startstöd rådgivning kustfiske Upplandsbygd Leader 2026» / «Uppsala län utbildning yrkesfiske vattenbruk fiskodling tillstånd ny ägare länsstyrelsen Uppsala». Träffar bl.a. från lansstyrelsen.se, osthammar.se, uppsala.se och regeringen.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen kunde inte hämtas, så den är inte läst. Ingen länsspecifik regel eller blankett för överlåtelse sågs; de nationella reglerna finns i den nationella kartläggningen.
+- Startstöd för nya i yrket — **looked for, not found**: 2026-12-27: sökningar «Uppsala län yrkesfiske generationsskifte startstöd rådgivning kustfiske Upplandsbygd Leader 2026» / «Uppsala län utbildning yrkesfiske vattenbruk fiskodling tillstånd ny ägare länsstyrelsen Uppsala». Träffar bl.a. från lansstyrelsen.se, osthammar.se, uppsala.se och regeringen.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen kunde inte hämtas, så den är inte läst. Inget länseget eller Leader-baserat startstöd för fiske eller vattenbruk sågs.
+- Yrkesutbildning — **looked for, not found**: 2026-12-27: sökningar «Uppsala län yrkesfiske generationsskifte startstöd rådgivning kustfiske Upplandsbygd Leader 2026» / «Uppsala län utbildning yrkesfiske vattenbruk fiskodling tillstånd ny ägare länsstyrelsen Uppsala». Träffar bl.a. från lansstyrelsen.se, osthammar.se, uppsala.se och regeringen.se; av dem sågs titlar och adresser. Ingen yrkesutbildning i yrkesfiske eller vattenbruk med plats i länet sågs.
+- Rådgivning vid generationsskifte — **looked for, not found**: 2026-12-27: sökningar «Uppsala län yrkesfiske generationsskifte startstöd rådgivning kustfiske Upplandsbygd Leader 2026» / «Uppsala län utbildning yrkesfiske vattenbruk fiskodling tillstånd ny ägare länsstyrelsen Uppsala». Träffar bl.a. från lansstyrelsen.se, osthammar.se, uppsala.se och regeringen.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen kunde inte hämtas, så den är inte läst. Ingen rådgivning eller nätverk för ägar- eller generationsskifte i fiske eller vattenbruk i länet sågs.
+
 ### Ústecký kraj — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Dědění — **looked for, not found**: 27.12.2026 hledáno: „Ústecký kraj chov ryb registrace nového chovatele převod hospodářství rybník dědictví veterinární správa“. Ve výsledcích (portal.gov.cz, mze.gov.cz, sbirkapp.gov.cz a další) nebylo nalezeno pravidlo pro dědění či převod povolení specifické pro území Ústecký kraj. Stránky k dědění nebyly otevřeny, posouzeny jen výsledky hledání. Celostátní pravidla se posuzují v národním zadání.
+- Veterinární registrace — **looked for, not found**: 27.12.2026 hledáno: „Ústecký kraj chov ryb registrace nového chovatele převod hospodářství rybník dědictví veterinární správa“. Výsledky nepřinesly zvláštní postup registrace chovu ryb ani jejího převodu pro území Ústecký kraj; objevily se nanejvýš celostátní služby na portal.gov.cz. Posouzeny jen výsledky hledání, stránky veterinární správy nebyly čteny.
+- Vzdělávání — **looked for, not found**: 27.12.2026 hledáno: „Ústecký kraj rybníkářství vzdělávání obor rybář kurz střední škola akvakultura“. Ve výsledcích (nsp.cz, narodnikvalifikace.cz, edu.cz a další) nebyla nalezena odborná nabídka pro rybníkáře na území Ústecký kraj. Doplňkově hledán obor 41-53-H/01 v tomto území. Nejde o úplný soupis škol a kurzů.
 
 ### Utenos rajono savivaldybė — region
 
@@ -3285,6 +4595,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Overname van een beroepsvissersvaartuig en visrechten — **looked for, not found**: Op 27.12.2026 gezocht: „Utrecht provincie beroepsvisserij visrechten overdracht bedrijfsovername binnenvisserij Vecht Loosdrecht”. Gezien: RVO-pagina's over visrecht en binnenvisserij, een artikel van binnenlandsbestuur.nl en bestemmingsplanstukken. Geen eigen regeling van Utrecht voor overname van een vissersvaartuig en visrechten gevonden. Grotendeels alleen zoekresultaten beoordeeld; dit bewijst niet dat er niets bestaat. Landelijke procedures horen bij de landelijke brief.
+- Overdracht van een beroepsvisvergunning — **looked for, not found**: Op 27.12.2026 gezocht: „Utrecht provincie beroepsvisserij visrechten overdracht bedrijfsovername binnenvisserij Vecht Loosdrecht”. Gezien: RVO-pagina's over visrecht en binnenvisserij, een artikel van binnenlandsbestuur.nl en bestemmingsplanstukken. Geen eigen regeling van Utrecht voor overdracht van een beroepsvisvergunning gevonden. Grotendeels alleen zoekresultaten beoordeeld; dit bewijst niet dat er niets bestaat. Landelijke procedures horen bij de landelijke brief.
+- Overdracht van een aquacultuurbedrijf en vergunningen — **looked for, not found**: Op 27.12.2026 gezocht: „provincie Utrecht viskwekerij aquacultuur overname subsidie nieuwe ondernemers opleiding visserij”. In de resultaten geen eigen procedure of begeleiding van Utrecht voor de overdracht van een aquacultuurbedrijf en vergunningen gezien. Alleen zoekresultaten of de hierboven genoemde stukken beoordeeld; dit bewijst niet dat er niets bestaat. De procedures van RVO en NVWA horen bij de landelijke brief.
+- Subsidies en begeleiding voor nieuwe ondernemers — **looked for, not found**: Op 27.12.2026 gezocht: „provincie Utrecht viskwekerij aquacultuur overname subsidie nieuwe ondernemers opleiding visserij” en, landelijk, „Nederland EMFAF 2021-2027 visserijgroep FLAG CLLD lokale actiegroep visserij provincie jonge vissers”. Gezien: landelijke RVO-regelingen en stukken uit andere provincies. Geen subsidie of begeleiding van Utrecht voor nieuwe ondernemers in visserij of aquacultuur gevonden; geen FLAG-groep in de resultaten gezien. Alleen zoekresultaten beoordeeld; dit bewijst niet dat er niets bestaat.
+
 Still open:
 
 - Nota grondbeleid 2024-2028 — Paragraaf 6.4 vermeldt dat verhuur aan beroepsbinnenvissers mogelijk is, maar dat provincie Utrecht geen visrechten in provinciale wateren heeft verhuurd. Andere eigenaren kunnen rechten verhuren. Zoek concrete procedure.
@@ -3292,6 +4609,13 @@ Still open:
 ### Uusimaa — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Kalastusaluksen tai kalastusyrityksen luovutus — **looked for, not found**: Haettu 27.12.2026: ”Uusimaa … alus sukupolvenvaihdos”. Tuloksissa oli ELY-keskuksen maatilan sukupolvenvaihdos- ja maaseuturahoitussivuja sekä yritysneuvontaa, mutta ei Uudenmaan omaa kalastusaluksen tai kalastusyrityksen luovutuksen menettelyä tai palvelua. Vain hakutulokset tarkasteltiin.
+- Vesiviljelylaitoksen siirto — **looked for, not found**: Haettu 27.12.2026: ”Uusimaa vesiviljely kalankasvatus yritys sukupolvenvaihdos ympäristölupa siirto”. Tuloksissa oli lupapäätöksiä, lausuntoja ja valtakunnallisia julkaisuja, ei vesiviljelylaitoksen siirtoa koskevaa Uudenmaan ohjetta tai neuvontaa. Vain hakutulokset tarkasteltiin.
+- Uusien yrittäjien rahoitus — **looked for, not found**: Haettu 27.12.2026: ”Etelärannikon kalaleader … aloittava kaupallinen kalastaja” ja ”…aloittava kalastaja tuki”. Tuloksissa oli yleisiä starttiraha- ja maaseuturahoitussivuja sekä etelärannikon kalastuselämyshanke, mutta ei uusille kaupallisen kalastuksen tai vesiviljelyn yrittäjille suunnattua Uudenmaan hakua. Vain hakutulokset tarkasteltiin.
+- Kaupallinen sisävesikalastus ja koulutus — **looked for, not found**: Haettu 27.12.2026: ”…koulutus” ja ”…sisävesikalastus lupa neuvonta”. Uudenmaan omaa ammattikalastuksen koulutusta tai neuvontaa ei näkynyt hakutuloksissa; sivuja ei luettu.
 
 Still open:
 
@@ -3305,6 +4629,12 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Kvotu nodošana — **looked for, not found**: 27.12.2026. meklēts “Valkas novads zvejas kvotu nodošana zvejas tiesības konsultācijas zvejniekiem pārņemšana”. Redzēts: valka.lv pakalpojumu lapa, LAD faili un likumi.lv akti. Šai teritorijai īpaša zvejas kvotu nodošanas kārtība netika atrasta. Rezultātos redzētie akti netika atvērti, tāpēc to saturs attiecībā uz tiesību vai limitu nodošanu nav pārbaudīts.
+- Atbalsts iesācējiem — **looked for, not found**: 27.12.2026. meklēts “Valkas novads zvejniecība akvakultūra atbalsts jaunajiem uzņēmējiem zivju audzētava konkurss”. Redzēts: valka.lv un Valmieras novada dokumenti, ZM un LAD faili. Izlasīta LAD EJZAF vietējo rīcības grupu rezultātu lapa (sešas grupas) un LV portāla raksts par 2026. gada valsts uzsaukumiem (t. sk. jaunā zvejnieka pirmā kuģa iegādei), kas nav īpaši šai teritorijai. Šai teritorijai īpašs uzsaukums netika atrasts; citas rezultātu lapas netika atvērtas.
+- Konsultācijas pārņemšanā — **looked for, not found**: 27.12.2026. meklēts “Valkas novads zvejas kvotu nodošana zvejas tiesības konsultācijas zvejniekiem pārņemšana” un “Valkas novads zvejniecība akvakultūra atbalsts jaunajiem uzņēmējiem zivju audzētava konkurss”. Redzēts: valka.lv pakalpojumu lapa, LAD faili un likumi.lv akti. Netika atrastas konsultācijas vai tīkls, kas šajā teritorijā būtu īpaši domāts zvejas vai zivju audzēšanas uzņēmuma pārņēmējiem vai nodevējiem. Skatīti galvenokārt meklēšanas rezultāti, tāpēc tas neapliecina, ka šādas palīdzības nav.
+
 ### Valle d’Aosta / Vallée d’Aoste — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -3313,9 +4643,22 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Kvotu nodošana — **looked for, not found**: 27.12.2026. meklēts “Valmieras novads zvejas kvotu nodošana Burtnieku ezers zvejas tiesības konsultācijas zvejniekiem”. Redzēts: likumi.lv Burtnieka ezera zvejas un makšķerēšanas noteikumi, valmierasnovads.lv zivsaimniecības stratēģija. Šai teritorijai īpaša zvejas kvotu nodošanas kārtība netika atrasta. Rezultātos redzētie akti netika atvērti, tāpēc to saturs attiecībā uz tiesību vai limitu nodošanu nav pārbaudīts.
+- Atbalsts iesācējiem — **looked for, not found**: 27.12.2026. meklēts “Valmieras novads zvejniecība akvakultūra atbalsts jaunajiem uzņēmējiem zivju audzētava konkurss”. Redzēts: valmierasnovads.lv konkursu nolikumi (t. sk. ZĪLE) un LV portāla raksti. Izlasīta LAD EJZAF vietējo rīcības grupu rezultātu lapa (sešas grupas) un LV portāla raksts par 2026. gada valsts uzsaukumiem (t. sk. jaunā zvejnieka pirmā kuģa iegādei), kas nav īpaši šai teritorijai. Šai teritorijai īpašs uzsaukums netika atrasts; citas rezultātu lapas netika atvērtas.
+- Konsultācijas pārņemšanā — **looked for, not found**: 27.12.2026. meklēts “Valmieras novads zvejas kvotu nodošana Burtnieku ezers zvejas tiesības konsultācijas zvejniekiem” un “Valmieras novads zvejniecība akvakultūra atbalsts jaunajiem uzņēmējiem zivju audzētava konkurss”. Redzēts: likumi.lv Burtnieka ezera zvejas un makšķerēšanas noteikumi, valmierasnovads.lv zivsaimniecības stratēģija. Netika atrastas konsultācijas vai tīkls, kas šajā teritorijā būtu īpaši domāts zvejas vai zivju audzēšanas uzņēmuma pārņēmējiem vai nodevējiem. Skatīti galvenokārt meklēšanas rezultāti, tāpēc tas neapliecina, ka šādas palīdzības nav.
+
 ### Varaždinska županija — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Prva kupnja ribarskog plovila za profesionalnu djelatnost — **looked for, not found**: 27. prosinca 2026.: pretrage «Varaždinska županija ribarstvo akvakultura 2026 javni natječaj potpora ribnjak prijenos dozvole edukacija», «LAGUR Varaždinska Virovitičko-podravska Međimurje ribarski LAG 2021-2027 područje ribnjaci», «Varaždinska županija ribnjačarstvo mladi ribari edukacija savjetovanje prijenos ribnjaka FLAG 2026». Među rezultatima su bili varazdinska-zupanija.hr, vzz.hr, varazdin.hr, apprrr.hr i vzaktualno.hr. Iz pretraga su viđeni samo naslovi i adrese rezultata. Pročitani članak (tportal.hr, 2023.) navodi 4 kontinentalna FLAG-a; u pronađenim dokumentima tih skupina (4 rijeke, Dunav-Sava, Pannonia, Savski vez) pročitani dijelovi o području ne navode ovu županiju. Ribarski FLAG za nju nije utvrđen. Nije viđena regionalna potpora za prvu kupnju ribarskog plovila.
+- Prijenos povlastice i ribolovnih prava — **looked for, not found**: 27. prosinca 2026.: pretrage «Varaždinska županija ribarstvo akvakultura 2026 javni natječaj potpora ribnjak prijenos dozvole edukacija», «LAGUR Varaždinska Virovitičko-podravska Međimurje ribarski LAG 2021-2027 područje ribnjaci», «Varaždinska županija ribnjačarstvo mladi ribari edukacija savjetovanje prijenos ribnjaka FLAG 2026». Među rezultatima su bili varazdinska-zupanija.hr, vzz.hr, varazdin.hr, apprrr.hr i vzaktualno.hr. Iz pretraga su viđeni samo naslovi i adrese rezultata. Pročitani članak (tportal.hr, 2023.) navodi 4 kontinentalna FLAG-a; u pronađenim dokumentima tih skupina (4 rijeke, Dunav-Sava, Pannonia, Savski vez) pročitani dijelovi o području ne navode ovu županiju. Ribarski FLAG za nju nije utvrđen. Nije viđena županijska mjera ni uputa o prijenosu povlastice ili ribolovnih prava.
+- Prijenos dozvole za akvakulturu ili uzgajalište — **looked for, not found**: 27. prosinca 2026.: pretrage «Varaždinska županija ribarstvo akvakultura 2026 javni natječaj potpora ribnjak prijenos dozvole edukacija», «LAGUR Varaždinska Virovitičko-podravska Međimurje ribarski LAG 2021-2027 područje ribnjaci», «Varaždinska županija ribnjačarstvo mladi ribari edukacija savjetovanje prijenos ribnjaka FLAG 2026». Među rezultatima su bili varazdinska-zupanija.hr, vzz.hr, varazdin.hr, apprrr.hr i vzaktualno.hr. Iz pretraga su viđeni samo naslovi i adrese rezultata. Pročitani članak (tportal.hr, 2023.) navodi 4 kontinentalna FLAG-a; u pronađenim dokumentima tih skupina (4 rijeke, Dunav-Sava, Pannonia, Savski vez) pročitani dijelovi o području ne navode ovu županiju. Ribarski FLAG za nju nije utvrđen. Nije viđen postupak ni usluga za prijenos dozvole za akvakulturu ili ribnjaka.
+- Obrazovanje i podrška ulasku u djelatnost — **looked for, not found**: 27. prosinca 2026.: pretrage «Varaždinska županija ribarstvo akvakultura 2026 javni natječaj potpora ribnjak prijenos dozvole edukacija», «LAGUR Varaždinska Virovitičko-podravska Međimurje ribarski LAG 2021-2027 područje ribnjaci», «Varaždinska županija ribnjačarstvo mladi ribari edukacija savjetovanje prijenos ribnjaka FLAG 2026». Među rezultatima su bili varazdinska-zupanija.hr, vzz.hr, varazdin.hr, apprrr.hr i vzaktualno.hr. Iz pretraga su viđeni samo naslovi i adrese rezultata. Pročitani članak (tportal.hr, 2023.) navodi 4 kontinentalna FLAG-a; u pronađenim dokumentima tih skupina (4 rijeke, Dunav-Sava, Pannonia, Savski vez) pročitani dijelovi o području ne navode ovu županiju. Ribarski FLAG za nju nije utvrđen. Nije viđeno obrazovanje ni podrška ulasku u ribarstvo ili akvakulturu posebna za ovu županiju.
 
 ### Varėnos rajono savivaldybė — region
 
@@ -3324,6 +4667,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 ### Värmlands län — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Byte av innehavare eller ägare — **looked for, not found**: 2026-12-27: sökningar «Värmlands län Vänern yrkesfiske generationsskifte startstöd rådgivning Leader Vänern fiske 2026» / «Värmland utbildning yrkesfiskare Vänern vattenbruk fiskodling ägarbyte länsstyrelsen Värmland». Träffar bl.a. från lansstyrelsen.se, lakevanern.se, havochvatten.se och regeringen.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte byte av ägare eller licensinnehavare. Ingen länsspecifik regel eller blankett för överlåtelse sågs; de nationella reglerna finns i den nationella kartläggningen.
+- Startstöd för nya i yrket — **looked for, not found**: 2026-12-27: sökningar «Värmlands län Vänern yrkesfiske generationsskifte startstöd rådgivning Leader Vänern fiske 2026» / «Värmland utbildning yrkesfiskare Vänern vattenbruk fiskodling ägarbyte länsstyrelsen Värmland». Träffar bl.a. från lansstyrelsen.se, lakevanern.se, havochvatten.se och regeringen.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte stöd riktat till nya yrkesfiskare. Det enda startstödet där är det nationella för vattenbruk hos Jordbruksverket, som redan finns i den nationella kartläggningen. Inget länseget eller Leader-baserat startstöd för fiske eller vattenbruk sågs.
+- Yrkesutbildning — **looked for, not found**: 2026-12-27: sökningar «Värmlands län Vänern yrkesfiske generationsskifte startstöd rådgivning Leader Vänern fiske 2026» / «Värmland utbildning yrkesfiskare Vänern vattenbruk fiskodling ägarbyte länsstyrelsen Värmland». Träffar bl.a. från lansstyrelsen.se, lakevanern.se, havochvatten.se och regeringen.se; av dem sågs titlar och adresser. Länsstyrelsens fiskerinäringssida lästes och anger ingen utbildning i länet. Ingen yrkesutbildning i yrkesfiske eller vattenbruk med plats i länet sågs.
+- Rådgivning vid generationsskifte — **looked for, not found**: 2026-12-27: sökningar «Värmlands län Vänern yrkesfiske generationsskifte startstöd rådgivning Leader Vänern fiske 2026» / «Värmland utbildning yrkesfiskare Vänern vattenbruk fiskodling ägarbyte länsstyrelsen Värmland». Träffar bl.a. från lansstyrelsen.se, lakevanern.se, havochvatten.se och regeringen.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte generationsskifte eller rådgivning om det. Ingen rådgivning eller nätverk för ägar- eller generationsskifte i fiske eller vattenbruk i länet sågs.
 
 ### Varsinais-Suomi — region
 
@@ -3337,9 +4687,22 @@ Still open:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Öröklés — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Vas vármegye halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási haszonbérlet öröklés”. A találatok: Vas vármegyei hatósági közlemények (pl. varászlói halastavak), halgazdálkodási terv jóváhagyásáról szóló tájékoztató és országos jogszabályok; a dokumentumokat nem olvastuk. A haszonbérlet vagy engedély jogosultjának halálára vonatkozó, Vas területéhez kötött szabályt vagy útmutatót nem azonosítottunk. Csak a találati listát néztük, az oldalakat ehhez a régióhoz nem olvastuk.
+- Haltermelő telep átvétele — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Vas vármegye halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási haszonbérlet öröklés”. A találatok: Vas vármegyei hatósági közlemények (pl. varászlói halastavak), halgazdálkodási terv jóváhagyásáról szóló tájékoztató és országos jogszabályok; a dokumentumokat nem olvastuk. Haltermelő telep átvételére (vízjogi engedély, regisztráció átruházása) szóló, Vas területéhez kötött eljárási útmutatót nem azonosítottunk; az országos szabályokat az országos kutatás kezeli. Csak a találati listát néztük, az oldalakat nem olvastuk.
+- Képzés — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Vas vármegye halgazdálkodási szakképzés haltenyésztő tanfolyam Szombathely 2026”. A találatok: halőrvizsga- és halőr-továbbképzési hírek, horgászati tájékoztató, a vármegyei képzési irányok 2026 dokumentuma (nem olvastuk) és egy nem olvasható halászvizsga-tájékoztató (docx). Vas területén halgazdálkodási szakképzést nem azonosítottunk; ez nem jelenti, hogy nincs.
+
 ### Västerbottens län — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Byte av innehavare eller ägare — **looked for, not found**: 2026-12-27: sökningar «Västerbottens län yrkesfiske generationsskifte nya yrkesfiskare startstöd rådgivning Leader kustfiske 2026» / «Västerbotten utbildning yrkesfiske vattenbruk fiskodling utbildning Vilhelmina OR Sorsele OR Skellefteå ägarbyte 2026» / «Västerbotten yrkeshögskola "vattenbruk" utbildning 2026 Vilhelmina Storuman fiskodlare YH Lycksele». Träffar bl.a. från lansstyrelsen.se, regionvasterbotten.se, gu.se och assets.myh.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte byte av ägare eller licensinnehavare. Ingen länsspecifik regel eller blankett för överlåtelse sågs; de nationella reglerna finns i den nationella kartläggningen.
+- Startstöd för nya i yrket — **looked for, not found**: 2026-12-27: sökningar «Västerbottens län yrkesfiske generationsskifte nya yrkesfiskare startstöd rådgivning Leader kustfiske 2026» / «Västerbotten utbildning yrkesfiske vattenbruk fiskodling utbildning Vilhelmina OR Sorsele OR Skellefteå ägarbyte 2026» / «Västerbotten yrkeshögskola "vattenbruk" utbildning 2026 Vilhelmina Storuman fiskodlare YH Lycksele». Träffar bl.a. från lansstyrelsen.se, regionvasterbotten.se, gu.se och assets.myh.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte stöd riktat till nya yrkesfiskare. Det enda startstödet där är det nationella för vattenbruk hos Jordbruksverket, som redan finns i den nationella kartläggningen. Inget länseget eller Leader-baserat startstöd för fiske eller vattenbruk sågs.
+- Yrkesutbildning — **looked for, not found**: 2026-12-27: sökningar «Västerbottens län yrkesfiske generationsskifte nya yrkesfiskare startstöd rådgivning Leader kustfiske 2026» / «Västerbotten utbildning yrkesfiske vattenbruk fiskodling utbildning Vilhelmina OR Sorsele OR Skellefteå ägarbyte 2026» / «Västerbotten yrkeshögskola "vattenbruk" utbildning 2026 Vilhelmina Storuman fiskodlare YH Lycksele». Träffar bl.a. från lansstyrelsen.se, regionvasterbotten.se, gu.se och assets.myh.se; av dem sågs titlar och adresser. Länsstyrelsens fiskerinäringssida lästes och anger ingen utbildning i länet. Ingen yrkesutbildning i yrkesfiske eller vattenbruk med plats i länet sågs. En områdesanalys från MYH (2026) nämner YH-platser i vattenbruk där länet förekommer, men tabellen kunde inte tolkas säkert och anger ingen anordnare.
+- Rådgivning vid generationsskifte — **looked for, not found**: 2026-12-27: sökningar «Västerbottens län yrkesfiske generationsskifte nya yrkesfiskare startstöd rådgivning Leader kustfiske 2026» / «Västerbotten utbildning yrkesfiske vattenbruk fiskodling utbildning Vilhelmina OR Sorsele OR Skellefteå ägarbyte 2026» / «Västerbotten yrkeshögskola "vattenbruk" utbildning 2026 Vilhelmina Storuman fiskodlare YH Lycksele». Träffar bl.a. från lansstyrelsen.se, regionvasterbotten.se, gu.se och assets.myh.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte generationsskifte eller rådgivning om det. Ingen rådgivning eller nätverk för ägar- eller generationsskifte i fiske eller vattenbruk i länet sågs. En förstudie (jordbruksverket.se, ovr779, 2025) om insjöfisket i länet nämner utebliven generationsväxling men lästes inte som en befintlig tjänst; den föreslår åtgärder.
 
 ### Västernorrlands län — region
 
@@ -3348,6 +4711,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 ### Västmanlands län — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Byte av innehavare eller ägare — **looked for, not found**: 2026-12-27: sökningar «Västmanlands län yrkesfiske Mälaren Hjälmaren generationsskifte startstöd rådgivning Leader 2026» / «Västmanland utbildning yrkesfiske vattenbruk fiskodling ägarbyte länsstyrelsen Västmanland fiskerinäring». Träffar bl.a. från lansstyrelsen.se, regeringen.se och havochvatten.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte byte av ägare eller licensinnehavare. Ingen länsspecifik regel eller blankett för överlåtelse sågs; de nationella reglerna finns i den nationella kartläggningen.
+- Startstöd för nya i yrket — **looked for, not found**: 2026-12-27: sökningar «Västmanlands län yrkesfiske Mälaren Hjälmaren generationsskifte startstöd rådgivning Leader 2026» / «Västmanland utbildning yrkesfiske vattenbruk fiskodling ägarbyte länsstyrelsen Västmanland fiskerinäring». Träffar bl.a. från lansstyrelsen.se, regeringen.se och havochvatten.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte stöd riktat till nya yrkesfiskare. Det enda startstödet där är det nationella för vattenbruk hos Jordbruksverket, som redan finns i den nationella kartläggningen. Inget länseget eller Leader-baserat startstöd för fiske eller vattenbruk sågs.
+- Yrkesutbildning — **looked for, not found**: 2026-12-27: sökningar «Västmanlands län yrkesfiske Mälaren Hjälmaren generationsskifte startstöd rådgivning Leader 2026» / «Västmanland utbildning yrkesfiske vattenbruk fiskodling ägarbyte länsstyrelsen Västmanland fiskerinäring». Träffar bl.a. från lansstyrelsen.se, regeringen.se och havochvatten.se; av dem sågs titlar och adresser. Länsstyrelsens fiskerinäringssida lästes och anger ingen utbildning i länet. Ingen yrkesutbildning i yrkesfiske eller vattenbruk med plats i länet sågs.
+- Rådgivning vid generationsskifte — **looked for, not found**: 2026-12-27: sökningar «Västmanlands län yrkesfiske Mälaren Hjälmaren generationsskifte startstöd rådgivning Leader 2026» / «Västmanland utbildning yrkesfiske vattenbruk fiskodling ägarbyte länsstyrelsen Västmanland fiskerinäring». Träffar bl.a. från lansstyrelsen.se, regeringen.se och havochvatten.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte generationsskifte eller rådgivning om det. Ingen rådgivning eller nätverk för ägar- eller generationsskifte i fiske eller vattenbruk i länet sågs.
 
 ### Västra Götalands län — region
 
@@ -3384,9 +4754,21 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Öröklés — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Veszprém halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási haszonbérlet öröklés”. A találatok: országos jogszabályok és más vármegyék (főleg Vas) halastavi közleményei. A haszonbérlet vagy engedély jogosultjának halálára vonatkozó, Veszprém területéhez kötött szabályt vagy útmutatót nem azonosítottunk. Csak a találati listát néztük, az oldalakat ehhez a régióhoz nem olvastuk.
+- Haltermelő telep átvétele — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Veszprém halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási haszonbérlet öröklés”. A találatok: országos jogszabályok és más vármegyék (főleg Vas) halastavi közleményei. Haltermelő telep átvételére (vízjogi engedély, regisztráció átruházása) szóló, Veszprém területéhez kötött eljárási útmutatót nem azonosítottunk; az országos szabályokat az országos kutatás kezeli. Csak a találati listát néztük, az oldalakat nem olvastuk.
+- Képzés — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Veszprém vármegye halgazdálkodási szakképzés haltenyésztő tanfolyam Balaton halászat 2026”. A találatok: balatoni haltelepítésről szóló hírek, a Veszprémi Szakképzési Centrum kiadványa (nem olvastuk) és a Debreceni Egyetem (nem helyi) anyagai. Veszprém területén halgazdálkodási szakképzést nem azonosítottunk; ez nem jelenti, hogy nincs.
+
 ### Vianden — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Changement d’exploitant — **looked for, not found**: Recherche du 27.12.2026 : « Vianden pisciculture aquaculture autorisation changement d'exploitant aide financière ». Résultats : des textes étrangers et des enquêtes publiques. Aucune règle sur le changement d’exploitant aquacole propre au canton de Vianden n’a été repérée. Résultats de recherche seulement consultés pour ce point, sauf mention contraire. La règle nationale relève de la fiche pays.
+- Règlement d’exécution de l’aide — **looked for, not found**: Recherche du 27.12.2026 : « Vianden pisciculture aquaculture autorisation changement d'exploitant aide financière » et, pour l’ensemble du pays, « Luxembourg-Ville canton aquaculture pisciculture règlement grand-ducal exécution aide loi 2 août 2023 aquaculture ». Aucun règlement d’exécution de l’aide à l’aquaculture ni modalité de demande propre au canton de Vianden n’a été repéré dans les résultats ; le projet du dossier 62331, ouvert, ne concerne pas l’aquaculture. La question reste à examiner au niveau national.
+- Pêche professionnelle — **looked for, not found**: Recherche du 27.12.2026 : « Vianden Our pêche professionnelle lac de retenue droit de pêche Berufsfischerei Vianden ». Résultats : guichet.public.lu (permis de pêche) et visitluxembourg.com (pêche de loisir au barrage de Vianden). Aucun droit de pêche professionnelle ni règle de transmission propre au canton de Vianden n’a été repéré. Résultats de recherche seulement, pages non lues. Cela ne signifie pas qu’un tel droit n’existe pas.
 
 ### Viljandi maakond — region
 
@@ -3407,6 +4789,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 ### Virovitičko-podravska županija — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Prva kupnja ribarskog plovila za profesionalnu djelatnost — **looked for, not found**: 27. prosinca 2026.: pretrage «Virovitičko-podravska županija akvakultura ribnjaci 2026 potpora mladi prijenos ribnjaka edukacija ribara LAGUR», «LAGUR Varaždinska Virovitičko-podravska Međimurje ribarski LAG 2021-2027 područje ribnjaci». Među rezultatima su bili vpz.hr, ted.europa.eu, bbz.hr, apprrr.hr i novilist.hr. Iz pretraga su viđeni samo naslovi i adrese rezultata. Pročitani članak (tportal.hr, 2023.) navodi 4 kontinentalna FLAG-a; u pronađenim dokumentima tih skupina (4 rijeke, Dunav-Sava, Pannonia, Savski vez) pročitani dijelovi o području ne navode ovu županiju. Ribarski FLAG za nju nije utvrđen. Nije viđena regionalna potpora za prvu kupnju ribarskog plovila.
+- Prijenos povlastice i ribolovnih prava — **looked for, not found**: 27. prosinca 2026.: pretrage «Virovitičko-podravska županija akvakultura ribnjaci 2026 potpora mladi prijenos ribnjaka edukacija ribara LAGUR», «LAGUR Varaždinska Virovitičko-podravska Međimurje ribarski LAG 2021-2027 područje ribnjaci». Među rezultatima su bili vpz.hr, ted.europa.eu, bbz.hr, apprrr.hr i novilist.hr. Iz pretraga su viđeni samo naslovi i adrese rezultata. Pročitani članak (tportal.hr, 2023.) navodi 4 kontinentalna FLAG-a; u pronađenim dokumentima tih skupina (4 rijeke, Dunav-Sava, Pannonia, Savski vez) pročitani dijelovi o području ne navode ovu županiju. Ribarski FLAG za nju nije utvrđen. Nije viđena županijska mjera ni uputa o prijenosu povlastice ili ribolovnih prava.
+- Prijenos dozvole za akvakulturu ili uzgajalište — **looked for, not found**: 27. prosinca 2026.: pretrage «Virovitičko-podravska županija akvakultura ribnjaci 2026 potpora mladi prijenos ribnjaka edukacija ribara LAGUR», «LAGUR Varaždinska Virovitičko-podravska Međimurje ribarski LAG 2021-2027 područje ribnjaci». Među rezultatima su bili vpz.hr, ted.europa.eu, bbz.hr, apprrr.hr i novilist.hr. Iz pretraga su viđeni samo naslovi i adrese rezultata. Pročitani članak (tportal.hr, 2023.) navodi 4 kontinentalna FLAG-a; u pronađenim dokumentima tih skupina (4 rijeke, Dunav-Sava, Pannonia, Savski vez) pročitani dijelovi o području ne navode ovu županiju. Ribarski FLAG za nju nije utvrđen. Nije viđen postupak ni usluga za prijenos dozvole za akvakulturu ili ribnjaka.
+- Obrazovanje i podrška ulasku u djelatnost — **looked for, not found**: 27. prosinca 2026.: pretrage «Virovitičko-podravska županija akvakultura ribnjaci 2026 potpora mladi prijenos ribnjaka edukacija ribara LAGUR», «LAGUR Varaždinska Virovitičko-podravska Međimurje ribarski LAG 2021-2027 područje ribnjaci». Među rezultatima su bili vpz.hr, ted.europa.eu, bbz.hr, apprrr.hr i novilist.hr. Iz pretraga su viđeni samo naslovi i adrese rezultata. Pročitani članak (tportal.hr, 2023.) navodi 4 kontinentalna FLAG-a; u pronađenim dokumentima tih skupina (4 rijeke, Dunav-Sava, Pannonia, Savski vez) pročitani dijelovi o području ne navode ovu županiju. Ribarski FLAG za nju nije utvrđen. Nije viđeno obrazovanje ni podrška ulasku u ribarstvo ili akvakulturu posebna za ovu županiju.
 
 Considered and left out — 1 lead:
 
@@ -3480,6 +4869,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Fishing vessel or business transfer — **looked for, not found**: Searched on 2026-12-27: "County Westmeath fish farm or fishing business transfer licence succession aquaculture". Results showed the gov.ie land-based licence collection, an article on aquaculture renewal delays and Northern Ireland (DAERA, gov.uk) licensing pages. None of the results seen was a Westmeath procedure or service for transferring a fishing vessel or fishing business. Search results only; the county pages were not opened.
+- Aquaculture business transfer — **looked for, not found**: Searched on 2026-12-27: "County Westmeath fish farm or fishing business transfer licence succession aquaculture". For aquaculture the results showed national and foreign pages only. No Westmeath procedure or advice service for taking over an aquaculture business was seen. Search results only for county pages; they were not opened.
+- New entrant and investment support — **looked for, not found**: Searched on 2026-12-27: "Westmeath commercial inland fishing eel aquaculture new entrant grant training 2026". Results showed Inland Fisheries Ireland funding calls (river habitat, angling), the Department's Young Fisher Scheme and other national EMFAF releases, and Westmeath river restoration grants. The Department's FLAG launch release (page read) names the seven FLAG areas and Westmeath is not among the counties listed. No Westmeath call for new entrants or investment was seen.
+- Professional inland fishing and training — **looked for, not found**: Searched on 2026-12-27: "Westmeath commercial inland fishing eel aquaculture new entrant grant training 2026" and the 2026 commercial salmon rules. Bye-law No. 1027 of 2026 on draft and snap nets (PDF read) permits draft netting only on rivers in the Cork, Kerry, Ballinakill, Sligo and Letterkenny districts, none identified with Westmeath. BIM's aquaculture training page (read) names colleges in Cork and Donegal only. No Westmeath professional inland fishing right, training or advisory service was seen; national mobile training was not checked county by county.
+
 Still open:
 
 - DAFM – Land Based Licences — Search index names Westmeath; original page returned HTTP 403. Individual licences do not establish transfer rights or a new entrant scheme. Shared national evidence only. Verify exact host reuse terms and qualifying browser reading before admission.
@@ -3511,6 +4907,12 @@ Still open:
 ### Wiltz — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Changement d’exploitant — **looked for, not found**: Recherche du 27.12.2026 : « Wiltz pisciculture reprise d'exploitation autorisation aide aquaculture 2026 ». Résultats : des décisions publiées sur wiltz.lu, dont les titres lus n'indiquent pas de pisciculture, et des textes étrangers. Aucune règle sur le changement d’exploitant aquacole propre au canton de Wiltz n’a été repérée. Résultats de recherche seulement consultés pour ce point, sauf mention contraire. La règle nationale relève de la fiche pays.
+- Règlement d’exécution de l’aide — **looked for, not found**: Recherche du 27.12.2026 : « Wiltz pisciculture reprise d'exploitation autorisation aide aquaculture 2026 » et, pour l’ensemble du pays, « Luxembourg-Ville canton aquaculture pisciculture règlement grand-ducal exécution aide loi 2 août 2023 aquaculture ». Aucun règlement d’exécution de l’aide à l’aquaculture ni modalité de demande propre au canton de Wiltz n’a été repéré dans les résultats ; le projet du dossier 62331, ouvert, ne concerne pas l’aquaculture. La question reste à examiner au niveau national.
+- Pêche professionnelle — **looked for, not found**: Recherche du 27.12.2026 : « Wiltz lac de la Haute-Sûre pêche professionnelle droit de pêche Luxembourg canton de Wiltz ». Résultats : guichet.public.lu (permis de pêche et de navigation), data.legilux.public.lu, conseil-etat.public.lu. Aucun droit de pêche professionnelle ni règle de transmission propre au canton de Wiltz n’a été repéré. Résultats de recherche seulement, pages non lues. Cela ne signifie pas qu’un tel droit n’existe pas.
 
 ### Zachodniopomorskie — region
 
@@ -3545,6 +4947,12 @@ Still open:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Öröklés — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Zala halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási haszonbérlet öröklés”. A találatok: országos jogszabályok és vasi hatósági közlemények; zalai átvételi útmutató a címek között nem volt. A haszonbérlet vagy engedély jogosultjának halálára vonatkozó, Zala területéhez kötött szabályt vagy útmutatót nem azonosítottunk. Csak a találati listát néztük, az oldalakat ehhez a régióhoz nem olvastuk.
+- Haltermelő telep átvétele — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Zala halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási haszonbérlet öröklés”. A találatok: országos jogszabályok és vasi hatósági közlemények; zalai átvételi útmutató a címek között nem volt. Haltermelő telep átvételére (vízjogi engedély, regisztráció átruházása) szóló, Zala területéhez kötött eljárási útmutatót nem azonosítottunk; az országos szabályokat az országos kutatás kezeli. Csak a találati listát néztük, az oldalakat nem olvastuk.
+- Képzés — **looked for, not found**: 2026-12-27-én kerestünk (WebSearch): „Zala vármegye halgazdálkodási szakképzés haltenyésztő tanfolyam Keszthely Zalaegerszeg 2026”. A találatok: pályaválasztási és együttműködési hírek, valamint a Debreceni Egyetem (nem helyi) anyagai; helyi halászati képzés nem látszott. Zala területén halgazdálkodási szakképzést nem azonosítottunk; ez nem jelenti, hogy nincs.
+
 ### Zarasų rajono savivaldybė — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -3573,6 +4981,12 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Dědění — **looked for, not found**: 27.12.2026 hledáno: „Zlínský kraj chov ryb registrace chovatele změna provozovatele dědictví rybník veterinární správa Zlín“. Ve výsledcích (portal.gov.cz, mze.gov.cz, sbirkapp.gov.cz a další) nebylo nalezeno pravidlo pro dědění či převod povolení specifické pro území Zlínský kraj. Stránky k dědění nebyly otevřeny, posouzeny jen výsledky hledání. Celostátní pravidla se posuzují v národním zadání.
+- Veterinární registrace — **looked for, not found**: 27.12.2026 hledáno: „Zlínský kraj chov ryb registrace chovatele změna provozovatele dědictví rybník veterinární správa Zlín“. Výsledky nepřinesly zvláštní postup registrace chovu ryb ani jejího převodu pro území Zlínský kraj; objevily se nanejvýš celostátní služby na portal.gov.cz. Posouzeny jen výsledky hledání, stránky veterinární správy nebyly čteny.
+- Vzdělávání — **looked for, not found**: 27.12.2026 hledáno: „Zlínský kraj rybníkářství vzdělávání obor rybář kurz střední škola chov ryb“. Ve výsledcích (nsp.cz, narodnikvalifikace.cz, edu.cz a další) nebyla nalezena odborná nabídka pro rybníkáře na území Zlínský kraj. Doplňkově hledán obor 41-53-H/01 v tomto území. Nejde o úplný soupis škol a kurzů.
+
 ### Zuid-Holland — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -3598,6 +5012,13 @@ Still open:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Πρώτη απόκτηση επαγγελματικού αλιευτικού σκάφους — **looked for, not found**: Αναζήτηση 27.12.2026: «Αττική … πρώτη αγορά σκάφους ΠΑΛΥΘ». Εμφανίστηκαν η πρόσκληση της Δράσης 1.1.2 (επενδύσεις σε υπάρχοντα σκάφη) και παλαιότερα έγγραφα για τους αλιείς των νησιών Αττικής (atticalag.gr, 2019–2023), όχι τρέχουσα ενίσχυση πρώτης απόκτησης. Τα έγγραφα αυτά δεν διαβάστηκαν.
+- Μεταβίβαση δικαιωμάτων ή αδειών αλιείας — **looked for, not found**: Αναζήτηση 27.12.2026: «Αττική μεταβίβαση σκάφους άδεια αλιείας», και στο patt.gov.gr. Διαβάστηκε υπενθύμιση της Διεύθυνσης Αλιείας για ανανέωση αδειών, που δεν αναφέρει μεταβίβαση. Εμφανίστηκαν ανακοινώσεις για νέες άδειες, οι οποίες δεν άνοιξαν (σφάλμα του ιστότοπου). Δεν βρέθηκε περιφερειακή διαδικασία μεταβίβασης.
+- Άδεια και μεταβίβαση μονάδας υδατοκαλλιέργειας — **looked for, not found**: Αναζήτηση 27.12.2026: «Αττική υδατοκαλλιέργεια μεταβίβαση άδειας». Δεν εμφανίστηκε σελίδα της Περιφέρειας Αττικής για άδεια ή μεταβίβαση μονάδας υδατοκαλλιέργειας· μόνο εθνικά μέτρα και γενικά έγγραφα. Εξετάστηκαν μόνο αποτελέσματα αναζήτησης.
+- Κατάρτιση και καθοδήγηση για νέους επαγγελματίες — **looked for, not found**: Αναζήτηση 27.12.2026: «κατάρτιση νέων αλιέων Αττική» και «σπουδές υδατοκαλλιεργειών Γεωπονικό Πανεπιστήμιο Αθηνών». Εμφανίστηκαν οδηγοί ΚΕΔΙΒΙΜ και σελίδες του ΓΠΑ, χωρίς τεκμηριωμένο πρόγραμμα για νέους επαγγελματίες αλιείας ή υδατοκαλλιέργειας. Εξετάστηκαν μόνο αποτελέσματα αναζήτησης.
+
 Still open:
 
 - Ανακοίνωση 1ης τροποποίησης της πρόσκλησης στη Δράση 1.1.2 — Η ανάκτηση απέτυχε με HTTP 418. Πρόκειται μόνο για υποψήφια αναδημοσίευση εθνικής πρόσκλησης, όχι ελεγμένη περιφερειακή ενίσχυση.
@@ -3621,6 +5042,13 @@ Still open:
 ### Ήπειρος — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Πρώτη απόκτηση επαγγελματικού αλιευτικού σκάφους — **looked for, not found**: Αναζήτηση 27.12.2026: «Ηπείρου … νέοι αλιείς», «ΠΑΛΥΘ». Στο php.gov.gr εμφανίστηκαν πράξεις για τη Δράση 1.1.2 (επενδύσεις σε υπάρχοντα σκάφη) και πλόες στην Παμβώτιδα, όχι ενίσχυση πρώτης απόκτησης αλιευτικού σκάφους.
+- Μεταβίβαση δικαιωμάτων ή αδειών αλιείας — **looked for, not found**: Αναζήτηση 27.12.2026: «Ηπείρου μεταβίβαση αλιευτικού σκάφους άδεια αλιείας Πρέβεζα Θεσπρωτία». Στα αποτελέσματα εμφανίστηκαν μόνο εθνικές διαδικασίες (Μίτος, gov.gr) και έγγραφα του php.gov.gr για άδειες πλωτών μέσων· δύο σελίδες του που διαβάστηκαν αφορούν πλόες στην Παμβώτιδα. Περιφερειακή διαδικασία μεταβίβασης δεν βρέθηκε.
+- Άδεια και μεταβίβαση μονάδας υδατοκαλλιέργειας — **looked for, not found**: Αναζήτηση 27.12.2026: «Ήπειρος υδατοκαλλιέργεια Αμβρακικός μεταβίβαση άδειας». Εμφανίστηκαν άρθρο για τον Αμβρακικό, έγγραφο του php.gov.gr του 2011 για υδατοκαλλιέργειες και ανακοινώσεις, χωρίς διαδικασία μεταβίβασης μονάδας. Εξετάστηκαν μόνο αποτελέσματα αναζήτησης.
+- Κατάρτιση και καθοδήγηση για νέους επαγγελματίες — **looked for, not found**: Αναζήτηση 27.12.2026: «κατάρτιση αλιέων Ήπειρος», «ΣΑΕΚ/ΕΠΑΛ υδατοκαλλιεργειών Πρέβεζα, Ηγουμενίτσα». Δεν εμφανίστηκε τεκμηριωμένο περιφερειακό πρόγραμμα κατάρτισης ή καθοδήγησης νέων επαγγελματιών. Εξετάστηκαν μόνο αποτελέσματα αναζήτησης.
 
 Considered and left out — 1 lead:
 
@@ -3683,6 +5111,12 @@ Still open:
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Μεταβίβαση αλιευτικού σκάφους — **looked for, not found**: 27.12.2026 αναζητήθηκε: «Παραλίμνι ψαράδες άδεια αλιείας μεταβίβαση σκάφους σε περίπτωση θανάτου κατόχου Επαρχία Αμμοχώστου» και «Παραλίμνι αλιευτικό καταφύγιο ψαράδες κατάρτιση Τμήμα Αλιείας Επαρχιακό Γραφείο Αμμοχώστου συμβουλές άδεια ιχθυοτροφείου». Στα αποτελέσματα (cylaw.org, mitos.gov.gr της Ελλάδας, faolex.fao.org, publications.gov.cy κ.ά.) δεν εντοπίστηκε κανόνας ή υπηρεσία ειδικά για το Παραλίμνι για την άδεια όταν αλλάζει ιδιοκτήτη το σκάφος. Κρίθηκαν μόνο οι τίτλοι και σύνδεσμοι των αποτελεσμάτων· οι σελίδες δεν διαβάστηκαν. Ο παγκύπριος νόμος εξετάζεται στον φάκελο της χώρας.
+- Θάνατος του κατόχου — **looked for, not found**: 27.12.2026 αναζητήθηκε: «Παραλίμνι ψαράδες άδεια αλιείας μεταβίβαση σκάφους σε περίπτωση θανάτου κατόχου Επαρχία Αμμοχώστου». Στα αποτελέσματα (cylaw.org, mitos.gov.gr της Ελλάδας, mof.gov.cy, faolex.fao.org) δεν εντοπίστηκε κανόνας ειδικά για το Παραλίμνι για τις άδειες σε περίπτωση θανάτου του κατόχου. Κρίθηκαν μόνο οι τίτλοι και σύνδεσμοι των αποτελεσμάτων· οι σελίδες δεν διαβάστηκαν. Αυτό δεν σημαίνει ότι δεν ισχύει παγκύπριος κανόνας.
+- Ενισχύσεις — **looked for, not found**: 27.12.2026 αναζητήθηκαν: «Παραλίμνι Αμμόχωστος ενίσχυση νέων ψαράδων υδατοκαλλιέργεια σχέδιο χορηγιών Θάλασσας Αλιείας 2021-2027 Ομάδα Τοπικής Δράσης Αλιείας», «Cyprus Paralimni Famagusta fishers local action group fisheries FLAG young fishermen support 2021-2027», «Αναπτυξιακή Εταιρεία Επαρχιών Λάρνακας και Αμμοχώστου Ομάδα Τοπικής Δράσης Αλιείας 2021-2027 πρόσκληση Παραλίμνι νέοι ψαράδες ενίσχυση», «ΟΤΔ Αλιείας Λάρνακας Αμμοχώστου ANETEL σχέδιο ψαράδες Παραλίμνι Αγία Νάπα Λιοπέτρι 2026». Διαβάστηκε άρθρο της Cyprus Mail (6.3.2025): η τοπική ομάδα δράσης αλιείας της Αναπτυξιακής Εταιρείας Λάρνακας και Αμμοχώστου καλύπτει το Παραλίμνι και προκήρυξε κατάρτιση για κατόχους αδειών, όχι ενίσχυση για νέους. Η σελίδα CLLD της Ευρωπαϊκής Επιτροπής για την Κύπρο δεν κατονομάζει ομάδες. Πρόσκληση ενίσχυσης της ομάδας για νέους ψαράδες δεν εντοπίστηκε· το πλήρες ενημερωτικό δελτίο και ιστοσελίδα της ομάδας δεν διαβάστηκαν.
+
 ### Πάφος — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -3690,6 +5124,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 ### Πελοπόννησος — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Πρώτη απόκτηση επαγγελματικού αλιευτικού σκάφους — **looked for, not found**: Αναζήτηση 27.12.2026: «Πελοπόννησος πρώτη αγορά σκάφους ΠΑΛΥΘ». Εμφανίστηκαν περιφερειακές προσκλήσεις για αλιευτικά εργαλεία και μέτρα 3.2.2/4.2.4 (2021), όχι τρέχουσα ενίσχυση πρώτης απόκτησης. Εξετάστηκαν μόνο αποτελέσματα αναζήτησης.
+- Μεταβίβαση δικαιωμάτων ή αδειών αλιείας — **looked for, not found**: Αναζήτηση 27.12.2026: «Περιφέρεια Πελοποννήσου μεταβίβαση αλιευτικού σκάφους άδεια αλιείας». Στα αποτελέσματα εμφανίστηκαν μόνο εθνικές διαδικασίες (Μίτος, gov.gr). Η πύλη eservices.ppel.gov.gr διαβάστηκε: δεν εμφανίζει διαδικασία αλιευτικού σκάφους ή άδειας (ο πλήρης κατάλογος δεν ήταν ορατός).
+- Άδεια και μεταβίβαση μονάδας υδατοκαλλιέργειας — **looked for, not found**: Αναζήτηση 27.12.2026: «Πελοπόννησος υδατοκαλλιέργεια μεταβίβαση άδειας». Δεν εμφανίστηκε σελίδα της Περιφέρειας Πελοποννήσου για άδεια ή μεταβίβαση μονάδας. Η πύλη eservices.ppel.gov.gr, όπως διαβάστηκε, δεν εμφανίζει τέτοια διαδικασία.
+- Κατάρτιση και καθοδήγηση για νέους επαγγελματίες — **looked for, not found**: Αναζήτηση 27.12.2026: «κατάρτιση νέων αλιέων Καλαμάτα, Αργολίδα, Λακωνία». Δεν εμφανίστηκε περιφερειακό πρόγραμμα κατάρτισης ή καθοδήγησης νέων επαγγελματιών. Εξετάστηκαν μόνο αποτελέσματα αναζήτησης.
 
 Still open:
 
@@ -3715,41 +5156,111 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Смяна на собственик или титуляр — **looked for, not found**: На 27.12.2026 търсено: „област Варна рибарство аквакултури нов собственик разрешително прехвърляне консултации приемник риболовен кораб“. Видени: faolex.fao.org, strategy.bg и mzh.government.bg. Не е намерено областно правило или формуляр (област Варна) за преминаване на разрешително или регистрация към нов титуляр. Общонационалните текстове от резултатите не са проверявани тук; видени са заглавия на резултати, освен ако е посочено друго.
+- Водни разрешителни — **looked for, not found**: На 27.12.2026 търсено: „област Варна водовземане разрешително аквакултури смяна на титуляр басейнова дирекция“ и общо „басейнова дирекция разрешително за водовземане … смяна на титуляра“. За област Варна: bsbd.bg, moew.government.bg, shabla.bg и faolex.fao.org (само заглавия). Не е намерено областно указание за водно разрешително при нов титуляр. Общата услуга за изменение на разрешително (iisda.government.bg, услуга 2525) и формулярите на МОСВ са прочетени и не споменават смяна на титуляр.
+- Консултации при приемственост — **looked for, not found**: На 27.12.2026 търсено: „област Варна рибарство аквакултури нов собственик разрешително прехвърляне консултации приемник риболовен кораб“ и „МИРГ област Варна Бяла Долни чифлик Аврен Белослав Аксаково стратегия 2021-2027 млади рибари стартиране помощ обучение“. Видени за преемственост: faolex.fao.org, strategy.bg и mzh.government.bg. Не е намерена консултация или мрежа в област Варна за приемник или прехвърлител на риболовна или рибовъдна дейност. Видени са резултати от търсене (и посочените прочетени страници); това не доказва, че такава услуга няма.
+- Помощ за започващи — **looked for, not found**: Областта се покрива от МИРГ „Варна-Белослав-Аксаково“ и МИРГ „Бяла-Долни чифлик-Аврен“. Прочетени: 2021-2027.flag-bda.org (страниците за стратегията и Дейност 1 са празни), обява за ИГРП 2026 в eufunds.bg (приложението не е прочетено) и статия на petel.bg за стратегията край Варна (рибарство, аквакултури, работни места). Не е видяна помощ, насочена към млади или нови рибари. Пълните стратегии не са прочетени, затова това не доказва, че такава помощ няма.
+
 ### Област Велико Търново — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Смяна на собственик или титуляр — **looked for, not found**: На 27.12.2026 търсено: „област Велико Търново аквакултури нов собственик разрешително водовземане консултации приемственост риболов Дунав“. Видени: faolex.fao.org, iisda.government.bg и mzh.government.bg. Не е намерено областно правило или формуляр (област Велико Търново) за преминаване на разрешително или регистрация към нов титуляр. Общонационалните текстове от резултатите не са проверявани тук; видени са заглавия на резултати, освен ако е посочено друго.
+- Водни разрешителни — **looked for, not found**: На 27.12.2026 търсено: „област Велико Търново аквакултури нов собственик разрешително водовземане консултации приемственост риболов Дунав“ и общо „басейнова дирекция разрешително за водовземане … смяна на титуляра“. За област Велико Търново: faolex.fao.org и iisda.government.bg (само заглавия). Не е намерено областно указание за водно разрешително при нов титуляр. Общата услуга за изменение на разрешително (iisda.government.bg, услуга 2525) и формулярите на МОСВ са прочетени и не споменават смяна на титуляр.
+- Консултации при приемственост — **looked for, not found**: На 27.12.2026 търсено: „област Велико Търново аквакултури нов собственик разрешително водовземане консултации приемственост риболов Дунав“ и „МИРГ Свищов-Ценово област Велико Търново покана 2026 рибарство стартиране млади обучение“. Видени за преемственост: faolex.fao.org, iisda.government.bg и mzh.government.bg. Не е намерена консултация или мрежа в област Велико Търново за приемник или прехвърлител на риболовна или рибовъдна дейност. Видени са резултати от търсене (и посочените прочетени страници); това не доказва, че такава услуга няма.
+- Помощ за започващи — **looked for, not found**: Община Свищов участва в МИРГ „Свищов-Ценово“. Прочетени части от стратегията (mirg.svishtov.bg/docs/svomr-sv-ce.pdf): има инвестиции в аквакултура за юридически лица и ЕТ и обучения (вкл. за управление на собствен бизнес) за организации с нестопанска цел, общини и училища; не е видян приоритет или отделна помощ за нови или млади рибари. Документът не е прочетен докрай, затова това не доказва, че такава помощ няма.
 
 ### Област Видин — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Смяна на собственик или титуляр — **looked for, not found**: На 27.12.2026 търсено: „област Видин стопански риболов Дунав аквакултури нов собственик разрешително консултации приемственост“. Видени: faolex.fao.org, strategy.bg, iisda.government.bg и mzh.government.bg. Не е намерено областно правило или формуляр (област Видин) за преминаване на разрешително или регистрация към нов титуляр. Общонационалните текстове от резултатите не са проверявани тук; видени са заглавия на резултати, освен ако е посочено друго.
+- Водни разрешителни — **looked for, not found**: На 27.12.2026 търсено: „област Видин водовземане разрешително рибовъдство смяна на титуляр басейнова дирекция“ и общо „басейнова дирекция разрешително за водовземане … смяна на титуляра“. За област Видин: общи наредби и проекти на МОСВ, faolex.fao.org и правилник на басейновите дирекции (само заглавия). Не е намерено областно указание за водно разрешително при нов титуляр. Общата услуга за изменение на разрешително (iisda.government.bg, услуга 2525) и формулярите на МОСВ са прочетени и не споменават смяна на титуляр.
+- Консултации при приемственост — **looked for, not found**: На 27.12.2026 търсено: „област Видин стопански риболов Дунав аквакултури нов собственик разрешително консултации приемственост“ и „МИРГ област Видин Ново село Брегово Димово рибарска група Дунав стратегия 2021-2027 стартиране млади“. Видени за преемственост: faolex.fao.org, strategy.bg, iisda.government.bg и mzh.government.bg. Не е намерена консултация или мрежа в област Видин за приемник или прехвърлител на риболовна или рибовъдна дейност. Видени са резултати от търсене (и посочените прочетени страници); това не доказва, че такава услуга няма.
+- Помощ за започващи — **looked for, not found**: За Видин, Ново село и Брегово е прочетена статия на severozapazenabg.com (08.08.2024) за подготвителен проект за бъдеща МИРГ по ПМДРА 2021-2027: не се споменава помощ за стартиращи. Търсено: „МИРГ … Видин Ново село Брегово стратегия ПМДРА 2021-2027 одобрена 2026 …“; одобрена стратегия или покана не се появи. Не е намерена помощ за нови или млади рибари. Това не доказва, че такава помощ няма.
+
 ### Област Враца — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Смяна на собственик или титуляр — **looked for, not found**: На 27.12.2026 търсено: „област Враца стопански риболов Дунав аквакултури нов собственик разрешително консултации приемственост“. Видени: faolex.fao.org, strategy.bg, iisda.government.bg и mzh.government.bg. Не е намерено областно правило или формуляр (област Враца) за преминаване на разрешително или регистрация към нов титуляр. Общонационалните текстове от резултатите не са проверявани тук; видени са заглавия на резултати, освен ако е посочено друго.
+- Водни разрешителни — **looked for, not found**: На 27.12.2026 търсено: „област Враца водовземане разрешително рибовъдство смяна на титуляр басейнова дирекция“ и общо „басейнова дирекция разрешително за водовземане … смяна на титуляра“. За област Враца: faolex.fao.org, проекти на МОСВ и natura2000.egov.bg (само заглавия). Не е намерено областно указание за водно разрешително при нов титуляр. Общата услуга за изменение на разрешително (iisda.government.bg, услуга 2525) и формулярите на МОСВ са прочетени и не споменават смяна на титуляр.
+- Консултации при приемственост — **looked for, not found**: На 27.12.2026 търсено: „област Враца стопански риболов Дунав аквакултури нов собственик разрешително консултации приемственост“ и „МИРГ област Враца Козлодуй Оряхово Мизия рибарска група Дунав стратегия 2021-2027 стартиране млади“. Видени за преемственост: faolex.fao.org, strategy.bg, iisda.government.bg и mzh.government.bg. Не е намерена консултация или мрежа в област Враца за приемник или прехвърлител на риболовна или рибовъдна дейност. Видени са резултати от търсене (и посочените прочетени страници); това не доказва, че такава услуга няма.
+- Помощ за започващи — **looked for, not found**: На 27.12.2026 търсено: „МИРГ област Враца Козлодуй Оряхово Мизия рибарска група Дунав стратегия 2021-2027 стартиране млади“ и „област Враца стопански риболов Дунав аквакултури нов собственик разрешително консултации приемственост“. Нито едно от търсенията не показа МИРГ, за която да е посочено, че покрива област Враца (резултатите от vratza.bg не са прочетени). Не е намерена областна помощ за млади или нови рибари и производители на аквакултури. Видени са само резултати от търсенето; това не доказва, че такава помощ няма.
 
 ### Област Габрово — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Смяна на собственик или титуляр — **looked for, not found**: На 27.12.2026 търсено: „област Габрово аквакултури риболов язовир нов собственик разрешително консултации приемственост помощ за започващи“. Видени: faolex.fao.org, strategy.bg, dryanovo.bg и mzh.government.bg. Не е намерено областно правило или формуляр (област Габрово) за преминаване на разрешително или регистрация към нов титуляр. Общонационалните текстове от резултатите не са проверявани тук; видени са заглавия на резултати, освен ако е посочено друго.
+- Водни разрешителни — **looked for, not found**: На 27.12.2026 търсено: „област Габрово водовземане разрешително рибовъдство смяна на титуляр басейнова дирекция“ и общо „басейнова дирекция разрешително за водовземане … смяна на титуляра“. За област Габрово: faolex.fao.org, moew.government.bg, gb.government.bg и gabrovo.bg (само заглавия). Не е намерено областно указание за водно разрешително при нов титуляр. Общата услуга за изменение на разрешително (iisda.government.bg, услуга 2525) и формулярите на МОСВ са прочетени и не споменават смяна на титуляр.
+- Консултации при приемственост — **looked for, not found**: На 27.12.2026 търсено: „област Габрово аквакултури риболов язовир нов собственик разрешително консултации приемственост помощ за започващи“ и „МИРГ област Габрово Дряново Севлиево Трявна рибарска група стратегия рибарство стартиране млади“. Видени за преемственост: faolex.fao.org, strategy.bg, dryanovo.bg и mzh.government.bg. Не е намерена консултация или мрежа в област Габрово за приемник или прехвърлител на риболовна или рибовъдна дейност. Видени са резултати от търсене (и посочените прочетени страници); това не доказва, че такава услуга няма.
+- Помощ за започващи — **looked for, not found**: На 27.12.2026 търсено: „МИРГ област Габрово Дряново Севлиево Трявна рибарска група стратегия рибарство стартиране млади“ и „област Габрово аквакултури риболов язовир нов собственик разрешително консултации приемственост помощ за започващи“. Нито едно от търсенията не показа МИРГ, за която да е посочено, че покрива област Габрово. Не е намерена областна помощ за млади или нови рибари и производители на аквакултури. Видени са само резултати от търсенето; това не доказва, че такава помощ няма.
+
 ### Област Добрич — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Смяна на собственик или титуляр — **looked for, not found**: На 27.12.2026 търсено: „област Добрич аквакултури риболов смяна на собственик разрешително водовземане консултации приемственост“. Видени: faolex.fao.org, iisda.government.bg (Закон за рибарството), strategy.bg и mzh.government.bg; прочетена е и услуга на община Добричка за изменение на водно разрешително (dobrichka.bg), която не споменава смяна на титуляр. Не е намерено областно правило или формуляр (област Добрич) за преминаване на разрешително или регистрация към нов титуляр. Общонационалните текстове от резултатите не са проверявани тук; видени са заглавия на резултати, освен ако е посочено друго.
+- Водни разрешителни — **looked for, not found**: На 27.12.2026 търсено: „област Добрич аквакултури риболов смяна на собственик разрешително водовземане консултации приемственост“ и общо „басейнова дирекция разрешително за водовземане … смяна на титуляра“. За област Добрич: faolex.fao.org и strategy.bg (само заглавия). Не е намерено областно указание за водно разрешително при нов титуляр. Общата услуга за изменение на разрешително (iisda.government.bg, услуга 2525) и формулярите на МОСВ са прочетени и не споменават смяна на титуляр.
+- Консултации при приемственост — **looked for, not found**: На 27.12.2026 търсено: „област Добрич аквакултури риболов смяна на собственик разрешително водовземане консултации приемственост“ и „МИРГ Шабла-Каварна-Балчик област Добрич стратегия 2021-2027 млади рибари стартиране на дейност покана“. Видени за преемственост: faolex.fao.org, iisda.government.bg (Закон за рибарството), strategy.bg и mzh.government.bg; прочетена е и услуга на община Добричка за изменение на водно разрешително (dobrichka.bg), която не споменава смяна на титуляр. Не е намерена консултация или мрежа в област Добрич за приемник или прехвърлител на риболовна или рибовъдна дейност. Видени са резултати от търсене (и посочените прочетени страници); това не доказва, че такава услуга няма.
+- Помощ за започващи — **looked for, not found**: Областта е покрита поне отчасти от МИРГ „Шабла-Каварна-Балчик“. Търсено: „МИРГ Шабла-Каварна-Балчик област Добрич стратегия 2021-2027 млади рибари стартиране на дейност покана“ и „… 2026 споразумение стратегия ВОМР мерки покана рибари“. Прочетени са flag-shabla.eu и статия на tvdobrich.com (27.02.2026) за първите пет мерки: не се споменава помощ за нови предприятия или млади рибари. Самата стратегия не е прочетена, затова това не доказва, че такава помощ няма.
 
 ### Област Кърджали — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Смяна на собственик или титуляр — **looked for, not found**: На 27.12.2026 търсено: „област Кърджали язовир садкова ферма пъстърва нов собственик разрешително консултации приемственост“. Видени: съобщения на МОСВ за разрешителни по язовири, natura2000.egov.bg, kardjali.bg и faolex.fao.org. Не е намерено областно правило или формуляр (област Кърджали) за преминаване на разрешително или регистрация към нов титуляр. Общонационалните текстове от резултатите не са проверявани тук; видени са заглавия на резултати, освен ако е посочено друго.
+- Водни разрешителни — **looked for, not found**: На 27.12.2026 търсено: „област Кърджали водовземане разрешително рибовъдство смяна на титуляр басейнова дирекция“ и общо „басейнова дирекция разрешително за водовземане … смяна на титуляра“. За област Кърджали: съобщение на МОСВ за садково стопанство в Кърджали, natura2000.egov.bg и faolex.fao.org (само заглавия). Не е намерено областно указание за водно разрешително при нов титуляр. Общата услуга за изменение на разрешително (iisda.government.bg, услуга 2525) и формулярите на МОСВ са прочетени и не споменават смяна на титуляр.
+- Консултации при приемственост — **looked for, not found**: На 27.12.2026 търсено: „област Кърджали язовир садкова ферма пъстърва нов собственик разрешително консултации приемственост“ и „МИРГ област Кърджали Крумовград Ардино Кирково Момчилград стратегия 2021-2027 рибарство стартиране млади“. Видени за преемственост: съобщения на МОСВ за разрешителни по язовири, natura2000.egov.bg, kardjali.bg и faolex.fao.org. Не е намерена консултация или мрежа в област Кърджали за приемник или прехвърлител на риболовна или рибовъдна дейност. Видени са резултати от търсене (и посочените прочетени страници); това не доказва, че такава услуга няма.
+- Помощ за започващи — **looked for, not found**: На 27.12.2026 търсено: „МИРГ област Кърджали Крумовград Ардино Кирково Момчилград стратегия 2021-2027 рибарство стартиране млади“ и „област Кърджали язовир садкова ферма пъстърва нов собственик разрешително консултации приемственост“. Нито едно от търсенията не показа МИРГ, за която да е посочено, че покрива област Кърджали (намерената стратегия „Кирково-Златоград“ не е прочетена и не е установено, че е рибарска група). Не е намерена областна помощ за млади или нови рибари и производители на аквакултури. Видени са само резултати от търсенето; това не доказва, че такава помощ няма.
+
 ### Област Кюстендил — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Смяна на собственик или титуляр — **looked for, not found**: На 27.12.2026 търсено: „област Кюстендил аквакултури рибовъдство нов собственик разрешително консултации приемственост помощ за започващи“. Видени: страница на aquaculture.ec.europa.eu за консултантски център в аквакултурите, faolex.fao.org, strategy.bg и mzh.government.bg. Не е намерено областно правило или формуляр (област Кюстендил) за преминаване на разрешително или регистрация към нов титуляр. Общонационалните текстове от резултатите не са проверявани тук; видени са заглавия на резултати, освен ако е посочено друго.
+- Водни разрешителни — **looked for, not found**: На 27.12.2026 търсено: „област Кюстендил водовземане разрешително рибовъдство смяна на титуляр басейнова дирекция“ и общо „басейнова дирекция разрешително за водовземане … смяна на титуляра“. За област Кюстендил: faolex.fao.org, natura2000.egov.bg и moew.government.bg (само заглавия). Не е намерено областно указание за водно разрешително при нов титуляр. Общата услуга за изменение на разрешително (iisda.government.bg, услуга 2525) и формулярите на МОСВ са прочетени и не споменават смяна на титуляр.
+- Консултации при приемственост — **looked for, not found**: На 27.12.2026 търсено: „област Кюстендил аквакултури рибовъдство нов собственик разрешително консултации приемственост помощ за започващи“ и „МИРГ област Кюстендил Дупница Бобошево рибарска група стратегия рибарство стартиране млади“. Видени за преемственост: страница на aquaculture.ec.europa.eu за консултантски център в аквакултурите, faolex.fao.org, strategy.bg и mzh.government.bg. Не е намерена консултация или мрежа в област Кюстендил за приемник или прехвърлител на риболовна или рибовъдна дейност. Видени са резултати от търсене (и посочените прочетени страници); това не доказва, че такава услуга няма.
+- Помощ за започващи — **looked for, not found**: На 27.12.2026 търсено: „МИРГ област Кюстендил Дупница Бобошево рибарска група стратегия рибарство стартиране млади“ и „област Кюстендил аквакултури рибовъдство нов собственик разрешително консултации приемственост помощ за започващи“. Нито едно от търсенията не показа МИРГ, за която да е посочено, че покрива област Кюстендил. Не е намерена областна помощ за млади или нови рибари и производители на аквакултури. Видени са само резултати от търсенето; това не доказва, че такава помощ няма.
 
 ### Област Ловеч — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Смяна на собственик или титуляр — **looked for, not found**: На 27.12.2026 търсено: „област Ловеч пъстървово стопанство аквакултури нов собственик разрешително консултации приемственост“. Видени: faolex.fao.org, nsi.bg, strategy.bg и mzh.government.bg. Не е намерено областно правило или формуляр (област Ловеч) за преминаване на разрешително или регистрация към нов титуляр. Общонационалните текстове от резултатите не са проверявани тук; видени са заглавия на резултати, освен ако е посочено друго.
+- Водни разрешителни — **looked for, not found**: На 27.12.2026 търсено: „област Ловеч водовземане разрешително рибовъдство смяна на титуляр басейнова дирекция“ и общо „басейнова дирекция разрешително за водовземане … смяна на титуляра“. За област Ловеч: общи наредби и проекти на МОСВ, faolex.fao.org и правилник на басейновите дирекции (само заглавия). Не е намерено областно указание за водно разрешително при нов титуляр. Общата услуга за изменение на разрешително (iisda.government.bg, услуга 2525) и формулярите на МОСВ са прочетени и не споменават смяна на титуляр.
+- Консултации при приемственост — **looked for, not found**: На 27.12.2026 търсено: „област Ловеч пъстървово стопанство аквакултури нов собственик разрешително консултации приемственост“ и „МИРГ област Ловеч Троян Тетевен Луковит рибарска група стратегия рибарство стартиране млади“. Видени за преемственост: faolex.fao.org, nsi.bg, strategy.bg и mzh.government.bg. Не е намерена консултация или мрежа в област Ловеч за приемник или прехвърлител на риболовна или рибовъдна дейност. Видени са резултати от търсене (и посочените прочетени страници); това не доказва, че такава услуга няма.
+- Помощ за започващи — **looked for, not found**: На 27.12.2026 търсено: „МИРГ област Ловеч Троян Тетевен Луковит рибарска група стратегия рибарство стартиране млади“ и „област Ловеч пъстървово стопанство аквакултури нов собственик разрешително консултации приемственост“. Нито едно от търсенията не показа МИРГ, за която да е посочено, че покрива област Ловеч. Не е намерена областна помощ за млади или нови рибари и производители на аквакултури. Видени са само резултати от търсенето; това не доказва, че такава помощ няма.
+
 ### Област Монтана — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Смяна на собственик или титуляр — **looked for, not found**: На 27.12.2026 търсено: „област Монтана аквакултури риболов Дунав нов собственик разрешително консултации приемственост“. Видени: faolex.fao.org, strategy.bg, съобщение на МОСВ за язовир Огоста и mzh.government.bg. Не е намерено областно правило или формуляр (област Монтана) за преминаване на разрешително или регистрация към нов титуляр. Общонационалните текстове от резултатите не са проверявани тук; видени са заглавия на резултати, освен ако е посочено друго.
+- Водни разрешителни — **looked for, not found**: На 27.12.2026 търсено: „област Монтана водовземане разрешително рибовъдство смяна на титуляр басейнова дирекция“ и общо „басейнова дирекция разрешително за водовземане … смяна на титуляра“. За област Монтана: съобщения и проекти на МОСВ (вкл. за река и язовир Огоста) и faolex.fao.org (само заглавия). Не е намерено областно указание за водно разрешително при нов титуляр. Общата услуга за изменение на разрешително (iisda.government.bg, услуга 2525) и формулярите на МОСВ са прочетени и не споменават смяна на титуляр.
+- Консултации при приемственост — **looked for, not found**: На 27.12.2026 търсено: „област Монтана аквакултури риболов Дунав нов собственик разрешително консултации приемственост“ и „МИРГ област Монтана Лом Вълчедръм Берковица рибарска група Дунав стратегия 2021-2027 стартиране млади“. Видени за преемственост: faolex.fao.org, strategy.bg, съобщение на МОСВ за язовир Огоста и mzh.government.bg. Не е намерена консултация или мрежа в област Монтана за приемник или прехвърлител на риболовна или рибовъдна дейност. Видени са резултати от търсене (и посочените прочетени страници); това не доказва, че такава услуга няма.
+- Помощ за започващи — **looked for, not found**: На 27.12.2026 търсено: „МИРГ област Монтана Лом Вълчедръм Берковица рибарска група Дунав стратегия 2021-2027 стартиране млади“ и „област Монтана аквакултури риболов Дунав нов собственик разрешително консултации приемственост“. Нито едно от търсенията не показа МИРГ, за която да е посочено, че покрива област Монтана. Не е намерена областна помощ за млади или нови рибари и производители на аквакултури. Видени са само резултати от търсенето; това не доказва, че такава помощ няма.
 
 ### Област Пазарджик — region
 
@@ -3759,17 +5270,45 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Смяна на собственик или титуляр — **looked for, not found**: На 27.12.2026 търсено: „област Перник аквакултури рибовъдство язовир нов собственик разрешително консултации приемственост“. Видени: faolex.fao.org, strategy.bg, ombudsman.bg и бюлетини на МОСВ. Не е намерено областно правило или формуляр (област Перник) за преминаване на разрешително или регистрация към нов титуляр. Общонационалните текстове от резултатите не са проверявани тук; видени са заглавия на резултати, освен ако е посочено друго.
+- Водни разрешителни — **looked for, not found**: На 27.12.2026 търсено: „област Перник водовземане разрешително рибовъдство смяна на титуляр басейнова дирекция“ и общо „басейнова дирекция разрешително за водовземане … смяна на титуляра“. За област Перник: ombudsman.bg, radomir.bg и бюлетини на МОСВ (само заглавия). Не е намерено областно указание за водно разрешително при нов титуляр. Общата услуга за изменение на разрешително (iisda.government.bg, услуга 2525) и формулярите на МОСВ са прочетени и не споменават смяна на титуляр.
+- Консултации при приемственост — **looked for, not found**: На 27.12.2026 търсено: „област Перник аквакултури рибовъдство язовир нов собственик разрешително консултации приемственост“ и „МИРГ област Перник Радомир Трън рибарска група стратегия рибарство стартиране млади аквакултури“. Видени за преемственост: faolex.fao.org, strategy.bg, ombudsman.bg и бюлетини на МОСВ. Не е намерена консултация или мрежа в област Перник за приемник или прехвърлител на риболовна или рибовъдна дейност. Видени са резултати от търсене (и посочените прочетени страници); това не доказва, че такава услуга няма.
+- Помощ за започващи — **looked for, not found**: Община Брезник участва в МИРГ „Сливница-Костинброд-Брезник“. Търсено: „МИРГ Сливница Костинброд Брезник стратегия мерки рибарство стартиране“ и „… мерки стратегия 2026 рибари нов бизнес Перник Брезник финансиране“. Прочетена е статия на zapadno.com (15.04.2026) за създаването и авансовото финансиране на групата: не се споменава помощ за нови или млади рибари. Мерките и стратегията не са прочетени, затова това не доказва, че такава помощ няма.
+
 ### Област Плевен — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Смяна на собственик или титуляр — **looked for, not found**: На 27.12.2026 търсено: „област Плевен аквакултури риболов нов собственик прехвърляне разрешително консултации приемственост“. Видени: faolex.fao.org, strategy.bg, mzh.government.bg и областната дирекция „Земеделие“ Плевен. Не е намерено областно правило или формуляр (област Плевен) за преминаване на разрешително или регистрация към нов титуляр. Общонационалните текстове от резултатите не са проверявани тук; видени са заглавия на резултати, освен ако е посочено друго.
+- Водни разрешителни — **looked for, not found**: На 27.12.2026 търсено: „област Плевен водовземане разрешително рибовъдство смяна на титуляр басейнова дирекция“ и общо „басейнова дирекция разрешително за водовземане … смяна на титуляра“. За област Плевен: общи наредби и проекти на МОСВ, faolex.fao.org и правилник на басейновите дирекции (само заглавия). Не е намерено областно указание за водно разрешително при нов титуляр. Общата услуга за изменение на разрешително (iisda.government.bg, услуга 2525) и формулярите на МОСВ са прочетени и не споменават смяна на титуляр.
+- Консултации при приемственост — **looked for, not found**: На 27.12.2026 търсено: „област Плевен аквакултури риболов нов собственик прехвърляне разрешително консултации приемственост“ и „МИРГ област Плевен Белене Никопол Гулянци стратегия 2021-2027 рибарство стартиране млади обучение“. Видени за преемственост: faolex.fao.org, strategy.bg, mzh.government.bg и областната дирекция „Земеделие“ Плевен. Не е намерена консултация или мрежа в област Плевен за приемник или прехвърлител на риболовна или рибовъдна дейност. Видени са резултати от търсене (и посочените прочетени страници); това не доказва, че такава услуга няма.
+- Помощ за започващи — **looked for, not found**: Областта се покрива отчасти от МИРГ „Никопол-Белене-Гулянци“. Прочетени: обява за проект на ИГРП 2026 (eufunds.bg/bg/pmdr/node/20829; приложението не е прочетено) и статия на utroruse.com, която само споменава групата. Търсено и „МИРГ Никопол-Белене-Гулянци стратегия мерки стартиращи млади рибари 2026“. Не е видяна помощ за нови или млади рибари. Стратегията и мерките не са прочетени (статия на plevenpress.com не се отвори), затова това не доказва, че такава помощ няма.
 
 ### Област Пловдив — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Смяна на собственик или титуляр — **looked for, not found**: На 27.12.2026 търсено: „област Пловдив аквакултури шаранови рибарници нов собственик разрешително водовземане консултации приемственост“. Видени: faolex.fao.org, mzh.government.bg и документи на РИОСВ-Пловдив. Не е намерено областно правило или формуляр (област Пловдив) за преминаване на разрешително или регистрация към нов титуляр. Общонационалните текстове от резултатите не са проверявани тук; видени са заглавия на резултати, освен ако е посочено друго.
+- Водни разрешителни — **looked for, not found**: На 27.12.2026 търсено: „област Пловдив аквакултури шаранови рибарници нов собственик разрешително водовземане консултации приемственост“ и общо „басейнова дирекция разрешително за водовземане … смяна на титуляра“. За област Пловдив: faolex.fao.org, mzh.government.bg и plovdiv.riew.gov.bg (само заглавия). Не е намерено областно указание за водно разрешително при нов титуляр. Общата услуга за изменение на разрешително (iisda.government.bg, услуга 2525) и формулярите на МОСВ са прочетени и не споменават смяна на титуляр.
+- Консултации при приемственост — **looked for, not found**: На 27.12.2026 търсено: „област Пловдив аквакултури шаранови рибарници нов собственик разрешително водовземане консултации приемственост“ и „МИРГ област Пловдив Марица Първомай Асеновград рибарска група стратегия 2021-2027 рибарство стартиране млади“. Видени за преемственост: faolex.fao.org, mzh.government.bg и документи на РИОСВ-Пловдив. Не е намерена консултация или мрежа в област Пловдив за приемник или прехвърлител на риболовна или рибовъдна дейност. Видени са резултати от търсене (и посочените прочетени страници); това не доказва, че такава услуга няма.
+- Помощ за започващи — **looked for, not found**: На 27.12.2026 търсено: „МИРГ област Пловдив Марица Първомай Асеновград рибарска група стратегия 2021-2027 рибарство стартиране млади“ и „област Пловдив аквакултури шаранови рибарници нов собственик разрешително водовземане консултации приемственост“. Нито едно от търсенията не показа МИРГ, за която да е посочено, че покрива област Пловдив (намерена е стратегия „Първомай-Димитровград“, която не е прочетена и не е установено, че е рибарска група). Не е намерена областна помощ за млади или нови рибари и производители на аквакултури. Видени са само резултати от търсенето; това не доказва, че такава помощ няма.
+
 ### Област Разград — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Смяна на собственик или титуляр — **looked for, not found**: На 27.12.2026 търсено: „област Разград аквакултури рибовъдство язовир нов собственик разрешително консултации приемственост“. Видени: faolex.fao.org, strategy.bg, mzh.government.bg и съобщение за водоползване на община Лозница. Не е намерено областно правило или формуляр (област Разград) за преминаване на разрешително или регистрация към нов титуляр. Общонационалните текстове от резултатите не са проверявани тук; видени са заглавия на резултати, освен ако е посочено друго.
+- Водни разрешителни — **looked for, not found**: На 27.12.2026 търсено: „област Разград водовземане разрешително рибовъдство смяна на титуляр басейнова дирекция“ и общо „басейнова дирекция разрешително за водовземане … смяна на титуляра“. За област Разград: loznitsa.bg (съобщение за водоползване), faolex.fao.org и проекти на МОСВ (само заглавия). Не е намерено областно указание за водно разрешително при нов титуляр. Общата услуга за изменение на разрешително (iisda.government.bg, услуга 2525) и формулярите на МОСВ са прочетени и не споменават смяна на титуляр.
+- Консултации при приемственост — **looked for, not found**: На 27.12.2026 търсено: „област Разград аквакултури рибовъдство язовир нов собственик разрешително консултации приемственост“ и „МИРГ област Разград Лозница Кубрат Исперих рибарска група стратегия рибарство стартиране млади“. Видени за преемственост: faolex.fao.org, strategy.bg, mzh.government.bg и съобщение за водоползване на община Лозница. Не е намерена консултация или мрежа в област Разград за приемник или прехвърлител на риболовна или рибовъдна дейност. Видени са резултати от търсене (и посочените прочетени страници); това не доказва, че такава услуга няма.
+- Помощ за започващи — **looked for, not found**: На 27.12.2026 търсено: „МИРГ област Разград Лозница Кубрат Исперих рибарска група стратегия рибарство стартиране млади“ и „област Разград аквакултури рибовъдство язовир нов собственик разрешително консултации приемственост“. Нито едно от търсенията не показа МИРГ, за която да е посочено, че покрива област Разград. Не е намерена областна помощ за млади или нови рибари и производители на аквакултури. Видени са само резултати от търсенето; това не доказва, че такава помощ няма.
 
 ### Област Русе — region
 
@@ -3779,17 +5318,45 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Смяна на собственик или титуляр — **looked for, not found**: На 27.12.2026 търсено: „област Силистра риболовен кораб аквакултури нов собственик разрешително консултации приемственост“. Видени: faolex.fao.org, strategy.bg, iisda.government.bg и mt.government.bg. Не е намерено областно правило или формуляр (област Силистра) за преминаване на разрешително или регистрация към нов титуляр. Общонационалните текстове от резултатите не са проверявани тук; видени са заглавия на резултати, освен ако е посочено друго.
+- Водни разрешителни — **looked for, not found**: На 27.12.2026 търсено: „област Силистра водовземане разрешително рибовъдство смяна на титуляр басейнова дирекция“ и общо „басейнова дирекция разрешително за водовземане … смяна на титуляра“. За област Силистра: общи наредби и проекти на МОСВ, faolex.fao.org и правилник на басейновите дирекции (само заглавия). Не е намерено областно указание за водно разрешително при нов титуляр. Общата услуга за изменение на разрешително (iisda.government.bg, услуга 2525) и формулярите на МОСВ са прочетени и не споменават смяна на титуляр.
+- Консултации при приемственост — **looked for, not found**: На 27.12.2026 търсено: „област Силистра риболовен кораб аквакултури нов собственик разрешително консултации приемственост“ и „МИРГ Тутракан Сливо поле област Силистра стратегия 2021-2027 рибарство стартиране млади помощ“. Видени за преемственост: faolex.fao.org, strategy.bg, iisda.government.bg и mt.government.bg. Не е намерена консултация или мрежа в област Силистра за приемник или прехвърлител на риболовна или рибовъдна дейност. Видени са резултати от търсене (и посочените прочетени страници); това не доказва, че такава услуга няма.
+- Помощ за започващи — **looked for, not found**: За областта се появи МИРГ „Главиница-Тутракан-Сливо поле“ (gts-flag.tutrakan.org); сайтът не се отвори и не е установено дали групата има стратегия 2021-2027. Търсено: „МИРГ Тутракан Сливо поле област Силистра стратегия 2021-2027 …“ и „МИРГ Главиница Тутракан Сливо поле 2021-2027 стратегия одобрена ПМДРА 2026“; другите резултати са за селска МИГ. Не е намерена помощ за нови или млади рибари. Това не доказва, че такава помощ няма.
+
 ### Област Сливен — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Смяна на собственик или титуляр — **looked for, not found**: На 27.12.2026 търсено: „област Сливен аквакултури язовир Жребчево нов собственик разрешително консултации приемственост“. Видени: faolex.fao.org, бюлетини и съобщения на МОСВ и capital.bg. Не е намерено областно правило или формуляр (област Сливен) за преминаване на разрешително или регистрация към нов титуляр. Общонационалните текстове от резултатите не са проверявани тук; видени са заглавия на резултати, освен ако е посочено друго.
+- Водни разрешителни — **looked for, not found**: На 27.12.2026 търсено: „област Сливен водовземане разрешително рибовъдство смяна на титуляр басейнова дирекция“ и общо „басейнова дирекция разрешително за водовземане … смяна на титуляра“. За област Сливен: бюлетини и проекти на МОСВ и faolex.fao.org (само заглавия). Не е намерено областно указание за водно разрешително при нов титуляр. Общата услуга за изменение на разрешително (iisda.government.bg, услуга 2525) и формулярите на МОСВ са прочетени и не споменават смяна на титуляр.
+- Консултации при приемственост — **looked for, not found**: На 27.12.2026 търсено: „област Сливен аквакултури язовир Жребчево нов собственик разрешително консултации приемственост“ и „МИРГ област Сливен Нова Загора Котел рибарска група стратегия 2021-2027 рибарство стартиране млади“. Видени за преемственост: faolex.fao.org, бюлетини и съобщения на МОСВ и capital.bg. Не е намерена консултация или мрежа в област Сливен за приемник или прехвърлител на риболовна или рибовъдна дейност. Видени са резултати от търсене (и посочените прочетени страници); това не доказва, че такава услуга няма.
+- Помощ за започващи — **looked for, not found**: Областта се покрива от МИРГ „Котел, Сливен, Нова Загора и Твърдица“. Прочетени са mirg-ksnzt.eu и части от стратегията от 12.03.2026 (не целият документ): Дейност 1 е насочена към конкурентоспособността на предприятията в рибарството и аквакултурите, младежите са общ приоритет; в прочетеното не е видяна мярка за нови или млади рибари. Това не доказва, че такава помощ няма.
 
 ### Област Смолян — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Смяна на собственик или титуляр — **looked for, not found**: На 27.12.2026 търсено: „област Смолян аквакултури пъстървово стопанство нов собственик разрешително водовземане консултации приемственост“. Видени: natura2000.egov.bg, съобщения на МОСВ и faolex.fao.org. Не е намерено областно правило или формуляр (област Смолян) за преминаване на разрешително или регистрация към нов титуляр. Общонационалните текстове от резултатите не са проверявани тук; видени са заглавия на резултати, освен ако е посочено друго.
+- Водни разрешителни — **looked for, not found**: На 27.12.2026 търсено: „област Смолян аквакултури пъстървово стопанство нов собственик разрешително водовземане консултации приемственост“ и общо „басейнова дирекция разрешително за водовземане … смяна на титуляра“. За област Смолян: съобщения на МОСВ, faolex.fao.org и plovdiv.riew.gov.bg (само заглавия). Не е намерено областно указание за водно разрешително при нов титуляр. Общата услуга за изменение на разрешително (iisda.government.bg, услуга 2525) и формулярите на МОСВ са прочетени и не споменават смяна на титуляр.
+- Консултации при приемственост — **looked for, not found**: На 27.12.2026 търсено: „област Смолян аквакултури пъстървово стопанство нов собственик разрешително водовземане консултации приемственост“ и „МИРГ Високи Западни Родопи област Смолян стратегия 2021-2027 рибарство стартиране млади покана“. Видени за преемственост: natura2000.egov.bg, съобщения на МОСВ и faolex.fao.org. Не е намерена консултация или мрежа в област Смолян за приемник или прехвърлител на риболовна или рибовъдна дейност. Видени са резултати от търсене (и посочените прочетени страници); това не доказва, че такава услуга няма.
+- Помощ за започващи — **looked for, not found**: Областта се покрива отчасти от МИРГ „Високи Западни Родопи: Батак-Девин-Доспат“. Прочетени: обява за проект на ИГРП 2026 (eufunds.bg/bg/pmdr/node/19947; приложението не е прочетено) и новина на kardjali.bgvesti.net за одобрената стратегия с шест приоритета, вкл. аквакултури, без помощ за нови или млади рибари. Страницата с одобрената ИГРП 2027 на flag-rhodope.bg не беше прочетена. Това не доказва, че такава помощ няма.
+
 ### Област София — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Смяна на собственик или титуляр — **looked for, not found**: На 27.12.2026 търсено: „област София-град аквакултури риболов нов собственик разрешително консултации приемственост Столична община“. Видени: документи на Столична община (sofia.bg, council.sofia.bg) и strategy.bg. Не е намерено областно правило или формуляр (София-град) за преминаване на разрешително или регистрация към нов титуляр. Общонационалните текстове от резултатите не са проверявани тук; видени са заглавия на резултати, освен ако е посочено друго.
+- Водни разрешителни — **looked for, not found**: На 27.12.2026 търсено: „София-град водовземане разрешително рибовъдство смяна на титуляр басейнова дирекция“ и общо „басейнова дирекция разрешително за водовземане … смяна на титуляра“. За София-град: sofia.bg, faolex.fao.org и проекти на МОСВ (само заглавия). Не е намерено областно указание за водно разрешително при нов титуляр. Общата услуга за изменение на разрешително (iisda.government.bg, услуга 2525) и формулярите на МОСВ са прочетени и не споменават смяна на титуляр.
+- Консултации при приемственост — **looked for, not found**: На 27.12.2026 търсено: „област София-град аквакултури риболов нов собственик разрешително консултации приемственост Столична община“ и „МИРГ София-град Столична община рибарска група Нови Искър Панчарево рибарство стартиране млади аквакултури“. Видени за преемственост: документи на Столична община (sofia.bg, council.sofia.bg) и strategy.bg. Не е намерена консултация или мрежа в София-град за приемник или прехвърлител на риболовна или рибовъдна дейност. Видени са резултати от търсене (и посочените прочетени страници); това не доказва, че такава услуга няма.
+- Помощ за започващи — **looked for, not found**: На 27.12.2026 търсено: „МИРГ София-град Столична община рибарска група Нови Искър Панчарево рибарство стартиране млади аквакултури“ и „област София-град аквакултури риболов нов собственик разрешително консултации приемственост Столична община“. Нито едно от търсенията не показа МИРГ, за която да е посочено, че покрива област София-град. Не е намерена областна помощ за млади или нови рибари и производители на аквакултури. Видени са само резултати от търсенето; това не доказва, че такава помощ няма.
 
 ### Област Стара Загора — region
 
@@ -3799,6 +5366,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
 
+Against the checklist:
+
+- Смяна на собственик или титуляр — **looked for, not found**: На 27.12.2026 търсено: „област Търговище аквакултури рибовъдство язовир нов собственик разрешително консултации приемственост“. Видени: faolex.fao.org, strategy.bg, бюлетини на МОСВ и tg.government.bg. Не е намерено областно правило или формуляр (област Търговище) за преминаване на разрешително или регистрация към нов титуляр. Общонационалните текстове от резултатите не са проверявани тук; видени са заглавия на резултати, освен ако е посочено друго.
+- Водни разрешителни — **looked for, not found**: На 27.12.2026 търсено: „област Търговище водовземане разрешително рибовъдство смяна на титуляр басейнова дирекция“ и общо „басейнова дирекция разрешително за водовземане … смяна на титуляра“. За област Търговище: бюлетини и съобщения на МОСВ, bsbd.bg и faolex.fao.org (само заглавия). Не е намерено областно указание за водно разрешително при нов титуляр. Общата услуга за изменение на разрешително (iisda.government.bg, услуга 2525) и формулярите на МОСВ са прочетени и не споменават смяна на титуляр.
+- Консултации при приемственост — **looked for, not found**: На 27.12.2026 търсено: „област Търговище аквакултури рибовъдство язовир нов собственик разрешително консултации приемственост“ и „МИРГ област Търговище Омуртаг Попово Антоново рибарска група стратегия рибарство стартиране млади“. Видени за преемственост: faolex.fao.org, strategy.bg, бюлетини на МОСВ и tg.government.bg. Не е намерена консултация или мрежа в област Търговище за приемник или прехвърлител на риболовна или рибовъдна дейност. Видени са резултати от търсене (и посочените прочетени страници); това не доказва, че такава услуга няма.
+- Помощ за започващи — **looked for, not found**: На 27.12.2026 търсено: „МИРГ област Търговище Омуртаг Попово Антоново рибарска група стратегия рибарство стартиране млади“ и „област Търговище аквакултури рибовъдство язовир нов собственик разрешително консултации приемственост“. Нито едно от търсенията не показа МИРГ, за която да е посочено, че покрива област Търговище. Не е намерена областна помощ за млади или нови рибари и производители на аквакултури. Видени са само резултати от търсенето; това не доказва, че такава помощ няма.
+
 ### Област Хасково — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
@@ -3806,6 +5380,13 @@ Publishes nothing, which is a finding rather than a gap: the pass ran and found 
 ### Област Шумен — region
 
 Publishes nothing, which is a finding rather than a gap: the pass ran and found nothing a reader of this territory could use.
+
+Against the checklist:
+
+- Смяна на собственик или титуляр — **looked for, not found**: На 27.12.2026 търсено: „област Шумен аквакултури рибовъдство язовир Тича нов собственик разрешително консултации приемственост“. Видени: ombudsman.bg, бюлетини на МОСВ, bta.bg (зарибяване на язовир Тича) и faolex.fao.org. Не е намерено областно правило или формуляр (област Шумен) за преминаване на разрешително или регистрация към нов титуляр. Общонационалните текстове от резултатите не са проверявани тук; видени са заглавия на резултати, освен ако е посочено друго.
+- Водни разрешителни — **looked for, not found**: На 27.12.2026 търсено: „област Шумен водовземане разрешително рибовъдство смяна на титуляр басейнова дирекция“ и общо „басейнова дирекция разрешително за водовземане … смяна на титуляра“. За област Шумен: bsbd.bg, бюлетини на МОСВ и faolex.fao.org (само заглавия). Не е намерено областно указание за водно разрешително при нов титуляр. Общата услуга за изменение на разрешително (iisda.government.bg, услуга 2525) и формулярите на МОСВ са прочетени и не споменават смяна на титуляр.
+- Консултации при приемственост — **looked for, not found**: На 27.12.2026 търсено: „област Шумен аквакултури рибовъдство язовир Тича нов собственик разрешително консултации приемственост“ и „МИРГ област Шумен Велики Преслав Смядово рибарска група стратегия рибарство стартиране млади“. Видени за преемственост: ombudsman.bg, бюлетини на МОСВ, bta.bg (зарибяване на язовир Тича) и faolex.fao.org. Не е намерена консултация или мрежа в област Шумен за приемник или прехвърлител на риболовна или рибовъдна дейност. Видени са резултати от търсене (и посочените прочетени страници); това не доказва, че такава услуга няма.
+- Помощ за започващи — **looked for, not found**: На 27.12.2026 търсено: „МИРГ област Шумен Велики Преслав Смядово рибарска група стратегия рибарство стартиране млади“ и „област Шумен аквакултури рибовъдство язовир Тича нов собственик разрешително консултации приемственост“. Нито едно от търсенията не показа МИРГ, за която да е посочено, че покрива област Шумен. Не е намерена областна помощ за млади или нови рибари и производители на аквакултури. Видени са само резултати от търсенето; това не доказва, че такава помощ няма.
 
 ### Област Ямбол — region
 

@@ -6,7 +6,7 @@
     "region": "harghita"
   },
   "language": "ro",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-27",
   "context": ["Județul este o unitate geografică de căutare. Competența instituției se verifică în surse."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,37 @@
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Au fost pregătite structura geografică și interogările. Nu au fost citite surse pentru acest teritoriu."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "27.12.2026: s-au făcut două căutări pentru județul Harghita; nu s-a găsit un instrument propriu județului pentru cele patru subiecte așteptate. Aceasta nu dovedește că nu există."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "ro-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026, județul Harghita: căutare «Harghita crescătorie de păstrăvi licență de acvacultură schimbare titular consultanță preluare fermă piscicolă succesiune». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), pagini despre firme piscicole și documente din Republica Moldova, care nu se aplică aici. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ordin sau formular propriu acestui județ pentru o licență nouă după schimbarea proprietarului.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ro-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026, județul Harghita: căutare «Harghita crescătorie de păstrăvi licență de acvacultură schimbare titular consultanță preluare fermă piscicolă succesiune». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), pagini despre firme și un articol euronews.ro despre creșterea păstrăvului. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele o regulă județeană privind licența de acvacultură sau înscrierea în ROUA.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ro-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026, județul Harghita: căutare «județul Harghita păstrăvărie acvacultură sprijin tineri fermieri începători pescuit finanțare program Consiliul Județean». Au apărut programul național PAP (mmediu.ro), ghiduri PAP și știri naționale despre apeluri (economica.net, capital.ro), ghiduri de finanțare ale Consiliului Județean (hargitamegye.ro, necitite; titlurile nu indică pescuitul) și un articol agerpres.ro despre programul educativ «Micul pescar». Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ajutor propriu județului pentru pescari sau fermieri piscicoli începători.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ro-expected-4",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026, județul Harghita: căutări «județul Harghita păstrăvărie acvacultură sprijin tineri fermieri începători pescuit finanțare program Consiliul Județean» și «Harghita crescătorie de păstrăvi licență de acvacultură schimbare titular consultanță preluare fermă piscicolă succesiune». Au apărut o pagină europeană despre un centru de consultanță în acvacultură și programul educativ «Micul pescar», care în titlu se adresează elevilor. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un serviciu sau o rețea din județ pentru cine preia sau predă o activitate.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

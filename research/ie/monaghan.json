@@ -6,7 +6,7 @@
     "region": "monaghan"
   },
   "language": "en",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": [
     "The county is a geographic research location, not proof of a licensing or funding authority. Professional scope and the relevant service area remain to be established."
   ],
@@ -56,6 +56,37 @@
       "date": "2026-11-30",
       "by": "RESEARCHER",
       "summary": "Targeted county follow-up: local discharge route or official case/index/negative search finding recorded; no complete instrument coverage or edition admission."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Searched transfer, aquaculture, support and inland fishing terms for Monaghan; answered the expected instruments with nothing found, leaving found candidates unanswered."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "ie-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "Searched on 2026-12-27: \"County Monaghan fish farm or fishing business transfer licence succession aquaculture\". Results showed an Inland Fisheries Ireland tender for Emy Lough (opened and found to be angling) and Northern Ireland (DAERA, gov.uk) licensing pages. None of the results seen was a Monaghan procedure or service for transferring a fishing vessel or fishing business. Search results only; the county pages were not opened.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ie-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "Searched on 2026-12-27: \"County Monaghan fish farm or fishing business transfer licence succession aquaculture\". For aquaculture the results showed national and Northern Ireland pages only. No Monaghan procedure or advice service for taking over an aquaculture business was seen. Search results only for county pages; they were not opened.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ie-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "Searched on 2026-12-27: \"Monaghan commercial inland fishing aquaculture new entrant grant training advisory 2026\". Results showed Inland Fisheries Ireland funding calls (river habitat, angling), the Department's Young Fisher Scheme and other national EMFAF releases. The Department's FLAG launch release (page read) names the seven FLAG areas and Monaghan is not among the counties listed. No Monaghan call for new entrants or investment was seen.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ie-expected-4",
+      "status": "NOT_FOUND",
+      "reason": "Searched on 2026-12-27: \"Monaghan commercial inland fishing aquaculture new entrant grant training advisory 2026\" and the 2026 commercial salmon rules. Bye-law No. 1027 of 2026 on draft and snap nets (PDF read) permits draft netting only on rivers in the Cork, Kerry, Ballinakill, Sligo and Letterkenny districts, none identified with Monaghan. BIM's aquaculture training page (read) names colleges in Cork and Donegal only. No Monaghan professional inland fishing right, training or advisory service was seen; national mobile training was not checked county by county.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

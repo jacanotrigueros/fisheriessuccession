@@ -6,7 +6,7 @@
     "region": "borsod-abauj-zemplen"
   },
   "language": "hu",
-  "updatedOn": "2026-12-23",
+  "updatedOn": "2026-12-27",
   "context": ["A vármegyék és a főváros a kutatási egységek; a szabályokat országos törvény határozza meg."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,31 @@
       "date": "2026-12-23",
       "by": "CLAUDE",
       "summary": "A területi szerkezet és a keresőkérdések előkészítve. Helyi forrást nem olvastunk."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Keresés az öröklés, a telepátvétel és a képzés témájában (Borsod-Abaúj-Zemplén); helyi forrást nem vettünk fel."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "hu-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27-én kerestünk (WebSearch): „Borsod-Abaúj-Zemplén halastó átvétel vízjogi üzemeltetési engedély átírás halgazdálkodási haszonbérlet öröklés”. A találatok: országos jogszabályi szövegek, parlamenti irományok és vármegyei hatósági közlemények PDF-jei. A haszonbérlet vagy engedély jogosultjának halálára vonatkozó, Borsod-Abaúj-Zemplén területéhez kötött szabályt vagy útmutatót nem azonosítottunk. Csak a találati listát néztük, az oldalakat ehhez a régióhoz nem olvastuk.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hu-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27-én kerestünk (WebSearch): „Borsod-Abaúj-Zemplén halastó átvétel vízjogi üzemeltetési engedély átírás halgazdálkodási haszonbérlet öröklés”. A találatok: országos jogszabályi szövegek, parlamenti irományok és vármegyei hatósági közlemények PDF-jei. Haltermelő telep átvételére (vízjogi engedély, regisztráció átruházása) szóló, Borsod-Abaúj-Zemplén területéhez kötött eljárási útmutatót nem azonosítottunk; az országos szabályokat az országos kutatás kezeli. Csak a találati listát néztük, az oldalakat nem olvastuk.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hu-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27-én kerestünk (WebSearch): „Borsod-Abaúj-Zemplén halászati halgazdálkodási szakképzés halász haltenyésztő iskola Miskolc 2026”. A találatok: pályaválasztási hírek, Miskolci Egyetem oldalai és a Debreceni Egyetem (nem borsodi) halgazdálkodási anyagai. Borsod-Abaúj-Zemplén területén halgazdálkodási szakképzést nem azonosítottunk; ez nem jelenti, hogy nincs.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

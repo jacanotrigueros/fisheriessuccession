@@ -6,7 +6,7 @@
     "region": "satu-mare"
   },
   "language": "ro",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-27",
   "context": ["Județul este o unitate geografică de căutare. Competența instituției se verifică în surse."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,37 @@
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Au fost pregătite structura geografică și interogările. Nu au fost citite surse pentru acest teritoriu."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "27.12.2026: s-au făcut două căutări pentru județul Satu Mare; nu s-a găsit un instrument propriu județului pentru cele patru subiecte așteptate. Aceasta nu dovedește că nu există."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "ro-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026, județul Satu Mare: căutare «Satu Mare fermă piscicolă Tisa Someș licență de acvacultură schimbare proprietar consultanță preluare succesiune». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), știri despre o investiție într-o firmă piscicolă și caiete de sarcini ale administrației de ape Someș-Tisa. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ordin sau formular propriu acestui județ pentru o licență nouă după schimbarea proprietarului.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ro-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026, județul Satu Mare: căutare «Satu Mare fermă piscicolă Tisa Someș licență de acvacultură schimbare proprietar consultanță preluare succesiune». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), o pagină europeană despre cum se începe o activitate de acvacultură și anunțuri ted.europa.eu. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele o regulă județeană privind licența de acvacultură sau înscrierea în ROUA.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ro-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026, județul Satu Mare: căutare «județul Satu Mare acvacultură fermă piscicolă sprijin tineri începători pescuit finanțare apel 2021-2027». Au apărut programul național PAP (mmediu.ro), ghiduri PAP și știri naționale despre apeluri (economica.net, capital.ro); nimic cu Satu Mare în titlu. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ajutor propriu județului pentru pescari sau fermieri piscicoli începători.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ro-expected-4",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026, județul Satu Mare: căutări «județul Satu Mare acvacultură fermă piscicolă sprijin tineri începători pescuit finanțare apel 2021-2027» și «Satu Mare fermă piscicolă Tisa Someș licență de acvacultură schimbare proprietar consultanță preluare succesiune». Au apărut pagini europene generale despre consultanță și începerea activității în acvacultură, fără indicii că ar ține de acest județ. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un serviciu sau o rețea din județ pentru cine preia sau predă o activitate.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

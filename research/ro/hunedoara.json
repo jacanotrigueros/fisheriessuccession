@@ -6,7 +6,7 @@
     "region": "hunedoara"
   },
   "language": "ro",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-27",
   "context": ["Județul este o unitate geografică de căutare. Competența instituției se verifică în surse."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,37 @@
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Au fost pregătite structura geografică și interogările. Nu au fost citite surse pentru acest teritoriu."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "27.12.2026: trei căutări pentru județul Hunedoara și două pagini alba24.ro citite despre un GALP din perioada anterioară; nu s-a găsit un sprijin destinat începătorilor. Aceasta nu dovedește că nu există."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "ro-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026, județul Hunedoara: căutare «Hunedoara fermă piscicolă păstrăv licență de acvacultură schimbare proprietar consultanță preluare afacere piscicolă». Au apărut legislație națională (senat.ro, faolex.fao.org), știri despre păstrăvării și liste de firme. S-au văzut doar titlurile și adresele. Nu s-a găsit în ele un ordin sau formular propriu județului pentru o licență nouă după schimbarea proprietarului.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ro-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026, județul Hunedoara: căutare «Hunedoara fermă piscicolă păstrăv licență de acvacultură schimbare proprietar consultanță preluare afacere piscicolă». Au apărut legislație națională și știri despre păstrăvării anume, printre care o amendă pentru o alimentare cu apă. S-au văzut doar titlurile și adresele. Nu s-a găsit o regulă județeană privind licența de acvacultură sau ROUA.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ro-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026, județul Hunedoara: căutări «județul Hunedoara acvacultură păstrăvărie sprijin tineri începători pescuit finanțare apel 2021-2027» și «GALP bazinul Mureșului și Secașelor Hunedoara Geoagiu Romoș pescuit apel tineri fermieri piscicoli începători». Citite pe alba24.ro: un GALP coordonat de Ciugud (Alba) include orașul Geoagiu și comunele Romoș, Turdaș și Rapoltu Mare; un apel din 2019 (infrastructură și servicii) s-a închis la 15.03.2019. Paginile citite nu menționează un sprijin pentru pescari sau fermieri începători. Celelalte rezultate: doar titluri.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ro-expected-4",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026, județul Hunedoara: căutări «județul Hunedoara acvacultură păstrăvărie sprijin tineri începători pescuit finanțare apel 2021-2027» și «Hunedoara fermă piscicolă păstrăv licență de acvacultură schimbare proprietar consultanță preluare afacere piscicolă». Au apărut programul PAP, anunțuri ANOFM Hunedoara, o pagină europeană despre un centru de consultanță și știri despre GALP-ul din perioada anterioară. Nu s-a găsit în ce s-a văzut un serviciu pentru cine preia sau predă o fermă piscicolă.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }
