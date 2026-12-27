@@ -4,15 +4,19 @@
   "country": "PT",
   "region": "regiao-autonoma-da-madeira",
   "officialName": "Região Autónoma da Madeira",
-  "published": "2026-12-26",
-  "summary": "Este diretório documenta cursos de formação de pescador na Madeira. Outros recursos regionais de pesca profissional ou aquicultura não estão documentados.",
+  "published": "2026-12-27",
+  "summary": "Na Madeira, este diretório documenta cursos de formação de pescador e um aviso Mar 2030 para o arranque de jovens pescadores, cujo prazo de candidaturas terminou em 18/11/2026.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Em 26 de dezembro de 2026 foram acrescentados os cursos de Pescador e Marinheiro Pescador do IPTL. A investigação dos restantes recursos próprios da região não está concluída.",
+    "note": "Foram documentados os cursos do IPTL e o aviso regional para jovens pescadores. A investigação dos restantes recursos próprios da região não está concluída.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://iptl.pt/formacao_maritima/marinheiro-pescador/"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://mar2030.pt/ (avisos da Madeira)"
       }
     ]
   },
@@ -32,6 +36,13 @@
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-arranque-madeira-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "2.1.0"
       }
     ]
   },
@@ -111,6 +122,94 @@
       "notes": "A categoria de marinheiro praticante tem uma duração máxima de 3 anos, ou de 5 anos para quem exerça funções exclusivamente a bordo de embarcações de pesca. No fim do prazo aplicável, o Documento Único de Marítimo (DMar) é automaticamente cancelado. O marítimo deve promover a sua qualificação como marinheiro ou marinheiro maquinista. A cédula de inscrição marítima e o curso não são uma licença de pesca nem uma quota.",
       "metaTitle": "Ser pescador na Madeira: cursos do IPTL",
       "metaDescription": "Cursos de Pescador e de Marinheiro Pescador no IPTL, no Funchal: condições de acesso, carga horária, aptidão médica e pré-inscrição."
+    },
+    {
+      "generatorId": "claude-arranque-madeira-2026-12-27",
+      "id": "pt-madeira-arranque-jovens-pescadores",
+      "name": "Apoio ao arranque da atividade de jovens pescadores (Madeira, Mar 2030)",
+      "metaTitle": "Madeira: apoio à primeira embarcação de jovens",
+      "metaDescription": "Aviso MAR2030-2026-27 para a primeira embarcação de jovens pescadores na Madeira. O prazo terminou em 18/11/2026.",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Coordenador Regional do Mar 2030 - Região Autónoma da Madeira",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Apoio a jovens pescadores para a primeira aquisição de uma embarcação de pesca, ou do direito de controlo sobre ela através de propriedade parcial de pelo menos 33% ou de participações sociais equivalentes na empresa proprietária; a operação pode incluir a criação da própria empresa. O apoio público vai até 40% das despesas elegíveis. O prazo deste aviso terminou.",
+      "whoCanUseIt": "Pessoas singulares com 40 anos ou menos à data da candidatura, titulares de cédula marítima válida, que exerçam a profissão de pescador há pelo menos cinco anos ou detenham qualificação adequada, e que nunca tenham sido proprietárias ou comproprietárias de uma embarcação de pesca. Podem também candidatar-se sociedades comerciais totalmente detidas por uma ou mais pessoas que cumpram estas condições. O aviso fixa ainda condições para a embarcação, entre elas comprimento fora a fora não superior a 24 m.",
+      "howToAccess": "O período de candidaturas do aviso foi de 18/09/2026 a 18/11/2026. Para saber se haverá novo aviso, o contacto indicado é o Programa MAR 2030 na Madeira.",
+      "accessUrl": "https://backoffice.mar2030.pt/uploads/MAR_2030_2026_27_a793d563c2.pdf",
+      "instrumentType": "GRANT",
+      "purposes": ["INVESTMENT"],
+      "languages": ["pt"],
+      "contactPoints": [
+        {
+          "channel": "PHONE",
+          "label": "Programa MAR 2030",
+          "value": "291 203 250",
+          "sourceUrl": "https://backoffice.mar2030.pt/uploads/MAR_2030_2026_27_a793d563c2.pdf"
+        },
+        {
+          "channel": "EMAIL",
+          "label": "Programa MAR 2030",
+          "value": "drp@madeira.gov.pt",
+          "sourceUrl": "https://backoffice.mar2030.pt/uploads/MAR_2030_2026_27_a793d563c2.pdf"
+        }
+      ],
+      "calls": [
+        {
+          "id": "2026",
+          "name": "Aviso MAR2030-2026-27",
+          "state": "CLOSED",
+          "opens": "2026-09-18",
+          "closes": "2026-11-18",
+          "sourceUrl": "https://backoffice.mar2030.pt/uploads/MAR_2030_2026_27_a793d563c2.pdf",
+          "consultedOn": "2026-12-27",
+          "amounts": [
+            {
+              "measure": "BUDGET_TOTAL",
+              "label": "Dotação FEAMPA do aviso",
+              "value": 320000,
+              "unit": "EUR",
+              "asOf": "2026-12-27",
+              "sourceUrl": "https://backoffice.mar2030.pt/uploads/MAR_2030_2026_27_a793d563c2.pdf"
+            }
+          ],
+          "terms": "Apoio público até 40% das despesas elegíveis. Ficam excluídas embarcações que tenham sido objeto de transação comercial nos 12 meses anteriores à candidatura."
+        }
+      ],
+      "notes": "A compra da embarcação não transmite, só por si, a licença de pesca.",
+      "sources": [
+        {
+          "url": "https://backoffice.mar2030.pt/uploads/MAR_2030_2026_27_a793d563c2.pdf",
+          "title": "Aviso MAR2030-2026-27, Apoio ao arranque da atividade de jovens pescadores",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Apoio ao arranque da atividade de jovens pescadores",
+            "em pelo menos 33% do mesmo",
+            "podendo a operação igualmente incluir a criação da própria empresa",
+            "Jovens pescadores enquanto pessoa com idade igual ou inferior a 40 anos à qual se reconhecem competências para exercer a atividade da pesca profissional a bordo de uma embarcação de pesca registada num porto regional.",
+            "De 18/09/2026 a 18/11/2026",
+            "Dotação Global 320 000 €",
+            "que é de até 40% das despesas elegíveis",
+            "De comprimento fora a fora não superior a 24 m;",
+            "Não são elegíveis as operações que envolvam embarcações que tenham sido objeto de transação comercial nos 12 meses anteriores à data de apresentação da candidatura.",
+            "Coordenador Regional do Mar 2030 - Região Autónoma da Madeira",
+            "Telefone: + 351 291 203 250",
+            "drp@madeira.gov.pt",
+            "a aquisição do direito de controlo dessa embarcação através da sua propriedade parcial",
+            "Sejam titulares de uma cédula marítima válida;",
+            "Exerçam a profissão de pescador, há pelo menos cinco anos, ou detenham qualificação adequada",
+            "Nunca tenham sido proprietários ou comproprietários de uma embarcação de pesca.",
+            "Sociedades comerciais totalmente detidas por uma ou mais pessoas singulares que preencham as condições estabelecidas na alínea anterior."
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ]
     }
   ],
   "news": [],
