@@ -5,6 +5,8 @@ import type { EuropeScope } from "./europe.ts";
 export const SCOPE: Scope = {
   queries: ["pesca pescadores pesquero", "pesquera buque cofradías", "acuicultura marisqueo"],
   topic: /pesc|pesquer|buque|acuicult|aquicult|marisc|cofrad|arrantz/u,
+  // A temporary stop pays for tying up for a while, which says nothing about entering or handing over.
+  exclude: /paralizacion temporal/u,
   signal:
     /jove|joves|xove|mozos|mozas|gazte|relevo|relleu|remuda|primera instalacion|primera adquisicion|incorporacion|paralizacion|traspaso|fempa/u,
 };
