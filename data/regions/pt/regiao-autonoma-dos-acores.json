@@ -4,15 +4,19 @@
   "country": "PT",
   "region": "regiao-autonoma-dos-acores",
   "officialName": "Região Autónoma dos Açores",
-  "published": "2026-12-26",
-  "summary": "Este diretório documenta um curso de Marinheiro nos Açores. Outros recursos regionais de pesca profissional ou aquicultura não estão documentados.",
+  "published": "2026-12-27",
+  "summary": "Nos Açores, este diretório documenta um curso de Marinheiro, a autorização para adquirir embarcações de pesca e o regime de transmissão de autorizações e licenças de aquicultura.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Em 26 de dezembro de 2026 foi acrescentado o curso de Marinheiro da Escola do Mar dos Açores. A investigação dos restantes recursos próprios da região não está concluída.",
+    "note": "Foram documentados o curso de Marinheiro e os regimes regionais da pesca e da aquicultura. Não foi encontrado um aviso regional para a primeira embarcação de jovens pescadores. A investigação dos restantes recursos próprios da região não está concluída.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://formacao.emazores.pt/informacaocurso.aspx?id=28"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://diariodarepublica.pt/ (legislação regional dos Açores)"
       }
     ]
   },
@@ -32,6 +36,13 @@
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-leis-acores-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "2.1.0"
       }
     ]
   },
@@ -98,6 +109,80 @@
       "notes": "A categoria de marinheiro praticante tem uma duração máxima de 3 anos, ou de 5 anos para quem exerça funções exclusivamente a bordo de embarcações de pesca. No fim do prazo aplicável, o Documento Único de Marítimo (DMar) é automaticamente cancelado. O marítimo deve promover a sua qualificação como marinheiro ou marinheiro maquinista. O curso não equivale a uma licença de pesca nem atribui uma quota.",
       "metaTitle": "Ser marinheiro nos Açores: curso na Escola do Mar",
       "metaDescription": "Curso de Marinheiro na Horta: duração, segurança básica obrigatória, vias legais de acesso à categoria e como manifestar interesse."
+    },
+    {
+      "generatorId": "claude-leis-acores-2026-12-27",
+      "id": "pt-acores-autorizacao-aquisicao-embarcacao",
+      "name": "Autorização para adquirir uma embarcação de pesca nos Açores",
+      "metaTitle": "Açores: comprar uma embarcação de pesca",
+      "metaDescription": "Nos Açores, adquirir uma embarcação de pesca registada ou a registar na Região exige autorização prévia.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Membro do Governo Regional dos Açores responsável pelas pescas",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "O quadro legal da pesca açoriana sujeita a autorização prévia a aquisição, construção e modificação de embarcações de pesca registadas ou a registar em portos da Região. Quando a propriedade do navio é transmitida, os pontos já aplicados mantêm-se na respetiva licença de pesca.",
+      "whoCanUseIt": "Quem pretenda adquirir, construir ou modificar uma embarcação de pesca registada ou a registar num porto dos Açores.",
+      "howToAccess": "Apresente o pedido ao departamento do Governo Regional responsável pelas pescas, diretamente ou através da autoridade marítima local, da RIAC, das associações representativas da frota ou da LOTAÇOR. No caso de aquisição, junte o certificado do número de pontos imputados à licença do navio.",
+      "accessUrl": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2010-131390293",
+      "languages": ["pt"],
+      "notes": "A autorização de aquisição não é uma licença de pesca. Os artigos lidos não indicam que a compra da embarcação transmita a licença.",
+      "sources": [
+        {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2010-131390293",
+          "title": "Decreto Legislativo Regional n.º 29/2010/A, versão consolidada",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "A aquisição, construção e modificação de embarcações de pesca a registar ou registadas em portos da Região estão sujeitas a autorização prévia do membro do Governo Regional responsável pelas pescas.",
+            "O pedido para a concessão da autorização referida no número anterior é formalizado ao departamento do Governo Regional responsável pelas pescas, directamente ou por intermédio dos órgãos locais da autoridade marítima, da Rede Integrada de Apoio ao Cidadão (RIAC), associações representativas da frota ou LOTAÇOR",
+            "No caso de transmissão da propriedade ou de afretamento do navio de pesca, os pontos já aplicados mantêm-se na respetiva licença de pesca.",
+            "O pedido de autorização de aquisição ou de afretamento do navio deve ser acompanhado de um certificado do número de pontos imputados à licença do navio em causa"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ]
+    },
+    {
+      "generatorId": "claude-leis-acores-2026-12-27",
+      "id": "pt-acores-transmissao-aquicultura",
+      "name": "Transmissão de autorizações e licenças de aquicultura nos Açores",
+      "metaTitle": "Açores: transmitir um estabelecimento aquícola",
+      "metaDescription": "Nos Açores, as licenças de exploração seguem o estabelecimento transmitido, com autorização prévia do Governo Regional.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Departamento do Governo Regional dos Açores responsável pela aquicultura",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "O quadro legal da aquicultura açoriana permite transmitir a autorização de instalação aos novos titulares do direito de utilizar as áreas, a pedido destes. As licenças de exploração transmitem-se com o estabelecimento, mediante autorização prévia.",
+      "whoCanUseIt": "Titulares de autorizações de instalação ou de licenças de exploração de estabelecimentos aquícolas nos Açores e quem pretenda suceder-lhes.",
+      "howToAccess": "Antes de transmitir, requeira ao departamento do Governo Regional responsável pela aquicultura. Transmitir um estabelecimento sem autorização é uma infração prevista no diploma.",
+      "accessUrl": "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/22-2011-670517",
+      "languages": ["pt"],
+      "notes": "Comprar as instalações não transmite, só por si, a licença de exploração: é necessária autorização prévia.",
+      "sources": [
+        {
+          "url": "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/22-2011-670517",
+          "title": "Decreto Legislativo Regional n.º 22/2011/A, de 4 de julho",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Quadro legal da aquicultura açoriana",
+            "A autorização para instalar estabelecimentos de aquicultura e conexos em áreas dominiais ou de propriedade privada é transmissível aos novos titulares do direito de utilizar e fruir essas áreas desde que a requeiram ao departamento do Governo Regional responsável pela aquicultura.",
+            "As licenças de exploração dos estabelecimentos transmitem-se por força da transmissão do estabelecimento, mediante autorização prévia do departamento do Governo Regional responsável pela aquicultura.",
+            "Transmitir estabelecimentos de aquicultura ou conexos sem autorização;"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ]
     }
   ],
   "news": [],
