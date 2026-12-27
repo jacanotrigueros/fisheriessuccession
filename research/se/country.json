@@ -5,7 +5,7 @@
     "country": "SE"
   },
   "language": "sv",
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-27",
   "context": [
     "Håll isär fartygets ägare, fiskelicensinnehavaren, fisketillståndet, fiskerättigheterna och de årliga fiskemöjligheterna. Havs- och vattenmyndigheten prövar licens och överlåtelser; Transportstyrelsen för fartygsregistret.",
     "Fiske i insjöar och på enskilt vatten följer egna regler. Ett fiskearrende är ett avtal med fastighetsägaren och ersätter inte myndighetens licens."
@@ -48,6 +48,11 @@
       "id": "se-training",
       "query": "Sverige säkerhetskurs yrkesfiskare utbildning",
       "kinds": ["TRAINING"]
+    },
+    {
+      "id": "se-eel-succession",
+      "query": "Sverige ålfisketillstånd generationsväxling överlåtelse",
+      "kinds": ["POLICY"]
     }
   ],
   "leads": [
@@ -138,6 +143,17 @@
       "foundBy": "se-training",
       "checkedOn": "2026-12-26",
       "resourceId": "se-sakerhetskurs-for-fiskare-kustens"
+    },
+    {
+      "id": "se-alfisketillstand-generationsvaxling-lahde",
+      "name": "Ålfisketillstånd och generationsskifte",
+      "url": "https://www.havochvatten.se/fiske-och-handel/licenser-och-fisketillstand/fisketillstand/fisketillstand-for-fiske-efter-al.html",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Myndighetens sida och delrapport lästes i webbläsaren.",
+      "foundBy": "se-eel-succession",
+      "checkedOn": "2026-12-27",
+      "resourceId": "se-alfisketillstand-generationsvaxling"
     }
   ],
   "expectedInstruments": [
@@ -186,6 +202,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Utbildning: säkerhetskursen för fiskare hos Kustens har lagts till."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Ålfisketillståndens ställning vid generationsskifte lades till utifrån myndighetens sida och delrapport."
     }
   ]
 }
