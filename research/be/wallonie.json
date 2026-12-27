@@ -6,7 +6,7 @@
     "region": "wallonie"
   },
   "language": "nl",
-  "updatedOn": "2026-12-23",
+  "updatedOn": "2026-12-27",
   "context": [
     "Zeevisserij en aquacultuur zijn gewestelijke bevoegdheden in de gelezen teksten; de drie gewesten zijn de onderzoekseenheden."
   ],
@@ -34,12 +34,65 @@
       "kinds": ["TRAINING", "ADVICE"]
     }
   ],
-  "leads": [],
+  "leads": [
+    {
+      "id": "be-wallonie-viskwekerij-milieuvergunning-lead",
+      "name": "Milieuvergunning voor viskwekerijen en verandering van exploitant",
+      "url": "https://faolex.fao.org/docs/pdf/bel17006.pdf",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Artikel 60 van het decreet en de rubrieken 05.02 van de lijst van ingedeelde inrichtingen gelezen.",
+      "foundBy": "be-wallonie-aquaculture",
+      "checkedOn": "2026-12-27",
+      "resourceId": "be-wallonie-viskwekerij-milieuvergunning"
+    },
+    {
+      "id": "be-wallonie-pwscp-lead",
+      "name": "Waals programma voor de commerciële visserijsector (PwScP) 2021-2027",
+      "url": "https://agriculture.wallonie.be/files/20182/170503/202206%20PwScP%202021-2027%20-RW-V2%20-%20approuv%C3%A9%20GW%207-7-22.pdf",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Waals programma voor de commerciële visserijsector. De juridische kennisgeving van agriculture.wallonie.be staat alleen persoonlijk gebruik toe.",
+      "foundBy": "be-wallonie-support",
+      "checkedOn": "2026-12-27"
+    }
+  ],
   "log": [
     {
       "date": "2026-12-23",
       "by": "CLAUDE",
       "summary": "Geografische structuur en zoekvragen voorbereid. Geen lokale bron gelezen."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Geen Waalse regel over de visvergunning bij overlijden gevonden; Waalse aquacultuursteun en de overdracht van de milieuvergunning zijn genoteerd ter controle."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Waalse regel over de overdracht van de milieuvergunning en de rubriek voor viskwekerijen gelezen en opgenomen. Het Waalse programma 2021-2027 is geopend maar mag niet worden gepubliceerd. ejustice.just.fgov.be weigerde de aanvraag en wallex.wallonie.be gaf geen antwoord."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "be-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "Gezocht op 27 december 2026 (Wallonie, héritier, décès, licence de pêche professionnelle, pêche fluviale, pisciculture): geen regel gevonden over een visvergunning bij overlijden van de eigenaar. Gelezen: een oudere versie (2018-2020) van het decreet over de rivierviserij, dat niets over overlijden of opvolging bevat. Overige resultaten alleen als titels gezien.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "be-expected-2",
+      "status": "FOUND",
+      "leadId": "be-wallonie-viskwekerij-milieuvergunning-lead",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "be-expected-3",
+      "status": "NOT_PUBLISHABLE",
+      "leadId": "be-wallonie-pwscp-lead",
+      "reason": "De Waalse steun staat in het programma 2021-2027 op agriculture.wallonie.be, waarvan de voorwaarden alleen persoonlijk gebruik toestaan. De Waalse regel over de milieuvergunning van viskwekerijen is wel opgenomen (be-expected-2); regels voor de binnenvisserij zijn niet opgenomen.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

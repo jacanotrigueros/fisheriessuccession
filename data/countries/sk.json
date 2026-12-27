@@ -3,7 +3,7 @@
   "schemaId": "country-snapshot",
   "country": "SK",
   "officialName": "Slovensko",
-  "published": "2026-12-23",
+  "published": "2026-12-27",
   "summary": "Čo slovenské úradné zdroje uvádzajú o prevode rybárskeho práva, hospodárskom chove rýb a programe pre akvakultúru.",
   "coverage": {
     "status": "PARTIAL",
@@ -20,6 +20,10 @@
       {
         "method": "KNOWN_SOURCE",
         "detail": "https://www.mpsr.sk/rozvoj-vidieka-a-priame-platby-rybne-hospodarstvo/aktualne-vyzvy/47-43-1684"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://svps.sk/zvierata/chov-ryb/"
       }
     ]
   },
@@ -32,6 +36,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-23",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
       }
     ]
@@ -139,6 +150,41 @@
           "title": "Aktuálne výzvy, rybné hospodárstvo - MPRV SR",
           "consultedOn": "2026-12-23",
           "quotes": ["Výzva PRH-MPRV-005-2026-DV-ENRAF"]
+        }
+      ]
+    },
+    {
+      "id": "sk-veterinarna-registracia-akvakultury",
+      "generatorId": "claude-regions-2026-12-27",
+      "name": "Veterinárna registrácia a schválenie chovu rýb pri zmene prevádzkovateľa",
+      "metaTitle": "Slovensko: registrácia chovu rýb pri prevzatí",
+      "metaDescription": "Čo sa deje s veterinárnou registráciou alebo schválením chovu rýb, keď zariadenie preberá nový prevádzkovateľ.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Štátna veterinárna a potravinová správa Slovenskej republiky",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Pri zmene prevádzkovateľa zariadenia, ktoré pokračuje v činnosti, sa registrácia alebo schválenie pôvodného prevádzkovateľa zruší. Zariadenie treba nanovo zaregistrovať alebo schváliť na nového prevádzkovateľa; registrácia teda neprechádza s chovom.",
+      "whoCanUseIt": "Prevádzkovatelia zariadení pre akvakultúru, ktoré podliehajú registrácii alebo schváleniu. Niektoré uzavreté zariadenia ich podľa stránky nepotrebujú.",
+      "howToAccess": "Registráciu a schvaľovanie vybavuje vecne a miestne príslušná regionálna veterinárna a potravinová správa.",
+      "accessUrl": "https://svps.sk/zvierata/chov-ryb/",
+      "targetProfiles": ["GENERAL"],
+      "languages": ["sk"],
+      "calls": [],
+      "notes": "Ide o veterinárnu registráciu; iné povolenia, napríklad k vode alebo rybárskemu právu, sa posudzujú osobitne.",
+      "sources": [
+        {
+          "url": "https://svps.sk/zvierata/chov-ryb/",
+          "title": "Chov rýb, Štátna veterinárna a potravinová správa",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Registrácia a schvaľovanie je v kompetencii vecne a miestne príslušných Regionálnych a potravinových správ (RVPS)",
+            "Ak sa jedná o zmenu prevádzkovateľa v zariadení, ktoré bude ďalej vykonávať činnosť, RVPS zruší pôvodnému prevádzkovateľovi registráciu/schválenie.",
+            "Takéto zariadenie je potrebné nanovo zaregistrovať/schváliť na nového prevádzkovateľa.",
+            "Uzavreté zariadenia, ktoré nevypúšťajú odpadovú vodu priamo do prírodných vôd"
+          ]
         }
       ]
     }

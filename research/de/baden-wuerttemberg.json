@@ -6,7 +6,7 @@
     "region": "baden-wuerttemberg"
   },
   "language": "de",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": [
     "Für Baden-Württemberg ist noch nicht nachgewiesen, welche öffentlichen Stellen eine gewerbliche Fischereiübernahme oder Aquakulturzulassung entscheiden."
   ],
@@ -31,16 +31,6 @@
   ],
   "leads": [
     {
-      "id": "de-bw-faf",
-      "name": "Förderung der Aquakultur und der Fischerei (FAF-BW)",
-      "url": "https://foerderung.landwirtschaft-bw.de/,Lde/Startseite/Foerderwegweiser/Foerderung%2Bder%2BAquakultur%2Bund%2Bder%2BFischerei",
-      "kind": "FINANCIAL_SUPPORT",
-      "status": "TO_CHECK",
-      "reason": "Maßnahme 1: förderfähige Mindestinvestition 2.500 EUR, zusätzlicher Zuschuss bei Voraussetzungen für Neueinsteigende möglich. VwV, Definition, Antragsfrist und Rechte prüfen; keine reine Übernahmeförderung belegt.",
-      "foundBy": "de-baden-wuerttemberg-farm",
-      "checkedOn": "2026-11-30"
-    },
-    {
       "id": "de-bw-bodensee-patent",
       "name": "Fischereiwesen – Berufsfischerpatente Bodensee-Obersee",
       "url": "https://rp.baden-wuerttemberg.de/themen/landwirtschaft/fischereiwesen/",
@@ -49,6 +39,38 @@
       "reason": "Amtliche Seite verweist auf VwV Berufsfischerpatente Obersee und Bodenseefischereiverordnung. Konkrete Vergabe, Nachfolge und grenzüberschreitenden Geltungsbereich prüfen; verlinkte Vorschrift nicht geöffnet.",
       "foundBy": "de-baden-wuerttemberg-rights",
       "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "de-baden-wuerttemberg-fischereirecht",
+      "name": "Fischereirechte: Übertragung nach dem Fischereigesetz für Baden-Württemberg",
+      "url": "https://lexaris.de/book/version/documentflat/head/1126108",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Gesetzestext am 27.12.2026 im Browser gelesen. Gesetze sind nach § 5 UrhG gemeinfrei.",
+      "foundBy": "de-baden-wuerttemberg-rights",
+      "checkedOn": "2026-12-27",
+      "resourceId": "baden-wuerttemberg-fischereirechte-uebertragung"
+    },
+    {
+      "id": "de-bw-fischereibehoerden-beratung",
+      "name": "Fachberatung der Fischereibehörden in Baden-Württemberg",
+      "url": "https://rp.baden-wuerttemberg.de/themen/landwirtschaft/fischereiwesen/",
+      "kind": "ADVICE",
+      "status": "ADMITTED",
+      "reason": "Seite am 27.12.2026 im Browser gelesen; das Impressum enthält keinen Vorbehalt zur Nachnutzung.",
+      "foundBy": "de-baden-wuerttemberg-entry",
+      "checkedOn": "2026-12-27",
+      "resourceId": "baden-wuerttemberg-fischereibehoerden-beratung"
+    },
+    {
+      "id": "de-bw-faf",
+      "name": "Förderung der Aquakultur und der Fischerei (FAF-BW)",
+      "url": "https://foerderung.landwirtschaft-bw.de/,Lde/Startseite/Foerderwegweiser/Foerderung%2Bder%2BAquakultur%2Bund%2Bder%2BFischerei",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Am 27.12.2026 gelesen (Stand 10/2025): Die Seite nennt einen zusätzlichen Zuschuss für Neueinsteigende bei erstmaliger Beteiligung an einem Aquakultur- oder Fischereiunternehmen; die Übertragung von Eigentum an einem Unternehmen wird nicht gefördert. Das Impressum erlaubt Vervielfältigung nur zum privaten Gebrauch und Auszüge nur mit schriftlicher Genehmigung, daher kein Eintrag.",
+      "foundBy": "de-baden-wuerttemberg-entry",
+      "checkedOn": "2026-12-27"
     }
   ],
   "log": [
@@ -61,6 +83,43 @@
       "date": "2026-11-30",
       "by": "RESEARCHER",
       "summary": "Gezielte Recherche; amtliche Seiten ausgewertet, vollständige Instrumenten-, Rechte- und technische Prüfung noch offen. Kein neuer Ressourceneintrag."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Regionale Recherche vom 27.12.2026; Funde zu anderen Instrumenten sind zur Prüfung vorgemerkt und nicht als fehlend markiert."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Offene Instrumente geprüft: Gesetzestext zur Übertragung von Fischereirechten im Browser gelesen und aufgenommen; Ergebnisse je Instrument in den Prüfvermerken."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "de-expected-1",
+      "status": "NOT_PUBLISHABLE",
+      "leadId": "de-bw-faf",
+      "reason": "Der Zuschlag für Neueinsteigende steht nur auf einer Seite, deren Impressum keine Wiedergabe außer zum privaten Gebrauch erlaubt.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "de-expected-2",
+      "status": "FOUND",
+      "leadId": "de-baden-wuerttemberg-fischereirecht",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "de-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "Recherche vom 27.12.2026: Gesucht mit „Baden-Württemberg“ und Aquakultur, Übernahme, Genehmigung, Gewässernutzung. Suchergebnisse nur nach Titeln gesehen; die Seite des Regierungspräsidiums zum Fischereiwesen nennt Beratung, keine Betriebsübernahme. Kein Verfahren des Landes zur Übernahme von Aquakulturanlagen gefunden.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "de-expected-4",
+      "status": "FOUND",
+      "leadId": "de-bw-fischereibehoerden-beratung",
+      "checkedOn": "2026-12-27"
     }
   ]
 }
