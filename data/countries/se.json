@@ -3,11 +3,11 @@
   "schemaId": "country-snapshot",
   "country": "SE",
   "officialName": "Sverige",
-  "published": "2026-12-15",
+  "published": "2026-12-27",
   "summary": "Här hittar du information från officiella källor om fiskelicens, byte av licensinnehavare vid generationsskifte, ägarbyte av fiskebåt, överlåtelse av fiskerättigheter och fiskemöjligheter, fiskearrende och startstöd för vattenbruk.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "15 december 2026 lästes sidor och föreskrifter från Havs- och vattenmyndigheten, en sida från Transportstyrelsen, lagen om fiskearrenden och Jordbruksverkets startstöd. Utbildning, tillstånd för vattenbruksanläggningar och länsstyrelsernas fiskerätter är ännu inte dokumenterade.",
+    "note": "15 december 2026 lästes sidor och föreskrifter från Havs- och vattenmyndigheten, en sida från Transportstyrelsen, lagen om fiskearrenden och Jordbruksverkets startstöd. Tillstånd för vattenbruksanläggningar och länsstyrelsernas fiskerätter är ännu inte dokumenterade. Den 26 december 2026 lades en säkerhetskurs för fiskare till; övrig yrkesutbildning har inte kartlagts.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
@@ -40,6 +40,10 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-20221461-om-stod-fran-europeiska_sfs-2022-1461/"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://kustens.se/kursprogram/sakerhetskurs-for-fiskare/"
       }
     ]
   },
@@ -52,6 +56,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.5",
         "processedAt": "2026-12-15",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-training-se-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
       }
     ]
@@ -317,12 +328,113 @@
         }
       ],
       "instrumentType": "GRANT"
+    },
+    {
+      "id": "se-sakerhetskurs-for-fiskare-kustens",
+      "generatorId": "claude-training-se-2026-12-26",
+      "name": "Säkerhetskurs för fiskare (Kustens)",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Kustens (Rätta Kurser AB)",
+      "operatorType": "PRIVATE",
+      "whatItOffers": "En säkerhetskurs för yrkesfiskare under två dagar: brandskydd med teori och praktik, hälso- och sjukvård, personlig säkerhet och stabilitet.",
+      "whoCanUseIt": "Den som tjänstgör på ett fiskefartyg med en längd om 5 meter eller mer ska ha certifikat för säkerhetsutbildning för fiskare. För att delta kräver Kustens ett godkänt och giltigt läkarintyg för sjöfolk enligt STCW Manila, som visas upp vid kursstarten. För utländska läkarintyg krävs även ett kompletterande intyg från samma läkare om att de svenska kraven är uppfyllda.",
+      "howToAccess": "Lämna en icke bindande intresseanmälan på kurssidan. Aktuella kursdatum finns på Kustens startsida; bekräfta datum, plats och pris med info@kustens.se.",
+      "accessUrl": "https://kustens.se/kursprogram/sakerhetskurs-for-fiskare/",
+      "sources": [
+        {
+          "url": "https://kustens.se/kursprogram/sakerhetskurs-for-fiskare/",
+          "title": "Säkerhetskurs för fiskare | Fiskesäkerhetskurs",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Du som tjänstgör på ett fiskefartyg med en längd om 5 meter eller mer skall ha ett certifikat för säkerhetsutbildning för fiskare.",
+            "Därför erbjuder vi en grundläggande säkerhetskurs för fiskare, på en plats nära dig.",
+            "Säkerhetskursen för yrkesfiskare genomförs under två dagar",
+            "Del A – Brandskydd teori och praktik Del B – Hälso- och sjukvård Del C – Personlig säkerhet Del D – Stabilitet",
+            "För att medverka på kursen behöver du ha ett godkänt och giltigt läkarintyg enligt STCW Manila för sjöfolk.",
+            "Läkarintyget skall uppvisas i samband med att kursen startar.",
+            "Efter genomgången och godkänd fiskesäkerhetskurs registrerar vi dig som godkänd på Transportstyrelsens utbildarwebb.",
+            "Certifikatet du får efter genomgången kurs gäller i 5 år därefter behöver certifikatet förnyas.",
+            "Anmäl ditt intresse - Ej bindande",
+            "Utländskt sjöläkarintyg plus ett intyg där samma läkare som har utfärdat sjöläkarintyget intygar att han har kontrollerat att sjömannen uppfyller dem svenska kraven enligt TSFS 2011:117."
+          ]
+        },
+        {
+          "url": "https://kustens.se/kontakta-oss/",
+          "title": "Kontakta oss - Kustens - Sjöfartsutbildningar",
+          "consultedOn": "2026-12-26",
+          "quotes": ["Rätta Kurser AB", "info@kustens.se"]
+        },
+        {
+          "url": "https://www.transportstyrelsen.se/sv/sjofart/ombordanstallda/sjoman/behorighet/behorighetsguiden/certifikat/certifikat-for-sakerhetsutbildning-for-fiskare/sakerhetsutbildning-for-fiskare-utan-rokdykning/",
+          "title": "Säkerhetsutbildning för fiskare utan rökdykning - Transportstyrelsen",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "All personal som tjänstgör på ett fiskefartyg med en längd om 5 meter eller mer ska ha ett certifikat för säkerhetsutbildning för fiskare.",
+            "Certifikatet är giltig i fem år och måste därefter förnyas."
+          ]
+        },
+        {
+          "url": "https://kustens.se/",
+          "title": "Välkommen till Kustens Sjöfartsutbildningar! Utbildningar med prisgaranti.",
+          "consultedOn": "2026-12-26",
+          "quotes": ["Säkerhetskurs för fiskare", "Våren 2027", "Grundsund 3-4 april", "Hamburgsund 22-23 maj"]
+        }
+      ],
+      "notes": "Efter godkänd kurs registrerar Kustens resultatet hos Transportstyrelsen, och du ansöker sedan om certifikatet. Certifikatet gäller i fem år och måste därefter förnyas. Kursen gäller säkerhet ombord, inte fiskelicens.",
+      "metaTitle": "Säkerhetsutbildning för fiskare i Sverige",
+      "metaDescription": "Grundläggande säkerhetskurs för fiskare hos Kustens. Den som tjänstgör på fiskefartyg om 5 meter eller mer ska enligt sidan ha certifikat."
+    },
+    {
+      "id": "se-alfisketillstand-generationsvaxling",
+      "generatorId": "claude-training-se-2026-12-26",
+      "name": "Ålfisketillstånd och generationsskifte",
+      "metaTitle": "Generationsskifte i ålfisket i Sverige",
+      "metaDescription": "Inga nya ålfisketillstånd beviljas, och Havs- och vattenmyndigheten bedömer att generationsskifte av tillstånden inte är lämpligt.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Havs- och vattenmyndigheten",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Myndighetens besked om ålfisket: det finns ingen möjlighet att nyetablera sig, och en utredning om överlåtelse av ålfisketillstånd inom familjen slutar med bedömningen att ett generationsskifte inte är lämpligt med hänsyn till ålbeståndets läge.",
+      "whoCanUseIt": "Berör den som har ett ålfisketillstånd och den som planerar att ta över ett fiske där ålfiske ingår.",
+      "howToAccess": "Enligt Havs- och vattenmyndighetens delrapport gäller möjligheten till ägarkontinuitet eller generationsskifte inte ålfiske. Aktuella regler finns på myndighetens webbplats.",
+      "accessUrl": "https://www.havochvatten.se/fiske-och-handel/licenser-och-fisketillstand/fisketillstand/fisketillstand-for-fiske-efter-al.html",
+      "languages": ["sv"],
+      "calls": [],
+      "notes": "Delrapporten har tagits fram inom ramen för ett regeringsuppdrag. Den innebär inte att överlåtelse av ålfisketillstånd inom familjen har införts.",
+      "sources": [
+        {
+          "url": "https://www.havochvatten.se/fiske-och-handel/licenser-och-fisketillstand/fisketillstand/fisketillstand-for-fiske-efter-al.html",
+          "title": "Fisketillstånd för fiske efter ål - Havs- och vattenmyndigheten",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Det finns i dagsläget ingen möjlighet att beviljas nyetablering inom ålfiske.",
+            "Tillståndet förnyas automatiskt om tillståndet har nyttjats föregående år."
+          ]
+        },
+        {
+          "url": "https://www.havochvatten.se/download/18.490866ab1995d917e0ddeca7/1759390353802/ru-2024-1-delrapport-generationsvaxling.pdf",
+          "title": "Utredning om förutsättningarna att tillåta generationsväxling inom ålfisket, delrapport (HaV)",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Ett generationsskifte skulle innebära att ålfisketillstånd kan överlåtas inom familjen.",
+            "Havs- och vattenmyndighetens sammantagna bedömning är att generationsskifte av ålfisketillstånd, som kan bidra till bevarande av kulturarvet, inte är lämpligt utifrån den kritiska beståndssituationen för ål.",
+            "Möjligheten till ägarkontinuitet eller generationsskifte gäller i dagsläget inte ålfiske på grund av beståndssituationen för ål."
+          ]
+        }
+      ]
     }
   ],
   "news": [],
   "limitations": [
     "Det är ännu inte dokumenterat om eller hur ett tillstånd för en vattenbruksanläggning kan överföras till en ny ägare.",
-    "Yrkesutbildning för fiske och vattenbruk är ännu inte dokumenterad.",
+    "Utbildning för vattenbruk och annan yrkesutbildning för fiske än säkerhetskursen är ännu inte dokumenterad.",
     "Regionala källor i de enskilda länen har ännu inte lästs.",
     "I den svenska förordningen om stöd från Europeiska havs-, fiskeri- och vattenbruksfonden hittades ingen bestämmelse om stöd till det första förvärvet av ett fiskefartyg. Andra stödformer för ett sådant förvärv har inte kontrollerats."
   ],

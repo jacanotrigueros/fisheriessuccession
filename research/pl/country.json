@@ -5,7 +5,7 @@
     "country": "PL"
   },
   "language": "pl",
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-27",
   "context": [
     "Województwa służą do organizacji badań nad rybołówstwem zawodowym i akwakulturą. Każda kompetencja oraz możliwość przekazania gospodarstwa rybackiego wymaga odrębnego potwierdzenia."
   ],
@@ -42,6 +42,16 @@
       "id": "pl-national-4",
       "kinds": ["POLICY", "ADVICE"],
       "query": "{region} rybołówstwo morskie przeniesienie licencji połowowej"
+    },
+    {
+      "id": "pl-national-training-gdynia",
+      "query": "Gdynia kurs szypra rybołówstwa morskiego",
+      "kinds": ["TRAINING"]
+    },
+    {
+      "id": "pl-ustawa-morska",
+      "query": "Polska ustawa o rybołówstwie morskim tekst jednolity nowelizacja",
+      "kinds": ["POLICY"]
     }
   ],
   "leads": [
@@ -203,6 +213,28 @@
       "status": "REJECTED",
       "reason": "Strona podaje zakończony okres realizacji operacji.",
       "checkedOn": "2026-12-26"
+    },
+    {
+      "id": "pl-szkola-morska-gdynia-szyper-lahde",
+      "name": "Szkolenia na dyplomy szypra rybołówstwa morskiego w Szkole Morskiej w Gdyni",
+      "url": "https://dziekanat.morska.edu.pl/kategoria/kwalifikacje-zawodowe-w-rybolowstwie-morskim",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Strony szkoły i tekst rozporządzenia przeczytane w przeglądarce.",
+      "foundBy": "pl-national-training-gdynia",
+      "checkedOn": "2026-12-26",
+      "resourceId": "pl-szkola-morska-gdynia-szyper"
+    },
+    {
+      "id": "pl-ustawa-o-rybolowstwie-morskim-lahde",
+      "name": "Ustawa o rybołówstwie morskim",
+      "url": "https://eli.gov.pl/api/acts/DU/2025/590/text/T/D20250590L.pdf",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Teksty ustaw odczytano w przeglądarce.",
+      "foundBy": "pl-ustawa-morska",
+      "checkedOn": "2026-12-27",
+      "resourceId": "pl-ustawa-o-rybolowstwie-morskim"
     }
   ],
   "expectedInstruments": [
@@ -256,6 +288,16 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Dodano 26.12.2026 serwis programu Fundusze Europejskie dla Rybactwa; doradztwa w tej rundzie nie szukano."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Szkolenie: dodane kursy szypra w Gdyni."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Dodano ustawę o rybołówstwie morskim z nowelizacją ogłoszoną w grudniu."
     }
   ]
 }

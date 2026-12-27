@@ -48,6 +48,11 @@
       "id": "ro-training",
       "query": "România piscicultură acvacultură formare",
       "kinds": ["TRAINING"]
+    },
+    {
+      "id": "ro-training-cfpdr",
+      "query": "CFPDR curs pescar în ape interioare și de coastă",
+      "kinds": ["TRAINING"]
     }
   ],
   "leads": [
@@ -115,6 +120,16 @@
       "foundBy": "ro-training",
       "checkedOn": "2026-12-26",
       "resourceId": "ro-licenta-piscicultura-acvacultura-galati"
+    },
+    {
+      "id": "ro-cfpdr-curs-pescar-pista",
+      "name": "Curs de pescar în ape interioare și de coastă (CFPDR)",
+      "url": "https://www.cfpdr.eu/curs/pescar-in-ape-interioare-si-de-coasta/",
+      "kind": "TRAINING",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Capitolele 9 și 10 din termenii CFPDR interzic reproducerea integrală sau parțială a informațiilor fără acordul scris prealabil.",
+      "foundBy": "ro-training-cfpdr",
+      "checkedOn": "2026-12-26"
     }
   ],
   "expectedInstruments": [
@@ -173,6 +188,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Formare: am adăugat licența în piscicultură și acvacultură de la Galați."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Formare: cursul CFPDR nu se publică; termenii site-ului rezervă reproducerea."
     }
   ]
 }

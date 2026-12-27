@@ -5,7 +5,7 @@
     "country": "LV"
   },
   "language": "lv",
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-27",
   "context": [
     "Nošķiriet kuģa īpašumtiesības, licenci, iznomātās zvejas tiesības un kvotas.",
     "Zivju audzēšanai ir pašvaldības atļauja, kas nav zvejas licence."
@@ -155,6 +155,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "2026-12-26 pievienota ministrijas lapa par zivsaimniecības programmu; konsultāciju dienesti šajā kārtā netika meklēti."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Added to the skipper qualification record the two training providers listed for the basic course in the maritime administration list."
     }
   ]
 }

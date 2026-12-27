@@ -3,7 +3,7 @@
   "schemaId": "country-snapshot",
   "country": "PL",
   "officialName": "Polska",
-  "published": "2026-12-26",
+  "published": "2026-12-27",
   "summary": "Sprawdź, jak przejąć umowę użytkowania obwodu rybackiego, zmienić dane statku w rejestrze, wystąpić o licencję połowową i jakie są wymagania do świadectwa rybaka morskiego.",
   "coverage": {
     "status": "PARTIAL",
@@ -38,6 +38,13 @@
         "id": "claude-2026-12-26",
         "tool": "CLAUDE",
         "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-training-pl-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
       }
@@ -221,6 +228,140 @@
             "checkedOn": "2026-12-26",
             "method": "BROWSER"
           }
+        }
+      ]
+    },
+    {
+      "id": "pl-szkola-morska-gdynia-szyper",
+      "generatorId": "claude-training-pl-2026-12-26",
+      "name": "Szkolenia na dyplomy szypra rybołówstwa morskiego w Szkole Morskiej w Gdyni",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Szkoła Morska w Gdyni Sp. z o.o.",
+      "operatorType": "PRIVATE",
+      "whatItOffers": "Szkoła oferuje trzy szkolenia przygotowujące do egzaminów państwowych na dyplomy szypra rybołówstwa morskiego. Szkolenie na dyplom klasy 2 trwa około 3 miesięcy, a szkolenia na dyplom klasy 1 i szypra żeglugi nieograniczonej trwają po około 2 miesiące.",
+      "whoCanUseIt": "Szkoła wymaga ważnego dokumentu tożsamości. W przypadku szkolenia na dyplom szypra żeglugi nieograniczonej wymienia także dyplom szypra klasy 1 lub odpowiednie najwyższe uprawnienia pokładowe w żegludze handlowej. Warunki uzyskania dyplomu określają §§ 64–66 rozporządzenia. Dla wszystkich trzech dyplomów wymagane są przeszkolenia z pierwszej pomocy medycznej oraz wykorzystania radaru i ARPA na poziomie operacyjnym, świadectwo ratownika i odpowiednie świadectwo operatora łączności. Dla klasy 2 wymagane jest co najmniej świadectwo operatora łączności bliskiego zasięgu, a dla klasy 1 i żeglugi nieograniczonej – dalekiego zasięgu oraz przeszkolenie w zakresie ochrony przeciwpożarowej stopnia wyższego. Jedna z dróg do klasy 2 wymaga świadectwa starszego rybaka i 12 miesięcy dodatkowej praktyki w dziale pokładowym na statkach rybackich powyżej 15 m. Do klasy 1 prowadzi m.in. dyplom klasy 2 oraz 12 miesięcy dodatkowej praktyki jako kapitan lub 18 miesięcy praktyki jako oficer na statkach rybackich powyżej 15 m. Do żeglugi nieograniczonej prowadzi m.in. dyplom klasy 1 i 12 miesięcy dodatkowej praktyki oficerskiej na statkach rybackich powyżej 24 m. Opisane ścieżki wymagają również odpowiedniego szkolenia i zdania egzaminu, z uwzględnieniem przewidzianych w przepisach zwolnień ze szkolenia.",
+      "howToAccess": "W katalogu szkoły podano następujące terminy rozpoczęcia szkoleń: 08.03.2027 (żegluga nieograniczona), 15.03.2027 (klasa 2) i 19.04.2027 (klasa 1). Terminy kursów klasy 1 i 2 oznaczono jako niepotwierdzone. Wybierz szkolenie w katalogu i kliknij «Zapisz się». W przypadku żeglugi nieograniczonej skontaktuj się ze szkołą. Termin i warunki uczestnictwa można potwierdzić pod adresem szkola@morska.edu.pl.",
+      "accessUrl": "https://dziekanat.morska.edu.pl/kategoria/kwalifikacje-zawodowe-w-rybolowstwie-morskim",
+      "sources": [
+        {
+          "url": "https://dziekanat.morska.edu.pl/kategoria/kwalifikacje-zawodowe-w-rybolowstwie-morskim",
+          "title": "Kwalifikacje w rybołówstwie morskim | Szkoła Morska w Gdyni",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Szkolenie na Dyplom Szypra Żeglugi Nieograniczonej Rybołówstwa Morskiego",
+            "Szkolenie na Dyplom Szypra Klasy II Rybołówstwa Morskiego",
+            "Szkolenie na Dyplom Szypra Klasy I Rybołówstwa Morskiego",
+            "Zapisz się",
+            "08.03.2027",
+            "15.03.2027",
+            "19.04.2027"
+          ]
+        },
+        {
+          "url": "https://dziekanat.morska.edu.pl/kurs/szkolenie-na-dyplom-szypra-klasy-ii-rybolowstwa-morskiego",
+          "title": "Szkolenie na Dyplom Szypra Klasy II Rybołówstwa Morskiego",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "trwa około 3 miesięcy",
+            "wymaganej na egzaminie państwowym",
+            "Czas trwania kursu: ok. 3 miesięcy",
+            "ważny dokument tożsamości (dowód osobisty/paszport/mObywatel)",
+            "Niepotwierdzony",
+            "Do potwierdzenia",
+            "szkola@morska.edu.pl"
+          ]
+        },
+        {
+          "url": "https://dziekanat.morska.edu.pl/kurs/szkolenie-na-dyplom-szypra-klasy-i-rybolowstwa-morskiego",
+          "title": "Szkolenie na Dyplom Szypra Klasy I Rybołówstwa Morskiego",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Czas trwania kursu: ok. 2 miesiące",
+            "ważny dokument tożsamości (dowód osobisty/paszport/mObywatel)",
+            "Niepotwierdzony",
+            "Do potwierdzenia"
+          ]
+        },
+        {
+          "url": "https://dziekanat.morska.edu.pl/kurs/szkolenie-na-dyplom-szypra-zeglugi-nieograniczonej-rybolowstwa-morskiego",
+          "title": "Szkolenie na Dyplom Szypra Żeglugi Nieograniczonej Rybołówstwa Morskiego",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Czas trwania kursu: ok 2 miesięcy",
+            "posiadanie dyplomu Szypra Klasy I Rybołówstwa Morskiego (lub odpowiednich najwyższych uprawnień pokładowych w żegludze handlowej)",
+            "skontaktuj się z nami"
+          ]
+        },
+        {
+          "url": "https://www.morska.edu.pl/",
+          "title": "Szkoła Morska w Gdyni Sp. z o.o.",
+          "consultedOn": "2026-12-26",
+          "quotes": ["niepubliczna szkoła policealna oraz ośrodek szkoleniowy morski i offshore"]
+        },
+        {
+          "url": "https://eli.gov.pl/api/acts/DU/2023/1383/text.html",
+          "title": "Rozporządzenie w sprawie wyszkolenia i kwalifikacji członków załóg statków morskich (Dz.U. 2023 poz. 1383)",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "wymagane jest posiadanie świadectw przeszkoleń w zakresie udzielania pierwszej pomocy medycznej, wykorzystania radaru i ARPA na poziomie operacyjnym, świadectwa ratownika i co najmniej świadectwa operatora łączności bliskiego zasięgu",
+            "posiadanie świadectwa starszego rybaka rybołówstwa morskiego, 12-miesięcznej dodatkowej praktyki pływania na statkach rybackich o długości powyżej 15 m w dziale pokładowym",
+            "posiadanie dyplomu szypra klasy 2 rybołówstwa morskiego, 12-miesięcznej dodatkowej praktyki pływania na stanowisku kapitana",
+            "18-miesięcznej praktyki pływania na statkach rybackich o długości powyżej 15 m na stanowisku oficera",
+            "dyplomu szypra klasy 1 rybołówstwa morskiego, 12-miesięcznej dodatkowej praktyki pływania na statkach rybackich o długości powyżej 24 m na stanowisku oficerskim",
+            "ochrony przeciwpożarowej stopnia wyższego, świadectwa ratownika i co najmniej świadectwa operatora łączności dalekiego zasięgu",
+            "a) kapitana na statku rybackim o długości do 15 m w każdej żegludze,",
+            "b) kapitana - na statku rybackim o długości do 24 m na wodach ograniczonych,",
+            "a) kapitana - na każdym statku rybackim na wodach ograniczonych,",
+            "b) kapitana - na statkach rybackich o długości do 24 m na wodach nieograniczonych,",
+            "dyplom szypra żeglugi nieograniczonej rybołówstwa morskiego uprawnia do zajmowania stanowiska kapitana na każdym statku rybackim, w każdej żegludze.",
+            "§ 64. Do uzyskania dyplomu szypra klasy 2 rybołówstwa morskiego",
+            "§ 66. 1. Do uzyskania dyplomu szypra żeglugi nieograniczonej"
+          ]
+        }
+      ],
+      "notes": "Samo ukończenie szkolenia nie oznacza uzyskania dyplomu. Dyplom szypra klasy 2 pozwala pełnić funkcję kapitana statku rybackiego o długości do 15 m w każdej żegludze oraz do 24 m na wodach ograniczonych. Dyplom klasy 1 pozwala dowodzić każdym statkiem rybackim na wodach ograniczonych oraz statkiem rybackim do 24 m na wodach nieograniczonych. Dyplom szypra żeglugi nieograniczonej pozwala dowodzić każdym statkiem rybackim w każdej żegludze. Dyplom nie zastępuje licencji połowowej ani nie przyznaje kwoty połowowej.",
+      "metaTitle": "Szyper rybołówstwa morskiego: kursy w Gdyni",
+      "metaDescription": "Kursy na dyplomy szypra rybołówstwa morskiego w Gdyni oraz wymagane przepisami przeszkolenia, praktyka pływania i egzamin."
+    },
+    {
+      "id": "pl-ustawa-o-rybolowstwie-morskim",
+      "generatorId": "claude-training-pl-2026-12-26",
+      "name": "Ustawa o rybołówstwie morskim",
+      "metaTitle": "Ustawa o rybołówstwie morskim w Polsce",
+      "metaDescription": "Ustawa określa zasady wykonywania rybołówstwa morskiego i nadawania uprawnień. W grudniu 2026 r. ogłoszono jej nowelizację.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Sejm Rzeczypospolitej Polskiej",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Przepisy o nadawaniu, cofaniu i zawieszaniu uprawnień do wykonywania rybołówstwa morskiego oraz o nadzorze nad nim.",
+      "whoCanUseIt": "Armatorzy i kapitanowie statków rybackich oraz osoby planujące przejąć działalność w rybołówstwie morskim.",
+      "howToAccess": "Czytaj tekst jednolity razem z ustawą zmieniającą ogłoszoną w Dzienniku Ustaw.",
+      "accessUrl": "https://eli.gov.pl/api/acts/DU/2025/590/text/T/D20250590L.pdf",
+      "languages": ["pl"],
+      "calls": [],
+      "notes": "Nowelizacja ogłoszona 21 grudnia 2026 r. co do zasady wchodzi w życie po upływie 14 dni od ogłoszenia, a część przepisów w późniejszych terminach. Tekst jednolity z 2025 r. jej nie obejmuje.",
+      "sources": [
+        {
+          "url": "https://eli.gov.pl/api/acts/DU/2025/590/text/T/D20250590L.pdf",
+          "title": "Tekst jednolity ustawy o rybołówstwie morskim, Dz.U. 2025 poz. 590",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Ustawa określa zasady wykonywania rybołówstwa morskiego oraz tryb postępowania",
+            "nadawania, cofania i zawieszania uprawnień do wykonywania rybołówstwa morskiego"
+          ]
+        },
+        {
+          "url": "https://eli.gov.pl/api/acts/DU/2026/1755/text/I/D20261755.pdf",
+          "title": "Ustawa o zmianie ustawy o rybołówstwie morskim, Dz.U. 2026 poz. 1755",
+          "consultedOn": "2026-12-27",
+          "quotes": ["Warszawa, dnia 21 grudnia 2026 r.", "po upływie 14 dni od dnia ogłoszenia, z wyjątkiem:"]
         }
       ]
     }

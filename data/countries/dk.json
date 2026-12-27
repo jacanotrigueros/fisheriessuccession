@@ -7,7 +7,7 @@
   "summary": "Her finder du oplysninger fra officielle kilder om fiskerilicens ved ejerskifte, overdragelse af kvoter, registrering af ejerskifte, lånekvoter til førstegangsetablerede, tilskud til det første fartøj, godkendelse af akvakulturvirksomheder og uddannelsen til erhvervsfisker.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "22. december 2026 blev fiskeriloven, reguleringsbekendtgørelserne og sider fra Miljøstyrelsen, Søfartsstyrelsen og Fødevarestyrelsen læst. Rådgivning og overdragelse af akvakulturtilladelser er ikke dokumenteret endnu. 23. december 2026 blev fiskerilovens regler om arv og bekendtgørelsen om fartøjer læst. 26. december 2026 blev bekendtgørelsen om erhvervsfiskeriets grundkursus læst. Samme dag blev bekendtgørelsen og fondens side om tilskud til yngre fiskere læst.",
+    "note": "22. december 2026 blev fiskeriloven, reguleringsbekendtgørelserne og sider fra Miljøstyrelsen, Søfartsstyrelsen og Fødevarestyrelsen læst. Rådgivning og overdragelse af akvakulturtilladelser er ikke dokumenteret endnu. 23. december 2026 blev fiskerilovens regler om arv og bekendtgørelsen om fartøjer læst. 26. december 2026 blev bekendtgørelsen om erhvervsfiskeriets grundkursus læst. Samme dag blev bekendtgørelsen og fondens side om tilskud til yngre fiskere læst. 26. december 2026 blev fiskeskipperuddannelsen på MARTEC tilføjet.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
@@ -44,6 +44,10 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://fiskeafgiftsfonden.dk/tilskudsordning-yngre-fiskere/"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://martec.dk/uddannelser/fiskeskipper-af-3-grad/"
       }
     ]
   },
@@ -62,6 +66,20 @@
         "id": "claude-2026-12-26",
         "tool": "CLAUDE",
         "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-training-dk-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-training-dk-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
       }
@@ -243,7 +261,7 @@
       "generatorId": "claude-2026-12-26",
       "name": "Erhvervsfiskeriets grundkursus",
       "metaTitle": "Uddannelse til erhvervsfisker: grundkursus",
-      "metaDescription": "Bekendtgørelse nr. 963 af 26/08/2015: uddannelsens varighed, forløb på fiskeriskole, praktik og adgangskrav.",
+      "metaDescription": "Uddannelsen til erhvervsfisker: varighed, forløb, adgangskrav og tilmelding på North Sea College i Thyborøn.",
       "kind": "TRAINING",
       "status": "ACTIVE",
       "scope": {
@@ -252,9 +270,9 @@
       "operator": "Forsknings-, Uddannelses- og Digitaliseringsministeriet",
       "operatorType": "PUBLIC",
       "whatItOffers": "Bekendtgørelsen fastlægger uddannelsen til erhvervsfisker. Den varer 2 år og består af 3 ugers introforløb og 21 ugers grundforløb på en fiskeriskole; resten gennemføres som praktik på fiskefartøjer.",
-      "whoCanUseIt": "Uddannelsesinstitutionen afgør optagelsen. Adgang forudsætter et gyldigt sundhedsbevis for søfarende og fiskere, gennemført sikkerhedskursus og en uddannelsesaftale med Danmarks Fiskeriforening. Elever med uddannelsesaftale med en havbrugsvirksomhed kan også optages; virksomheden skal sikre, at eleven i praktikken arbejder på erhvervsfartøjer over 20 BT i sammenlagt mindst 3 måneder. Søger man på et andet grundlag, vurderer institutionen kompetencerne individuelt; tilladelse kræver, at kvalifikationerne kan sidestilles med adgangskravene, og at institutionen vurderer, at ansøgeren kan gennemføre uddannelsen.",
-      "howToAccess": "Linket fører til bekendtgørelsen på Retsinformation.",
-      "accessUrl": "https://www.retsinformation.dk/eli/lta/2015/963",
+      "whoCanUseIt": "North Sea College oplyser, at du skal være fyldt 16 år, have gennemført et treugers søsikkerhedskursus og have en gyldig sundhedsbog udstedt af en søfartslæge samt et gyldigt pas. Uddannelsesinstitutionen afgør optagelsen. Adgang forudsætter et gyldigt sundhedsbevis for søfarende og fiskere, gennemført sikkerhedskursus og en uddannelsesaftale med Danmarks Fiskeriforening. Elever med uddannelsesaftale med en havbrugsvirksomhed kan også optages; virksomheden skal sikre, at eleven i praktikken arbejder på erhvervsfartøjer over 20 BT i sammenlagt mindst 3 måneder. Søger man på et andet grundlag, vurderer institutionen kompetencerne individuelt; tilladelse kræver, at kvalifikationerne kan sidestilles med adgangskravene, og at institutionen vurderer, at ansøgeren kan gennemføre uddannelsen.",
+      "howToAccess": "Tilmeld dig digitalt via North Sea College i Thyborøn, der hører under EUC Nordvest. Vælg »Ny blanket« og derefter »Ansøgning om optagelse på erhvervsfiskeruddannelsen« under »Elever, kursister og virksomheder«. Er du under 18 år, skal en forælder eller værge starte og udfylde blanketten for dig. Vedlæg en kopi af et gyldigt sundhedsbevis for søfarende og fiskere. Skolen starter løbende nye hold. Kontakt skolen for oplysninger om næste startdato.",
+      "accessUrl": "https://blivfisker.nu/om-north-sea-college/tilmelding/",
       "targetProfiles": ["NEW_ENTRANT"],
       "languages": ["da"],
       "sources": [
@@ -278,6 +296,31 @@
             "checkedOn": "2026-12-26",
             "method": "BROWSER"
           }
+        },
+        {
+          "url": "https://eucnordvest.dk/maritime/north-sea-college/erhvervsfisker/",
+          "title": "Erhvervsfisker | EUC Nordvest",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Du skal være fyldt 16 år",
+            "3-ugers søsikkerhedskursus",
+            "Gyldig sundhedsbog – udstedt af søfartslæge",
+            "Gyldigt pas",
+            "Vi starter løbende nye hold. Kontakt skolen for info.",
+            "Tilmeld dig her",
+            "North Sea College"
+          ]
+        },
+        {
+          "url": "https://blivfisker.nu/om-north-sea-college/tilmelding/",
+          "title": "Tilmelding til erhvervsfiskeruddannelse og søsikkerhed",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "For at tilmelde dig erhvervsfiskeruddannelsen, skal du udfylde en digital tilmeldingsblanket. Er du under 18 år, er det en forælder eller værge, som skal starte og udfylde blanketten for dig.",
+            "Ansøgning om optagelse på erhvervsfiskeruddannelsen",
+            "Du skal ligeledes vedlægge en kopi af et gyldigt sundhedsbevis for søfarende og fiskere.",
+            "Elever, kursister og virksomheder"
+          ]
         }
       ]
     },
@@ -335,12 +378,120 @@
           "quotes": ["Fiskeafgiftsfonden som er en forvaltningsmyndighed omfattet af reglerne i forvaltningsloven"]
         }
       ]
+    },
+    {
+      "id": "dk-fiskeskipper-martec",
+      "generatorId": "claude-training-dk-2026-12-26",
+      "name": "Fiskeskipper af 3. og 1. grad (MARTEC Skagen)",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "MARTEC – Maritime and Polytechnic College",
+      "operatorType": "UNKNOWN",
+      "whatItOffers": "Uddannelsen til fiskeskipper af 3. grad varer 0,5 år og kan tages på MARTEC Skagen eller online med obligatorisk fremmøde til kurser. Uddannelsen til fiskeskipper af 1. grad varer 1,5 år og er den naturlige fortsættelse af 3. grad. 3. grad retter sig mod fiskeskibe under 45 meter i nærfart, mens 1. grad retter sig mod alle slags fiskeskibe i alle farvande.",
+      "whoCanUseIt": "MARTEC angiver for begge uddannelser det blå bevis fra fiskeriets grunduddannelse eller mindst 24 måneders effektiv sejltid i dækstjeneste på søgående fiskeskibe over 12 meter. MARTECs FAQ nævner mindst 12 meter, så kontakt skolen, hvis fartøjet er præcis 12 meter langt. Der kræves et gyldigt sundhedsbevis og egnethed til udkig. MARTEC kræver desuden et grundlæggende søsikkerhedsbevis eller dokumentation for sejltid før september 1996. Sejltiden skal dokumenteres, for eksempel med søfartsbog eller fartstidserklæringer. Relevant erfaring kan give mulighed for en realkompetencevurdering.",
+      "howToAccess": "Vælg uddannelsen på MARTECs hjemmeside og klik på »Søg ind her«. Der er separate ansøgningsblanketter til 3. og 1. grad. Begge har studiestart den 18. januar 2027 og den 9. august 2027, og ansøgningsfristen er 2 uger før opstart. Onlineforløb er her dokumenteret for 3. grad.",
+      "accessUrl": "https://martec.dk/uddannelser/fiskeskipper/",
+      "sources": [
+        {
+          "url": "https://martec.dk/uddannelser/fiskeskipper-af-3-grad/",
+          "title": "Fiskeskipper 3. grad – MARTEC",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Du kan starte på uddannelsen, når du besidder det ”blå bevis”, der udstedes, når du har gennemført fiskeriets grunduddannelse.",
+            "mindst 24 måneders effektiv fartstid (sejltid) på fiskeskibe over 12 meter",
+            "24 mdr. effektiv sejltid i fiskeskibe større end 12 meter",
+            "Grundlæggende søsikkerhedsbevis",
+            "Gyldigt sundhedsbevis",
+            "Næste studiestart Med tilstedeværelse 18. januar 2027 og 9. august 2027",
+            "Ansøgningsfrist 2 uger før opstart",
+            "Varighed: 0,5 år",
+            "styrmand og senere som skipper på fiskefartøjer op til 45 meter i nærfart",
+            "Kurserne ligger typisk i sidste halvdel af et semester.",
+            "SU under uddannelsen",
+            "blive styrmand på fiskeskibe under 45 meter, der sejler i nærfart"
+          ]
+        },
+        {
+          "url": "https://martec.dk/uddannelser/fiskeskipper-af-1-grad/",
+          "title": "Fiskeskipper 1. grad – MARTEC",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "får du ret til at arbejde som styrmand eller skipper på alle slags fiskeskibe i alle farvande",
+            "den naturlige fortsættelse af uddannelsen til fiskeskipper af 3. grad",
+            "Varighed: 1,5 år",
+            "24 mdr. effektiv sejltid på fiskeskibe større end 12 meter",
+            "18. januar 2027 og 9. august 2027",
+            "Ansøgningsfrist 2 uger før opstart"
+          ]
+        },
+        {
+          "url": "https://martec.dk/uddannelser/fiskeskipper/",
+          "title": "Fiskeskipper – MARTEC",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "fiskeskipper af 1. grad (yderligere 12 måneders uddannelse)",
+            "kan du få lavet en realkompetencevurdering med henblik på at blive optaget"
+          ]
+        },
+        {
+          "url": "https://martec.dk/uddannelser/fiskeskipper-af-3-grad/faq/",
+          "title": "Fiskeskipper af 3. grad, FAQ – MARTEC",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Ja, man skal altid kunne dokumentere sin fartstid – enten i form af udfyldt søfartsbog eller på fartstidserklæringer.",
+            "mindst 24 måneders sejltid i fiskeskibe på mindst 12 meter"
+          ]
+        },
+        {
+          "url": "https://www.retsinformation.dk/eli/lta/2023/900",
+          "title": "Sønæringsbekendtgørelsen (BEK nr. 900 af 19/06/2023)",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "For at erhverve sønæringsbevis som styrmand af 3. grad i fiskeskibe kræves",
+            "gyldigt certifikat som radiooperatør i GMDSS (GOC, LRC eller ROC)",
+            "erhvervsfiskeriets grundkursus, herunder erhvervet 12 måneders fartstid eller",
+            "erhvervet 24 måneders fartstid.",
+            "dansk indfødsret og",
+            "12 måneders fartstid i fiskeskibe med en længde på 15 meter eller derover i en stilling, hvor bevis som bedstemand eller styrmand af 3. grad i fiskeskibe er foreskrevet.",
+            "For at erhverve sønæringsbevis som fiskeskipper af 1. grad kræves",
+            "12 måneders fartstid i en stilling, hvor sønæringsbevis som styrmand af 3. grad i fiskeskibe eller højere er foreskrevet.",
+            "Søfartsstyrelsen kan efter konkret vurdering udstede sønæringsbevis"
+          ]
+        },
+        {
+          "url": "https://martec.dk/uddannelser/fiskeskipper-af-1-grad/adgangskrav/",
+          "title": "Fiskeskipper af 1. grad, adgangskrav – MARTEC",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "fartstid i søgående fiskeskibe større end 12 meter (dækstjeneste)",
+            "Bevis for grundlæggende søsikkerhed (ellers dokumentation for sejltid før september 1996)"
+          ]
+        },
+        {
+          "url": "https://www.retsinformation.dk/eli/lta/2016/1621",
+          "title": "Bekendtgørelse om uddannelsen til fiskeskipper af 3. grad",
+          "consultedOn": "2026-12-26",
+          "quotes": ["Adgang til uddannelsen til fiskeskipper af 3. grad forudsætter, at ansøgeren", "er skikket til udkig."]
+        },
+        {
+          "url": "https://www.retsinformation.dk/eli/lta/2016/1587",
+          "title": "Bekendtgørelse om uddannelsen til fiskeskipper af 1. grad",
+          "consultedOn": "2026-12-26",
+          "quotes": ["Adgang til uddannelsen til fiskeskipper af 1. grad forudsætter endvidere, at ansøgeren", "er skikket til udkig."]
+        }
+      ],
+      "notes": "En bestået eksamen giver ikke alene ret til at arbejde som fiskeskipper; der kræves et sønæringsbevis. Som styrmand kræves eksamen og GMDSS-radiocertifikat samt enten grundkursus med 12 måneders fartstid eller 24 måneders fartstid. Som fiskeskipper af 3. grad kræves desuden et gyldigt sønæringsbevis som styrmand af 3. grad i fiskeskibe, dansk indfødsret og 12 måneders fartstid på fiskeskibe på mindst 15 meter i en stilling, hvor bevis som bedstemand eller styrmand af 3. grad i fiskeskibe er foreskrevet. Som fiskeskipper af 1. grad kræves styrmandsbevis af 1. grad, GMDSS, dansk indfødsret og 12 måneders fartstid i en stilling, hvor der mindst kræves styrmand af 3. grad. Søfartsstyrelsen kan efter konkret vurdering dispensere. Uddannelsen er ikke en fiskerilicens eller en kvote.",
+      "metaTitle": "Fiskeskipper i Skagen eller online: MARTEC",
+      "metaDescription": "Uddannelsen til fiskeskipper på MARTEC: adgangskrav, varighed, studiestart, onlineforløb, ansøgning og hvad beviset giver ret til."
     }
   ],
   "news": [],
   "limitations": [
     "Det er ikke dokumenteret, om eller hvordan en godkendelse eller miljøtilladelse til akvakultur kan overdrages til en ny ejer.",
-    "Uddannelse og rådgivning til erhvervsfiskeri og akvakultur er ikke dokumenteret endnu.",
+    "Rådgivning til erhvervsfiskeri og akvakultur og uddannelse til akvakultur er ikke dokumenteret endnu.",
     "Det er ikke dokumenteret, hvor mange midler der i dag er tilbage i ordningen til yngre fiskeres førstegangsetablering. Andre støtteformer er ikke kontrolleret."
   ],
   "metaTitle": "Danmark: overtag fiskeri, fiskefartøj eller akvakultur",

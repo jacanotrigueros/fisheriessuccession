@@ -6,7 +6,7 @@
     "region": "galicia"
   },
   "language": "es",
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-27",
   "context": [
     "El camino de quien compra un barco de pesca que ya trabaja en Galicia pasa por la Consellería do Mar: la transmisión del permiso de explotación junto con el barco (PE401E), el traslado de un permiso a otro barco, que es otro mecanismo (PE401C), la ayuda a la primera adquisición (PE119A) y la formación para los títulos.",
     "Las fichas de la sede electrónica están en gallego; se citan en gallego.",
@@ -50,6 +50,11 @@
       "id": "galicia-relevo-normas",
       "kinds": ["POLICY"],
       "query": "Galicia ley de pesca transmisión permiso de explotación bateas marisqueo a pie DOG"
+    },
+    {
+      "id": "galicia-training-aixola",
+      "query": "A Aixola formación oficios del mar Xunta",
+      "kinds": ["TRAINING"]
     }
   ],
   "leads": [
@@ -139,6 +144,17 @@
       "checkedOn": "2026-12-15"
     },
     {
+      "id": "galicia-aixola-lead",
+      "name": "Centro de Formación A Aixola",
+      "url": "https://fempa.xunta.gal/es/noticias/la-aixola-arranca-la-programacion-formativa-del-2026-consolidandose-como-centro",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "La web del FEMPA describe la programación formativa del centro.",
+      "foundBy": "galicia-training-aixola",
+      "checkedOn": "2026-12-27",
+      "resourceId": "galicia-aixola-oficios-maritimos"
+    },
+    {
       "id": "galicia-embarque-estudiantes-pe610c",
       "name": "Ayudas por el embarque de estudiantes náutico-pesqueros (PE610C)",
       "url": "https://www.xunta.gal/dog/Publicados/2026/20260526/AnuncioG0427-120526-0002_es.html",
@@ -175,6 +191,11 @@
       "date": "2026-12-22",
       "by": "CLAUDE (Claude Code)",
       "summary": "Comprobadas en navegador las dos dudas de la PR 54: la orden de bateas de 1999 se sigue aplicando (resolución del DOG de octubre de 2026) y las citas del artículo 18 coinciden con el texto consolidado de la Ley 11/2008 en el BOE (última actualización 29/12/2023). La ficha del permiso se apoya en la ley, no sustituye el trámite de la sede."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Añadido el centro de formación A Aixola a partir de la web del FEMPA Galicia. La web del centro se reserva sus contenidos y no se utiliza."
     },
     {
       "date": "2026-12-26",

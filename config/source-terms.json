@@ -2450,6 +2450,214 @@
       }
     },
     {
+      "host": "for-mar.pt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://for-mar.pt/courses.html",
+      "readOn": "2026-12-26",
+      "finding": "The pages read carry only a copyright line in the footer and a privacy policy link, with no notice restricting reuse, quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "asfa.upatras.gr",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://asfa.upatras.gr/ti-tha-spoudaso/",
+      "readOn": "2026-12-26",
+      "finding": "The page read says nothing on quoting or linking; the footer reserves all rights in general words only and links a privacy policy.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "kustens.se",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://kustens.se/kursprogram/sakerhetskurs-for-fiskare/",
+      "readOn": "2026-12-26",
+      "finding": "The course page read carries no copyright or reuse notice and no terms link.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "seefahrtschule.de",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://seefahrtschule.de/impressum/",
+      "readOn": "2026-12-26",
+      "finding": "The legal notice page and footer carry a copyright line and no restriction on quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the school, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "eucnordvest.dk",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://eucnordvest.dk/maritime/north-sea-college/erhvervsfisker/",
+      "readOn": "2026-12-26",
+      "finding": "The programme page and footer read carry no copyright or reuse notice and no terms link.",
+      "route": "A notice that reserves the site's texts, or a request from the school, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "blivfisker.nu",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://blivfisker.nu/om-north-sea-college/tilmelding/",
+      "readOn": "2026-12-26",
+      "finding": "The enrolment page and footer carry a copyright line and no restriction on quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the school, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "martec.dk",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://martec.dk/uddannelser/fiskeskipper-af-3-grad/",
+      "readOn": "2026-12-26",
+      "finding": "The course pages and footer carry a copyright line and no restriction on quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the school, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "emazores.pt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.emazores.pt/",
+      "readOn": "2026-12-26",
+      "finding": "Pages and footers carry a general copyright line and no restriction on quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the school, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "iptl.pt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://iptl.pt/formacao_maritima/marinheiro-pescador/",
+      "readOn": "2026-12-26",
+      "finding": "Course pages and footer carry a general copyright line and no restriction on quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the institute, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "dziekanat.morska.edu.pl",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://dziekanat.morska.edu.pl/kategoria/kwalifikacje-zawodowe-w-rybolowstwie-morskim",
+      "readOn": "2026-12-26",
+      "finding": "Course pages and footer carry a copyright sign and no restriction on quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the school, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "morska.edu.pl",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.morska.edu.pl/",
+      "readOn": "2026-12-26",
+      "finding": "Course pages and footer carry a copyright sign and no restriction on quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the school, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "cfpdr.eu",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://www.cfpdr.eu/termeni-si-conditii/",
+      "readOn": "2026-12-26",
+      "finding": "Chapters 9 and 10 expressly prohibit full or partial reproduction of website information, including non-commercial use, without prior written permission.",
+      "route": "Request written permission from the provider before publishing.",
+      "uses": {
+        "quote": "NOT_PERMITTED",
+        "link": "UNKNOWN",
+        "extract": "NOT_PERMITTED"
+      }
+    },
+    {
+      "host": "vilniustech.lt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://vilniustech.lt/privatumo-politika/",
+      "readOn": "2026-12-27",
+      "finding": "The training pages, their footer and the privacy policy showed no restriction on quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the university, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "lja.lv",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.lja.lv/privatuma-politika-2/",
+      "readOn": "2026-12-27",
+      "finding": "The pages carry a copyright sign, and the footer and privacy policy showed no restriction on quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the administration, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "aixola.cetmar.org",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://aixola.cetmar.org/aviso-legal/",
+      "readOn": "2026-12-27",
+      "finding": "The legal notice reserves all rights and prohibits reproduction, distribution and transformation of the contents without consent.",
+      "route": "Written permission from A Aixola would let its pages be cited.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "finlex.fi",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://www.finlex.fi/fi/lainsaadanto/1961/404",
+      "readOn": "2026-12-27",
+      "quote": "Tekijänoikeutta ei ole: 1) lakeihin ja asetuksiin;",
+      "finding": "Finlex publishes legislation, which section 9 of the Finnish Copyright Act places outside copyright.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
       "host": "boc.cantabria.es",
       "uses": {
         "quote": "UNKNOWN",
