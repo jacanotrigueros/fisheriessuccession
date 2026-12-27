@@ -4,12 +4,17 @@
   "country": "LT",
   "region": "visagino",
   "officialName": "Visagino savivaldybė",
-  "published": "2026-12-22",
-  "summary": "Šios teritorijos šaltiniai dar neskaityti (Visagino savivaldybė). Žiūrėkite Lietuvos šalies informaciją.",
+  "published": "2026-12-27",
+  "summary": "Visagino savivaldybė: įrašyta Zarasų ir Visagino ŽRVVG parama (BIVP-1). Perskaityti kvietimai jau baigti. Galioja ir nacionaliniai bei Europos ištekliai.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Šioje teritorijoje paieška neatlikta.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Perskaityta Zarasų ir Visagino ŽRVVG verslo priemonė ir jos kvietimai. Veiklos perėmimo konsultacijų šiai teritorijai nedokumentuota.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://zarasuzrvvg.lt/"
+      }
+    ]
   },
   "metadata": {
     "language": "lt",
@@ -20,10 +25,108 @@
         "tool": "OTHER",
         "model": "Territorial catalogue",
         "promptVersion": "1.0.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "2.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "generatorId": "claude-regions-2026-12-27",
+      "status": "ACTIVE",
+      "operatorType": "NONPROFIT",
+      "id": "visagino-zarasu-visagino-zrvvg-bivp-1",
+      "name": "Zarasų ir Visagino ŽRVVG: Žuvininkystės regiono verslo sektoriaus stiprinimas (BIVP-1)",
+      "kind": "FINANCIAL_SUPPORT",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Zarasų ir Visagino žuvininkystės regiono vietos veiklos grupė",
+      "metaDescription": "Visagino savivaldybė: Zarasų ir Visagino ŽRVVG parama (BIVP-1), kvietimas 2026-01-20–2026-03-10, baigtas.",
+      "whatItOffers": "Zarasų ir Visagino ŽRVVG priemonė BIVP-1 remia fizinių ir juridinių asmenų verslo pradžią bei plėtrą. Finansuojama iki 50 % arba, verslui plėtoti ar pradėti skirtam inovatyviam projektui, iki 75 % tinkamų išlaidų. Perskaitytas IV kvietimas jau baigtas.",
+      "whoCanUseIt": "Fiziniai asmenys (ne jaunesni nei 18 metų amžiaus) ir labai mažos, mažos arba vidutinės įmonės. Teritorija sutampa su Zarasų rajono ir Visagino savivaldybėmis. Kitas sąlygas nustato finansavimo sąlygų aprašas.",
+      "howToAccess": "Sekite grupės svetainėje skelbiamus kvietimus ir jų formas.",
+      "accessUrl": "https://zarasuzrvvg.lt/iv-kvietimas/",
+      "instrumentType": "GRANT",
+      "purposes": ["INVESTMENT"],
+      "languages": ["lt"],
+      "calls": [
+        {
+          "id": "2026-4",
+          "name": "IV kvietimas (BIVP-1)",
+          "state": "CLOSED",
+          "opens": "2026-01-20",
+          "closes": "2026-03-10",
+          "sourceUrl": "https://zarasuzrvvg.lt/iv-kvietimas/",
+          "consultedOn": "2026-12-27",
+          "amounts": [
+            {
+              "measure": "BUDGET_TOTAL",
+              "label": "Kvietimui skiriama paramos suma",
+              "value": 140000,
+              "unit": "EUR",
+              "asOf": "2026-01-20",
+              "sourceUrl": "https://zarasuzrvvg.lt/wp-content/uploads/2025/12/1-priedas.-Kvietimo-forma.pdf"
+            },
+            {
+              "measure": "AID_PER_BENEFICIARY_MAX",
+              "label": "Didžiausia parama vienam vietos projektui",
+              "value": 70000,
+              "unit": "EUR",
+              "asOf": "2026-01-20",
+              "sourceUrl": "https://zarasuzrvvg.lt/wp-content/uploads/2025/12/1-priedas.-Kvietimo-forma.pdf"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://zarasuzrvvg.lt/iv-kvietimas/",
+          "title": "IV kvietimas",
+          "consultedOn": "2026-12-27",
+          "quotes": ["KVIETIMAS GALIOS NUO 2026 M. SAUSIO 20 D. 8.00 VAL. IKI 2026 M. KOVO 10 D. 17.00 VAL."],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://zarasuzrvvg.lt/wp-content/uploads/2025/12/1-priedas.-Kvietimo-forma.pdf",
+          "title": "IV kvietimo forma",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Priemone siekiama remti fizinių ir juridinių asmenų verslo pradžią bei plėtrą.",
+            "Fiziniai asmenys (ne jaunesni nei 18 metų amžiaus)",
+            "Bendra kvietimui teikti vietos projektus skiriama VPS paramos lėšų suma - 140 000,00 Eur.",
+            "iki 50 proc.",
+            "iki 75 proc.",
+            "Didžiausia galima paramos suma eurais vienam vietos projektui 70 000,00 Eur."
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://zarasuzrvvg.lt/wp-content/uploads/2024/04/VPS-ZVZRVVG_PATVIRTINTA.pdf",
+          "title": "Zarasų ir Visagino ŽRVVG vietos plėtros strategija",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Zarasų ir Visagino ŽRVVG teritorijos ribos sutampa su administracinėmis Zarasų rajono ir Visagino savivaldybės ribomis."
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ]
+    }
+  ],
   "news": [],
   "limitations": []
 }
