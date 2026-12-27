@@ -144,10 +144,11 @@
       "name": "Ympäristönsuojelulaki 527/2014, 170 §",
       "url": "https://www.finlex.fi/fi/lainsaadanto/2014/527",
       "kind": "POLICY",
-      "status": "TO_CHECK",
-      "reason": "Ajantasaisen lain hakutulos osoittaa toiminnanharjoittajan vaihtumisesta ilmoittamisen säännöksen. Ei osoita vesiluvan tai muiden lupien automaattista siirtymistä; soveltamisala, 2026 viranomainen ja oikeudet tarkistettava.",
+      "status": "ADMITTED",
+      "reason": "Finlexin ajantasainen 170 § luettu selaimessa 27.12.2026. Kirjattu vain ilmoitusvelvollisuus; se ei osoita muiden lupien siirtymistä.",
       "foundBy": "fi-national-aquaculture",
-      "checkedOn": "2026-11-30"
+      "checkedOn": "2026-12-27",
+      "resourceId": "fi-toiminnanharjoittajan-vaihtuminen"
     },
     {
       "id": "fi-fisheries-act",
@@ -313,6 +314,11 @@
       "date": "2026-12-27",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Lisättiin kalastuslain rekisteröitymissäännökset ja siirrettävän käyttöoikeuden siirto."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Ympäristönsuojelulain 170 § luettu ja kirjattu toiminnanharjoittajan vaihtumisen ilmoitusvelvollisuutena."
     }
   ]
 }

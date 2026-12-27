@@ -6,7 +6,7 @@
     "region": "warminsko-mazurskie"
   },
   "language": "pl",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": [
     "Województwo Warmińsko-mazurskie jest jednostką badawczą, a istnienie regionalnego instrumentu sukcesji w rybactwie wymaga weryfikacji."
   ],
@@ -49,6 +49,16 @@
       "reason": "Wersja od 10.08.2026; dokument nieodczytany. Zweryfikować aktualne ogłoszenia i zasięg LSR, nie utożsamiać harmonogramu z otwartym naborem.",
       "foundBy": "pl-warminsko-mazurskie-entry",
       "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "pl-warminsko-mazurskie-uwm-ichtiologia",
+      "name": "Ichtiologia i akwakultura – studia I stopnia na UWM w Olsztynie",
+      "url": "https://rekrutacja.uwm.edu.pl/wp-content/uploads/2026/02/WBZ-2026-2027.pdf",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Ulotka Wydziału Bioinżynierii Zwierząt UWM na rok 2026/2027 przeczytana w przeglądarce.",
+      "checkedOn": "2026-12-27",
+      "resourceId": "warminsko-mazurskie-uwm-ichtiologia"
     }
   ],
   "log": [
@@ -66,6 +76,42 @@
       "date": "2026-12-05",
       "by": "RESEARCHER",
       "summary": "W tym wydaniu nie uwzględniono osobnej instrukcji ani naboru o zasięgu wojewódzkim. Trzy potwierdzone sprawy opisano na stronie krajowej."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Wyszukiwanie oczekiwanych instrumentów dla województwa warmińsko-mazurskie: brak regionalnych znalezisk dla punktów oznaczonych NOT_FOUND. Znalezisko dotyczące szkoleń przekazano osobno do sprawdzenia."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "27.12.2026: przeczytano ulotkę Wydziału Bioinżynierii Zwierząt UWM i dodano studia Ichtiologia i akwakultura."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "pl-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026 wyszukano dla województwa warmińsko-mazurskie (hasła: młody rybak, pierwszy statek, lokalna grupa rybacka, nabór 2026). W wynikach nie znaleziono regionalnego instrumentu dotyczącego pierwszego zakupu statku przez młodego rybaka. W leadach województwa są strony Lokalnej Grupy Rybackiej Mazury, których w tym przebiegu nie odczytano ponownie. Poza wskazanymi stronami widziano tylko wyniki wyszukiwania.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pl-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026 wyszukano dla województwa warmińsko-mazurskie (hasła: przeniesienie pozwolenia wodnoprawnego i licencji połowowej). W wynikach nie znaleziono regionalnego instrumentu dotyczącego przeniesienia uprawnień rybackich i zezwoleń. W leadach województwa są strony Lokalnej Grupy Rybackiej Mazury, których w tym przebiegu nie odczytano ponownie. Poza wskazanymi stronami widziano tylko wyniki wyszukiwania.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pl-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026 wyszukano dla województwa warmińsko-mazurskie (hasła: przejęcie gospodarstwa rybackiego/stawowego, pozwolenia). W wynikach nie znaleziono regionalnego instrumentu dotyczącego przejęcia gospodarstwa akwakultury i pozwoleń. W leadach województwa są strony Lokalnej Grupy Rybackiej Mazury, których w tym przebiegu nie odczytano ponownie. Poza wskazanymi stronami widziano tylko wyniki wyszukiwania.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pl-expected-4",
+      "status": "FOUND",
+      "leadId": "pl-warminsko-mazurskie-uwm-ichtiologia",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

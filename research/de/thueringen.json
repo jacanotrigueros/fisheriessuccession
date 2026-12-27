@@ -6,7 +6,7 @@
     "region": "thueringen"
   },
   "language": "de",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": [
     "Für Thüringen ist noch nicht nachgewiesen, welche öffentlichen Stellen eine gewerbliche Fischereiübernahme oder Aquakulturzulassung entscheiden."
   ],
@@ -38,6 +38,17 @@
       "status": "TO_CHECK",
       "reason": "PDF-Text Nr. 6.2.1.3 nennt Geschäftsplan, bei über 50.000 EUR Investitionskosten Machbarkeitsstudie mit Umweltprüfung und unabhängigen Vermarktungsbericht bei Erstantrag. Visuelle PDF-Prüfung scheiterte an CAPTCHA; Fassung, Antrag, Frist und Rechte nicht vollständig geprüft.",
       "foundBy": "de-thueringen-farm"
+    },
+    {
+      "id": "de-thueringen-fischereirecht",
+      "name": "Fischereirechte: Übertragung nach dem Thüringer Fischereigesetz",
+      "url": "https://faolex.fao.org/docs/pdf/ger75395.pdf",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Gesetzestext am 27.12.2026 im Browser gelesen. Gesetze sind nach § 5 UrhG gemeinfrei.",
+      "foundBy": "de-thueringen-rights",
+      "checkedOn": "2026-12-27",
+      "resourceId": "thueringen-fischereirechte-uebertragung"
     }
   ],
   "log": [
@@ -50,6 +61,42 @@
       "date": "2026-11-30",
       "by": "RESEARCHER",
       "summary": "Gezielte Recherche: PDF-Text verfügbar, visuelle Prüfung blockiert. Keine vollständige Instrumentenprüfung und keine Aufnahme in die Ausgabe."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Regionale Recherche vom 27.12.2026; Funde zu anderen Instrumenten sind zur Prüfung vorgemerkt und nicht als fehlend markiert."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Offene Instrumente geprüft: Gesetzestext zur Übertragung von Fischereirechten im Browser gelesen und aufgenommen; Ergebnisse je Instrument in den Prüfvermerken."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "de-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "Am 27.12.2026 gelesen: Thüringer Förderrichtlinie EMFAF (Zweck, Gegenstand, Ausschlüsse, Zuwendungsempfänger). Gefördert werden Vorhaben von Aquakultur- und Fischwirtschaftsunternehmen, darunter Neubau von Anlagen; eine Förderung der ersten Übernahme oder Gründung eines Betriebs ist dort nicht vorgesehen. Die Seite der Förderdatenbank war durch eine Captcha-Sperre nicht lesbar.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "de-expected-2",
+      "status": "FOUND",
+      "leadId": "de-thueringen-fischereirecht",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "de-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "Recherche vom 27.12.2026: Gesucht mit „Thüringen“ und Aquakultur, Übernahme, Genehmigung, Gewässernutzung. Förderdatenbank-Eintrag zur EMFAF-Richtlinie gelesen: Übernahme ist kein Fördergegenstand. Kein Verfahren des Landes zur Übernahme von Aquakulturanlagen gefunden.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "de-expected-4",
+      "status": "NOT_FOUND",
+      "reason": "Recherche vom 27.12.2026: Gesucht mit „Thüringen“, Fischwirt, Ausbildung, Beratung. Die Broschüre „Grüne Berufe“ war durch eine Captcha-Sperre nicht lesbar; übrige Treffer nur nach Titeln. Förderdatenbank-Eintrag nennt Beratung und Ausbildung nicht als Fördergegenstand.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

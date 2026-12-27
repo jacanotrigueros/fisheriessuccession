@@ -4,12 +4,17 @@
   "country": "PL",
   "region": "wielkopolskie",
   "officialName": "Wielkopolskie",
-  "published": "2026-12-05",
-  "summary": "Ta edycja nie zawiera zasobów rybackich ani akwakulturowych właściwych dla tego województwa. Poniżej znajdziesz zasoby krajowe i unijne.",
+  "published": "2026-12-27",
+  "summary": "Informator samorządowej jednostki edukacyjnej wymienia w Sierakowie kształcenie w zawodzie technik rybactwa śródlądowego.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Przegląd źródeł dotyczących tego województwa pozostaje do wykonania.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Dla tego zapisu przeczytano jeden informator o szkołach; strona szkoły odmówiła dostępu i pozostałe źródła nie zostały w pełni sprawdzone.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://cwrkdiz.poznan.pl/wp-content/uploads/2025/07/Informator2025_powiat_miedzychodzki.pdf"
+      }
+    ]
   },
   "metadata": {
     "language": "pl",
@@ -20,10 +25,57 @@
         "tool": "OTHER",
         "model": "Territorial catalogue",
         "promptVersion": "1.0.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27b",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "2.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "id": "wielkopolskie-sierakow-technik-rybactwa",
+      "name": "Technik rybactwa śródlądowego – Zespół Szkół w Sierakowie",
+      "kind": "TRAINING",
+      "status": "UNKNOWN",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Zespół Szkół w Sierakowie im. prof. Maksymiliana Siły Nowickiego",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Kształcenie w zawodzie technik rybactwa śródlądowego w technikum w Sierakowie, z internatem. Informator obejmuje rok szkolny 2025/2026.",
+      "whoCanUseIt": "Uczniowie wybierający technikum; szczegółowych warunków przyjęcia nie odczytano.",
+      "howToAccess": "Kontakt ze szkołą: ul. Wroniecka 25, 64-410 Sieraków, tel. 61 295 20 24. Przed wyborem trzeba potwierdzić, czy zawód jest objęty aktualnym naborem.",
+      "accessUrl": "https://cwrkdiz.poznan.pl/wp-content/uploads/2025/07/Informator2025_powiat_miedzychodzki.pdf",
+      "languages": ["pl"],
+      "calls": [],
+      "notes": "Nie odczytano oferty na późniejsze lata szkolne, dlatego stan naboru pozostaje nieznany. Wykształcenie nie daje zezwolenia ani prawa rybackiego.",
+      "sources": [
+        {
+          "url": "https://cwrkdiz.poznan.pl/wp-content/uploads/2025/07/Informator2025_powiat_miedzychodzki.pdf",
+          "title": "Informator zawodów, szkół branżowych, techników i internatów: powiat międzychodzki",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "na rok szkolny 2025/2026",
+            "Technik rybactwa",
+            "śródlądowego",
+            "Zespół Szkół w Sierakowie im. prof. Maksymiliana",
+            "ul. Wroniecka 25, 64-410 Sieraków",
+            "tel. 61 295 20 24",
+            "Internat Zespołu Szkół w Sierakowie"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ],
+      "generatorId": "claude-regions-2026-12-27b"
+    }
+  ],
   "news": [],
   "limitations": []
 }

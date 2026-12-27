@@ -6,7 +6,7 @@
     "region": "lubuskie"
   },
   "language": "pl",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": [
     "Województwo Lubuskie jest jednostką badawczą, a istnienie regionalnego instrumentu sukcesji w rybactwie wymaga weryfikacji."
   ],
@@ -45,6 +45,42 @@
       "date": "2026-12-05",
       "by": "RESEARCHER",
       "summary": "W tym wydaniu nie uwzględniono osobnej instrukcji ani naboru o zasięgu wojewódzkim. Trzy potwierdzone sprawy opisano na stronie krajowej."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Wyszukiwanie dla województwa z 27.12.2026; pozycje z kandydatem do sprawdzenia nie zostały oznaczone jako brak."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "27.12.2026: przeczytano materiał zpe.gov.pl o drogach do zawodu technik rybactwa śródlądowego."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "pl-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "Wyszukiwanie z 27.12.2026: hasła o województwie lubuskim, młodym rybaku i zakupie statku lub łodzi. Widziano tylko tytuły wyników (gov.pl, ELI i inne), stron nie czytano; nie znaleziono regionalnego wsparcia pierwszego zakupu jednostki.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pl-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "Wyszukiwanie z 27.12.2026: hasła o województwie lubuskim, obwodzie rybackim i przeniesieniu zezwoleń. Wśród wyników są konkursy Wód Polskich w Szczecinie na użytkowanie obwodów i rozporządzenie wojewody o obwodzie rybackim; nie były czytane. Widziano tylko tytuły wyników; nie znaleziono procedury przeniesienia uprawnień właściwej dla tego województwa.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pl-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "Wyszukiwanie z 27.12.2026: hasła o województwie lubuskim, akwakulturze, przejęciu gospodarstwa rybackiego i pozwoleniach. Widziano tylko tytuły wyników; nie znaleziono regionalnej procedury ani usługi przejęcia gospodarstwa.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pl-expected-4",
+      "status": "NOT_FOUND",
+      "reason": "Przeczytano materiał zpe.gov.pl o drogach do zawodu technik rybactwa śródlądowego. Opisuje ogólnokrajowe kwalifikacyjne kursy zawodowe i egzaminy; dane mapy szkół się nie załadowały. Nie odczytano oferty właściwej dla tego województwa.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

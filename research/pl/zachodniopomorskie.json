@@ -6,7 +6,7 @@
     "region": "zachodniopomorskie"
   },
   "language": "pl",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": [
     "Województwo Zachodniopomorskie jest jednostką badawczą, a istnienie regionalnego instrumentu sukcesji w rybactwie wymaga weryfikacji."
   ],
@@ -49,6 +49,16 @@
       "reason": "Wersja od 18.08.2026; dokument nieodczytany. Odszukać konkretne nabory dotyczące wejścia do sektora, gminy LSR i prawa.",
       "foundBy": "pl-zachodniopomorskie-entry",
       "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "pl-zachodniopomorskie-zut-ichtiologia",
+      "name": "Ichtiologia i akwakultura – studia I stopnia na ZUT w Szczecinie",
+      "url": "https://www.zut.edu.pl/fileadmin/pliki/informator/INFORMATOR_2027_2028_OFERTA_ZUT_resize.pdf",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Informator ZUT na rok 2027/2028 przeczytany w przeglądarce: studia I stopnia Ichtiologia i akwakultura.",
+      "checkedOn": "2026-12-27",
+      "resourceId": "zachodniopomorskie-zut-ichtiologia"
     }
   ],
   "log": [
@@ -66,6 +76,42 @@
       "date": "2026-12-05",
       "by": "RESEARCHER",
       "summary": "W tym wydaniu nie uwzględniono osobnej instrukcji ani naboru o zasięgu wojewódzkim. Trzy potwierdzone sprawy opisano na stronie krajowej."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Wyszukiwanie oczekiwanych instrumentów dla województwa zachodniopomorskie: brak regionalnych znalezisk dla punktów oznaczonych NOT_FOUND. Znalezisko dotyczące szkoleń przekazano osobno do sprawdzenia."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "27.12.2026: przeczytano informator ZUT na rok akademicki 2027/2028 i dodano studia Ichtiologia i akwakultura."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "pl-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026 wyszukano dla województwa zachodniopomorskie (hasła: młody rybak, pierwszy statek, lokalna grupa rybacka, nabór 2026). W wynikach nie znaleziono regionalnego instrumentu dotyczącego pierwszego zakupu statku przez młodego rybaka. W leadach województwa jest harmonogram Rybackiej LGD Pomorza Zachodniego, którego w tym przebiegu nie odczytano. Poza wskazanymi stronami widziano tylko wyniki wyszukiwania.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pl-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026 wyszukano dla województwa zachodniopomorskie (hasła: przeniesienie pozwolenia wodnoprawnego i licencji połowowej). W wynikach nie znaleziono regionalnego instrumentu dotyczącego przeniesienia uprawnień rybackich i zezwoleń. W leadach województwa jest harmonogram Rybackiej LGD Pomorza Zachodniego, którego w tym przebiegu nie odczytano. Poza wskazanymi stronami widziano tylko wyniki wyszukiwania.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pl-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026 wyszukano dla województwa zachodniopomorskie (hasła: przejęcie gospodarstwa rybackiego/stawowego, pozwolenia). W wynikach nie znaleziono regionalnego instrumentu dotyczącego przejęcia gospodarstwa akwakultury i pozwoleń. W leadach województwa jest harmonogram Rybackiej LGD Pomorza Zachodniego, którego w tym przebiegu nie odczytano. Poza wskazanymi stronami widziano tylko wyniki wyszukiwania.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pl-expected-4",
+      "status": "FOUND",
+      "leadId": "pl-zachodniopomorskie-zut-ichtiologia",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

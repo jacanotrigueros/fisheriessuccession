@@ -47,6 +47,13 @@
         "model": "claude-sonnet-5-6",
         "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27b",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "2.1.0"
       }
     ]
   },
@@ -241,6 +248,42 @@
           ]
         }
       ]
+    },
+    {
+      "id": "cz-registrace-zarizeni-akvakultury",
+      "name": "Schválení nebo registrace zařízení akvakultury (veterinární správa)",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Státní veterinární správa (krajské veterinární správy)",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Provozovatel zařízení akvakultury nebo skupiny zařízení musí požádat krajskou veterinární správu o schválení nebo registraci před zahájením činnosti. Správní poplatek je 200 Kč.",
+      "whoCanUseIt": "Provozovatelé zařízení akvakultury nebo skupiny zařízení akvakultury.",
+      "howToAccess": "Žádost se podává Státní veterinární správě přes klientský portál nebo datovou schránkou.",
+      "accessUrl": "https://portal.gov.cz/sluzby-vs/S11492",
+      "languages": ["cs"],
+      "calls": [],
+      "notes": "Stránka neříká, zda registrace přechází při převodu nebo dědění zařízení. Nástupce se má zeptat krajské veterinární správy.",
+      "sources": [
+        {
+          "url": "https://portal.gov.cz/sluzby-vs/S11492",
+          "title": "Žádost o schválení nebo registraci produkčního podniku akvakultury či rybochovného zařízení - gov.cz",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "žádost o schválení nebo registraci zařízení akvakultury nebo skupiny zařízení akvakultury krajské veterinární správě.",
+            "máte povinnost požádat krajskou veterinární správu o schválení nebo registraci.",
+            "před zahájením činnosti vašeho zařízení.",
+            "Správní poplatek ve výši 200 Kč"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ],
+      "generatorId": "claude-regions-2026-12-27b"
     }
   ],
   "news": [],

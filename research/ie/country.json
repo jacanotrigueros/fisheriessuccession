@@ -5,7 +5,7 @@
     "country": "IE"
   },
   "language": "en",
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-27",
   "context": [
     "Professional sea and inland capture fisheries and aquaculture. Vessel ownership, registration, licensing, capacity, aquaculture and foreshore consents must be checked separately.",
     "The 26 geographic counties are research locations within three NUTS 2 groups, not local authority or fisheries licensing boundaries. National procedures, sea areas, harbour jurisdictions and FLAG territories must be checked independently. Northern Ireland is outside this EU jurisdiction."
@@ -153,10 +153,11 @@
       "name": "Commercial Salmon Fishing Licences 2026 (Draft Net)",
       "url": "https://www.fisheriesireland.ie/news/notices/commercial-salmon-fishing-licences-2026-draft-net",
       "kind": "POLICY",
-      "status": "TO_CHECK",
-      "reason": "Official notice opened, dated 22 April 2026, statutory application deadline 30 April 2026 (closed). Professional draft-net route distinct from angling; next season not confirmed. The page contains inconsistent year wording; verify annual order and applicable districts. Rights unverified.",
+      "status": "ADMITTED",
+      "reason": "Read in a browser: notice of 22 April 2026 and the application form in S.I. No. 166 of 2026. The 2026 window is closed. Inland Fisheries Ireland permits non-commercial reproduction with the source named.",
       "foundBy": "ie-national-inland",
-      "checkedOn": "2026-11-30"
+      "checkedOn": "2026-12-27",
+      "resourceId": "ie-commercial-salmon-draft-net-licence"
     },
     {
       "id": "ie-young-fisher-neh",
@@ -245,6 +246,27 @@
       "status": "NOT_PUBLISHABLE",
       "reason": "Read: BIM trains new entrants and existing practitioners. Its terms of use allow links to the home page only.",
       "checkedOn": "2026-12-26"
+    },
+    {
+      "id": "ie-setu-fisheries-aquaculture",
+      "name": "Higher Diploma in Business in Fisheries and Aquaculture (SETU)",
+      "url": "https://www.setu.ie/courses/higher-diploma-in-business-in-fisheries-and-aquaculture",
+      "kind": "TRAINING",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Read: a one-year level 8 programme in Wexford developed with BIM. The site's terms prohibit copying or using its content without permission.",
+      "foundBy": "ie-national-vessel",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "id": "ie-aquaculture-template",
+      "name": "Aquaculture and Foreshore Licence Templates",
+      "url": "https://assets.gov.ie/static/documents/Aquaculture_Marine_Shellfish_Longlines_Template_-_May_2025.pdf",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Read in a browser: condition 7 of the May 2025 marine shellfish longline template restricts assignment. Department reuse notice, CC BY 4.0.",
+      "foundBy": "ie-national-aquaculture",
+      "checkedOn": "2026-12-27",
+      "resourceId": "ie-aquaculture-licence-assignment"
     }
   ],
   "expectedInstruments": [
@@ -308,6 +330,16 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Searched for succession support and training. BIM's pages were read; nothing was added because its terms allow links to the home page only."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE",
+      "summary": "Reviewed the SETU programme. Its terms do not permit republication of its editorial content in this directory."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Recorded the assignment condition of the Department's shellfish longline licence template and the commercial salmon draft net licence, both read in a browser."
     }
   ]
 }

@@ -4,12 +4,17 @@
   "country": "HR",
   "region": "splitsko-dalmatinska",
   "officialName": "Splitsko-dalmatinska županija",
-  "published": "2026-12-06",
-  "summary": "Za profesionalni ribolov i akvakulturu u Splitsko-dalmatinskoj županiji ovdje vrijede nacionalni resursi i resursi Europske unije. Resursi same županije još nisu dokumentirani.",
+  "published": "2026-12-27",
+  "summary": "Županija ima potporu za edukaciju u ribarstvu i akvakulturi; poziv iz 2026. je završen.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Provjera izvora same županije za ovaj imenik još nije završena.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Pročitana je jedna stranica županijskog poziva; priložene dokumente nismo pročitali.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.dalmacija.hr/natjecaji/natjecaj/javni-poziv-mjera-12-edukacija-i-strucno-osposobljavanje-u-ribarstvu-i-akvakulturi-mjera-13-jacanje-ljudskih-resursa-u-ribarstvu-i-akvakulturi"
+      }
+    ]
   },
   "metadata": {
     "language": "hr",
@@ -20,10 +25,63 @@
         "tool": "OTHER",
         "model": "Territorial catalogue",
         "promptVersion": "1.0.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27b",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "2.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "id": "splitsko-dalmatinska-edukacija-u-ribarstvu",
+      "name": "Potpora za edukaciju i ljudske resurse u ribarstvu i akvakulturi (Splitsko-dalmatinska županija)",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Splitsko-dalmatinska županija",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Županijski javni poziv za Mjeru 12. (edukacija i stručno osposobljavanje) i Mjeru 13. (jačanje ljudskih resursa) u ribarstvu i akvakulturi. Poziv iz 2026. je završen.",
+      "whoCanUseIt": "Stranica poziva ne navodi korisnike; uvjeti su u priloženim dokumentima, koje nismo pročitali.",
+      "howToAccess": "Prijave za 2026. trajale su od 1.9.2026. do 16.10.2026. Za idući poziv pratite natječaje županije.",
+      "accessUrl": "https://www.dalmacija.hr/natjecaji/natjecaj/javni-poziv-mjera-12-edukacija-i-strucno-osposobljavanje-u-ribarstvu-i-akvakulturi-mjera-13-jacanje-ljudskih-resursa-u-ribarstvu-i-akvakulturi",
+      "languages": ["hr"],
+      "calls": [
+        {
+          "id": "2026",
+          "name": "Javni poziv 2026. (Mjere 12. i 13.)",
+          "state": "CLOSED",
+          "opens": "2026-09-01",
+          "closes": "2026-10-16",
+          "sourceUrl": "https://www.dalmacija.hr/natjecaji/natjecaj/javni-poziv-mjera-12-edukacija-i-strucno-osposobljavanje-u-ribarstvu-i-akvakulturi-mjera-13-jacanje-ljudskih-resursa-u-ribarstvu-i-akvakulturi",
+          "consultedOn": "2026-12-27"
+        }
+      ],
+      "notes": "Potpora ne daje povlasticu ni dozvolu.",
+      "sources": [
+        {
+          "url": "https://www.dalmacija.hr/natjecaji/natjecaj/javni-poziv-mjera-12-edukacija-i-strucno-osposobljavanje-u-ribarstvu-i-akvakulturi-mjera-13-jacanje-ljudskih-resursa-u-ribarstvu-i-akvakulturi",
+          "title": "JAVNI POZIV - Mjera 12. Edukacija i stručno...",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "JAVNI POZIV - Mjera 12. Edukacija i stručno osposobljavanje u ribarstvu i akvakulturi",
+            "Mjera 13. Jačanje ljudskih resursa u ribarstvu i akvakulturi",
+            "Prijave traju od 1.9.2026. do 16.10.2026."
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ],
+      "generatorId": "claude-regions-2026-12-27b"
+    }
+  ],
   "news": [],
   "limitations": []
 }

@@ -6,7 +6,7 @@
     "region": "brussel"
   },
   "language": "nl",
-  "updatedOn": "2026-12-23",
+  "updatedOn": "2026-12-27",
   "context": [
     "Zeevisserij en aquacultuur zijn gewestelijke bevoegdheden in de gelezen teksten; de drie gewesten zijn de onderzoekseenheden."
   ],
@@ -40,6 +40,36 @@
       "date": "2026-12-23",
       "by": "CLAUDE",
       "summary": "Geografische structuur en zoekvragen voorbereid. Geen lokale bron gelezen."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Geen regel over de visvergunning bij overlijden gevonden voor Brussel; het Waalse onderdeel is niet van toepassing. De wijziging van houder van de milieuvergunning is genoteerd ter controle."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Algemene Brusselse regel over de overname van ingedeelde inrichtingen gelezen; geen verband met viskwekerijen gevonden."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "be-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "Gezocht op 27 december 2026 (Brussel/Bruxelles, beroepsvisserij, visvergunning, aquacultuur, vergunning, steun): geen Brusselse regel over een visvergunning bij overlijden van de eigenaar gevonden. Gelezen: de pagina van Leefmilieu Brussel over vissen (alleen hengelen). Overige resultaten (onder meer environnement.brussels, be.brussels, rvo.nl) alleen als titels gezien.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "be-expected-2",
+      "status": "NOT_FOUND",
+      "checkedOn": "2026-12-27",
+      "reason": "Gelezen: de pagina van Leefmilieu Brussel over het overnemen of stoppen van ingedeelde inrichtingen (bijgewerkt op 24 februari 2025). Die geeft de algemene regel voor de milieuvergunning (melding van de nieuwe houder, mede ondertekend door de vorige), maar noemt geen aquacultuur of viskwekerijen en zegt niet dat die zo'n vergunning nodig hebben. Bron: https://environnement.brussels/pro/services-et-demandes/permis-denvironnement/comment-reprendre-arreter-une-activite-ou-des-installations-classees"
+    },
+    {
+      "expectedId": "be-expected-3",
+      "status": "NOT_APPLICABLE",
+      "reason": "Dit onderdeel betreft Waalse regels en steun, die niet voor Brussel gelden. Op 27 december 2026 gelezen (eerste deel van het document): het visserij- en aquacultuurprogramma 2021-2027 in dit document is het Waalse programma, naast een afzonderlijk Vlaams programma. Bron: https://agriculture.wallonie.be/files/20182/170503/202206%20PwScP%202021-2027%20-RW-V2%20-%20approuv%C3%A9%20GW%207-7-22.pdf",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

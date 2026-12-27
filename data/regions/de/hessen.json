@@ -4,27 +4,64 @@
   "country": "DE",
   "region": "hessen",
   "officialName": "Hessen",
-  "published": "2026-12-05",
-  "summary": "Für die gewerbliche Fischerei und Aquakultur in Hessen gibt es hier die nachgewiesenen Angebote des Bundes und der EU. Eigene Einträge des Landes liegen noch nicht vor.",
+  "published": "2026-12-27",
+  "summary": "Für Hessen ist die gesetzliche Regel zur Übertragung oder Pacht von Fischereirechten erfasst.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Die Prüfung landeseigener Quellen für dieses Verzeichnis steht noch aus.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Geprüft wurde vor allem das Fischereigesetz. Die übrigen Angebote des Landes sind nur teilweise untersucht.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://rp-kassel.hessen.de/sites/rp-kassel.hessen.de/files/2023-05/hessisches_fischereigesetz_november_2022.pdf"
+      }
+    ]
   },
-  "metaDescription": "Bundesweite und europäische Informationen für die gewerbliche Fischerei und Aquakultur in Hessen, mit Links zu den amtlichen Quellen.",
+  "metaDescription": "Gesetzliche Regeln zu Fischereirechten in Hessen sowie Informationen des Bundes und der EU für Fischerei und Aquakultur.",
   "metadata": {
     "language": "de",
     "sourcePolicy": "PUBLIC_SOURCES_ONLY",
     "generatedBy": [
       {
-        "id": "catalogue",
-        "tool": "OTHER",
-        "model": "Territorial catalogue",
-        "promptVersion": "1.0.0"
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "1.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "id": "hessen-fischereirechte-uebertragung",
+      "generatorId": "claude-regions-2026-12-27",
+      "name": "Fischereirechte: Übertragung nach dem Hessischen Fischereigesetz",
+      "metaTitle": "Hessen: Übertragung von Fischereirechten",
+      "metaDescription": "Was das Hessische Fischereigesetz zur Übertragung von Fischereirechten in Hessen regelt, mit Wortlaut und Link zum Gesetzestext.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Land Hessen",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Ein selbstständiges Fischereirecht kann grundsätzlich nur ungeteilt vererbt oder durch Vertrag übertragen werden. Der Vertrag braucht die notarielle Beurkundung.",
+      "whoCanUseIt": "Wer in Hessen ein Fischereirecht übernimmt, erbt oder abgibt. Der Kauf oder das Erbe eines Betriebs überträgt damit keine Genehmigung oder Fangerlaubnis; diese sind gesondert zu prüfen.",
+      "howToAccess": "Den verlinkten Gesetzestext lesen und die aktuell geltende Fassung bei der zuständigen Fischereibehörde bestätigen.",
+      "accessUrl": "https://rp-kassel.hessen.de/sites/rp-kassel.hessen.de/files/2023-05/hessisches_fischereigesetz_november_2022.pdf",
+      "languages": ["de"],
+      "sources": [
+        {
+          "url": "https://rp-kassel.hessen.de/sites/rp-kassel.hessen.de/files/2023-05/hessisches_fischereigesetz_november_2022.pdf",
+          "title": "Hessisches Fischereigesetz (HFischG)",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Ein selbstständiges Fischereirecht kann nur ungeteilt vererbt oder durch Vertrag übertragen werden, es sei denn, die Übertragung erfolgt an den Eigentümer des belasteten Gewässergrundstücks. Der Vertrag bedarf der notariellen Beurkundung."
+          ]
+        }
+      ]
+    }
+  ],
   "news": [],
-  "limitations": []
+  "limitations": [],
+  "metaTitle": "Hessen: Fischerei und Nachfolge"
 }

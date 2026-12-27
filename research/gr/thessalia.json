@@ -6,7 +6,7 @@
     "region": "thessalia"
   },
   "language": "el",
-  "updatedOn": "2026-12-14",
+  "updatedOn": "2026-12-27",
   "context": ["Η έρευνα στην Θεσσαλία δεν έχει ακόμη τεκμηριώσει περιφερειακή αρμοδιότητα ή μεταβιβάσιμη επαγγελματική άδεια."],
   "portals": [],
   "openData": [],
@@ -37,6 +37,16 @@
       "foundBy": "gr-thessalia-capture",
       "checkedOn": "2026-12-14",
       "resourceId": "thessalia-entypa-metavivasis-alieftikou-skafous"
+    },
+    {
+      "id": "gr-thessalia-uth-ichthyology",
+      "name": "Department of Ichthyology and Aquatic Environment",
+      "url": "https://www.uth.gr/en/spoydes/proptychiakes/schools-departments/school-agricultural-sciences/department-ichthyology-and-aquatic-environment",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Η σελίδα του πανεπιστημίου περιγράφει σπουδές στους υδρόβιους πόρους, με υδατοκαλλιέργεια και αλιεία.",
+      "checkedOn": "2026-12-27",
+      "resourceId": "thessalia-tmima-ichthyologias-ydatinou-perivallontos"
     }
   ],
   "log": [
@@ -54,6 +64,42 @@
       "date": "2026-12-14",
       "by": "CLAUDE",
       "summary": "Οι σελίδες της Περιφέρειας ελέγχθηκαν και προστέθηκαν στην έκδοση."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Θεσσαλία: έγιναν αναζητήσεις ειδικά για την περιφέρεια στις 27.12.2026 και καταγράφηκαν οι απαντήσεις για τα αναμενόμενα μέσα."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "27.12.2026: Διαβάστηκαν σε πρόγραμμα περιήγησης σελίδες για τα ανοιχτά αναμενόμενα εργαλεία."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "gr-instrument-1",
+      "status": "NOT_FOUND",
+      "reason": "Αναζήτηση 27.12.2026: «Θεσσαλία πρώτη αγορά σκάφους ΠΑΛΥΘ 2026». Διαβάστηκε δελτίο τύπου της Περιφέρειας (19.5.2026) για τη Δράση 1.1.2: αφορά βελτιώσεις σε υπάρχοντα σκάφη (έως 15.9.2026), όχι πρώτη απόκτηση ή νέους αλιείς. Άλλη ενίσχυση πρώτης απόκτησης δεν εμφανίστηκε.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "gr-instrument-3",
+      "status": "NOT_FOUND",
+      "reason": "Αναζήτηση 27.12.2026: «Θεσσαλία υδατοκαλλιέργεια μεταβίβαση άδειας». Δεν εμφανίστηκε σελίδα της Περιφέρειας Θεσσαλίας για άδεια ή μεταβίβαση μονάδας υδατοκαλλιέργειας· μόνο εθνικές πράξεις και μέτρα. Εξετάστηκαν μόνο αποτελέσματα αναζήτησης.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "gr-instrument-2",
+      "status": "FOUND",
+      "leadId": "gr-thessalia-transfer-forms",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "gr-instrument-4",
+      "status": "FOUND",
+      "leadId": "gr-thessalia-uth-ichthyology",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

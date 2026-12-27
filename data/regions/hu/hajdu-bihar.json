@@ -4,12 +4,17 @@
   "country": "HU",
   "region": "hajdu-bihar",
   "officialName": "Hajdú-Bihar",
-  "published": "2026-12-23",
-  "summary": "Hajdú-Bihar területére még nem olvastunk külön forrást. Tekintse meg az országos információkat.",
+  "published": "2026-12-27",
+  "summary": "A Debreceni Egyetem halgazdálkodási szakember továbbképzést hirdet felsőfokú végzettségűeknek.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Erre a területre még nem végeztünk kutatást.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Egyetlen képzési oldalt olvastunk. A vármegye egyéb forrásait nem vizsgáltuk teljeskörűen.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://mek.unideb.hu/halgazdalkodasi-szakember-szakiranyu-tovabbkepzesi-szak"
+      }
+    ]
   },
   "metadata": {
     "language": "hu",
@@ -20,10 +25,58 @@
         "tool": "OTHER",
         "model": "Territorial catalogue",
         "promptVersion": "1.0.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27b",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "2.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "id": "hajdu-bihar-halgazdalkodasi-szakember-tovabbkepzes",
+      "name": "Halgazdálkodási szakember szakirányú továbbképzés (Debreceni Egyetem)",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Debreceni Egyetem Mezőgazdaság-, Élelmiszertudományi és Környezetgazdálkodási Kar",
+      "operatorType": "UNKNOWN",
+      "whatItOffers": "Háromféléves, levelező, költségtérítéses szakirányú továbbképzés Debrecenben; a meghirdetett időtartam 2027. február – 2028. június.",
+      "whoCanUseIt": "Felsőfokú végzettségűek a kar oldalán felsorolt képzési területekről.",
+      "howToAccess": "Online jelentkezés a kar oldalán; a meghirdetett határidő 2027. február. A képzés legalább 10 jelentkezővel indul.",
+      "accessUrl": "https://mek.unideb.hu/halgazdalkodasi-szakember-szakiranyu-tovabbkepzesi-szak",
+      "languages": ["hu"],
+      "calls": [],
+      "notes": "Felsőfokú végzettségre épülő képzés; halászati engedélyt nem ad.",
+      "sources": [
+        {
+          "url": "https://mek.unideb.hu/halgazdalkodasi-szakember-szakiranyu-tovabbkepzesi-szak",
+          "title": "Halgazdálkodási szakember szakirányú továbbképzési szak | Mezőgazdaság-, Élelmiszertudományi és Környezetgazdálkodási Kar",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Halgazdálkodási szakember szakirányú továbbképzési szak",
+            "2027. február – 2028. június (3 szemeszter)",
+            "Debrecen, Böszörményi út 138. H-4032",
+            "A képzés célja az ágazatban tevékenykedő szakemberek továbbképzése",
+            "költségtérítéses (261.000 Ft / félév)",
+            "Jelentkezés határideje:",
+            "2027. február",
+            "A képzést min. 10 fő jelentkezése esetén tudjuk indítani."
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ],
+      "generatorId": "claude-regions-2026-12-27b"
+    }
+  ],
   "news": [],
   "limitations": []
 }

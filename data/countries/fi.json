@@ -7,7 +7,7 @@
   "summary": "Täältä löydät, miten aloittava kalastaja saa tukea ja neuvoja, miten rekisteröidyt kaupalliseksi kalastajaksi, miten kalastusalus rekisteröidään, milloin yksityiselle vesialueelle voi saada kaupallisen kalastuksen luvan ja miten vesiviljelijä ilmoittautuu rekisteriin.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "5. joulukuuta 2026 luettiin neljä Suomi.fi-palvelukuvausta ja 14. joulukuuta 2026 merijakalatalous.fi-sivuston sivut aloittavan kalastajan tuista, kalastuksen investoinneista ja kalaleader-ryhmistä. 26. joulukuuta 2026 lisättiin yksi kalatalousalan tutkintokoulutus Opintopolusta; muuta koulutustarjontaa ei ole kartoitettu kattavasti. 27. joulukuuta 2026 lisättiin Finlexistä kalastuslain rekisteröitymissäännökset ja siirrettävän kiintiökäyttöoikeuden siirto. Alusten ja alueellisten lupien siirtoa uudelle omistajalle ei ole vielä dokumentoitu.",
+    "note": "5. joulukuuta 2026 luettiin neljä Suomi.fi-palvelukuvausta ja 14. joulukuuta 2026 merijakalatalous.fi-sivuston sivut aloittavan kalastajan tuista, kalastuksen investoinneista ja kalaleader-ryhmistä. 26. joulukuuta 2026 lisättiin yksi kalatalousalan tutkintokoulutus Opintopolusta; muuta koulutustarjontaa ei ole kartoitettu kattavasti. 27. joulukuuta 2026 lisättiin Finlexistä kalastuslain rekisteröitymissäännökset ja siirrettävän kiintiökäyttöoikeuden siirto. Alusten ja alueellisten lupien siirtoa uudelle omistajalle ei ole vielä dokumentoitu. 27. joulukuuta 2026 lisättiin myös ympäristönsuojelulain ilmoitus toiminnanharjoittajan vaihtumisesta.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
@@ -28,6 +28,10 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041684"
+      },
+      {
+        "method": "KNOWN_SOURCE",
+        "detail": "https://www.finlex.fi/fi/lainsaadanto/2014/527"
       }
     ]
   },
@@ -55,6 +59,13 @@
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-fi-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "2.1.0"
       }
     ]
   },
@@ -485,11 +496,48 @@
           ]
         }
       ]
+    },
+    {
+      "id": "fi-toiminnanharjoittajan-vaihtuminen",
+      "generatorId": "claude-fi-2026-12-27",
+      "name": "Ilmoitus ympäristönsuojelulain mukaisen toiminnanharjoittajan vaihtumisesta",
+      "metaTitle": "Kalankasvatuslaitoksen siirto: ilmoitus viranomaiselle",
+      "metaDescription": "Kun luvan-, ilmoituksenvaraisen tai rekisteröitävän toiminnan harjoittaja vaihtuu, uuden harjoittajan on ilmoitettava siitä valvontaviranomaiselle.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Lupa- ja valvontavirasto ja kunnan ympäristönsuojeluviranomainen",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Ympäristönsuojelulain ilmoitusvelvollisuus, joka koskee myös vesiviljelylaitosta silloin, kun sen toiminta on lain mukaan luvanvaraista, ilmoituksenvaraista tai rekisteröitävää.",
+      "whoCanUseIt": "Luvanvaraisen, ilmoituksenvaraisen tai rekisteröitävän toiminnan uusi harjoittaja.",
+      "howToAccess": "Ilmoita vaihtumisesta valvontaviranomaiselle. Luvanvaraisessa toiminnassa ilmoitus tehdään Lupa- ja valvontavirastolle, jos se myöntää ympäristöluvan, ja muutoin kunnan ympäristönsuojeluviranomaiselle.",
+      "accessUrl": "https://www.finlex.fi/fi/lainsaadanto/2014/527",
+      "languages": ["fi"],
+      "calls": [],
+      "notes": "Säännös on ilmoitusvelvollisuus. Se ei yksin osoita, että vesilupa, vesialueen käyttöoikeus tai muu lupa siirtyisi uudelle harjoittajalle. Soveltumista Ahvenanmaalle ei ole tässä tarkistettu.",
+      "sources": [
+        {
+          "url": "https://www.finlex.fi/fi/lainsaadanto/2014/527",
+          "title": "Ympäristönsuojelulaki 527/2014, Finlex",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Luvanvaraisen, ilmoituksenvaraisen ja rekisteröitävän toiminnan harjoittajan vaihtuessa uuden toiminnanharjoittajan on ilmoitettava vaihtumisesta valvontaviranomaiselle.",
+            "Luvanvaraista toimintaa koskeva ilmoitus on tehtävä Lupa- ja valvontavirastolle, jos ympäristöluvan myöntää Lupa- ja valvontavirasto, ja muutoin kunnan ympäristönsuojeluviranomaiselle."
+          ],
+          "locator": "170 §",
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ]
     }
   ],
   "news": [],
   "limitations": [
-    "Nämä palvelut eivät lähteidensä mukaan koske Ahvenanmaata. Ahvenanmaan omia lähteitä ei ole vielä luettu.",
+    "Valtakunnallisten palvelujen ja säädösten ei pidä olettaa koskevan Ahvenanmaata. Ahvenanmaan omista lähteistä on luettu vain osa.",
     "Kalastusaluksen tai kalastusluvan siirrosta uudelle omistajalle ei ole vielä dokumentoitu omaa palvelua."
   ],
   "metaTitle": "Suomi: kalastajan, aluksen ja vesiviljelyn rekisterit",

@@ -6,7 +6,7 @@
     "region": "talsu"
   },
   "language": "lv",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-27",
   "context": ["Teritorija ir ģeogrāfiska meklēšanas vienība. Iestādes kompetenci pārbauda avotos."],
   "portals": [],
   "openData": [],
@@ -32,12 +32,53 @@
       "kinds": ["POLICY", "TRAINING", "ADVICE"]
     }
   ],
-  "leads": [],
+  "leads": [
+    {
+      "id": "lead-lv-talsu-zkba-piekraste",
+      "name": "Ziemeļkurzemes biznesa asociācija EJZAF 7. kārta",
+      "url": "https://www.lad.gov.lv/lv/media/17564/download",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "reason": "Pārlūkā izlasīts 2026. gada kārtas paziņojums LAD vietnē.",
+      "checkedOn": "2026-12-27",
+      "resourceId": "lv-talsu-zkba-piekraste"
+    }
+  ],
   "log": [
     {
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Sagatavota ģeogrāfiskā struktūra un meklēšanas vaicājumi. Šīs teritorijas avoti nav lasīti."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Meklēts 27.12.2026. par kvotu nodošanu, atbalstu iesācējiem un konsultācijām pārņemšanā (Talsu novads). Atbalsts iesācējiem nav atzīmēts kā neatrasts: ir atrasts vietējās rīcības grupas EJZAF atbalsts, kas nodots pārbaudei."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "2026-12-27: pārlūkā izlasīts vietējās rīcības grupas EJZAF kārtas paziņojums; atbalsts jauniem piekrastes zivsaimniecības uzņēmumiem ierakstīts."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "lv-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026. meklēts “Talsu novads zvejas kvotu nodošana piekrastes zvejnieki konsultācijas pārņemšana Roja Mērsrags”. Redzēts: LAD faili, talsunovads.lv dokuments un likumi.lv akti. Šai teritorijai īpaša zvejas kvotu nodošanas kārtība netika atrasta. Rezultātos redzētie akti netika atvērti, tāpēc to saturs attiecībā uz tiesību vai limitu nodošanu nav pārbaudīts.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "lv-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026. meklēts “Talsu novads zvejas kvotu nodošana piekrastes zvejnieki konsultācijas pārņemšana Roja Mērsrags”. Redzēts: LAD faili, talsunovads.lv dokuments un likumi.lv akti. Netika atrastas konsultācijas vai tīkls, kas šajā teritorijā būtu īpaši domāts zvejas vai zivju audzēšanas uzņēmuma pārņēmējiem vai nodevējiem. Skatīti galvenokārt meklēšanas rezultāti, tāpēc tas neapliecina, ka šādas palīdzības nav.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "lv-expected-2",
+      "status": "FOUND",
+      "leadId": "lead-lv-talsu-zkba-piekraste",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

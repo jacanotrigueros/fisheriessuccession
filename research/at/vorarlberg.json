@@ -6,7 +6,7 @@
     "region": "vorarlberg"
   },
   "language": "de",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": ["Für Vorarlberg ist bislang kein gesondertes geprüftes Verfahren zur Übernahme eines Fischzuchtbetriebes nachgewiesen."],
   "portals": [],
   "openData": [],
@@ -57,6 +57,28 @@
       "reason": "Eigenes Anerkennungsverfahren für berufliche Qualifikationen gefunden, keine automatische Übertragung eines Patents. Seite zuletzt 08.02.2021 aktualisiert; Aktualität, konkrete Voraussetzungen und Nutzungsrechte beim EAP bestätigen.",
       "foundBy": "at-vorarlberg-inland",
       "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "at-vorarlberg-emfaf-m4",
+      "name": "EMFAF-Förderung Aquakultur (M4) in den Bundesländern",
+      "url": "https://www.bmluk.gv.at/themen/landwirtschaft/eu-fischereipolitik/emfaf-2021-2027/foerderinfo/uebersicht-stichtage.html",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "reason": "Stichtagsübersicht am 27.12.2026 gelesen: sie führt das Bundesland mit der Maßnahme M4 Aquakultur. Bundesweit einmal erfasst.",
+      "foundBy": "at-vorarlberg-support",
+      "checkedOn": "2026-12-27",
+      "resourceId": "at-emfaf-aquakultur-m4"
+    },
+    {
+      "id": "at-vorarlberg-facharbeiter",
+      "name": "Facharbeiterausbildung Fischereiwirtschaft",
+      "url": "https://www.baw.at/aus-und-weiterbildung/Facharbeiterinnen-und-Facharbeiter-der-Fischereiwirtschaft0/facharbeiterinnen-und-facharbeiter-der-fischereiwirtschaft-allgemein.html",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Zentrale Ausbildung des Bundesamts für Wasserwirtschaft für ganz Österreich, bundesweit einmal erfasst. Ein eigenes Angebot des Landes ist damit nicht belegt.",
+      "foundBy": "at-vorarlberg-inland",
+      "checkedOn": "2026-12-27",
+      "resourceId": "at-facharbeiter-fischereiwirtschaft"
     }
   ],
   "log": [
@@ -69,6 +91,42 @@
       "date": "2026-11-30",
       "by": "RESEARCHER",
       "summary": "Deutschsprachige Webrecherche mit Abruf der Originalseiten bzw. dokumentiertem Abruffehler. Förder- und Rechtskandidaten geprüft, aber keine Zulassung: echte Browserlesung, Nutzungsrechte und vollständige fachliche Prüfung bzw. Validierung stehen aus. Die drei vorbereiteten Suchrichtungen sind noch nicht erschöpfend bearbeitet; fehlende InstrumentChecks sind offen, nicht als Abwesenheit gewertet."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Erwartete Instrumente für Vorarlberg gesucht: keine Nachfolgeberatung und keine eigene Übertragungsregel gefunden; Förder- und Bildungsangebote sind zur Prüfung vorgemerkt."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Förderung und Ausbildung dem Bundeseintrag zugeordnet."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "at-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "Suche am 27.12.2026 für Vorarlberg nach Fischzucht Betriebsübernahme, Nachfolge, Beratung: Kein Dienst und keine Beratung eigens zur Übernahme einer Fischzucht gefunden. Gelesen: Bodenseefischereigesetz (gesetzefinden.at, Text teils gekürzt; nichts zur Übertragung oder Nachfolge von Patenten). Sonst nur Treffertitel.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "at-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "Suche am 27.12.2026 für Vorarlberg nach Übertragung von Aquakultur-, Wasserrechts- und Fischereibewilligungen: Keine eigene Landesregel zur Übertragung einer Aquakulturbewilligung gefunden. Gelesen: Bodenseefischereigesetz (gesetzefinden.at, Text teils gekürzt; nichts zur Übertragung oder Nachfolge von Patenten). Sonst nur Treffertitel. Das Bundesrecht (§ 22 WRG) steht in der Länderdatei.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "at-expected-3",
+      "status": "FOUND",
+      "leadId": "at-vorarlberg-emfaf-m4",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "at-expected-4",
+      "status": "FOUND",
+      "leadId": "at-vorarlberg-facharbeiter",
+      "checkedOn": "2026-12-27"
     }
   ]
 }
