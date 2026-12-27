@@ -6,7 +6,7 @@
     "region": "regiao-autonoma-da-madeira"
   },
   "language": "pt",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-26",
   "context": [
     "A pesquisa relativa a Região Autónoma da Madeira ainda não comprova a existência de apoio ou procedimento regional de sucessão."
   ],
@@ -27,6 +27,11 @@
       "id": "pt-regiao-autonoma-da-madeira-entry",
       "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
       "query": "Região Autónoma da Madeira apoio entrada jovem pescador formação aquicultura"
+    },
+    {
+      "id": "pt-madeira-training",
+      "query": "IPTL Madeira curso marinheiro pescador",
+      "kinds": ["TRAINING"]
     }
   ],
   "leads": [
@@ -49,6 +54,17 @@
       "reason": "A listagem oficial distingue esta compensação de custos da medida para jovens pescadores. Não documenta apoio de primeira instalação ou transmissão; rejeitada por falta de pertinência.",
       "foundBy": "pt-regiao-autonoma-da-madeira-entry",
       "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "pt-madeira-iptl-cursos-pescador-pista",
+      "name": "Cursos de Pescador e Marinheiro Pescador (IPTL, Madeira)",
+      "url": "https://iptl.pt/formacao_maritima/marinheiro-pescador/",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Páginas do IPTL e portaria lidas no navegador.",
+      "foundBy": "pt-madeira-training",
+      "checkedOn": "2026-12-26",
+      "resourceId": "pt-madeira-iptl-cursos-pescador"
     }
   ],
   "log": [
@@ -66,6 +82,11 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "As pistas do levantamento regional ficam por confirmar; nenhuma ficha própria foi admitida."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Formação: acrescentados os cursos de pescador do IPTL."
     }
   ]
 }
