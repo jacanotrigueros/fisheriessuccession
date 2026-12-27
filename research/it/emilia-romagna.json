@@ -82,19 +82,30 @@
       "date": "2026-12-27",
       "by": "CLAUDE (Claude Code)",
       "summary": "Strumenti attesi controllati con ricerche mirate sulla regione; quelli per cui è emerso qualcosa restano senza risposta e sono segnalati a parte."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Primo peschereccio: risposto con la scheda regionale già pubblicata."
     }
   ],
   "instrumentChecks": [
     {
-      "expectedId": "it-vessel-transfer",
-      "status": "NOT_FOUND",
-      "reason": "Ricerca del 27 dicembre 2026. Cercati «cambio armatore licenza di pesca», «subentro voltura»: nei risultati (bur ed agricoltura.regione.emilia-romagna.it) sono emersi trasferimenti di concessioni per acquacoltura, ma nessuna procedura regionale per il cambio di titolare di un peschereccio o di una licenza di pesca marittima.",
-      "checkedOn": "2026-12-27"
-    },
-    {
       "expectedId": "it-entry-guidance",
       "status": "NOT_FOUND",
       "reason": "Ricerca del 27 dicembre 2026. Cercati corsi per pescatori professionali e nuovi operatori (anche GALPA Costa dell'Emilia-Romagna): visti solo risultati di ricerca; il prospetto GALPA aperto non era leggibile. Nessun corso o servizio di ingresso identificato.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-first-vessel",
+      "status": "FOUND",
+      "leadId": "it-emilia-romagna-first-vessel-2025",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-vessel-transfer",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026. Cercati «cambio armatore licenza di pesca», «subentro voltura»: nei risultati (bur ed agricoltura.regione.emilia-romagna.it) sono emersi trasferimenti di concessioni per acquacoltura, ma nessuna procedura regionale per il cambio di titolare di un peschereccio o di una licenza di pesca marittima.",
       "checkedOn": "2026-12-27"
     }
   ]
