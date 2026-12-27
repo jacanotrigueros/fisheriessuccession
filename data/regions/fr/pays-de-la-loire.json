@@ -41,7 +41,7 @@
       "id": "pays-de-la-loire-loire-atlantique-schema-cultures-marines",
       "name": "Loire-Atlantique : reprise et attribution des concessions de cultures marines",
       "metaTitle": "Loire-Atlantique : concessions",
-      "metaDescription": "Le schéma des structures fixe les durées des autorisations et l’ordre de priorité, dont la reprise d’une exploitation.",
+      "metaDescription": "Cultures marines en Loire-Atlantique : concessions de 35 ans au plus, plus courtes dans plusieurs cas, et ordre de priorité entre demandes.",
       "kind": "POLICY",
       "status": "ACTIVE",
       "scope": {
@@ -49,7 +49,7 @@
       },
       "operator": "Préfecture de Loire-Atlantique",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Le schéma des structures fixe le régime des autorisations de cultures marines : durée de 35 ans au plus, 5 ans pour une première installation sauf exception, et ordre de priorité en cas de demandes concurrentes. Le concessionnaire sortant passe d’abord, sauf avis contraire de la commission ; viennent ensuite la transmission familiale puis la reprise complète d’une exploitation. Une concession ne se transmet pas automatiquement avec l’entreprise.",
+      "whatItOffers": "Le schéma des structures fixe le régime des autorisations de cultures marines : 35 ans au plus ; 5 ans pour une première installation, sauf si la dimension minimale de référence est atteinte dès l’installation ; 10 ans pour la demande d’une société ; pour une personne physique, la durée qui la sépare de ses 65 ans, et 5 ans au plus au-delà de cet âge. En cas de concurrence, le concessionnaire sortant passe d’abord, sauf proposition contraire de la commission des cultures marines ; viennent ensuite la réattribution d’une parcelle échue ou la transmission familiale, puis la reprise complète d’une exploitation. Une exploitation qui dépasse la dimension maximale de référence n’obtient une nouvelle concession que s’il n’y a pas d’autres demandeurs. Une concession ne se transmet pas automatiquement avec l’entreprise.",
       "whoCanUseIt": "Candidats à une concession en Loire-Atlantique qui remplissent les conditions de capacité professionnelle prévues par le code rural. La priorité ne garantit pas l’attribution.",
       "howToAccess": "Lire le schéma et demander à la direction départementale des territoires et de la mer la version en vigueur avant de déposer une demande.",
       "accessUrl": "https://www.loire-atlantique.gouv.fr/contenu/telechargement/46357/304240/file/Sch%C3%A9ma+des+structures+et+ses+annexes.pdf",
@@ -66,7 +66,12 @@
             "A 5 ans dans le cadre d’une première installation, sauf si la dimension minimale de référence est atteinte dès l’installation.",
             "Priorité est donnée au concessionnaire sortant sauf proposition contraire de la commission des cultures marines",
             "transmission d’une parcelle au bénéficiaire issu du cadre familial du précédent détenteur",
-            "Demande de reprise complète d’une exploitation, afin de préserver son intégrité économique et d’éviter le démembrement."
+            "Demande de reprise complète d’une exploitation, afin de préserver son intégrité économique et d’éviter le démembrement.",
+            "A 10 ans dans le cadre d’une demande formulée par une société.",
+            "A la durée séparant la demande d’une personne physique de la date d’anniversaire des 65 ans du demandeur.",
+            "A 5 ans maximum si le concessionnaire est âgé de plus de 65 ans.",
+            "Une nouvelle concession n’est accordée à un concessionnaire dont l’exploitation dépasse la dimension maximale de référence que s’il n’y a pas d’autres demandeurs.",
+            "Demande de ré-attribution d’une parcelle échue ou de transmission d’une parcelle"
           ],
           "verification": {
             "checkedOn": "2026-12-27",
