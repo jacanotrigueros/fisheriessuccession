@@ -6,7 +6,7 @@
     "region": "etela-savo"
   },
   "language": "fi",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": ["Alue on maantieteellinen hakuyksikkö. Viranomaisen toimivalta ja ammatillinen käyttö on tarkistettava lähteistä."],
   "portals": [],
   "openData": [],
@@ -42,6 +42,45 @@
       "reason": "Säännöt nimeävät Etelä-Savon; tarkista konkreettinen palvelu ja hakuehdot.",
       "foundBy": "fi-etela-savo-support",
       "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "fi-register-vessel",
+      "name": "Kaupalliseen kalastukseen käytettävän aluksen rekisteröinti",
+      "url": "https://www.suomi.fi/palvelut/kaupalliseen-kalastukseen-kaytettavan-aluksen-rekisterointi-elinvoimakeskus/1b1bae14-579e-4131-a0c3-040d5f62a44c",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Suomi.fi-palvelukuvaus tarkistettu: rekisteröintivelvollisuus, alusluokat, lomake ja rekisteristä poistaminen. Palvelukuvaukset ovat CC0-lisenssillä.",
+      "checkedOn": "2026-12-05",
+      "resourceId": "fi-kalastusaluksen-rekisterointi"
+    },
+    {
+      "id": "fi-environment-operator",
+      "name": "Ympäristönsuojelulaki 527/2014, 170 §",
+      "url": "https://www.finlex.fi/fi/lainsaadanto/2014/527",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Finlexin ajantasainen 170 § luettu selaimessa 27.12.2026. Kirjattu vain ilmoitusvelvollisuus; se ei osoita muiden lupien siirtymistä.",
+      "checkedOn": "2026-12-27",
+      "resourceId": "fi-toiminnanharjoittajan-vaihtuminen"
+    },
+    {
+      "id": "fi-first-vessel",
+      "name": "Kaupallinen kalastus – EMKVR",
+      "url": "https://merijakalatalous.fi/emkvr/tuen-hakeminen/mihin-voin-saada-tukea/kaupallinen-kalastus/",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "checkedOn": "2026-12-14",
+      "resourceId": "fi-ensialuksen-hankinnan-tuki"
+    },
+    {
+      "id": "fi-inland-permit",
+      "name": "Alueellinen lupa kaupallisen kalastuksen harjoittamiseen",
+      "url": "https://www.suomi.fi/palvelut/alueellinen-lupa-kaupallisen-kalastuksen-harjoittamiseen-elinvoimakeskus/5d69a9bd-ddd4-4c8f-8f83-000deb172b6b",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Suomi.fi-palvelukuvaus tarkistettu: luvan enimmäiskesto, myöntämisen edellytys ja hakutapa. Palvelukuvaukset ovat CC0-lisenssillä.",
+      "checkedOn": "2026-12-05",
+      "resourceId": "fi-alueellinen-kaupallisen-kalastuksen-lupa"
     }
   ],
   "log": [
@@ -54,6 +93,37 @@
       "date": "2026-11-30",
       "by": "RESEARCHER",
       "summary": "Paikallinen tai jaettu kalatalousryhmän lähde löydetty; ei vahvistettua kattavuutta, hakua tai käyttöoikeutta eikä hyväksyttyä resurssia."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Odotetut välineet vastattiin valtakunnallisilla lähteillä; alueen omia lähteitä ei luettu tässä."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "fi-expected-1",
+      "status": "FOUND",
+      "leadId": "fi-register-vessel",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fi-expected-2",
+      "status": "FOUND",
+      "leadId": "fi-environment-operator",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fi-expected-3",
+      "status": "FOUND",
+      "leadId": "fi-first-vessel",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fi-expected-4",
+      "status": "FOUND",
+      "leadId": "fi-inland-permit",
+      "checkedOn": "2026-12-27"
     }
   ]
 }
