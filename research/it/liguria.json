@@ -62,9 +62,26 @@
       "date": "2026-12-27",
       "by": "CLAUDE (Claude Code)",
       "summary": "Strumenti attesi controllati con ricerche mirate sulla regione; quelli per cui è emerso qualcosa restano senza risposta e sono segnalati a parte."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Letta la manifestazione di interesse del GAL FISH Liguria; nessun corso aperto identificato."
     }
   ],
   "instrumentChecks": [
+    {
+      "expectedId": "it-aquaculture-succession",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026. Cercati «subentro», «subingresso», «voltura» per maricoltura: nei risultati di ricerca (stampa, camere di commercio, normativa) nessuna procedura regionale ligure di subentro identificata.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-entry-guidance",
+      "status": "NOT_FOUND",
+      "reason": "Letto l’avviso del GAL FISH Liguria: cerca fornitori per futuri percorsi formativi per nuovi operatori; non è un corso aperto a chi vuole entrare.",
+      "checkedOn": "2026-12-27"
+    },
     {
       "expectedId": "it-first-vessel",
       "status": "NOT_FOUND",
@@ -75,12 +92,6 @@
       "expectedId": "it-vessel-transfer",
       "status": "NOT_FOUND",
       "reason": "Ricerca del 27 dicembre 2026. Cercati «cambio armatore», «licenza di pesca», «trasferimento»: nei risultati di ricerca nessuna procedura regionale ligure.",
-      "checkedOn": "2026-12-27"
-    },
-    {
-      "expectedId": "it-aquaculture-succession",
-      "status": "NOT_FOUND",
-      "reason": "Ricerca del 27 dicembre 2026. Cercati «subentro», «subingresso», «voltura» per maricoltura: nei risultati di ricerca (stampa, camere di commercio, normativa) nessuna procedura regionale ligure di subentro identificata.",
       "checkedOn": "2026-12-27"
     }
   ]

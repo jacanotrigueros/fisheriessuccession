@@ -40,6 +40,26 @@
       "reason": "La pagina elenca RT-P01 per rilascio licenza professionale e RT-P02 per rinnovo annuale. Le note legali del sito richiedono autorizzazione alla riproduzione e riservano l'uso personale; non pubblicare citazioni senza permesso. Verificare la normativa vigente.",
       "foundBy": "it-toscana-vessel",
       "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "it-toscana-azione-6-peschereccio",
+      "name": "Disposizioni attuative OS 1.1, azione 6: giovani pescatori e acquisto di un peschereccio",
+      "url": "https://www.regione.toscana.it/feampa-2021-2027/documenti-di-attuazione",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Le note legali vietano la riproduzione senza autorizzazione.",
+      "foundBy": "it-toscana-vessel",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "id": "it-toscana-percorsi-formativi",
+      "name": "Percorsi formativi nel settore acquacoltura e pesca (FSE+)",
+      "url": "https://www.regione.toscana.it/it/-/finanziamenti-per-percorsi-formativi-nel-settore-acquacoltura-e-pesca",
+      "kind": "TRAINING",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Le note legali vietano la riproduzione senza autorizzazione.",
+      "foundBy": "it-toscana-training",
+      "checkedOn": "2026-12-27"
     }
   ],
   "log": [
@@ -62,19 +82,43 @@
       "date": "2026-12-27",
       "by": "CLAUDE (Claude Code)",
       "summary": "Strumenti attesi controllati con ricerche mirate sulla regione; quelli per cui è emerso qualcosa restano senza risposta e sono segnalati a parte."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Letti l’elenco dei documenti di attuazione e le note legali; non pubblicabile."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Letti la pagina del bando formativo e le note legali; non pubblicabile."
     }
   ],
   "instrumentChecks": [
     {
-      "expectedId": "it-vessel-transfer",
-      "status": "NOT_FOUND",
-      "reason": "Ricerca del 27 dicembre 2026. Cercato «licenza pesca professionale trasferimento Toscana»: solo risultati di ricerca (normativa, modulistica); nessuna procedura di trasferimento di barca o licenza identificata.",
-      "checkedOn": "2026-12-27"
-    },
-    {
       "expectedId": "it-aquaculture-succession",
       "status": "NOT_FOUND",
       "reason": "Ricerca del 27 dicembre 2026. Cercati «subentro», «voltura» per acquacoltura: solo risultati di ricerca; nessuna procedura regionale di subentro identificata.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-entry-guidance",
+      "status": "NOT_PUBLISHABLE",
+      "leadId": "it-toscana-percorsi-formativi",
+      "reason": "La Regione ha finanziato percorsi di qualifica in pesca e acquacoltura per persone disoccupate o inattive, ma vieta la riproduzione dei contenuti.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-first-vessel",
+      "status": "NOT_PUBLISHABLE",
+      "leadId": "it-toscana-azione-6-peschereccio",
+      "reason": "La Regione pubblica disposizioni per il sostegno ai giovani pescatori nell’acquisto di un peschereccio, ma vieta la riproduzione dei contenuti.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-vessel-transfer",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026. Cercato «licenza pesca professionale trasferimento Toscana»: solo risultati di ricerca (normativa, modulistica); nessuna procedura di trasferimento di barca o licenza identificata.",
       "checkedOn": "2026-12-27"
     }
   ]

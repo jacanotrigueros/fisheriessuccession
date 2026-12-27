@@ -33,13 +33,13 @@
   "leads": [
     {
       "id": "it-calabria-young-fishers-2026",
-      "name": "Sostegno ai giovani pescatori per favorire il ricambio generazionale — annualità 2026",
+      "name": "Bando FEAMPA 2026 per giovani pescatori (OS 1.1, azione 7)",
       "url": "https://www.regione.calabria.it/pn-feampa-2021-2027-bando-di-attuazione-obiettivo-specifico-1-1-azione-7-azioni-di-sostegno-ai-giovani-pescatori-di-eta-compresa-tra-i-18-ed-i-40-anni-per-favorire-il-ricambio/",
       "kind": "FINANCIAL_SUPPORT",
-      "status": "TO_CHECK",
-      "reason": "Decreto 12455 del 15 luglio 2026; finestra indicata dal 27 luglio al 28 settembre 2026, domanda tramite piattaforma regionale. Destinato a giovani pescatori di 18-40 anni. Le note legali limitano l'uso e ammettono citazioni per cronaca o recensione: applicabilità al repertorio non stabilita. Verificare decreto, proroghe e autorizzazione.",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Le note legali consentono citazioni solo a titolo di cronaca o recensione.",
       "foundBy": "it-calabria-vessel",
-      "checkedOn": "2026-11-30"
+      "checkedOn": "2026-12-27"
     }
   ],
   "log": [
@@ -62,15 +62,14 @@
       "date": "2026-12-27",
       "by": "CLAUDE (Claude Code)",
       "summary": "Ricerca su primo peschereccio, subentro e formazione; il bando giovani pescatori 2026 è segnalato come candidato e non è stato risposto."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Letti la pagina del bando e le note legali; non pubblicabile."
     }
   ],
   "instrumentChecks": [
-    {
-      "expectedId": "it-vessel-transfer",
-      "status": "NOT_FOUND",
-      "reason": "Ricerca del 27 dicembre 2026: «Calabria subentro voltura concessione acquacoltura licenza pesca professionale trasferimento Regione Calabria». I risultati mostravano proposte e testi di legge del Consiglio regionale e decreti della Regione Calabria, identificati solo da numero o titolo e non aperti; nessuna procedura di cambio titolare della licenza di pesca riconoscibile.",
-      "checkedOn": "2026-12-27"
-    },
     {
       "expectedId": "it-aquaculture-succession",
       "status": "NOT_FOUND",
@@ -81,6 +80,19 @@
       "expectedId": "it-entry-guidance",
       "status": "NOT_FOUND",
       "reason": "Ricerca del 27 dicembre 2026: «Calabria corso formazione pescatori professionali acquacoltura consulenza giovani Regione Calabria». I risultati mostravano bandi FEAMP della misura 5.69 e altre misure, avvisi di apprendistato e decreti non aperti; dai titoli nessun corso o consulenza calabrese per entrare nella pesca professionale o nell'acquacoltura.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-first-vessel",
+      "status": "NOT_PUBLISHABLE",
+      "leadId": "it-calabria-young-fishers-2026",
+      "reason": "La Regione ha approvato un bando per giovani pescatori, con domande chiuse il 28 settembre 2026, ma le note legali non permettono di riprenderlo qui.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-vessel-transfer",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026: «Calabria subentro voltura concessione acquacoltura licenza pesca professionale trasferimento Regione Calabria». I risultati mostravano proposte e testi di legge del Consiglio regionale e decreti della Regione Calabria, identificati solo da numero o titolo e non aperti; nessuna procedura di cambio titolare della licenza di pesca riconoscibile.",
       "checkedOn": "2026-12-27"
     }
   ]

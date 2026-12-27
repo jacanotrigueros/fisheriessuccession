@@ -67,9 +67,26 @@
       "date": "2026-12-27",
       "by": "CLAUDE (Claude Code)",
       "summary": "Ricerca su primo peschereccio, subentro e formazione; i corsi Pesca InForma sono segnalati come candidati e non sono stati risposti."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Cercati corsi e consulenza per l’ingresso; nessuna offerta identificata."
     }
   ],
   "instrumentChecks": [
+    {
+      "expectedId": "it-aquaculture-succession",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026: «Regione Campania subentro concessione acquacoltura voltura autorizzazione impianto pesca licenza trasferimento». Le procedure di subingresso nei risultati erano di altre regioni; per la Campania solo l'atlante ISPRA e una norma del 2014 non aperta. Nessuna regola campana di subentro in impianti di acquacoltura vista.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-entry-guidance",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026 su corsi per pescatori professionali e nuovi operatori in Campania: nessun corso o servizio di ingresso identificato nei risultati.",
+      "checkedOn": "2026-12-27"
+    },
     {
       "expectedId": "it-first-vessel",
       "status": "NOT_FOUND",
@@ -80,12 +97,6 @@
       "expectedId": "it-vessel-transfer",
       "status": "NOT_FOUND",
       "reason": "Ricerca del 27 dicembre 2026: «Regione Campania subentro concessione acquacoltura voltura autorizzazione impianto pesca licenza trasferimento». I risultati mostravano soprattutto atti dell'Emilia-Romagna e del Friuli-Venezia Giulia, l'atlante ISPRA delle zone per l'acquacoltura in Campania e una norma regionale del 2014 non aperta; nessuna procedura campana di cambio titolare della licenza vista.",
-      "checkedOn": "2026-12-27"
-    },
-    {
-      "expectedId": "it-aquaculture-succession",
-      "status": "NOT_FOUND",
-      "reason": "Ricerca del 27 dicembre 2026: «Regione Campania subentro concessione acquacoltura voltura autorizzazione impianto pesca licenza trasferimento». Le procedure di subingresso nei risultati erano di altre regioni; per la Campania solo l'atlante ISPRA e una norma del 2014 non aperta. Nessuna regola campana di subentro in impianti di acquacoltura vista.",
       "checkedOn": "2026-12-27"
     }
   ]

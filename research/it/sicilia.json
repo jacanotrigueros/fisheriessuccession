@@ -62,9 +62,26 @@
       "date": "2026-12-27",
       "by": "CLAUDE (Claude Code)",
       "summary": "Strumenti attesi controllati con ricerche mirate sulla regione; quelli per cui è emerso qualcosa restano senza risposta e sono segnalati a parte."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Letta la notizia del GAL Pesca Trapanese sui corsi; non riguarda l’ingresso nel settore."
     }
   ],
   "instrumentChecks": [
+    {
+      "expectedId": "it-aquaculture-succession",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026. Cercati «subentro», «voltura» di concessioni demaniali per acquacoltura: solo risultati di ricerca; nessuna procedura di subentro identificata.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-entry-guidance",
+      "status": "NOT_FOUND",
+      "reason": "Letti i corsi gratuiti del GAL Pesca Trapanese, avviati a gennaio 2026: si rivolgono ai pescatori dell’area per nuove competenze, non a chi vuole entrare nel settore.",
+      "checkedOn": "2026-12-27"
+    },
     {
       "expectedId": "it-first-vessel",
       "status": "NOT_FOUND",
@@ -75,12 +92,6 @@
       "expectedId": "it-vessel-transfer",
       "status": "NOT_FOUND",
       "reason": "Ricerca del 27 dicembre 2026. Cercato «trasferimento licenza di pesca»: nei risultati di ricerca (regione.sicilia.it) nessuna procedura regionale.",
-      "checkedOn": "2026-12-27"
-    },
-    {
-      "expectedId": "it-aquaculture-succession",
-      "status": "NOT_FOUND",
-      "reason": "Ricerca del 27 dicembre 2026. Cercati «subentro», «voltura» di concessioni demaniali per acquacoltura: solo risultati di ricerca; nessuna procedura di subentro identificata.",
       "checkedOn": "2026-12-27"
     }
   ]

@@ -40,6 +40,16 @@
       "reason": "La pagina distingue la competenza legislativa provinciale e rinvia alla LP 3/2023 e al regolamento 26 del 21 settembre 2026. Non prova un'attività professionale o concessioni trasferibili; verificare testo vigente, applicabilità professionale e diritti del sottodominio.",
       "foundBy": "it-provincia-autonoma-bolzano-alto-adige-aqua",
       "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "it-bolzano-leitfaden-fischzucht",
+      "name": "Bäuerliche Fischzucht als Erwerbsmöglichkeit (Südtiroler Bauernbund)",
+      "url": "https://www.sbb.it/public/fileadmin/user_upload/Innovation/Hauptseite_Innovation/INNOFischzucht/08_Leitfaden-Genehmigung_und_Planung_final_min2_compressed-komprimiert.pdf",
+      "kind": "ADVICE",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Nessun permesso di riuso trovato sul sito dell’editore.",
+      "foundBy": "it-provincia-autonoma-bolzano-alto-adige-aqua",
+      "checkedOn": "2026-12-27"
     }
   ],
   "log": [
@@ -62,9 +72,27 @@
       "date": "2026-12-27",
       "by": "CLAUDE (Claude Code)",
       "summary": "Strumenti attesi controllati con ricerche mirate sulla regione; quelli per cui è emerso qualcosa restano senza risposta e sono segnalati a parte."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Aperti la guida e l’impressum dell’editore; non pubblicabile."
     }
   ],
   "instrumentChecks": [
+    {
+      "expectedId": "it-aquaculture-succession",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026. Cercati «subentro concessione», «Übernahme»: letta la guida alla piscicoltura del Südtiroler Bauernbund (2019), che descrive il rilascio di nuove concessioni d'acqua ma non il subentro o il trasferimento.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-entry-guidance",
+      "status": "NOT_PUBLISHABLE",
+      "leadId": "it-bolzano-leitfaden-fischzucht",
+      "reason": "L’unione agricoltori pubblica una guida per avviare una troticoltura, ma non è stato trovato un permesso di riuso.",
+      "checkedOn": "2026-12-27"
+    },
     {
       "expectedId": "it-first-vessel",
       "status": "NOT_FOUND",
@@ -75,12 +103,6 @@
       "expectedId": "it-vessel-transfer",
       "status": "NOT_FOUND",
       "reason": "Ricerca del 27 dicembre 2026. Cercati «Berufsfischerei Lizenz Übertragung», «trasferimento licenza»: nei risultati di ricerca nessuna procedura provinciale per barche o licenze di pesca professionale.",
-      "checkedOn": "2026-12-27"
-    },
-    {
-      "expectedId": "it-aquaculture-succession",
-      "status": "NOT_FOUND",
-      "reason": "Ricerca del 27 dicembre 2026. Cercati «subentro concessione», «Übernahme»: letta la guida alla piscicoltura del Südtiroler Bauernbund (2019), che descrive il rilascio di nuove concessioni d'acqua ma non il subentro o il trasferimento.",
       "checkedOn": "2026-12-27"
     }
   ]

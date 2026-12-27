@@ -62,9 +62,26 @@
       "date": "2026-12-27",
       "by": "CLAUDE (Claude Code)",
       "summary": "Strumenti attesi controllati con ricerche mirate sulla regione; quelli per cui è emerso qualcosa restano senza risposta e sono segnalati a parte."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Cercati corsi per nuovi pescatori; nessuna offerta ufficiale identificata."
     }
   ],
   "instrumentChecks": [
+    {
+      "expectedId": "it-aquaculture-succession",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026. Cercati «subentro», «subingresso», «voltura» di concessioni e compendi ittici: solo risultati di ricerca; nessuna procedura di subentro letta o identificata.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-entry-guidance",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026: nei risultati solo notizie di stampa su un’intesa formativa a Golfo Aranci; nessun corso o servizio ufficiale di ingresso identificato.",
+      "checkedOn": "2026-12-27"
+    },
     {
       "expectedId": "it-first-vessel",
       "status": "NOT_FOUND",
@@ -75,12 +92,6 @@
       "expectedId": "it-vessel-transfer",
       "status": "NOT_FOUND",
       "reason": "Ricerca del 27 dicembre 2026. Cercato «trasferimento licenza di pesca»: lette le schede SUS 605 e 606 sulle acque interne (comunicazione di esercizio della pesca), che non trattano trasferimenti di barche o licenze.",
-      "checkedOn": "2026-12-27"
-    },
-    {
-      "expectedId": "it-aquaculture-succession",
-      "status": "NOT_FOUND",
-      "reason": "Ricerca del 27 dicembre 2026. Cercati «subentro», «subingresso», «voltura» di concessioni e compendi ittici: solo risultati di ricerca; nessuna procedura di subentro letta o identificata.",
       "checkedOn": "2026-12-27"
     }
   ]

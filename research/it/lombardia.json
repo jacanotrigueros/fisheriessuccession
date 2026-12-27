@@ -40,6 +40,16 @@
       "reason": "La pagina regionale distingue la licenza professionale A, decennale, rilasciata dalla Regione o dalla Provincia di Sondrio, con corso ed esame di idoneità. Verificare normativa vigente, modalità di domanda e condizioni di riutilizzo del sito principale. La pesca dilettantistica è esclusa.",
       "foundBy": "it-lombardia-vessel",
       "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "it-lombardia-corso-aspiranti",
+      "name": "Corso di formazione per aspiranti pescatori di professione",
+      "url": "https://www.regione.lombardia.it/agricoltura/avv-corso-formazione-aspiranti-pescatori-di-professione",
+      "kind": "TRAINING",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Sito con tutti i diritti riservati, senza permesso di riuso.",
+      "foundBy": "it-lombardia-training",
+      "checkedOn": "2026-12-27"
     }
   ],
   "log": [
@@ -62,9 +72,27 @@
       "date": "2026-12-27",
       "by": "CLAUDE (Claude Code)",
       "summary": "Strumenti attesi controllati con ricerche mirate sulla regione; quelli per cui è emerso qualcosa restano senza risposta e sono segnalati a parte."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Letta la pagina del corso 2026; non pubblicabile."
     }
   ],
   "instrumentChecks": [
+    {
+      "expectedId": "it-aquaculture-succession",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026. Cercati «voltura», «subentro» di impianti ittici e derivazioni per piscicoltura: solo risultati di ricerca; nessuna procedura regionale di subentro identificata.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-entry-guidance",
+      "status": "NOT_PUBLISHABLE",
+      "leadId": "it-lombardia-corso-aspiranti",
+      "reason": "La Regione ha approvato l’edizione 2026 del corso di abilitazione alla pesca professionale, con iscrizioni fino al 12 ottobre 2026, ma riserva tutti i diritti.",
+      "checkedOn": "2026-12-27"
+    },
     {
       "expectedId": "it-first-vessel",
       "status": "NOT_FOUND",
@@ -75,12 +103,6 @@
       "expectedId": "it-vessel-transfer",
       "status": "NOT_FOUND",
       "reason": "Ricerca del 27 dicembre 2026. Cercati «licenza di pesca professionale», «subentro», «trasferimento»: letta la notizia sulle regole 2027 per Verbano, Ceresio e Lario, che non ne parla; negli altri risultati nessuna procedura di trasferimento di barca o licenza.",
-      "checkedOn": "2026-12-27"
-    },
-    {
-      "expectedId": "it-aquaculture-succession",
-      "status": "NOT_FOUND",
-      "reason": "Ricerca del 27 dicembre 2026. Cercati «voltura», «subentro» di impianti ittici e derivazioni per piscicoltura: solo risultati di ricerca; nessuna procedura regionale di subentro identificata.",
       "checkedOn": "2026-12-27"
     }
   ]
