@@ -77,7 +77,7 @@
       "url": "https://sosivanka.edupage.org/a/rybarstvo",
       "kind": "TRAINING",
       "status": "NOT_PUBLISHABLE",
-      "reason": "Prečítané: kurzy pre akvakultúru vrátane pracovníka v akvakultúre. Právne informácie stránky vyžadujú na akékoľvek použitie obsahu predchádzajúci písomný súhlas.",
+      "reason": "Overené boli kurzy v oblasti akvakultúry vrátane kurzu „Pracovník v akvakultúre“. Podľa právnych informácií na stránke je na akékoľvek použitie jej obsahu potrebný predchádzajúci výslovný písomný súhlas správcu.",
       "foundBy": "sk-vessel",
       "checkedOn": "2026-12-27"
     }
@@ -126,7 +126,7 @@
     {
       "date": "2026-12-27",
       "by": "CLAUDE",
-      "summary": "Hľadalo sa odborné vzdelávanie. Kurzy školy v Ivanke pri Dunaji sa nedajú uverejniť bez písomného súhlasu."
+      "summary": "Preskúmali sme ponuku odborného vzdelávania školy v Ivanke pri Dunaji. Obsah jej webovej stránky nemožno použiť bez predchádzajúceho písomného súhlasu správcu."
     }
   ]
 }
