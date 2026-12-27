@@ -125,7 +125,14 @@ const checked = (extra: Record<string, unknown>): ResearchBrief =>
 
 test("an instrument check answers once and points at a lead that was admitted", () => {
   assert.equal(problems(checked({ leadId: "island-land-bank" })), "", "found, as the lead that became the resource");
-  assert.match(problems(checked({ leadId: "nobody" })), /is FOUND as lead "nobody", which is not an ADMITTED lead of this brief/u);
+  assert.match(
+    problems(checked({ leadId: "nobody" })),
+    /is FOUND as lead "nobody", which does not have the status ADMITTED in this brief/u,
+  );
+  assert.match(
+    problems(checked({ status: "NOT_PUBLISHABLE", leadId: "island-land-bank", reason: "Its terms forbid reuse." })),
+    /which does not have the status NOT_PUBLISHABLE in this brief/u,
+  );
   assert.match(problems(checked({ checkedOn: "2026-11-01" })), /checkedOn 2026-11-01 is in the future/u);
   const twice = fakeBrief({
     instrumentChecks: [

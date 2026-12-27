@@ -35,10 +35,10 @@
       "name": "Installation des jeunes pêcheurs",
       "url": "https://europe.maregionsud.fr/aides-et-appels-a-projets/projets/detail/installation-des-jeunes-pecheurs-3",
       "kind": "FINANCIAL_SUPPORT",
-      "status": "TO_CHECK",
-      "reason": "Appel régional du 3 novembre 2025 au 30 juin 2026 selon la page; acquisition totale ou partielle à partir de 33 %, budget global de 200 000 euros, pas un montant individuel. Le délai affiché est expiré ; vérifier un éventuel nouvel appel. Mentions légales interdisent la reproduction électronique sans autorisation expresse.",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Appel régional clos le 30 juin 2026 selon la page ; les mentions légales interdisent la reproduction sans autorisation expresse.",
       "foundBy": "fr-provence-alpes-cote-d-azur-entry",
-      "checkedOn": "2026-11-30"
+      "checkedOn": "2026-12-27"
     },
     {
       "id": "lead-fr-var-substitution-concession-cultures-marines",
@@ -50,6 +50,17 @@
       "foundBy": "fr-provence-alpes-cote-d-azur-aqua",
       "checkedOn": "2026-12-27",
       "resourceId": "fr-var-substitution-concession-cultures-marines"
+    },
+    {
+      "id": "lead-fr-med-transfert-eligibilite-aep",
+      "name": "Autorisations européennes de pêche en Méditerranée",
+      "url": "https://www.dirm.mediterranee.developpement-durable.gouv.fr/les-autorisations-europeennes-de-peche-a-e-p-a1633.html",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "reason": "Page de la DIRM Méditerranée lue dans le navigateur ; contenus sous licence etalab-2.0 sauf mention contraire.",
+      "foundBy": "fr-provence-alpes-cote-d-azur-capture",
+      "checkedOn": "2026-12-27",
+      "resourceId": "fr-med-transfert-eligibilite-aep"
     }
   ],
   "log": [
@@ -77,14 +88,15 @@
   "instrumentChecks": [
     {
       "expectedId": "fr-instrument-1",
-      "status": "NOT_FOUND",
-      "reason": "Recherche du 27 décembre 2026 (FEAMPA, première acquisition d’un navire). Un appel régional, clos le 30 juin 2026 selon sa page, a été repéré sur europe.maregionsud.fr, dont les mentions légales interdisent la reproduction sans autorisation. Aucun dispositif ouvert à la publication n’a été trouvé.",
-      "checkedOn": "2026-12-27"
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Un appel régional pour l’installation des jeunes pêcheurs a été repéré ; les mentions légales du site interdisent sa reproduction sans autorisation.",
+      "checkedOn": "2026-12-27",
+      "leadId": "fr-paca-installation-jeunes-3"
     },
     {
       "expectedId": "fr-instrument-2",
-      "status": "NOT_FOUND",
-      "reason": "Recherche du 27 décembre 2026 dans les recueils des actes administratifs et les pages de la DIRM Méditerranée. Des arrêtés sur des licences propres à certaines pêcheries ont été repérés ; aucune procédure de transmission d’une licence ou d’un droit de pêche n’a été trouvée.",
+      "status": "FOUND",
+      "leadId": "lead-fr-med-transfert-eligibilite-aep",
       "checkedOn": "2026-12-27"
     },
     {
