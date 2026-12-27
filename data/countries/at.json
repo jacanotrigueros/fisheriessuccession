@@ -244,8 +244,8 @@
       "operator": "Bundesministerium für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft",
       "operatorType": "PUBLIC",
       "whatItOffers": "Das österreichische EMFAF-Programm hat eine Fördermaßnahme für Aquakultur (M4). Die Übersicht des Ministeriums nennt für jedes Bundesland die Stichtage und verlinkt die Landesstelle. Für Burgenland und Wien nennt sie derzeit keinen Stichtag; für die übrigen Länder war der 30. September 2026 genannt.",
-      "whoCanUseIt": "Natürliche oder juristische Personen, eingetragene Personengesellschaften und deren Zusammenschlüsse mit Niederlassung in Österreich; die Beteiligung von Gebietskörperschaften darf 25 % nicht übersteigen. Eine Voraussetzung nur für Neueinsteiger nennt die Übersicht nicht.",
-      "howToAccess": "Bei der Einreichstelle des Bundeslandes anfragen, die in der Übersicht verlinkt ist. Ein neuer Stichtag ist dort nicht angegeben.",
+      "whoCanUseIt": "Natürliche oder juristische Personen, eingetragene Personengesellschaften und deren Zusammenschlüsse mit Niederlassung in Österreich; die Beteiligung von Gebietskörperschaften darf 25 % nicht übersteigen. Eine Voraussetzung nur für Neueinsteiger nennt die Übersicht nicht. Die Antragstellenden müssen im jeweiligen Bereich in Österreich tätig sein und ein Vorhaben verfolgen, das den Zielsetzungen des Programms entspricht.",
+      "howToAccess": "Das Programm sieht eine laufende Antragstellung vor. Der Stichtag vom 30. September 2026 ist abgelaufen; einen neuen Auswahlstichtag nennt die Übersicht nicht. Bei der Einreichstelle des Bundeslandes anfragen, die in der Übersicht verlinkt ist.",
       "accessUrl": "https://www.bmluk.gv.at/themen/landwirtschaft/eu-fischereipolitik/emfaf-2021-2027/foerderinfo/uebersicht-stichtage.html",
       "instrumentType": "GRANT",
       "purposes": ["INVESTMENT"],
@@ -274,7 +274,7 @@
             "30. September 2026",
             "Stand August 2026",
             "Natürliche oder juristische Personen, im Firmenbuch eingetragene Personengesellschaften sowie deren Zusammenschlüsse, sofern die Beteiligung von Gebietskörperschaften 25 % nicht übersteigt.",
-            "wenn sie eine Niederlassung in Österreich haben"
+            "wenn sie eine Niederlassung in Österreich haben und in den jeweiligen Bereichen im Inland tätig sind sowie ein Vorhaben entsprechend den Zielsetzungen des Programms verfolgen"
           ]
         }
       ]

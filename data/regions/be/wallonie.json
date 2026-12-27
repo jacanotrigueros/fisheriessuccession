@@ -57,7 +57,7 @@
       },
       "operator": "Service public de Wallonie",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Intensieve viskwekerijen boven de productiedrempels van de Waalse lijst zijn ingedeelde inrichtingen. Wordt een inrichting geheel of gedeeltelijk door een ander dan de vergunninghouder geëxploiteerd, dan doen de overdrager of zijn rechtverkrijgenden en de overnemer een gezamenlijke melding. De overnemer bevestigt schriftelijk de vergunning te kennen, dezelfde activiteit voort te zetten en de voorwaarden te aanvaarden. Zolang de gezamenlijke verklaring niet is gedaan, blijft de overdrager samen met de overnemer aansprakelijk voor schade door het niet naleven van de exploitatievoorwaarden.",
+      "whatItOffers": "Intensieve viskwekerijen zijn ingedeelde inrichtingen vanaf een geïnstalleerde productiecapaciteit van 250 kg per jaar in woongebied en 500 kg per jaar in de andere zones. Wordt een inrichting geheel of gedeeltelijk door een ander dan de vergunninghouder geëxploiteerd, dan doen de overdrager of zijn rechtverkrijgenden en de overnemer een gezamenlijke melding. De overnemer bevestigt schriftelijk de vergunning te kennen, dezelfde activiteit voort te zetten en de voorwaarden te aanvaarden. Zolang de gezamenlijke verklaring niet is gedaan, blijft de overdrager samen met de overnemer aansprakelijk voor schade door het niet naleven van de exploitatievoorwaarden.",
       "whoCanUseIt": "Wie in Wallonië een vergunde viskwekerij overneemt of overdraagt. De aankoop of de erfenis van de installatie vervangt de melding niet en zegt niets over andere rechten of toelatingen.",
       "howToAccess": "Doe samen met de andere partij de melding en bevestig bij de Waalse overheidsdienst aan wie ze in de geldende versie moet worden gericht.",
       "accessUrl": "https://faolex.fao.org/docs/pdf/bel17006.pdf",
@@ -81,7 +81,9 @@
           "consultedOn": "2026-12-27",
           "quotes": [
             "Pisciculture intensive dont la capacité installée de production est supérieure ou égale à 500 kg/an et inférieure à 30 T/an, dans toutes les zones sauf la zone d'habitat",
-            "Pisciculture intensive dont la capacité installée de production est supérieure ou égale à 30 T/an, dans toutes les zones sauf la zone d'habitat"
+            "Pisciculture intensive dont la capacité installée de production est supérieure ou égale à 30 T/an, dans toutes les zones sauf la zone d'habitat",
+            "Pisciculture intensive dont la capacité installée de production est supérieure ou égale à 250 kg/an et inférieure à 15 T/an, en zone d'habitat",
+            "Pisciculture intensive dont la capacité installée de production est supérieure ou égale à 15 T/an, en zone d'habitat"
           ]
         }
       ]

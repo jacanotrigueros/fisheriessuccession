@@ -49,7 +49,7 @@
       "operator": "Biedrība „Jūrkante”",
       "operatorType": "NONPROFIT",
       "whatItOffers": "Biedrības „Jūrkante” rīcībā „Zivsaimniecības un piekrastes uzņēmumu attīstība, uzņēmējdarbības dažādošana un sezonalitātes mazināšana” paredzēts atbalstīt darbības teritorijā strādājošos un jaunos piekrastes zivsaimniecības uzņēmumus.",
-      "whoCanUseIt": "Strādājošie un jaunie piekrastes zivsaimniecības uzņēmumi. Projektu īstenošanas teritorija ir Limbažu novada Skultes, Liepupes un Salacgrīvas pagasts, Salacgrīvas un Ainažu pilsēta.",
+      "whoCanUseIt": "Strādājošie un jaunie piekrastes zivsaimniecības uzņēmumi. Projektu īstenošanas teritorija ir Limbažu novada Skultes, Liepupes un Salacgrīvas pagasts, Salacgrīvas un Ainažu pilsēta. Vērtēšanas kritērijs prasa, lai mobilā pakalpojuma sniedzējs vismaz 1 gadu būtu deklarēts vai darbotos biedrības „Jūrkante” teritorijā.",
       "howToAccess": "Projektu iesniegumus pieņem noteiktās kārtās; 7. kārta ir noslēgusies. Pirms gatavojat projektu, jautājiet biedrībai „Jūrkante”, vai ir izsludināta nākamā kārta.",
       "accessUrl": "https://www.lad.gov.lv/lv/media/17657/download",
       "instrumentType": "GRANT",
@@ -83,13 +83,14 @@
           "url": "https://www.lad.gov.lv/lv/media/17657/download",
           "title": "Biedrības „Jūrkante” paziņojums par projektu iesniegumu pieņemšanas 7. kārtu (LAD)",
           "consultedOn": "2026-12-27",
-          "locator": "1. un 2. lappuse",
+          "locator": "1.–3. lappuse",
           "quotes": [
             "Biedrības „Jūrkante” paziņojums par atklātu projektu iesniegumu",
             "No 2026. gada 23.aprīļa līdz 2026. gada 22.maijam",
             "954 125,81 eiro",
             "Limbažu novada Skultes, Liepupes un Salacgrīvas pagasts",
-            "jaunos piekrastes zivsaimniecības uzņēmumus"
+            "jaunos piekrastes zivsaimniecības uzņēmumus",
+            "mobilā pakalpojuma sniedzējs deklarēts un/vai darbojas vismaz 1 gadu biedrības “Jūrkante” teritorijā."
           ]
         }
       ],

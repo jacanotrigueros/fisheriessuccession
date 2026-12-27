@@ -44,7 +44,7 @@
       },
       "operator": "Land Hessen",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Ein selbstständiges Fischereirecht kann grundsätzlich nur ungeteilt vererbt oder durch Vertrag übertragen werden. Der Vertrag braucht die notarielle Beurkundung.",
+      "whatItOffers": "Ein selbstständiges Fischereirecht kann grundsätzlich nur ungeteilt vererbt oder durch Vertrag übertragen werden. Der Vertrag braucht die notarielle Beurkundung. Ein Koppelfischereirecht kann nur auf den Eigentümer des Gewässergrundstücks oder den Inhaber eines nicht beschränkten selbstständigen Rechts daran übertragen werden; eine Erbengemeinschaft kann es auch auf einen Miterben übertragen. Ein beschränktes selbstständiges Recht kann unter Lebenden nur ungeteilt an diese Personen übertragen werden.",
       "whoCanUseIt": "Wer in Hessen ein Fischereirecht übernimmt, erbt oder abgibt. Der Kauf oder das Erbe eines Betriebs überträgt damit keine Genehmigung oder Fangerlaubnis; diese sind gesondert zu prüfen.",
       "howToAccess": "Den verlinkten Gesetzestext lesen und die aktuell geltende Fassung bei der zuständigen Fischereibehörde bestätigen.",
       "accessUrl": "https://rp-kassel.hessen.de/sites/rp-kassel.hessen.de/files/2023-05/hessisches_fischereigesetz_november_2022.pdf",
@@ -55,7 +55,9 @@
           "title": "Hessisches Fischereigesetz (HFischG)",
           "consultedOn": "2026-12-27",
           "quotes": [
-            "Ein selbstständiges Fischereirecht kann nur ungeteilt vererbt oder durch Vertrag übertragen werden, es sei denn, die Übertragung erfolgt an den Eigentümer des belasteten Gewässergrundstücks. Der Vertrag bedarf der notariellen Beurkundung."
+            "Ein selbstständiges Fischereirecht kann nur ungeteilt vererbt oder durch Vertrag übertragen werden, es sei denn, die Übertragung erfolgt an den Eigentümer des belasteten Gewässergrundstücks. Der Vertrag bedarf der notariellen Beurkundung.",
+            "Ein selbstständiges Fischereirecht, das neben anderen selbstständigen Fischereirechten (Koppelfischereirechte) an denselben Gewässergrundstücken besteht, kann nur auf die Eigentümerin oder den Eigentümer des Gewässergrundstücks oder auf eine Inhaberin oder einen Inhaber eines nicht beschränkten selbstständigen Fischereirechts an diesem Gewässergrundstück übertragen werden. Eine Erbengemeinschaft kann ein solches Recht auch auf eine Miterbin oder einen Miterben übertragen.",
+            "so kann es durch Rechtsgeschäft unter Lebenden nur auf die Eigentümerin oder den Eigentümer des belasteten Gewässergrundstücks oder auf die Inhaberin oder den Inhaber eines nicht beschränkten Fischereirechts an demselben Gewässergrundstück und nur ungeteilt übertragen werden."
           ]
         }
       ]

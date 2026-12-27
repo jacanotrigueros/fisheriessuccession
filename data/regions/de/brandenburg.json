@@ -90,7 +90,7 @@
       },
       "operator": "Land Brandenburg",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Selbständige Fischereirechte sind grundsätzlich nur ungeteilt und mit allen Nebenrechten und Verpflichtungen übertragbar. Übertragungsverträge brauchen die notarielle Beurkundung und die Genehmigung der Fischereibehörde.",
+      "whatItOffers": "Selbständige Fischereirechte sind grundsätzlich nur ungeteilt und mit allen Nebenrechten und Verpflichtungen übertragbar. Übertragungsverträge brauchen die notarielle Beurkundung und die Genehmigung der Fischereibehörde. Der Eigentümer des belasteten Gewässers hat ein Vorkaufsrecht, an staatlichen Gewässern geht das des Landes vor; es erlischt, wenn es nicht innerhalb von drei Monaten ausgeübt wird. Koppelfischereirechte können durch Vertrag nur auf natürliche Personen, die die gesetzlichen Voraussetzungen erfüllen, oder auf das Land Brandenburg übertragen werden.",
       "whoCanUseIt": "Wer in Brandenburg ein Fischereirecht übernimmt, erbt oder abgibt. Der Kauf oder das Erbe eines Betriebs überträgt damit keine Genehmigung oder Fangerlaubnis; diese sind gesondert zu prüfen.",
       "howToAccess": "Den verlinkten Gesetzestext lesen und die aktuell geltende Fassung bei der zuständigen Fischereibehörde bestätigen.",
       "accessUrl": "https://bravors.brandenburg.de/gesetze/bbgfischg",
@@ -102,7 +102,10 @@
           "consultedOn": "2026-12-27",
           "quotes": [
             "Selbständige Fischereirechte sind nur ungeteilt und mit allen Nebenrechten und Verpflichtungen übertragbar, es sei denn, die Übertragung erfolgt an den Eigentümer des belasteten Gewässergrundstücks.",
-            "Übertragungsverträge bedürfen der notariellen Beurkundung und der Genehmigung durch die Fischereibehörde."
+            "Übertragungsverträge bedürfen der notariellen Beurkundung und der Genehmigung durch die Fischereibehörde.",
+            "Auf selbständige Fischereirechte besteht ein Vorkaufsrecht für den Eigentümer des belasteten Gewässers. Auf selbständige Fischereirechte an staatlichen Gewässern besteht ein vorrangiges Vorkaufsrecht des Landes Brandenburg.",
+            "Das Vorkaufsrecht erlischt, wenn es nicht innerhalb von drei Monaten",
+            "Koppelfischereirechte können durch Vertrag nur auf natürliche Personen, welche die Voraussetzungen des § 17 Abs. 2 Nr. 1 bis 3 erfüllen, oder auf das Land Brandenburg übertragen werden."
           ]
         }
       ]

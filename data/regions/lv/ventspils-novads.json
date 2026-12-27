@@ -49,7 +49,7 @@
       "operator": "Biedrība „Ziemeļkurzemes biznesa asociācija”",
       "operatorType": "NONPROFIT",
       "whatItOffers": "Rīcībā „Jūras piekrastes ekonomikas veicināšana un dažādošana” paredzēts atbalsts esošās saimnieciskās darbības uzlabošanai, kā arī jaunu piekrastes zvejas un zivju produkcijas ražotāju darbības uzsākšanai.",
-      "whoCanUseIt": "Darbības teritorijā deklarētas fiziskas personas, kas uzsāk uzņēmējdarbību, un piekrastes pagastos strādājoši uzņēmumi. Ventspils novadā: Jūrkalnes, Tārgales, Užavas un Vārves pagasts.",
+      "whoCanUseIt": "Darbības teritorijā deklarētas fiziskas personas, kas uzsāk uzņēmējdarbību, un piekrastes pagastos strādājoši uzņēmumi. Ventspils novadā: Jūrkalnes, Tārgales, Užavas un Vārves pagasts. Tūrisma nozares projekti netiek atbalstīti. Pārvietojamus pamatlīdzekļus atbalsta uzņēmumiem, kuru pamatdarbības vieta vismaz divus gadus pirms projekta iesniegšanas ir biedrības teritorijā. Vērtēšanas kritērijs prasa, lai mobilā pakalpojuma sniedzējs vismaz 1 gadu būtu deklarēts vai darbotos biedrības teritorijā.",
       "howToAccess": "Projektu iesniegumus pieņem noteiktās kārtās; 7. kārta ir noslēgusies. Par konsultācijām un nākamajām kārtām jautājiet biedrībai.",
       "accessUrl": "https://www.lad.gov.lv/lv/media/17564/download",
       "instrumentType": "GRANT",
@@ -83,14 +83,17 @@
           "url": "https://www.lad.gov.lv/lv/media/17564/download",
           "title": "Biedrības „Ziemeļkurzemes biznesa asociācija” paziņojums par 7. kārtu (LAD)",
           "consultedOn": "2026-12-27",
-          "locator": "1. lappuse",
+          "locator": "1. un 2. lappuse",
           "quotes": [
             "no 2026.gada 12.aprīļa līdz 2026.gada 11.maijam",
             "310 000,00 EUR",
             "Talsu novada Kolkas pagasts, Ventspils novada Jūrkalnes",
             "Tārgales, Užavas, Vārves pagasti un Ventspils pilsēta",
             "piekrastes zvejas un zivju produkcijas ražotāju darbības uzsākšanai",
-            "fizisko personu uzņēmējdarbības uzsākšanu vai piekrastes pagastos strādājošos uzņēmumus"
+            "fizisko personu uzņēmējdarbības uzsākšanu vai piekrastes pagastos strādājošos uzņēmumus",
+            "Rīcībā netiek atbalstīti tūrisma nozares projekti.",
+            "Pārvietojamo pamatlīdzekļu iegāde atbalstāma uzņēmumiem, kuru pamatdarbības vieta (ražošanas vai pakalpojumu sniegšanas vieta) vismaz divus gadus pirms projekta iesniegšanas ir biedrības teritorijā.",
+            "mobilā pakalpojuma sniedzējs deklarēts un/vai darbojas vismaz 1 gadu biedrības ZBA teritorijā."
           ]
         }
       ],

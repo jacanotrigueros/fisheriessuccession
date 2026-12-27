@@ -44,7 +44,7 @@
       },
       "operator": "Land Berlin",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Ein beim Inkrafttreten des Gesetzes bestehendes übertragbares Fischereirecht kann grundsätzlich nur ungeteilt übertragen werden. Übertragungsverträge brauchen die notarielle Beurkundung und die Genehmigung der oberen Fischereibehörde.",
+      "whatItOffers": "Ein beim Inkrafttreten des Gesetzes bestehendes übertragbares Fischereirecht kann grundsätzlich nur ungeteilt übertragen werden. Übertragungsverträge brauchen die notarielle Beurkundung und die Genehmigung der oberen Fischereibehörde. Bestehen neben einem selbständigen Recht weitere Fischereirechte am selben Gewässergrundstück, hat zuerst deren Inhaber ein Vorkaufsrecht für sechs Monate und danach das Land Berlin für weitere sechs Monate. Änderungen der Rechtsstellung an Fischereirechten sind binnen eines halben Jahres der oberen Fischereibehörde anzuzeigen.",
       "whoCanUseIt": "Wer in Berlin ein Fischereirecht übernimmt, erbt oder abgibt. Der Kauf oder das Erbe eines Betriebs überträgt damit keine Genehmigung oder Fangerlaubnis; diese sind gesondert zu prüfen.",
       "howToAccess": "Den verlinkten Gesetzestext lesen und die aktuell geltende Fassung bei der zuständigen Fischereibehörde bestätigen.",
       "accessUrl": "https://faolex.fao.org/docs/pdf/ger73695.pdf",
@@ -56,7 +56,9 @@
           "consultedOn": "2026-12-27",
           "quotes": [
             "Ein beim Inkrafttreten dieses Gesetzes bestehendes übertragbares Fischereirecht kann nur ungeteilt übertragen werden, es sei denn, alle Teile werden anderen Fischereirechten auf derselben Gewässerstrecke zugeschlagen.",
-            "Übertragungsverträge bedürfen der notariellen Beurkundung und der Genehmigung durch die obere Fischereibehörde."
+            "Übertragungsverträge bedürfen der notariellen Beurkundung und der Genehmigung durch die obere Fischereibehörde.",
+            "An selbständigen Fischereirechten, die neben anderen Fischereirechten an denselben Gewässergrundstücken bestehen, hat zunächst der Inhaber eines Fischereirechts an demselben Gewässergrundstück ein Vorkaufsrecht; nimmt er dieses nicht binnen sechs Monaten wahr, so kann es das Land Berlin binnen einer weiteren Frist von sechs Monaten wahrnehmen.",
+            "Die Veränderung der Rechtsstellung an Fischereirechten ist binnen eines halben Jahres der oberen Fischereibehörde anzuzeigen, auch wenn diese Veränderung im Grundbuch eingetragen ist."
           ]
         }
       ]

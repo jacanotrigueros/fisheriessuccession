@@ -44,7 +44,7 @@
       },
       "operator": "Land Bremen",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Ein selbständiges Fischereirecht geht beim Tod des Berechtigten auf die Erben über; mehrere Erben können vereinbaren, dass es einem von ihnen allein zusteht. Bei verpachteter Fischerei gehen Rechte und Pflichten aus der Pacht auf den neuen Berechtigten über.",
+      "whatItOffers": "Ein selbständiges Fischereirecht geht beim Tod des Berechtigten auf die Erben über; mehrere Erben können vereinbaren, dass es einem von ihnen allein zusteht. Bei verpachteter Fischerei gehen Rechte und Pflichten aus der Pacht auf den neuen Berechtigten über. Ein beschränktes Fischereirecht kann unter Lebenden nur ungeteilt auf den Gewässereigentümer oder den Inhaber eines unbeschränkten selbständigen Rechts an derselben Gewässerstrecke übertragen werden.",
       "whoCanUseIt": "Wer in Bremen ein Fischereirecht übernimmt, erbt oder abgibt. Der Kauf oder das Erbe eines Betriebs überträgt damit keine Genehmigung oder Fangerlaubnis; diese sind gesondert zu prüfen.",
       "howToAccess": "Den verlinkten Gesetzestext lesen und die aktuell geltende Fassung bei der zuständigen Fischereibehörde bestätigen.",
       "accessUrl": "https://www.lexaris.de/book/version/documentflat/head/5805557",
@@ -56,7 +56,8 @@
           "consultedOn": "2026-12-27",
           "quotes": [
             "Ein selbständiges Fischereirecht geht beim Tod des Berechtigten auf dessen Erben oder, falls der Berechtigte eine juristische Person ist, nach deren Auflösung auf ihre Rechtsnachfolger über; geht es auf mehrere Erben des Berechtigten über, so können diese vereinbaren, daß das Recht einem von ihnen allein zusteht.",
-            "Ist die Fischerei in einem Gewässer verpachtet und geht das Fischereirecht auf einen anderen über, so gehen Rechte und Pflichten aus der Verpachtung auf den neuen Fischereiberechtigten über."
+            "Ist die Fischerei in einem Gewässer verpachtet und geht das Fischereirecht auf einen anderen über, so gehen Rechte und Pflichten aus der Verpachtung auf den neuen Fischereiberechtigten über.",
+            "Das beschränkte Fischereirecht kann durch Rechtsgeschäfte unter Lebenden nur ungeteilt auf den Eigentümer des Gewässers oder auf den Inhaber eines unbeschränkten selbständigen Fischereirechts an derselben Gewässerstrecke übertragen werden."
           ]
         }
       ]

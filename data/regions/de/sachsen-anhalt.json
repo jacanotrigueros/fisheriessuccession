@@ -44,7 +44,7 @@
       },
       "operator": "Land Sachsen-Anhalt",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Ein selbständiges Fischereirecht kann grundsätzlich nur ungeteilt vererbt oder übertragen werden. Ein Vertrag darüber braucht die notarielle Beurkundung.",
+      "whatItOffers": "Ein selbständiges Fischereirecht kann grundsätzlich nur ungeteilt vererbt oder übertragen werden. Ein Vertrag darüber braucht die notarielle Beurkundung. Ein Koppelfischereirecht kann nur auf den Eigentümer des Gewässergrundstücks oder den Inhaber eines anderen selbständigen Rechts daran übertragen werden; eine Erbengemeinschaft kann es auch auf einen Miterben übertragen. Je nach Gewässer haben das Land, der Bund oder der Gewässereigentümer ein Vorkaufsrecht, das nur binnen eines Monats nach Mitteilung des Kaufvertrags ausgeübt werden kann.",
       "whoCanUseIt": "Wer in Sachsen-Anhalt ein Fischereirecht übernimmt, erbt oder abgibt. Der Kauf oder das Erbe eines Betriebs überträgt damit keine Genehmigung oder Fangerlaubnis; diese sind gesondert zu prüfen.",
       "howToAccess": "Den verlinkten Gesetzestext lesen und die aktuell geltende Fassung bei der zuständigen Fischereibehörde bestätigen.",
       "accessUrl": "https://lexaris.de/book/version/documentflat/head/1313899",
@@ -55,7 +55,9 @@
           "title": "Fischereigesetz (FischG) Sachsen-Anhalt",
           "consultedOn": "2026-12-27",
           "quotes": [
-            "Ein selbständiges Fischereirecht kann nur ungeteilt vererbt oder übertragen werden, es sei denn, die Übertragung erfolgt an den Eigentümer des belasteten Gewässergrundstücks. Ein Vertrag bedarf der notariellen Beurkundung."
+            "Ein selbständiges Fischereirecht kann nur ungeteilt vererbt oder übertragen werden, es sei denn, die Übertragung erfolgt an den Eigentümer des belasteten Gewässergrundstücks. Ein Vertrag bedarf der notariellen Beurkundung.",
+            "Ein selbständiges Fischereirecht, das neben anderen selbständigen Fischereirechten an denselben Gewässergrundstücken besteht (Koppelfischereirecht), kann nur auf den Eigentümer des Gewässergrundstücks oder auf den Inhaber eines anderen selbständigen Fischereirechts an diesem Gewässergrundstück übertragen werden. Eine Erbengemeinschaft kann ein solches Recht auch auf einen Miterben übertragen.",
+            "Bei Fischereirechten an Gewässern gemäß § 5 Abs. 2 steht dem Land, bei Fischereirechten an künstlichen Bundeswasserstraßen steht dem Bund, bei Fischereirechten an anderen Gewässern steht dem Gewässereigentümer ein Vorkaufsrecht zu. Das Vorkaufsrecht kann nur binnen eines Monats nach Mitteilung des Kaufvertrags an den Vorkaufsberechtigten ausgeübt werden."
           ]
         }
       ]

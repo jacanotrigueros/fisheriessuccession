@@ -333,9 +333,9 @@
       },
       "operator": "Inland Fisheries Ireland",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Inland Fisheries Ireland invited applications for 2026 commercial salmon fishing licences for draft nets and snap nets. A bye-law sets the dates, times and fisheries where commercial fishing is permitted.",
-      "whoCanUseIt": "Applicants for a net licence in a fishery district. The application form asks for the catch of the last 3 seasons and has a separate instruction for a person who held no licence in them but was authorised and named on another person's licence. It also lets the applicant name a person to operate the licence in their absence.",
-      "howToAccess": "Get the form from the notice or from a local Inland Fisheries Ireland office and return it to the relevant office. For 2026 the statutory closing date was 30 April 2026.",
+      "whatItOffers": "Inland Fisheries Ireland invited applications for 2026 commercial salmon fishing licences for draft nets and snap nets. A bye-law sets the dates, times and fisheries where commercial fishing is permitted. The maximum number of licences is set for each fishery district and kind of net, and no licence is issued for a kind of net the schedule does not list for the district. The 2026 schedules replace the earlier ones; their only snap net entry, for the Waterford District, is set at zero.",
+      "whoCanUseIt": "Applicants for a net licence in a fishery district. The application form asks for the catch of the last 3 seasons and has a separate instruction for a person who held no licence in them but was authorised and named on another person's licence. It also lets the applicant name a person to operate the licence in their absence. A person who formally accepted an offer under the Salmon Hardship Scheme cannot apply. A licence is issued only to, or for a person named on it who is, at least 18 on the date of application with evidence of date of birth. Licences are issued in a set order, starting with people who held one for the same kind of net and waters in all of the 3 previous years and fished it themselves; new applicants come last.",
+      "howToAccess": "Get the form from the notice or from a local Inland Fisheries Ireland office and return it to the relevant office. The signature must be witnessed by a Peace Commissioner, a member of the clergy, a Fishery Officer or a member of the Garda Síochána in the fishery district where the applicant lives, and the applicant's birth certificate is attached, with that of any person authorised to operate the licence. For 2026 the statutory closing date was 30 April 2026 at 5:00 p.m.",
       "accessUrl": "https://www.fisheriesireland.ie/news/notices/commercial-salmon-fishing-licences-2026-draft-net",
       "targetProfiles": ["GENERAL"],
       "languages": ["en", "ga"],
@@ -371,13 +371,34 @@
           "consultedOn": "2026-12-27",
           "quotes": [
             "If you have not held a salmon net fishing licence for any of the last 3 salmon fishing seasons but were authorised and named on a licence held by another person, complete the table below giving appropriate details of the licence holder and the number of fish caught.",
-            "I wish to have the following person authorised and named to operate the licence in my absence"
+            "I wish to have the following person authorised and named to operate the licence in my absence",
+            "The signature of the applicant for a fishing licence must be witnessed by either a Peace Commissioner, Clergyman, Fishery Officer, or member of the Garda Síochána in whose fishery district the applicant resides. The latest date for receipt of completed application forms is 30th April 2026 at 5:00 p.m.",
+            "No. 3 or Waterford District"
           ],
-          "locator": "Schedule 2, application form, pages 4 and 5",
+          "locator": "Schedules 1 and 2, pages 3 to 7",
           "verification": {
             "checkedOn": "2026-12-27",
             "method": "BROWSER"
           }
+        },
+        {
+          "url": "https://www.irishstatutebook.ie/eli/2021/si/102/made/en/print",
+          "title": "Control of Fishing for Salmon Order 2021 (S.I. No. 102 of 2021), Irish Statute Book",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "A person who has formally accepted an offer under the Salmon Hardship Scheme is not eligible to apply for a fishing licence under this Order.",
+            "the maximum number of fishing licences which IFI may issue in any year for the fishery district specified in column (1) of Schedule 1",
+            "IFI shall not issue a fishing licence for a fishery for any kind of fishing engine which is not specified in column (2) of Schedule 1",
+            "has attained the age of 18 years on the date on which the application is made, and",
+            "provides satisfactory evidence of his or her date of birth.",
+            "for all of the 3 years prior to the year in which the application for the fishing licence is made, and",
+            "have fished in accordance with the fishing licence themselves and did not permit fishing to take place in any of those years under the authority of their fishing licence by any other person,"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          },
+          "locator": "Articles 4, 5 and 6; the Irish Statute Book's table of amendments lists only the schedules as substituted"
         }
       ]
     }

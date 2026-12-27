@@ -128,7 +128,7 @@
       },
       "operator": "Land Schleswig-Holstein",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Ein selbständiges Fischereirecht kann durch Rechtsgeschäft übertragen werden, das notariell beurkundet werden muss. Der Eigentümer des belasteten Gewässergrundstücks hat ein befristetes Vorkaufsrecht.",
+      "whatItOffers": "Ein selbständiges Fischereirecht kann durch Rechtsgeschäft übertragen werden, das notariell beurkundet werden muss. Der Eigentümer des belasteten Gewässergrundstücks hat ein befristetes Vorkaufsrecht. Das Vorkaufsrecht gilt nicht, wenn sich das Recht über mehrere Gewässergrundstücke erstreckt. Lasten mehrere selbständige Fischereirechte auf einem Gewässergrundstück, können sie durch Rechtsgeschäft nur auf eine dort fischereiberechtigte Person oder den Grundstückseigentümer übertragen werden. Beschränkte selbständige Fischereirechte und Küchenfischereirechte können nur ungeteilt vererbt oder unter Lebenden nur an den Grundstückseigentümer übertragen werden.",
       "whoCanUseIt": "Wer in Schleswig-Holstein ein Fischereirecht übernimmt, erbt oder abgibt. Der Kauf oder das Erbe eines Betriebs überträgt damit keine Genehmigung oder Fangerlaubnis; diese sind gesondert zu prüfen.",
       "howToAccess": "Den verlinkten Gesetzestext lesen und die aktuell geltende Fassung bei der zuständigen Fischereibehörde bestätigen.",
       "accessUrl": "https://faolex.fao.org/docs/pdf/ger84746.pdf",
@@ -139,7 +139,10 @@
           "title": "Landesfischereigesetz Schleswig-Holstein, Übertragung und Verkauf von Fischereirechten",
           "consultedOn": "2026-12-27",
           "quotes": [
-            "Ein selbständiges Fischereirecht kann durch Rechtsgeschäft übertragen werden. Das Rechtsgeschäft bedarf der notariellen Beurkundung. Die Eigentümerin oder der Eigentümer des belasteten Gewässergrundstücks hat ein Vorkaufsrecht, das nur innerhalb von drei Monaten nach Mitteilung des Kaufvertrages an die Vorkaufsberechtigten ausgeübt werden kann."
+            "Ein selbständiges Fischereirecht kann durch Rechtsgeschäft übertragen werden. Das Rechtsgeschäft bedarf der notariellen Beurkundung. Die Eigentümerin oder der Eigentümer des belasteten Gewässergrundstücks hat ein Vorkaufsrecht, das nur innerhalb von drei Monaten nach Mitteilung des Kaufvertrages an die Vorkaufsberechtigten ausgeübt werden kann.",
+            "Dies gilt nicht, wenn sich ein selbständiges Fischereirecht über mehrere Gewässergrundstücke erstreckt.",
+            "Ist ein Gewässergrundstück mit mehreren selbständigen Fischereirechten belastet, so können diese durch Rechtsgeschäft nur auf eine an dem gleichen Gewässergrundstück fischereiberechtigte Person oder an die Eigentümerin oder den Eigentümer des belasteten Gewässergrundstücks übertragen werden.",
+            "Beschränkte selbständige Fischereirechte oder Küchenfischereirechte können nur ungeteilt vererbt oder durch Rechtsgeschäft unter Lebenden nur an die Eigentümerin oder den Eigentümer des belasteten Gewässergrundstücks übertragen werden."
           ]
         }
       ]

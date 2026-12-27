@@ -58,7 +58,7 @@
       "operator": "Ålands landskapsregering",
       "operatorType": "PUBLIC",
       "whatItOffers": "Euroopan meri-, kalatalous- ja vesiviljelyrahaston (EHFVF) tukea ammattikalastuksen tuotantoon liittyviin investointeihin, mukaan lukien investoinnit uusille kalastajille, sekä tukea vesiviljelyyn. Ammattikalastuksen investointihankkeissa tuki on enintään 40 prosenttia tukikelpoisista kustannuksista ja enintään 600 000 euroa, ja prosenttiosuutta voidaan nostaa sivulla mainituin ehdoin. Asetuksen 17, 18 tai 19 artiklan mukaisessa tuessa ammattikalastajille tuki on enintään 40 prosenttia.",
-      "whoCanUseIt": "Ammattikalastuksessa tuensaajan on oltava ammattikalastajarekisterissä, omistettava kalastusalusrekisteriin merkitty vene ja täytettävä ammattikalastajan kriteerit. Uudessa toiminnassa kriteerien täyttymisen edellytykset arvioidaan hakijan laatiman kehittämissuunnitelman perusteella. Vesiviljelyssä ja kalanjalostuksessa yrittäjän on harjoitettava toimintaa kokoaikaisena tai pääasiallisena työnä.",
+      "whoCanUseIt": "Ammattikalastuksessa tuensaajan on oltava ammattikalastajarekisterissä, omistettava kalastusalusrekisteriin merkitty vene ja täytettävä ammattikalastajan kriteerit. Uudessa toiminnassa kriteerien täyttymisen edellytykset arvioidaan hakijan laatiman kehittämissuunnitelman perusteella. Vesiviljelyssä ja kalanjalostuksessa yrittäjän on harjoitettava toimintaa kokoaikaisena tai pääasiallisena työnä. Hakijan toiminnalla on oltava kiinteä toimipaikka Ahvenanmaalla; poikkeuksena ovat tutkimuslaitosten ja vastaavien asiantuntijatahojen toteuttamat tutkimus- ja kehittämishankkeet. Elinkeinonharjoittajan on osoitettava, että sillä on edellytykset kannattavaan toimintaan, ja sen on täytettävä elinkeino-oikeutta koskevan maakuntalain (1996:47) ehdot. Kalastus- ja vesiviljelytuotteiden jalostukseen tukea voidaan myöntää vain pienille ja keskisuurille yrityksille. Jos hakija on yhtiö, vähintään puolten osakkaista pitäisi täyttää ammattikalastajan vaatimukset.",
       "howToAccess": "Haku tehdään sähköisesti Hyrrä-palvelussa. Tukea voi hakea jatkuvasti tai määräaikaisissa hauissa, jotka maakunnan hallitus ilmoittaa erikseen. Kustannukset ovat tukikelpoisia vasta, kun hakemus on jätetty.",
       "accessUrl": "https://www.stod.ax/fiskeri/hallbart-fiske/investeringar-fiske",
       "languages": ["sv"],
@@ -88,9 +88,14 @@
             "Stöd kan sökas kontinuerligt eller genom ett tidsbundet ansökningsförfarande.",
             "Stöd till enskilda näringsidkare eller företag inom yrkesfisket kan beviljas endast om stödtagaren finns registrerad i yrkesfiskarregistret, har en båt registrerad i fiskefartygsregistret",
             "Vid nyetablering eller utveckling av verksamheten bedöms förutsättningarna att uppnå kriterierna för egentlig yrkesfiskare på basen av en utvecklingsplan",
-            "För investeringsprojekt inom yrkesfisket är stödbeloppet högst 40 procent av investeringens stödberättigade kostnader, dock högst 600 000 euro."
+            "För investeringsprojekt inom yrkesfisket är stödbeloppet högst 40 procent av investeringens stödberättigade kostnader, dock högst 600 000 euro.",
+            "Sökandens verksamhet ska ha fast driftsställe på Åland, dock med undantag av forsknings- och utvecklingsprojekt som genomförs av forskningsinstans eller motsvarande sakkunniga aktörer.",
+            "Om sökanden är en näringsidkare ska denne ha förutsättningar för lönsam verksamhet, vilket åligger sökanden att påvisa.",
+            "Näringsidkare ska uppfylla villkoren enligt gällande landskapslag (1996:47) om rätt att utöva näring.",
+            "Stöd för beredning av fiskeri- och vattenbruksprodukter kan endast beviljas till små och medelstora företag.",
+            "Om sökanden är ett bolag bör minst hälften av delägarna uppfylla kraven för yrkesfiskare."
           ],
-          "locator": "s. 3-5 (PDF), luvut 3, 4 ja 5",
+          "locator": "s. 2-5 (PDF), luvut 3, 4 ja 5",
           "verification": {
             "checkedOn": "2026-12-27",
             "method": "BROWSER"
@@ -157,11 +162,11 @@
       "operatorType": "PUBLIC",
       "whatItOffers": "Säännöt siitä, miten kalastus- tai vesiviljelyalus kirjataan Ahvenanmaan kalastusalusrekisteriin ja mitä omistajanvaihdoksessa tehdään. Hakemus on jätettävä myös, kun aluksen omistussuhteet tai kalastuskapasiteetti muuttuvat. Kalastusaluksen rekisteriote toimii samalla kalastuslisenssinä, eikä alusta saa käyttää ansiokalastukseen ennen kuin ote ja lisenssi on annettu. Rekisteröinti edellyttää vapaata rekisteritilaa.",
       "whoCanUseIt": "Aluksen omistaja, joka aikoo käyttää alusta ansiokalastukseen tai vesiviljelyyn. Kalastajarekisteri on erillinen: siihen merkitään maakunnassa pysyvästi asuvat ansiokalastajat.",
-      "howToAccess": "Jätä maakunnan hallitukselle hakemus lomakkeella ja liitä siihen oikeaksi todistettu jäljennös asiakirjasta, joka osoittaa omistusoikeuden siirtymisen.",
+      "howToAccess": "Jätä maakunnan hallitukselle hakemus lomakkeella ja liitä siihen oikeaksi todistettu jäljennös asiakirjasta, joka osoittaa omistusoikeuden siirtymisen. Katsastettavasta aluksesta on liitettävä myös jäljennökset katsastusasiakirjoista.",
       "accessUrl": "https://www.regeringen.ax/naringsliv-foretagande/fiskerinaring/registrering-rapportering",
       "languages": ["sv"],
       "calls": [],
-      "notes": "Aluksen ostaminen ei yksin anna oikeutta kalastaa: rekisteriote ja lisenssi on saatava ensin. Lähteet eivät kerro, että myyjän lisenssi siirtyisi ostajalle. Omistaja, joka poistattaa aluksen rekisteristä omasta pyynnöstään, voi pyytää saada pitää rekisteritilan määräajan. Ålex-kokoelman tekstissä voi oman ilmoituksensa mukaan olla virheitä; virallinen teksti julkaistaan Ålands författningssamling -kokoelmassa.",
+      "notes": "Aluksen ostaminen ei yksin anna oikeutta kalastaa: rekisteriote ja lisenssi on saatava ensin. Lähteet eivät kerro, että myyjän lisenssi siirtyisi ostajalle. Omistaja, joka poistattaa aluksen rekisteristä omasta pyynnöstään, voi pitää rekisteritilan. Sitä on pyydettävä kirjallisesti samalla, kun aluksen poistamista rekisteristä pyydetään, ja lupa on voimassa enintään vuoden sen myöntämisestä. Ålex-kokoelman tekstissä voi oman ilmoituksensa mukaan olla virheitä; virallinen teksti julkaistaan Ålands författningssamling -kokoelmassa.",
       "sources": [
         {
           "url": "https://www.regeringen.ax/alandsk-lagstiftning/alex/201550",
@@ -174,7 +179,10 @@
             "För fiskefartyg fungerar registerutdraget samtidigt som fiskelicens.",
             "Ett fartyg får inte användas för fiske i förtjänstsyfte förrän registerutdraget och fiskelicensen utfärdats.",
             "Om ett fiskefartyg avregistreras på ägarens begäran, har ägaren rätt att hålla kvar det avregistrerade fartygets registerutrymme",
-            "Personer som är stadigvarande bosatta i landskapet och som bedriver fiske i förtjänstsyfte ska antecknas i fiskarregistret."
+            "Personer som är stadigvarande bosatta i landskapet och som bedriver fiske i förtjänstsyfte ska antecknas i fiskarregistret.",
+            "samt, i fråga om fartyg som ska besiktigas, även kopior av besiktningsinstrumenten.",
+            "En skriftlig begäran om kvarhållande av registerutrymmet ska lämnas in samtidigt som begäran om avregistrering av fartyget lämnas in.",
+            "Tillståndet för att hålla kvar registerutrymmet gäller för ett högst år efter att tillståndet beviljats."
           ],
           "locator": "2 kap. 5, 6, 8 ja 10 §; 3 kap. 12 §",
           "verification": {
