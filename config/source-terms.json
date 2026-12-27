@@ -2617,6 +2617,19 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "lja.lv",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.lja.lv/privatuma-politika-2/",
+      "readOn": "2026-12-27",
+      "finding": "The pages carry a copyright sign, and the footer and privacy policy showed no restriction on quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the administration, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
