@@ -4,12 +4,25 @@
   "country": "BE",
   "region": "wallonie",
   "officialName": "Wallonië",
-  "published": "2026-12-23",
-  "summary": "Voor Wallonië zijn nog geen specifieke bronnen gelezen. Bekijk de informatie voor heel België.",
+  "published": "2026-12-27",
+  "summary": "Voor Wallonië is de regel over de milieuvergunning van viskwekerijen bij een andere exploitant opgenomen. Bekijk ook de informatie voor heel België.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Voor dit gebied is nog geen onderzoek gedaan.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Alleen de milieuvergunning voor viskwekerijen is onderzocht en opgenomen; steun, binnenvisserij, opleiding en opvolging zijn niet gedekt.",
+    "methods": [
+      {
+        "method": "KNOWN_SOURCE",
+        "detail": "https://codex.vlaanderen.be/PrintDocument.ashx?id=1014219"
+      },
+      {
+        "method": "KNOWN_SOURCE",
+        "detail": "https://www.ejustice.just.fgov.be/cgi/article_body.pl?language=nl&caller=summary&pub_date=23-09-20&numac=2023043124"
+      },
+      {
+        "method": "KNOWN_SOURCE",
+        "detail": "https://www.vlaio.be/nl/subsidies-financiering/subsidiedatabank/maatregelen/visserij-en-aquacultuursector-steunmogelijkheden-fiva-en-efmzva"
+      }
+    ]
   },
   "metadata": {
     "language": "nl",
@@ -20,10 +33,63 @@
         "tool": "OTHER",
         "model": "Territorial catalogue",
         "promptVersion": "1.0.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "1.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "id": "be-wallonie-viskwekerij-milieuvergunning",
+      "generatorId": "claude-regions-2026-12-27",
+      "name": "Milieuvergunning voor viskwekerijen en verandering van exploitant",
+      "metaTitle": "Wallonië: overname van een viskwekerij",
+      "metaDescription": "Intensieve viskwekerijen staan op de Waalse lijst van ingedeelde inrichtingen; bij een andere exploitant is een gezamenlijke melding nodig.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Service public de Wallonie",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Intensieve viskwekerijen boven de productiedrempels van de Waalse lijst zijn ingedeelde inrichtingen. Wordt een inrichting geheel of gedeeltelijk door een ander dan de vergunninghouder geëxploiteerd, dan doen de overdrager of zijn rechtverkrijgenden en de overnemer een gezamenlijke melding. De overnemer bevestigt schriftelijk de vergunning te kennen, dezelfde activiteit voort te zetten en de voorwaarden te aanvaarden. Zolang de gezamenlijke verklaring niet is gedaan, blijft de overdrager samen met de overnemer aansprakelijk voor schade door het niet naleven van de exploitatievoorwaarden.",
+      "whoCanUseIt": "Wie in Wallonië een vergunde viskwekerij overneemt of overdraagt. De aankoop of de erfenis van de installatie vervangt de melding niet en zegt niets over andere rechten of toelatingen.",
+      "howToAccess": "Doe samen met de andere partij de melding en bevestig bij de Waalse overheidsdienst aan wie ze in de geldende versie moet worden gericht.",
+      "accessUrl": "https://faolex.fao.org/docs/pdf/bel17006.pdf",
+      "languages": ["fr"],
+      "calls": [],
+      "sources": [
+        {
+          "url": "https://faolex.fao.org/docs/pdf/bel17006.pdf",
+          "title": "Waals decreet van 11 maart 1999 betreffende de milieuvergunning, artikel 60",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Lorsqu'un établissement est exploité, en tout ou en partie, par une personne autre que le titulaire du permis d'environnement",
+            "le cédant ou ses ayants droit et le cessionnaire procèdent à une notification conjointe",
+            "poursuivre la même activité et accepter les conditions fixées dans le permis d'environnement ou les conditions complémentaires éventuellement prescrites.",
+            "l'exploitant cédant ou ses ayants droit demeurent solidairement responsables avec le cessionnaire"
+          ]
+        },
+        {
+          "url": "https://permis-environnement.spw.wallonie.be/files/Rubrique_PE/Rubriques_liste.pdf",
+          "title": "Waalse lijst van ingedeelde inrichtingen en activiteiten, rubriek 05.02 (viskwekerij)",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Pisciculture intensive dont la capacité installée de production est supérieure ou égale à 500 kg/an et inférieure à 30 T/an, dans toutes les zones sauf la zone d'habitat",
+            "Pisciculture intensive dont la capacité installée de production est supérieure ou égale à 30 T/an, dans toutes les zones sauf la zone d'habitat"
+          ]
+        }
+      ]
+    }
+  ],
   "news": [],
-  "limitations": []
+  "limitations": [
+    "De tekst van het decreet is gelezen in een geconsolideerde kopie bij FAOLEX; latere wijzigingen zijn niet gecontroleerd. De kopie bevat ook een wijziging waarvan de ingang afzonderlijk door de Waalse regering wordt bepaald, zodat de ontvanger van de melding moet worden bevestigd.",
+    "De lijst van ingedeelde inrichtingen is gelezen op de website van de Waalse overheidsdienst en niet in het Belgisch Staatsblad."
+  ]
 }
