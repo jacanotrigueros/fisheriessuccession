@@ -4,11 +4,11 @@
   "country": "ES",
   "region": "galicia",
   "officialName": "Galicia",
-  "published": "2026-12-23",
+  "published": "2026-12-27",
   "summary": "Este directorio recoge, para Galicia, qué pasa con el permiso de explotación cuando un barco cambia de dueño, la transmisión de una batea, el permiso de marisqueo a pie, la ayuda a la primera compra de un barco y la formación náutico-pesquera. El traslado de un permiso a otro barco y los derechos de flota se deben comprobar por separado.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Se leyeron las páginas de formación de la Consellería do Mar el 11 de noviembre de 2026, la orden de la ayuda a la primera compra de un barco el 4 de diciembre y la ley de pesca de Galicia y las órdenes sobre bateas y marisqueo a pie el 15 de diciembre. No se enlazan los trámites de la sede electrónica ni se revisaron los derechos de flota. El 22 de diciembre de 2026 se leyeron en el BOE normas sobre quién puede continuar la actividad.",
+    "note": "Se leyeron las páginas de formación de la Consellería do Mar el 11 de noviembre de 2026, la orden de la ayuda a la primera compra de un barco el 4 de diciembre y la ley de pesca de Galicia y las órdenes sobre bateas y marisqueo a pie el 15 de diciembre. No se enlazan los trámites de la sede electrónica ni se revisaron los derechos de flota. El 22 de diciembre de 2026 se leyeron en el BOE normas sobre quién puede continuar la actividad. El 27 de diciembre de 2026 se añadió el centro de formación A Aixola a partir de la web del FEMPA.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
@@ -62,6 +62,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-22",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-training-es-ga-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
       }
     ]
@@ -303,6 +310,53 @@
           ]
         }
       ]
+    },
+    {
+      "id": "galicia-aixola-oficios-maritimos",
+      "generatorId": "claude-training-es-ga-2026-12-27",
+      "name": "Centro de Formación A Aixola: oficios del sector marítimo-pesquero",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Consellería do Mar; gestiona el Centro Tecnológico del Medio Marino (Cetmar)",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Enseñanza especializada para el sector marítimo-pesquero. La programación de 2026 incluye 12 acciones formativas técnicas, con áreas como redes de pesca, carpintería naval en madera y mecánica naval.",
+      "whoCanUseIt": "Los seis cursos anunciados en septiembre de 2026 estaban dirigidos a personas desempleadas o vinculadas al sector pesquero y no exigían cualificaciones mínimas. Los requisitos de futuras ediciones deben consultarse con el centro.",
+      "howToAccess": "Consulte con A Aixola la programación vigente, los requisitos, las plazas y los plazos de inscripción por teléfono (886 206915) o correo electrónico (aixola@cetmar.org).",
+      "accessUrl": "https://fempa.xunta.gal/es/noticias/la-aixola-arranca-la-programacion-formativa-del-2026-consolidandose-como-centro",
+      "languages": ["es"],
+      "sources": [
+        {
+          "url": "https://fempa.xunta.gal/es/noticias/la-aixola-arranca-la-programacion-formativa-del-2026-consolidandose-como-centro",
+          "title": "La Aixola arranca la programación formativa del 2026 (FEMPA Galicia)",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "23 de Enero de 2026",
+            "dependiente de la Consellería del Mar y gestionado por el Centro Tecnológico del Medio Marino (Cetmar)",
+            "en la enseñanza especializada para el sector marítimo-pesquero de Galicia",
+            "Incluye 12 acciones formativas técnicas",
+            "redes de pesca, carpintería naval en madera, electricidad, hidráulica y mecánica naval"
+          ]
+        },
+        {
+          "url": "https://fempa.xunta.gal/es/noticias/aixola-inicia-un-nuevo-ciclo-de-cursos-con-seis-formaciones-vinculadas-al-ambito-maritimo",
+          "title": "A Aixola inicia un nuevo ciclo de cursos con seis formaciones vinculadas al ámbito marítimo-pesquero (FEMPA Galicia)",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "13 de Septiembre de 2026",
+            "seis actividades formativas",
+            "personas desempleadas o vinculadas al sector pesquero",
+            "no se requieren cualificaciones mínimas",
+            "por correo electrónico (aixola@cetmar.org)",
+            "por teléfono (886 206915)"
+          ]
+        }
+      ],
+      "notes": "Las cifras de la nota se refieren a la programación de 2026, no a la de años posteriores.",
+      "metaTitle": "A Aixola: formación en oficios del mar en Galicia",
+      "metaDescription": "Centro de la Consellería do Mar con formación en redes de pesca, carpintería naval, mecánica naval y otros oficios marítimos."
     }
   ],
   "news": [],

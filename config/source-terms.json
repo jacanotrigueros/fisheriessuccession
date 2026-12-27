@@ -2630,6 +2630,19 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "aixola.cetmar.org",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://aixola.cetmar.org/aviso-legal/",
+      "readOn": "2026-12-27",
+      "finding": "The legal notice reserves all rights and prohibits reproduction, distribution and transformation of the contents without consent.",
+      "route": "Written permission from A Aixola would let its pages be cited.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
