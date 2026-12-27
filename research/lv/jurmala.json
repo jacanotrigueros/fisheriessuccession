@@ -6,30 +6,44 @@
     "region": "jurmala"
   },
   "language": "lv",
-  "updatedOn": "2026-12-22",
-  "context": ["Teritorija ir ģeogrāfiska meklēšanas vienība. Iestādes kompetenci pārbauda avotos."],
+  "updatedOn": "2026-12-27",
+  "context": [
+    "Teritorija ir ģeogrāfiska meklēšanas vienība. Iestādes kompetenci pārbauda avotos."
+  ],
   "portals": [],
   "openData": [],
   "queries": [
     {
       "id": "lv-jurmala-vessel",
       "query": "Jūrmala komerciālā zveja kuģis īpašnieka maiņa licence",
-      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+      "kinds": [
+        "POLICY",
+        "SUCCESSION_SERVICE"
+      ]
     },
     {
       "id": "lv-jurmala-aquaculture",
       "query": "Jūrmala zivju audzētava atļauja īpašnieka maiņa",
-      "kinds": ["POLICY", "ADVICE"]
+      "kinds": [
+        "POLICY",
+        "ADVICE"
+      ]
     },
     {
       "id": "lv-jurmala-support",
       "query": "Jūrmala atbalsts zvejniecība akvakultūra jaunie uzņēmēji",
-      "kinds": ["FINANCIAL_SUPPORT"]
+      "kinds": [
+        "FINANCIAL_SUPPORT"
+      ]
     },
     {
       "id": "lv-jurmala-inland",
       "query": "Jūrmala zveja iekšējos ūdeņos tiesību noma apmācība konsultācija",
-      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+      "kinds": [
+        "POLICY",
+        "TRAINING",
+        "ADVICE"
+      ]
     }
   ],
   "leads": [],
@@ -38,6 +52,36 @@
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Sagatavota ģeogrāfiskā struktūra un meklēšanas vaicājumi. Šīs teritorijas avoti nav lasīti."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "2026-12-27: meklēta kvotu nodošana, atbalsts iesācējiem un konsultācijas pārņemšanā. Vietējās rīcības grupas zivsaimniecības atbalsts nodots atsevišķai pārbaudei (vēl nav pievienots)."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "2026-12-27: atlikušais sagaidāmais instruments pārbaudīts pārlūkā."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "lv-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27 meklēts: „Jūrmala zveja tiesību nodošana konsultācijas zvejas uzņēmuma pārņemšana jaunie zvejnieki”. Izlasīti Jūrmalas saistošie noteikumi par zvejas rīku limita daļu pašpatēriņa zvejai (likumi.lv/ta/id/354642): tajos tiesību vai kvotu nodošana nav minēta. Citu Jūrmalai paredzētu kvotu nodošanas kārtību rezultātos nepamanīju.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "lv-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27 meklēts „Jūrmala zveja tiesību nodošana konsultācijas zvejas uzņēmuma pārņemšana jaunie zvejnieki”; izlasīta biedrības „Partnerības laukiem un jūrai” stratēģija (lad.gov.lv, automātisks kopsavilkums, daļa): minētas konsultācijas projektu iesniedzējiem, bet konsultācijas vai tīkls pārņēmējiem vai nodevējiem nav atrasts.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "lv-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27 pārlūkā izlasīts biedrības „Partnerība laukiem un jūrai” EJZAF 6. kārtas sludinājums (https://www.plj.lv/raksti/izsludinam-projektu-pieteikumu-pienemsanas-ejzaf-6-kartu-atbalstam-projektiem-piekraste, 15.11.–14.12.2026): tas izsludina atbalstu ekonomiskajai izaugsmei, piekrastes zvejniecības attīstībai un videi Engures un Lapmežciema pagastā un Jūrmalā. Pirmā zvejas kuģa iegāde vai jauni zvejnieki vai uzņēmēji sludinājumā nav minēti, tāpēc tas nav uzskatāms par atbalstu iesācējiem.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }
