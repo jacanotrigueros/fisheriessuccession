@@ -4,11 +4,11 @@
   "country": "IT",
   "region": "emilia-romagna",
   "officialName": "Emilia-Romagna",
-  "published": "2026-12-26",
-  "summary": "In Emilia-Romagna il bando FEAMPA 2025 per giovani pescatori, ora chiuso, prevedeva il sostegno al primo acquisto di un peschereccio oppure un premio giovani. Valgono anche le risorse nazionali ed europee di questa pagina.",
+  "published": "2026-12-27",
+  "summary": "In Emilia-Romagna il bando FEAMPA 2025 per giovani pescatori, ora chiuso, prevedeva il sostegno al primo acquisto di un peschereccio oppure un premio giovani. Valgono anche le risorse nazionali ed europee di questa pagina. È documentato anche il subingresso in una concessione demaniale.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Sono stati letti la scheda del bando FEAMPA 2025 per giovani pescatori e le parti dell’Avviso su soggetti, requisiti e importi. Trasferimenti di licenze e formazione non sono documentati.",
+    "note": "Sono stati letti la scheda del bando FEAMPA 2025 per giovani pescatori, le parti dell’Avviso su soggetti, requisiti e importi e la pagina sulle concessioni demaniali. Trasferimenti di licenze e formazione non sono documentati.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
@@ -17,6 +17,10 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://bur.regione.emilia-romagna.it/area-bollettini/n-132-del-27-05-2025-parte-seconda/pn-feampa-2021-2027-reg-ue-1139-2021-approvazione-avviso-pubblico-di-attuazione-delle-azioni-6-e-7-dellobiettivo-specifico-1-1-azione-6-cod-intervento-111602-operazione-6-azione-7-cod-intervento-111702-operazione-64-azioni-di-sostegno-ai-giovani-pescatori/avviso-pubblico-e-allegati-ban-2025-05-20-1747735149"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://agricoltura.regione.emilia-romagna.it/pesca/acquacoltura/demanio-marittimo"
       }
     ]
   },
@@ -29,6 +33,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
       }
     ]
@@ -133,6 +144,41 @@
           ],
           "verification": {
             "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
+        }
+      ]
+    },
+    {
+      "generatorId": "claude-2026-12-27",
+      "id": "emilia-romagna-subingresso-concessione-demaniale",
+      "name": "Subingresso in una concessione demaniale per la pesca e l’acquacoltura",
+      "metaTitle": "Emilia-Romagna: subingresso in concessione",
+      "metaDescription": "In Emilia-Romagna il subingresso in una concessione demaniale richiede un’autorizzazione: non passa da sé con l’impresa.",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Regione Emilia-Romagna",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "La Regione spiega che la concessione demaniale è il titolo per occupare aree e specchi acquei, e che il subingresso in una concessione esistente può essere oggetto di un’autorizzazione demaniale. Comprare o ereditare un impianto non trasferisce da sé la concessione. La pagina letta non elenca requisiti, documenti né tempi.",
+      "whoCanUseIt": "Chi intende subentrare in una concessione demaniale in Emilia-Romagna. La pagina letta non indica i requisiti del subentrante.",
+      "howToAccess": "Consultare la sezione sulle concessioni demaniali, con la modulistica e la normativa, e chiedere l’autorizzazione al Settore regionale competente prima di subentrare.",
+      "accessUrl": "https://agricoltura.regione.emilia-romagna.it/pesca/acquacoltura/demanio-marittimo",
+      "languages": ["it"],
+      "sources": [
+        {
+          "url": "https://agricoltura.regione.emilia-romagna.it/pesca/acquacoltura/demanio-marittimo",
+          "title": "Concessioni demaniali, Regione Emilia-Romagna",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "La Concessione demaniale è il titolo giuridico che consente l’occupazione e l’utilizzo esclusivo di aree demaniali, pertinenze demaniali e specchi acquei",
+            "le autorizzazioni demaniali possono avere ad oggetto:",
+            "il subingresso nelle concessioni demaniali esistenti;"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
             "method": "BROWSER"
           }
         }

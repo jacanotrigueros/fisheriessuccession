@@ -50,6 +50,17 @@
       "foundBy": "it-emilia-romagna-vessel",
       "checkedOn": "2026-12-26",
       "resourceId": "emilia-romagna-giovani-pescatori"
+    },
+    {
+      "id": "it-emilia-romagna-subingresso",
+      "name": "Concessioni demaniali: subingresso",
+      "url": "https://agricoltura.regione.emilia-romagna.it/pesca/acquacoltura/demanio-marittimo",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "reason": "Pagina regionale letta nel browser; cita il subingresso fra le autorizzazioni demaniali.",
+      "foundBy": "it-emilia-romagna-vessel",
+      "checkedOn": "2026-12-27",
+      "resourceId": "emilia-romagna-subingresso-concessione-demaniale"
     }
   ],
   "log": [
@@ -87,9 +98,20 @@
       "date": "2026-12-27",
       "by": "CLAUDE (Claude Code)",
       "summary": "Primo peschereccio: risposto con la scheda regionale già pubblicata."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Letta la pagina regionale sulle concessioni demaniali: il subingresso richiede un’autorizzazione; aggiunta la scheda."
     }
   ],
   "instrumentChecks": [
+    {
+      "expectedId": "it-aquaculture-succession",
+      "status": "FOUND",
+      "leadId": "it-emilia-romagna-subingresso",
+      "checkedOn": "2026-12-27"
+    },
     {
       "expectedId": "it-entry-guidance",
       "status": "NOT_FOUND",
