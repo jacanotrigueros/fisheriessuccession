@@ -2833,6 +2833,56 @@
         "extract": "UNKNOWN"
       },
       "quote": "publicētā satura visas tiesības aizsargātas"
+    },
+    {
+      "host": "eservices.pste.gov.gr",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://eservices.pste.gov.gr/terms/",
+      "readOn": "2026-12-27",
+      "finding": "The terms of use of the region's sites were read; they say nothing that reserves quoting or linking.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "penaxou.gov.gr",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://penaxou.gov.gr/?page_id=5773",
+      "readOn": "2026-12-27",
+      "finding": "Only a copyright line in the footer; no terms of use linked.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "uth.gr",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.uth.gr/en/spoydes/proptychiakes/schools-departments/school-agricultural-sciences/department-ichthyology-and-aquatic-environment",
+      "readOn": "2026-12-27",
+      "finding": "Only a copyright line in the footer; no terms of use linked on the page.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "pin.gov.gr",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://pin.gov.gr/?page_id=821",
+      "readOn": "2026-12-27",
+      "quote": "Απαγορεύεται η αναπαραγωγή, αναδημοσίευση ή διανομή περιεχομένου χωρίς προηγούμενη έγγραφη άδεια.",
+      "finding": "The terms of use forbid reproducing or redistributing content without prior written permission.",
+      "route": "Ask the region for written permission to quote and link.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
