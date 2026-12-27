@@ -129,8 +129,8 @@
       "operator": "Land Oberösterreich",
       "operatorType": "PUBLIC",
       "whatItOffers": "Förderung produktiver Investitionen in die Aquakultur, etwa die Neuerrichtung, Erweiterung oder Modernisierung bestehender Anlagen, nach der Sonderrichtlinie zum EMFAF-Programm Österreich.",
-      "whoCanUseIt": "Natürliche Personen, bestimmte juristische Personen und Personengesellschaften sowie deren Zusammenschlüsse mit Niederlassung in Österreich, nach den Bedingungen der Sonderrichtlinie. Die Seite ist keine Zusage.",
-      "howToAccess": "Die Seite des Landes und die beigefügte Sonderrichtlinie lesen; Stichtage der Auswahl vor einem Antrag prüfen.",
+      "whoCanUseIt": "Natürliche Personen, juristische Personen, im Firmenbuch eingetragene Personengesellschaften und deren Zusammenschlüsse mit Niederlassung in Österreich. Bei juristischen Personen, Personengesellschaften und Zusammenschlüssen darf die Beteiligung von Gebietskörperschaften 25 % nicht übersteigen. Erforderlich sind eine Tätigkeit im Inland im Bereich der Produktion, Verarbeitung oder Vermarktung von Fischerei- und Aquakulturerzeugnissen oder in damit zusammenhängenden Bereichen sowie ein den Programmzielen entsprechendes Vorhaben.",
+      "howToAccess": "Das vollständig ausgefüllte und unterschriebene Antragsformular vor Projektbeginn an die Abteilung Land- und Forstwirtschaft richten. Der zuletzt veröffentlichte Auswahlstichtag war der 31. März 2026. Ein neuer Stichtag ist auf der geprüften Seite nicht angegeben.",
       "accessUrl": "https://www.land-oberoesterreich.gv.at/291054.htm",
       "languages": ["de"],
       "implements": [
@@ -148,7 +148,15 @@
           "quotes": [
             "Im Rahmen des Europäischen Meeres-, Fischerei- und Aquakulturfonds besteht die Möglichkeit im Bereich der Investitionen und Innovationen in der Aquakultur Projekte zu fördern.",
             "Produktive Investitionen in die Aquakultur wie z. B. Neuerrichtung bzw. Erweiterung und/oder Modernisierung bestehender Aquakulturanlagen",
-            "mit Niederlassung in Österreich"
+            "natürliche Personen;",
+            "juristische Personen, sofern die Beteiligung von Gebietskörperschaften 25 % nicht übersteigt;",
+            "im Firmenbuch eingetragene Personengesellschaften, sofern die Beteiligung von Gebietskörperschaften 25 % nicht übersteigt sowie",
+            "deren Zusammenschlüsse (im Folgenden Personenvereinigungen), sofern die Beteiligung von Gebietskörperschaften 25 % nicht übersteigt;",
+            "mit Niederlassung in Österreich, die im Bereich der Produktion, Verarbeitung oder Vermarktung von Fischerei- und Aquakulturerzeugnissen bzw. damit zusammenhängenden Bereichen im Inland tätig sind und ein Vorhaben entsprechend den Zielsetzungen des Programms verfolgen.",
+            "Der Förderantrag ist mittels Antragsformulars vollständig ausgefüllt und unterschrieben an die Abteilung Land- und Forstwirtschaft zu richten.",
+            "Der Antrag ist vor Beginn der Maßnahme/Projekt zu stellen",
+            "Bekanntmachung Stichtag",
+            "31. März 2026"
           ]
         }
       ]
