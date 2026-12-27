@@ -4,27 +4,65 @@
   "country": "DE",
   "region": "bayern",
   "officialName": "Bayern",
-  "published": "2026-12-05",
-  "summary": "Für die gewerbliche Fischerei und Aquakultur in Bayern gibt es hier die nachgewiesenen Angebote des Bundes und der EU. Eigene Einträge des Landes liegen noch nicht vor.",
+  "published": "2026-12-27",
+  "summary": "Für Bayern ist die gesetzliche Regel zur Übertragung oder Pacht von Fischereirechten erfasst.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Die Prüfung landeseigener Quellen für dieses Verzeichnis steht noch aus.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Geprüft wurde vor allem das Fischereigesetz. Die übrigen Angebote des Landes sind nur teilweise untersucht.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.gesetze-bayern.de/Content/Document/BayFischG-12"
+      }
+    ]
   },
-  "metaDescription": "Bundesweite und europäische Informationen für die gewerbliche Fischerei und Aquakultur in Bayern, mit Links zu den amtlichen Quellen.",
+  "metaDescription": "Gesetzliche Regeln zu Fischereirechten in Bayern sowie Informationen des Bundes und der EU für Fischerei und Aquakultur.",
   "metadata": {
     "language": "de",
     "sourcePolicy": "PUBLIC_SOURCES_ONLY",
     "generatedBy": [
       {
-        "id": "catalogue",
-        "tool": "OTHER",
-        "model": "Territorial catalogue",
-        "promptVersion": "1.0.0"
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "1.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "id": "bayern-fischereirechte-uebertragung",
+      "generatorId": "claude-regions-2026-12-27",
+      "name": "Fischereirechte: Übertragung nach dem Bayerischen Fischereigesetz",
+      "metaTitle": "Bayern: Übertragung von Fischereirechten",
+      "metaDescription": "Was das Bayerische Fischereigesetz zur Übertragung von Fischereirechten in Bayern regelt, mit Wortlaut und Link zum Gesetzestext.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Land Bayern",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Ein Fischereirecht, das einen selbstständigen Fischereibetrieb bildet, kann unter Lebenden nur dann geteilt veräußert werden, wenn jeder Teil für sich einen solchen Betrieb bildet. Geht das Recht von Todes wegen auf mehrere Personen über, ist die Fischerei durch einen Vertreter, durch Verpachtung oder über eine Genossenschaft auszuüben.",
+      "whoCanUseIt": "Wer in Bayern ein Fischereirecht übernimmt, erbt oder abgibt. Der Kauf oder das Erbe eines Betriebs überträgt damit keine Genehmigung oder Fangerlaubnis; diese sind gesondert zu prüfen.",
+      "howToAccess": "Den verlinkten Gesetzestext lesen und die aktuell geltende Fassung bei der zuständigen Fischereibehörde bestätigen.",
+      "accessUrl": "https://www.gesetze-bayern.de/Content/Document/BayFischG-12",
+      "languages": ["de"],
+      "sources": [
+        {
+          "url": "https://www.gesetze-bayern.de/Content/Document/BayFischG-12",
+          "title": "Bayerisches Fischereigesetz (BayFiG), Teilung von Fischereirechten",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Bildet ein Fischereirecht einen selbstständigen Fischereibetrieb, kann es durch Rechtsgeschäft unter Lebenden nur dann geteilt veräußert werden, wenn jeder Teil für sich einen selbstständigen Fischereibetrieb bildet.",
+            "Geht ein Fischereirecht oder ein Anteil an einem solchen von Todes wegen auf mehrere Personen über oder wird das Grundstück, mit dem ein Fischereirecht verbunden ist, von mehreren Personen erworben, so ist die Fischerei für Rechnung der Anteilsberechtigten entweder durch einen hierfür ständig bestellten Vertreter oder durch Verpachtung oder durch Anschluss an eine Genossenschaft nach den Art. 28 bis 45 auszuüben."
+          ]
+        }
+      ]
+    }
+  ],
   "news": [],
-  "limitations": []
+  "limitations": [],
+  "metaTitle": "Bayern: Fischerei und Nachfolge"
 }
