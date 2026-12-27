@@ -2950,6 +2950,19 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "svps.sk",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://svps.sk/zvierata/chov-ryb/",
+      "readOn": "2026-12-27",
+      "quote": "Web má informatívny charakter a nie je použiteľný pre právne úkony.",
+      "finding": "The footer of the Slovak State Veterinary and Food Administration states that the site is informative only and reserves nothing about quoting or linking.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
