@@ -4,7 +4,7 @@
   "country": "FR",
   "region": "bretagne",
   "officialName": "Bretagne",
-  "published": "2026-12-27",
+  "published": "2026-12-26",
   "summary": "En Bretagne, une aide FEAMPA soutient l’achat d’un premier navire de pêche d’occasion par de jeunes pêcheurs. Les ressources nationales et européennes présentées sur cette page s’appliquent aussi.",
   "coverage": {
     "status": "PARTIAL",
@@ -25,13 +25,6 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-26",
-        "promptVersion": "1.1.0"
-      },
-      {
-        "id": "claude-regions-2026-12-27",
-        "tool": "CLAUDE",
-        "model": "claude-sonnet-5-6",
-        "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
       }
     ]
@@ -71,11 +64,6 @@
       "implements": [
         {
           "resourceId": "eu-emfaf-first-vessel-acquisition",
-          "named": "FEAMPA",
-          "sourceUrl": "https://www.bretagne.bzh/aides/fiches/installation-des-jeunes-pecheurs/"
-        },
-        {
-          "resourceId": "eu-emfaf",
           "named": "FEAMPA",
           "sourceUrl": "https://www.bretagne.bzh/aides/fiches/installation-des-jeunes-pecheurs/"
         }

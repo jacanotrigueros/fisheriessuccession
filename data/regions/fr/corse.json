@@ -4,7 +4,7 @@
   "country": "FR",
   "region": "corse",
   "officialName": "Corse",
-  "published": "2026-12-27",
+  "published": "2026-12-23",
   "summary": "En Corse, le FEAMPA prévoit une aide à l’installation des jeunes pêcheurs, gérée par l’Office de l’Environnement de la Corse. Les ressources nationales et européennes présentées sur cette page s’appliquent aussi.",
   "coverage": {
     "status": "PARTIAL",
@@ -25,13 +25,6 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.5",
         "processedAt": "2026-12-14",
-        "promptVersion": "1.1.0"
-      },
-      {
-        "id": "claude-regions-2026-12-27",
-        "tool": "CLAUDE",
-        "model": "claude-sonnet-5-6",
-        "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
       }
     ]
@@ -69,11 +62,6 @@
       "implements": [
         {
           "resourceId": "eu-emfaf-first-vessel-acquisition",
-          "named": "FEAMPA",
-          "sourceUrl": "https://www.oec.corsica/FEAMPA-Le-Fonds-Europeen-pour-les-Affaires-Maritimes-la-Peche-et-l-Aquaculture_a39.html"
-        },
-        {
-          "resourceId": "eu-emfaf",
           "named": "FEAMPA",
           "sourceUrl": "https://www.oec.corsica/FEAMPA-Le-Fonds-Europeen-pour-les-Affaires-Maritimes-la-Peche-et-l-Aquaculture_a39.html"
         }
