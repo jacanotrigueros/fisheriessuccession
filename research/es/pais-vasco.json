@@ -6,7 +6,7 @@
     "region": "pais-vasco"
   },
   "language": "es",
-  "updatedOn": "2026-12-14",
+  "updatedOn": "2026-12-26",
   "context": [
     "La división territorial de País Vasco sirve para investigar recursos específicos y no supone que exista una ayuda o un permiso transferible.",
     "Los permisos de buque, las autorizaciones acuícolas y la propiedad del negocio son cuestiones diferentes: no se presume la transferencia automática de ninguno."
@@ -40,6 +40,17 @@
       "foundBy": "es-pais-vasco-fempa",
       "checkedOn": "2026-12-14",
       "resourceId": "euskadi-jovenes-pescadores-primer-buque"
+    },
+    {
+      "id": "es-pais-vasco-formacion-2026",
+      "name": "Ayudas a la formación en el sector pesquero",
+      "url": "https://www.euskadi.eus/ayuda_subvencion/fempa-formacion-en-el-sector-pesquero-2026/web01-tramite/es/",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "reason": "Página del Gobierno Vasco leída en navegador; la información de euskadi.eus es reutilizable citando fuente y fecha.",
+      "foundBy": "es-pais-vasco-fempa",
+      "checkedOn": "2026-12-26",
+      "resourceId": "euskadi-formacion-a-bordo"
     }
   ],
   "log": [
@@ -57,6 +68,11 @@
       "date": "2026-12-14",
       "by": "CLAUDE",
       "summary": "Se admite la ayuda del primer buque: el artículo 36.2 del Decreto 91/2023 permite reutilizar la información de euskadi.eus sin autorización previa, citando fuente y fecha."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Admitida la ayuda a la formación a bordo tras leer la página de la convocatoria de 2026."
     }
   ]
 }

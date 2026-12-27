@@ -4,15 +4,23 @@
   "country": "ES",
   "region": "cantabria",
   "officialName": "Cantabria",
-  "published": "2026-12-22",
-  "summary": "Este directorio recoge las normas para cambiar el titular de un establecimiento de acuicultura en Cantabria. Los demás recursos autonómicos siguen pendientes.",
+  "published": "2026-12-26",
+  "summary": "Este directorio recoge, para Cantabria, la ayuda a jóvenes pescadores para la compra del primer barco y las normas para cambiar el titular de un establecimiento de acuicultura y sobre la licencia de marisqueo a pie. La formación y las transmisiones de permisos de buque siguen pendientes.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Se leyó una página oficial sobre Cantabria el 4 de diciembre de 2026. No se han revisado los demás recursos autonómicos. El 22 de diciembre de 2026 se leyeron en el BOE normas sobre quién puede continuar la actividad.",
+    "note": "Se leyó una página oficial sobre Cantabria el 4 de diciembre de 2026, el 22 de diciembre normas del BOE sobre quién puede continuar la actividad y el 26 de diciembre la ayuda al primer barco y su convocatoria de 2026. No se han revisado los demás recursos autonómicos.",
     "methods": [
       {
         "method": "OFFICIAL_GAZETTE",
         "detail": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-8105"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.cantabria.es/detalle/-/journal_content/56_INSTANCE_DETALLE/16401/35349495"
+      },
+      {
+        "method": "OFFICIAL_GAZETTE",
+        "detail": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=438171"
       }
     ]
   },
@@ -32,6 +40,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-22",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
       }
     ]
@@ -102,8 +117,165 @@
           ]
         }
       ]
+    },
+    {
+      "generatorId": "claude-2026-12-26",
+      "id": "cantabria-primer-barco-jovenes-pescadores",
+      "name": "Ayudas para la compra del primer barco por jóvenes pescadores",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Consejería de Desarrollo Rural, Ganadería, Pesca y Alimentación, Gobierno de Cantabria",
+      "operatorType": "PUBLIC",
+      "metaTitle": "Cantabria: ayuda para el primer barco de pesca",
+      "metaDescription": "Ayuda de Cantabria a jóvenes pescadores para comprar su primer barco. El extracto de 2026 dio un mes de plazo desde julio.",
+      "whatItOffers": "Ayuda para la primera adquisición de un buque de pesca, total, conjunta o parcial, cofinanciada por el FEMPA. La convocatoria fija un máximo general del 40 % de los gastos subvencionables y contempla el 100 % para buques destinados exclusivamente a la pesca costera artesanal. Sin embargo, el reglamento europeo del fondo hace prevalecer el límite del 40 % para la primera adquisición de buques. La aplicación del 100 % queda sin confirmar. No hay un importe fijo en euros por persona: es un porcentaje de los gastos subvencionables, con el valor del buque acreditado por una tasación pericial que aporta quien la pide. La pesca costera artesanal es la de buques de menos de 12 metros de eslora total sin artes de arrastre. Si el crédito no alcanza, se prorratea según la puntuación de cada solicitud, bajando un 0,1 % por puesto y, si aún se supera el crédito, aplicando un coeficiente. La cofinanciación europea de estas operaciones puede llegar al 70 %.",
+      "whoCanUseIt": "Personas de no más de 40 años que hayan trabajado al menos cinco años como pescador o tengan una cualificación adecuada (Patrón Local de Pesca o Patrón Costero Polivalente, según la eslora del buque entre perpendiculares), y sociedades que pertenezcan al 100 % a personas que cumplan esas condiciones. La convocatoria de 2026 pide a la persona física domicilio fiscal en Cantabria. En la compra conjunta, cada persona debe cumplirlas; en la parcial hace falta al menos el 33 % del buque o de sus acciones. El buque no puede superar los 24 metros de eslora total, debe estar equipado, operativo y sin baja definitiva solicitada, pertenecer a un segmento de flota en equilibrio y llevar en el registro de la flota de la Unión al menos tres años (pesca costera artesanal) o cinco (otros), y como máximo treinta. Las bases exigen además estar de alta o en situación asimilada en el Régimen Especial de la Seguridad Social de los Trabajadores del Mar. La inversión debe mantenerse cinco años desde el pago final.",
+      "howToAccess": "Con la solicitud del anexo I de cada convocatoria, dirigida a la Consejería y presentada en el Registro Electrónico General del Gobierno de Cantabria o en los demás registros previstos. Información administrativa en el 012. La página de la ayuda indica que no hay tasa, un plazo de resolución de 6 meses y silencio negativo.",
+      "accessUrl": "https://www.cantabria.es/detalle/-/journal_content/56_INSTANCE_DETALLE/16401/35349495",
+      "instrumentType": "GRANT",
+      "purposes": ["FIRST_ESTABLISHMENT"],
+      "targetProfiles": ["NEW_ENTRANT"],
+      "languages": ["es"],
+      "calls": [
+        {
+          "id": "2026",
+          "name": "Convocatoria para 2026",
+          "state": "CLOSED",
+          "opens": "2026-07-17",
+          "sourceUrl": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=438171",
+          "consultedOn": "2026-12-26",
+          "amounts": [
+            {
+              "measure": "BUDGET_TOTAL",
+              "label": "Cuantía total máxima de la convocatoria de 2026, ampliable",
+              "value": 50000,
+              "unit": "EUR",
+              "asOf": "2026-07-16",
+              "sourceUrl": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=438171"
+            }
+          ],
+          "terms": "El extracto se publicó el 16 de julio de 2026 y dio un mes a partir del día siguiente para presentar las solicitudes."
+        }
+      ],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf-first-vessel-acquisition",
+          "named": "FEMPA",
+          "sourceUrl": "https://www.cantabria.es/detalle/-/journal_content/56_INSTANCE_DETALLE/16401/35349495"
+        }
+      ],
+      "notes": "La ayuda es para comprar el barco. Ninguna de las páginas leídas dice que la compra o la ayuda den un permiso, una licencia o una cuota de pesca.",
+      "sources": [
+        {
+          "url": "https://www.cantabria.es/detalle/-/journal_content/56_INSTANCE_DETALLE/16401/35349495",
+          "title": "Ayudas para apoyar la compra del primer barco, destinadas a jóvenes pescadores (Gobierno de Cantabria)",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "La finalidad de las ayudas reguladas es facilitar el acceso a la propiedad del primer buque de pesca por parte de jóvenes pescadores.",
+            "Las personas físicas que no tengan más de 40 años de edad en la fecha de presentación de la solicitud de ayuda",
+            "hayan trabajado al menos cinco años como pescador o hayan adquirido una cualificación adecuada",
+            "cofinanciadas por el Fondo Europeo Marítimo, de Pesca y de Acuicultura (FEMPA)",
+            "propietario de al menos el 33 % del buque o de las acciones del buque",
+            "título de Patrón Local de Pesca para buques menores o iguales a 12 metros de eslora entre perpendiculares",
+            "cada una de las cuales cumpla las condiciones establecidas en el apartado 1 a).",
+            "durante al menos los tres años civiles anteriores al año de presentación de la solicitud de apoyo",
+            "durante al menos cinco años civiles en el caso de otro tipo de buque.",
+            "como máximo durante los treinta años civiles anteriores",
+            "muestre equilibrio con las posibilidades de pesca disponibles",
+            "Esté operativo e inscrito en el censo de la Flota Pesquera Operativa y no tenga solicitada la baja definitiva.",
+            "Teléfono de información administrativa: llame al 012",
+            "Tasa/Precio público: No",
+            "Plazo de resolución: 6 Meses",
+            "Efectos del Silencio Administrativo o Inactividad de la Administración: Negativo"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=438171",
+          "title": "Extracto de la Resolución de 9 de julio de 2026, BOC núm. 136",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "cuyo domicilio fiscal se encuentre en Cantabria",
+            "con una cuantía total máxima de 50.000,00 euros.",
+            "no puede exceder del 40% de los gastos subvencionables",
+            "en el plazo de un mes a partir del día siguiente al de la publicación",
+            "se podrá conceder el 100% de ayuda respecto a los gastos subvencionables",
+            "No tenga más de 24 metros de eslora total"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=393662",
+          "title": "Orden DES/28/2023, bases reguladoras, BOC núm. 181",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "podrán ser cofinanciadas hasta un 70% por la",
+            "mediante una tasación pericial del mismo",
+            "para atender las solicitudes presentadas en su intensidad máxima se procederá a",
+            "la realización de un prorrateo, teniendo en cuenta la valoración de las solicitudes",
+            "0,1% por cada puesto que se desciende en la lista priorizada por la valoración",
+            "Régimen Especial de la Seguridad Social de los Trabajadores del Mar",
+            "durante los cinco años siguientes a la fecha del pago final"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://www.cantabria.es/web/atencion-a-la-ciudadania",
+          "title": "Atención Ciudadana del Gobierno de Cantabria",
+          "consultedOn": "2026-12-26",
+          "quotes": ["oac@gobcantabria.es", "012 (INFORMACIÓN GENERAL TELEFÓNICA)"],
+          "verification": {
+            "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2021-80950",
+          "title": "Reglamento (UE) 2021/1139, artículo 41 y anexo III",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "y, al mismo tiempo, en la fila 1 de dicho anexo, se aplicará el porcentaje máximo de intensidad de la ayuda a que se hace referencia en la fila 1.",
+            "Operaciones subvencionadas en virtud de los artículos 17, 18 y 19",
+            "de eslora total inferior a 12 metros que no utilicen los artes de pesca de arrastre"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
+        }
+      ],
+      "accessCostType": "FREE",
+      "contactPoints": [
+        {
+          "channel": "EMAIL",
+          "label": "Oficina de Atención Ciudadana del Gobierno de Cantabria (información general; teléfono 012)",
+          "value": "oac@gobcantabria.es",
+          "sourceUrl": "https://www.cantabria.es/web/atencion-a-la-ciudadania"
+        }
+      ],
+      "notPublished": [
+        {
+          "question": "AMOUNT_PER_BENEFICIARY",
+          "sourceUrl": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=393662"
+        }
+      ]
     }
   ],
   "news": [],
-  "limitations": ["No se han revisado los demás permisos, ayudas y cursos de Cantabria."]
+  "limitations": [
+    "No se han revisado los demás permisos, ayudas y cursos de Cantabria.",
+    "La convocatoria de 2026 del primer barco está cerrada y no se ha documentado una posterior."
+  ]
 }

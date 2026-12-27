@@ -153,6 +153,17 @@
       "foundBy": "galicia-training-aixola",
       "checkedOn": "2026-12-27",
       "resourceId": "galicia-aixola-oficios-maritimos"
+    },
+    {
+      "id": "galicia-embarque-estudiantes-pe610c",
+      "name": "Ayudas por el embarque de estudiantes náutico-pesqueros (PE610C)",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20260526/AnuncioG0427-120526-0002_es.html",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "reason": "Extracto oficial del DOG leído en navegador; el aviso del portal de la Xunta permite reutilizar citando la fuente. No se enlaza la sede electrónica.",
+      "foundBy": "galicia-formacion-mar",
+      "checkedOn": "2026-12-26",
+      "resourceId": "galicia-embarque-estudiantes-nautico-pesqueros"
     }
   ],
   "log": [
@@ -185,6 +196,11 @@
       "date": "2026-12-27",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Añadido el centro de formación A Aixola a partir de la web del FEMPA Galicia. La web del centro se reserva sus contenidos y no se utiliza."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Admitida la ayuda PE610C tras leer su extracto en el DOG."
     }
   ]
 }
