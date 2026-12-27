@@ -59,6 +59,11 @@
       "date": "2026-12-27",
       "by": "CLAUDE (Claude Code)",
       "summary": "Grand Est : recherches propres à la région effectuées le 27.12.2026 ; réponses aux dispositifs attendus consignées."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Page Grand Est d’aide à l’installation lue ; elle ne répond pas au point autorisation et reprise."
     }
   ],
   "instrumentChecks": [
@@ -72,6 +77,12 @@
       "expectedId": "fr-instrument-2",
       "status": "NOT_FOUND",
       "reason": "Recherche du 27.12.2026 : « pêche professionnelle eau douce Rhin Moselle licence ». Apparus : un projet de cahier des charges des baux de pêche (Moselle, 2023-2027) et un cahier des charges de la Marne, non lus, et un dossier de l'Ain ; aucun dispositif de transmission de licences de pêche propre au Grand Est n'a été identifié.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-3",
+      "status": "NOT_FOUND",
+      "reason": "La page régionale lue décrit une aide financière à l’installation en aquaculture et dans le secteur équin, pas une autorisation ni une reprise d’exploitation aquacole.",
       "checkedOn": "2026-12-27"
     },
     {

@@ -33,10 +33,21 @@
       "name": "FEAMPA REGION GUADELOUPE – Jeunes pêcheurs",
       "url": "https://www.europe-guadeloupe.fr/financement/feampa-jeunes-pecheurs/",
       "kind": "FINANCIAL_SUPPORT",
-      "status": "TO_CHECK",
-      "reason": "TA 1.1.2.1: premier navire d'occasion, 40 ans ou moins, brevet de commandement et expérience ou qualification adéquate. Acquisition partielle à partir de 33 %. Vérifier calendrier et dépôt. Mentions légales interdisent la reproduction électronique sans autorisation expresse.",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Aucune permission de réutilisation trouvée sur le site.",
       "foundBy": "fr-guadeloupe-entry",
-      "checkedOn": "2026-11-30"
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "id": "fr-guadeloupe-formation-maritime",
+      "name": "Formations maritimes (rentrée 2026)",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/01092026_DP.Rentree_classe_maritimes_2026.pdf",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Le document du ministère lu au navigateur cite des formations maritimes en Guadeloupe, dont un baccalauréat professionnel à compter de 2026.",
+      "foundBy": "fr-guadeloupe-entry",
+      "checkedOn": "2026-12-27",
+      "resourceId": "fr-lycees-professionnels-maritimes"
     }
   ],
   "log": [
@@ -59,9 +70,26 @@
       "date": "2026-12-27",
       "by": "CLAUDE (Claude Code)",
       "summary": "Guadeloupe : recherches propres à la région effectuées le 27.12.2026 ; réponses aux dispositifs attendus consignées."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Formation : répondu avec les établissements de formation maritime cités par le ministère pour la rentrée 2026."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Page de l’aide au premier navire lue ; non publiable."
     }
   ],
   "instrumentChecks": [
+    {
+      "expectedId": "fr-instrument-1",
+      "status": "NOT_PUBLISHABLE",
+      "leadId": "fr-guadeloupe-jeunes-pecheurs",
+      "reason": "La Région publie un soutien FEAMPA à l’acquisition d’un premier navire d’occasion, mais le site ne donne pas de permission de réutilisation.",
+      "checkedOn": "2026-12-27"
+    },
     {
       "expectedId": "fr-instrument-2",
       "status": "NOT_FOUND",
@@ -72,6 +100,12 @@
       "expectedId": "fr-instrument-3",
       "status": "NOT_FOUND",
       "reason": "Recherche du 27.12.2026 : « aquaculture reprise Guadeloupe ». Lus le flyer aquaculture de la Direction de la mer (promotion des métiers, sans démarche) et une fiche d'aide régionale aux jeunes de l'économie bleue (création ou développement d'entreprise, sans autorisation ni reprise aquacole). Aucune procédure de reprise d'une exploitation aquacole n'a été identifiée.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-4",
+      "status": "FOUND",
+      "leadId": "fr-guadeloupe-formation-maritime",
       "checkedOn": "2026-12-27"
     }
   ]

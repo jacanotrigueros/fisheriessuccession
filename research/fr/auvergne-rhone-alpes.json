@@ -38,6 +38,16 @@
       "status": "TO_CHECK",
       "reason": "Piste de recherche sur les lots de pêche professionnelle en eau douce. Ouverture directe échouée (502); consulter la préfecture et le cahier des charges en vigueur. Aucune absence de dispositif établie.",
       "foundBy": "fr-auvergne-rhone-alpes-capture"
+    },
+    {
+      "id": "fr-ara-btsa-aquaculture",
+      "name": "BTSA aquaculture, CFPPA de Cibeins (Misérieux)",
+      "url": "https://www.onisep.fr/ressources/structures-enseignement/auvergne-rhone-alpes/ain/cfppa-de-cibeins/btsa-aquaculture",
+      "kind": "TRAINING",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "L’Onisep soumet toute reproduction de ses contenus à autorisation préalable.",
+      "foundBy": "fr-auvergne-rhone-alpes-entry",
+      "checkedOn": "2026-12-27"
     }
   ],
   "log": [
@@ -60,6 +70,11 @@
       "date": "2026-12-27",
       "by": "CLAUDE (Claude Code)",
       "summary": "Auvergne-Rhône-Alpes : recherches propres à la région effectuées le 27.12.2026 ; réponses aux dispositifs attendus consignées."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Fiche Onisep d’une formation aquacole et conditions de réutilisation lues ; non publiable."
     }
   ],
   "instrumentChecks": [
@@ -79,6 +94,13 @@
       "expectedId": "fr-instrument-3",
       "status": "NOT_FOUND",
       "reason": "Recherche du 27.12.2026 : « pisciculture autorisation reprise Auvergne-Rhône-Alpes » et « plan pêche aquaculture 2023 2027 ». Apparus : une synthèse de la DRAAF sur l'aquaculture et un article de 2019 sur le plan régional précédent. Aucune procédure ou aide régionale actuelle de reprise ou d'autorisation d'une exploitation aquacole n'a été trouvée. La synthèse n'a pas été lue.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-4",
+      "status": "NOT_PUBLISHABLE",
+      "leadId": "fr-ara-btsa-aquaculture",
+      "reason": "Une formation BTSA aquaculture existe d’après l’Onisep, qui interdit la reproduction de ses contenus sans autorisation.",
       "checkedOn": "2026-12-27"
     }
   ]

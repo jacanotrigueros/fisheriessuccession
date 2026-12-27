@@ -38,6 +38,16 @@
       "status": "TO_CHECK",
       "reason": "Piste de recherche; ouverture directe échouée (502). Vérifier les lots professionnels, leur attribution et les conditions de réutilisation, sans inclure les licences amateurs.",
       "foundBy": "fr-bourgogne-franche-comte-capture"
+    },
+    {
+      "id": "fr-bfc-btsa-aquaculture",
+      "name": "BTSA aquaculture, lycée agricole du Morvan (Château-Chinon)",
+      "url": "https://www.onisep.fr/ressources/structures-enseignement/bourgogne-franche-comte/nievre/lycee-professionnel-agricole-du-morvan/btsa-aquaculture",
+      "kind": "TRAINING",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "L’Onisep soumet toute reproduction de ses contenus à autorisation préalable.",
+      "foundBy": "fr-bourgogne-franche-comte-entry",
+      "checkedOn": "2026-12-27"
     }
   ],
   "log": [
@@ -60,6 +70,11 @@
       "date": "2026-12-27",
       "by": "CLAUDE (Claude Code)",
       "summary": "Bourgogne-Franche-Comté : recherches propres à la région effectuées le 27.12.2026 ; réponses aux dispositifs attendus consignées."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Fiche Onisep d’une formation aquacole et conditions de réutilisation lues ; non publiable."
     }
   ],
   "instrumentChecks": [
@@ -79,6 +94,13 @@
       "expectedId": "fr-instrument-3",
       "status": "NOT_FOUND",
       "reason": "Recherche du 27.12.2026 : « aide installation pisciculture » et « reprise exploitation piscicole » en Bourgogne-Franche-Comté. Apparue une note de la DRAAF sur l'aquaculture, non lue ; aucune procédure régionale d'autorisation ou de reprise d'une exploitation aquacole n'a été identifiée. Seuls les résultats de recherche ont été examinés.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-4",
+      "status": "NOT_PUBLISHABLE",
+      "leadId": "fr-bfc-btsa-aquaculture",
+      "reason": "Une formation BTSA aquaculture existe d’après l’Onisep, qui interdit la reproduction de ses contenus sans autorisation.",
       "checkedOn": "2026-12-27"
     }
   ]
