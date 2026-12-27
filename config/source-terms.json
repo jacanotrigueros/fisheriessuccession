@@ -2994,6 +2994,43 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "www.zut.edu.pl",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.zut.edu.pl/polityka-plikow-cookie.html",
+      "readOn": "2026-12-27",
+      "finding": "The privacy, cookie and third-party materials page carries no condition on reusing or linking the university's own texts.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "rekrutacja.uwm.edu.pl",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://rekrutacja.uwm.edu.pl/",
+      "readOn": "2026-12-27",
+      "finding": "The footer carries only a general all-rights-reserved line.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      },
+      "quote": "Wszelkie prawa zastrzeżone / All rights reserved"
+    },
+    {
+      "host": "cwrkdiz.poznan.pl",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://cwrkdiz.poznan.pl/",
+      "readOn": "2026-12-27",
+      "finding": "The footer carries a copyright sign and no restriction on quoting or linking.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

@@ -4,12 +4,17 @@
   "country": "PL",
   "region": "warminsko-mazurskie",
   "officialName": "Warmińsko-mazurskie",
-  "published": "2026-12-05",
-  "summary": "Ta edycja nie zawiera zasobów rybackich ani akwakulturowych właściwych dla tego województwa. Poniżej znajdziesz zasoby krajowe i unijne.",
+  "published": "2026-12-27",
+  "summary": "Uniwersytet Warmińsko-Mazurski w Olsztynie ma w ofercie studia na kierunku Ichtiologia i akwakultura.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Przegląd źródeł dotyczących tego województwa pozostaje do wykonania.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Dla tego zapisu przeczytano ulotkę wydziału; pozostałe źródła województwa nie zostały w pełni sprawdzone.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://rekrutacja.uwm.edu.pl/wp-content/uploads/2026/02/WBZ-2026-2027.pdf"
+      }
+    ]
   },
   "metadata": {
     "language": "pl",
@@ -20,10 +25,57 @@
         "tool": "OTHER",
         "model": "Territorial catalogue",
         "promptVersion": "1.0.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27b",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "2.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "id": "warminsko-mazurskie-uwm-ichtiologia",
+      "name": "Ichtiologia i akwakultura – studia I stopnia na UWM w Olsztynie",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Uniwersytet Warmińsko-Mazurski w Olsztynie, Wydział Bioinżynierii Zwierząt",
+      "operatorType": "UNKNOWN",
+      "whatItOffers": "Stacjonarne studia I stopnia na kierunku Ichtiologia i akwakultura (7 semestrów). Ulotka wydziału wymienia wśród miejsc pracy gospodarstwa rybackie, ośrodki zarybieniowe i firmy akwakultury.",
+      "whoCanUseIt": "Kandydaci na studia I stopnia; w rekrutacji uwzględnia się 3 przedmioty maturalne do wyboru z listy podanej w ulotce.",
+      "howToAccess": "Rekrutacja przez portal rekrutacyjny UWM. Przeczytana ulotka dotyczy roku 2026/2027; terminów kolejnej rekrutacji nie odczytano.",
+      "accessUrl": "https://rekrutacja.uwm.edu.pl/wp-content/uploads/2026/02/WBZ-2026-2027.pdf",
+      "languages": [
+        "pl"
+      ],
+      "calls": [],
+      "notes": "Są to studia, a nie doradztwo dla nowych przedsiębiorców. Dyplom nie daje zezwolenia połowowego ani uprawnienia do prowadzenia gospodarstwa rybackiego.",
+      "sources": [
+        {
+          "url": "https://rekrutacja.uwm.edu.pl/wp-content/uploads/2026/02/WBZ-2026-2027.pdf",
+          "title": "WBZ 2026-2027: ulotka Wydziału Bioinżynierii Zwierząt UWM",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "ICHTIOLOGIA I AKWAKULTURA",
+            "studia I stopnia (7 semestrów)",
+            "stacjonarne",
+            "gospodarstwach rybackich, ośrodkach zarybieniowych",
+            "(3 przedmioty do wyboru)"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ],
+      "generatorId": "claude-regions-2026-12-27b"
+    }
+  ],
   "news": [],
   "limitations": []
 }
