@@ -4,7 +4,7 @@
   "country": "DE",
   "region": "niedersachsen",
   "officialName": "Niedersachsen",
-  "published": "2026-12-27",
+  "published": "2026-12-06",
   "summary": "Die Förderdatenbank nennt einen Zuschuss zur Ausbildung in der Binnenfischerei in Niedersachsen.",
   "metaTitle": "Niedersachsen: Ausbildungsförderung in der Binnenfischerei",
   "metaDescription": "Förderung der Ausbildung zur Fischwirtin oder zum Fischwirt in Niedersachsen. Antrag per Post bei der Landwirtschaftskammer.",
@@ -71,13 +71,12 @@
         {
           "url": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Niedersachsen/foerderung-der-binnenfischerei-und-aquakultur.html",
           "title": "Förderung der Binnenfischerei und Aquakultur",
-          "consultedOn": "2026-12-27",
+          "consultedOn": "2026-12-06",
           "quotes": [
             "Förderberechtigte: Kommune, Öffentliche Einrichtung, Unternehmen, Verband/Vereinigung",
             "Berufsausbildung zur Fischwirtin/zum Fischwirt",
             "Stellen Sie Ihren Antrag bitte postalisch bei der Landwirtschaftskammer Niedersachsen.",
-            "Richtlinie über die Gewährung von Zuwendungen zur Förderung der Binnenfischerei und Aquakultur in Niedersachsen vom: 02.09.2025",
-            "mit Mitteln des Europäischen Meeres-, Fischerei- und Aquakulturfonds (EMFAF)"
+            "Richtlinie über die Gewährung von Zuwendungen zur Förderung der Binnenfischerei und Aquakultur in Niedersachsen vom: 02.09.2025"
           ]
         }
       ],
@@ -85,13 +84,6 @@
       "legalBasis": [
         {
           "title": "Richtlinie über die Gewährung von Zuwendungen zur Förderung der Binnenfischerei und Aquakultur in Niedersachsen",
-          "sourceUrl": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Niedersachsen/foerderung-der-binnenfischerei-und-aquakultur.html"
-        }
-      ],
-      "implements": [
-        {
-          "resourceId": "eu-emfaf",
-          "named": "Europäischen Meeres-, Fischerei- und Aquakulturfonds (EMFAF)",
           "sourceUrl": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Niedersachsen/foerderung-der-binnenfischerei-und-aquakultur.html"
         }
       ]

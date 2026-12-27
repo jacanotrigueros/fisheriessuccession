@@ -4,7 +4,7 @@
   "country": "DE",
   "region": "nordrhein-westfalen",
   "officialName": "Nordrhein-Westfalen",
-  "published": "2026-12-27",
+  "published": "2026-12-05",
   "summary": "Die EMFAF-Richtlinie regelt Zuschüsse für den Einstieg in die gewerbliche Fischerei und Aquakultur in Nordrhein-Westfalen.",
   "metaTitle": "NRW: Förderung für Fischerei und Aquakultur",
   "metaDescription": "Offizielle Förderregeln für den Einstieg in die Fischerei oder Aquakultur in Nordrhein-Westfalen und der Antragsweg über die Landwirtschaftskammer.",
@@ -71,7 +71,7 @@
         {
           "url": "https://recht.nrw.de/mblnrw/2023-s1103/",
           "title": "MBl. NRW. 2023 S. 1103",
-          "consultedOn": "2026-12-27",
+          "consultedOn": "2026-12-05",
           "quotes": [
             "Neueinsteigerinnen und Neueinsteiger im Sinn dieser Richtlinie sind natürliche oder juristische Personen, die beabsichtigen, sich erstmalig kommerziell in der Fischerei, Aquakultur oder Verarbeitung von Fischerei- und Aquakulturerzeugnissen in Nordrhein-Westfalen zu betätigen.",
             "Die Absichten müssen ausreichend konkret sein und es muss eine passende Qualifikation vorliegen.",
@@ -82,16 +82,8 @@
             "Bewilligungsbehörde ist der Direktor der Landwirtschaftskammer Nordrhein-Westfalen als Landesbeauftragter.",
             "Die benötigten Antragsunterlagen stehen auf der Internetseite der Landwirtschaftskammer Nordrhein-Westfalen (www.landwirtschaftskammer.de) zur Verfügung.",
             "Die Anträge werden einem zweistufigen Auswahlverfahren unterzogen.",
-            "Dieser Runderlass tritt am Tag nach der Veröffentlichung in Kraft und mit Ablauf des 31. Dezember 2029 außer Kraft.",
-            "nach der Verordnung über den Europäischen Meeres-, Fischerei- und Aquakulturfonds (EMFAF-Richtlinie NRW)"
+            "Dieser Runderlass tritt am Tag nach der Veröffentlichung in Kraft und mit Ablauf des 31. Dezember 2029 außer Kraft."
           ]
-        }
-      ],
-      "implements": [
-        {
-          "resourceId": "eu-emfaf",
-          "named": "Europäischen Meeres-, Fischerei- und Aquakulturfonds",
-          "sourceUrl": "https://recht.nrw.de/mblnrw/2023-s1103/"
         }
       ]
     }
