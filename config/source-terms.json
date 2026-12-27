@@ -2669,6 +2669,19 @@
       "readOn": "2026-12-26",
       "termsUrl": "https://boc.cantabria.es/boces/mostrarHipervinculo.do?idLink=148",
       "route": "A notice that requires authorisation to quote or link, or a request from the operator, would keep the host out."
+    },
+    {
+      "host": "alieia.hcg.gr",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://opi.gr/vivliothiki/nomos-2121-1993/",
+      "readOn": "2026-12-27",
+      "finding": "The host displays an all-rights-reserved notice. Article 2(5) of Greek Law 2121/1993 (read at termsUrl) excludes official legislative texts from protection, and only the text of a statute is cited.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      },
+      "quote": "Η προστασία του παρόντος νόμου δεν εκτείνεται σε επίσημα κείμενα"
     }
   ]
 }
