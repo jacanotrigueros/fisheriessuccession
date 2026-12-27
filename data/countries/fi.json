@@ -3,11 +3,11 @@
   "schemaId": "country-snapshot",
   "country": "FI",
   "officialName": "Suomi",
-  "published": "2026-12-26",
+  "published": "2026-12-27",
   "summary": "Täältä löydät, miten aloittava kalastaja saa tukea ja neuvoja, miten rekisteröidyt kaupalliseksi kalastajaksi, miten kalastusalus rekisteröidään, milloin yksityiselle vesialueelle voi saada kaupallisen kalastuksen luvan ja miten vesiviljelijä ilmoittautuu rekisteriin.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "5. joulukuuta 2026 luettiin neljä Suomi.fi-palvelukuvausta ja 14. joulukuuta 2026 merijakalatalous.fi-sivuston sivut aloittavan kalastajan tuista, kalastuksen investoinneista ja kalaleader-ryhmistä. 26. joulukuuta 2026 lisättiin yksi kalatalousalan tutkintokoulutus Opintopolusta; muuta koulutustarjontaa ei ole kartoitettu kattavasti. Alusten tai lupien siirtoa uudelle omistajalle ei ole vielä dokumentoitu.",
+    "note": "5. joulukuuta 2026 luettiin neljä Suomi.fi-palvelukuvausta ja 14. joulukuuta 2026 merijakalatalous.fi-sivuston sivut aloittavan kalastajan tuista, kalastuksen investoinneista ja kalaleader-ryhmistä. 26. joulukuuta 2026 lisättiin yksi kalatalousalan tutkintokoulutus Opintopolusta; muuta koulutustarjontaa ei ole kartoitettu kattavasti. 27. joulukuuta 2026 lisättiin Finlexistä kalastuslain rekisteröitymissäännökset ja siirrettävän kiintiökäyttöoikeuden siirto. Alusten ja alueellisten lupien siirtoa uudelle omistajalle ei ole vielä dokumentoitu.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
@@ -414,6 +414,73 @@
       "notes": "Hakemisto ei julkaise yhteyshenkilöiden henkilötietoja.",
       "metaTitle": "Kalatalouden perustutkinto Suomessa: Livia",
       "metaDescription": "Ammattiopisto Livian kalatalouden perustutkinto: toisen asteen ammatillinen pätevyys kalatalouden työtehtäviin, lähiopetuksena."
+    },
+    {
+      "id": "fi-kalastuslaki-kaupallinen-kalastaja",
+      "generatorId": "claude-2026-12-26",
+      "name": "Kalastuslaki: kaupalliseksi kalastajaksi rekisteröityminen",
+      "metaTitle": "Kalastuslaki ja kaupallinen kalastaja",
+      "metaDescription": "Kalastuslaki määrää, kuka voi rekisteröityä kaupalliseksi kalastajaksi ja miten kaupalliset kalastajat jaetaan ryhmiin.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Suomen eduskunta",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Kalastuslain säännökset kaupallisen kalastajan rekisteröitymisestä ja kaupallisten kalastajien jakamisesta ryhmiin.",
+      "whoCanUseIt": "Ne, jotka aikovat aloittaa kaupallisen kalastuksen tai jatkaa toisen harjoittamaa kalastusta.",
+      "howToAccess": "Lue rekisteröitymistä ja kalastajaryhmiä koskevat pykälät Finlexistä. Rekisteröityminen tehdään viranomaiselle.",
+      "accessUrl": "https://www.finlex.fi/fi/lainsaadanto/2015/379",
+      "languages": ["fi"],
+      "calls": [],
+      "notes": "Rekisteröityminen ei yksin anna oikeutta kalastaa tiettyä vesialuetta tai kiintiötä.",
+      "sources": [
+        {
+          "url": "https://www.finlex.fi/fi/lainsaadanto/2015/379",
+          "title": "Kalastuslaki 379/2015, Finlex",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Kaupalliseksi kalastajaksi voi rekisteröityä luonnollinen henkilö tai oikeushenkilö",
+            "Kaupalliset kalastajat jaetaan ryhmiin I ja II."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fi-siirrettavan-kayttooikeuden-siirto",
+      "generatorId": "claude-2026-12-26",
+      "name": "Siirrettävän kalastuskiintiön käyttöoikeuden siirtäminen",
+      "metaTitle": "Kalastuskiintiöosuuden siirto toiselle kalastajalle",
+      "metaDescription": "Siirrettävän käyttöoikeuden voi siirtää laissa säädetyin ehdoin toiselle kaupalliselle kalastajalle; siirto merkitään rekisteriin.",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Elinvoimakeskus",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Lain mukainen menettely, jolla siirrettävä käyttöoikeus siirretään kokonaan tai osittain toiselle kaupalliselle kalastajalle.",
+      "whoCanUseIt": "Siirrettävän käyttöoikeuden haltija sekä tämän kuolin- tai konkurssipesä. Saajan on täytettävä laissa säädetyt ehdot.",
+      "howToAccess": "Siirtäjä ja siirron saaja hakevat yhdessä siirron merkitsemistä rekisteriin.",
+      "accessUrl": "https://www.finlex.fi/fi/lainsaadanto/2016/1048",
+      "languages": ["fi"],
+      "calls": [],
+      "notes": "Laki asettaa rajoituksia muun muassa siirrettävien käyttöoikeuksien enimmäismäärälle. Aluksen kauppa ei yksin siirrä käyttöoikeutta.",
+      "sources": [
+        {
+          "url": "https://www.finlex.fi/fi/lainsaadanto/2016/1048",
+          "title": "Laki Euroopan unionin yhteisen kalastuspolitiikan kansallisesta täytäntöönpanosta 1048/2016, Finlex",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Siirrettävän käyttöoikeuden haltijalla on oikeus siirtää siirrettävä käyttöoikeus kokonaan tai osittain kaupalliselle kalastajalle, joka omistaa merialueen kaupalliseen kalastukseen rekisteröidyn kalastusaluksen.",
+            "Siirrettävän käyttöoikeuden haltijan kuolin- tai konkurssipesä voi siirtää siirrettävän käyttöoikeuden samoilla edellytyksillä kuin alkuperäinen oikeudenomistaja.",
+            "Siirron saajan käyttöoikeudet eivät saa siirron jälkeen ylittää",
+            "Siirrettävän käyttöoikeuden siirto tulee voimaan, kun elinvoimakeskus on merkinnyt siirron",
+            "Siirtäjän ja siirron saajan on haettava siirron merkitsemistä yhdessä."
+          ]
+        }
+      ]
     }
   ],
   "news": [],
