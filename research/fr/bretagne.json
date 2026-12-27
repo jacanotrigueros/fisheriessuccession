@@ -37,6 +37,39 @@
       "foundBy": "fr-bretagne-entry",
       "checkedOn": "2026-12-26",
       "resourceId": "bretagne-installation-jeunes-pecheurs"
+    },
+    {
+      "id": "fr-bretagne-formation-maritime",
+      "name": "Formations maritimes (rentrée 2026)",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/01092026_DP.Rentree_classe_maritimes_2026.pdf",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Le document du ministère lu au navigateur situe des lycées professionnels maritimes à Saint-Malo, Paimpol, Le Guilvinec et Étel.",
+      "foundBy": "fr-bretagne-entry",
+      "checkedOn": "2026-12-27",
+      "resourceId": "fr-lycees-professionnels-maritimes"
+    },
+    {
+      "id": "fr-lead-bretagne-ille-et-vilaine-schema-cultures-marines",
+      "name": "Ille-et-Vilaine : schéma des structures des cultures marines",
+      "url": "https://www.ille-et-vilaine.gouv.fr/Actions-de-l-Etat/Mer-littoral-et-securite-maritime/Peche-maritime-et-aquaculture-marine/Adoption-du-schema-des-structures-des-exploitations-de-cultures-marines-d-Ille-et-Vilaine",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Page ou document officiel lu dans un navigateur.",
+      "foundBy": "fr-bretagne-capture",
+      "checkedOn": "2026-12-27",
+      "resourceId": "bretagne-ille-et-vilaine-schema-cultures-marines"
+    },
+    {
+      "id": "fr-bretagne-transfert-aep",
+      "name": "Demande de transfert d'éligibilité d'une autorisation de pêche (Cerfa 14853)",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/R49075",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Fiche nationale : démarche de transfert d’éligibilité applicable aux navires de la région.",
+      "foundBy": "fr-bretagne-capture",
+      "checkedOn": "2026-12-27",
+      "resourceId": "fr-demande-transfert-eligibilite-aep"
     }
   ],
   "log": [
@@ -69,6 +102,21 @@
       "date": "2026-12-27",
       "by": "CLAUDE (Claude Code)",
       "summary": "Première acquisition : répondu avec la fiche régionale déjà publiée."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Formation : répondu avec les établissements de formation maritime cités par le ministère pour la rentrée 2026."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Autorisation et reprise en cultures marines : source départementale ou régionale lue et fiche ajoutée."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Transmission de droits de pêche : la fiche nationale sur le transfert d’éligibilité à une autorisation de pêche répond à ce point ; aucune règle propre à la région n’est affirmée."
     }
   ],
   "instrumentChecks": [
@@ -76,6 +124,24 @@
       "expectedId": "fr-instrument-1",
       "status": "FOUND",
       "leadId": "fr-bretagne-installation-jeunes",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-2",
+      "status": "FOUND",
+      "leadId": "fr-bretagne-transfert-aep",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-3",
+      "status": "FOUND",
+      "leadId": "fr-lead-bretagne-ille-et-vilaine-schema-cultures-marines",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-4",
+      "status": "FOUND",
+      "leadId": "fr-bretagne-formation-maritime",
       "checkedOn": "2026-12-27"
     }
   ]
