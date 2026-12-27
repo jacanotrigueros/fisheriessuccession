@@ -6,7 +6,7 @@
     "region": "sisacko-moslavacka"
   },
   "language": "hr",
-  "updatedOn": "2026-12-06",
+  "updatedOn": "2026-12-27",
   "context": [
     "Za područje Sisačko-moslavačka županija još nije potvrđena posebna mjera za prijenos ribarskog ili akvakulturnog poslovanja.",
     "Nacionalni Pravilnik NN 14/2022 navodi gospodarske zone S1-A, S1-B; vidjeti nacionalnu pistu hr-inland-zones. Potvrditi važeće granice i dostupnost povlastica; ne duplicirati nacionalni propis."
@@ -16,17 +16,26 @@
   "queries": [
     {
       "id": "hr-sisacko-moslavacka-capture",
-      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "kinds": [
+        "POLICY",
+        "SUCCESSION_SERVICE"
+      ],
       "query": "Sisačko-moslavačka županija gospodarski ribolov prijenos povlastice plovilo"
     },
     {
       "id": "hr-sisacko-moslavacka-aqua",
-      "kinds": ["POLICY", "ADVICE"],
+      "kinds": [
+        "POLICY",
+        "ADVICE"
+      ],
       "query": "Sisačko-moslavačka županija akvakultura uzgajalište prijenos dozvole koncesija"
     },
     {
       "id": "hr-sisacko-moslavacka-entry",
-      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
+      "kinds": [
+        "TRAINING",
+        "FINANCIAL_SUPPORT"
+      ],
       "query": "Sisačko-moslavačka županija potpora mladim ribarima edukacija natječaj"
     }
   ],
@@ -41,6 +50,42 @@
       "date": "2026-11-30",
       "by": "RESEARCHER",
       "summary": "Ciljano pretraživanje nije dovelo do pregledane posebne lokalne mjere za profesionalnu sukcesiju; to ne dokazuje da mjera ne postoji. Potrebna daljnja provjera županijskih izvora."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "27. prosinca 2026.: pretraženo; županiju obuhvaća FLAG 4 rijeke. Njegova mjera s edukacijom zapisana je kao nalaz; posebna mjera za prijenos nije viđena."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "27. prosinca 2026.: provjerena strategija FLAG-a 4 rijeke za obrazovanje i ulazak u djelatnost."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "hr-instrument-1",
+      "status": "NOT_FOUND",
+      "reason": "27. prosinca 2026.: pretrage «Sisačko-moslavačka županija ribarstvo 2026 potpora gospodarski ribolov Sava povlastica akvakultura ribnjak edukacija», «LAGUR Sisačko-moslavačka županija ribarski LAG ribnjaci natječaj 2026 mladi prijenos ribnjaka» i «Sisačko-moslavačka županija zahtjev povlastica gospodarski ribolov Sava županija rješenje, dozvola za akvakulturu promjena nositelja ribnjak». Među rezultatima su bili smz.hr, narodne-novine.nn.hr i faolex.fao.org. Iz pretraga su viđeni samo naslovi i adrese rezultata. Pročitani su dijelovi strategije FLAG-a 4 rijeke (flag4rijeke.hr), koji obuhvaća i Sisačko-moslavačku županiju. U pročitanim dijelovima mjera i među naslovima nije viđena regionalna potpora za prvu kupnju ribarskog plovila.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-2",
+      "status": "NOT_FOUND",
+      "reason": "27. prosinca 2026.: pretrage «Sisačko-moslavačka županija ribarstvo 2026 potpora gospodarski ribolov Sava povlastica akvakultura ribnjak edukacija», «LAGUR Sisačko-moslavačka županija ribarski LAG ribnjaci natječaj 2026 mladi prijenos ribnjaka» i «Sisačko-moslavačka županija zahtjev povlastica gospodarski ribolov Sava županija rješenje, dozvola za akvakulturu promjena nositelja ribnjak». Među rezultatima su bili smz.hr, narodne-novine.nn.hr i faolex.fao.org. Iz pretraga su viđeni samo naslovi i adrese rezultata. Pročitani su dijelovi strategije FLAG-a 4 rijeke (flag4rijeke.hr), koji obuhvaća i Sisačko-moslavačku županiju. Nije viđena županijska uputa o prijenosu povlastice. Nacionalni propisi o gospodarskom ribolovu na Savi zapisani su zasebno u nacionalnom istraživanju.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-3",
+      "status": "NOT_FOUND",
+      "reason": "27. prosinca 2026.: pretrage «Sisačko-moslavačka županija ribarstvo 2026 potpora gospodarski ribolov Sava povlastica akvakultura ribnjak edukacija», «LAGUR Sisačko-moslavačka županija ribarski LAG ribnjaci natječaj 2026 mladi prijenos ribnjaka» i «Sisačko-moslavačka županija zahtjev povlastica gospodarski ribolov Sava županija rješenje, dozvola za akvakulturu promjena nositelja ribnjak». Među rezultatima su bili smz.hr, narodne-novine.nn.hr i faolex.fao.org. Iz pretraga su viđeni samo naslovi i adrese rezultata. Pročitani su dijelovi strategije FLAG-a 4 rijeke (flag4rijeke.hr), koji obuhvaća i Sisačko-moslavačku županiju. U pročitanim dijelovima mjera i među naslovima nije viđen postupak ni usluga za prijenos dozvole za akvakulturu ili ribnjaka posebna za ovu županiju.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-4",
+      "status": "NOT_FOUND",
+      "reason": "27. prosinca 2026.: u pregledniku otvorena strategija FLAG-a 4 rijeke 2021.–2027. i pročitana stranica mjere M1.1: stjecanje novih znanja i vještina samo je dio mjere za konkurentnost akvakulture i ribarstva, a ne posebna mjera ili usluga za ulazak u djelatnost. Ostale mjere nisu pročitane u cijelosti. Županijska obuka nije pronađena.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }
