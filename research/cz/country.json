@@ -5,7 +5,7 @@
     "country": "CZ"
   },
   "language": "cs",
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-27",
   "context": ["Sportovní rybolov je mimo rozsah."],
   "portals": [
     {
@@ -90,6 +90,16 @@
       "foundBy": "cz-training",
       "checkedOn": "2026-12-26",
       "resourceId": "cz-stredni-rybarska-skola-vodnany"
+    },
+    {
+      "id": "cz-lead-zmena-registrace-akvakultury",
+      "name": "Oznámení o změnách údajů v registraci produkčního podniku akvakultury",
+      "url": "https://portal.gov.cz/sluzby-vs/S11504",
+      "kind": "POLICY",
+      "status": "REJECTED",
+      "reason": "Stránka přečtená v prohlížeči popisuje oznámení změny registrovaných údajů do 7 dnů. O převodu podniku, změně provozovatele ani dědění se nezmiňuje, proto se jako záznam o nástupnictví neuvádí.",
+      "foundBy": "cz-aquaculture",
+      "checkedOn": "2026-12-27"
     }
   ],
   "expectedInstruments": [
@@ -127,6 +137,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Vzdělávání: doplněn maturitní obor Rybářství ve Vodňanech."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE",
+      "summary": "Ověřena služba oznámení změn v registraci akvakultury; o nástupnictví nic neuvádí."
     }
   ]
 }

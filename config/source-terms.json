@@ -2760,6 +2760,18 @@
         "link": "PERMITTED",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "pria.ee",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.pria.ee/toetused/vesiviljeluse-investeeringutoetus-taastuvenergia",
+      "readOn": "2026-12-27",
+      "finding": "The grant page and its footer were read; no terms page and no reservation of reuse were found.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
