@@ -4,12 +4,17 @@
   "country": "LT",
   "region": "klaipedos-miestas",
   "officialName": "Klaipėdos miesto savivaldybė",
-  "published": "2026-12-22",
-  "summary": "Šios teritorijos šaltiniai dar neskaityti (Klaipėdos miesto savivaldybė). Žiūrėkite Lietuvos šalies informaciją.",
+  "published": "2026-12-27",
+  "summary": "Klaipėdos miesto savivaldybė: įrašyta Naujosios Klaipėdos žuvininkystės VVG parama (BIVP-3). Perskaityti kvietimai jau baigti. Galioja ir nacionaliniai bei Europos ištekliai.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Šioje teritorijoje paieška neatlikta.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Perskaityta Naujosios Klaipėdos žuvininkystės VVG verslo priemonė ir jos kvietimai. Veiklos perėmimo konsultacijų šiai teritorijai nedokumentuota.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://klaipedosgrupe.lt/"
+      }
+    ]
   },
   "metadata": {
     "language": "lt",
@@ -20,10 +25,118 @@
         "tool": "OTHER",
         "model": "Territorial catalogue",
         "promptVersion": "1.0.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "2.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "generatorId": "claude-regions-2026-12-27",
+      "status": "ACTIVE",
+      "operatorType": "NONPROFIT",
+      "id": "klaipedos-miestas-klaipedos-zvvg-bivp-3",
+      "name": "Naujosios Klaipėdos žuvininkystės VVG: Žuvininkystės verslų kūrimasis ir plėtra (BIVP-3)",
+      "kind": "FINANCIAL_SUPPORT",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Asociacija „Naujoji Klaipėdos žuvininkystės vietos veiklos grupė“",
+      "metaTitle": "Klaipėda: parama žuvininkystės verslui",
+      "metaDescription": "Klaipėdos miesto savivaldybė: Naujosios Klaipėdos žuvininkystės VVG parama (BIVP-3), kvietimas 2026-03-23–2026-05-18, baigtas.",
+      "whatItOffers": "Naujosios Klaipėdos žuvininkystės VVG priemonė BIVP-3 – žuvininkystės bei ją įvairinančių verslų kūrimasis ir plėtra. Strategija numato iki 80 000,00 Eur paramą ir iki 50 % tinkamų finansuoti privataus žuvininkystės verslo projekto išlaidų arba iki 75 %, kai projektas skirtas žuvininkystės verslui plėtoti ar pradėti ir yra inovatyvus vietos lygiu. Tai nėra vien jauniems žmonėms skirta parama. Peržiūrėtu metu vykstančių kvietimų nebuvo.",
+      "whoCanUseIt": "Labai mažos ar mažos įmonės ir fiziniai asmenys, ne jaunesni nei 18 metų amžiaus, įregistravę ir vykdantys veiklą Klaipėdos miesto teritorijoje. Projekto veiklos vykdomos Klaipėdos miesto teritorijoje, projektu turi būti sukurta darbo vieta. Ar pareiškėjas tinka, sprendžiama vertinant paraišką.",
+      "howToAccess": "Sekite grupės kvietimų puslapį: jame skelbiami vykstantys kvietimai, jų sąlygos ir metų kvietimų grafikai.",
+      "accessUrl": "https://klaipedosgrupe.lt/kvietimai/",
+      "instrumentType": "GRANT",
+      "purposes": ["INVESTMENT"],
+      "languages": ["lt"],
+      "calls": [
+        {
+          "id": "2025-1",
+          "name": "Kvietimas BIVP-3 (2025-04-23–2025-06-20)",
+          "state": "CLOSED",
+          "opens": "2025-04-23",
+          "closes": "2025-06-20",
+          "sourceUrl": "https://klaipedosgrupe.lt/kvietimai/",
+          "consultedOn": "2026-12-27"
+        },
+        {
+          "id": "2025-2",
+          "name": "Kvietimas BIVP-3 (2025-08-25–2025-10-06)",
+          "state": "CLOSED",
+          "opens": "2025-08-25",
+          "closes": "2025-10-06",
+          "sourceUrl": "https://klaipedosgrupe.lt/kvietimai/",
+          "consultedOn": "2026-12-27"
+        },
+        {
+          "id": "2026",
+          "name": "Kvietimas BIVP-3 (2026-03-23–2026-05-18)",
+          "state": "CLOSED",
+          "opens": "2026-03-23",
+          "closes": "2026-05-18",
+          "sourceUrl": "https://klaipedosgrupe.lt/kvietimai/",
+          "consultedOn": "2026-12-27"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://klaipedosgrupe.lt/kvietimai/",
+          "title": "Naujosios Klaipėdos žuvininkystės VVG kvietimai",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Vykstančių kvietimų nėra",
+            "Kvietimas BIVP-3 (2025-04-23–2025-06-20)",
+            "Kvietimas BIVP-3 (2025-08-25–2025-10-06)",
+            "Kvietimas BIVP-3 (2026-03-23–2026-05-18)",
+            "nklzvvg@gmail.com",
+            "+370 686 48449"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://klaipedosgrupe.lt/wp-content/uploads/2024/10/Klaipedos-ZVVG-strategija-svetainei-1.pdf",
+          "title": "Naujosios Klaipėdos žuvininkystės VVG vietos plėtros strategija",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "fiziniai asmenys: fiziniai asmenys, ne jaunesni nei 18 metų amžiaus, įregistravę ir vykdantys veiklą Klaipėdos miesto teritorijoje",
+            "Projekto veiklos turi būti vykdomos Klaipėdos miesto teritorijoje",
+            "Projektu turi būti sukurta (-os) darbo vieta (-os).",
+            "iki 80 000,00 Eur",
+            "iki 50 proc.",
+            "iki 75 proc."
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ],
+      "contactPoints": [
+        {
+          "channel": "EMAIL",
+          "label": "Asociacija „Naujoji Klaipėdos žuvininkystės vietos veiklos grupė“",
+          "value": "nklzvvg@gmail.com",
+          "sourceUrl": "https://klaipedosgrupe.lt/kvietimai/"
+        },
+        {
+          "channel": "PHONE",
+          "label": "Asociacija „Naujoji Klaipėdos žuvininkystės vietos veiklos grupė“",
+          "value": "+370 686 48449",
+          "sourceUrl": "https://klaipedosgrupe.lt/kvietimai/"
+        }
+      ]
+    }
+  ],
   "news": [],
   "limitations": []
 }
