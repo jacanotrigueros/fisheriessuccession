@@ -5,7 +5,7 @@
     "country": "CY"
   },
   "language": "el",
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-27",
   "context": [
     "Η ερασιτεχνική αλιεία είναι εκτός πεδίου. Οι γεωργικές ενισχύσεις δεν ισχύουν για την υδατοκαλλιέργεια εκτός αν το κείμενο την αναφέρει.",
     "Το CyLaw ζητεί από άλλες υπηρεσίες να παίρνουν τα κείμενα από την αρχική πηγή· παρατίθενται μόνο τα αρχεία του Τμήματος στο gov.cy."
@@ -73,6 +73,17 @@
       "foundBy": "cy-aquaculture",
       "checkedOn": "2026-12-22",
       "resourceId": "cy-adeies-chersaiou-ichthyotrofeiou"
+    },
+    {
+      "id": "cy-lead-drasi-211",
+      "name": "Δράση 2.1.1 – Σχέδιο χορηγιών για επενδύσεις στην υδατοκαλλιέργεια",
+      "url": "https://www.gov.cy/moa-dfmr-emfaf/en/documents/projects/calls-of-proposals/moa-dfmr-emfaf-closed/schedia-chorigion/moa-dfmr-emfaf-drasi-211-ayxisi-tis-paragogis-kai-eksygchronismos-ton-monadon/",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "reason": "Σελίδα του gov.cy που διαβάστηκε σε πρόγραμμα περιήγησης· περιλαμβάνεται στις κλειστές προσκλήσεις.",
+      "foundBy": "cy-vessel",
+      "checkedOn": "2026-12-27",
+      "resourceId": "cy-emfaf-ependyseis-ydatokalliergeia"
     }
   ],
   "expectedInstruments": [
@@ -110,6 +121,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Αναζητήθηκε κατάρτιση. Δεν προστέθηκε τίποτα· αυτό δεν σημαίνει ότι δεν υπάρχει προσφορά."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE",
+      "summary": "Προστέθηκε το σχέδιο επενδύσεων στην υδατοκαλλιέργεια (κλειστή πρόσκληση)."
     }
   ]
 }

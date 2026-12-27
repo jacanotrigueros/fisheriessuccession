@@ -3,7 +3,7 @@
   "schemaId": "country-snapshot",
   "country": "RO",
   "officialName": "România",
-  "published": "2026-12-26",
+  "published": "2026-12-27",
   "summary": "Aici găsiți informații din surse oficiale despre licența de pescuit comercial la schimbarea proprietarului navei, fișierul navelor de pescuit, permisul de pescuit comercial și licența de acvacultură la schimbarea titularului.",
   "coverage": {
     "status": "PARTIAL",
@@ -20,6 +20,10 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://sia.ugal.ro/educatie-2/programe-de-licenta/piscicultura-si-acvacultura"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.ampeste.ro/pap-2021-2027/apeluri/2-1-1-apel-4"
       }
     ]
   },
@@ -46,6 +50,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
       }
     ]
@@ -243,6 +254,63 @@
       "notes": "Pagina descrie un program universitar de licență. Condițiile de obținere a unei licențe de pescuit sau de acvacultură nu sunt prezentate aici.",
       "metaTitle": "Studii de piscicultură și acvacultură în România",
       "metaDescription": "Program universitar de licență în Piscicultură și Acvacultură la Galați, pentru pregătirea de specialiști în bioresurse acvatice."
+    },
+    {
+      "generatorId": "claude-regions-2026-12-27",
+      "id": "ro-pap-investitii-acvacultura",
+      "name": "PAP 2021-2027, Acțiunea 2.1.1 – Investiții în acvacultură",
+      "metaTitle": "Investiții în acvacultură (PAP 2.1.1)",
+      "metaDescription": "Finanțare PAP, cofinanțată prin FEAMPA, pentru întreprinderi și organizații de acvacultură. Apelul nr. 4: până la 31 ianuarie 2027.",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "MADR – DGP AM POPAM",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Sprijin pentru investiții în acvacultură: intensitate publică de până la 60% pentru IMM-uri și până la 75% pentru operațiuni inovatoare și organizații de producători; valoare eligibilă pe cerere între 5.000 și 6.000.000 de euro.",
+      "whoCanUseIt": "Întreprinderi și organizații care practică acvacultura (cod CAEN 0321 sau 0322), în condițiile ghidului solicitantului. O singură cerere pe solicitant.",
+      "howToAccess": "Cererile se depun online, în MySMIS2021, între 8 decembrie 2026, ora 17:00, și 31 ianuarie 2027, ora 17:00 (ora României). Citiți ghidul solicitantului înainte.",
+      "accessUrl": "https://www.ampeste.ro/pap-2021-2027/apeluri/2-1-1-apel-4",
+      "languages": ["ro"],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "FEAMPA",
+          "sourceUrl": "https://www.ampeste.ro/pap-2021-2027/apeluri/2-1-1-apel-4"
+        }
+      ],
+      "calls": [
+        {
+          "id": "4",
+          "name": "Apelul nr. 4",
+          "state": "OPEN",
+          "opens": "2026-12-08",
+          "closes": "2027-01-31",
+          "sourceUrl": "https://www.ampeste.ro/pap-2021-2027/apeluri/2-1-1-apel-4",
+          "consultedOn": "2026-12-27"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ampeste.ro/pap-2021-2027/apeluri/2-1-1-apel-4",
+          "title": "Acțiunea 2.1.1 – Apelul nr. 4, ampeste.ro",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Acțiunea 2.1.1 – Investiții în acvacultură",
+            "de la 8 decembrie 2026, ora 17:00",
+            "până la 31 ianuarie 2027, ora 17:00",
+            "întreprinderi și organizații care practică acvacultura (cod CAEN 0321 sau 0322)",
+            "până la 60% pentru IMM-uri; până la 75% pentru operațiuni inovatoare și organizații de producători",
+            "26.718,50 – 32.062.200,00 lei",
+            "(5.000 – 6.000.000 euro)",
+            "una singură",
+            "online, în MySMIS2021",
+            "Programul pentru Acvacultură și Pescuit 2021-2027 este cofinanțat de Uniunea Europeană prin FEAMPA.",
+            "ora României"
+          ]
+        }
+      ]
     }
   ],
   "news": [],

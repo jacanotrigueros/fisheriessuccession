@@ -2772,6 +2772,18 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "peartas.gov.gr",
+      "ground": "UNRESERVED",
+      "readOn": "2026-12-27",
+      "finding": "The pages carry a copyright line; no terms page and no express reservation of reuse was found. Only dates of a call are quoted, with a link.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      },
+      "termsUrl": "https://peartas.gov.gr/index.php/2024-12-08-12-33-41/deltia-typou/deltio-typou-gia-to-programma-ependyseis-sta-alieutika-skaphe-choris-auxese-tes-alieutikes-tous-ikanotetas"
     }
   ]
 }

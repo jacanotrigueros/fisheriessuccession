@@ -103,6 +103,16 @@
       "foundBy": "mt-vessel",
       "checkedOn": "2026-12-27",
       "resourceId": "mt-registrazzjoni-trasferiment-sjieda-bastiment-sajd"
+    },
+    {
+      "id": "mt-lead-fondi-emfaf-calls",
+      "name": "EMFAF calls for fishers, fondi.eu",
+      "url": "https://fondi.eu/what-funding-is-available/emfaf-call-investments-on-board-fishing-vessels/",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "The site's terms reserve intellectual property rights and allow extracts for personal reference. No permission for republication in this directory has been established.",
+      "foundBy": "mt-vessel",
+      "checkedOn": "2026-12-27"
     }
   ],
   "expectedInstruments": [
@@ -150,6 +160,11 @@
       "date": "2026-12-27",
       "by": "CLAUDE",
       "summary": "Ġiet miżjuda l-linja gwida ta’ Transport Malta dwar it-trasferiment tas-sjieda ta’ bastiment tas-sajd."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE",
+      "summary": "Found EMFAF calls for fishers on fondi.eu. Not published because permission for republication has not been established."
     }
   ]
 }
