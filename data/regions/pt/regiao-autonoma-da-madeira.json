@@ -4,12 +4,17 @@
   "country": "PT",
   "region": "regiao-autonoma-da-madeira",
   "officialName": "Região Autónoma da Madeira",
-  "published": "2026-12-05",
-  "summary": "Este diretório não documenta recursos próprios de pesca profissional ou aquicultura na Região Autónoma da Madeira. Consulte os recursos nacionais e europeus nesta página.",
+  "published": "2026-12-26",
+  "summary": "Este diretório documenta cursos de formação de pescador na Madeira. Outros recursos regionais de pesca profissional ou aquicultura não estão documentados.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Este diretório não concluiu a investigação de recursos próprios da região.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Em 26 de dezembro de 2026 foram acrescentados os cursos de Pescador e Marinheiro Pescador do IPTL. A investigação dos restantes recursos próprios da região não está concluída.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://iptl.pt/formacao_maritima/marinheiro-pescador/"
+      }
+    ]
   },
   "metadata": {
     "language": "pt",
@@ -20,10 +25,68 @@
         "tool": "OTHER",
         "model": "Territorial catalogue",
         "promptVersion": "1.0.0"
+      },
+      {
+        "id": "claude-training-madeira-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "id": "pt-madeira-iptl-cursos-pescador",
+      "generatorId": "claude-training-madeira-2026-12-26",
+      "name": "Cursos de Pescador e Marinheiro Pescador (IPTL, Madeira)",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "IPTL - Instituto Profissional de Transportes e Logística da Madeira",
+      "operatorType": "UNKNOWN",
+      "whatItOffers": "Curso de Pescador, com 200 horas, e curso de Marinheiro Pescador, com 400 horas, ambos com módulos de segurança e de pesca. Segundo o IPTL, concluir um deles com aproveitamento dá direito a requerer a cédula de inscrição marítima.",
+      "whoCanUseIt": "O IPTL indica, para os dois cursos, a escolaridade mínima correspondente à data de nascimento e idade superior a 16 anos, com autorização do pai, da mãe ou do tutor, além de certificado de aptidão física e psíquica para a profissão marítima. As categorias de marítimo têm regras próprias: confirme com o IPTL e a DGRM a que categoria dá acesso cada curso.",
+      "howToAccess": "Preencha a pré-inscrição na página do curso e peça datas, preço e local. As páginas consultadas não indicam datas de início nem valores.",
+      "accessUrl": "https://iptl.pt/formacao_maritima/marinheiro-pescador/",
+      "sources": [
+        {
+          "url": "https://iptl.pt/formacao_maritima/marinheiro-pescador/",
+          "title": "Marinheiro Pescador - IPTL",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Maior de 16 anos (e mediante apresentação de documento comprovativo de autorização dos pai, mãe ou do tutor);",
+            "Escolaridade miníma à data de nascimento",
+            "Certificado comprovativo de aptidão física e psíquica para o exercício da profissão marítima.",
+            "A conclusão com aproveitamento do Curso de Marinheiro Pescador confere o direito a requerer",
+            "Carga Total: 400 H",
+            "Pré-Inscrição"
+          ]
+        },
+        {
+          "url": "https://iptl.pt/formacao_maritima/pescador/",
+          "title": "Pescador - IPTL",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Maior de 16 anos",
+            "A conclusão com aproveitamento do Curso de Pescador confere o direito a requerer",
+            "Carga Total: 200 H"
+          ]
+        },
+        {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2020-947232686",
+          "title": "Portaria n.º 235/2020, versão consolidada | DR",
+          "consultedOn": "2026-12-26",
+          "quotes": ["Tem acesso à categoria de marinheiro:", "Tem acesso à categoria de marinheiro praticante"]
+        }
+      ],
+      "notes": "A cédula de inscrição marítima e o curso não são uma licença de pesca nem uma quota.",
+      "metaTitle": "Ser pescador na Madeira: cursos do IPTL",
+      "metaDescription": "Cursos de Pescador e de Marinheiro Pescador no IPTL, no Funchal: condições de acesso, carga horária, aptidão médica e pré-inscrição."
+    }
+  ],
   "news": [],
   "limitations": []
 }

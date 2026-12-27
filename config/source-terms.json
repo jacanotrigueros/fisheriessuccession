@@ -2539,6 +2539,19 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "iptl.pt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://iptl.pt/formacao_maritima/marinheiro-pescador/",
+      "readOn": "2026-12-26",
+      "finding": "Course pages and footer carry a general copyright line and no restriction on quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the institute, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
