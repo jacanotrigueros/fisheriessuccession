@@ -6,38 +6,92 @@
     "region": "hajdu-bihar"
   },
   "language": "hu",
-  "updatedOn": "2026-12-23",
-  "context": ["A vármegyék és a főváros a kutatási egységek; a szabályokat országos törvény határozza meg."],
+  "updatedOn": "2026-12-27",
+  "context": [
+    "A vármegyék és a főváros a kutatási egységek; a szabályokat országos törvény határozza meg."
+  ],
   "portals": [],
   "openData": [],
   "queries": [
     {
       "id": "hu-hajdu-bihar-vessel",
       "query": "Hajdú-Bihar halgazdálkodási jog átruházás haszonbérlet",
-      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+      "kinds": [
+        "POLICY",
+        "SUCCESSION_SERVICE"
+      ]
     },
     {
       "id": "hu-hajdu-bihar-aquaculture",
       "query": "Hajdú-Bihar halastó haltermelő telep átvétel engedély",
-      "kinds": ["POLICY", "ADVICE"]
+      "kinds": [
+        "POLICY",
+        "ADVICE"
+      ]
     },
     {
       "id": "hu-hajdu-bihar-support",
       "query": "Hajdú-Bihar fiatal haltermelő támogatás akvakultúra",
-      "kinds": ["FINANCIAL_SUPPORT"]
+      "kinds": [
+        "FINANCIAL_SUPPORT"
+      ]
     },
     {
       "id": "hu-hajdu-bihar-training",
       "query": "Hajdú-Bihar halászat képzés tanácsadás",
-      "kinds": ["TRAINING", "ADVICE"]
+      "kinds": [
+        "TRAINING",
+        "ADVICE"
+      ]
     }
   ],
-  "leads": [],
+  "leads": [
+    {
+      "id": "hu-hajdu-bihar-de-tovabbkepzes",
+      "name": "Halgazdálkodási szakember szakirányú továbbképzés (Debreceni Egyetem)",
+      "url": "https://mek.unideb.hu/halgazdalkodasi-szakember-szakiranyu-tovabbkepzesi-szak",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "A kar oldala meghirdeti a képzést Debrecenben.",
+      "checkedOn": "2026-12-27",
+      "resourceId": "hajdu-bihar-halgazdalkodasi-szakember-tovabbkepzes"
+    }
+  ],
   "log": [
     {
       "date": "2026-12-23",
       "by": "CLAUDE",
       "summary": "A területi szerkezet és a keresőkérdések előkészítve. Helyi forrást nem olvastunk."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Keresés az öröklés és a telepátvétel témájában (Hajdú-Bihar); a képzésre talált jelölt külön ellenőrzésre vár."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "2026.12.27.: elolvastuk a Debreceni Egyetem halgazdálkodási szakember továbbképzésének oldalát."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "hu-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27-én kerestünk (WebSearch): „Hajdú-Bihar halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási haszonbérlet öröklés Hortobágyi Halgazdaság”. A találatok: Hajdú-Bihar vármegyei hatósági közlemények, országos jogszabályok és egy hírcikk a Hortobágyi Halgazdaságot érintő bírságról. A haszonbérlet vagy engedély jogosultjának halálára vonatkozó, Hajdú-Bihar területéhez kötött szabályt vagy útmutatót nem azonosítottunk. Csak a találati listát néztük, az oldalakat ehhez a régióhoz nem olvastuk.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hu-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27-én kerestünk (WebSearch): „Hajdú-Bihar halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási haszonbérlet öröklés Hortobágyi Halgazdaság”. A találatok: Hajdú-Bihar vármegyei hatósági közlemények, országos jogszabályok és egy hírcikk a Hortobágyi Halgazdaságot érintő bírságról. Haltermelő telep átvételére (vízjogi engedély, regisztráció átruházása) szóló, Hajdú-Bihar területéhez kötött eljárási útmutatót nem azonosítottunk; az országos szabályokat az országos kutatás kezeli. Csak a találati listát néztük, az oldalakat nem olvastuk.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hu-expected-3",
+      "status": "FOUND",
+      "leadId": "hu-hajdu-bihar-de-tovabbkepzes",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

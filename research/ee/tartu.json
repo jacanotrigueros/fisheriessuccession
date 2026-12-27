@@ -6,38 +6,99 @@
     "region": "tartu"
   },
   "language": "et",
-  "updatedOn": "2026-12-22",
-  "context": ["Maakond on geograafiline otsinguüksus. Asutuse pädevus tuleb kontrollida allikatest."],
+  "updatedOn": "2026-12-27",
+  "context": [
+    "Maakond on geograafiline otsinguüksus. Asutuse pädevus tuleb kontrollida allikatest."
+  ],
   "portals": [],
   "openData": [],
   "queries": [
     {
       "id": "ee-tartu-vessel",
       "query": "Tartu maakond kutseline kalapüük kalalaev omaniku vahetus püügiluba üleandmine",
-      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+      "kinds": [
+        "POLICY",
+        "SUCCESSION_SERVICE"
+      ]
     },
     {
       "id": "ee-tartu-aquaculture",
       "query": "Tartu maakond vesiviljelus kalakasvandus tegevusluba üleandmine uus omanik",
-      "kinds": ["POLICY", "ADVICE"]
+      "kinds": [
+        "POLICY",
+        "ADVICE"
+      ]
     },
     {
       "id": "ee-tartu-support",
       "query": "Tartu maakond kalanduse ja vesiviljeluse toetus noor kalur alustamine",
-      "kinds": ["FINANCIAL_SUPPORT"]
+      "kinds": [
+        "FINANCIAL_SUPPORT"
+      ]
     },
     {
       "id": "ee-tartu-inland",
       "query": "Tartu maakond sisevete kalapüük püügiõigus koolitus nõustamine",
-      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+      "kinds": [
+        "POLICY",
+        "TRAINING",
+        "ADVICE"
+      ]
     }
   ],
-  "leads": [],
+  "leads": [
+    {
+      "id": "ee-tartu-emu-vesiviljelus",
+      "name": "Vesiviljeluse õpe ja nõustamine (Eesti Maaülikool)",
+      "url": "https://vl.emu.ee/kalakasvatajatele-ja-vahikasvatajatele",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Instituudi leht loeti brauseris.",
+      "checkedOn": "2026-12-27",
+      "resourceId": "tartu-maaulikool-vesiviljeluse-ope"
+    }
+  ],
   "log": [
     {
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Geograafiline struktuur ja otsingupäringud ette valmistatud. Maakonna allikaid pole loetud."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Tartu maakonna kohta otsiti oodatud instrumente; NOT_FOUND märgitud punktides maakondlikku allikat ei leitud. Koolitust või nõustamist puudutav leid edastati eraldi kontrollimiseks."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "27.12.2026 loeti Eesti Maaülikooli lehte kalakasvatajatele; lisatud õppe kirje."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "ee-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026 otsiti (Tartu maakond; märksõnad: omaniku vahetus, püügiluba, tegevusluba, üleandmine). Otsingutulemustes ei leitud selle maakonna kohta loa või omaniku vahetuse reeglit ega vormi. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ee-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026 otsiti (Tartu maakond; märksõnad: toetus, alustaja, noor kalur, taotlusvoor). Otsingutulemustes ei leitud selle maakonna kohta toetust alustavale või noorele kalurile ega vesiviljelejale. Kalanduspiirkonna tegevusrühm: Peipsi ja Võrtsjärve kalanduspiirkonnad (seos nimede ja järvede asukoha põhjal). Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ee-expected-3",
+      "status": "FOUND",
+      "leadId": "ee-tartu-emu-vesiviljelus",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ee-expected-4",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026 loeti Eesti Maaülikooli lehte kalakasvatajatele: konsultatsioonid puudutavad kasvanduse asutamist, toetusi, haigusi ja kasvatust. Põlvkondade vahetuse, ülevõtja või üleandja nõustamist ega võrgustikku leht ei nimeta.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

@@ -3013,6 +3013,193 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "lad.gov.lv",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.lad.gov.lv/lv",
+      "readOn": "2026-12-27",
+      "finding": "The service's pages carry a general all-rights-reserved line in the footer and no notice on quoting or linking was read.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      },
+      "quote": "publicētā satura visas tiesības aizsargātas"
+    },
+    {
+      "host": "eservices.pste.gov.gr",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://eservices.pste.gov.gr/terms/",
+      "readOn": "2026-12-27",
+      "finding": "The terms of use of the region's sites were read; they say nothing that reserves quoting or linking.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "penaxou.gov.gr",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://penaxou.gov.gr/?page_id=5773",
+      "readOn": "2026-12-27",
+      "finding": "Only a copyright line in the footer; no terms of use linked.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "uth.gr",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.uth.gr/en/spoydes/proptychiakes/schools-departments/school-agricultural-sciences/department-ichthyology-and-aquatic-environment",
+      "readOn": "2026-12-27",
+      "finding": "Only a copyright line in the footer; no terms of use linked on the page.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "pin.gov.gr",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://pin.gov.gr/?page_id=821",
+      "readOn": "2026-12-27",
+      "quote": "Απαγορεύεται η αναπαραγωγή, αναδημοσίευση ή διανομή περιεχομένου χωρίς προηγούμενη έγγραφη άδεια.",
+      "finding": "The terms of use forbid reproducing or redistributing content without prior written permission.",
+      "route": "Ask the region for written permission to quote and link.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "uni-mate.hu",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://uni-mate.hu/",
+      "readOn": "2026-12-27",
+      "finding": "A képzési oldal lábléce «© MATE 2026»; a láblécben és a menüben nem láttunk a tartalom felhasználásáról szóló feltételt.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "mek.unideb.hu",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://mek.unideb.hu/technikai-informaciok",
+      "readOn": "2026-12-27",
+      "finding": "A lábléc «Copyright © 2026 Unideb»; a technikai információk oldala nem tartalmaz felhasználási feltételt.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "dalmacija.hr",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.dalmacija.hr/opci-uvjeti-koristenja",
+      "readOn": "2026-12-27",
+      "finding": "General copyright words and «Sva prava pridržana»; no ban on quoting or linking.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      },
+      "quote": "Svi sadržaji objavljeni na ovim internetskim stranicama zaštićeni su autorskim pravom i mogu se koristiti samo pod uvjetima propisanim Zakonom."
+    },
+    {
+      "host": "www.dalmacija.hr",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.dalmacija.hr/opci-uvjeti-koristenja",
+      "readOn": "2026-12-27",
+      "finding": "General copyright words and «Sva prava pridržana»; no ban on quoting or linking.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      },
+      "quote": "Svi sadržaji objavljeni na ovim internetskim stranicama zaštićeni su autorskim pravom i mogu se koristiti samo pod uvjetima propisanim Zakonom."
+    },
+    {
+      "host": "portal.gov.cz",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://portal.gov.cz/sluzby-vs/S11492",
+      "readOn": "2026-12-27",
+      "finding": "Footer names the Digital and Information Agency and Act 106/1999 on free access to information; no ban on quoting or linking seen.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      },
+      "quote": "Informace jsou poskytovány v souladu se zákonem č. 106/1999 Sb., o svobodném přístupu k informacím."
+    },
+    {
+      "host": "mendelu.cz",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://mendelu.cz/mapa-stranek/",
+      "readOn": "2026-12-27",
+      "finding": "The programme page footer carries no reuse condition; only accessibility, personal data and cookie links.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "vl.emu.ee",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://vl.emu.ee/kalakasvatajatele-ja-vahikasvatajatele",
+      "readOn": "2026-12-27",
+      "finding": "The page and its footer carry no reuse condition or copyright reservation.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "www.zut.edu.pl",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.zut.edu.pl/polityka-plikow-cookie.html",
+      "readOn": "2026-12-27",
+      "finding": "The privacy, cookie and third-party materials page carries no condition on reusing or linking the university's own texts.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "rekrutacja.uwm.edu.pl",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://rekrutacja.uwm.edu.pl/",
+      "readOn": "2026-12-27",
+      "finding": "The footer carries only a general all-rights-reserved line.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      },
+      "quote": "Wszelkie prawa zastrzeżone / All rights reserved"
+    },
+    {
+      "host": "cwrkdiz.poznan.pl",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://cwrkdiz.poznan.pl/",
+      "readOn": "2026-12-27",
+      "finding": "The footer carries a copyright sign and no restriction on quoting or linking.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

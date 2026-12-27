@@ -6,7 +6,7 @@
     "region": "vukovarsko-srijemska"
   },
   "language": "hr",
-  "updatedOn": "2026-12-06",
+  "updatedOn": "2026-12-27",
   "context": [
     "Za područje Vukovarsko-srijemska županija još nije potvrđena posebna mjera za prijenos ribarskog ili akvakulturnog poslovanja.",
     "NN 14/2022 navodi zone S3-A, S3-B i D3; vidjeti nacionalnu pistu hr-inland-zones. Provjeriti izmjene i slobodne povlastice."
@@ -16,17 +16,26 @@
   "queries": [
     {
       "id": "hr-vukovarsko-srijemska-capture",
-      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
+      "kinds": [
+        "POLICY",
+        "SUCCESSION_SERVICE"
+      ],
       "query": "Vukovarsko-srijemska županija gospodarski ribolov prijenos povlastice plovilo"
     },
     {
       "id": "hr-vukovarsko-srijemska-aqua",
-      "kinds": ["POLICY", "ADVICE"],
+      "kinds": [
+        "POLICY",
+        "ADVICE"
+      ],
       "query": "Vukovarsko-srijemska županija akvakultura uzgajalište prijenos dozvole koncesija"
     },
     {
       "id": "hr-vukovarsko-srijemska-entry",
-      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
+      "kinds": [
+        "TRAINING",
+        "FINANCIAL_SUPPORT"
+      ],
       "query": "Vukovarsko-srijemska županija potpora mladim ribarima edukacija natječaj"
     }
   ],
@@ -52,6 +61,42 @@
       "date": "2026-11-30",
       "by": "RESEARCHER",
       "summary": "Ciljano pretraživanje i pregled službenih stranica; provjera svih instrumenata i prava nije dovršena. Nijedan novi resurs nije prihvaćen."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "27. prosinca 2026.: pretraženo; županiju obuhvaća FLAG Dunav-Sava, čija je mjera s edukacijom zapisana kao nalaz. Posebna mjera za plovila ili prijenos nije viđena."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "27. prosinca 2026.: provjerena strategija FLAG-a Dunav Sava za obrazovanje i ulazak u djelatnost."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "hr-instrument-1",
+      "status": "NOT_FOUND",
+      "reason": "27. prosinca 2026.: pretrage «Vukovarsko-srijemska županija gospodarski ribolov Dunav povlastica 2026 mladi ribari potpora edukacija LAGUR» i «Vukovarsko-srijemska županija zahtjev za povlasticu za gospodarski ribolov na slatkim vodama prijenos, akvakultura dozvola prijenos županija upravni odjel». Među rezultatima su bili ilok.hr, vukovar.hr, data.gov.hr, narodne-novine.nn.hr i faolex.fao.org. Iz pretraga su viđeni samo naslovi i adrese rezultata. Pročitani su dijelovi strategije FLAG-a Dunav-Sava (flag-dunavsava.hr). U pročitanim dijelovima mjera i među naslovima nije viđena regionalna potpora za prvu kupnju ribarskog plovila.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-2",
+      "status": "NOT_FOUND",
+      "reason": "27. prosinca 2026.: pretrage «Vukovarsko-srijemska županija gospodarski ribolov Dunav povlastica 2026 mladi ribari potpora edukacija LAGUR» i «Vukovarsko-srijemska županija zahtjev za povlasticu za gospodarski ribolov na slatkim vodama prijenos, akvakultura dozvola prijenos županija upravni odjel». Među rezultatima su bili ilok.hr, vukovar.hr, data.gov.hr, narodne-novine.nn.hr i faolex.fao.org. Iz pretraga su viđeni samo naslovi i adrese rezultata. Pročitani su dijelovi strategije FLAG-a Dunav-Sava (flag-dunavsava.hr). Nije viđena županijska uputa o prijenosu povlastice. Nacionalni propisi o gospodarskom ribolovu na Dunavu zapisani su zasebno u nacionalnom istraživanju.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-3",
+      "status": "NOT_FOUND",
+      "reason": "27. prosinca 2026.: pretrage «Vukovarsko-srijemska županija gospodarski ribolov Dunav povlastica 2026 mladi ribari potpora edukacija LAGUR» i «Vukovarsko-srijemska županija zahtjev za povlasticu za gospodarski ribolov na slatkim vodama prijenos, akvakultura dozvola prijenos županija upravni odjel». Među rezultatima su bili ilok.hr, vukovar.hr, data.gov.hr, narodne-novine.nn.hr i faolex.fao.org. Iz pretraga su viđeni samo naslovi i adrese rezultata. Pročitani su dijelovi strategije FLAG-a Dunav-Sava (flag-dunavsava.hr). U pročitanim dijelovima mjera i među naslovima nije viđen postupak ni usluga za prijenos dozvole za akvakulturu ili uzgajališta posebna za ovu županiju.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-4",
+      "status": "NOT_FOUND",
+      "reason": "27. prosinca 2026.: u pregledniku otvorena strategija FLAG-a Dunav Sava 2021.–2027. i pročitana stranica mjere M 1.1: to je mjera za ulaganja, opremu i konkurentnost slatkovodnog ribarstva i akvakulture, a ne posebna mjera ili usluga za obrazovanje ili ulazak u djelatnost. Ostale mjere nisu pročitane u cijelosti.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

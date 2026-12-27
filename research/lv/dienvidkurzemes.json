@@ -6,30 +6,44 @@
     "region": "dienvidkurzemes"
   },
   "language": "lv",
-  "updatedOn": "2026-12-22",
-  "context": ["Teritorija ir ģeogrāfiska meklēšanas vienība. Iestādes kompetenci pārbauda avotos."],
+  "updatedOn": "2026-12-27",
+  "context": [
+    "Teritorija ir ģeogrāfiska meklēšanas vienība. Iestādes kompetenci pārbauda avotos."
+  ],
   "portals": [],
   "openData": [],
   "queries": [
     {
       "id": "lv-dienvidkurzemes-vessel",
       "query": "Dienvidkurzemes novads komerciālā zveja kuģis īpašnieka maiņa licence",
-      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+      "kinds": [
+        "POLICY",
+        "SUCCESSION_SERVICE"
+      ]
     },
     {
       "id": "lv-dienvidkurzemes-aquaculture",
       "query": "Dienvidkurzemes novads zivju audzētava atļauja īpašnieka maiņa",
-      "kinds": ["POLICY", "ADVICE"]
+      "kinds": [
+        "POLICY",
+        "ADVICE"
+      ]
     },
     {
       "id": "lv-dienvidkurzemes-support",
       "query": "Dienvidkurzemes novads atbalsts zvejniecība akvakultūra jaunie uzņēmēji",
-      "kinds": ["FINANCIAL_SUPPORT"]
+      "kinds": [
+        "FINANCIAL_SUPPORT"
+      ]
     },
     {
       "id": "lv-dienvidkurzemes-inland",
       "query": "Dienvidkurzemes novads zveja iekšējos ūdeņos tiesību noma apmācība konsultācija",
-      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+      "kinds": [
+        "POLICY",
+        "TRAINING",
+        "ADVICE"
+      ]
     }
   ],
   "leads": [],
@@ -38,6 +52,36 @@
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Sagatavota ģeogrāfiskā struktūra un meklēšanas vaicājumi. Šīs teritorijas avoti nav lasīti."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "2026-12-27: meklēta kvotu nodošana, atbalsts iesācējiem un konsultācijas pārņemšanā. Vietējās rīcības grupas zivsaimniecības atbalsts nodots atsevišķai pārbaudei (vēl nav pievienots)."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "2026-12-27: atlikušais sagaidāmais instruments pārbaudīts pārlūkā."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "lv-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27 meklēts: „Dienvidkurzemes novads zveja tiesību nodošana konsultācijas zvejas uzņēmuma pārņemšana akvakultūra 2026”. Rezultātos likumi.lv, vestnesis.lv un lad.gov.lv dokumenti; izlasīts pašvaldības līdzfinansējuma konkursa nolikums (likumi.lv/ta/id/364372, daļa), kas neregulē zvejas tiesību vai kvotu nodošanu. Novadam paredzēta kvotu nodošanas kārtība nav pamanīta.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "lv-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27 meklēts „Dienvidkurzemes novads Liepājas rajona partnerība zivsaimniecība atbalsts uzņēmējdarbības uzsākšanai piekrastes zvejniekiem jaunajiem zvejniekiem kārta” un „Dienvidkurzemes novads zveja tiesību nodošana konsultācijas zvejas uzņēmuma pārņemšana akvakultūra 2026”. Izlasīti daži Liepājas rajona partnerības uzsaukumi lad.gov.lv (automātisks kopsavilkums): tajos norādīti kontakti jautājumiem, bet konsultācijas vai tīkls pārņēmējiem vai nodevējiem nav minēts. Stratēģija pilnībā nav lasīta.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "lv-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27 pārlūkā izlasīta „Liepājas rajona partnerības” EJZAF 7. kārtas paziņojuma 1. lappuse (https://www.lad.gov.lv/lv/media/17957/download, 01.05.–30.05.2026): rīcība ir „Piekrastes uzņēmējdarbības attīstība, dažādošana (izņemot tūrisma mītnes)” Liepājā, Pāvilostā un piekrastes pagastos. Pirmais zvejas kuģis, jauni zvejnieki vai jaunu uzņēmumu atbalsts izlasītajā lappusē nav minēts.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

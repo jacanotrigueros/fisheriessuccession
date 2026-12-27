@@ -6,30 +6,44 @@
     "region": "arges"
   },
   "language": "ro",
-  "updatedOn": "2026-12-22",
-  "context": ["Județul este o unitate geografică de căutare. Competența instituției se verifică în surse."],
+  "updatedOn": "2026-12-27",
+  "context": [
+    "Județul este o unitate geografică de căutare. Competența instituției se verifică în surse."
+  ],
   "portals": [],
   "openData": [],
   "queries": [
     {
       "id": "ro-arges-vessel",
       "query": "Județul Argeș pescuit comercial navă schimbare proprietar licență",
-      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
+      "kinds": [
+        "POLICY",
+        "SUCCESSION_SERVICE"
+      ]
     },
     {
       "id": "ro-arges-aquaculture",
       "query": "Județul Argeș fermă de acvacultură licență schimbare proprietar",
-      "kinds": ["POLICY", "ADVICE"]
+      "kinds": [
+        "POLICY",
+        "ADVICE"
+      ]
     },
     {
       "id": "ro-arges-support",
       "query": "Județul Argeș sprijin pescuit acvacultură tineri începere activitate",
-      "kinds": ["FINANCIAL_SUPPORT"]
+      "kinds": [
+        "FINANCIAL_SUPPORT"
+      ]
     },
     {
       "id": "ro-arges-inland",
       "query": "Județul Argeș pescuit comercial ape interioare permis curs consultanță",
-      "kinds": ["POLICY", "TRAINING", "ADVICE"]
+      "kinds": [
+        "POLICY",
+        "TRAINING",
+        "ADVICE"
+      ]
     }
   ],
   "leads": [],
@@ -38,6 +52,42 @@
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Au fost pregătite structura geografică și interogările. Nu au fost citite surse pentru acest teritoriu."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Căutat la 27.12.2026 pentru județul Argeș: licențe după schimbarea proprietarului, ordinul de acvacultură, sprijin pentru începători și consultanță la succesiune. Sprijinul pentru începători rămâne fără răspuns: există un FLAG în teritoriu, semnalat spre verificare."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "27.12.2026: sprijinul pentru începători a fost verificat în browser pentru acest județ."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "ro-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "La 27.12.2026 am căutat „județul Argeș pescuit comercial licență nouă schimbare proprietar cote; ordin licență de acvacultură ROUA”. Rezultatele arată acte și proiecte de acte naționale (faolex.fao.org, senat.ro, cdep.ro, legeaz.net) sau pagini fără legătură; nu am găsit un ordin ori formular propriu pentru județul Argeș privind noua licență sau cotele după schimbarea proprietarului. Am văzut doar rezultatele căutării, nu am citit actele.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ro-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "La 27.12.2026 am căutat „județul Argeș fermă piscicolă preluare licență de acvacultură schimbare titular consultanță” și „județul Argeș pescuit comercial licență nouă schimbare proprietar cote; ordin licență de acvacultură ROUA”. Am văzut: anunțuri TED, documente cjarges.ro și un raport ABA Argeș-Vedea; rezultate cu acte naționale. Nu am găsit un ordin sau o procedură proprie pentru județul Argeș privind ROUA ori licența de acvacultură. Ordinul național nu a fost identificat sau citit în această căutare; paginile din rezultate nu au fost deschise.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ro-expected-4",
+      "status": "NOT_FOUND",
+      "reason": "La 27.12.2026 am căutat „județul Argeș fermă piscicolă preluare licență de acvacultură schimbare titular consultanță” și „județul Argeș acvacultură pescuit sprijin fermieri noi apel finanțare”. Am citit anunțul FLAG Munții Făgăraș (Brașov, Sibiu, Argeș), care nu menționează consultanță la preluare. Nu am găsit o consultanță sau o rețea în județul Argeș pentru cine preia sau predă o fermă ori o navă. Aceasta nu dovedește că nu există.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ro-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026: citit în browser comunicatul FLAG Munții Făgăraș publicat pe fagarasultau.ro (strategia pentru zona de pescuit a județelor Brașov, Sibiu și Argeș, 15.07.2026-31.12.2029). Vorbește despre sprijinirea antreprenoriatului local, fără apel de finanțare și fără sprijin destinat pescarilor sau acvacultorilor începători.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

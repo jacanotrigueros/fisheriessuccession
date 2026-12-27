@@ -4,12 +4,17 @@
   "country": "LV",
   "region": "ventspils-novads",
   "officialName": "Ventspils novads",
-  "published": "2026-12-22",
-  "summary": "Šīs teritorijas avoti vēl nav lasīti (Ventspils novads). Skatiet Latvijas valsts informāciju.",
+  "published": "2026-12-27",
+  "summary": "Šeit atradīsiet vietējās rīcības grupas atbalstu jauniem piekrastes zivsaimniecības uzņēmumiem Ventspils novadā. Ir spēkā arī šeit parādītie Latvijas un ES ieraksti.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Šajā teritorijā meklēšana nav veikta.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Lasīts vietējās rīcības grupas 2026. gada EJZAF kārtas paziņojums. Citi vietējie instrumenti nav dokumentēti.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.lad.gov.lv/lv/media/17564/download"
+      }
+    ]
   },
   "metadata": {
     "language": "lv",
@@ -20,10 +25,88 @@
         "tool": "OTHER",
         "model": "Territorial catalogue",
         "promptVersion": "1.0.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27b",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "2.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "id": "lv-ventspils-novads-zkba-piekraste",
+      "name": "Ziemeļkurzemes biznesa asociācija: piekrastes ekonomikas veicināšana (EJZAF)",
+      "metaTitle": "Ziemeļkurzeme: atbalsts jauniem piekrastes zvejniekiem",
+      "metaDescription": "EJZAF atbalsts uzņēmējdarbības uzsākšanai un jauniem piekrastes zvejas un zivju produkcijas ražotājiem Ziemeļkurzemes piekrastē.",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Biedrība „Ziemeļkurzemes biznesa asociācija”",
+      "operatorType": "NONPROFIT",
+      "whatItOffers": "Rīcībā „Jūras piekrastes ekonomikas veicināšana un dažādošana” paredzēts atbalsts esošās saimnieciskās darbības uzlabošanai, kā arī jaunu piekrastes zvejas un zivju produkcijas ražotāju darbības uzsākšanai.",
+      "whoCanUseIt": "Darbības teritorijā deklarētas fiziskas personas, kas uzsāk uzņēmējdarbību, un piekrastes pagastos strādājoši uzņēmumi. Ventspils novadā: Jūrkalnes, Tārgales, Užavas un Vārves pagasts.",
+      "howToAccess": "Projektu iesniegumus pieņem noteiktās kārtās; 7. kārta ir noslēgusies. Par konsultācijām un nākamajām kārtām jautājiet biedrībai.",
+      "accessUrl": "https://www.lad.gov.lv/lv/media/17564/download",
+      "instrumentType": "GRANT",
+      "purposes": [
+        "FIRST_ESTABLISHMENT",
+        "INVESTMENT"
+      ],
+      "targetProfiles": [
+        "NEW_ENTRANT",
+        "GENERAL"
+      ],
+      "languages": [
+        "lv"
+      ],
+      "calls": [
+        {
+          "id": "2026",
+          "name": "EJZAF 7. kārta",
+          "state": "CLOSED",
+          "opens": "2026-04-12",
+          "closes": "2026-05-11",
+          "sourceUrl": "https://www.lad.gov.lv/lv/media/17564/download",
+          "consultedOn": "2026-12-27",
+          "amounts": [
+            {
+              "measure": "BUDGET_TOTAL",
+              "label": "Kārtas kopējais finansējums",
+              "value": 310000,
+              "unit": "EUR",
+              "asOf": "2026-12-27",
+              "sourceUrl": "https://www.lad.gov.lv/lv/media/17564/download"
+            }
+          ]
+        }
+      ],
+      "notes": "Atbalsts nedod zvejas tiesības vai licenci.",
+      "sources": [
+        {
+          "url": "https://www.lad.gov.lv/lv/media/17564/download",
+          "title": "Biedrības „Ziemeļkurzemes biznesa asociācija” paziņojums par 7. kārtu (LAD)",
+          "consultedOn": "2026-12-27",
+          "locator": "1. lappuse",
+          "quotes": [
+            "no 2026.gada 12.aprīļa līdz 2026.gada 11.maijam",
+            "310 000,00 EUR",
+            "Talsu novada Kolkas pagasts, Ventspils novada Jūrkalnes",
+            "Tārgales, Užavas, Vārves pagasti un Ventspils pilsēta",
+            "piekrastes zvejas un zivju produkcijas ražotāju darbības uzsākšanai",
+            "fizisko personu uzņēmējdarbības uzsākšanu vai piekrastes pagastos strādājošos uzņēmumus"
+          ]
+        }
+      ],
+      "generatorId": "claude-regions-2026-12-27b"
+    }
+  ],
   "news": [],
-  "limitations": []
+  "limitations": [
+    "Atvērta nākamā kārta nav dokumentēta."
+  ]
 }
