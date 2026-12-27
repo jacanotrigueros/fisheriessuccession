@@ -403,11 +403,11 @@
       "operatorType": "PUBLIC",
       "whatItOffers": "Myndighetens besked om ålfisket: det finns ingen möjlighet att nyetablera sig, och en utredning om överlåtelse av ålfisketillstånd inom familjen slutar med bedömningen att ett generationsskifte inte är lämpligt med hänsyn till ålbeståndets läge.",
       "whoCanUseIt": "Berör den som har ett ålfisketillstånd och den som planerar att ta över ett fiske där ålfiske ingår.",
-      "howToAccess": "Räkna inte med att ålfisket följer med vid ett övertagande. Kontrollera de aktuella reglerna hos Havs- och vattenmyndigheten.",
+      "howToAccess": "Enligt Havs- och vattenmyndighetens delrapport gäller möjligheten till ägarkontinuitet eller generationsskifte inte ålfiske. Aktuella regler finns på myndighetens webbplats.",
       "accessUrl": "https://www.havochvatten.se/fiske-och-handel/licenser-och-fisketillstand/fisketillstand/fisketillstand-for-fiske-efter-al.html",
       "languages": ["sv"],
       "calls": [],
-      "notes": "Utredningen är ett underlag till regeringen. Ett senare politiskt beslut kan ändra läget.",
+      "notes": "Delrapporten har tagits fram inom ramen för ett regeringsuppdrag. Den innebär inte att överlåtelse av ålfisketillstånd inom familjen har införts.",
       "sources": [
         {
           "url": "https://www.havochvatten.se/fiske-och-handel/licenser-och-fisketillstand/fisketillstand/fisketillstand-for-fiske-efter-al.html",
@@ -424,7 +424,8 @@
           "consultedOn": "2026-12-27",
           "quotes": [
             "Ett generationsskifte skulle innebära att ålfisketillstånd kan överlåtas inom familjen.",
-            "Havs- och vattenmyndighetens sammantagna bedömning är att generationsskifte av ålfisketillstånd, som kan bidra till bevarande av kulturarvet, inte är lämpligt utifrån den kritiska beståndssituationen för ål."
+            "Havs- och vattenmyndighetens sammantagna bedömning är att generationsskifte av ålfisketillstånd, som kan bidra till bevarande av kulturarvet, inte är lämpligt utifrån den kritiska beståndssituationen för ål.",
+            "Möjligheten till ägarkontinuitet eller generationsskifte gäller i dagsläget inte ålfiske på grund av beståndssituationen för ål."
           ]
         }
       ]
