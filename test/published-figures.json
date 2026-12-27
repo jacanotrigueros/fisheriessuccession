@@ -1,88 +1,35 @@
 {
-  "countries/at.json": [
-    "countryContext|2026-12-05|6e8eaa3fab41b63d"
-  ],
-  "countries/be.json": [
-    "countryContext|2026-12-23|fd9c1ab39acdb2e0"
-  ],
-  "countries/bg.json": [
-    "countryContext|2026-12-22|b7ee0518f253428f"
-  ],
-  "countries/cy.json": [
-    "countryContext|2026-12-22|f73966fe10b480d4"
-  ],
-  "countries/cz.json": [
-    "countryContext|2026-12-23|ca4bef3ace4a082d"
-  ],
-  "countries/de.json": [
-    "countryContext|2026-12-05|565888574e0406ab"
-  ],
-  "countries/dk.json": [
-    "countryContext|2026-12-22|9ab5c438ac375793"
-  ],
-  "countries/ee.json": [
-    "countryContext|2026-12-22|1d568bf53d62b4d2"
-  ],
-  "countries/es.json": [
-    "countryContext|2026-12-05|5b8a10c0567cd663"
-  ],
+  "countries/at.json": ["countryContext|2026-12-05|6e8eaa3fab41b63d"],
+  "countries/be.json": ["countryContext|2026-12-23|fd9c1ab39acdb2e0"],
+  "countries/bg.json": ["countryContext|2026-12-22|b7ee0518f253428f"],
+  "countries/cy.json": ["countryContext|2026-12-22|f73966fe10b480d4"],
+  "countries/cz.json": ["countryContext|2026-12-23|ca4bef3ace4a082d"],
+  "countries/de.json": ["countryContext|2026-12-05|565888574e0406ab"],
+  "countries/dk.json": ["countryContext|2026-12-22|9ab5c438ac375793"],
+  "countries/ee.json": ["countryContext|2026-12-22|1d568bf53d62b4d2"],
+  "countries/es.json": ["countryContext|2026-12-05|5b8a10c0567cd663"],
   "countries/fi.json": [
     "countryContext|2026-12-05|0590dfdb4dd90e9d",
     "fi-aloittavan-kalastajan-tuet|AID_PER_BENEFICIARY_MAX|10000|2026-12-14|https://merijakalatalous.fi/wp-content/uploads/Ohje_setelit.pdf",
     "fi-aloittavan-kalastajan-tuet|AID_PER_BENEFICIARY_MAX|5000|2026-12-14|https://merijakalatalous.fi/wp-content/uploads/Ohje_setelit.pdf"
   ],
-  "countries/fr.json": [
-    "countryContext|2026-12-05|ecc395f8d9c10a66"
-  ],
-  "countries/gr.json": [
-    "countryContext|2026-12-05|bb1b945a90116dd9"
-  ],
-  "countries/hr.json": [
-    "countryContext|2026-12-06|c22bca6d4e086252"
-  ],
-  "countries/hu.json": [
-    "countryContext|2026-12-23|e728bf197af37444"
-  ],
-  "countries/ie.json": [
-    "countryContext|2026-12-05|f76e78b63db0b3a0"
-  ],
-  "countries/it.json": [
-    "countryContext|2026-12-05|ca99c313f89ec63e"
-  ],
-  "countries/lt.json": [
-    "countryContext|2026-12-22|b8a0781cfca61bd2"
-  ],
-  "countries/lv.json": [
-    "countryContext|2026-12-22|539e2078261eed87"
-  ],
-  "countries/mt.json": [
-    "countryContext|2026-12-22|5d14100cf80955b6"
-  ],
-  "countries/nl.json": [
-    "countryContext|2026-12-05|dd9417be39445fdc"
-  ],
-  "countries/pl.json": [
-    "countryContext|2026-12-05|6a3b0469cc36bb2a"
-  ],
-  "countries/pt.json": [
-    "countryContext|2026-12-05|60dc1be043e0f926"
-  ],
-  "countries/ro.json": [
-    "countryContext|2026-12-22|6cd08531c4303337"
-  ],
-  "countries/se.json": [
-    "countryContext|2026-12-15|a7684674467d2cd4"
-  ],
-  "countries/si.json": [
-    "countryContext|2026-12-15|7570f8699bd5524f"
-  ],
-  "countries/sk.json": [
-    "countryContext|2026-12-23|9772552725b22eab"
-  ],
-  "insights/european-aquatic.json": [
-    "headline|2024|2026-12-06|267babb927041b5d",
-    "memberStates|2024|2026-12-06|efb5707c465c2301"
-  ],
+  "countries/fr.json": ["countryContext|2026-12-05|ecc395f8d9c10a66"],
+  "countries/gr.json": ["countryContext|2026-12-05|bb1b945a90116dd9"],
+  "countries/hr.json": ["countryContext|2026-12-06|c22bca6d4e086252"],
+  "countries/hu.json": ["countryContext|2026-12-23|e728bf197af37444"],
+  "countries/ie.json": ["countryContext|2026-12-05|f76e78b63db0b3a0"],
+  "countries/it.json": ["countryContext|2026-12-05|ca99c313f89ec63e"],
+  "countries/lt.json": ["countryContext|2026-12-22|b8a0781cfca61bd2"],
+  "countries/lv.json": ["countryContext|2026-12-22|539e2078261eed87"],
+  "countries/mt.json": ["countryContext|2026-12-22|5d14100cf80955b6"],
+  "countries/nl.json": ["countryContext|2026-12-05|dd9417be39445fdc"],
+  "countries/pl.json": ["countryContext|2026-12-05|6a3b0469cc36bb2a"],
+  "countries/pt.json": ["countryContext|2026-12-05|60dc1be043e0f926"],
+  "countries/ro.json": ["countryContext|2026-12-22|6cd08531c4303337"],
+  "countries/se.json": ["countryContext|2026-12-15|a7684674467d2cd4"],
+  "countries/si.json": ["countryContext|2026-12-15|7570f8699bd5524f"],
+  "countries/sk.json": ["countryContext|2026-12-23|9772552725b22eab"],
+  "insights/european-aquatic.json": ["headline|2024|2026-12-06|267babb927041b5d", "memberStates|2024|2026-12-06|efb5707c465c2301"],
   "regions/es/cantabria.json": [
     "cantabria-primer-barco-jovenes-pescadores|BUDGET_TOTAL|50000|2026-07-16|https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=438171"
   ],
@@ -110,6 +57,10 @@
     "alytaus-rajonas-pietvakariu-zvvg-bivp-1|AID_PER_BENEFICIARY_MAX|100247.37|2026-11-12|https://pietvakariu-zrvvg.lt/wp-content/uploads/2026/11/Kvietimo-Nr.-16-kvietimas-teikti-vietos-projektus.pdf",
     "alytaus-rajonas-pietvakariu-zvvg-bivp-1|BUDGET_TOTAL|300742.11|2026-11-12|https://pietvakariu-zrvvg.lt/wp-content/uploads/2026/11/Kvietimo-Nr.-16-kvietimas-teikti-vietos-projektus.pdf"
   ],
+  "regions/lt/ignalinos-rajonas.json": [
+    "ignalinos-rajonas-ignalinos-zvvg-bivp-1|AID_PER_BENEFICIARY_MAX|90000|2026-12-15|https://www.irvvg.lt/Ignalinos-rajono-uvininkyst-s-pl-tros-strategija-2023-2029-m/Kvietim-grafikai/",
+    "ignalinos-rajonas-ignalinos-zvvg-bivp-1|BUDGET_TOTAL|97819|2026-12-15|https://www.irvvg.lt/Ignalinos-rajono-uvininkyst-s-pl-tros-strategija-2023-2029-m/Kvietim-grafikai/"
+  ],
   "regions/lt/kazlu-rudos.json": [
     "kazlu-rudos-pietvakariu-zvvg-bivp-1|AID_PER_BENEFICIARY_MAX|100247.37|2026-11-12|https://pietvakariu-zrvvg.lt/wp-content/uploads/2026/11/Kvietimo-Nr.-16-kvietimas-teikti-vietos-projektus.pdf",
     "kazlu-rudos-pietvakariu-zvvg-bivp-1|BUDGET_TOTAL|300742.11|2026-11-12|https://pietvakariu-zrvvg.lt/wp-content/uploads/2026/11/Kvietimo-Nr.-16-kvietimas-teikti-vietos-projektus.pdf"
@@ -122,12 +73,22 @@
     "prienu-rajonas-pietvakariu-zvvg-bivp-1|AID_PER_BENEFICIARY_MAX|100247.37|2026-11-12|https://pietvakariu-zrvvg.lt/wp-content/uploads/2026/11/Kvietimo-Nr.-16-kvietimas-teikti-vietos-projektus.pdf",
     "prienu-rajonas-pietvakariu-zvvg-bivp-1|BUDGET_TOTAL|300742.11|2026-11-12|https://pietvakariu-zrvvg.lt/wp-content/uploads/2026/11/Kvietimo-Nr.-16-kvietimas-teikti-vietos-projektus.pdf"
   ],
+  "regions/lt/silutes-rajonas.json": [
+    "silutes-rajonas-zuveju-krastas-bivp-1-1|AID_PER_BENEFICIARY_MAX|107000|2024-09-20|https://www.zuvejukrastas.lt/docs/KVIETIMAI%202021-2027%20M./KVIETIMAS%20NR.%201/KVIETIMAS%20NR.%201.pdf",
+    "silutes-rajonas-zuveju-krastas-bivp-1-1|BUDGET_TOTAL|107000|2024-09-20|https://www.zuvejukrastas.lt/docs/KVIETIMAI%202021-2027%20M./KVIETIMAS%20NR.%201/KVIETIMAS%20NR.%201.pdf"
+  ],
+  "regions/lt/visagino.json": [
+    "visagino-zarasu-visagino-zrvvg-bivp-1|AID_PER_BENEFICIARY_MAX|70000|2026-01-20|https://zarasuzrvvg.lt/wp-content/uploads/2025/12/1-priedas.-Kvietimo-forma.pdf",
+    "visagino-zarasu-visagino-zrvvg-bivp-1|BUDGET_TOTAL|140000|2026-01-20|https://zarasuzrvvg.lt/wp-content/uploads/2025/12/1-priedas.-Kvietimo-forma.pdf"
+  ],
+  "regions/lt/zarasu-rajonas.json": [
+    "zarasu-rajonas-zarasu-visagino-zrvvg-bivp-1|AID_PER_BENEFICIARY_MAX|70000|2026-01-20|https://zarasuzrvvg.lt/wp-content/uploads/2025/12/1-priedas.-Kvietimo-forma.pdf",
+    "zarasu-rajonas-zarasu-visagino-zrvvg-bivp-1|BUDGET_TOTAL|140000|2026-01-20|https://zarasuzrvvg.lt/wp-content/uploads/2025/12/1-priedas.-Kvietimo-forma.pdf"
+  ],
   "regions/lv/limbazu.json": [
     "lv-limbazu-jurkante-piekrastes-uznemumi|BUDGET_TOTAL|954125.81|2026-12-27|https://www.lad.gov.lv/lv/media/17657/download"
   ],
-  "regions/lv/talsu.json": [
-    "lv-talsu-zkba-piekraste|BUDGET_TOTAL|310000|2026-12-27|https://www.lad.gov.lv/lv/media/17564/download"
-  ],
+  "regions/lv/talsu.json": ["lv-talsu-zkba-piekraste|BUDGET_TOTAL|310000|2026-12-27|https://www.lad.gov.lv/lv/media/17564/download"],
   "regions/lv/ventspils-novads.json": [
     "lv-ventspils-novads-zkba-piekraste|BUDGET_TOTAL|310000|2026-12-27|https://www.lad.gov.lv/lv/media/17564/download"
   ],
@@ -140,21 +101,5 @@
   ],
   "regions/pt/regiao-autonoma-da-madeira.json": [
     "pt-madeira-arranque-jovens-pescadores|BUDGET_TOTAL|320000|2026-12-27|https://backoffice.mar2030.pt/uploads/MAR_2030_2026_27_a793d563c2.pdf"
-  ],
-  "regions/lt/ignalinos-rajonas.json": [
-    "ignalinos-rajonas-ignalinos-zvvg-bivp-1|AID_PER_BENEFICIARY_MAX|90000|2026-12-15|https://www.irvvg.lt/Ignalinos-rajono-uvininkyst-s-pl-tros-strategija-2023-2029-m/Kvietim-grafikai/",
-    "ignalinos-rajonas-ignalinos-zvvg-bivp-1|BUDGET_TOTAL|97819|2026-12-15|https://www.irvvg.lt/Ignalinos-rajono-uvininkyst-s-pl-tros-strategija-2023-2029-m/Kvietim-grafikai/"
-  ],
-  "regions/lt/silutes-rajonas.json": [
-    "silutes-rajonas-zuveju-krastas-bivp-1-1|AID_PER_BENEFICIARY_MAX|107000|2024-09-20|https://www.zuvejukrastas.lt/docs/KVIETIMAI%202021-2027%20M./KVIETIMAS%20NR.%201/KVIETIMAS%20NR.%201.pdf",
-    "silutes-rajonas-zuveju-krastas-bivp-1-1|BUDGET_TOTAL|107000|2024-09-20|https://www.zuvejukrastas.lt/docs/KVIETIMAI%202021-2027%20M./KVIETIMAS%20NR.%201/KVIETIMAS%20NR.%201.pdf"
-  ],
-  "regions/lt/visagino.json": [
-    "visagino-zarasu-visagino-zrvvg-bivp-1|AID_PER_BENEFICIARY_MAX|70000|2026-01-20|https://zarasuzrvvg.lt/wp-content/uploads/2025/12/1-priedas.-Kvietimo-forma.pdf",
-    "visagino-zarasu-visagino-zrvvg-bivp-1|BUDGET_TOTAL|140000|2026-01-20|https://zarasuzrvvg.lt/wp-content/uploads/2025/12/1-priedas.-Kvietimo-forma.pdf"
-  ],
-  "regions/lt/zarasu-rajonas.json": [
-    "zarasu-rajonas-zarasu-visagino-zrvvg-bivp-1|AID_PER_BENEFICIARY_MAX|70000|2026-01-20|https://zarasuzrvvg.lt/wp-content/uploads/2025/12/1-priedas.-Kvietimo-forma.pdf",
-    "zarasu-rajonas-zarasu-visagino-zrvvg-bivp-1|BUDGET_TOTAL|140000|2026-01-20|https://zarasuzrvvg.lt/wp-content/uploads/2025/12/1-priedas.-Kvietimo-forma.pdf"
   ]
 }
