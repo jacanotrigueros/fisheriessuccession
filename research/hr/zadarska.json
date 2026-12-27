@@ -7,34 +7,23 @@
   },
   "language": "hr",
   "updatedOn": "2026-12-27",
-  "context": [
-    "Za područje Zadarska županija još nije potvrđena posebna mjera za prijenos ribarskog ili akvakulturnog poslovanja."
-  ],
+  "context": ["Za područje Zadarska županija još nije potvrđena posebna mjera za prijenos ribarskog ili akvakulturnog poslovanja."],
   "portals": [],
   "openData": [],
   "queries": [
     {
       "id": "hr-zadarska-capture",
-      "kinds": [
-        "POLICY",
-        "SUCCESSION_SERVICE"
-      ],
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
       "query": "Zadarska županija gospodarski ribolov prijenos povlastice plovilo"
     },
     {
       "id": "hr-zadarska-aqua",
-      "kinds": [
-        "POLICY",
-        "ADVICE"
-      ],
+      "kinds": ["POLICY", "ADVICE"],
       "query": "Zadarska županija akvakultura uzgajalište prijenos dozvole koncesija"
     },
     {
       "id": "hr-zadarska-entry",
-      "kinds": [
-        "TRAINING",
-        "FINANCIAL_SUPPORT"
-      ],
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
       "query": "Zadarska županija potpora mladim ribarima edukacija natječaj"
     }
   ],

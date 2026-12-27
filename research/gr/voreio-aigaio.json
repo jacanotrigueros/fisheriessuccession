@@ -7,34 +7,23 @@
   },
   "language": "el",
   "updatedOn": "2026-12-27",
-  "context": [
-    "Η έρευνα στην Βόρειο Αιγαίο δεν έχει ακόμη τεκμηριώσει περιφερειακή αρμοδιότητα ή μεταβιβάσιμη επαγγελματική άδεια."
-  ],
+  "context": ["Η έρευνα στην Βόρειο Αιγαίο δεν έχει ακόμη τεκμηριώσει περιφερειακή αρμοδιότητα ή μεταβιβάσιμη επαγγελματική άδεια."],
   "portals": [],
   "openData": [],
   "queries": [
     {
       "id": "gr-voreio-aigaio-capture",
-      "kinds": [
-        "POLICY",
-        "SUCCESSION_SERVICE"
-      ],
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
       "query": "Βόρειο Αιγαίο επαγγελματική αλιεία μεταβίβαση άδεια σκάφους"
     },
     {
       "id": "gr-voreio-aigaio-aqua",
-      "kinds": [
-        "POLICY",
-        "ADVICE"
-      ],
+      "kinds": ["POLICY", "ADVICE"],
       "query": "Βόρειο Αιγαίο υδατοκαλλιέργεια άδεια εγκατάστασης μεταβίβαση"
     },
     {
       "id": "gr-voreio-aigaio-entry",
-      "kinds": [
-        "TRAINING",
-        "FINANCIAL_SUPPORT"
-      ],
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
       "query": "Βόρειο Αιγαίο νέοι αλιείς ΠΑΛΥΘ κατάρτιση ενισχύσεις"
     }
   ],

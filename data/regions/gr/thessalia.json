@@ -57,13 +57,8 @@
       "whatItOffers": "Η Περιφέρεια Θεσσαλίας δημοσιεύει υποδείγματα αίτησης για την έγκριση μεταβίβασης αλιευτικού σκάφους, μεταξύ άλλων από κληρονομιά, σε νεοεισερχόμενο στην αλιεία και από άλλο νομό.",
       "howToAccess": "Κατεβάστε από τη σελίδα το υπόδειγμα που αντιστοιχεί στην περίπτωσή σας. Στην ίδια σελίδα δίνονται στοιχεία επικοινωνίας.",
       "accessUrl": "https://www.thessaly.gov.gr/exipiretisipoliton/219",
-      "targetProfiles": [
-        "SUCCESSOR",
-        "NEW_ENTRANT"
-      ],
-      "languages": [
-        "el"
-      ],
+      "targetProfiles": ["SUCCESSOR", "NEW_ENTRANT"],
+      "languages": ["el"],
       "lastEvidenceDate": "2024-12-12",
       "sources": [
         {
@@ -99,9 +94,7 @@
       "whatItOffers": "Πανεπιστημιακό πρόγραμμα ενιαίου μεταπτυχιακού τίτλου στους υδρόβιους ζωντανούς πόρους, με έμφαση στην υδατοκαλλιέργεια, την αλιεία και τη βιολογία διατήρησης. Πρόκειται για σπουδές, όχι για άδεια αλιείας.",
       "howToAccess": "Επικοινωνήστε με το τμήμα μέσω της σελίδας του Πανεπιστημίου για τους όρους εισαγωγής.",
       "accessUrl": "https://www.uth.gr/en/spoydes/proptychiakes/schools-departments/school-agricultural-sciences/department-ichthyology-and-aquatic-environment",
-      "languages": [
-        "en"
-      ],
+      "languages": ["en"],
       "sources": [
         {
           "url": "https://www.uth.gr/en/spoydes/proptychiakes/schools-departments/school-agricultural-sciences/department-ichthyology-and-aquatic-environment",
@@ -121,7 +114,5 @@
     }
   ],
   "news": [],
-  "limitations": [
-    "Η σελίδα δεν περιγράφει τις προϋποθέσεις της έγκρισης."
-  ]
+  "limitations": ["Η σελίδα δεν περιγράφει τις προϋποθέσεις της έγκρισης."]
 }

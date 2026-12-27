@@ -7,42 +7,29 @@
   },
   "language": "cs",
   "updatedOn": "2026-12-27",
-  "context": [
-    "Kraje jsou zkoumanými jednotkami; pravidla jsou dána celostátním zákonem."
-  ],
+  "context": ["Kraje jsou zkoumanými jednotkami; pravidla jsou dána celostátním zákonem."],
   "portals": [],
   "openData": [],
   "queries": [
     {
       "id": "cz-karlovarsky-vessel",
       "query": "Karlovarský kraj převod povolení výkonu rybářského práva rybník",
-      "kinds": [
-        "POLICY",
-        "SUCCESSION_SERVICE"
-      ]
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
     },
     {
       "id": "cz-karlovarsky-aquaculture",
       "query": "Karlovarský kraj koupě rybníka akvakultura chovatel",
-      "kinds": [
-        "POLICY",
-        "ADVICE"
-      ]
+      "kinds": ["POLICY", "ADVICE"]
     },
     {
       "id": "cz-karlovarsky-support",
       "query": "Karlovarský kraj dotace začínající rybníkář",
-      "kinds": [
-        "FINANCIAL_SUPPORT"
-      ]
+      "kinds": ["FINANCIAL_SUPPORT"]
     },
     {
       "id": "cz-karlovarsky-training",
       "query": "Karlovarský kraj rybářství školení poradenství",
-      "kinds": [
-        "TRAINING",
-        "ADVICE"
-      ]
+      "kinds": ["TRAINING", "ADVICE"]
     }
   ],
   "leads": [

@@ -50,9 +50,7 @@
       "whoCanUseIt": "Kandydaci na studia I stopnia; podstawą przyjęcia jest świadectwo dojrzałości lub dokument równoważny wymieniony w informatorze.",
       "howToAccess": "Rejestracja w systemie IRK uczelni. Dla pozostałych kierunków studiów stacjonarnych, do których należy ten kierunek, informator podaje termin 17.05-13.07.2027.",
       "accessUrl": "https://www.zut.edu.pl/fileadmin/pliki/informator/INFORMATOR_2027_2028_OFERTA_ZUT_resize.pdf",
-      "languages": [
-        "pl"
-      ],
+      "languages": ["pl"],
       "calls": [],
       "notes": "Są to studia, a nie doradztwo dla nowych przedsiębiorców. Dyplom nie daje zezwolenia połowowego ani uprawnienia do prowadzenia gospodarstwa rybackiego.",
       "sources": [

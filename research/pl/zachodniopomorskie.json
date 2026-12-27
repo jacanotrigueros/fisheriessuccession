@@ -15,26 +15,17 @@
   "queries": [
     {
       "id": "pl-zachodniopomorskie-rights",
-      "kinds": [
-        "POLICY",
-        "SUCCESSION_SERVICE"
-      ],
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
       "query": "Zachodniopomorskie rybołówstwo zawodowe przeniesienie zezwolenia statku"
     },
     {
       "id": "pl-zachodniopomorskie-farm",
-      "kinds": [
-        "POLICY",
-        "ADVICE"
-      ],
+      "kinds": ["POLICY", "ADVICE"],
       "query": "Zachodniopomorskie hodowla ryb akwakultura przekazanie gospodarstwa zezwolenie"
     },
     {
       "id": "pl-zachodniopomorskie-entry",
-      "kinds": [
-        "FINANCIAL_SUPPORT",
-        "TRAINING"
-      ],
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
       "query": "Zachodniopomorskie Fundusze Europejskie dla Rybactwa młody rybak szkolenie"
     }
   ],

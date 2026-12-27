@@ -48,5 +48,13 @@
     "veneto-premio-giovani-acquacoltori|AID_PER_BENEFICIARY_BASE|30000|2025-10-14|https://bandi.regione.veneto.it/Public/Download?idAllegato=35306",
     "veneto-premio-giovani-acquacoltori|BUDGET_TOTAL|300000|2025-10-14|https://bandi.regione.veneto.it/Public/Download?idAllegato=35306",
     "veneto-primo-peschereccio-giovani|BUDGET_TOTAL|150000|2025-10-14|https://bandi.regione.veneto.it/Public/Download?idAllegato=35305"
-  ]
+  ],
+  "regions/lv/limbazu.json": [
+    "lv-limbazu-jurkante-piekrastes-uznemumi|BUDGET_TOTAL|954125.81|2026-12-27|https://www.lad.gov.lv/lv/media/17657/download"
+  ],
+  "regions/lv/talsu.json": ["lv-talsu-zkba-piekraste|BUDGET_TOTAL|310000|2026-12-27|https://www.lad.gov.lv/lv/media/17564/download"],
+  "regions/lv/ventspils-novads.json": [
+    "lv-ventspils-novads-zkba-piekraste|BUDGET_TOTAL|310000|2026-12-27|https://www.lad.gov.lv/lv/media/17564/download"
+  ],
+  "regions/lv/ventspils.json": ["lv-ventspils-zkba-piekraste|BUDGET_TOTAL|310000|2026-12-27|https://www.lad.gov.lv/lv/media/17564/download"]
 }

@@ -7,34 +7,23 @@
   },
   "language": "el",
   "updatedOn": "2026-12-27",
-  "context": [
-    "Η έρευνα στην Στερεά Ελλάδα δεν έχει ακόμη τεκμηριώσει περιφερειακή αρμοδιότητα ή μεταβιβάσιμη επαγγελματική άδεια."
-  ],
+  "context": ["Η έρευνα στην Στερεά Ελλάδα δεν έχει ακόμη τεκμηριώσει περιφερειακή αρμοδιότητα ή μεταβιβάσιμη επαγγελματική άδεια."],
   "portals": [],
   "openData": [],
   "queries": [
     {
       "id": "gr-sterea-ellada-capture",
-      "kinds": [
-        "POLICY",
-        "SUCCESSION_SERVICE"
-      ],
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
       "query": "Στερεά Ελλάδα επαγγελματική αλιεία μεταβίβαση άδεια σκάφους"
     },
     {
       "id": "gr-sterea-ellada-aqua",
-      "kinds": [
-        "POLICY",
-        "ADVICE"
-      ],
+      "kinds": ["POLICY", "ADVICE"],
       "query": "Στερεά Ελλάδα υδατοκαλλιέργεια άδεια εγκατάστασης μεταβίβαση"
     },
     {
       "id": "gr-sterea-ellada-entry",
-      "kinds": [
-        "TRAINING",
-        "FINANCIAL_SUPPORT"
-      ],
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
       "query": "Στερεά Ελλάδα νέοι αλιείς ΠΑΛΥΘ κατάρτιση ενισχύσεις"
     }
   ],

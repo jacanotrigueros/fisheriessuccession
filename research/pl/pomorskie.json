@@ -15,26 +15,17 @@
   "queries": [
     {
       "id": "pl-pomorskie-rights",
-      "kinds": [
-        "POLICY",
-        "SUCCESSION_SERVICE"
-      ],
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
       "query": "Pomorskie rybołówstwo zawodowe przeniesienie zezwolenia statku"
     },
     {
       "id": "pl-pomorskie-farm",
-      "kinds": [
-        "POLICY",
-        "ADVICE"
-      ],
+      "kinds": ["POLICY", "ADVICE"],
       "query": "Pomorskie hodowla ryb akwakultura przekazanie gospodarstwa zezwolenie"
     },
     {
       "id": "pl-pomorskie-entry",
-      "kinds": [
-        "FINANCIAL_SUPPORT",
-        "TRAINING"
-      ],
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
       "query": "Pomorskie Fundusze Europejskie dla Rybactwa młody rybak szkolenie"
     }
   ],

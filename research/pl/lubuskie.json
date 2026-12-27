@@ -15,26 +15,17 @@
   "queries": [
     {
       "id": "pl-lubuskie-rights",
-      "kinds": [
-        "POLICY",
-        "SUCCESSION_SERVICE"
-      ],
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
       "query": "Lubuskie rybołówstwo zawodowe przeniesienie zezwolenia statku"
     },
     {
       "id": "pl-lubuskie-farm",
-      "kinds": [
-        "POLICY",
-        "ADVICE"
-      ],
+      "kinds": ["POLICY", "ADVICE"],
       "query": "Lubuskie hodowla ryb akwakultura przekazanie gospodarstwa zezwolenie"
     },
     {
       "id": "pl-lubuskie-entry",
-      "kinds": [
-        "FINANCIAL_SUPPORT",
-        "TRAINING"
-      ],
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
       "query": "Lubuskie Fundusze Europejskie dla Rybactwa młody rybak szkolenie"
     }
   ],

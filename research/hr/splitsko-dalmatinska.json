@@ -15,26 +15,17 @@
   "queries": [
     {
       "id": "hr-splitsko-dalmatinska-capture",
-      "kinds": [
-        "POLICY",
-        "SUCCESSION_SERVICE"
-      ],
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
       "query": "Splitsko-dalmatinska županija gospodarski ribolov prijenos povlastice plovilo"
     },
     {
       "id": "hr-splitsko-dalmatinska-aqua",
-      "kinds": [
-        "POLICY",
-        "ADVICE"
-      ],
+      "kinds": ["POLICY", "ADVICE"],
       "query": "Splitsko-dalmatinska županija akvakultura uzgajalište prijenos dozvole koncesija"
     },
     {
       "id": "hr-splitsko-dalmatinska-entry",
-      "kinds": [
-        "TRAINING",
-        "FINANCIAL_SUPPORT"
-      ],
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
       "query": "Splitsko-dalmatinska županija potpora mladim ribarima edukacija natječaj"
     }
   ],

@@ -7,42 +7,29 @@
   },
   "language": "hu",
   "updatedOn": "2026-12-27",
-  "context": [
-    "A vármegyék és a főváros a kutatási egységek; a szabályokat országos törvény határozza meg."
-  ],
+  "context": ["A vármegyék és a főváros a kutatási egységek; a szabályokat országos törvény határozza meg."],
   "portals": [],
   "openData": [],
   "queries": [
     {
       "id": "hu-hajdu-bihar-vessel",
       "query": "Hajdú-Bihar halgazdálkodási jog átruházás haszonbérlet",
-      "kinds": [
-        "POLICY",
-        "SUCCESSION_SERVICE"
-      ]
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
     },
     {
       "id": "hu-hajdu-bihar-aquaculture",
       "query": "Hajdú-Bihar halastó haltermelő telep átvétel engedély",
-      "kinds": [
-        "POLICY",
-        "ADVICE"
-      ]
+      "kinds": ["POLICY", "ADVICE"]
     },
     {
       "id": "hu-hajdu-bihar-support",
       "query": "Hajdú-Bihar fiatal haltermelő támogatás akvakultúra",
-      "kinds": [
-        "FINANCIAL_SUPPORT"
-      ]
+      "kinds": ["FINANCIAL_SUPPORT"]
     },
     {
       "id": "hu-hajdu-bihar-training",
       "query": "Hajdú-Bihar halászat képzés tanácsadás",
-      "kinds": [
-        "TRAINING",
-        "ADVICE"
-      ]
+      "kinds": ["TRAINING", "ADVICE"]
     }
   ],
   "leads": [

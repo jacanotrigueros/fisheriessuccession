@@ -50,9 +50,7 @@
       "whoCanUseIt": "Felsőfokú végzettségűek a kar oldalán felsorolt képzési területekről.",
       "howToAccess": "Online jelentkezés a kar oldalán; a meghirdetett határidő 2027. február. A képzés legalább 10 jelentkezővel indul.",
       "accessUrl": "https://mek.unideb.hu/halgazdalkodasi-szakember-szakiranyu-tovabbkepzesi-szak",
-      "languages": [
-        "hu"
-      ],
+      "languages": ["hu"],
       "calls": [],
       "notes": "Felsőfokú végzettségre épülő képzés; halászati engedélyt nem ad.",
       "sources": [

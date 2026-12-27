@@ -52,9 +52,7 @@
       "whoCanUseIt": "Η σελίδα αναφέρει ότι η μεταβίβαση επιτρέπεται μόνο σε επαγγελματίες αλιείς με τις προϋποθέσεις που ορίζει, και κατ’ εξαίρεση προς σύζυγο ή τέκνο. Την απόφαση την εκδίδει η αρμόδια Υπηρεσία Αλιείας.",
       "howToAccess": "Υποβάλετε την αίτηση ηλεκτρονικά ή ιδιοχείρως στην Υπηρεσία Αλιείας της Περιφερειακής Ενότητας.",
       "accessUrl": "https://eservices.pste.gov.gr/case/egkrisi-metavivasis-epangelmatikou-alieftikou-skafous/description/",
-      "languages": [
-        "el"
-      ],
+      "languages": ["el"],
       "sources": [
         {
           "url": "https://eservices.pste.gov.gr/case/egkrisi-metavivasis-epangelmatikou-alieftikou-skafous/description/",

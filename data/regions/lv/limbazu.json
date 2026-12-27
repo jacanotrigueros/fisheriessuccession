@@ -40,7 +40,7 @@
       "id": "lv-limbazu-jurkante-piekrastes-uznemumi",
       "name": "Jūrkante: zivsaimniecības un piekrastes uzņēmumu attīstība (EJZAF)",
       "metaTitle": "Jūrkante: atbalsts piekrastes zivsaimniecībai",
-      "metaDescription": "Biedrības „Jūrkante” EJZAF atbalsts strādājošiem un jauniem piekrastes zivsaimniecības uzņēmumiem Limbažu novada piekrastē.",
+      "metaDescription": "EJZAF 7. kārta 2026 (noslēgta): biedrības „Jūrkante” atbalsts piekrastes zivsaimniecības uzņēmumiem Limbažu novadā.",
       "kind": "FINANCIAL_SUPPORT",
       "status": "ACTIVE",
       "scope": {
@@ -53,17 +53,9 @@
       "howToAccess": "Projektu iesniegumus pieņem noteiktās kārtās; 7. kārta ir noslēgusies. Pirms gatavojat projektu, jautājiet biedrībai „Jūrkante”, vai ir izsludināta nākamā kārta.",
       "accessUrl": "https://www.lad.gov.lv/lv/media/17657/download",
       "instrumentType": "GRANT",
-      "purposes": [
-        "FIRST_ESTABLISHMENT",
-        "INVESTMENT"
-      ],
-      "targetProfiles": [
-        "NEW_ENTRANT",
-        "GENERAL"
-      ],
-      "languages": [
-        "lv"
-      ],
+      "purposes": ["FIRST_ESTABLISHMENT", "INVESTMENT"],
+      "targetProfiles": ["NEW_ENTRANT", "GENERAL"],
+      "languages": ["lv"],
       "calls": [
         {
           "id": "2026",
@@ -105,7 +97,5 @@
     }
   ],
   "news": [],
-  "limitations": [
-    "Atvērta nākamā kārta nav dokumentēta."
-  ]
+  "limitations": ["Atvērta nākamā kārta nav dokumentēta."]
 }

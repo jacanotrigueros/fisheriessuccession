@@ -6,9 +6,7 @@
   },
   "language": "cs",
   "updatedOn": "2026-12-27",
-  "context": [
-    "Sportovní rybolov je mimo rozsah."
-  ],
+  "context": ["Sportovní rybolov je mimo rozsah."],
   "portals": [
     {
       "name": "Ministerstvo zemědělství",
@@ -21,33 +19,22 @@
     {
       "id": "cz-vessel",
       "query": "Česko převod povolení výkonu rybářského práva rybník",
-      "kinds": [
-        "POLICY",
-        "SUCCESSION_SERVICE"
-      ]
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
     },
     {
       "id": "cz-aquaculture",
       "query": "Česko koupě rybníka akvakultura chovatel",
-      "kinds": [
-        "POLICY",
-        "ADVICE"
-      ]
+      "kinds": ["POLICY", "ADVICE"]
     },
     {
       "id": "cz-support",
       "query": "Česko dotace začínající rybníkář",
-      "kinds": [
-        "FINANCIAL_SUPPORT"
-      ]
+      "kinds": ["FINANCIAL_SUPPORT"]
     },
     {
       "id": "cz-training",
       "query": "Česko rybářství školení poradenství",
-      "kinds": [
-        "TRAINING",
-        "ADVICE"
-      ]
+      "kinds": ["TRAINING", "ADVICE"]
     }
   ],
   "leads": [
@@ -141,25 +128,19 @@
       "id": "cz-expected-1",
       "name": "Dědění",
       "lookFor": "Pravidlo pro povolení při dědění nebo převodu podniku.",
-      "kinds": [
-        "POLICY"
-      ]
+      "kinds": ["POLICY"]
     },
     {
       "id": "cz-expected-2",
       "name": "Veterinární registrace",
       "lookFor": "Registrace chovu ryb a její převod na nového chovatele.",
-      "kinds": [
-        "POLICY"
-      ]
+      "kinds": ["POLICY"]
     },
     {
       "id": "cz-expected-3",
       "name": "Vzdělávání",
       "lookFor": "Odborné vzdělávání pro rybníkáře.",
-      "kinds": [
-        "TRAINING"
-      ]
+      "kinds": ["TRAINING"]
     }
   ],
   "log": [

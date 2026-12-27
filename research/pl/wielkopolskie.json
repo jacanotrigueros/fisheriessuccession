@@ -15,26 +15,17 @@
   "queries": [
     {
       "id": "pl-wielkopolskie-rights",
-      "kinds": [
-        "POLICY",
-        "SUCCESSION_SERVICE"
-      ],
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
       "query": "Wielkopolskie rybołówstwo zawodowe przeniesienie zezwolenia statku"
     },
     {
       "id": "pl-wielkopolskie-farm",
-      "kinds": [
-        "POLICY",
-        "ADVICE"
-      ],
+      "kinds": ["POLICY", "ADVICE"],
       "query": "Wielkopolskie hodowla ryb akwakultura przekazanie gospodarstwa zezwolenie"
     },
     {
       "id": "pl-wielkopolskie-entry",
-      "kinds": [
-        "FINANCIAL_SUPPORT",
-        "TRAINING"
-      ],
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
       "query": "Wielkopolskie Fundusze Europejskie dla Rybactwa młody rybak szkolenie"
     }
   ],

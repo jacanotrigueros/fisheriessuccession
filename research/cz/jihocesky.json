@@ -7,42 +7,29 @@
   },
   "language": "cs",
   "updatedOn": "2026-12-27",
-  "context": [
-    "Kraje jsou zkoumanými jednotkami; pravidla jsou dána celostátním zákonem."
-  ],
+  "context": ["Kraje jsou zkoumanými jednotkami; pravidla jsou dána celostátním zákonem."],
   "portals": [],
   "openData": [],
   "queries": [
     {
       "id": "cz-jihocesky-vessel",
       "query": "Jihočeský kraj převod povolení výkonu rybářského práva rybník",
-      "kinds": [
-        "POLICY",
-        "SUCCESSION_SERVICE"
-      ]
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
     },
     {
       "id": "cz-jihocesky-aquaculture",
       "query": "Jihočeský kraj koupě rybníka akvakultura chovatel",
-      "kinds": [
-        "POLICY",
-        "ADVICE"
-      ]
+      "kinds": ["POLICY", "ADVICE"]
     },
     {
       "id": "cz-jihocesky-support",
       "query": "Jihočeský kraj dotace začínající rybníkář",
-      "kinds": [
-        "FINANCIAL_SUPPORT"
-      ]
+      "kinds": ["FINANCIAL_SUPPORT"]
     },
     {
       "id": "cz-jihocesky-training",
       "query": "Jihočeský kraj rybářství školení poradenství",
-      "kinds": [
-        "TRAINING",
-        "ADVICE"
-      ]
+      "kinds": ["TRAINING", "ADVICE"]
     }
   ],
   "leads": [

@@ -50,9 +50,7 @@
       "whoCanUseIt": "Stranica poziva ne navodi korisnike; uvjeti su u priloženim dokumentima, koje nismo pročitali.",
       "howToAccess": "Prijave za 2026. trajale su od 1.9.2026. do 16.10.2026. Za idući poziv pratite natječaje županije.",
       "accessUrl": "https://www.dalmacija.hr/natjecaji/natjecaj/javni-poziv-mjera-12-edukacija-i-strucno-osposobljavanje-u-ribarstvu-i-akvakulturi-mjera-13-jacanje-ljudskih-resursa-u-ribarstvu-i-akvakulturi",
-      "languages": [
-        "hr"
-      ],
+      "languages": ["hr"],
       "calls": [
         {
           "id": "2026",

@@ -7,43 +7,29 @@
   },
   "language": "lv",
   "updatedOn": "2026-12-27",
-  "context": [
-    "Teritorija ir ģeogrāfiska meklēšanas vienība. Iestādes kompetenci pārbauda avotos."
-  ],
+  "context": ["Teritorija ir ģeogrāfiska meklēšanas vienība. Iestādes kompetenci pārbauda avotos."],
   "portals": [],
   "openData": [],
   "queries": [
     {
       "id": "lv-saulkrastu-vessel",
       "query": "Saulkrastu novads komerciālā zveja kuģis īpašnieka maiņa licence",
-      "kinds": [
-        "POLICY",
-        "SUCCESSION_SERVICE"
-      ]
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
     },
     {
       "id": "lv-saulkrastu-aquaculture",
       "query": "Saulkrastu novads zivju audzētava atļauja īpašnieka maiņa",
-      "kinds": [
-        "POLICY",
-        "ADVICE"
-      ]
+      "kinds": ["POLICY", "ADVICE"]
     },
     {
       "id": "lv-saulkrastu-support",
       "query": "Saulkrastu novads atbalsts zvejniecība akvakultūra jaunie uzņēmēji",
-      "kinds": [
-        "FINANCIAL_SUPPORT"
-      ]
+      "kinds": ["FINANCIAL_SUPPORT"]
     },
     {
       "id": "lv-saulkrastu-inland",
       "query": "Saulkrastu novads zveja iekšējos ūdeņos tiesību noma apmācība konsultācija",
-      "kinds": [
-        "POLICY",
-        "TRAINING",
-        "ADVICE"
-      ]
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
     }
   ],
   "leads": [],

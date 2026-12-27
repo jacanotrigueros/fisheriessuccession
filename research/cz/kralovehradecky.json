@@ -7,42 +7,29 @@
   },
   "language": "cs",
   "updatedOn": "2026-12-27",
-  "context": [
-    "Kraje jsou zkoumanými jednotkami; pravidla jsou dána celostátním zákonem."
-  ],
+  "context": ["Kraje jsou zkoumanými jednotkami; pravidla jsou dána celostátním zákonem."],
   "portals": [],
   "openData": [],
   "queries": [
     {
       "id": "cz-kralovehradecky-vessel",
       "query": "Královéhradecký kraj převod povolení výkonu rybářského práva rybník",
-      "kinds": [
-        "POLICY",
-        "SUCCESSION_SERVICE"
-      ]
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
     },
     {
       "id": "cz-kralovehradecky-aquaculture",
       "query": "Královéhradecký kraj koupě rybníka akvakultura chovatel",
-      "kinds": [
-        "POLICY",
-        "ADVICE"
-      ]
+      "kinds": ["POLICY", "ADVICE"]
     },
     {
       "id": "cz-kralovehradecky-support",
       "query": "Královéhradecký kraj dotace začínající rybníkář",
-      "kinds": [
-        "FINANCIAL_SUPPORT"
-      ]
+      "kinds": ["FINANCIAL_SUPPORT"]
     },
     {
       "id": "cz-kralovehradecky-training",
       "query": "Královéhradecký kraj rybářství školení poradenství",
-      "kinds": [
-        "TRAINING",
-        "ADVICE"
-      ]
+      "kinds": ["TRAINING", "ADVICE"]
     }
   ],
   "leads": [

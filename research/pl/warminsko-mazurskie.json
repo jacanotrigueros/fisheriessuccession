@@ -15,26 +15,17 @@
   "queries": [
     {
       "id": "pl-warminsko-mazurskie-rights",
-      "kinds": [
-        "POLICY",
-        "SUCCESSION_SERVICE"
-      ],
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
       "query": "Warmińsko-mazurskie rybołówstwo zawodowe przeniesienie zezwolenia statku"
     },
     {
       "id": "pl-warminsko-mazurskie-farm",
-      "kinds": [
-        "POLICY",
-        "ADVICE"
-      ],
+      "kinds": ["POLICY", "ADVICE"],
       "query": "Warmińsko-mazurskie hodowla ryb akwakultura przekazanie gospodarstwa zezwolenie"
     },
     {
       "id": "pl-warminsko-mazurskie-entry",
-      "kinds": [
-        "FINANCIAL_SUPPORT",
-        "TRAINING"
-      ],
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
       "query": "Warmińsko-mazurskie Fundusze Europejskie dla Rybactwa młody rybak szkolenie"
     }
   ],

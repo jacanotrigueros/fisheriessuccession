@@ -7,34 +7,23 @@
   },
   "language": "hr",
   "updatedOn": "2026-12-27",
-  "context": [
-    "Za područje Zagrebačka županija još nije potvrđena posebna mjera za prijenos ribarskog ili akvakulturnog poslovanja."
-  ],
+  "context": ["Za područje Zagrebačka županija još nije potvrđena posebna mjera za prijenos ribarskog ili akvakulturnog poslovanja."],
   "portals": [],
   "openData": [],
   "queries": [
     {
       "id": "hr-zagrebacka-capture",
-      "kinds": [
-        "POLICY",
-        "SUCCESSION_SERVICE"
-      ],
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
       "query": "Zagrebačka županija gospodarski ribolov prijenos povlastice plovilo"
     },
     {
       "id": "hr-zagrebacka-aqua",
-      "kinds": [
-        "POLICY",
-        "ADVICE"
-      ],
+      "kinds": ["POLICY", "ADVICE"],
       "query": "Zagrebačka županija akvakultura uzgajalište prijenos dozvole koncesija"
     },
     {
       "id": "hr-zagrebacka-entry",
-      "kinds": [
-        "TRAINING",
-        "FINANCIAL_SUPPORT"
-      ],
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
       "query": "Zagrebačka županija potpora mladim ribarima edukacija natječaj"
     }
   ],

@@ -7,34 +7,23 @@
   },
   "language": "el",
   "updatedOn": "2026-12-27",
-  "context": [
-    "Η έρευνα στην Δυτική Μακεδονία δεν έχει ακόμη τεκμηριώσει περιφερειακή αρμοδιότητα ή μεταβιβάσιμη επαγγελματική άδεια."
-  ],
+  "context": ["Η έρευνα στην Δυτική Μακεδονία δεν έχει ακόμη τεκμηριώσει περιφερειακή αρμοδιότητα ή μεταβιβάσιμη επαγγελματική άδεια."],
   "portals": [],
   "openData": [],
   "queries": [
     {
       "id": "gr-dytiki-makedonia-capture",
-      "kinds": [
-        "POLICY",
-        "SUCCESSION_SERVICE"
-      ],
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
       "query": "Δυτική Μακεδονία επαγγελματική αλιεία μεταβίβαση άδεια σκάφους"
     },
     {
       "id": "gr-dytiki-makedonia-aqua",
-      "kinds": [
-        "POLICY",
-        "ADVICE"
-      ],
+      "kinds": ["POLICY", "ADVICE"],
       "query": "Δυτική Μακεδονία υδατοκαλλιέργεια άδεια εγκατάστασης μεταβίβαση"
     },
     {
       "id": "gr-dytiki-makedonia-entry",
-      "kinds": [
-        "TRAINING",
-        "FINANCIAL_SUPPORT"
-      ],
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
       "query": "Δυτική Μακεδονία νέοι αλιείς ΠΑΛΥΘ κατάρτιση ενισχύσεις"
     }
   ],

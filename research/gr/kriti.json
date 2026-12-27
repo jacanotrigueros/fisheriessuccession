@@ -7,34 +7,23 @@
   },
   "language": "el",
   "updatedOn": "2026-12-27",
-  "context": [
-    "Η έρευνα στην Κρήτη δεν έχει ακόμη τεκμηριώσει περιφερειακή αρμοδιότητα ή μεταβιβάσιμη επαγγελματική άδεια."
-  ],
+  "context": ["Η έρευνα στην Κρήτη δεν έχει ακόμη τεκμηριώσει περιφερειακή αρμοδιότητα ή μεταβιβάσιμη επαγγελματική άδεια."],
   "portals": [],
   "openData": [],
   "queries": [
     {
       "id": "gr-kriti-capture",
-      "kinds": [
-        "POLICY",
-        "SUCCESSION_SERVICE"
-      ],
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
       "query": "Κρήτη επαγγελματική αλιεία μεταβίβαση άδεια σκάφους"
     },
     {
       "id": "gr-kriti-aqua",
-      "kinds": [
-        "POLICY",
-        "ADVICE"
-      ],
+      "kinds": ["POLICY", "ADVICE"],
       "query": "Κρήτη υδατοκαλλιέργεια άδεια εγκατάστασης μεταβίβαση"
     },
     {
       "id": "gr-kriti-entry",
-      "kinds": [
-        "TRAINING",
-        "FINANCIAL_SUPPORT"
-      ],
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
       "query": "Κρήτη νέοι αλιείς ΠΑΛΥΘ κατάρτιση ενισχύσεις"
     }
   ],

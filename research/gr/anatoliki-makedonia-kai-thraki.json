@@ -15,26 +15,17 @@
   "queries": [
     {
       "id": "gr-anatoliki-makedonia-kai-thraki-capture",
-      "kinds": [
-        "POLICY",
-        "SUCCESSION_SERVICE"
-      ],
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
       "query": "Ανατολική Μακεδονία και Θράκη επαγγελματική αλιεία μεταβίβαση άδεια σκάφους"
     },
     {
       "id": "gr-anatoliki-makedonia-kai-thraki-aqua",
-      "kinds": [
-        "POLICY",
-        "ADVICE"
-      ],
+      "kinds": ["POLICY", "ADVICE"],
       "query": "Ανατολική Μακεδονία και Θράκη υδατοκαλλιέργεια άδεια εγκατάστασης μεταβίβαση"
     },
     {
       "id": "gr-anatoliki-makedonia-kai-thraki-entry",
-      "kinds": [
-        "TRAINING",
-        "FINANCIAL_SUPPORT"
-      ],
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
       "query": "Ανατολική Μακεδονία και Θράκη νέοι αλιείς ΠΑΛΥΘ κατάρτιση ενισχύσεις"
     }
   ],

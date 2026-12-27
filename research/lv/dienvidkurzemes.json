@@ -7,43 +7,29 @@
   },
   "language": "lv",
   "updatedOn": "2026-12-27",
-  "context": [
-    "Teritorija ir ģeogrāfiska meklēšanas vienība. Iestādes kompetenci pārbauda avotos."
-  ],
+  "context": ["Teritorija ir ģeogrāfiska meklēšanas vienība. Iestādes kompetenci pārbauda avotos."],
   "portals": [],
   "openData": [],
   "queries": [
     {
       "id": "lv-dienvidkurzemes-vessel",
       "query": "Dienvidkurzemes novads komerciālā zveja kuģis īpašnieka maiņa licence",
-      "kinds": [
-        "POLICY",
-        "SUCCESSION_SERVICE"
-      ]
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
     },
     {
       "id": "lv-dienvidkurzemes-aquaculture",
       "query": "Dienvidkurzemes novads zivju audzētava atļauja īpašnieka maiņa",
-      "kinds": [
-        "POLICY",
-        "ADVICE"
-      ]
+      "kinds": ["POLICY", "ADVICE"]
     },
     {
       "id": "lv-dienvidkurzemes-support",
       "query": "Dienvidkurzemes novads atbalsts zvejniecība akvakultūra jaunie uzņēmēji",
-      "kinds": [
-        "FINANCIAL_SUPPORT"
-      ]
+      "kinds": ["FINANCIAL_SUPPORT"]
     },
     {
       "id": "lv-dienvidkurzemes-inland",
       "query": "Dienvidkurzemes novads zveja iekšējos ūdeņos tiesību noma apmācība konsultācija",
-      "kinds": [
-        "POLICY",
-        "TRAINING",
-        "ADVICE"
-      ]
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
     }
   ],
   "leads": [],

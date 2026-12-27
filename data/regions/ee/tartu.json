@@ -50,9 +50,7 @@
       "whoCanUseIt": "Leht ei täpsusta vastuvõtu ega konsultatsiooni tingimusi.",
       "howToAccess": "Võtke ühendust instituudiga lehel toodud kontaktide kaudu.",
       "accessUrl": "https://vl.emu.ee/kalakasvatajatele-ja-vahikasvatajatele",
-      "languages": [
-        "et"
-      ],
+      "languages": ["et"],
       "calls": [],
       "notes": "Leht ei käsitle põlvkondade vahetust ega ettevõtte üleandmist.",
       "sources": [

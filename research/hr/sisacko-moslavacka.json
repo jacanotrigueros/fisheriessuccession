@@ -16,26 +16,17 @@
   "queries": [
     {
       "id": "hr-sisacko-moslavacka-capture",
-      "kinds": [
-        "POLICY",
-        "SUCCESSION_SERVICE"
-      ],
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
       "query": "Sisačko-moslavačka županija gospodarski ribolov prijenos povlastice plovilo"
     },
     {
       "id": "hr-sisacko-moslavacka-aqua",
-      "kinds": [
-        "POLICY",
-        "ADVICE"
-      ],
+      "kinds": ["POLICY", "ADVICE"],
       "query": "Sisačko-moslavačka županija akvakultura uzgajalište prijenos dozvole koncesija"
     },
     {
       "id": "hr-sisacko-moslavacka-entry",
-      "kinds": [
-        "TRAINING",
-        "FINANCIAL_SUPPORT"
-      ],
+      "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
       "query": "Sisačko-moslavačka županija potpora mladim ribarima edukacija natječaj"
     }
   ],

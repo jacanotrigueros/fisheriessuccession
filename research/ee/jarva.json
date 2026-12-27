@@ -7,43 +7,29 @@
   },
   "language": "et",
   "updatedOn": "2026-12-27",
-  "context": [
-    "Maakond on geograafiline otsinguüksus. Asutuse pädevus tuleb kontrollida allikatest."
-  ],
+  "context": ["Maakond on geograafiline otsinguüksus. Asutuse pädevus tuleb kontrollida allikatest."],
   "portals": [],
   "openData": [],
   "queries": [
     {
       "id": "ee-jarva-vessel",
       "query": "Järva maakond kutseline kalapüük kalalaev omaniku vahetus püügiluba üleandmine",
-      "kinds": [
-        "POLICY",
-        "SUCCESSION_SERVICE"
-      ]
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
     },
     {
       "id": "ee-jarva-aquaculture",
       "query": "Järva maakond vesiviljelus kalakasvandus tegevusluba üleandmine uus omanik",
-      "kinds": [
-        "POLICY",
-        "ADVICE"
-      ]
+      "kinds": ["POLICY", "ADVICE"]
     },
     {
       "id": "ee-jarva-support",
       "query": "Järva maakond kalanduse ja vesiviljeluse toetus noor kalur alustamine",
-      "kinds": [
-        "FINANCIAL_SUPPORT"
-      ]
+      "kinds": ["FINANCIAL_SUPPORT"]
     },
     {
       "id": "ee-jarva-inland",
       "query": "Järva maakond sisevete kalapüük püügiõigus koolitus nõustamine",
-      "kinds": [
-        "POLICY",
-        "TRAINING",
-        "ADVICE"
-      ]
+      "kinds": ["POLICY", "TRAINING", "ADVICE"]
     }
   ],
   "leads": [],

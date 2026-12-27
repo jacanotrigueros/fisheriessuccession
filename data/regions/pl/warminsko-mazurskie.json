@@ -50,9 +50,7 @@
       "whoCanUseIt": "Kandydaci na studia I stopnia; w rekrutacji uwzględnia się 3 przedmioty maturalne do wyboru z listy podanej w ulotce.",
       "howToAccess": "Rekrutacja przez portal rekrutacyjny UWM. Przeczytana ulotka dotyczy roku 2026/2027; terminów kolejnej rekrutacji nie odczytano.",
       "accessUrl": "https://rekrutacja.uwm.edu.pl/wp-content/uploads/2026/02/WBZ-2026-2027.pdf",
-      "languages": [
-        "pl"
-      ],
+      "languages": ["pl"],
       "calls": [],
       "notes": "Są to studia, a nie doradztwo dla nowych przedsiębiorców. Dyplom nie daje zezwolenia połowowego ani uprawnienia do prowadzenia gospodarstwa rybackiego.",
       "sources": [

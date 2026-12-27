@@ -15,26 +15,17 @@
   "queries": [
     {
       "id": "pl-podkarpackie-rights",
-      "kinds": [
-        "POLICY",
-        "SUCCESSION_SERVICE"
-      ],
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"],
       "query": "Podkarpackie rybołówstwo zawodowe przeniesienie zezwolenia statku"
     },
     {
       "id": "pl-podkarpackie-farm",
-      "kinds": [
-        "POLICY",
-        "ADVICE"
-      ],
+      "kinds": ["POLICY", "ADVICE"],
       "query": "Podkarpackie hodowla ryb akwakultura przekazanie gospodarstwa zezwolenie"
     },
     {
       "id": "pl-podkarpackie-entry",
-      "kinds": [
-        "FINANCIAL_SUPPORT",
-        "TRAINING"
-      ],
+      "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
       "query": "Podkarpackie Fundusze Europejskie dla Rybactwa młody rybak szkolenie"
     }
   ],
