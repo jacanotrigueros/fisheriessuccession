@@ -2565,6 +2565,19 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "cfpdr.eu",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.cfpdr.eu/curs/pescar-in-ape-interioare-si-de-coasta/",
+      "readOn": "2026-12-26",
+      "finding": "Course pages show no restriction on quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the provider, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

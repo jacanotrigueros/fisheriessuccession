@@ -7,7 +7,7 @@
   "summary": "Aici găsiți informații din surse oficiale despre licența de pescuit comercial la schimbarea proprietarului navei, fișierul navelor de pescuit, permisul de pescuit comercial și licența de acvacultură la schimbarea titularului.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "La 22 decembrie 2026 au fost citite Legea 176/2024 privind pescuitul, pe site-ul Agenției, și Legea 206/2025 a acvaculturii, pe Portalul Legislativ. Ordinele de aplicare, ajutoarele, consultanța și modificările ulterioare ale acestor legi nu au fost citite. La 26 decembrie 2026 a fost adăugat programul universitar de piscicultură și acvacultură din Galați; restul ofertei de formare nu a fost cartografiat.",
+    "note": "La 22 decembrie 2026 au fost citite Legea 176/2024 privind pescuitul, pe site-ul Agenției, și Legea 206/2025 a acvaculturii, pe Portalul Legislativ. Ordinele de aplicare, ajutoarele, consultanța și modificările ulterioare ale acestor legi nu au fost citite. La 26 decembrie 2026 a fost adăugat programul universitar de piscicultură și acvacultură din Galați; și cursul de pescar în ape interioare și de coastă al CFPDR; restul ofertei de formare nu a fost cartografiat.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
@@ -43,6 +43,13 @@
       },
       {
         "id": "claude-training-hu-ro-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-training-ro-2026-12-26",
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-26",
@@ -243,6 +250,57 @@
       "notes": "Pagina descrie un program universitar de licență. Condițiile de obținere a unei licențe de pescuit sau de acvacultură nu sunt prezentate aici.",
       "metaTitle": "Studii de piscicultură și acvacultură în România",
       "metaDescription": "Program universitar de licență în Piscicultură și Acvacultură la Galați, pentru pregătirea de specialiști în bioresurse acvatice."
+    },
+    {
+      "id": "ro-cfpdr-curs-pescar",
+      "generatorId": "claude-training-ro-2026-12-26",
+      "name": "Curs de pescar în ape interioare și de coastă (CFPDR)",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "CFPDR",
+      "operatorType": "UNKNOWN",
+      "whatItOffers": "Curs de specializare pentru ocupația de pescar în ape interioare și de coastă (cod COR 615201), cu teorie online, practică și examen de absolvire la Tulcea. Conținutul include unelte și plase de pescuit, legislația pescuitului, protecția mediului și siguranța muncii. CFPDR precizează că diploma este recunoscută național.",
+      "whoCanUseIt": "CFPDR indică învățământul obligatoriu (8/10 clase). La înscriere cere actul de identitate, certificatul de naștere, ultimul act de studii și o adeverință medicală; există și o listă separată de acte pentru cetățenii străini. Paginile consultate nu indică o vârstă minimă.",
+      "howToAccess": "Alegeți grupa pe pagina cursului și apăsați «Mă înscriu». La data consultării, grupa de la Tulcea începe pe 26 ianuarie 2027, cu înscrieri până pe 28 ianuarie și teorie online joia, 18:00–20:30, timp de 6 săptămâni. Pagina indică în altă parte o durată de 5 săptămâni: confirmați durata cu organizatorul.",
+      "accessUrl": "https://www.cfpdr.eu/curs/pescar-in-ape-interioare-si-de-coasta/",
+      "sources": [
+        {
+          "url": "https://www.cfpdr.eu/curs/pescar-in-ape-interioare-si-de-coasta/",
+          "title": "Curs pescar în ape interioare și de coastă | CFPDR",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Învățământ obligatoriu (8/10 clase)",
+            "Cod COR 615201",
+            "Diploma este recunoscută național",
+            "Începe pe 26 ianuarie 2027",
+            "Înscrieri până pe 28 ianuarie",
+            "joi, 18:00–20:30, 6 săptămâni",
+            "5 săptămâni",
+            "La final susții examenul de absolvire la Tulcea.",
+            "Confecționarea plaselor de pescuit",
+            "Aplicarea legislației privind pescuitul și protecția mediului",
+            "Mă înscriu"
+          ]
+        },
+        {
+          "url": "https://www.cfpdr.eu/acte-necesare-la-inscriere/",
+          "title": "Acte necesare la înscrierea la curs | CFPDR",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Copie conform cu originalul după actul de identitate",
+            "Copie conform cu originalul după certificatul de naștere;",
+            "Copie conform cu originalul după ultimul act de studii;",
+            "Adeverință medicală în original",
+            "Pentru cetățenii străini"
+          ]
+        }
+      ],
+      "notes": "Certificatul de absolvire nu este o licență sau un permis de pescuit comercial și nu acordă drept de pescuit.",
+      "metaTitle": "Curs de pescar în ape interioare și de coastă",
+      "metaDescription": "Curs de specializare pentru pescari în ape interioare și de coastă: studii cerute, format, acte la înscriere și examen la Tulcea."
     }
   ],
   "news": [],
