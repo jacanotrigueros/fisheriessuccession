@@ -2567,6 +2567,32 @@
       }
     },
     {
+      "host": "dziekanat.morska.edu.pl",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://dziekanat.morska.edu.pl/kategoria/kwalifikacje-zawodowe-w-rybolowstwie-morskim",
+      "readOn": "2026-12-26",
+      "finding": "Course pages and footer carry a copyright sign and no restriction on quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the school, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "morska.edu.pl",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.morska.edu.pl/",
+      "readOn": "2026-12-26",
+      "finding": "Course pages and footer carry a copyright sign and no restriction on quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the school, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
       "host": "cfpdr.eu",
       "ground": "NO_PERMISSION",
       "termsUrl": "https://www.cfpdr.eu/termeni-si-conditii/",

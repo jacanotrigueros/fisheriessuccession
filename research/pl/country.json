@@ -42,6 +42,11 @@
       "id": "pl-national-4",
       "kinds": ["POLICY", "ADVICE"],
       "query": "{region} rybołówstwo morskie przeniesienie licencji połowowej"
+    },
+    {
+      "id": "pl-national-training-gdynia",
+      "query": "Gdynia kurs szypra rybołówstwa morskiego",
+      "kinds": ["TRAINING"]
     }
   ],
   "leads": [
@@ -203,6 +208,17 @@
       "status": "REJECTED",
       "reason": "Strona podaje zakończony okres realizacji operacji.",
       "checkedOn": "2026-12-26"
+    },
+    {
+      "id": "pl-szkola-morska-gdynia-szyper-lahde",
+      "name": "Szkolenia na dyplomy szypra rybołówstwa morskiego w Szkole Morskiej w Gdyni",
+      "url": "https://dziekanat.morska.edu.pl/kategoria/kwalifikacje-zawodowe-w-rybolowstwie-morskim",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Strony szkoły i tekst rozporządzenia przeczytane w przeglądarce.",
+      "foundBy": "pl-national-training-gdynia",
+      "checkedOn": "2026-12-26",
+      "resourceId": "pl-szkola-morska-gdynia-szyper"
     }
   ],
   "expectedInstruments": [
@@ -256,6 +272,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Dodano 26.12.2026 serwis programu Fundusze Europejskie dla Rybactwa; doradztwa w tej rundzie nie szukano."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Szkolenie: dodane kursy szypra w Gdyni."
     }
   ]
 }
