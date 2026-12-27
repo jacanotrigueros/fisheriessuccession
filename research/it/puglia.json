@@ -6,12 +6,18 @@
     "region": "puglia"
   },
   "language": "it",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": [
     "La ricerca su Puglia non stabilisce ancora quali uffici abbiano competenza nella pesca professionale e nell'acquacoltura.",
     "Il territorio è un riferimento geografico; i diritti di pesca e le concessioni vanno verificati nella fonte originale."
   ],
-  "portals": [],
+  "portals": [
+    {
+      "name": "Regione Puglia, portale FEAMPA 2021-2027",
+      "url": "https://feamp.regione.puglia.it/it/web/feampa-21-27",
+      "what": "Bandi, avvisi e notizie del programma FEAMPA in Puglia."
+    }
+  ],
   "openData": [],
   "queries": [
     {
@@ -40,6 +46,27 @@
       "reason": "La legge distingue le concessioni nelle acque interne, di competenza regionale o comunale se delegata. Verificare testo vigente, subingresso, procedimento e condizioni del sito del Consiglio; non inferire trasferibilità.",
       "foundBy": "it-puglia-aqua",
       "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "it-puglia-giovani-pescatori-2026",
+      "name": "Avviso FEAMPA 2026 per giovani pescatori (testo nel BURP)",
+      "url": "https://feamp.regione.puglia.it/documents/4988666/9365242/DET_100_11_12_2026.pdf/76d5672a-a901-ab82-369a-43fdc2c7765b?t=1797880473439",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "resourceId": "puglia-giovani-pescatori",
+      "reason": "Atto ufficiale letto nel browser: determinazione e avviso pubblicati nel BURP n. 101 del 21 dicembre 2026.",
+      "foundBy": "it-puglia-vessel",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "id": "it-puglia-giovani-pescatori-pagina",
+      "name": "Pagina regionale del bando giovani pescatori",
+      "url": "https://feamp.regione.puglia.it/it/web/feampa-21-27/-/avviso-pubblico-per-il-sostegno-ai-giovani-pescatori-e-il-ricambio-generazionale-nel-settore-della-pesca-pn-feampa-2021-2027",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Le note legali della Regione riservano l’uso dei contenuti del sito a previa autorizzazione: la pagina non è citata. La pagina indica come ultimo giorno il 18 febbraio 2027, mentre il conteggio di sessanta giorni dal 21 dicembre porta al 19 febbraio: da confermare.",
+      "foundBy": "it-puglia-vessel",
+      "checkedOn": "2026-12-27"
     }
   ],
   "log": [
@@ -57,6 +84,43 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "Nessuna risorsa di questo territorio ammessa nella ricerca del 5 dicembre."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Strumenti attesi controllati con ricerche mirate sulla regione; quelli per cui è emerso qualcosa restano senza risposta e sono segnalati a parte."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Letti nel browser l’atto pubblicato nel BURP, la pagina regionale e le note legali. Ammesso il bando giovani pescatori sulla base del solo atto ufficiale."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "it-first-vessel",
+      "status": "FOUND",
+      "leadId": "it-puglia-giovani-pescatori-2026",
+      "reason": "Avviso 2026 aperto: primo acquisto di un peschereccio usato oppure premio giovani.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-vessel-transfer",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026. Cercati «trasferimento licenza di pesca», «cambio armatore»: nei risultati di ricerca (trasparenza.regione.puglia.it) nessuna procedura regionale.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-aquaculture-succession",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026. Cercati «subentro», «voltura» per maricoltura: nei risultati di ricerca nessuna procedura regionale di subentro identificata.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-entry-guidance",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026. Cercati formazione pescatori e GALPA Puglia: la pagina avvisi del GAL Pesca Gargano Mare non è stata letta (accesso automatico non riuscito); negli altri risultati nessun corso o servizio per nuovi operatori.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

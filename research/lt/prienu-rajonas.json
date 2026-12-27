@@ -6,9 +6,15 @@
     "region": "prienu-rajonas"
   },
   "language": "lt",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-27",
   "context": ["Teritorija yra geografinis paieškos vienetas. Institucijos kompetencija tikrinama šaltiniuose."],
-  "portals": [],
+  "portals": [
+    {
+      "name": "Pietvakarių Lietuvos žuvininkystės regiono vietos veiklos grupė",
+      "url": "https://pietvakariu-zrvvg.lt/",
+      "what": "Žuvininkystės vietos veiklos grupės kvietimai, sąlygos ir strategija."
+    }
+  ],
   "openData": [],
   "queries": [
     {
@@ -32,12 +38,55 @@
       "kinds": ["POLICY", "TRAINING", "ADVICE"]
     }
   ],
-  "leads": [],
+  "leads": [
+    {
+      "id": "prienu-rajonas-kvietimas-16",
+      "name": "Pietvakarių žuvininkystės VVG kvietimas Nr. 16 (BIVP-1)",
+      "url": "https://pietvakariu-zrvvg.lt/",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "resourceId": "prienu-rajonas-pietvakariu-zvvg-bivp-1",
+      "reason": "Kvietimas, sąlygų aprašas ir strategijos teritorija perskaityti naršyklėje.",
+      "foundBy": "lt-prienu-rajonas-support",
+      "checkedOn": "2026-12-27"
+    }
+  ],
   "log": [
     {
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Parengta geografinė struktūra ir paieškos užklausos. Šios teritorijos šaltiniai neskaityti."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Ieškota trijų laukiamų priemonių (Prienų rajonas); šiai teritorijai skirtų nerasta. Tai nereiškia, kad jų nėra."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Naršyklėje perskaitytas Pietvakarių žuvininkystės VVG kvietimas Nr. 16; įtraukta parama. Strategija rodo, kad teritorija apima Alytaus, Kazlų Rūdos, Lazdijų ir Prienų rajono savivaldybes."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "lt-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27 (Prienų rajonas) WebSearch užklausa: „Prienų rajonas verslinė žvejyba Kauno marios Nemunas akvakultūra žvejybos teisių perleidimas“. Matyti rezultatų pavadinimai ir nuorodos, puslapiai neatidaryti. Rezultatuose: e-seimas.lrs.lt teisės aktai ir lrv.lt dokumentai, zuv.lrv.lt dokumentai. Šiai teritorijai skirtos teisių ar kvotų perleidimo tvarkos nepastebėta.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "lt-expected-2",
+      "status": "FOUND",
+      "leadId": "prienu-rajonas-kvietimas-16",
+      "reason": "Atviras Pietvakarių žuvininkystės VVG kvietimas Nr. 16 žuvininkystės verslui plėtoti ar pradėti (iki 2027-01-08). Jis skirtas ne vien jauniems žvejams ir nėra pirmojo laivo parama.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "lt-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27 (Prienų rajonas) WebSearch užklausa: „Prienų rajonas žuvininkystės parama akvakultūros ūkiui pradedantiesiems kvietimas konsultacijos perimantiems“. Matyti rezultatų pavadinimai ir nuorodos, puslapiai neatidaryti. Rezultatuose: zum.lrv.lt akvakultūros leidinys, aaa.lrv.lt paraiška, esinvesticijos.lt dokumentai, žemės ūkio ministro aktai. Konsultacijų ar tinklo perimantiems ar perleidžiantiems žvejybos ar akvakultūros veiklą šiai teritorijai nepastebėta. Vėliau perskaityti Pietvakarių žuvininkystės VVG puslapiai, apimantys šią savivaldybę, ir kvietimo Nr. 16 dokumentai: veiklos perėmimo konsultacijų juose nenurodyta (skelbime minimos tik konsultacijos pildant paraišką).",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

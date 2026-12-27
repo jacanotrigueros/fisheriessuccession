@@ -6,9 +6,15 @@
     "region": "kazlu-rudos"
   },
   "language": "lt",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-27",
   "context": ["Teritorija yra geografinis paieškos vienetas. Institucijos kompetencija tikrinama šaltiniuose."],
-  "portals": [],
+  "portals": [
+    {
+      "name": "Pietvakarių Lietuvos žuvininkystės regiono vietos veiklos grupė",
+      "url": "https://pietvakariu-zrvvg.lt/",
+      "what": "Žuvininkystės vietos veiklos grupės kvietimai, sąlygos ir strategija."
+    }
+  ],
   "openData": [],
   "queries": [
     {
@@ -32,12 +38,55 @@
       "kinds": ["POLICY", "TRAINING", "ADVICE"]
     }
   ],
-  "leads": [],
+  "leads": [
+    {
+      "id": "kazlu-rudos-kvietimas-16",
+      "name": "Pietvakarių žuvininkystės VVG kvietimas Nr. 16 (BIVP-1)",
+      "url": "https://pietvakariu-zrvvg.lt/",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "resourceId": "kazlu-rudos-pietvakariu-zvvg-bivp-1",
+      "reason": "Kvietimas, sąlygų aprašas ir strategijos teritorija perskaityti naršyklėje.",
+      "foundBy": "lt-kazlu-rudos-support",
+      "checkedOn": "2026-12-27"
+    }
+  ],
   "log": [
     {
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Parengta geografinė struktūra ir paieškos užklausos. Šios teritorijos šaltiniai neskaityti."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Ieškota laukiamų priemonių (Kazlų Rūdos teritorija). Konkreti vietos parama verslui pradėti rasta atskirai, todėl lt-expected-2 čia neatsakyta."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Naršyklėje perskaitytas Pietvakarių žuvininkystės VVG kvietimas Nr. 16; įtraukta parama. Strategija rodo, kad teritorija apima Alytaus, Kazlų Rūdos, Lazdijų ir Prienų rajono savivaldybes."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "lt-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27 atliktos dvi paieškos apie Kazlų Rūdos teritoriją: „Kazlų Rūdos savivaldybė žuvininkystė akvakultūra parama pradedantiesiems kvietimas Pietvakarių žuvininkystės VVG“ ir „Kazlų Rūdos savivaldybė verslinė žvejyba kvota perleidimas konsultacijos žuvininkystės verslo perėmimas“. Antrosios rezultatuose matyti nacionalinius teisės aktus ir jų projektus (e-seimas.lrs.lt, lrv.lt). Kazlų Rūdos teritorijai skirtos teisių ar kvotų perleidimo tvarkos antraštėse nerasta; šiam punktui puslapiai neskaityti, vertinta pagal paieškos rezultatus.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "lt-expected-2",
+      "status": "FOUND",
+      "leadId": "kazlu-rudos-kvietimas-16",
+      "reason": "Atviras Pietvakarių žuvininkystės VVG kvietimas Nr. 16 žuvininkystės verslui plėtoti ar pradėti (iki 2027-01-08). Jis skirtas ne vien jauniems žvejams ir nėra pirmojo laivo parama.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "lt-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27 atliktos dvi paieškos apie Kazlų Rūdos teritoriją: „Kazlų Rūdos savivaldybė žuvininkystė akvakultūra parama pradedantiesiems kvietimas Pietvakarių žuvininkystės VVG“ ir „Kazlų Rūdos savivaldybė verslinė žvejyba kvota perleidimas konsultacijos žuvininkystės verslo perėmimas“. Kazlų Rūdos teritorijoje perimantiems ar perleidžiantiems žvejybos ar akvakultūros veiklą skirtos konsultacijų tarnybos ar tinklo nerasta. Perskaitytuose Pietvakarių žuvininkystės VVG puslapiuose (pietvakariu-zrvvg.lt) ir kvietimo Nr. 16 sąlygose veiklos perėmimo konsultacijų nenurodyta.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

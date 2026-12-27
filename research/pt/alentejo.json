@@ -6,7 +6,7 @@
     "region": "alentejo"
   },
   "language": "pt",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": ["A pesquisa relativa a Alentejo ainda não comprova a existência de apoio ou procedimento regional de sucessão."],
   "portals": [],
   "openData": [],
@@ -58,6 +58,17 @@
       "resourceId": "alentejo-licenca-inicial-pesca-linha-apeada",
       "checkedOn": "2026-12-05",
       "foundBy": "pt-alentejo-entry"
+    },
+    {
+      "id": "pt-alentejo-for-mar-formacao",
+      "name": "Formação para a pesca do For-Mar",
+      "url": "https://for-mar.pt/courses.html",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Página de cursos do For-Mar e lista de contactos (https://for-mar.pt/dynamiccontent/contacts.html) lidas no navegador. A lista não indica nenhum centro no Alentejo; o registo é a oferta nacional de formação para a pesca, ministrada noutras regiões.",
+      "foundBy": "pt-alentejo-entry",
+      "checkedOn": "2026-12-27",
+      "resourceId": "pt-for-mar-formacao-pescas"
     }
   ],
   "log": [
@@ -75,6 +86,42 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "Integração de uma ficha verificada na edição de 2026."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "27.12.2026: pesquisados a primeira aquisição de embarcação, a transmissão de licenças e de títulos aquícolas e o GAL Costeiro Litoral Alentejano. Não foi encontrado procedimento próprio do Alentejo para os três primeiros pontos; o apoio do GAL continua por verificar."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Formação respondida com a oferta de formação para a pesca do For-Mar."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "pt-instrument-1",
+      "status": "NOT_FOUND",
+      "reason": "Pesquisa de 27.12.2026: «Alentejo MAR2030 jovem pescador primeira aquisição embarcação GAL Pesca Litoral Alentejano aviso 2026» e «GAL Pesca Costeiro Litoral Alentejano ADL MAR2030 aviso concurso 2026 apoio empreendedorismo pesca aquicultura». Os resultados (avisos em portugal2030.pt, portugal.gov.pt) não mostraram um apoio próprio do Alentejo à primeira aquisição de embarcação; a maioria não foi aberta. Não se verificou o aviso do GAL Costeiro Litoral Alentejano, que não foi localizado. O apoio nacional a jovens pescadores consta do dossiê do país. Não prova que não exista.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pt-instrument-2",
+      "status": "NOT_FOUND",
+      "reason": "Pesquisa de 27.12.2026: «Alentejo Sines Sado transmissão licença de pesca aquicultura transmissão título estabelecimento Alqueva pesca profissional». Lida a Portaria n.º 329/2026/1 (pesca no rio Sado, dgrm.pt): não contém regras de transmissão de licenças e remete para o Decreto-Lei n.º 73/2020. Os restantes resultados (gov.pt, diariodarepublica.pt) não mostraram um procedimento próprio do Alentejo; a Portaria n.º 794/2004 (Alqueva) não foi aberta. Não prova que não exista.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pt-instrument-3",
+      "status": "NOT_FOUND",
+      "reason": "Pesquisa de 27.12.2026: «Alentejo Sines Sado transmissão licença de pesca aquicultura transmissão título estabelecimento Alqueva pesca profissional». Surgiu o serviço nacional de transmissão do Título de Atividade Aquícola em águas marinhas (gov.pt) e legislação nacional; não foi visto procedimento ou acompanhamento próprio do Alentejo. Só resultados de pesquisa para este ponto. Não prova que não exista.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pt-instrument-4",
+      "status": "FOUND",
+      "leadId": "pt-alentejo-for-mar-formacao",
+      "checkedOn": "2026-12-27"
     }
   ]
 }
