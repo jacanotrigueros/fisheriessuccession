@@ -74,9 +74,20 @@
       "date": "2026-12-27",
       "by": "CLAUDE (Claude Code)",
       "summary": "Corse : recherches propres à la région effectuées le 27.12.2026 ; réponses aux dispositifs attendus consignées."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Première acquisition : répondu avec la fiche déjà publiée de l'OEC."
     }
   ],
   "instrumentChecks": [
+    {
+      "expectedId": "fr-instrument-1",
+      "status": "FOUND",
+      "leadId": "fr-corse-feampa-installation",
+      "checkedOn": "2026-12-27"
+    },
     {
       "expectedId": "fr-instrument-2",
       "status": "NOT_FOUND",

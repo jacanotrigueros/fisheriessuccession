@@ -6,7 +6,7 @@
     "region": "bretagne"
   },
   "language": "fr",
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-27",
   "context": ["La recherche dans la région Bretagne ne prouve pas encore l'existence d'un service régional de transmission d'activité."],
   "portals": [],
   "openData": [],
@@ -64,6 +64,19 @@
       "date": "2026-12-26",
       "by": "RESEARCHER",
       "summary": "Dépliant d’octobre 2026 lu : expertise maritime ajoutée."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Première acquisition : répondu avec la fiche régionale déjà publiée."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "fr-instrument-1",
+      "status": "FOUND",
+      "leadId": "fr-bretagne-installation-jeunes",
+      "checkedOn": "2026-12-27"
     }
   ]
 }
