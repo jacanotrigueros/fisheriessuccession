@@ -36,17 +36,24 @@
         "model": "claude-sonnet-5-6",
         "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "1.1.0"
       }
     ]
   },
   "resources": [
     {
       "id": "si-prenos-vodnega-dovoljenja",
-      "generatorId": "claude-si",
+      "generatorId": "claude-regions-2026-12-27",
       "name": "Prenos vodnega dovoljenja ob prevzemu ali dedovanju",
       "metaTitle": "Slovenija: prenos vodnega dovoljenja ob prevzemu",
       "metaDescription": "Kdaj se vodno dovoljenje prenese na novega lastnika ali dediča, kakšen je rok po smrti imetnika, kateri dokumenti so potrebni in koliko stane.",
-      "kind": "POLICY",
+      "kind": "SUCCESSION_SERVICE",
       "status": "ACTIVE",
       "scope": {
         "level": "NATIONAL"

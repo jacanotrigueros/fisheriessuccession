@@ -3,7 +3,7 @@
   "schemaId": "country-snapshot",
   "country": "HU",
   "officialName": "Magyarország",
-  "published": "2026-12-26",
+  "published": "2026-12-27",
   "summary": "Mit mondanak a magyar hivatalos források a halgazdálkodási jog haszonbérletéről, a halászati engedélyről és az akvakultúra támogatásáról.",
   "coverage": {
     "status": "PARTIAL",
@@ -39,6 +39,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
       }
     ]
@@ -113,7 +120,7 @@
     },
     {
       "id": "hu-mahop-akvakultura-beruhazas",
-      "generatorId": "claude-hu",
+      "generatorId": "claude-regions-2026-12-27",
       "name": "MAHOP Plusz-2.1.1-25: akvakultúra-beruházás támogatása",
       "metaTitle": "Magyarország: akvakultúra-beruházási támogatás",
       "metaDescription": "A MAHOP Plusz-2.1.1-25 felhívás vissza nem térítendő támogatást ír ki akvakultúra-beruházásra; a feltételeket az adatlap tartalmazza.",
@@ -145,11 +152,26 @@
             "2027.08.31.",
             "Vissza nem térítendő támogatás (VNT)"
           ]
+        },
+        {
+          "url": "https://halaszat.kormany.hu/download/f/96/73000/MAHOPPlusz_ErtTerv.pdf",
+          "title": "Magyar Halgazdálkodási Operatív Program Plusz Értékelési Terv",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "A Magyar Halgazdálkodási Operatív Program Plusz az Európai Tengerügyi, Halászati és Akvakultúra-Alapból (ETHAA) kerül finanszírozásra"
+          ]
         }
       ],
       "instrumentType": "GRANT",
       "purposes": ["INVESTMENT"],
-      "targetProfiles": ["NEW_ENTRANT"]
+      "targetProfiles": ["NEW_ENTRANT"],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "Európai Tengerügyi, Halászati és Akvakultúra-Alapból (ETHAA)",
+          "sourceUrl": "https://halaszat.kormany.hu/download/f/96/73000/MAHOPPlusz_ErtTerv.pdf"
+        }
+      ]
     },
     {
       "id": "hu-haltenyeszto-mernoki-mesterkepzes-mate",

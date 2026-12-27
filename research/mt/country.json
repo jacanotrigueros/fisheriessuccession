@@ -5,7 +5,7 @@
     "country": "MT"
   },
   "language": "mt",
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-27",
   "context": [
     "Iddistingwi s-sjieda tal-bastiment, ir-reġistrazzjoni, il-liċenzja tas-sajd u l-permess tal-irmiġġ.",
     "Il-permess tal-akkwakultura mhuwiex il-permess ambjentali."
@@ -92,6 +92,17 @@
       "status": "NOT_PUBLISHABLE",
       "reason": "Il-kundizzjonijiet tas-sit iżommu d-drittijiet kollha.",
       "checkedOn": "2026-12-26"
+    },
+    {
+      "id": "lead-mt-registrazzjoni-trasferiment-sjieda-bastiment-sajd",
+      "name": "Reġistrazzjoni tat-trasferiment tas-sjieda ta’ bastiment tas-sajd",
+      "url": "https://www.transport.gov.mt/maritime/ship-and-yacht-registry/ship-registration/guidelines-transfer-of-ownership-2235",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "reason": "Il-paġna uffiċjali nqrat fil-browser.",
+      "foundBy": "mt-vessel",
+      "checkedOn": "2026-12-27",
+      "resourceId": "mt-registrazzjoni-trasferiment-sjieda-bastiment-sajd"
     }
   ],
   "expectedInstruments": [
@@ -134,6 +145,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "2026-12-26: instab il-paġna fondi.eu, iżda l-kundizzjonijiet tagħha ma jippermettux l-użu mill-ġdid; ma ġie miżjud ebda portal."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE",
+      "summary": "Ġiet miżjuda l-linja gwida ta’ Transport Malta dwar it-trasferiment tas-sjieda ta’ bastiment tas-sajd."
     }
   ]
 }
