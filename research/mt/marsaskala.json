@@ -6,7 +6,7 @@
     "region": "marsaskala"
   },
   "language": "mt",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-27",
   "context": ["It-territorju huwa unità ġeografika tat-tiftix. Il-kompetenza tal-awtorità tiġi ċċekkjata fis-sorsi."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,31 @@
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Tħejjiet l-istruttura ġeografika u l-mistoqsijiet tat-tiftix. Is-sorsi ta’ dan it-territorju ma nqrawx."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Saru tfittxijiet għal Marsaskala dwar il-wirt tal-liċenzja, l-għajnuna għal min jibda u l-parir dwar is-suċċessjoni; ma nstab xejn speċifiku għal-lokalità."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "mt-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "Fit-2026-12-27 saru t-tfittxijiet «Marsaskala sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Marsaskala fishermen young fishers grant first boat fishing licence succession advice cooperative». Dehru, fost l-oħrajn, minuti u rapport ta’ marsaskalalc.gov.mt, artikli dwar il-breakwater u l-kmamar tal-winch, u artikolu ta’ maltadaily.mt li nqara (winches f’Marsaskala u pilastri, xejn dwar is-suċċessjoni jew għajnuna għal min jibda). Il-minuti ma nqrawx. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal Marsaskala dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "mt-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "Fit-2026-12-27 saru t-tfittxijiet «Marsaskala sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Marsaskala fishermen young fishers grant first boat fishing licence succession advice cooperative». Dehru, fost l-oħrajn, minuti u rapport ta’ marsaskalalc.gov.mt, artikli dwar il-breakwater u l-kmamar tal-winch, u artikolu ta’ maltadaily.mt li nqara (winches f’Marsaskala u pilastri, xejn dwar is-suċċessjoni jew għajnuna għal min jibda). Il-minuti ma nqrawx. Fir-riżultati ma dehret l-ebda sejħa speċifika għal Marsaskala, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "mt-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "Fit-2026-12-27 saru t-tfittxijiet «Marsaskala sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Marsaskala fishermen young fishers grant first boat fishing licence succession advice cooperative». Dehru, fost l-oħrajn, minuti u rapport ta’ marsaskalalc.gov.mt, artikli dwar il-breakwater u l-kmamar tal-winch, u artikolu ta’ maltadaily.mt li nqara (winches f’Marsaskala u pilastri, xejn dwar is-suċċessjoni jew għajnuna għal min jibda). Il-minuti ma nqrawx. Fir-riżultati ma dehret l-ebda paġna ta’ servizz ta’ parir jew netwerk speċifiku għal Marsaskala għal min jieħu f’idejh jew jgħaddi attività tas-sajd.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

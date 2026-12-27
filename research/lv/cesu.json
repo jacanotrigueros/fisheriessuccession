@@ -6,7 +6,7 @@
     "region": "cesu"
   },
   "language": "lv",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-27",
   "context": ["Teritorija ir ģeogrāfiska meklēšanas vienība. Iestādes kompetenci pārbauda avotos."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,31 @@
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Sagatavota ģeogrāfiskā struktūra un meklēšanas vaicājumi. Šīs teritorijas avoti nav lasīti."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "2026-12-27: meklēta kvotu nodošana, atbalsts iesācējiem un konsultācijas pārņemšanā; šai teritorijai paredzēti avoti meklēšanas rezultātos nav pamanīti."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "lv-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27 meklēts: „Cēsu novads zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem zivsaimniecības rīcības grupa projektu konkurss”. Rezultātos redzami zm.gov.lv, lad.gov.lv un cesis.lv dokumenti un ziņas; Cēsu novadam paredzēta kvotu nodošanas kārtība rezultātu nosaukumos un saitēs nav pamanīta. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "lv-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27 meklēts „Cēsu novads zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem zivsaimniecības rīcības grupa projektu konkurss” un „Cēsu novads zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (zm.gov.lv, lad.gov.lv un cesis.lv dokumenti un ziņas; cesis.lv ziņas un dokumenti (tostarp seminārs par finansējuma piesaisti zivsaimniecībai), ted.europa.eu iepirkumi un llkc.lv programma) Cēsu novadam paredzēts uzsaukums pirmajam kuģim vai jaunajiem zvejniekiem nav pamanīts. Apskatīti tikai nosaukumi un saites; dokumentu saturs nav lasīts.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "lv-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27 meklēts: „Cēsu novads zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (cesis.lv ziņas un dokumenti (tostarp seminārs par finansējuma piesaisti zivsaimniecībai), ted.europa.eu iepirkumi un llkc.lv programma) Cēsu novadam paredzētas konsultācijas vai tīkls tiem, kas pārņem vai nodod zvejas vai akvakultūras uzņēmumu, nav pamanīts. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

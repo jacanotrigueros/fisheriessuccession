@@ -6,7 +6,7 @@
     "region": "san-lawrenz"
   },
   "language": "mt",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-27",
   "context": ["It-territorju huwa unità ġeografika tat-tiftix. Il-kompetenza tal-awtorità tiġi ċċekkjata fis-sorsi."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,31 @@
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Tħejjiet l-istruttura ġeografika u l-mistoqsijiet tat-tiftix. Is-sorsi ta’ dan it-territorju ma nqrawx."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Saru tfittxijiet għal San Lawrenz dwar il-wirt tal-liċenzja, l-għajnuna għal min jibda u l-parir dwar is-suċċessjoni; ma nstab xejn speċifiku għal-lokalità."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "mt-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "Fit-2026-12-27 saru t-tfittxijiet «San Lawrenz Dwejra sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «San Lawrenz Dwejra Gozo fishermen young fishers grant fishing licence succession advice». Dehru, fost l-oħrajn, paġni dwar il-protezzjoni tad-Dwejra, dokument ta’ sanlawrenzlc.gov.mt, artikli nazzjonali u gozo.gov.mt/?p=26909. Din tal-aħħar inqrat: tiddeskrivi s-Sezzjoni tas-Sajd f’Għawdex (slipways, winches, cards tal-pilastri), bla għajnuna jew parir dwar is-suċċessjoni. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal San Lawrenz dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "mt-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "Fit-2026-12-27 saru t-tfittxijiet «San Lawrenz Dwejra sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «San Lawrenz Dwejra Gozo fishermen young fishers grant fishing licence succession advice». Dehru, fost l-oħrajn, paġni dwar il-protezzjoni tad-Dwejra, dokument ta’ sanlawrenzlc.gov.mt, artikli nazzjonali u gozo.gov.mt/?p=26909. Din tal-aħħar inqrat: tiddeskrivi s-Sezzjoni tas-Sajd f’Għawdex (slipways, winches, cards tal-pilastri), bla għajnuna jew parir dwar is-suċċessjoni. Fir-riżultati ma dehret l-ebda sejħa speċifika għal San Lawrenz, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "mt-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "Fit-2026-12-27 saru t-tfittxijiet «San Lawrenz Dwejra sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «San Lawrenz Dwejra Gozo fishermen young fishers grant fishing licence succession advice». Dehru, fost l-oħrajn, paġni dwar il-protezzjoni tad-Dwejra, dokument ta’ sanlawrenzlc.gov.mt, artikli nazzjonali u gozo.gov.mt/?p=26909. Din tal-aħħar inqrat: tiddeskrivi s-Sezzjoni tas-Sajd f’Għawdex (slipways, winches, cards tal-pilastri), bla għajnuna jew parir dwar is-suċċessjoni. Fir-riżultati ma dehret l-ebda paġna ta’ servizz ta’ parir jew netwerk speċifiku għal San Lawrenz għal min jieħu f’idejh jew jgħaddi attività tas-sajd.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

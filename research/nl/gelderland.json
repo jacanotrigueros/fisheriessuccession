@@ -6,7 +6,7 @@
     "region": "gelderland"
   },
   "language": "nl",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": [
     "Voor Gelderland is nog niet vastgesteld of er een afzonderlijke regeling voor overdracht van beroepsvisserij of aquacultuur bestaat."
   ],
@@ -56,6 +56,37 @@
       "date": "2026-12-05",
       "by": "RESEARCHER",
       "summary": "De toegelaten procedures staan in de landelijke editie bij RVO en de NVWA. Voor deze provincie is geen afzonderlijk record toegelaten."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "27.12.2026: voor Gelderland gezocht naar overname van vaartuig en visrechten, vergunningen, aquacultuur en steun aan nieuwe ondernemers. Geen provinciale regeling gevonden; dat betekent niet dat er niets bestaat."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "nl-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "Op 27.12.2026 gezocht: „Gelderland beroepsvisser binnenvisserij rivieren vergunning overdracht bedrijfsovername provincie Gelderland visserij”. Gezien: RVO-pagina's over binnenvisserij en visrecht, een pagina over een visserijbedrijf op de Gelderse rivieren en data.overheid.nl. Geen eigen regeling van Gelderland voor overname van een vissersvaartuig en visrechten gevonden. Grotendeels alleen zoekresultaten beoordeeld; dit bewijst niet dat er niets bestaat. Landelijke procedures horen bij de landelijke brief.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "nl-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "Op 27.12.2026 gezocht: „Gelderland beroepsvisser binnenvisserij rivieren vergunning overdracht bedrijfsovername provincie Gelderland visserij”. Gezien: RVO-pagina's over binnenvisserij en visrecht, een pagina over een visserijbedrijf op de Gelderse rivieren en data.overheid.nl. Geen eigen regeling van Gelderland voor overdracht van een beroepsvisvergunning gevonden. Grotendeels alleen zoekresultaten beoordeeld; dit bewijst niet dat er niets bestaat. Landelijke procedures horen bij de landelijke brief.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "nl-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "Op 27.12.2026 gezocht: „Gelderland viskwekerij aquacultuur overname subsidie starters opleiding visserij 2026”. In de resultaten geen eigen procedure of begeleiding van Gelderland voor de overdracht van een aquacultuurbedrijf en vergunningen gezien. Alleen zoekresultaten of de hierboven genoemde stukken beoordeeld; dit bewijst niet dat er niets bestaat. De procedures van RVO en NVWA horen bij de landelijke brief.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "nl-expected-4",
+      "status": "NOT_FOUND",
+      "reason": "Op 27.12.2026 gezocht: „Gelderland viskwekerij aquacultuur overname subsidie starters opleiding visserij 2026” en, landelijk, „Nederland EMFAF 2021-2027 visserijgroep FLAG CLLD lokale actiegroep visserij provincie jonge vissers”. Gezien: alleen landelijke RVO-regelingen, Kamerstukken en Vlaamse pagina's. Geen subsidie of begeleiding van Gelderland voor nieuwe ondernemers in visserij of aquacultuur gevonden; geen FLAG-groep in de resultaten gezien. Alleen zoekresultaten beoordeeld; dit bewijst niet dat er niets bestaat.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

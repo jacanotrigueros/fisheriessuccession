@@ -6,7 +6,7 @@
     "region": "vaslui"
   },
   "language": "ro",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-27",
   "context": ["Județul este o unitate geografică de căutare. Competența instituției se verifică în surse."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,37 @@
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Au fost pregătite structura geografică și interogările. Nu au fost citite surse pentru acest teritoriu."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "27.12.2026: căutare pentru instrumentele așteptate în județul Vaslui; nu s-a găsit un instrument județean."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "ro-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "La 27.12.2026 am căutat „Județul Vaslui acvacultură fermă piscicolă licență titular nou pescuit comercial Prut consultanță preluare 2026”. Am văzut doar rezultatele căutării: bzi.ro (licitație de lacuri pentru piscicultură în Iași și Vaslui), anunțuri TED, termene.ro și acte naționale sau străine. Nu am găsit un ordin sau formular propriu pentru județul Vaslui privind noua licență de pescuit sau cotele după schimbarea proprietarului.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ro-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "La 27.12.2026 am căutat „Județul Vaslui acvacultură fermă piscicolă licență titular nou pescuit comercial Prut consultanță preluare 2026”. Am văzut doar rezultatele căutării: bzi.ro (licitație de lacuri pentru piscicultură în Iași și Vaslui), anunțuri TED, termene.ro și acte naționale sau străine. Nu am găsit un ordin sau o procedură proprie pentru județul Vaslui privind înscrierea în ROUA sau o nouă licență de acvacultură.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ro-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "La 27.12.2026 am căutat „Județul Vaslui FLAG grup de acțiune locală pescăresc sprijin pescari noi acvacultură apel finanțare” și liste FLAG 2021-2027 pentru Vrancea/Vaslui. Nu am găsit un FLAG despre care să se spună că acoperă județul Vaslui, nici un ajutor județean pentru pescari sau fermieri noi. Am citit un articol foodbiz.ro (04.07.2025) despre apelul național FLAG, fără județe numite. Lista FLAG de pe ampeste.ro nu a putut fi citită. Aceasta nu dovedește că nu există.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ro-expected-4",
+      "status": "NOT_FOUND",
+      "reason": "La 27.12.2026 am căutat „Județul Vaslui acvacultură fermă piscicolă licență titular nou pescuit comercial Prut consultanță preluare 2026” și „Județul Vaslui FLAG grup de acțiune locală pescăresc sprijin pescari noi acvacultură apel finanțare”. Rezultate văzute: bzi.ro (licitație de lacuri pentru piscicultură în Iași și Vaslui), anunțuri TED, termene.ro și acte naționale sau străine; pagini despre programul PAP și FLAG-uri din alte zone. Nu am găsit o consultanță sau o rețea în județul Vaslui pentru cine preia sau predă o fermă ori o navă. Aceasta nu dovedește că nu există.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

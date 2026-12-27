@@ -6,7 +6,7 @@
     "region": "uusimaa"
   },
   "language": "fi",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": ["Alue on maantieteellinen hakuyksikkö. Viranomaisen toimivalta ja ammatillinen käyttö on tarkistettava lähteistä."],
   "portals": [],
   "openData": [],
@@ -54,6 +54,37 @@
       "date": "2026-11-30",
       "by": "RESEARCHER",
       "summary": "Täydentävä aluehaku ja paikallisen kalaleader-sivun avaus; ei hyväksyttyä resurssia tai täydellistä instrumenttikattavuutta."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Uusimaa: maakuntakohtaiset haut tehtiin 27.12.2026; odotettujen välineiden tulokset kirjattiin."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "fi-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "Haettu 27.12.2026: ”Uusimaa … alus sukupolvenvaihdos”. Tuloksissa oli ELY-keskuksen maatilan sukupolvenvaihdos- ja maaseuturahoitussivuja sekä yritysneuvontaa, mutta ei Uudenmaan omaa kalastusaluksen tai kalastusyrityksen luovutuksen menettelyä tai palvelua. Vain hakutulokset tarkasteltiin.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fi-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "Haettu 27.12.2026: ”Uusimaa vesiviljely kalankasvatus yritys sukupolvenvaihdos ympäristölupa siirto”. Tuloksissa oli lupapäätöksiä, lausuntoja ja valtakunnallisia julkaisuja, ei vesiviljelylaitoksen siirtoa koskevaa Uudenmaan ohjetta tai neuvontaa. Vain hakutulokset tarkasteltiin.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fi-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "Haettu 27.12.2026: ”Etelärannikon kalaleader … aloittava kaupallinen kalastaja” ja ”…aloittava kalastaja tuki”. Tuloksissa oli yleisiä starttiraha- ja maaseuturahoitussivuja sekä etelärannikon kalastuselämyshanke, mutta ei uusille kaupallisen kalastuksen tai vesiviljelyn yrittäjille suunnattua Uudenmaan hakua. Vain hakutulokset tarkasteltiin.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fi-expected-4",
+      "status": "NOT_FOUND",
+      "reason": "Haettu 27.12.2026: ”…koulutus” ja ”…sisävesikalastus lupa neuvonta”. Uudenmaan omaa ammattikalastuksen koulutusta tai neuvontaa ei näkynyt hakutuloksissa; sivuja ei luettu.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

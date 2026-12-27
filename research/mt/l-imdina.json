@@ -6,7 +6,7 @@
     "region": "l-imdina"
   },
   "language": "mt",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-27",
   "context": ["It-territorju huwa unità ġeografika tat-tiftix. Il-kompetenza tal-awtorità tiġi ċċekkjata fis-sorsi."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,31 @@
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Tħejjiet l-istruttura ġeografika u l-mistoqsijiet tat-tiftix. Is-sorsi ta’ dan it-territorju ma nqrawx."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Saru tfittxijiet għal L-Imdina dwar il-wirt tal-liċenzja, l-għajnuna għal min jibda u l-parir dwar is-suċċessjoni; ma nstab xejn speċifiku għal-lokalità."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "mt-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "Fit-2026-12-27 saru t-tfittxijiet «L-Imdina sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Mdina Malta fishermen young fishers grant fishing licence succession advice». Dehru l-Istrateġija Nazzjonali 2026–2036, liġijiet, dokumenti tal-baġit, artikli nazzjonali u internazzjonali u paġna ta’ dfa.gov.mt; l-ebda sit tal-Kunsill Lokali tal-Imdina. Intwerew it-titli u l-links; il-paġni dwar din il-lokalità ma nqrawx. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal L-Imdina dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "mt-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "Fit-2026-12-27 saru t-tfittxijiet «L-Imdina sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Mdina Malta fishermen young fishers grant fishing licence succession advice». Dehru l-Istrateġija Nazzjonali 2026–2036, liġijiet, dokumenti tal-baġit, artikli nazzjonali u internazzjonali u paġna ta’ dfa.gov.mt; l-ebda sit tal-Kunsill Lokali tal-Imdina. Intwerew it-titli u l-links; il-paġni dwar din il-lokalità ma nqrawx. Fir-riżultati ma dehret l-ebda sejħa speċifika għal L-Imdina, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "mt-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "Fit-2026-12-27 saru t-tfittxijiet «L-Imdina sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Mdina Malta fishermen young fishers grant fishing licence succession advice». Dehru l-Istrateġija Nazzjonali 2026–2036, liġijiet, dokumenti tal-baġit, artikli nazzjonali u internazzjonali u paġna ta’ dfa.gov.mt; l-ebda sit tal-Kunsill Lokali tal-Imdina. Intwerew it-titli u l-links; il-paġni dwar din il-lokalità ma nqrawx. Fir-riżultati ma dehret l-ebda paġna ta’ servizz ta’ parir jew netwerk speċifiku għal L-Imdina għal min jieħu f’idejh jew jgħaddi attività tas-sajd.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

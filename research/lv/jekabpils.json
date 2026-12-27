@@ -6,7 +6,7 @@
     "region": "jekabpils"
   },
   "language": "lv",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-27",
   "context": ["Teritorija ir ģeogrāfiska meklēšanas vienība. Iestādes kompetenci pārbauda avotos."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,31 @@
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Sagatavota ģeogrāfiskā struktūra un meklēšanas vaicājumi. Šīs teritorijas avoti nav lasīti."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "2026-12-27: meklēta kvotu nodošana, atbalsts iesācējiem un konsultācijas pārņemšanā; šai teritorijai paredzēti avoti meklēšanas rezultātos nav pamanīti."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "lv-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27 meklēts: „Jēkabpils novads zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem zivsaimniecības rīcības grupa projektu konkurss”. Rezultātos redzami lad.gov.lv, zm.gov.lv un jekabpils.lv dokumenti; Jēkabpils novadam paredzēta kvotu nodošanas kārtība rezultātu nosaukumos un saitēs nav pamanīta. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "lv-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27 meklēts „Jēkabpils novads zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem zivsaimniecības rīcības grupa projektu konkurss” un „Jēkabpils novads zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (lad.gov.lv, zm.gov.lv un jekabpils.lv dokumenti; ted.europa.eu iepirkumi, lad.gov.lv un jekabpils.lv dokumenti un ezera licencētās makšķerēšanas noteikumi) Jēkabpils novadam paredzēts uzsaukums pirmajam kuģim vai jaunajiem zvejniekiem nav pamanīts. Apskatīti tikai nosaukumi un saites; dokumentu saturs nav lasīts.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "lv-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27 meklēts: „Jēkabpils novads zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026”. Rezultātos (ted.europa.eu iepirkumi, lad.gov.lv un jekabpils.lv dokumenti un ezera licencētās makšķerēšanas noteikumi) Jēkabpils novadam paredzētas konsultācijas vai tīkls tiem, kas pārņem vai nodod zvejas vai akvakultūras uzņēmumu, nav pamanīts. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

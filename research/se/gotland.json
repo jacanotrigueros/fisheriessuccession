@@ -6,7 +6,7 @@
     "region": "gotland"
   },
   "language": "sv",
-  "updatedOn": "2026-12-15",
+  "updatedOn": "2026-12-27",
   "context": ["Länet är en geografisk sökenhet. Myndighetens behörighet och yrkesmässig användning ska kontrolleras mot källorna."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,37 @@
       "date": "2026-12-15",
       "by": "CLAUDE",
       "summary": "Geografisk struktur och sökfrågor förberedda. Inga källor för länet är lästa och inga resurser är godkända."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "2026-12-27: sökningar gjorda för Gotlands län om ägarbyte, startstöd, utbildning och generationsskifte. Ingen länsspecifik ordning sågs."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "se-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27: sökningar «Gotland yrkesfiske generationsskifte ung fiskare startstöd rådgivning Leader Gute fiske vattenbruk 2026» / «Gotland utbildning vattenbruk yrkesfiske Gotlands Grönt centrum fiskodling tillstånd ny ägare länsstyrelsen Gotland». Träffar bl.a. från lansstyrelsen.se, uu.se, dokument.gotland.se och oceans-and-fisheries.ec.europa.eu; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte byte av ägare eller licensinnehavare. Ingen länsspecifik regel eller blankett för överlåtelse sågs; de nationella reglerna finns i den nationella kartläggningen.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "se-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27: sökningar «Gotland yrkesfiske generationsskifte ung fiskare startstöd rådgivning Leader Gute fiske vattenbruk 2026» / «Gotland utbildning vattenbruk yrkesfiske Gotlands Grönt centrum fiskodling tillstånd ny ägare länsstyrelsen Gotland». Träffar bl.a. från lansstyrelsen.se, uu.se, dokument.gotland.se och oceans-and-fisheries.ec.europa.eu; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte stöd riktat till nya yrkesfiskare. Det enda startstödet där är det nationella för vattenbruk hos Jordbruksverket, som redan finns i den nationella kartläggningen. Inget länseget eller Leader-baserat startstöd för fiske eller vattenbruk sågs. Uppsala universitets sida nämner att Leader Gute kan stödja vattenbruksprojekt, men inget startstöd.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "se-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27: sökningar «Gotland yrkesfiske generationsskifte ung fiskare startstöd rådgivning Leader Gute fiske vattenbruk 2026» / «Gotland utbildning vattenbruk yrkesfiske Gotlands Grönt centrum fiskodling tillstånd ny ägare länsstyrelsen Gotland». Träffar bl.a. från lansstyrelsen.se, uu.se, dokument.gotland.se och oceans-and-fisheries.ec.europa.eu; av dem sågs titlar och adresser. Länsstyrelsens fiskerinäringssida lästes och anger ingen utbildning i länet. Uppsala universitets sida om vattenbruk (uu.se) lästes: utbildningarna som listas ges inte på Gotland. Ingen yrkesutbildning i yrkesfiske eller vattenbruk med plats i länet sågs.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "se-expected-4",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27: sökningar «Gotland yrkesfiske generationsskifte ung fiskare startstöd rådgivning Leader Gute fiske vattenbruk 2026» / «Gotland utbildning vattenbruk yrkesfiske Gotlands Grönt centrum fiskodling tillstånd ny ägare länsstyrelsen Gotland». Träffar bl.a. från lansstyrelsen.se, uu.se, dokument.gotland.se och oceans-and-fisheries.ec.europa.eu; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte generationsskifte eller rådgivning om det. Ingen rådgivning eller nätverk för ägar- eller generationsskifte i fiske eller vattenbruk i länet sågs.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

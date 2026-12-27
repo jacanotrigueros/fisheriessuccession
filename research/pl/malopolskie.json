@@ -6,7 +6,7 @@
     "region": "malopolskie"
   },
   "language": "pl",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": [
     "Województwo Małopolskie jest jednostką badawczą, a istnienie regionalnego instrumentu sukcesji w rybactwie wymaga weryfikacji."
   ],
@@ -56,6 +56,37 @@
       "date": "2026-12-05",
       "by": "RESEARCHER",
       "summary": "W tym wydaniu nie uwzględniono osobnej instrukcji ani naboru o zasięgu wojewódzkim. Trzy potwierdzone sprawy opisano na stronie krajowej."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Wyszukiwanie dla województwa z 27.12.2026; pozycje z kandydatem do sprawdzenia nie zostały oznaczone jako brak."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "pl-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "Wyszukiwanie z 27.12.2026: hasła o województwie małopolskim, młodym rybaku i zakupie statku lub łodzi. Widziano tylko tytuły wyników (gov.pl, ELI i inne), stron nie czytano; nie znaleziono regionalnego wsparcia pierwszego zakupu jednostki.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pl-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "Wyszukiwanie z 27.12.2026: hasła o województwie małopolskim, obwodzie rybackim i przeniesieniu zezwoleń. Zanotowana wcześniej strona RZGW o obwodach rybackich nie była dziś czytana. Widziano tylko tytuły wyników; nie znaleziono procedury przeniesienia uprawnień właściwej dla tego województwa.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pl-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "Wyszukiwanie z 27.12.2026: hasła o województwie małopolskim, akwakulturze, przejęciu gospodarstwa rybackiego i pozwoleniach. Widziano tylko tytuły wyników; nie znaleziono regionalnej procedury ani usługi przejęcia gospodarstwa.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pl-expected-4",
+      "status": "NOT_FOUND",
+      "reason": "Wyszukiwanie z 27.12.2026: hasła o województwie małopolskim, doradztwie i szkoleniach rybackich. Widziano tylko tytuły wyników, stron nie czytano. Nie znaleziono regionalnej oferty dla osób rozpoczynających działalność.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

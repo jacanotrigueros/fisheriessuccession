@@ -6,7 +6,7 @@
     "region": "bucuresti"
   },
   "language": "ro",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-27",
   "context": ["Județul este o unitate geografică de căutare. Competența instituției se verifică în surse."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,37 @@
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Au fost pregătite structura geografică și interogările. Nu au fost citite surse pentru acest teritoriu."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Căutat la 27.12.2026 pentru Municipiul București: licențe după schimbarea proprietarului, ordinul de acvacultură, sprijin pentru începători și consultanță la succesiune."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "ro-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "La 27.12.2026 am căutat „București ANPA ordin licență de pescuit comercial schimbare proprietar navă cote; ordin licență de acvacultură ROUA”. Rezultatele arată acte și proiecte de acte naționale (faolex.fao.org, senat.ro, cdep.ro, legeaz.net) sau pagini fără legătură; nu am găsit un ordin ori formular propriu pentru Municipiul București privind noua licență sau cotele după schimbarea proprietarului. Am văzut doar rezultatele căutării, nu am citit actele.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ro-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "La 27.12.2026 am căutat „Municipiul București licență de acvacultură schimbare titular ANPA consultanță preluare fermă piscicolă” și „București ANPA ordin licență de pescuit comercial schimbare proprietar navă cote; ordin licență de acvacultură ROUA”. Am văzut: acte pe faolex.fao.org, senat.ro, cdep.ro și anunțuri TED; rezultate cu acte naționale. Nu am găsit un ordin sau o procedură proprie pentru Municipiul București privind ROUA ori licența de acvacultură. Ordinul național nu a fost identificat sau citit în această căutare; paginile din rezultate nu au fost deschise.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ro-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "La 27.12.2026 am căutat „București acvacultură pescuit sprijin fermieri noi apel finanțare FEAMPA 2026”. Rezultatele arată presă și documente despre apeluri naționale PAP (acvacultură), fără un ajutor pentru pescari sau fermieri noi specific pentru Municipiul București. Am citit lista grupurilor FLAG POPAM 2014–2020 (copie pe flagbazinulmuresului.ro), care nu include acest teritoriu; pentru 2021–2027 nu am citit o listă. Articolele din rezultate nu au fost citite.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ro-expected-4",
+      "status": "NOT_FOUND",
+      "reason": "La 27.12.2026 am căutat „Municipiul București licență de acvacultură schimbare titular ANPA consultanță preluare fermă piscicolă” și „București acvacultură pescuit sprijin fermieri noi apel finanțare FEAMPA 2026”. Nimic specific pentru București. Nu am găsit o consultanță sau o rețea în Municipiul București pentru cine preia sau predă o fermă ori o navă. Aceasta nu dovedește că nu există.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

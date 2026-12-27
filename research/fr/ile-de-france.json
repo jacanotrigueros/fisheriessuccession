@@ -6,7 +6,7 @@
     "region": "ile-de-france"
   },
   "language": "fr",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": [
     "La recherche dans la région Île-de-France ne prouve pas encore l'existence d'un service régional de transmission d'activité."
   ],
@@ -55,6 +55,37 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "Aucun des dossiers vérifiés pour cette édition n’a donné lieu à une fiche propre à cette région."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Île-de-France : recherches propres à la région effectuées le 27.12.2026 ; réponses aux dispositifs attendus consignées."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "fr-instrument-1",
+      "status": "NOT_FOUND",
+      "reason": "Recherche du 27.12.2026 : « Île-de-France pêche professionnelle Seine aide installation FEAMPA ». Aucune aide régionale à l'acquisition d'un premier navire ou bateau de pêche n'est apparue ; les fiches trouvées concernaient d'autres régions. Seuls les résultats de recherche ont été examinés.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-2",
+      "status": "NOT_FOUND",
+      "reason": "Recherche du 27.12.2026 : « licence eau douce transmission Île-de-France ». Apparus : des arrêtés de la DRIEAT sur la pêche et un cahier des charges 2023-2027, non lus ; la page DRIEAT d'encadrement de la pêche n'a pas pu être chargée. Aucun dispositif de transmission n'a été identifié.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-3",
+      "status": "NOT_FOUND",
+      "reason": "Recherche du 27.12.2026 : « Île-de-France aquaculture pisciculture installation reprise ». Apparus : une page d'aide iledefrance.fr (n° 832), qui n'a pas pu être lue, et un article sur une ferme aquaponique ; aucune procédure régionale d'autorisation ou de reprise n'a été identifiée.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-4",
+      "status": "NOT_FOUND",
+      "reason": "Recherche du 27.12.2026 : « formation aquaculture pêche professionnelle Île-de-France ». Aucune formation ni accompagnement à l'installation propre à la région n'est apparu ; les résultats portaient sur des diplômes nationaux et d'autres régions. Seuls les résultats de recherche ont été examinés.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }
