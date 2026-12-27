@@ -2,8 +2,8 @@
   "schemaId": "eu-snapshot",
   "schemaVersion": "1.0.0",
   "officialName": "European Union",
-  "published": "2026-12-23",
-  "summary": "The EU sets the common rule that allows public support for a fisher’s first acquisition of a fishing vessel, in the regulation of the European Maritime, Fisheries and Aquaculture Fund. Applications are not made to the EU: support is granted through national or regional calls that apply it.",
+  "published": "2026-12-27",
+  "summary": "The EU sets the fund for fisheries and aquaculture for 2021-2027 and the common rule that allows public support for a fisher’s first acquisition of a fishing vessel. Applications are not made to the EU: support is granted through national or regional calls.",
   "coverage": {
     "status": "PARTIAL",
     "note": "Article 17 of Regulation (EU) 2021/1139 was read on EUR-Lex in a browser on 11 November 2026. The Commission's 2026 proposal to simplify fisheries funding and its long-term vision for the sector are proposals or intentions, not operating instruments, and were not added.",
@@ -70,6 +70,38 @@
       "notes": "EUR-Lex shows the regulation in force. Whether a call is open is always a national or regional question; the resources that apply this article are listed on this page. Annex V gives Luxembourg no allocation under the fund, so this record is not shown for Luxembourg.",
       "metaTitle": "EU rules on funding your first fishing vessel",
       "metaDescription": "The EU rule that allows public support to buy a first fishing vessel. Applications go through national or regional calls."
+    },
+    {
+      "id": "eu-emfaf",
+      "generatorId": "claude-1",
+      "name": "European Maritime, Fisheries and Aquaculture Fund (EMFAF) 2021-2027",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "EU",
+        "except": ["LU"]
+      },
+      "operator": "European Union",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "The European fund for fisheries and aquaculture. Each Member State prepares a single programme to apply the priorities of the fund; aid under it reaches people through that programme and its national or regional calls.",
+      "whoCanUseIt": "It is not an aid that a person applies for at EU level. Who may apply is set by each Member State's programme and calls.",
+      "howToAccess": "Look at the national or regional aid listed on this page for your country and at its own dates and conditions.",
+      "accessUrl": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2021-80950",
+      "sources": [
+        {
+          "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2021-80950",
+          "title": "Regulation (EU) 2021/1139 (Spanish text, BOE)",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "El presente Reglamento establece el Fondo Europeo Marítimo, de Pesca y de Acuicultura (FEMPA) para el período comprendido entre el 1 de enero de 2021 y el 31 de diciembre de 2027.",
+            "cada Estado miembro preparará un único programa para aplicar las prioridades establecidas en el artículo 3 del presente Reglamento",
+            "LU - - - - - - - -"
+          ]
+        }
+      ],
+      "notes": "The aids that name this fund or its national programme are listed on this page. An aid that does not name it in the source read is not linked. Annex V gives Luxembourg no allocation under the fund.",
+      "metaTitle": "EU fisheries and aquaculture fund 2021-2027",
+      "metaDescription": "The European fund behind national and regional aid for fisheries and aquaculture, with the aids that name it."
     }
   ],
   "news": [],

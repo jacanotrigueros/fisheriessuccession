@@ -315,7 +315,7 @@
         {
           "url": "https://jordbruksverket.se/stod/fiske-och-vattenbruk/hallbara-vattenbruk/startstod",
           "title": "Startstöd för vattenbruk - Jordbruksverket",
-          "consultedOn": "2026-12-15",
+          "consultedOn": "2026-12-27",
           "quotes": [
             "Du kan få stöd för inköp av investeringar när du startar ett hållbart vattenbruksföretag.",
             "Jordbruksverket har inte budgetmässigt utrymme att bevilja fler projekt eller investeringar under 2026.",
@@ -323,11 +323,19 @@
             "Vattenbruksföretag som är mikro- eller småföretag och som inte har sålt vattenbruksprodukter från egen produktion för mer än 25 000 kronor under de 2 kalenderår som föregår tidpunkten för ansökan, kan få stödet.",
             "Stödet är 50 procent av dina utgifter som ger rätt till stöd.",
             "Du kan som mest få 6 000 000 kronor i stöd per ansökan.",
-            "Du kan bara få stöd för utgifter som har uppstått från och med den dag då din ansökan om stöd kom in till myndigheten."
+            "Du kan bara få stöd för utgifter som har uppstått från och med den dag då din ansökan om stöd kom in till myndigheten.",
+            "den nationella handlingsplanen för havs-, fiskeri- och vattenbruksprogrammet"
           ]
         }
       ],
-      "instrumentType": "GRANT"
+      "instrumentType": "GRANT",
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "havs-, fiskeri- och vattenbruksprogrammet",
+          "sourceUrl": "https://jordbruksverket.se/stod/fiske-och-vattenbruk/hallbara-vattenbruk/startstod"
+        }
+      ]
     },
     {
       "id": "se-sakerhetskurs-for-fiskare-kustens",
