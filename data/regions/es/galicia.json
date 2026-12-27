@@ -323,8 +323,8 @@
       "operator": "Consellería do Mar; gestiona el Centro Tecnológico del Medio Marino (Cetmar)",
       "operatorType": "PUBLIC",
       "whatItOffers": "Enseñanza especializada para el sector marítimo-pesquero. La programación de 2026 incluye 12 acciones formativas técnicas, con áreas como redes de pesca, carpintería naval en madera y mecánica naval.",
-      "whoCanUseIt": "La nota consultada no detalla los requisitos de admisión de cada curso.",
-      "howToAccess": "Consulte con el centro la programación vigente, las plazas, los requisitos y el plazo de preinscripción antes de contar con un curso.",
+      "whoCanUseIt": "Los seis cursos anunciados en septiembre de 2026 estaban dirigidos a personas desempleadas o vinculadas al sector pesquero y no exigían cualificaciones mínimas. Los requisitos de futuras ediciones deben consultarse con el centro.",
+      "howToAccess": "Consulte con A Aixola la programación vigente, los requisitos, las plazas y los plazos de inscripción por teléfono (886 206915) o correo electrónico (aixola@cetmar.org).",
       "accessUrl": "https://fempa.xunta.gal/es/noticias/la-aixola-arranca-la-programacion-formativa-del-2026-consolidandose-como-centro",
       "languages": ["es"],
       "sources": [
@@ -338,6 +338,19 @@
             "en la enseñanza especializada para el sector marítimo-pesquero de Galicia",
             "Incluye 12 acciones formativas técnicas",
             "redes de pesca, carpintería naval en madera, electricidad, hidráulica y mecánica naval"
+          ]
+        },
+        {
+          "url": "https://fempa.xunta.gal/es/noticias/aixola-inicia-un-nuevo-ciclo-de-cursos-con-seis-formaciones-vinculadas-al-ambito-maritimo",
+          "title": "A Aixola inicia un nuevo ciclo de cursos con seis formaciones vinculadas al ámbito marítimo-pesquero (FEMPA Galicia)",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "13 de Septiembre de 2026",
+            "seis actividades formativas",
+            "personas desempleadas o vinculadas al sector pesquero",
+            "no se requieren cualificaciones mínimas",
+            "por correo electrónico (aixola@cetmar.org)",
+            "por teléfono (886 206915)"
           ]
         }
       ],
