@@ -3,11 +3,11 @@
   "schemaId": "country-snapshot",
   "country": "DK",
   "officialName": "Danmark",
-  "published": "2026-12-26",
+  "published": "2026-12-27",
   "summary": "Her finder du oplysninger fra officielle kilder om fiskerilicens ved ejerskifte, overdragelse af kvoter, registrering af ejerskifte, lånekvoter til førstegangsetablerede, tilskud til det første fartøj, godkendelse af akvakulturvirksomheder og uddannelsen til erhvervsfisker.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "22. december 2026 blev fiskeriloven, reguleringsbekendtgørelserne og sider fra Miljøstyrelsen, Søfartsstyrelsen og Fødevarestyrelsen læst. Rådgivning og overdragelse af akvakulturtilladelser er ikke dokumenteret endnu. 23. december 2026 blev fiskerilovens regler om arv og bekendtgørelsen om fartøjer læst. 26. december 2026 blev bekendtgørelsen om erhvervsfiskeriets grundkursus læst. Samme dag blev bekendtgørelsen og fondens side om tilskud til yngre fiskere læst. 26. december 2026 blev fiskeskipperuddannelsen på MARTEC tilføjet.",
+    "note": "22. december 2026 blev fiskeriloven, reguleringsbekendtgørelserne og sider fra Miljøstyrelsen, Søfartsstyrelsen og Fødevarestyrelsen læst. Overdragelse af akvakulturtilladelser er ikke dokumenteret endnu. 23. december 2026 blev fiskerilovens regler om arv og bekendtgørelsen om fartøjer læst. 26. december 2026 blev bekendtgørelsen om erhvervsfiskeriets grundkursus læst. Samme dag blev bekendtgørelsen og fondens side om tilskud til yngre fiskere læst. 26. december 2026 blev fiskeskipperuddannelsen på MARTEC tilføjet. 27. december 2026 blev en privat revisors side om rådgivning til fiskere læst.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
@@ -48,6 +48,10 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://martec.dk/uddannelser/fiskeskipper-af-3-grad/"
+      },
+      {
+        "method": "KNOWN_SOURCE",
+        "detail": "https://www.beierholm.dk/brancher/fiskeri"
       }
     ]
   },
@@ -82,6 +86,13 @@
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-dk-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "2.1.0"
       }
     ]
   },
@@ -486,12 +497,52 @@
       "notes": "En bestået eksamen giver ikke alene ret til at arbejde som fiskeskipper; der kræves et sønæringsbevis. Som styrmand kræves eksamen og GMDSS-radiocertifikat samt enten grundkursus med 12 måneders fartstid eller 24 måneders fartstid. Som fiskeskipper af 3. grad kræves desuden et gyldigt sønæringsbevis som styrmand af 3. grad i fiskeskibe, dansk indfødsret og 12 måneders fartstid på fiskeskibe på mindst 15 meter i en stilling, hvor bevis som bedstemand eller styrmand af 3. grad i fiskeskibe er foreskrevet. Som fiskeskipper af 1. grad kræves styrmandsbevis af 1. grad, GMDSS, dansk indfødsret og 12 måneders fartstid i en stilling, hvor der mindst kræves styrmand af 3. grad. Søfartsstyrelsen kan efter konkret vurdering dispensere. Uddannelsen er ikke en fiskerilicens eller en kvote.",
       "metaTitle": "Fiskeskipper i Skagen eller online: MARTEC",
       "metaDescription": "Uddannelsen til fiskeskipper på MARTEC: adgangskrav, varighed, studiestart, onlineforløb, ansøgning og hvad beviset giver ret til."
+    },
+    {
+      "id": "dk-beierholm-fiskeri-generationsskifte",
+      "generatorId": "claude-dk-2026-12-27",
+      "name": "Revisorrådgivning til fiskere om generationsskifte (Beierholm)",
+      "metaTitle": "Generationsskifte i fiskeriet: rådgivning",
+      "metaDescription": "Revisionsfirmaet Beierholm tilbyder fiskere rådgivning om generationsskifte, budgetter til finansiering og omdannelse til selskab.",
+      "kind": "ADVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Beierholm",
+      "operatorType": "PRIVATE",
+      "whatItOffers": "Privat revisor- og rådgivningsfirma med en side om fiskeri. Firmaet nævner rådgivning om generationsskifte eller omdannelse til selskab, branchetilpassede budgetter, bogføring, årsregnskab og individuel økonomisk rådgivning, herunder om tilskud og finansiering.",
+      "whoCanUseIt": "Siden henvender sig til erhvervsfiskere, også nye fiskere der skal etablere sig. Den angiver ingen betingelser for at blive kunde.",
+      "howToAccess": "Kontakt firmaet og book et møde.",
+      "accessUrl": "https://www.beierholm.dk/brancher/fiskeri",
+      "languages": ["da"],
+      "calls": [],
+      "notes": "Dette er en privat ydelse, ikke en offentlig ordning. Siden oplyser ikke priser. Optagelsen er ikke en anbefaling, og andre rådgivere findes muligvis.",
+      "sources": [
+        {
+          "url": "https://www.beierholm.dk/brancher/fiskeri",
+          "title": "Fiskeri, Beierholm",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Det stiller krav til, at revisoren forstår, hvordan branchen fungerer, når der eksempelvis skal udarbejdes budgetter til brug for finansiering eller planlægges et generationsskifte.",
+            "Generationsskifte eller omdannelse til selskab",
+            "Individuel rådgivning om pensionsindbetalinger, generationsskifte, ombygninger, budgetter, tilskud, finansiering m.v.",
+            "der ofte forventes eller forlanges et meget højt finansieringsbehov især hos nye fiskere, når de skal etablere sig.",
+            "Så kontakt os og book et møde."
+          ],
+          "locator": "Fiskeri; Services med særlig relevans for fiskeriet",
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ]
     }
   ],
   "news": [],
   "limitations": [
     "Det er ikke dokumenteret, om eller hvordan en godkendelse eller miljøtilladelse til akvakultur kan overdrages til en ny ejer.",
-    "Rådgivning til erhvervsfiskeri og akvakultur og uddannelse til akvakultur er ikke dokumenteret endnu.",
+    "Offentlig eller uafhængig rådgivning om generationsskifte, rådgivning til akvakultur og uddannelse til akvakultur er ikke dokumenteret endnu.",
     "Det er ikke dokumenteret, hvor mange midler der i dag er tilbage i ordningen til yngre fiskeres førstegangsetablering. Andre støtteformer er ikke kontrolleret."
   ],
   "metaTitle": "Danmark: overtag fiskeri, fiskefartøj eller akvakultur",

@@ -3213,6 +3213,19 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "beierholm.dk",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.beierholm.dk/forbehold",
+      "readOn": "2026-12-27",
+      "finding": "The disclaimer page covers the general nature of the information and liability; it reserves no rights over the texts. No copyright notice was seen in the footer of the page read.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

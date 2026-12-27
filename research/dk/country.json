@@ -5,7 +5,7 @@
     "country": "DK"
   },
   "language": "da",
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-27",
   "context": [
     "Hold fartøjets ejer, fiskerilicensen, kvoteandele, årsmængder og registreringen i Skibsregistret adskilt. Fiskeriet har siden juli 2026 ligget hos Miljøstyrelsen; skibsregistrering hos Søfartsstyrelsen.",
     "Akvakultur kræver egne godkendelser; dyresundhedsgodkendelsen gives af Fødevarestyrelsen."
@@ -48,6 +48,11 @@
       "id": "dk-skipper-training",
       "query": "MARTEC fiskeskipper uddannelse adgangskrav",
       "kinds": ["TRAINING"]
+    },
+    {
+      "id": "dk-generationsskifte-raadgivning",
+      "query": "generationsskifte fiskeri rådgivning erhvervsfisker overtage fiskefartøj revisor",
+      "kinds": ["ADVICE", "NETWORK"]
     }
   ],
   "leads": [
@@ -147,6 +152,17 @@
       "foundBy": "dk-skipper-training",
       "checkedOn": "2026-12-26",
       "resourceId": "dk-fiskeskipper-martec"
+    },
+    {
+      "id": "dk-beierholm-fiskeri-kilde",
+      "name": "Beierholm: fiskeri",
+      "url": "https://www.beierholm.dk/brancher/fiskeri",
+      "kind": "ADVICE",
+      "status": "ADMITTED",
+      "reason": "Siden og firmaets forbehold blev læst i en browser; ingen begrænsning af genbrug blev fundet. Privat udbyder.",
+      "foundBy": "dk-generationsskifte-raadgivning",
+      "checkedOn": "2026-12-27",
+      "resourceId": "dk-beierholm-fiskeri-generationsskifte"
     }
   ],
   "expectedInstruments": [
@@ -190,6 +206,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Uddannelse: fiskeskipperuddannelsen på MARTEC blev tilføjet."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Privat revisorrådgivning om generationsskifte i fiskeriet optaget."
     }
   ]
 }

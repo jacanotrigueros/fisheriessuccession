@@ -62,6 +62,16 @@
       "reason": "Gældende bekendtgørelse, læst på Retsinformation.",
       "checkedOn": "2026-12-26",
       "resourceId": "dk-erhvervsfiskeriets-grundkursus"
+    },
+    {
+      "id": "dk-beierholm-fiskeri-kilde",
+      "name": "Beierholm: fiskeri",
+      "url": "https://www.beierholm.dk/brancher/fiskeri",
+      "kind": "ADVICE",
+      "status": "ADMITTED",
+      "reason": "Siden og firmaets forbehold blev læst i en browser; ingen begrænsning af genbrug blev fundet. Privat udbyder.",
+      "checkedOn": "2026-12-27",
+      "resourceId": "dk-beierholm-fiskeri-generationsskifte"
     }
   ],
   "log": [
@@ -74,6 +84,11 @@
       "date": "2026-12-27",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Tre forventede instrumenter besvaret med landsdækkende kilder. dk-expected-4 (rådgivning om generationsskifte) står åbent: bdo.dk blokerede browseren den 27.12.2026, og der blev ikke læst nogen anden rådgivningskilde."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "dk-expected-4 besvaret med en privat rådgiver for fiskeriet."
     }
   ],
   "instrumentChecks": [
@@ -93,6 +108,12 @@
       "expectedId": "dk-expected-3",
       "status": "FOUND",
       "leadId": "dk-bek-963-grundkursus",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "dk-expected-4",
+      "status": "FOUND",
+      "leadId": "dk-beierholm-fiskeri-kilde",
       "checkedOn": "2026-12-27"
     }
   ]
