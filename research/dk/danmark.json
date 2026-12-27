@@ -6,7 +6,7 @@
     "region": "danmark"
   },
   "language": "da",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-27",
   "context": ["Danmark er én søgeenhed, fordi fiskeriet forvaltes nationalt."],
   "portals": [],
   "openData": [],
@@ -32,12 +32,68 @@
       "kinds": ["POLICY", "TRAINING", "ADVICE"]
     }
   ],
-  "leads": [],
+  "leads": [
+    {
+      "id": "dk-fartoejsbekendtgoerelsen",
+      "name": "Bekendtgørelse om fartøjer, der anvendes til erhvervsmæssigt fiskeri i saltvand",
+      "url": "https://www.retsinformation.dk/eli/lta/2023/870",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "§ 4 blev læst i en browser: dokumentation og frist på 30 dage ved ejerskifte.",
+      "checkedOn": "2026-12-23",
+      "resourceId": "dk-fiskerilicens-ejerskifte"
+    },
+    {
+      "id": "dk-foerstegangsetablering-tilskud-kilde",
+      "name": "Tilskud til yngre fiskeres førstegangsetablering",
+      "url": "https://www.retsinformation.dk/eli/lta/2024/299",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "reason": "Bekendtgørelsen og fondens side blev læst i en browser; posten bygger på deres ordlyd.",
+      "checkedOn": "2026-12-26",
+      "resourceId": "dk-foerstegangsetablering-tilskud"
+    },
+    {
+      "id": "dk-bek-963-grundkursus",
+      "name": "Bekendtgørelse om erhvervsfiskeriets grundkursus",
+      "url": "https://www.retsinformation.dk/eli/lta/2015/963",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Gældende bekendtgørelse, læst på Retsinformation.",
+      "checkedOn": "2026-12-26",
+      "resourceId": "dk-erhvervsfiskeriets-grundkursus"
+    }
+  ],
   "log": [
     {
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Geografisk struktur og søgespørgsmål forberedt. Ingen lokale kilder er læst."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Tre forventede instrumenter besvaret med landsdækkende kilder. dk-expected-4 (rådgivning om generationsskifte) står åbent: bdo.dk blokerede browseren den 27.12.2026, og der blev ikke læst nogen anden rådgivningskilde."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "dk-expected-1",
+      "status": "FOUND",
+      "leadId": "dk-fartoejsbekendtgoerelsen",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "dk-expected-2",
+      "status": "FOUND",
+      "leadId": "dk-foerstegangsetablering-tilskud-kilde",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "dk-expected-3",
+      "status": "FOUND",
+      "leadId": "dk-bek-963-grundkursus",
+      "checkedOn": "2026-12-27"
     }
   ]
 }
