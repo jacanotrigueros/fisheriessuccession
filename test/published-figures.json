@@ -73,6 +73,10 @@
     "prienu-rajonas-pietvakariu-zvvg-bivp-1|AID_PER_BENEFICIARY_MAX|100247.37|2026-11-12|https://pietvakariu-zrvvg.lt/wp-content/uploads/2026/11/Kvietimo-Nr.-16-kvietimas-teikti-vietos-projektus.pdf",
     "prienu-rajonas-pietvakariu-zvvg-bivp-1|BUDGET_TOTAL|300742.11|2026-11-12|https://pietvakariu-zrvvg.lt/wp-content/uploads/2026/11/Kvietimo-Nr.-16-kvietimas-teikti-vietos-projektus.pdf"
   ],
+  "regions/lt/silutes-rajonas.json": [
+    "silutes-rajonas-zuveju-krastas-bivp-1-1|AID_PER_BENEFICIARY_MAX|107000|2024-09-20|https://www.zuvejukrastas.lt/docs/KVIETIMAI%202021-2027%20M./KVIETIMAS%20NR.%201/KVIETIMAS%20NR.%201.pdf",
+    "silutes-rajonas-zuveju-krastas-bivp-1-1|BUDGET_TOTAL|107000|2024-09-20|https://www.zuvejukrastas.lt/docs/KVIETIMAI%202021-2027%20M./KVIETIMAS%20NR.%201/KVIETIMAS%20NR.%201.pdf"
+  ],
   "regions/lv/limbazu.json": [
     "lv-limbazu-jurkante-piekrastes-uznemumi|BUDGET_TOTAL|954125.81|2026-12-27|https://www.lad.gov.lv/lv/media/17657/download"
   ],
