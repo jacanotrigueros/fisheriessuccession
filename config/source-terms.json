@@ -2734,6 +2734,19 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "var.gouv.fr",
+      "ground": "TERMS",
+      "termsUrl": "https://www.var.gouv.fr/",
+      "readOn": "2026-12-27",
+      "quote": "Sauf mention contraire, tous les contenus de ce site sont sous licence etalab-2.0",
+      "finding": "The footer of the prefecture's site places its content under the Licence Ouverte (etalab-2.0) unless stated otherwise.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
