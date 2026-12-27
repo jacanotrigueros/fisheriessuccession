@@ -6,9 +6,15 @@
     "region": "palangos-miestas"
   },
   "language": "lt",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-27",
   "context": ["Teritorija yra geografinis paieškos vienetas. Institucijos kompetencija tikrinama šaltiniuose."],
-  "portals": [],
+  "portals": [
+    {
+      "name": "Šventosios žuvininkystės regiono vietos veiklos grupė",
+      "url": "https://www.sventosioszrvvg.lt/",
+      "what": "Žuvininkystės vietos veiklos grupės strategija ir kvietimai."
+    }
+  ],
   "openData": [],
   "queries": [
     {
@@ -32,12 +38,61 @@
       "kinds": ["POLICY", "TRAINING", "ADVICE"]
     }
   ],
-  "leads": [],
+  "leads": [
+    {
+      "id": "palangos-miestas-sventosios-zrvvg-bivp-1-lead",
+      "name": "Šventosios ŽRVVG: Su žvejybos verslu susijusių turizmo paslaugų kūrimas Šventosios jūrų uoste (BIVP-1)",
+      "url": "https://www.sventosioszrvvg.lt/kvietimas-teikti-vietos-projektus-nr-8-2/",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "resourceId": "palangos-miestas-sventosios-zrvvg-bivp-1",
+      "reason": "Grupės kvietimai ir strategija perskaityti naršyklėje.",
+      "foundBy": "lt-palangos-miestas-support",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "id": "lt-zvejybos-teisiu-juru-vandenyse-perleidimas-saltinis",
+      "name": "Perleidžiamosios teisės jūrų vandenyse",
+      "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.104591/asr",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Šalies įrašas, galiojantis ir šioje savivaldybėje.",
+      "foundBy": "lt-palangos-miestas-inland",
+      "checkedOn": "2026-12-27",
+      "resourceId": "lt-zvejybos-teisiu-juru-vandenyse-perleidimas"
+    }
+  ],
   "log": [
     {
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Parengta geografinė struktūra ir paieškos užklausos. Šios teritorijos šaltiniai neskaityti."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Naršyklėje perskaityta Šventosios ŽRVVG strategija ir kvietimai; įtraukta parama. Grupės teritorija apima šią savivaldybę."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "lt-expected-1",
+      "status": "FOUND",
+      "leadId": "lt-zvejybos-teisiu-juru-vandenyse-perleidimas-saltinis",
+      "reason": "Šalies įraše pateiktos Žuvininkystės įstatymo nuostatos, kada galima perleisti teisę į žvejybos galimybes jūrų vandenyse; jos galioja visoje Lietuvoje. Atskiras žemės ūkio ministro tvarkos aprašas neperskaitytas: e-seimas.lrs.lt parodė žmogaus patikrinimą, kuris nebuvo atliekamas.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "lt-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "Perskaityti Šventosios ŽRVVG strategija, kvietimo Nr. 8 puslapis (BIVP-1, baigtas) ir kvietimų sąrašas. BIVP-1 skirta jau įregistravusiems ir žvejybos veiklą vykdantiems asmenims, o kvietimas Nr. 9 (BIVP-4) yra bendruomeninis. Paramos pradedantiesiems ar pirmajam laivui nerasta.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "lt-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "Perskaityti Šventosios ŽRVVG strategijos dalys ir kvietimų puslapiai, apimantys šią savivaldybę. Perimantiems ar perleidžiantiems žvejybos ar akvakultūros veiklą skirtų konsultacijų tarnybos ar tinklo nerasta. Paramos pareiškėjų konsultacijos apie paraiškas nėra veiklos perėmimo konsultacijos.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

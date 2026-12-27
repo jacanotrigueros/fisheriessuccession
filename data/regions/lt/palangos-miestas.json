@@ -4,12 +4,17 @@
   "country": "LT",
   "region": "palangos-miestas",
   "officialName": "Palangos miesto savivaldybė",
-  "published": "2026-12-22",
-  "summary": "Šios teritorijos šaltiniai dar neskaityti (Palangos miesto savivaldybė). Žiūrėkite Lietuvos šalies informaciją.",
+  "published": "2026-12-27",
+  "summary": "Palangos miesto savivaldybė: įrašyta Šventosios ŽRVVG parama (BIVP-1). Perskaityti kvietimai jau baigti. Galioja ir nacionaliniai bei Europos ištekliai.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Šioje teritorijoje paieška neatlikta.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Perskaityta Šventosios ŽRVVG verslo priemonė ir jos kvietimai. Veiklos perėmimo konsultacijų šiai teritorijai nedokumentuota.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.sventosioszrvvg.lt/"
+      }
+    ]
   },
   "metadata": {
     "language": "lt",
@@ -20,10 +25,98 @@
         "tool": "OTHER",
         "model": "Territorial catalogue",
         "promptVersion": "1.0.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "2.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "generatorId": "claude-regions-2026-12-27",
+      "status": "ACTIVE",
+      "operatorType": "NONPROFIT",
+      "id": "palangos-miestas-sventosios-zrvvg-bivp-1",
+      "name": "Šventosios ŽRVVG: Su žvejybos verslu susijusių turizmo paslaugų kūrimas Šventosios jūrų uoste (BIVP-1)",
+      "kind": "FINANCIAL_SUPPORT",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Šventosios žuvininkystės regiono vietos veiklos grupė",
+      "metaTitle": "Palanga: parama žvejų turizmo paslaugoms",
+      "metaDescription": "Palangos miesto savivaldybė: Šventosios ŽRVVG parama (BIVP-1), kvietimas 2026-06-16–2026-07-16, baigtas.",
+      "whatItOffers": "Šventosios ŽRVVG priemonė BIVP-1 – su žvejybos verslu susijusių turizmo paslaugų kūrimas Šventosios jūrų uoste. Strategija numato iki 130 000 Eur paramą ir iki 75 % finansavimą inovatyviems ir naujas paslaugas kuriantiems projektams. Perskaitytas kvietimas Nr. 8 jau baigtas.",
+      "whoCanUseIt": "Labai mažos arba mažos įmonės ar fiziniai asmenys, ne jaunesni nei 18 metų amžiaus, įregistravę ir vykdantys žvejybos veiklą Šventosios ŽRVVG teritorijoje (Palangos miesto savivaldybė). Parama skirta jau žvejojantiems, o ne veiklą tik pradedantiems.",
+      "howToAccess": "Sekite grupės kvietimus; informaciją teikia Šventosios ŽRVVG būstinė Palangoje.",
+      "accessUrl": "https://www.sventosioszrvvg.lt/kvietimas-teikti-vietos-projektus-nr-8-2/",
+      "instrumentType": "GRANT",
+      "purposes": ["INVESTMENT"],
+      "languages": ["lt"],
+      "calls": [
+        {
+          "id": "2026-8",
+          "name": "Kvietimas Nr. 8",
+          "state": "CLOSED",
+          "opens": "2026-06-16",
+          "closes": "2026-07-16",
+          "sourceUrl": "https://www.sventosioszrvvg.lt/kvietimas-teikti-vietos-projektus-nr-8-2/",
+          "consultedOn": "2026-12-27"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.sventosioszrvvg.lt/kvietimas-teikti-vietos-projektus-nr-8-2/",
+          "title": "Kvietimas teikti vietos projektus Nr. 8",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Su žvejybos verslu susijusių turizmo paslaugų kūrimas Šventosios jūrų uoste“ (kodas BIVP-1)",
+            "Kvietimas teikti vietos projektus galioja nuo 2026-06-16",
+            "iki 2026-07-16",
+            "sventosioszrvvg@gmail.com",
+            "+37065684886"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://www.sventosioszrvvg.lt/wp-content/uploads/2025/02/Sventosios-VPS-patvirtinta-2024-01-11.pdf",
+          "title": "Šventosios žvejybos ir akvakultūros regiono vietos plėtros strategija",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Šventosios ŽRVVG atstovaujama teritorija – Palangos miesto savivaldybės teritorija.",
+            "fizinis asmuo ne jaunesnis nei 18 metų amžiaus",
+            "įregistravę ir vykdantys žvejybos veiklą Šventosios ŽRVVG teritorijoje",
+            "Iki 130 000",
+            "Iki 75 proc. inovatyviems ir naujas paslaugas kuriantiems projektams"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ],
+      "contactPoints": [
+        {
+          "channel": "EMAIL",
+          "label": "Šventosios žuvininkystės regiono vietos veiklos grupė",
+          "value": "sventosioszrvvg@gmail.com",
+          "sourceUrl": "https://www.sventosioszrvvg.lt/kvietimas-teikti-vietos-projektus-nr-8-2/"
+        },
+        {
+          "channel": "PHONE",
+          "label": "Šventosios žuvininkystės regiono vietos veiklos grupė",
+          "value": "+37065684886",
+          "sourceUrl": "https://www.sventosioszrvvg.lt/kvietimas-teikti-vietos-projektus-nr-8-2/"
+        }
+      ]
+    }
+  ],
   "news": [],
   "limitations": []
 }
