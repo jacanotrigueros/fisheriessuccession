@@ -6,7 +6,7 @@
     "region": "grad-zagreb"
   },
   "language": "hr",
-  "updatedOn": "2026-12-06",
+  "updatedOn": "2026-12-27",
   "context": ["Za područje Grad Zagreb još nije potvrđena posebna mjera za prijenos ribarskog ili akvakulturnog poslovanja."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,37 @@
       "date": "2026-11-30",
       "by": "RESEARCHER",
       "summary": "Ciljano pretraživanje nije dovelo do pregledane posebne lokalne mjere za profesionalnu sukcesiju; to ne dokazuje da mjera ne postoji. Potrebna daljnja provjera županijskih izvora."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Očekivani instrumenti provjereni pretragama usmjerenima na županiju i FLAG koji je pokriva; za županiju nije pronađen poseban instrument za ono što je ovdje odgovoreno."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "hr-instrument-1",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Traženo (ribarstvo, potpora) za Grad Zagreb: u rezultatima (zagreb.hr: potpore poljoprivredi, obrtima) nije pronađena gradska potpora za prvu kupnju ribarskog plovila. Samo rezultati pretrage. Nacionalne mjere i propisi obrađuju se na razini države.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-2",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Traženo (povlastica, slatkovodni ribolov): u rezultatima nije pronađen poseban gradski postupak za prijenos povlastice. Nacionalne mjere i propisi obrađuju se na razini države.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-3",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Traženo (akvakultura, uzgajalište): u rezultatima nije pronađen poseban gradski postupak ili usluga za prijenos dozvole ili uzgajališta. Samo rezultati pretrage. Nacionalne mjere i propisi obrađuju se na razini države.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-4",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Traženi su tečajevi osposobljavanja u Zagrebu: rezultati upućuju na nacionalne pravilnike o osposobljavanju; na pročitanom popisu FLAG-ova nisam našao FLAG za Zagreb, niti posebnu gradsku uslugu za ulazak u djelatnost.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

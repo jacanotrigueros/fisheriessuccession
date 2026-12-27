@@ -6,7 +6,7 @@
     "region": "primorsko-goranska"
   },
   "language": "hr",
-  "updatedOn": "2026-12-06",
+  "updatedOn": "2026-12-27",
   "context": [
     "Za područje Primorsko-goranska županija još nije potvrđena posebna mjera za prijenos ribarskog ili akvakulturnog poslovanja."
   ],
@@ -51,6 +51,37 @@
       "date": "2026-11-30",
       "by": "RESEARCHER",
       "summary": "Ciljano pretraživanje i pregled službenih stranica; provjera svih instrumenata i prava nije dovršena. Nijedan novi resurs nije prihvaćen."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Očekivani instrumenti provjereni pretragama usmjerenima na županiju i FLAG koji je pokriva; za županiju nije pronađen poseban instrument za ono što je ovdje odgovoreno."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "hr-instrument-1",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Traženo (mladi ribari, plovilo): pročitan natječaj FLAG-a Kvarner za mjeru 1 (2026.), namijenjen postojećim subjektima; nije pronađena županijska potpora za prvu kupnju plovila. Nacionalne mjere i propisi obrađuju se na razini države.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-2",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Traženo (prijenos povlastice): u rezultatima nije pronađen poseban županijski postupak ili savjetovanje. Nacionalne mjere i propisi obrađuju se na razini države.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-3",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Traženo (marikultura, koncesija, prijenos): samo rezultati pretrage; nije pronađen poseban županijski postupak ili usluga za prijenos dozvole ili uzgajališta. Nacionalne mjere i propisi obrađuju se na razini države.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-4",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Županiju pokrivaju FLAG-ovi Kvarner, Tunera i Vela vrata. Pročitani dijelovi strategija Kvarnera i Vela vrata nemaju posebnu mjeru za obuku ili ulazak novih ribara (Vela vrata: tek uključivanje mladih u projektima suradnje). Strategija Tunere nije pročitana.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

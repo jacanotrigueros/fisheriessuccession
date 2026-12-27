@@ -6,7 +6,7 @@
     "region": "karlovacka"
   },
   "language": "hr",
-  "updatedOn": "2026-12-06",
+  "updatedOn": "2026-12-27",
   "context": ["Za područje Karlovačka županija još nije potvrđena posebna mjera za prijenos ribarskog ili akvakulturnog poslovanja."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,37 @@
       "date": "2026-11-30",
       "by": "RESEARCHER",
       "summary": "Ciljano pretraživanje nije dovelo do pregledane posebne lokalne mjere za profesionalnu sukcesiju; to ne dokazuje da mjera ne postoji. Potrebna daljnja provjera županijskih izvora."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Očekivani instrumenti provjereni pretragama usmjerenima na županiju i FLAG koji je pokriva; za županiju nije pronađen poseban instrument za ono što je ovdje odgovoreno."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "hr-instrument-1",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Traženo (povlastica, mladi ribari, potpora, plovilo) za Karlovačku županiju; u rezultatima (kazup.hr) takva potpora nije pronađena. Nije pronađena županijska potpora za prvu kupnju ribarskog plovila. Nacionalne mjere i propisi obrađuju se na razini države.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-2",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Traženo (prijenos povlastice, gospodarski ribolov) za Karlovačku županiju: u rezultatima (propisi, županijske stranice) nije pronađen poseban županijski postupak ili savjetovanje za prijenos povlastice i ribolovnih prava. Nacionalne mjere i propisi obrađuju se na razini države.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-3",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Traženo (akvakultura, uzgajalište, ribnjak, prijenos dozvole) za Karlovačku županiju: u rezultatima nije pronađen poseban županijski postupak ili usluga za prijenos dozvole ili uzgajališta. Pregledani su uglavnom samo rezultati pretrage. Nacionalne mjere i propisi obrađuju se na razini države.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-4",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Županiju pokriva FLAG Četiri rijeke; pročitana je njegova strategija 2021.–2027.: edukacija je aktivnost unutar mjera M1.1, M1.2 i M2.1, bez posebne mjere ili usluge za ulazak u ribarstvo ili akvakulturu.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }
