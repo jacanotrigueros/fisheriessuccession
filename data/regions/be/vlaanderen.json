@@ -177,8 +177,8 @@
       },
       "operator": "Departement Omgeving",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Aquacultuurbedrijven zijn onderworpen aan de milieu-, water-, mest- en natuurwetgeving en aan de regels voor ruimtelijke ordening. De bouw- en milieuvergunning zijn samengevoegd tot de omgevingsvergunning. De pagina zegt niet hoe een vergunning bij overname overgaat.",
-      "howToAccess": "Een omgevingsdossier wordt ingediend en opgevolgd via het omgevingsloket.",
+      "whatItOffers": "Aquacultuurbedrijven zijn onderworpen aan de milieu-, water-, mest- en natuurwetgeving en aan de regels voor ruimtelijke ordening. De bouw- en milieuvergunning zijn samengevoegd tot de omgevingsvergunning. Bij een overname is geen nieuwe vergunning nodig, maar de overdracht moet vooraf worden gemeld. Alleen een vergunning die nog niet vervallen is, kan worden overgedragen; voor een gedeeltelijke overdracht is een aanvraagprocedure nodig.",
+      "howToAccess": "Meld de overdracht vooraf via het Omgevingsloket.",
       "accessUrl": "https://www.aquacultuurvlaanderen.be/nl/wettelijk-en-institutioneel-kader",
       "languages": ["nl"],
       "calls": [],
@@ -192,6 +192,18 @@
             "de bouwvergunning en milieuvergunning samengevoegd tot de ‘omgevingsvergunning’",
             "een omgevingsdossier kan worden ingediend, opgevolgd en behandeld via één centraal loket, het omgevingsloket",
             "In Vlaanderen is het Departement Omgeving bevoegd voor deze materie."
+          ]
+        },
+        {
+          "url": "https://www.vlaanderen.be/omgevingsvergunning/overdracht",
+          "title": "Overdracht van een vergunning voor de exploitatie van een ingedeelde inrichting of activiteit, Vlaanderen.be",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "U hoeft bij een overname van een bedrijf of inrichting geen nieuwe vergunning aan te vragen.",
+            "Wel moet u vooraf de overdracht van de omgevingsvergunning melden.",
+            "Alleen een omgevingsvergunning die nog niet vervallen is, kan worden overgedragen.",
+            "Wil u slechts een deel van de ingedeelde inrichting of activiteit over te dragen, dan kan dit enkel via een aanvraagprocedure.",
+            "In het Omgevingsloket"
           ]
         }
       ]
