@@ -4,8 +4,8 @@
   "country": "FR",
   "region": "bretagne",
   "officialName": "Bretagne",
-  "published": "2026-12-26",
-  "summary": "En Bretagne, une aide FEAMPA soutient l’achat d’un premier navire de pêche d’occasion par de jeunes pêcheurs. Les ressources nationales et européennes présentées sur cette page s’appliquent aussi.",
+  "published": "2026-12-27",
+  "summary": "En Bretagne, une aide FEAMPA soutient l’achat d’un premier navire de pêche d’occasion par de jeunes pêcheurs. Les ressources nationales et européennes présentées sur cette page s’appliquent aussi. Elle documente aussi le schéma des cultures marines d’Ille-et-Vilaine.",
   "coverage": {
     "status": "PARTIAL",
     "note": "La fiche régionale de l’aide à l’installation des jeunes pêcheurs et son dépliant d’octobre 2026 ont été lus. La formation, l’aquaculture et la transmission des licences n’ont pas été documentées.",
@@ -13,6 +13,10 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://www.bretagne.bzh/aides/fiches/installation-des-jeunes-pecheurs/"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.ille-et-vilaine.gouv.fr/Actions-de-l-Etat/Mer-littoral-et-securite-maritime/Peche-maritime-et-aquaculture-marine/Adoption-du-schema-des-structures-des-exploitations-de-cultures-marines-d-Ille-et-Vilaine"
       }
     ]
   },
@@ -25,6 +29,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
       }
     ]
@@ -107,6 +118,42 @@
           "quotes": ["Une expertise maritime du navire devra être fournie."],
           "verification": {
             "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
+        }
+      ]
+    },
+    {
+      "generatorId": "claude-regions-2026-12-27",
+      "id": "bretagne-ille-et-vilaine-schema-cultures-marines",
+      "name": "Ille-et-Vilaine : schéma des structures des cultures marines",
+      "metaTitle": "Ille-et-Vilaine : cultures marines",
+      "metaDescription": "Le schéma préfectoral qui encadre les concessions conchylicoles et les autorisations en Ille-et-Vilaine.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Préfecture d’Ille-et-Vilaine",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Le schéma des structures, approuvé par arrêté préfectoral du 20 juin 2019, fixe des règles d’occupation et d’exploitation des concessions, dont les dimensions de référence des exploitations. Il complète le cadre national des autorisations individuelles. La page lue ne décrit pas la procédure de reprise et ne signale pas d’éventuelles modifications depuis 2019.",
+      "whoCanUseIt": "Exploitants et candidats en cultures marines dans le département d’Ille-et-Vilaine seulement.",
+      "howToAccess": "Lire l’arrêté et ses annexes, puis demander à la direction départementale des territoires et de la mer la version en vigueur et la démarche de reprise.",
+      "accessUrl": "https://www.ille-et-vilaine.gouv.fr/Actions-de-l-Etat/Mer-littoral-et-securite-maritime/Peche-maritime-et-aquaculture-marine/Adoption-du-schema-des-structures-des-exploitations-de-cultures-marines-d-Ille-et-Vilaine",
+      "languages": ["fr"],
+      "sources": [
+        {
+          "url": "https://www.ille-et-vilaine.gouv.fr/Actions-de-l-Etat/Mer-littoral-et-securite-maritime/Peche-maritime-et-aquaculture-marine/Adoption-du-schema-des-structures-des-exploitations-de-cultures-marines-d-Ille-et-Vilaine",
+          "title": "Adoption du schéma des structures des exploitations de cultures marines d’Ille-et-Vilaine",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Établi par arrêté du préfet, le schéma des structures des exploitations de cultures marines définit au niveau départemental une politique raisonnée et durable de l’espace affecté aux cultures marines (huîtres, moules, algues…) sur le domaine public maritime.",
+            "dimensions de référence des exploitations",
+            "Ce document à portée locale complète ainsi le cadre réglementaire national pour l’instruction et le suivi des autorisations individuelles de cultures marines",
+            "Arrêté préfectoral du 20 juin 2019 portant approbation du schéma départemental des structures des exploitations de cultures marines"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
             "method": "BROWSER"
           }
         }

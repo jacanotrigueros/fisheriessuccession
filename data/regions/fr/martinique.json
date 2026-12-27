@@ -4,12 +4,17 @@
   "country": "FR",
   "region": "martinique",
   "officialName": "Martinique",
-  "published": "2026-12-05",
-  "summary": "Cette édition ne documente pas de démarche locale de pêche professionnelle ou d’aquaculture en Martinique. Consultez les ressources nationales et européennes présentées sur cette page.",
+  "published": "2026-12-27",
+  "summary": "Cette édition documente la demande de concession en aquaculture marine en Martinique.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Cette édition ne présente aucune fiche validée pour les démarches propres à cette région.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "La fiche porte sur la concession aquacole. Les démarches propres à la pêche ne sont pas documentées.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.dm.martinique.developpement-durable.gouv.fr/IMG/pdf/installation_en_aquaculture_-_direction_de_la_mer.pdf"
+      }
+    ]
   },
   "metadata": {
     "language": "fr",
@@ -20,10 +25,59 @@
         "tool": "OTHER",
         "model": "Territorial catalogue",
         "promptVersion": "1.0.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "1.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "generatorId": "claude-regions-2026-12-27",
+      "id": "martinique-installation-aquaculture-marine",
+      "name": "S’installer en aquaculture marine en Martinique : obtenir une concession",
+      "metaTitle": "Martinique : s’installer en aquaculture",
+      "metaDescription": "La Direction de la Mer décrit la concession sur le domaine public maritime : conditions, étapes et durée.",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Direction de la Mer de la Martinique",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Une présentation de la Direction de la Mer décrit la concession aquacole sur le domaine public maritime : dépôt de la demande, enquêtes, avis de la commission des cultures marines et décision du préfet. La concession est accordée à titre personnel, pour 35 ans au plus : elle ne passe pas à un repreneur avec l’exploitation. La partie sur les aides renvoie à un ancien programme européen (FEAMP) et ne signale aucune aide ouverte aujourd’hui.",
+      "whoCanUseIt": "Personnes physiques ou morales qui demandent une concession en Martinique. La présentation cite des conditions de nationalité, de formation et d’activité principale.",
+      "howToAccess": "Déposer une demande de concession auprès de la Direction de la Mer et lui demander les règles en vigueur avant toute reprise.",
+      "accessUrl": "https://www.dm.martinique.developpement-durable.gouv.fr/IMG/pdf/installation_en_aquaculture_-_direction_de_la_mer.pdf",
+      "languages": ["fr"],
+      "sources": [
+        {
+          "url": "https://www.dm.martinique.developpement-durable.gouv.fr/IMG/pdf/installation_en_aquaculture_-_direction_de_la_mer.pdf",
+          "title": "S’installer en aquaculture marine : démarches administratives et subventions",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "S'INSTALLER EN AQUACULTURE MARINE :",
+            "articles R 923-9 à 49 du Code rural et de la pêche maritime",
+            "Dépôt d'une demande de concession auprès de la DM",
+            "examen en Commission des cultures marines",
+            "délivrance de l'acte de concession par le Préfet",
+            "pour une certaine durée (35 ans max.)",
+            "→ à titre personnel",
+            "Aides publiques aux investissements en aquaculture :"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ]
+    }
+  ],
   "news": [],
-  "limitations": []
+  "limitations": [],
+  "metaTitle": "Martinique : pêche et aquaculture"
 }

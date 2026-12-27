@@ -172,6 +172,17 @@
       "foundBy": "fr-national-1",
       "checkedOn": "2026-12-27",
       "resourceId": "fr-demande-transfert-eligibilite-aep"
+    },
+    {
+      "id": "fr-lead-lycees-maritimes",
+      "name": "Les formations maritimes font leur rentrée (septembre 2026)",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/01092026_DP.Rentree_classe_maritimes_2026.pdf",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Document lu dans le navigateur ; contenus du ministère sous licence ouverte.",
+      "foundBy": "fr-national-3",
+      "checkedOn": "2026-12-27",
+      "resourceId": "fr-lycees-professionnels-maritimes"
     }
   ],
   "expectedInstruments": [

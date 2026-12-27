@@ -3396,6 +3396,58 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "ecologie.gouv.fr",
+      "ground": "TERMS",
+      "termsUrl": "https://www.ecologie.gouv.fr/mentions-legales",
+      "readOn": "2026-12-27",
+      "quote": "les contenus de ce site sont proposés sous licence ouverte Etalab 2.0.",
+      "finding": "The ministry site publishes its contents under the Licence Ouverte 2.0 unless a third party's intellectual property is stated; source and update date are to be named.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "dm.martinique.developpement-durable.gouv.fr",
+      "ground": "TERMS",
+      "termsUrl": "https://www.dm.martinique.developpement-durable.gouv.fr/",
+      "readOn": "2026-12-27",
+      "quote": "Sauf mention contraire, tous les contenus de ce site sont sous licence etalab-2.0",
+      "finding": "Pied de page lu sur le site : réutilisation sous licence etalab-2.0, sauf mention contraire.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "calvados.gouv.fr",
+      "ground": "TERMS",
+      "termsUrl": "https://www.calvados.gouv.fr/actions-de-letat/mer-littoral-et-securite-maritime/conchyliculture/schema-des-structures-des-exploitations-de-cultures-marines/schema-des-structures-des-exploitations-de-cultures-marines-du-calvados",
+      "readOn": "2026-12-27",
+      "quote": "Sauf mention contraire, tous les contenus de ce site sont sous licence etalab-2.0",
+      "finding": "Pied de page lu sur le site : réutilisation sous licence etalab-2.0, sauf mention contraire.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "ille-et-vilaine.gouv.fr",
+      "ground": "TERMS",
+      "termsUrl": "https://www.ille-et-vilaine.gouv.fr/Actions-de-l-Etat/Mer-littoral-et-securite-maritime/Peche-maritime-et-aquaculture-marine/Adoption-du-schema-des-structures-des-exploitations-de-cultures-marines-d-Ille-et-Vilaine",
+      "readOn": "2026-12-27",
+      "quote": "Sauf mention contraire, tous les contenus de ce site sont sous licence etalab-2.0",
+      "finding": "Pied de page lu sur le site : réutilisation sous licence etalab-2.0, sauf mention contraire.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
