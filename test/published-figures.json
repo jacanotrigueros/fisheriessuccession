@@ -52,5 +52,8 @@
   "regions/pt/algarve.json": [
     "algarve-gal-pesca-sotavento|AID_PER_BENEFICIARY_MAX|200000|2026-12-27|https://backoffice.mar2030.pt/uploads/MAR_2030_2026_3_1a_alteracao_641a277ea3.pdf",
     "algarve-gal-pesca-sotavento|BUDGET_TOTAL|1031336.85|2026-12-27|https://backoffice.mar2030.pt/uploads/MAR_2030_2026_3_1a_alteracao_641a277ea3.pdf"
+  ],
+  "regions/pt/regiao-autonoma-da-madeira.json": [
+    "pt-madeira-arranque-jovens-pescadores|BUDGET_TOTAL|320000|2026-12-27|https://backoffice.mar2030.pt/uploads/MAR_2030_2026_27_a793d563c2.pdf"
   ]
 }
