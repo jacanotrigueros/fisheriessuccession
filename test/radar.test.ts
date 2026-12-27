@@ -25,6 +25,10 @@ test("a title is proposed only when it is about fishing and about entering or ha
   assert.ok(!relevant("Ayuda por el coste del gasóleo de los buques pesqueros", SCOPE));
 });
 
+test("a temporary stop is not proposed", () => {
+  assert.ok(!relevant("Ayudas para la paralización temporal de la actividad pesquera", SCOPE));
+});
+
 test("a call already cited or proposed is not proposed again, and each only once", async () => {
   const send = answering([call("1", WANTED), call("2", WANTED)]);
   const found = await newCalls(SCOPE, "2026-12-01", new Set(["1"]), send);
