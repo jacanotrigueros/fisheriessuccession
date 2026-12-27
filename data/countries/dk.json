@@ -391,7 +391,7 @@
       "operator": "MARTEC – Maritime and Polytechnic College",
       "operatorType": "UNKNOWN",
       "whatItOffers": "Uddannelsen til fiskeskipper af 3. grad varer 0,5 år og kan tages på MARTEC Skagen eller online med obligatorisk fremmøde til kurser. Uddannelsen til fiskeskipper af 1. grad varer 1,5 år og er den naturlige fortsættelse af 3. grad. 3. grad retter sig mod fiskeskibe under 45 meter i nærfart, mens 1. grad retter sig mod alle slags fiskeskibe i alle farvande.",
-      "whoCanUseIt": "MARTEC angiver for begge uddannelser det blå bevis fra fiskeriets grunduddannelse eller mindst 24 måneders effektiv sejltid på fiskeskibe over 12 meter, et grundlæggende søsikkerhedsbevis og et gyldigt sundhedsbevis. MARTECs FAQ nævner mindst 12 meter, så kontakt skolen, hvis fartøjet er præcis 12 meter langt. Sejltiden skal dokumenteres, for eksempel med søfartsbog eller fartstidserklæringer. Relevant erfaring kan give mulighed for en realkompetencevurdering.",
+      "whoCanUseIt": "MARTEC angiver for begge uddannelser det blå bevis fra fiskeriets grunduddannelse eller mindst 24 måneders effektiv sejltid i dækstjeneste på søgående fiskeskibe over 12 meter. MARTECs FAQ nævner mindst 12 meter, så kontakt skolen, hvis fartøjet er præcis 12 meter langt. Der kræves et gyldigt sundhedsbevis og egnethed til udkig. MARTEC kræver desuden et grundlæggende søsikkerhedsbevis eller dokumentation for sejltid før september 1996. Sejltiden skal dokumenteres, for eksempel med søfartsbog eller fartstidserklæringer. Relevant erfaring kan give mulighed for en realkompetencevurdering.",
       "howToAccess": "Vælg uddannelsen på MARTECs hjemmeside og klik på »Søg ind her«. Der er separate ansøgningsblanketter til 3. og 1. grad. Begge har studiestart den 18. januar 2027 og den 9. august 2027, og ansøgningsfristen er 2 uger før opstart. Onlineforløb er her dokumenteret for 3. grad.",
       "accessUrl": "https://martec.dk/uddannelser/fiskeskipper/",
       "sources": [
@@ -460,9 +460,30 @@
             "12 måneders fartstid i en stilling, hvor sønæringsbevis som styrmand af 3. grad i fiskeskibe eller højere er foreskrevet.",
             "Søfartsstyrelsen kan efter konkret vurdering udstede sønæringsbevis"
           ]
+        },
+        {
+          "url": "https://martec.dk/uddannelser/fiskeskipper-af-1-grad/adgangskrav/",
+          "title": "Fiskeskipper af 1. grad, adgangskrav – MARTEC",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "fartstid i søgående fiskeskibe større end 12 meter (dækstjeneste)",
+            "Bevis for grundlæggende søsikkerhed (ellers dokumentation for sejltid før september 1996)"
+          ]
+        },
+        {
+          "url": "https://www.retsinformation.dk/eli/lta/2016/1621",
+          "title": "Bekendtgørelse om uddannelsen til fiskeskipper af 3. grad",
+          "consultedOn": "2026-12-26",
+          "quotes": ["Adgang til uddannelsen til fiskeskipper af 3. grad forudsætter, at ansøgeren", "er skikket til udkig."]
+        },
+        {
+          "url": "https://www.retsinformation.dk/eli/lta/2016/1587",
+          "title": "Bekendtgørelse om uddannelsen til fiskeskipper af 1. grad",
+          "consultedOn": "2026-12-26",
+          "quotes": ["Adgang til uddannelsen til fiskeskipper af 1. grad forudsætter endvidere, at ansøgeren", "er skikket til udkig."]
         }
       ],
-      "notes": "En bestået eksamen giver ikke alene ret til at arbejde som fiskeskipper; der kræves et sønæringsbevis. Som styrmand kræves eksamen og GMDSS-radiocertifikat samt enten grundkursus med 12 måneders fartstid eller 24 måneders fartstid. Som fiskeskipper af 3. grad kræves desuden styrmandsbeviset, dansk indfødsret og 12 måneders fartstid i fiskeskibe på 15 meter eller derover som bedstemand eller styrmand. Som fiskeskipper af 1. grad kræves styrmandsbevis af 1. grad, GMDSS, dansk indfødsret og 12 måneders fartstid i en stilling, hvor der mindst kræves styrmand af 3. grad. Søfartsstyrelsen kan efter konkret vurdering dispensere. Uddannelsen er ikke en fiskerilicens eller en kvote.",
+      "notes": "En bestået eksamen giver ikke alene ret til at arbejde som fiskeskipper; der kræves et sønæringsbevis. Som styrmand kræves eksamen og GMDSS-radiocertifikat samt enten grundkursus med 12 måneders fartstid eller 24 måneders fartstid. Som fiskeskipper af 3. grad kræves desuden et gyldigt sønæringsbevis som styrmand af 3. grad i fiskeskibe, dansk indfødsret og 12 måneders fartstid på fiskeskibe på mindst 15 meter i en stilling, hvor bevis som bedstemand eller styrmand af 3. grad i fiskeskibe er foreskrevet. Som fiskeskipper af 1. grad kræves styrmandsbevis af 1. grad, GMDSS, dansk indfødsret og 12 måneders fartstid i en stilling, hvor der mindst kræves styrmand af 3. grad. Søfartsstyrelsen kan efter konkret vurdering dispensere. Uddannelsen er ikke en fiskerilicens eller en kvote.",
       "metaTitle": "Fiskeskipper i Skagen eller online: MARTEC",
       "metaDescription": "Uddannelsen til fiskeskipper på MARTEC: adgangskrav, varighed, studiestart, onlineforløb, ansøgning og hvad beviset giver ret til."
     }
