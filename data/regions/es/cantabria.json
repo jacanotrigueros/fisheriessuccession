@@ -4,7 +4,7 @@
   "country": "ES",
   "region": "cantabria",
   "officialName": "Cantabria",
-  "published": "2026-12-26",
+  "published": "2026-12-27",
   "summary": "Este directorio recoge, para Cantabria, la ayuda a jóvenes pescadores para la compra del primer barco y las normas para cambiar el titular de un establecimiento de acuicultura y sobre la licencia de marisqueo a pie. La formación y las transmisiones de permisos de buque siguen pendientes.",
   "coverage": {
     "status": "PARTIAL",
@@ -47,6 +47,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
       }
     ]
@@ -164,6 +171,11 @@
         {
           "resourceId": "eu-emfaf-first-vessel-acquisition",
           "named": "FEMPA",
+          "sourceUrl": "https://www.cantabria.es/detalle/-/journal_content/56_INSTANCE_DETALLE/16401/35349495"
+        },
+        {
+          "resourceId": "eu-emfaf",
+          "named": "Fondo Europeo Marítimo, de Pesca y de Acuicultura (FEMPA)",
           "sourceUrl": "https://www.cantabria.es/detalle/-/journal_content/56_INSTANCE_DETALLE/16401/35349495"
         }
       ],

@@ -223,6 +223,13 @@
             "method": "BROWSER"
           }
         }
+      ],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "Fondul European pentru Afaceri Maritime, Pescuit și Acvacultură (FEAMPA)",
+          "sourceUrl": "https://www.ampeste.ro/pap-2021-2027"
+        }
       ]
     },
     {

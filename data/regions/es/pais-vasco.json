@@ -37,6 +37,13 @@
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "1.1.0"
       }
     ]
   },
@@ -74,6 +81,11 @@
       "implements": [
         {
           "resourceId": "eu-emfaf-first-vessel-acquisition",
+          "named": "FEMPA",
+          "sourceUrl": "https://www.euskadi.eus/ayuda_subvencion/fempa-jovenes-pescadores-y-pescadoras-2026/web01-tramite/es/"
+        },
+        {
+          "resourceId": "eu-emfaf",
           "named": "FEMPA",
           "sourceUrl": "https://www.euskadi.eus/ayuda_subvencion/fempa-jovenes-pescadores-y-pescadoras-2026/web01-tramite/es/"
         }

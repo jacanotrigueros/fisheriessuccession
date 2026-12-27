@@ -165,6 +165,13 @@
             "method": "BROWSER"
           }
         }
+      ],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "Europäischen Meeres-, Fischerei- und Aquakulturfonds",
+          "sourceUrl": "https://www.portal-fischerei.de/bund/fischereifoerderung"
+        }
       ]
     },
     {

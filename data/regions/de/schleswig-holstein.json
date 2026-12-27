@@ -112,6 +112,11 @@
           "resourceId": "eu-emfaf-first-vessel-acquisition",
           "named": "EMFAF",
           "sourceUrl": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Schleswig-Holstein/kutter-und-kuestenfischerei-binnenfischerei.html"
+        },
+        {
+          "resourceId": "eu-emfaf",
+          "named": "Europäischen Meeres-, Fischerei- und Aquakulturfonds (EMFAF)",
+          "sourceUrl": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Schleswig-Holstein/kutter-und-kuestenfischerei-binnenfischerei.html"
         }
       ]
     },
