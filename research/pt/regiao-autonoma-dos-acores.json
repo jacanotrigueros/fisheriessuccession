@@ -6,7 +6,7 @@
     "region": "regiao-autonoma-dos-acores"
   },
   "language": "pt",
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-27",
   "context": [
     "A pesquisa relativa a Região Autónoma dos Açores ainda não comprova a existência de apoio ou procedimento regional de sucessão."
   ],
@@ -54,6 +54,28 @@
       "foundBy": "pt-acores-training",
       "checkedOn": "2026-12-26",
       "resourceId": "pt-acores-ema-curso-marinheiro"
+    },
+    {
+      "id": "pt-acores-dlr-29-2010",
+      "name": "Quadro legal da pesca açoriana (DLR n.º 29/2010/A)",
+      "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2010-131390293",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Diploma lido no navegador no Diário da República.",
+      "foundBy": "pt-regiao-autonoma-dos-acores-capture",
+      "checkedOn": "2026-12-27",
+      "resourceId": "pt-acores-autorizacao-aquisicao-embarcacao"
+    },
+    {
+      "id": "pt-acores-dlr-22-2011",
+      "name": "Quadro legal da aquicultura açoriana (DLR n.º 22/2011/A)",
+      "url": "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/22-2011-670517",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Diploma lido no navegador no Diário da República.",
+      "foundBy": "pt-regiao-autonoma-dos-acores-aqua",
+      "checkedOn": "2026-12-27",
+      "resourceId": "pt-acores-transmissao-aquicultura"
     }
   ],
   "log": [
@@ -76,6 +98,37 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Formação: acrescentado o curso de Marinheiro da Escola do Mar dos Açores."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Admitidos os regimes regionais de aquisição de embarcações e de transmissão na aquicultura. Sem aviso regional para a primeira embarcação."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "pt-instrument-1",
+      "status": "NOT_FOUND",
+      "reason": "Lidas a 27/12/2026 as listas de avisos abertos e fechados dos Açores em https://mar2030.pt/: não consta nenhum aviso para a primeira aquisição de embarcação por jovens pescadores. O requerimento regional de aquisição de embarcação é uma autorização, não um apoio.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pt-instrument-2",
+      "status": "FOUND",
+      "leadId": "pt-acores-dlr-29-2010",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pt-instrument-3",
+      "status": "FOUND",
+      "leadId": "pt-acores-dlr-22-2011",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pt-instrument-4",
+      "status": "FOUND",
+      "leadId": "pt-acores-ema-curso-marinheiro-pista",
+      "checkedOn": "2026-12-27"
     }
   ]
 }
