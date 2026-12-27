@@ -2976,6 +2976,30 @@
         "link": "PERMITTED",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "sosivanka.edupage.org",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://sosivanka.edupage.org/privacy/?eqa=cHJhdm5laW5mb3JtYWNpZT0x",
+      "readOn": "2026-12-27",
+      "finding": "The legal notice allows any use of the site's content only with the operator's prior written consent.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "setu.ie",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://www.setu.ie/about/policies-and-documents/terms-conditions",
+      "readOn": "2026-12-27",
+      "finding": "SETU permits a single copy for personal, non-commercial use and generally welcomes links. Its terms prohibit reuse of editorial content online unless otherwise indicated.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

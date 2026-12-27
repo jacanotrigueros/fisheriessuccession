@@ -81,6 +81,16 @@
       "foundBy": "sk-aquaculture",
       "checkedOn": "2026-12-27",
       "resourceId": "sk-veterinarna-registracia-akvakultury"
+    },
+    {
+      "id": "sk-ssivanka-kurzy-rybarstvo",
+      "name": "Akreditované vzdelávanie v rybárstve, Ivanka pri Dunaji",
+      "url": "https://sosivanka.edupage.org/a/rybarstvo",
+      "kind": "TRAINING",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Overené boli kurzy v oblasti akvakultúry vrátane kurzu „Pracovník v akvakultúre“. Podľa právnych informácií na stránke je na akékoľvek použitie jej obsahu potrebný predchádzajúci výslovný písomný súhlas správcu.",
+      "foundBy": "sk-vessel",
+      "checkedOn": "2026-12-27"
     }
   ],
   "expectedInstruments": [
@@ -128,6 +138,11 @@
       "date": "2026-12-27",
       "by": "CLAUDE (Claude Code)",
       "summary": "Doplnená veterinárna registrácia chovu rýb pri zmene prevádzkovateľa zo stránky ŠVPS."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE",
+      "summary": "Preskúmali sme ponuku odborného vzdelávania školy v Ivanke pri Dunaji. Obsah jej webovej stránky nemožno použiť bez predchádzajúceho písomného súhlasu správcu."
     }
   ]
 }
