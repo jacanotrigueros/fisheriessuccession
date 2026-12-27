@@ -2,6 +2,47 @@
   "purpose": "Readings of source reuse terms. Restricted sources are kept in the research brief until the documented permission allows publication.",
   "sources": [
     {
+      "host": "feamp.regione.puglia.it",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633~art5",
+      "readOn": "2026-12-27",
+      "quote": "Le disposizioni di questa legge non si applicano ai testi degli atti ufficiali dello stato e delle Amministrazioni pubbliche, sia italiane che straniere.",
+      "finding": "Covers only the text of official acts served by this host, such as a determination and its annexed notice as printed in the regional gazette. The Region's legal notes reserve its other site contents, so no web page of this host is quoted.",
+      "route": "Short quotes from the published official act, with a link to it.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "pietvakariu-zrvvg.lt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://pietvakariu-zrvvg.lt/strategija-2021-2027-metu/",
+      "readOn": "2026-12-27",
+      "finding": "No legal notice or terms page is linked on the site; its footer carries only the general line \"© Visos teisės saugomos 2023 m.\". Records quote briefly, with attribution and a link.",
+      "route": "Short attributed quotes and a link; withdraw on request.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "regione.puglia.it",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://feamp.regione.puglia.it/it/web/guest/note-legali",
+      "readOn": "2026-12-27",
+      "quote": "Essi possono essere utilizzati previa autorizzazione di Regione Puglia.",
+      "finding": "The legal notes, which cover regione.puglia.it and the portals of the regional ecosystem, say site contents are protected and may be used only with the Region's authorisation.",
+      "route": "Ask the Region for permission to quote and link its web pages; meanwhile cite only official acts published in the regional gazette.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
       "host": "sede.transportes.gob.es",
       "ground": "TERMS",
       "termsUrl": "https://sede.transportes.gob.es/aviso-legal",

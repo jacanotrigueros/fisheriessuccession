@@ -6,7 +6,7 @@
     "region": "oeste-e-vale-do-tejo"
   },
   "language": "pt",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": ["A pesquisa relativa a Oeste e Vale do Tejo ainda não comprova a existência de apoio ou procedimento regional de sucessão."],
   "portals": [],
   "openData": [],
@@ -37,6 +37,17 @@
       "reason": "Regime da Capitania de Peniche, incluindo critérios de licenciamento de apanhadores residentes em freguesias limítrofes. Verificar alterações, disponibilidade e direitos. A medida continental de primeira aquisição permanece no nível nacional.",
       "foundBy": "pt-oeste-e-vale-do-tejo-capture",
       "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "pt-oeste-e-vale-do-tejo-for-mar-formacao",
+      "name": "Formação para a pesca do For-Mar",
+      "url": "https://for-mar.pt/courses.html",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Página de cursos do For-Mar e lista de contactos (https://for-mar.pt/dynamiccontent/contacts.html) lidas no navegador. A lista indica centros em Nazaré e Peniche.",
+      "foundBy": "pt-oeste-e-vale-do-tejo-entry",
+      "checkedOn": "2026-12-27",
+      "resourceId": "pt-for-mar-formacao-pescas"
     }
   ],
   "log": [
@@ -54,6 +65,42 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "As pistas do levantamento regional ficam por confirmar; nenhuma ficha própria foi admitida."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Pesquisados os instrumentos esperados; sem resultado regional para aquisição e transmissões. Há avisos de grupos de ação local com formação ou capacitação, assinalados para verificação."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Formação respondida com a oferta de formação para a pesca do For-Mar."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "pt-instrument-1",
+      "status": "NOT_FOUND",
+      "reason": "Pesquisa a 27/12/2026 (Oeste e Vale do Tejo). Pesquisas com o nome da região e das suas localidades sobre primeira aquisição de embarcação e jovem pescador; não encontrei apoio ou procedimento próprio da região. Lidos os avisos MAR2030-2024-4 e 2024-7 do GAL Oeste Costeiro (encerrados em 11/06/2024; não vi tipologia de primeira aquisição de embarcação nem de transmissão). Os restantes resultados foram vistos só como títulos. Os procedimentos nacionais ficam na ficha do país.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pt-instrument-2",
+      "status": "NOT_FOUND",
+      "reason": "Pesquisa a 27/12/2026 (Oeste e Vale do Tejo). Pesquisas com o nome da região e das suas localidades sobre transmissão de licença e direitos de pesca; não encontrei regra ou aconselhamento próprio da região. Lidos os avisos MAR2030-2024-4 e 2024-7 do GAL Oeste Costeiro (encerrados em 11/06/2024; não vi tipologia de primeira aquisição de embarcação nem de transmissão). Os restantes resultados foram vistos só como títulos. Os procedimentos nacionais ficam na ficha do país.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pt-instrument-3",
+      "status": "NOT_FOUND",
+      "reason": "Pesquisa a 27/12/2026 (Oeste e Vale do Tejo). Pesquisas com o nome da região e das suas localidades sobre transmissão de estabelecimento e título aquícola; não encontrei procedimento ou serviço próprio da região. Lidos os avisos MAR2030-2024-4 e 2024-7 do GAL Oeste Costeiro (encerrados em 11/06/2024; não vi tipologia de primeira aquisição de embarcação nem de transmissão). Os restantes resultados foram vistos só como títulos. Os procedimentos nacionais ficam na ficha do país.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pt-instrument-4",
+      "status": "FOUND",
+      "leadId": "pt-oeste-e-vale-do-tejo-for-mar-formacao",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

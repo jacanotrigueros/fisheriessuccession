@@ -4,26 +4,170 @@
   "country": "LT",
   "region": "kazlu-rudos",
   "officialName": "Kazlų Rūdos savivaldybė",
-  "published": "2026-12-22",
-  "summary": "Šios teritorijos šaltiniai dar neskaityti (Kazlų Rūdos savivaldybė). Žiūrėkite Lietuvos šalies informaciją.",
+  "published": "2026-12-27",
+  "summary": "Kazlų Rūdos savivaldybėje galima teikti paraišką Pietvakarių žuvininkystės VVG kvietimui Nr. 16 iki 2027-01-08. Galioja ir šio puslapio nacionaliniai bei Europos ištekliai.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Šioje teritorijoje paieška neatlikta.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Perskaitytas Pietvakarių žuvininkystės VVG kvietimas Nr. 16 ir jo sąlygos. Teisių perleidimo ir perėmimo konsultacijų priemonės šiai teritorijai nedokumentuotos.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://pietvakariu-zrvvg.lt/"
+      }
+    ]
   },
   "metadata": {
     "language": "lt",
     "sourcePolicy": "PUBLIC_SOURCES_ONLY",
     "generatedBy": [
       {
-        "id": "catalogue",
-        "tool": "OTHER",
-        "model": "Territorial catalogue",
-        "promptVersion": "1.0.0"
+        "id": "claude-2026-12",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "2.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "generatorId": "claude-2026-12",
+      "status": "ACTIVE",
+      "operatorType": "NONPROFIT",
+      "id": "kazlu-rudos-pietvakariu-zvvg-bivp-1",
+      "name": "Pietvakarių žuvininkystės VVG parama: kvietimas Nr. 16 (BIVP-1)",
+      "kind": "FINANCIAL_SUPPORT",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Pietvakarių Lietuvos žuvininkystės regiono vietos veiklos grupė",
+      "metaTitle": "Kazlų Rūdos: žuvininkystės parama, kvietimas Nr. 16",
+      "metaDescription": "Parama žuvininkystės verslui (Kazlų Rūdos savivaldybė): Pietvakarių ŽVVG kvietimas Nr. 16, paraiškos iki 2027-01-08.",
+      "whatItOffers": "Dotacija vietos projektams, kurie papildo ar įvairina žuvininkystės veiklą: be kita ko, produktyvioms investicijoms į akvakultūrą ir akvakultūros ūkiams modernizuoti, taip pat naujiems tvenkiniams kasti. Tai nėra vien jauniems žmonėms skirta parama. Naudotų prekių ir nekilnojamojo turto įsigijimo išlaidos nefinansuojamos. Finansuojama iki 50 % tinkamų finansuoti privataus verslo projekto išlaidų; iki 75 % – žuvininkystės verslui plėtoti ar pradėti skirtam projektui, jei pareiškėjas įrodo, kad projektas inovatyvus vietos lygiu; be to, visuomenei turi būti suteikta galimybė susipažinti su projekto veiksmais ir rezultatais.",
+      "whoCanUseIt": "Labai mažos, mažos ir vidutinės įmonės, įregistravusios ir vykdančios žuvininkystės veiklą ŽVVG teritorijoje, ir fiziniai asmenys, ne jaunesni nei 18 metų. Fizinio asmens projektas pagal finansavimo sąlygų aprašą laikomas privataus žuvininkystės verslo projektu, kai paraiškos pateikimo dieną arba projekto įgyvendinimo metu asmuo veikia pagal verslo liudijimą arba individualios veiklos pažymą, leidžiančią užsiimti žuvininkystės verslu. Teritorija apima Alytaus, Kazlų Rūdos, Lazdijų ir Prienų rajono savivaldybes. Projektas įgyvendinamas šioje teritorijoje; juo turi būti sukurta viena darbo vieta ir išsaugota viena darbo vieta. Kitas sąlygas nustato finansavimo sąlygų aprašas; ar pareiškėjas tinka, sprendžiama vertinant paraišką.",
+      "howToAccess": "Vietos projekto paraiška teikiama per ŽŪMIS (https://zumis.lt) pranešimų siuntimo funkcionalumu iki 2027-01-08 17.00 val. Dėl paraiškos pildymo pareiškėjus konsultuoja VVG darbuotojai.",
+      "contactPoints": [
+        {
+          "channel": "EMAIL",
+          "label": "Pietvakarių Lietuvos žuvininkystės regiono vietos veiklos grupė",
+          "value": "plzrvvg@gmail.com",
+          "sourceUrl": "https://pietvakariu-zrvvg.lt/wp-content/uploads/2026/11/Kvietimo-Nr.-16-kvietimas-teikti-vietos-projektus.pdf"
+        },
+        {
+          "channel": "PHONE",
+          "label": "Pietvakarių Lietuvos žuvininkystės regiono vietos veiklos grupė",
+          "value": "+370-615-35793",
+          "sourceUrl": "https://pietvakariu-zrvvg.lt/wp-content/uploads/2026/11/Kvietimo-Nr.-16-kvietimas-teikti-vietos-projektus.pdf"
+        }
+      ],
+      "accessUrl": "https://pietvakariu-zrvvg.lt/",
+      "instrumentType": "GRANT",
+      "purposes": ["INVESTMENT"],
+      "languages": ["lt"],
+      "calls": [
+        {
+          "id": "2026-16",
+          "name": "Kvietimas Nr. 16 (BIVP-1)",
+          "state": "OPEN",
+          "opens": "2026-11-16",
+          "closes": "2027-01-08",
+          "sourceUrl": "https://pietvakariu-zrvvg.lt/wp-content/uploads/2026/11/Kvietimo-Nr.-16-kvietimas-teikti-vietos-projektus.pdf",
+          "consultedOn": "2026-12-27",
+          "amounts": [
+            {
+              "measure": "BUDGET_TOTAL",
+              "label": "Kvietimui skirta paramos suma",
+              "value": 300742.11,
+              "unit": "EUR",
+              "asOf": "2026-11-12",
+              "sourceUrl": "https://pietvakariu-zrvvg.lt/wp-content/uploads/2026/11/Kvietimo-Nr.-16-kvietimas-teikti-vietos-projektus.pdf"
+            },
+            {
+              "measure": "AID_PER_BENEFICIARY_MAX",
+              "label": "Didžiausia parama vienam vietos projektui",
+              "value": 100247.37,
+              "unit": "EUR",
+              "asOf": "2026-11-12",
+              "sourceUrl": "https://pietvakariu-zrvvg.lt/wp-content/uploads/2026/11/Kvietimo-Nr.-16-kvietimas-teikti-vietos-projektus.pdf"
+            }
+          ],
+          "terms": "Paraiškos priimamos nuo 2026-11-16 8.00 val. iki 2027-01-08 17.00 val.",
+          "termsSources": [
+            "https://pietvakariu-zrvvg.lt/wp-content/uploads/2026/11/Kvietimo-Nr.-16-Vietos-projektu-finansavimo-salygu-aprasas.pdf"
+          ]
+        }
+      ],
+      "lastEvidenceDate": "2026-11-16",
+      "sources": [
+        {
+          "url": "https://pietvakariu-zrvvg.lt/",
+          "title": "Pietvakarių Lietuvos žuvininkystės regiono VVG",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Kvietimas Nr. 16 pagal priemonę „Žvejybos ir akvakultūros veiklos įvairinimas“ (BIVP-1) (kvietimo trukmė – 2026 11 16– 2027 01 08).",
+            "Kvietimų trukmė – iki 2027-01-08."
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://pietvakariu-zrvvg.lt/wp-content/uploads/2026/11/Kvietimo-Nr.-16-kvietimas-teikti-vietos-projektus.pdf",
+          "title": "Kvietimas Nr. 16 teikti vietos projektus",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Kvietimui skirta paramos suma - 300 742,11 eurų.",
+            "Didžiausia galima paramos vienam vietos projektui suma – 100 247,37 eurų.",
+            "Nuo 2026 m. lapkričio 16 d., 8.00 val. iki 2027 m. sausio 08 d., 17.00 val.",
+            "https://zumis.lt pranešimų siuntimo funkcionalumu",
+            "VPS vykdytojos darbuotojai konsultuoja pareiškėjus",
+            "Telefonu: +370-615-35793,",
+            "El.paštu: plzrvvg@gmail.com"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://pietvakariu-zrvvg.lt/wp-content/uploads/2026/11/Kvietimo-Nr.-16-Vietos-projektu-finansavimo-salygu-aprasas.pdf",
+          "title": "Kvietimo Nr. 16 vietos projektų finansavimo sąlygų aprašas",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "iki 50 proc. tinkamų finansuoti išlaidų, kai vietos projektas yra privataus",
+            "iki 75 proc. tinkamų finansuoti išlaidų, kai vietos projektas yra skirtas",
+            "kad vietos projektas yra inovatyvus vietos lygiu",
+            "produktyvios investicijos į akvakultūrą; akvakultūros produkcijos ir auginamų rūšių įvairinimas; akvakultūros ūkių modernizavimas;",
+            "Juridiniai asmenys: labai mažos, mažos, vidutinės įmonės, įregistravę ir vykdantys žuvininkystės veiklą ŽVVG teritorijoje.",
+            "Fiziniai asmenys yra ne jaunesni nei 18 metų amžiaus.",
+            "Projektas įgyvendinamas ŽVVG teritorijoje;",
+            "Projektu sukuriama viena darbo vieta ir išsaugota viena darbo vieta.",
+            "Naujų tvenkinių kasimo darbai",
+            "nekilnojamojo turto įsigijimo išlaidos;",
+            "naudotų prekių įsigijimo išlaidos;",
+            "veikiančių pagal verslo liudijimą arba individualios veiklos pažymą, leidžiančią užsiimti žuvininkystės verslu.",
+            "vietos projekto paraiškos pateikimo dieną arba vietos projekto įgyvendinimo metu",
+            "Visuomenei turi būti suteikiama galimybė susipažinti su vietos projekto veiksmais ir rezultatais."
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://pietvakariu-zrvvg.lt/wp-content/uploads/2024/02/PIETVAKARIU-LIETUVOS-ZRVVG-2023-202-M.-VIETOS-PLETROS-STRATEGIJA.pdf",
+          "title": "Pietvakarių Lietuvos ŽRVVG 2023–2029 m. vietos plėtros strategija",
+          "consultedOn": "2026-12-27",
+          "quotes": ["apjungia Alytaus, Kazlų Rūdos, Lazdijų ir Prienų rajono savivaldybes"],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ]
+    }
+  ],
   "news": [],
   "limitations": []
 }
