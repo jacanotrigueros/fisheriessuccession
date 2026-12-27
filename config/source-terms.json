@@ -2820,6 +2820,136 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "gesetze-bayern.de",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "readOn": "2026-12-05",
+      "quote": "Gesetze, Verordnungen, amtliche Erlasse und Bekanntmachungen sowie Entscheidungen und amtlich verfaßte Leitsätze zu Entscheidungen genießen keinen urheberrechtlichen Schutz.",
+      "finding": "The Bavarian law database is cited here only for the wording of German Land fishery laws, which section 5 of the Copyright Act places outside protection; the host's own terms were not read, and nothing else on it is covered by this reading.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "bravors.brandenburg.de",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "readOn": "2026-12-05",
+      "quote": "Gesetze, Verordnungen, amtliche Erlasse und Bekanntmachungen sowie Entscheidungen und amtlich verfaßte Leitsätze zu Entscheidungen genießen keinen urheberrechtlichen Schutz.",
+      "finding": "The Brandenburg law database is cited here only for the wording of German Land fishery laws, which section 5 of the Copyright Act places outside protection; the host's own terms were not read, and nothing else on it is covered by this reading.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "lexaris.de",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "readOn": "2026-12-05",
+      "quote": "Gesetze, Verordnungen, amtliche Erlasse und Bekanntmachungen sowie Entscheidungen und amtlich verfaßte Leitsätze zu Entscheidungen genießen keinen urheberrechtlichen Schutz.",
+      "finding": "The Lexaris law portal is cited here only for the wording of German Land fishery laws, which section 5 of the Copyright Act places outside protection; the host's own terms were not read, and nothing else on it is covered by this reading.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "rp-kassel.hessen.de",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "readOn": "2026-12-05",
+      "quote": "Gesetze, Verordnungen, amtliche Erlasse und Bekanntmachungen sowie Entscheidungen und amtlich verfaßte Leitsätze zu Entscheidungen genießen keinen urheberrechtlichen Schutz.",
+      "finding": "The Kassel regional council is cited here only for the wording of German Land fishery laws, which section 5 of the Copyright Act places outside protection; the host's own terms were not read, and nothing else on it is covered by this reading.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "lallf.de",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "readOn": "2026-12-05",
+      "quote": "Gesetze, Verordnungen, amtliche Erlasse und Bekanntmachungen sowie Entscheidungen und amtlich verfaßte Leitsätze zu Entscheidungen genießen keinen urheberrechtlichen Schutz.",
+      "finding": "The Mecklenburg-Vorpommern fisheries office is cited here only for the wording of German Land fishery laws, which section 5 of the Copyright Act places outside protection; the host's own terms were not read, and nothing else on it is covered by this reading.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "faolex.fao.org",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "readOn": "2026-12-05",
+      "quote": "Gesetze, Verordnungen, amtliche Erlasse und Bekanntmachungen sowie Entscheidungen und amtlich verfaßte Leitsätze zu Entscheidungen genießen keinen urheberrechtlichen Schutz.",
+      "finding": "The FAOLEX database of FAO is cited here only for the wording of German Land fishery laws, which section 5 of the Copyright Act places outside protection; the host's own terms were not read, and nothing else on it is covered by this reading.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "rp.baden-wuerttemberg.de",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://rp.baden-wuerttemberg.de/themen/impressum/",
+      "readOn": "2026-12-27",
+      "finding": "The imprint of the regional councils carries liability notices only and reserves nothing about quoting or linking.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      },
+      "quote": "Die Informationen, die Sie auf dieser Website vorfinden, wurden nach bestem Wissen und Gewissen sorgfältig zusammengestellt und geprüft."
+    },
+    {
+      "host": "lksh.de",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.lksh.de/impressum",
+      "readOn": "2026-12-27",
+      "finding": "The imprint of the Schleswig-Holstein chamber of agriculture carries liability and image credits only and reserves nothing about quoting or linking.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      },
+      "quote": "Die Landwirtschaftskammer Schleswig-Holstein übernimmt keinerlei Verantwortung oder Haftung für die Angaben auf dieser Webseite."
+    },
+    {
+      "host": "foerderung.landwirtschaft-bw.de",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://foerderung.landwirtschaft-bw.de/,Lde/Startseite/impressum",
+      "readOn": "2026-12-27",
+      "quote": "Die Seiten dürfen ausschließlich zum privaten Gebrauch ohne jegliche Änderung vervielfältigt werden. Eine Verbreitung von Kopien oder Auszügen ist nur mit schriftlicher Genehmigung zulässig.",
+      "finding": "The Baden-Württemberg agriculture service allows copies for private use only, so no record may quote it.",
+      "uses": {
+        "quote": "NOT_PERMITTED",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "stmelf.bayern.de",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://www.stmelf.bayern.de/service/impressum",
+      "readOn": "2026-12-27",
+      "quote": "Eine Vervielfältigung oder Verwendung urheberrechtlich geschützten Materials dieser Seiten oder Teilen davon in anderen elektronischen oder gedruckten Publikationen und deren Veröffentlichung ist nur mit unserer Einwilligung gestattet.",
+      "finding": "The Bavarian ministry requires consent to publish its protected material; laws and official works are outside protection.",
+      "uses": {
+        "quote": "NOT_PERMITTED",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
