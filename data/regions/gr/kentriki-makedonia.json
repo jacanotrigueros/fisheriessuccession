@@ -4,12 +4,17 @@
   "country": "GR",
   "region": "kentriki-makedonia",
   "officialName": "Κεντρική Μακεδονία",
-  "published": "2026-12-05",
-  "summary": "Για την επαγγελματική αλιεία και την υδατοκαλλιέργεια στην Κεντρική Μακεδονία ισχύουν οι εθνικές καταχωρίσεις και οι καταχωρίσεις της ΕΕ που εμφανίζονται εδώ. Δεν έχουν ακόμη τεκμηριωθεί καταχωρίσεις της ίδιας της περιφέρειας.",
+  "published": "2026-12-27",
+  "summary": "Η Περιφέρεια Κεντρικής Μακεδονίας έχει αναρτήσει έντυπο αίτησης για μεταβίβαση άδειας θαλάσσιας αλιείας. Η σημερινή του ισχύς δεν επιβεβαιώθηκε.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Ο έλεγχος των πηγών της περιφέρειας για αυτόν τον κατάλογο δεν έχει ακόμη ολοκληρωθεί.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Για την περιφέρεια διαβάστηκε το έντυπο μεταβίβασης άδειας· οι υπόλοιπες πηγές δεν έχουν ελεγχθεί πλήρως.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.pkm.gov.gr/wp-content/uploads/2023/06/%CE%91%CE%AF%CF%84%CE%B7%CF%83%CE%B7-%CE%B3%CE%B9%CE%B1-%CE%BC%CE%B5%CF%84%CE%B1%CE%B2%CE%AF%CE%B2%CE%B1%CF%83%CE%B7-%CE%AC%CE%B4%CE%B5%CE%B9%CE%B1%CF%82-%CE%B8%CE%B1%CE%BB%CE%AC%CF%83%CF%83%CE%B9%CE%B1%CF%82-%CE%B1%CE%BB%CE%B9%CE%B5%CE%AF%CE%B1%CF%82.pdf"
+      }
+    ]
   },
   "metadata": {
     "language": "el",
@@ -20,10 +25,57 @@
         "tool": "OTHER",
         "model": "Territorial catalogue",
         "promptVersion": "1.0.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27b",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "2.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "id": "kentriki-makedonia-aitisi-metavivasis-adeias-alieias",
+      "name": "Αίτηση μεταβίβασης άδειας θαλάσσιας αλιείας σκάφους (Περιφέρεια Κεντρικής Μακεδονίας)",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "UNKNOWN",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Περιφέρεια Κεντρικής Μακεδονίας",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Έντυπο αίτησης για την έγκριση μεταβίβασης ποσοστού της άδειας αλιείας επαγγελματικού σκάφους, με κατάλογο συνημμένων δικαιολογητικών.",
+      "whoCanUseIt": "Όποιος ζητά να μεταβιβαστεί στο όνομά του η άδεια. Ο κατάλογος δικαιολογητικών περιλαμβάνει την ατομική επαγγελματική άδεια του αγοραστή.",
+      "howToAccess": "Το έντυπο απευθύνεται στο Τμήμα Αλιείας της Διεύθυνσης Αγροτικής Οικονομίας και Κτηνιατρικής της Περιφερειακής Ενότητας.",
+      "accessUrl": "https://www.pkm.gov.gr/wp-content/uploads/2023/06/%CE%91%CE%AF%CF%84%CE%B7%CF%83%CE%B7-%CE%B3%CE%B9%CE%B1-%CE%BC%CE%B5%CF%84%CE%B1%CE%B2%CE%AF%CE%B2%CE%B1%CF%83%CE%B7-%CE%AC%CE%B4%CE%B5%CE%B9%CE%B1%CF%82-%CE%B8%CE%B1%CE%BB%CE%AC%CF%83%CF%83%CE%B9%CE%B1%CF%82-%CE%B1%CE%BB%CE%B9%CE%B5%CE%AF%CE%B1%CF%82.pdf",
+      "languages": ["el"],
+      "calls": [],
+      "targetProfiles": ["SUCCESSOR", "NEW_ENTRANT"],
+      "notes": "Το έντυπο δεν φέρει ημερομηνία έκδοσης και δεν δείχνει αν ισχύει σήμερα. Η κατοχή του δεν σημαίνει ότι η μεταβίβαση θα εγκριθεί. Ρωτήστε το Τμήμα Αλιείας.",
+      "sources": [
+        {
+          "url": "https://www.pkm.gov.gr/wp-content/uploads/2023/06/%CE%91%CE%AF%CF%84%CE%B7%CF%83%CE%B7-%CE%B3%CE%B9%CE%B1-%CE%BC%CE%B5%CF%84%CE%B1%CE%B2%CE%AF%CE%B2%CE%B1%CF%83%CE%B7-%CE%AC%CE%B4%CE%B5%CE%B9%CE%B1%CF%82-%CE%B8%CE%B1%CE%BB%CE%AC%CF%83%CF%83%CE%B9%CE%B1%CF%82-%CE%B1%CE%BB%CE%B9%CE%B5%CE%AF%CE%B1%CF%82.pdf",
+          "title": "Αίτηση: Μεταβίβαση άδειας θαλάσσιας αλιείας επαγγελματικού αλιευτικού σκάφους - pkm.gov.gr",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Μεταβίβαση άδειας θαλάσσιας αλιείας",
+            "Διεύθυνση Αγροτικής Οικονομίας & Κτηνιατρικής",
+            "Τμήμα Αλιείας",
+            "Βεβαίωση Αλιευτικού Συλλόγου",
+            "Ατομικής Επαγγελματικής Άδειας του αγοραστή",
+            "Ιδιωτικό Συμφωνητικό αγοραπωλησίας"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ],
+      "generatorId": "claude-regions-2026-12-27b"
+    }
+  ],
   "news": [],
   "limitations": []
 }
