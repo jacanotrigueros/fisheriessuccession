@@ -6,7 +6,7 @@
     "region": "emilia-romagna"
   },
   "language": "it",
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-27",
   "context": [
     "La ricerca su Emilia-Romagna non stabilisce ancora quali uffici abbiano competenza nella pesca professionale e nell'acquacoltura.",
     "Il territorio è un riferimento geografico; i diritti di pesca e le concessioni vanno verificati nella fonte originale."
@@ -77,6 +77,25 @@
       "date": "2026-12-26",
       "by": "RESEARCHER",
       "summary": "Avviso 2025 letto nel BUR regionale: importi e requisiti aggiunti."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Strumenti attesi controllati con ricerche mirate sulla regione; quelli per cui è emerso qualcosa restano senza risposta e sono segnalati a parte."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "it-vessel-transfer",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026. Cercati «cambio armatore licenza di pesca», «subentro voltura»: nei risultati (bur ed agricoltura.regione.emilia-romagna.it) sono emersi trasferimenti di concessioni per acquacoltura, ma nessuna procedura regionale per il cambio di titolare di un peschereccio o di una licenza di pesca marittima.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-entry-guidance",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026. Cercati corsi per pescatori professionali e nuovi operatori (anche GALPA Costa dell'Emilia-Romagna): visti solo risultati di ricerca; il prospetto GALPA aperto non era leggibile. Nessun corso o servizio di ingresso identificato.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

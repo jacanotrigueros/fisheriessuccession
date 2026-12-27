@@ -6,7 +6,7 @@
     "region": "calabria"
   },
   "language": "it",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": [
     "La ricerca su Calabria non stabilisce ancora quali uffici abbiano competenza nella pesca professionale e nell'acquacoltura.",
     "Il territorio è un riferimento geografico; i diritti di pesca e le concessioni vanno verificati nella fonte originale."
@@ -57,6 +57,31 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "Nessuna risorsa di questo territorio ammessa nella ricerca del 5 dicembre."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Ricerca su primo peschereccio, subentro e formazione; il bando giovani pescatori 2026 è segnalato come candidato e non è stato risposto."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "it-vessel-transfer",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026: «Calabria subentro voltura concessione acquacoltura licenza pesca professionale trasferimento Regione Calabria». I risultati mostravano proposte e testi di legge del Consiglio regionale e decreti della Regione Calabria, identificati solo da numero o titolo e non aperti; nessuna procedura di cambio titolare della licenza di pesca riconoscibile.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-aquaculture-succession",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026: «Calabria subentro voltura concessione acquacoltura licenza pesca professionale trasferimento Regione Calabria». Visti soltanto atti e proposte di legge regionali non aperti; dai titoli nessuna regola calabrese su subentro o voltura di impianti di acquacoltura o concessioni.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-entry-guidance",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026: «Calabria corso formazione pescatori professionali acquacoltura consulenza giovani Regione Calabria». I risultati mostravano bandi FEAMP della misura 5.69 e altre misure, avvisi di apprendistato e decreti non aperti; dai titoli nessun corso o consulenza calabrese per entrare nella pesca professionale o nell'acquacoltura.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }
