@@ -2526,6 +2526,19 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "martec.dk",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://martec.dk/uddannelser/fiskeskipper-af-3-grad/",
+      "readOn": "2026-12-26",
+      "finding": "The course pages and footer carry a copyright line and no restriction on quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the school, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
