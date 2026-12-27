@@ -38,6 +38,17 @@
       "status": "TO_CHECK",
       "reason": "Lien officiel fourni par FranceAgriMer; ouverture directe refusée (403). Vérifier la mesure de première acquisition et la procédure régionale, ainsi que les droits.",
       "foundBy": "fr-hauts-de-france-entry"
+    },
+    {
+      "id": "fr-hauts-de-france-formation-maritime",
+      "name": "Formations maritimes (rentrée 2026)",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/01092026_DP.Rentree_classe_maritimes_2026.pdf",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Le document du ministère lu au navigateur situe un lycée professionnel maritime à Boulogne/Le Portel.",
+      "foundBy": "fr-hauts-de-france-entry",
+      "checkedOn": "2026-12-27",
+      "resourceId": "fr-lycees-professionnels-maritimes"
     }
   ],
   "log": [
@@ -60,6 +71,11 @@
       "date": "2026-12-27",
       "by": "CLAUDE (Claude Code)",
       "summary": "Hauts-de-France : recherches propres à la région effectuées le 27.12.2026 ; réponses aux dispositifs attendus consignées."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Formation : répondu avec les établissements de formation maritime cités par le ministère pour la rentrée 2026."
     }
   ],
   "instrumentChecks": [
@@ -79,6 +95,12 @@
       "expectedId": "fr-instrument-3",
       "status": "NOT_FOUND",
       "reason": "Recherche du 27.12.2026 : « aquaculture conchyliculture reprise concession Hauts-de-France ». Apparus : des documents sur le schéma régional aquacole (SRDAM) et la planification maritime, non lus ; aucune procédure ou aide régionale de reprise d'une exploitation n'a été identifiée.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-4",
+      "status": "FOUND",
+      "leadId": "fr-hauts-de-france-formation-maritime",
       "checkedOn": "2026-12-27"
     }
   ]

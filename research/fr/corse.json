@@ -37,6 +37,17 @@
       "foundBy": "fr-corse-entry",
       "checkedOn": "2026-12-14",
       "resourceId": "corse-feampa-installation-pecheurs"
+    },
+    {
+      "id": "fr-corse-formation-maritime",
+      "name": "Formations maritimes (rentrée 2026)",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/01092026_DP.Rentree_classe_maritimes_2026.pdf",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Le document du ministère lu au navigateur situe un lycée professionnel maritime à Bastia.",
+      "foundBy": "fr-corse-entry",
+      "checkedOn": "2026-12-27",
+      "resourceId": "fr-lycees-professionnels-maritimes"
     }
   ],
   "log": [
@@ -79,6 +90,11 @@
       "date": "2026-12-27",
       "by": "CLAUDE (Claude Code)",
       "summary": "Première acquisition : répondu avec la fiche déjà publiée de l'OEC."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Formation : répondu avec les établissements de formation maritime cités par le ministère pour la rentrée 2026."
     }
   ],
   "instrumentChecks": [
@@ -98,6 +114,12 @@
       "expectedId": "fr-instrument-3",
       "status": "NOT_FOUND",
       "reason": "Recherche du 27.12.2026 : « Corse aquaculture conchyliculture concession cultures marines reprise installation aide étang de Diana OEC ». Apparus : le schéma régional de développement aquacole (SRDAM), des bilans de la DIRM et des articles ; aucune procédure ou aide de reprise d'une exploitation n'a été identifiée. Seuls les résultats de recherche ont été examinés.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-4",
+      "status": "FOUND",
+      "leadId": "fr-corse-formation-maritime",
       "checkedOn": "2026-12-27"
     }
   ]

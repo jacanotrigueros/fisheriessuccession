@@ -36,6 +36,17 @@
       "status": "TO_CHECK",
       "reason": "Piste d'autorité compétente; ouverture directe échouée (502). Vérifier la répartition des compétences et les mesures de première installation sans supposer une aide ouverte.",
       "foundBy": "fr-mayotte-entry"
+    },
+    {
+      "id": "fr-mayotte-formation-maritime",
+      "name": "Formations maritimes (rentrée 2026)",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/01092026_DP.Rentree_classe_maritimes_2026.pdf",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Le document du ministère lu au navigateur cite des formations maritimes professionnelles à Mayotte.",
+      "foundBy": "fr-mayotte-entry",
+      "checkedOn": "2026-12-27",
+      "resourceId": "fr-lycees-professionnels-maritimes"
     }
   ],
   "log": [
@@ -58,6 +69,11 @@
       "date": "2026-12-27",
       "by": "CLAUDE (Claude Code)",
       "summary": "Recherche régionale du 27.12.2026 ; les pistes trouvées pour les autres instruments restent à vérifier et ne sont pas marquées absentes."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Formation : répondu avec les établissements de formation maritime cités par le ministère pour la rentrée 2026."
     }
   ],
   "instrumentChecks": [
@@ -77,6 +93,12 @@
       "expectedId": "fr-instrument-3",
       "status": "NOT_FOUND",
       "reason": "Recherche du 27.12.2026 : « Mayotte aquaculture concession autorisation reprise exploitation ». Résultats vus par leur titre seulement (avis environnementaux, rapport DEALM, article sur un projet Aqua-Mater), non lus. Aucune procédure de reprise aquacole identifiée.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-4",
+      "status": "FOUND",
+      "leadId": "fr-mayotte-formation-maritime",
       "checkedOn": "2026-12-27"
     }
   ]
