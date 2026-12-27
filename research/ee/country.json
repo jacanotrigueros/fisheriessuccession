@@ -5,7 +5,7 @@
     "country": "EE"
   },
   "language": "et",
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-27",
   "context": [
     "Hoia lahus kalalaeva omanik, registrisse kandmise õigus, püügiluba ja ajalooline püügiõigus.",
     "Vesiviljelusel on oma load; veeluba annab Keskkonnaamet, tegevusloa Põllumajandus- ja Toiduamet."
@@ -100,6 +100,17 @@
       "foundBy": "ee-inland",
       "checkedOn": "2026-12-26",
       "resourceId": "ee-rannakaluri-kutse"
+    },
+    {
+      "id": "ee-lead-vesiviljelus-taastuvenergia",
+      "name": "Vesiviljeluse investeeringutoetus (taastuvenergia) 2025",
+      "url": "https://www.pria.ee/toetused/vesiviljeluse-investeeringutoetus-taastuvenergia",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "reason": "Leht loetud brauseris; taaskasutamise piirangut ei leitud.",
+      "foundBy": "ee-vessel",
+      "checkedOn": "2026-12-27",
+      "resourceId": "ee-vesiviljeluse-investeeringutoetus-taastuvenergia"
     }
   ],
   "expectedInstruments": [
@@ -148,6 +159,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Koolitushaku tulemus: rannakaluri kutse ja selle eeltingimused lisati kutseandja lehtede põhjal."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE",
+      "summary": "Lisatud PRIA vesiviljeluse taastuvenergia toetus koos suletud taotlusvooruga."
     }
   ]
 }

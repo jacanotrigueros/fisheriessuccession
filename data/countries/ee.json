@@ -3,7 +3,7 @@
   "schemaId": "country-snapshot",
   "country": "EE",
   "officialName": "Eesti",
-  "published": "2026-12-26",
+  "published": "2026-12-27",
   "summary": "Siit leiad ametlikest allikatest pärinevat teavet ajaloolise püügiõiguse võõrandamise, kalalaevade registri, kutselise kalapüügi lubade ja vesiviljeluse tegevusloa kohta.",
   "coverage": {
     "status": "PARTIAL",
@@ -32,6 +32,10 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://kalurikutse.ee/materjalid/taotlemise-eeltingimused/"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.pria.ee/toetused/vesiviljeluse-investeeringutoetus-taastuvenergia"
       }
     ]
   },
@@ -51,6 +55,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
       }
     ]
@@ -239,6 +250,60 @@
       "notes": "Rannakaluri kutse ei asenda kaluri kalapüügiluba. Ajaloolise püügiõiguse võõrandamine on eraldi toiming.",
       "metaTitle": "Rannakaluri kutse ja koolitus Eestis",
       "metaDescription": "Rannakaluri kutse eeltingimused: varasem rannapüügi kogemus kutselise kaluri kõrval ja vähemalt 18 aasta vanus."
+    },
+    {
+      "generatorId": "claude-regions-2026-12-27",
+      "id": "ee-vesiviljeluse-investeeringutoetus-taastuvenergia",
+      "name": "Vesiviljeluse investeeringutoetus (taastuvenergia) 2025",
+      "metaTitle": "Vesiviljeluse investeeringutoetus (taastuvenergia)",
+      "metaDescription": "PRIA toetus vesiviljeluse taastuvenergia investeeringuteks, EMKVF-i rahaga. Taotluste vastuvõtt lõppes 12. mail 2026.",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Põllumajanduse Registrite ja Informatsiooni Amet (PRIA)",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Toetus taastuva energiaallika kasutuselevõtu investeeringuteks vesiviljeluses; ühikuhinnaga toetatakse päikeseenergia tootmisseadmega seotud kulusid.",
+      "howToAccess": "Taotluste vastuvõtt lõppes 12. mail 2026. Uue vooru kohta vaadake PRIA lehte.",
+      "accessUrl": "https://www.pria.ee/toetused/vesiviljeluse-investeeringutoetus-taastuvenergia",
+      "languages": ["et"],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "Euroopa Merendus- , Kalandus- ja Vesiviljelusfondist",
+          "sourceUrl": "https://www.pria.ee/toetused/vesiviljeluse-investeeringutoetus-taastuvenergia"
+        }
+      ],
+      "calls": [
+        {
+          "id": "2025",
+          "name": "Taotlusvoor 2025",
+          "state": "CLOSED",
+          "opens": "2025-05-07",
+          "closes": "2026-05-12",
+          "sourceUrl": "https://www.pria.ee/toetused/vesiviljeluse-investeeringutoetus-taastuvenergia",
+          "consultedOn": "2026-12-27"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.pria.ee/toetused/vesiviljeluse-investeeringutoetus-taastuvenergia",
+          "title": "Vesiviljeluse investeeringutoetus (taastuvenergia) 2025, PRIA",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Toetuse eesmärk on toetada investeeringuid taastuva energiaallika kasutuselevõtuks.",
+            "Ühikuhinnaga toetatakse päikeseenergia tootmisseadme kasutuselevõtmisega seotud kulusid.",
+            "mida rahastatakse 70% ulatuses Euroopa Merendus- , Kalandus- ja Vesiviljelusfondist",
+            "Toetustaotlusi saab esitada alates 7. maist 2025.",
+            "Taotluste vastuvõtt lõppes 12. mail 2026.",
+            "füüsilisest isikust ettevõtja või äriühing, kelle põhitegevusala on vesiviljelustoodete tootmine",
+            "kalandusturu korraldamise seaduse § 12 alusel tunnustatud vesiviljelussektori tootjaorganisatsioon",
+            "äriühingust taotleja on mikro-, väikese või keskmise suurusega ettevõtja"
+          ]
+        }
+      ],
+      "whoCanUseIt": "Toetust sai taotleda füüsilisest isikust ettevõtja või äriühing, kelle põhitegevusala on vesiviljelustoodete tootmine, samuti kalandusturu korraldamise seaduse § 12 alusel tunnustatud vesiviljelussektori tootjaorganisatsioon. Äriühingust taotleja pidi olema mikro-, väike- või keskmise suurusega ettevõtja."
     }
   ],
   "news": [],

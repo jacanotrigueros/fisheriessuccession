@@ -2721,6 +2721,57 @@
         "link": "PERMITTED",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "transport.gov.mt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.transport.gov.mt/disclaimer-2866",
+      "readOn": "2026-12-27",
+      "finding": "The disclaimer covers accuracy and liability; it states no reuse condition and reserves no use. The footer carries a © year only.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "var.gouv.fr",
+      "ground": "TERMS",
+      "termsUrl": "https://www.var.gouv.fr/",
+      "readOn": "2026-12-27",
+      "quote": "Sauf mention contraire, tous les contenus de ce site sont sous licence etalab-2.0",
+      "finding": "The footer of the prefecture's site places its content under the Licence Ouverte (etalab-2.0) unless stated otherwise.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "dirm.mediterranee.developpement-durable.gouv.fr",
+      "ground": "TERMS",
+      "termsUrl": "https://www.dirm.mediterranee.developpement-durable.gouv.fr/",
+      "readOn": "2026-12-27",
+      "quote": "Sauf mention contraire, tous les contenus de ce site sont sous licence etalab-2.0",
+      "finding": "The footer of the directorate's site places its content under the Licence Ouverte (etalab-2.0) unless stated otherwise.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "pria.ee",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.pria.ee/toetused/vesiviljeluse-investeeringutoetus-taastuvenergia",
+      "readOn": "2026-12-27",
+      "finding": "The grant page and its footer were read; no terms page and no reservation of reuse were found.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
