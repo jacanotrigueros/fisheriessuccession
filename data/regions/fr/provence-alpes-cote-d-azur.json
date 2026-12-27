@@ -4,12 +4,21 @@
   "country": "FR",
   "region": "provence-alpes-cote-d-azur",
   "officialName": "Provence-Alpes-Côte d’Azur",
-  "published": "2026-12-05",
-  "summary": "Cette édition ne documente pas de démarche locale de pêche professionnelle ou d’aquaculture en Provence-Alpes-Côte d’Azur. Consultez les ressources nationales et européennes présentées sur cette page.",
+  "published": "2026-12-27",
+  "summary": "Cette édition documente le transfert d’éligibilité à une autorisation de pêche en Méditerranée et la substitution dans une autorisation de cultures marines dans le Var.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Cette édition ne présente aucune fiche validée pour les démarches propres à cette région.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Les fiches portent sur les autorisations européennes de pêche en Méditerranée et sur les cultures marines dans le Var. Les autres départements et l’aide au premier navire ne sont pas documentés.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.var.gouv.fr/contenu/telechargement/6268/75801/file/dossier_demandes_v7.pdf"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.dirm.mediterranee.developpement-durable.gouv.fr/les-autorisations-europeennes-de-peche-a-e-p-a1633.html"
+      }
+    ]
   },
   "metadata": {
     "language": "fr",
@@ -20,10 +29,83 @@
         "tool": "OTHER",
         "model": "Territorial catalogue",
         "promptVersion": "1.0.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "1.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "generatorId": "claude-regions-2026-12-27",
+      "id": "fr-var-substitution-concession-cultures-marines",
+      "name": "Var : substitution dans une autorisation d’exploitation de cultures marines",
+      "metaTitle": "Var : reprise d’une concession de cultures marines",
+      "metaDescription": "Le dossier de la préfecture du Var liste les pièces d’une substitution, dont le projet de contrat entre le concessionnaire et le repreneur.",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Préfecture du Var, direction départementale des territoires et de la mer",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Le dossier de demande d’autorisation d’exploitation de cultures marines prévoit le cas d’une substitution, par laquelle un tiers reprend la place du concessionnaire. Il demande notamment un document de capacité professionnelle, un engagement d’activité personnelle à titre principal et un projet de contrat entre les deux parties.",
+      "whoCanUseIt": "Le dossier vise le tiers qui souhaite bénéficier de la substitution, dans le département du Var. Il ne dit pas qu’une demande est acceptée.",
+      "howToAccess": "Remplir l’imprimé du dossier, joindre les pièces indiquées et s’adresser à la direction départementale des territoires et de la mer du Var.",
+      "accessUrl": "https://www.var.gouv.fr/contenu/telechargement/6268/75801/file/dossier_demandes_v7.pdf",
+      "languages": ["fr"],
+      "sources": [
+        {
+          "url": "https://www.var.gouv.fr/contenu/telechargement/6268/75801/file/dossier_demandes_v7.pdf",
+          "title": "Demande d’autorisation d’exploitation de cultures marines, préfecture du Var",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Pour toute demande d’autorisation d’exploitation de cultures marines, le dossier doit impérativement comporter les pièces mentionnées ci-après.",
+            "Cas d’une substitution (art. R923-32 et suivants)",
+            "Document attestant de la capacité professionnelle du demandeur",
+            "Engagement d’activité personnelle à titre principal",
+            "Projet de contrat entre le concessionnaire et le tiers souhaitant bénéficier de la substitution"
+          ]
+        }
+      ]
+    },
+    {
+      "generatorId": "claude-regions-2026-12-27",
+      "id": "fr-med-transfert-eligibilite-aep",
+      "name": "Méditerranée : demande de transfert d’éligibilité à une autorisation européenne de pêche",
+      "metaTitle": "Méditerranée : transfert d’éligibilité (AEP)",
+      "metaDescription": "La DIRM Méditerranée décrit le dossier d’une autorisation européenne de pêche, dont la demande de transfert d’éligibilité.",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Direction interrégionale de la mer Méditerranée",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "La page sur les autorisations européennes de pêche en Méditerranée liste les pièces du dossier, dont la demande de transfert d’éligibilité et le protocole de suivi des antériorités, et renvoie aux formulaires.",
+      "whoCanUseIt": "L’armateur d’un navire de pêche en Méditerranée. Une demande de transfert ne garantit pas qu’une autorisation soit transmise lors d’une reprise.",
+      "howToAccess": "Déposer la demande auprès de la direction de la mer et du littoral du port d’immatriculation du navire, avec le visa du CRPMEM ou de l’organisation de producteurs à laquelle l’armateur a déclaré adhérer.",
+      "accessUrl": "https://www.dirm.mediterranee.developpement-durable.gouv.fr/les-autorisations-europeennes-de-peche-a-e-p-a1633.html",
+      "languages": ["fr"],
+      "sources": [
+        {
+          "url": "https://www.dirm.mediterranee.developpement-durable.gouv.fr/les-autorisations-europeennes-de-peche-a-e-p-a1633.html",
+          "title": "Les Autorisations Européennes de Pêche (A.E.P), DIRM Méditerranée",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Les demandes d’AEP doivent être déposées par l’armateur auprès de la Direction de la Mer et du Littoral (D.M.L) du port d’immatriculation du navire.",
+            "la demande de transfert d’éligibilité",
+            "le protocole de suivi des antériorités du droit de pêche",
+            "Les demandes doivent être visées par le CRPMEM ou l’OP à laquelle l’armateur a déclaré adhérer."
+          ]
+        }
+      ]
+    }
+  ],
   "news": [],
   "limitations": [],
   "metaTitle": "Provence-Alpes-Côte d’Azur : pêche et aquaculture"
