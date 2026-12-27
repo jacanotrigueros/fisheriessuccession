@@ -46,11 +46,11 @@
         "level": "REGIONAL"
       },
       "operator": "IPTL - Instituto Profissional de Transportes e Logística da Madeira",
-      "operatorType": "UNKNOWN",
-      "whatItOffers": "Curso de Pescador, com 200 horas, e curso de Marinheiro Pescador, com 400 horas, ambos com módulos de segurança e de pesca. Segundo o IPTL, concluir um deles com aproveitamento dá direito a requerer a cédula de inscrição marítima.",
+      "operatorType": "PRIVATE",
+      "whatItOffers": "O curso de Pescador (200 horas) prepara para a captura, o manuseamento e o acondicionamento do pescado e para a manutenção de embarcações e artes de pesca. O curso de Marinheiro Pescador (400 horas) abrange também o serviço de convés e de quartos de navegação. Ambos incluem formação em segurança marítima. Segundo o IPTL, a conclusão com aproveitamento permite requerer a emissão da cédula de inscrição marítima.",
       "whoCanUseIt": "O IPTL indica, para os dois cursos, a escolaridade mínima correspondente à data de nascimento e idade superior a 16 anos, com autorização do pai, da mãe ou do tutor, além de certificado de aptidão física e psíquica para a profissão marítima. Entre as vias nacionais de acesso à categoria de marinheiro estão a idade mínima de 18 anos e um curso homologado de formação inicial ao nível de apoio para a marinhagem ou de nível 4 ou 5 para a marinhagem ao nível de apoio. O marinheiro praticante também pode aceder à categoria de marinheiro se, após obter aquela categoria, cumprir pelo menos 6 meses de embarque e possuir um curso de formação inicial ao nível de apoio para a marinhagem. Para marinheiro praticante, a norma prevê a idade superior a 16 anos e um curso de preparação ao nível de apoio para a marinhagem. Outra via exige certificado de segurança básica e pelo menos 6 meses de embarque como não marítimo em embarcações de pesca. Confirme com o IPTL e a DGRM a que categoria dá acesso cada curso.",
-      "howToAccess": "Preencha a pré-inscrição na página do curso e peça datas, preço e local. As páginas consultadas não indicam datas de início nem valores.",
-      "accessUrl": "https://iptl.pt/formacao_maritima/marinheiro-pescador/",
+      "howToAccess": "Na página de formação inicial do IPTL, escolha «Pescador» ou «Marinheiro Pescador» e preencha o formulário de pré-inscrição do respetivo curso. Confirme com o instituto as datas, o local e as condições de inscrição. As páginas consultadas não indicam datas de início.",
+      "accessUrl": "https://iptl.pt/formacao-maritima/category/formacao-inicial/",
       "sources": [
         {
           "url": "https://iptl.pt/formacao_maritima/marinheiro-pescador/",
@@ -60,9 +60,10 @@
             "Maior de 16 anos (e mediante apresentação de documento comprovativo de autorização dos pai, mãe ou do tutor);",
             "Escolaridade miníma à data de nascimento",
             "Certificado comprovativo de aptidão física e psíquica para o exercício da profissão marítima.",
-            "A conclusão com aproveitamento do Curso de Marinheiro Pescador confere o direito a requerer",
             "Carga Total: 400 H",
-            "Pré-Inscrição"
+            "Pré-Inscrição",
+            "O marinheiro-pescador pode exercer as funções inerentes ao serviço de convés, designadamente o de quartos",
+            "A conclusão com aproveitamento do Curso de Marinheiro Pescador confere o direito a requerer, junto dos orgãos competentes a emissão da cédula de inscrição marítima."
           ]
         },
         {
@@ -71,8 +72,9 @@
           "consultedOn": "2026-12-26",
           "quotes": [
             "Maior de 16 anos",
-            "A conclusão com aproveitamento do Curso de Pescador confere o direito a requerer",
-            "Carga Total: 200 H"
+            "Carga Total: 200 H",
+            "O pescador pode exercer as funções inerentes à captura, à manipulação, à estiva e ao acondicionamento do pescado",
+            "A conclusão com aproveitamento do Curso de Pescador confere o direito a requerer, junto dos orgãos competentes a emissão da cédula de inscrição marítima."
           ]
         },
         {
@@ -92,6 +94,18 @@
             "devendo o marítimo detentor desta categoria promover a sua qualificação a uma das categorias de marinheiro ou marinheiro maquinista.",
             "O limite estabelecido no número anterior é de 5 anos para o marítimo detentor da categoria de marinheiro praticante que exerça, exclusivamente, funções a bordo de embarcações de pesca."
           ]
+        },
+        {
+          "url": "https://iptl.pt/formacao-maritima/category/formacao-inicial/",
+          "title": "Formação inicial - IPTL",
+          "consultedOn": "2026-12-26",
+          "quotes": ["Marinheiro Pescador", "Formação inicial"]
+        },
+        {
+          "url": "https://iptl.pt/sobre-o-iptl/",
+          "title": "Sobre o IPTL",
+          "consultedOn": "2026-12-26",
+          "quotes": ["instituição de natureza privada, prosseguindo fins de interesse público"]
         }
       ],
       "notes": "A categoria de marinheiro praticante tem uma duração máxima de 3 anos, ou de 5 anos para quem exerça funções exclusivamente a bordo de embarcações de pesca. No fim do prazo aplicável, o Documento Único de Marítimo (DMar) é automaticamente cancelado. O marítimo deve promover a sua qualificação como marinheiro ou marinheiro maquinista. A cédula de inscrição marítima e o curso não são uma licença de pesca nem uma quota.",
