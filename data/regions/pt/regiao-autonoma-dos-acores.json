@@ -4,12 +4,17 @@
   "country": "PT",
   "region": "regiao-autonoma-dos-acores",
   "officialName": "Região Autónoma dos Açores",
-  "published": "2026-12-05",
-  "summary": "Este diretório não documenta recursos próprios de pesca profissional ou aquicultura na Região Autónoma dos Açores. Consulte os recursos nacionais e europeus nesta página.",
+  "published": "2026-12-26",
+  "summary": "Este diretório documenta um curso de Marinheiro nos Açores. Outros recursos regionais de pesca profissional ou aquicultura não estão documentados.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Este diretório não concluiu a investigação de recursos próprios da região.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Em 26 de dezembro de 2026 foi acrescentado o curso de Marinheiro da Escola do Mar dos Açores. A investigação dos restantes recursos próprios da região não está concluída.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://formacao.emazores.pt/informacaocurso.aspx?id=28"
+      }
+    ]
   },
   "metadata": {
     "language": "pt",
@@ -20,10 +25,81 @@
         "tool": "OTHER",
         "model": "Territorial catalogue",
         "promptVersion": "1.0.0"
+      },
+      {
+        "id": "claude-training-acores-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "id": "pt-acores-ema-curso-marinheiro",
+      "generatorId": "claude-training-acores-2026-12-26",
+      "name": "Curso de Marinheiro na Escola do Mar dos Açores",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Escola do Mar dos Açores (ADFMA - Associação para o Desenvolvimento e Formação do Mar dos Açores)",
+      "operatorType": "NONPROFIT",
+      "whatItOffers": "Curso de Marinheiro, com a duração de 300 horas, a que acrescem 66 horas obrigatórias de Segurança Básica. A escola indica que a categoria permite, entre outras funções, ser mestre de embarcações de pesca registadas na área local com comprimento inferior a 9 metros.",
+      "whoCanUseIt": "Entre as vias nacionais de acesso à categoria de marinheiro estão a idade mínima de 18 anos e um curso homologado de formação inicial ao nível de apoio para a marinhagem ou de nível 4 ou 5 para a marinhagem ao nível de apoio. O marinheiro praticante também pode aceder à categoria de marinheiro se, após obter aquela categoria, cumprir pelo menos 6 meses de embarque e possuir um curso de formação inicial ao nível de apoio para a marinhagem. Para marinheiro praticante, a norma prevê a idade superior a 16 anos e um curso de preparação ao nível de apoio para a marinhagem. Outra via exige certificado de segurança básica e pelo menos 6 meses de embarque como não marítimo em embarcações de pesca. A página do curso não indica condições próprias de admissão.",
+      "howToAccess": "Na página do curso, use «Manifestar interesse» ou «Pedir contacto» e peça datas, preço, condições de admissão e confirme que o curso está homologado. A página consultada não indica datas nem valor, e o preço do curso de Marinheiro não inclui o da Segurança Básica.",
+      "accessUrl": "https://formacao.emazores.pt/informacaocurso.aspx?id=28",
+      "sources": [
+        {
+          "url": "https://formacao.emazores.pt/informacaocurso.aspx?id=28",
+          "title": "Marinheiro | EMA - Escola do Mar dos Açores",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Manifestar interesse",
+            "Pedir contacto",
+            "O Curso de Marinheiro tem a duração de 300 horas às quais acrescem 66 horas de formação em Segurança Básica",
+            "mestre de embarcações de pesca registadas na área local com comprimento inferior a 9 metros.",
+            "(O valor de curso de marinheiro, não inclui o valor do curso de segurança básica)."
+          ]
+        },
+        {
+          "url": "https://www.emazores.pt/",
+          "title": "Página Inicial | Escola do Mar dos Açores",
+          "consultedOn": "2026-12-26",
+          "quotes": ["ADFMA - Associação para o Desenvolvimento e Formação do Mar dos Açores"]
+        },
+        {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2020-947232686",
+          "title": "Portaria n.º 235/2020, versão consolidada | DR",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "O indivíduo com idade igual ou superior a 18 anos, habilitado com um curso de formação inicial ao nível de apoio para a marinhagem ou que seja detentor de um curso de nível 4 ou 5 para a marinhagem ao nível de apoio homologados;",
+            "a) Maior de 16 anos;",
+            "b) Habilitado com um curso de preparação ao nível de apoio para a marinhagem.",
+            "desde que comprove ter efetuado embarques como não marítimo a bordo de embarcações de pesca por um período não inferior a 6 meses.",
+            "A categoria de marinheiro praticante tem uma duração limitada de três anos",
+            "b) O marinheiro praticante que, após a obtenção desta categoria, satisfaça, cumulativamente, as seguintes condições:",
+            "i) Tenha efetuado um tempo de embarque não inferior a 6 meses;",
+            "ii) Esteja habilitado com um curso de formação inicial ao nível de apoio para a marinhagem;",
+            "finda a qual o Documento Único de Marítimo (DMar) é automaticamente cancelado",
+            "devendo o marítimo detentor desta categoria promover a sua qualificação a uma das categorias de marinheiro ou marinheiro maquinista.",
+            "O limite estabelecido no número anterior é de 5 anos para o marítimo detentor da categoria de marinheiro praticante que exerça, exclusivamente, funções a bordo de embarcações de pesca."
+          ]
+        },
+        {
+          "url": "https://diariodarepublica.pt/dr/detalhe/resolucao/113-2024-877330570",
+          "title": "Resolução n.º 113/2024, de 16 de agosto | DR",
+          "consultedOn": "2026-12-26",
+          "quotes": ["associação de direito privado sem fins lucrativos"]
+        }
+      ],
+      "notes": "A categoria de marinheiro praticante tem uma duração máxima de 3 anos, ou de 5 anos para quem exerça funções exclusivamente a bordo de embarcações de pesca. No fim do prazo aplicável, o Documento Único de Marítimo (DMar) é automaticamente cancelado. O marítimo deve promover a sua qualificação como marinheiro ou marinheiro maquinista. O curso não equivale a uma licença de pesca nem atribui uma quota.",
+      "metaTitle": "Ser marinheiro nos Açores: curso na Escola do Mar",
+      "metaDescription": "Curso de Marinheiro na Horta: duração, segurança básica obrigatória, vias legais de acesso à categoria e como manifestar interesse."
+    }
+  ],
   "news": [],
   "limitations": []
 }
