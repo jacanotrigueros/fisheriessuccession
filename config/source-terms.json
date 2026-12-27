@@ -2682,6 +2682,19 @@
         "extract": "UNKNOWN"
       },
       "quote": "Η προστασία του παρόντος νόμου δεν εκτείνεται σε επίσημα κείμενα"
+    },
+    {
+      "host": "iisda.government.bg",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://lex.bg/bg/laws/ldoc/2133094401",
+      "readOn": "2026-12-27",
+      "finding": "The legal notice (https://iisda.government.bg/legal_information) requires prior written consent for protected material and distinguishes public information. This record uses only the statutory text, which Article 4 of the Bulgarian Copyright and Neighbouring Rights Act (read at termsUrl) places outside copyright.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      },
+      "quote": "нормативни и индивидуални актове на държавни органи за управление, актовете на съдилищата, както и официалните им преводи"
     }
   ]
 }
