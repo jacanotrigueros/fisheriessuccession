@@ -3,7 +3,7 @@
   "schemaVersion": "1.0.0",
   "country": "NL",
   "officialName": "Nederland",
-  "published": "2026-12-26",
+  "published": "2026-12-27",
   "summary": "Bekijk bij RVO hoe u een vissersvaartuig registreert, een vismachtiging aanvraagt of visrechten overdraagt. De NVWA beschrijft welke stappen u zet bij de start of overname van een aquacultuurbedrijf.",
   "coverage": {
     "status": "PARTIAL",
@@ -28,6 +28,10 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://www.firda.nl/jongeren/mbo-opleidingen/maritiem-officier-kleine-schepen-nautisch-visserij"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.rvo.nl/subsidies-financiering/innovatieve-projecten-aquacultuur"
       }
     ]
   },
@@ -54,6 +58,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
       }
     ]
@@ -642,6 +653,59 @@
       "notes": "Andere visserijopleidingen in Nederland zijn niet volledig in kaart gebracht.",
       "metaTitle": "Visserijopleiding in Urk: maritiem officier",
       "metaDescription": "De mbo-opleiding maritiem officier kleine schepen, visserij, bij Firda in Urk: niveau 3, drie jaar, met toelatingseisen."
+    },
+    {
+      "generatorId": "claude-regions-2026-12-27",
+      "id": "nl-innovatieve-projecten-aquacultuur",
+      "name": "Subsidie voor innovatieve projecten in de aquacultuur",
+      "metaTitle": "Innovatieve projecten aquacultuur (RVO)",
+      "metaDescription": "RVO-subsidie met EMFAF-geld voor innovatie in de aquacultuur. De aanvraagperiode van 2026 is gesloten.",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Rijksdienst voor Ondernemend Nederland (RVO)",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Subsidie voor innovatieve projecten in de aquacultuur, deels uit het EMFAF. De pagina noemt 2026 de laatste keer dat deze subsidie uit het EMFAF te krijgen is. Met de subsidie krijgt u geen vergunning.",
+      "whoCanUseIt": "Een onderneming, vereniging, coöperatie, stichting of kennisinstelling, volgens de voorwaarden op de pagina. Een kennisinstelling moet bij het project betrokken zijn.",
+      "howToAccess": "De aanvraagperiode liep van 31 juli tot en met 29 oktober 2026 en is gesloten. Controleer op de pagina of er iets nieuws is aangekondigd.",
+      "accessUrl": "https://www.rvo.nl/subsidies-financiering/innovatieve-projecten-aquacultuur",
+      "languages": ["nl"],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "European Maritime Fisheries and Aquaculture Fund (EMFAF)",
+          "sourceUrl": "https://www.rvo.nl/subsidies-financiering/innovatieve-projecten-aquacultuur"
+        }
+      ],
+      "calls": [
+        {
+          "id": "2026",
+          "name": "Aanvraagperiode 2026",
+          "state": "CLOSED",
+          "opens": "2026-07-31",
+          "closes": "2026-10-29",
+          "sourceUrl": "https://www.rvo.nl/subsidies-financiering/innovatieve-projecten-aquacultuur",
+          "consultedOn": "2026-12-27"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.rvo.nl/subsidies-financiering/innovatieve-projecten-aquacultuur",
+          "title": "Innovatieve projecten in de aquacultuur, RVO.nl",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Gesloten voor aanvragen",
+            "De inhoud van deze pagina is gecontroleerd op 29 oktober 2026",
+            "Hiervan komt 70% uit het European Maritime Fisheries and Aquaculture Fund (EMFAF).",
+            "U krijgt maximaal € 500.000 per project.",
+            "Dit is de laatste keer dat u deze subsidie kunt krijgen uit het EMFAF.",
+            "vrijdag 31 juli 2026",
+            "donderdag 29 oktober 2026"
+          ]
+        }
+      ]
     }
   ],
   "news": [],

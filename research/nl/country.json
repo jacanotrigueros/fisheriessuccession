@@ -5,7 +5,7 @@
     "country": "NL"
   },
   "language": "nl",
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-27",
   "context": [
     "Provincies vormen een geografisch vertrekpunt; de bevoegdheid voor visvergunningen, schepen en schelpdierteelt moet voor iedere regeling afzonderlijk worden onderzocht."
   ],
@@ -189,10 +189,11 @@
       "name": "Innovatieve projecten in de aquacultuur",
       "url": "https://www.rvo.nl/subsidies-financiering/innovatieve-projecten-aquacultuur",
       "kind": "FINANCIAL_SUPPORT",
-      "status": "TO_CHECK",
-      "reason": "Aanvragen 31.07–29.10.2026, gesloten. Totaal budget EUR 3.300.000, maximaal EUR 500.000 subsidie; 70% EU-cofinanciering is geen individueel steunpercentage. Innovatieprojecten, niet aangetoonde eerste overname. Controleer doelgroep en relevantie.",
+      "status": "ADMITTED",
+      "reason": "Pagina in de browser gelezen; opgenomen met de gesloten aanvraagperiode 2026.",
       "foundBy": "nl-national-2",
-      "checkedOn": "2026-11-30"
+      "checkedOn": "2026-12-27",
+      "resourceId": "nl-innovatieve-projecten-aquacultuur"
     },
     {
       "id": "lead-nl-garnalenvergunning-wijzigen",
@@ -320,6 +321,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Opleiding: de visserijopleiding van Firda in Urk toegevoegd."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE",
+      "summary": "RVO-subsidie voor innovatie in de aquacultuur opgenomen, met de gesloten periode 2026."
     }
   ]
 }
