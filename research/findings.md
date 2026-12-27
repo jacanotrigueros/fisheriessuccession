@@ -196,7 +196,7 @@ Still open:
 What this file does not cover:
 
 - Welche Behörde im Einzelfall über Erlaubnisse oder Zulassungen entscheidet, geht aus der geprüften Vorschrift nicht hervor.
-- Außer den Lehrgängen in Cuxhaven ist die Ausbildung für Fischerei und Aquakultur noch nicht dokumentiert.
+- Dokumentiert sind die bundesweite Fischwirtausbildungsverordnung und die Fischereilehrgänge der Seefahrtschule Cuxhaven. Weitere Ausbildungsangebote sind nicht systematisch erfasst.
 
 ### Eesti — country
 

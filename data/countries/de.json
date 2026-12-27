@@ -9,7 +9,7 @@
   "metaDescription": "Wann Wasserrechte bei einer Übernahme übergehen und welche Förderangebote es für Fischerei und Aquakultur in vier Bundesländern gibt.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Am 5. Dezember 2026 wurde § 8 des Wasserhaushaltsgesetzes geprüft. Zulassungen für Aquakulturbetriebe, Fischereilizenzen und Flottenrechte sind hier nicht dokumentiert. Am 26. Dezember 2026 wurde die Förderseite des Bundes im Portal Fischerei gelesen. Am 26. Dezember 2026 wurden die Fischereilehrgänge der Seefahrtschule Cuxhaven ergänzt; weitere Ausbildungsangebote sind nicht kartiert.",
+    "note": "Am 5. Dezember 2026 wurde § 8 des Wasserhaushaltsgesetzes geprüft. Zulassungen für Aquakulturbetriebe, Fischereilizenzen und Flottenrechte sind hier nicht dokumentiert. Am 26. Dezember 2026 wurde die Förderseite des Bundes im Portal Fischerei gelesen. Am 26. Dezember 2026 wurden die Fischereilehrgänge der Seefahrtschule Cuxhaven ergänzt. Am 27. Dezember 2026 wurde die bundesweite Fischwirtausbildungsverordnung aufgenommen.",
     "methods": [
       {
         "method": "WEB_SEARCH",
@@ -318,7 +318,7 @@
   "news": [],
   "limitations": [
     "Welche Behörde im Einzelfall über Erlaubnisse oder Zulassungen entscheidet, geht aus der geprüften Vorschrift nicht hervor.",
-    "Außer den Lehrgängen in Cuxhaven ist die Ausbildung für Fischerei und Aquakultur noch nicht dokumentiert."
+    "Dokumentiert sind die bundesweite Fischwirtausbildungsverordnung und die Fischereilehrgänge der Seefahrtschule Cuxhaven. Weitere Ausbildungsangebote sind nicht systematisch erfasst."
   ],
   "countryContext": {
     "consultedOn": "2026-12-05",
