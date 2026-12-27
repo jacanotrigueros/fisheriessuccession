@@ -5,7 +5,7 @@
     "country": "GR"
   },
   "language": "el",
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-27",
   "context": [
     "Οι περιφέρειες αποτελούν γεωγραφικά σημεία έρευνας και δεν τεκμηριώνουν από μόνες τους αρμοδιότητες ή διαθέσιμες ενισχύσεις."
   ],
@@ -168,6 +168,17 @@
       "foundBy": "gr-training",
       "checkedOn": "2026-12-26",
       "resourceId": "gr-tmima-alieias-ydatokalliergeion-patron"
+    },
+    {
+      "id": "gr-alieftikos-kodikas-iztochnik",
+      "name": "Αλιευτικός Κώδικας (ν.δ. 420/1970)",
+      "url": "https://alieia.hcg.gr/NOMOTHESIA/nd420-1970.pdf",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Το αρχείο διαβάστηκε σε πρόγραμμα περιήγησης και η εγγραφή βασίζεται στο κείμενό του.",
+      "foundBy": "gr-national-1",
+      "checkedOn": "2026-12-27",
+      "resourceId": "gr-alieftikos-kodikas"
     }
   ],
   "expectedInstruments": [
@@ -221,6 +232,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Κατάρτιση: προστέθηκε το Τμήμα Αλιείας και Υδατοκαλλιεργειών του Πανεπιστημίου Πατρών."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Προστέθηκε ο Αλιευτικός Κώδικας. Ο ν. 4282/2014 δεν διαβάστηκε από επίσημη πηγή (το αρχείο στην ΕΕΤΑΑ δεν βρέθηκε). Ο ιστότοπος alieia.gr του ΠΑΛΥΘ δεν άνοιξε, οπότε οι ενισχύσεις δεν ελέγχθηκαν."
     }
   ]
 }
