@@ -264,7 +264,7 @@
       },
       "operator": "Põllumajanduse Registrite ja Informatsiooni Amet (PRIA)",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Toetus taastuva energiaallika kasutuselevõtu investeeringuteks vesiviljeluses; ühikuhinnaga toetatakse päikeseenergia tootmisseadmega seotud kulusid. Toetus ei ole mõeldud ettevõtte ülevõtmiseks.",
+      "whatItOffers": "Toetus taastuva energiaallika kasutuselevõtu investeeringuteks vesiviljeluses; ühikuhinnaga toetatakse päikeseenergia tootmisseadmega seotud kulusid.",
       "howToAccess": "Taotluste vastuvõtt lõppes 12. mail 2026. Uue vooru kohta vaadake PRIA lehte.",
       "accessUrl": "https://www.pria.ee/toetused/vesiviljeluse-investeeringutoetus-taastuvenergia",
       "languages": ["et"],
@@ -296,10 +296,14 @@
             "Ühikuhinnaga toetatakse päikeseenergia tootmisseadme kasutuselevõtmisega seotud kulusid.",
             "mida rahastatakse 70% ulatuses Euroopa Merendus- , Kalandus- ja Vesiviljelusfondist",
             "Toetustaotlusi saab esitada alates 7. maist 2025.",
-            "Taotluste vastuvõtt lõppes 12. mail 2026."
+            "Taotluste vastuvõtt lõppes 12. mail 2026.",
+            "füüsilisest isikust ettevõtja või äriühing, kelle põhitegevusala on vesiviljelustoodete tootmine",
+            "kalandusturu korraldamise seaduse § 12 alusel tunnustatud vesiviljelussektori tootjaorganisatsioon",
+            "äriühingust taotleja on mikro-, väikese või keskmise suurusega ettevõtja"
           ]
         }
-      ]
+      ],
+      "whoCanUseIt": "Toetust sai taotleda füüsilisest isikust ettevõtja või äriühing, kelle põhitegevusala on vesiviljelustoodete tootmine, samuti kalandusturu korraldamise seaduse § 12 alusel tunnustatud vesiviljelussektori tootjaorganisatsioon. Äriühingust taotleja pidi olema mikro-, väike- või keskmise suurusega ettevõtja."
     }
   ],
   "news": [],

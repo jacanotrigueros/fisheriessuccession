@@ -668,7 +668,7 @@
       "operator": "Rijksdienst voor Ondernemend Nederland (RVO)",
       "operatorType": "PUBLIC",
       "whatItOffers": "Subsidie voor innovatieve projecten in de aquacultuur, deels uit het EMFAF. De pagina noemt 2026 de laatste keer dat deze subsidie uit het EMFAF te krijgen is. Met de subsidie krijgt u geen vergunning.",
-      "whoCanUseIt": "Een onderneming, vereniging, coöperatie, stichting of kennisinstelling, volgens de voorwaarden op de pagina. Een kennisinstelling moet bij het project betrokken zijn.",
+      "whoCanUseIt": "Een onderneming, vereniging, coöperatie, stichting of kennisinstelling, of een samenwerkingsverband van minstens twee van deze organisaties. Privaatrechtelijke rechtspersonen die door provincies, gemeenten of waterschappen zijn opgericht, zijn uitgesloten. Bij het project moet een kennisinstelling betrokken zijn.",
       "howToAccess": "De aanvraagperiode liep van 31 juli tot en met 29 oktober 2026 en is gesloten. Controleer op de pagina of er iets nieuws is aangekondigd.",
       "accessUrl": "https://www.rvo.nl/subsidies-financiering/innovatieve-projecten-aquacultuur",
       "languages": ["nl"],
@@ -702,7 +702,12 @@
             "U krijgt maximaal € 500.000 per project.",
             "Dit is de laatste keer dat u deze subsidie kunt krijgen uit het EMFAF.",
             "vrijdag 31 juli 2026",
-            "donderdag 29 oktober 2026"
+            "donderdag 29 oktober 2026",
+            "U heeft een onderneming, vereniging, coöperatie, stichting of kennisinstelling.",
+            "U mag het project ook uitvoeren in een samenwerkingsverband met minimaal 2 van deze organisaties.",
+            "Privaatrechtelijke rechtspersonen die zijn opgericht door provincies, gemeenten of waterschappen kunnen geen subsidie krijgen.",
+            "U betrekt een kennisinstelling bij uw project.",
+            "Met deze subsidie krijgt u geen vergunning"
           ]
         }
       ]
