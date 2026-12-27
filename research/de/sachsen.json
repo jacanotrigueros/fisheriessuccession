@@ -6,7 +6,7 @@
     "region": "sachsen"
   },
   "language": "de",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": [
     "Für Sachsen ist noch nicht nachgewiesen, welche öffentlichen Stellen eine gewerbliche Fischereiübernahme oder Aquakulturzulassung entscheiden."
   ],
@@ -40,6 +40,28 @@
       "foundBy": "de-sachsen-farm",
       "checkedOn": "2026-12-05",
       "resourceId": "sachsen-aquakultur-foerderung-neueinsteiger"
+    },
+    {
+      "id": "de-sn-fischg-uebertragung",
+      "name": "Übertragung selbstständiger Fischereirechte (Sächsisches Fischereigesetz)",
+      "url": "https://www.recht.sachsen.de/vorschrift/9553-Saechsisches-Fischereigesetz",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Amtlicher Gesetzestext im Landesrechtsportal im Browser gelesen.",
+      "foundBy": "de-sachsen-rights",
+      "checkedOn": "2026-12-27",
+      "resourceId": "sachsen-uebertragung-fischereirechte"
+    },
+    {
+      "id": "de-fischwirt-ausbildung-sn",
+      "name": "Ausbildung zum Fischwirt und zur Fischwirtin (FischwAusbV)",
+      "url": "https://www.gesetze-im-internet.de/fischwausbv/BJNR031200016.html",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Bundesweit geltende Ausbildungsordnung, im Originaltext gelesen.",
+      "foundBy": "de-sachsen-entry",
+      "checkedOn": "2026-12-27",
+      "resourceId": "de-fischwirt-ausbildungsverordnung"
     }
   ],
   "log": [
@@ -57,6 +79,37 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "Sächsische Förderrichtlinie auf dem amtlichen Rechtsportal geprüft. Der Eintrag sachsen-aquakultur-foerderung-neueinsteiger wurde mit den am 5. Dezember im Original bestätigten Zitaten in die Ausgabe aufgenommen."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE",
+      "summary": "Die vier erwarteten Instrumente wurden geprüft; Ergebnisse stehen in den Instrumentenprüfungen."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "de-expected-1",
+      "status": "FOUND",
+      "leadId": "de-sn-auf-2023",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "de-expected-2",
+      "status": "FOUND",
+      "leadId": "de-sn-fischg-uebertragung",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "de-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "Am 27.12.2026 wurde nach der Übernahme von Teichwirtschaften und Aquakulturanlagen gesucht (Landesrecht, LfULG). Kein Übernahmeverfahren gefunden.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "de-expected-4",
+      "status": "FOUND",
+      "leadId": "de-fischwirt-ausbildung-sn",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

@@ -5,7 +5,7 @@
     "country": "DE"
   },
   "language": "de",
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-27",
   "context": [
     "Die Bundesländer dienen als geografische Rechercheeinheiten. Zuständigkeiten für Fischereirechte, Flottenförderung und Fischzucht müssen für jedes Instrument gesondert geprüft werden."
   ],
@@ -139,6 +139,17 @@
       "foundBy": "de-training",
       "checkedOn": "2026-12-26",
       "resourceId": "de-seefahrtschule-cuxhaven-fischerei"
+    },
+    {
+      "id": "de-fischwirt-ausbildungsverordnung",
+      "name": "Ausbildung zum Fischwirt und zur Fischwirtin (FischwAusbV)",
+      "url": "https://www.gesetze-im-internet.de/fischwausbv/BJNR031200016.html",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Amtlicher Verordnungstext im Browser gelesen.",
+      "foundBy": "de-national-1",
+      "checkedOn": "2026-12-27",
+      "resourceId": "de-fischwirt-ausbildungsverordnung"
     }
   ],
   "expectedInstruments": [
@@ -202,6 +213,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Ausbildung: die Fischereilehrgänge der Seefahrtschule Cuxhaven wurden ergänzt."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE",
+      "summary": "Die Fischwirtausbildungsverordnung wurde im Original gelesen und aufgenommen."
     }
   ]
 }

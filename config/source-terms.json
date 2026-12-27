@@ -2695,6 +2695,32 @@
         "extract": "UNKNOWN"
       },
       "quote": "нормативни и индивидуални актове на държавни органи за управление, актовете на съдилищата, както и официалните им преводи"
+    },
+    {
+      "host": "voris.wolterskluwer-online.de",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "readOn": "2026-12-27",
+      "quote": "Gesetze, Verordnungen, amtliche Erlasse und Bekanntmachungen sowie Entscheidungen und amtlich verfaßte Leitsätze zu Entscheidungen genießen keinen urheberrechtlichen Schutz.",
+      "finding": "The Lower Saxony law portal reserves text and data mining only (section 44b of the Copyright Act); the statutes it publishes are outside protection under section 5.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "regione.veneto.it",
+      "ground": "TERMS",
+      "termsUrl": "https://www.regione.veneto.it/web/guest/note-legali",
+      "readOn": "2026-12-27",
+      "quote": "Il sito istituzionale non ha finalità commerciali: non è pertanto consentito un uso dei contenuti e/o dei materiali a scopo commerciale, ma solo a fine didattico/informativo.",
+      "finding": "The legal notes allow informational, non-commercial use within the rights attached to each content; the record quotes an act of the regional government.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

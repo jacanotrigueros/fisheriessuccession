@@ -6,7 +6,7 @@
     "region": "niedersachsen"
   },
   "language": "de",
-  "updatedOn": "2026-12-06",
+  "updatedOn": "2026-12-27",
   "context": [
     "Für Niedersachsen ist noch nicht nachgewiesen, welche öffentlichen Stellen eine gewerbliche Fischereiübernahme oder Aquakulturzulassung entscheiden."
   ],
@@ -106,6 +106,17 @@
       "foundBy": "de-niedersachsen-entry",
       "checkedOn": "2026-12-06",
       "resourceId": "niedersachsen-ersterwerb-fischereifahrzeug-binnenfischerei"
+    },
+    {
+      "id": "de-ni-fischg-erbfall",
+      "name": "Selbstständige Fischereirechte beim Tod des Berechtigten (Nds. FischG)",
+      "url": "https://voris.wolterskluwer-online.de/browse/source/csh-da-filter%21a52e918e-8a02-41f8-8b62-1c4b6a92ff6a--WKDE_LTR_0000003520%23ea87c3d919bc321992e80918365e8fe9",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Gesetzestext in NI-VORIS im Browser gelesen. Das Portal behält sich nur Text- und Data-Mining vor; Gesetze sind nach § 5 UrhG gemeinfrei.",
+      "foundBy": "de-niedersachsen-rights",
+      "checkedOn": "2026-12-27",
+      "resourceId": "niedersachsen-fischereirechte-erbfall"
     }
   ],
   "log": [
@@ -123,6 +134,37 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "Eintrag zur Ausbildungsförderung in der Förderdatenbank geprüft. Der Eintrag niedersachsen-ausbildung-binnenfischerei wurde mit den am 5. Dezember im Original bestätigten Zitaten in die Ausgabe aufgenommen."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE",
+      "summary": "Die vier erwarteten Instrumente wurden geprüft; Ergebnisse stehen in den Instrumentenprüfungen."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "de-expected-1",
+      "status": "FOUND",
+      "leadId": "de-ni-inland-first-vessel-young",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "de-expected-2",
+      "status": "FOUND",
+      "leadId": "de-ni-fischg-erbfall",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "de-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "Am 27.12.2026 wurde nach der Übernahme von Teichwirtschaften und Aquakulturanlagen gesucht (Förderrichtlinien, LAVES). Kein Verfahren zur Übernahme gefunden.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "de-expected-4",
+      "status": "FOUND",
+      "leadId": "de-ni-inland-first-vessel",
+      "checkedOn": "2026-12-27"
     }
   ]
 }
