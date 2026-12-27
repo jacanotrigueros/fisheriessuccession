@@ -333,8 +333,7 @@
       },
       "operator": "Ministarstvo poljoprivrede, šumarstva i ribarstva, Uprava ribarstva",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Portal Uprave ribarstva objavljuje Program za ribarstvo i akvakulturu, mjere, pravilnike i natječaje. Sredstva dolaze iz EFPRA-e.",
-      "whoCanUseIt": "Uvjete određuje pojedini natječaj.",
+      "whatItOffers": "Portal Uprave ribarstva objavljuje Program za ribarstvo i akvakulturu, mjere, pravilnike i natječaje. Program se sufinancira sredstvima EFPRA-e.",
       "howToAccess": "Na portalu otvorite mjere ili otvorene natječaje.",
       "accessUrl": "https://euribarstvo.hr/",
       "languages": ["hr"],
@@ -360,7 +359,7 @@
           "url": "https://euribarstvo.hr/",
           "title": "EU Ribarstvo, Uprava ribarstva",
           "consultedOn": "2026-12-27",
-          "quotes": ["Otvoreni natječaji", "Ministarstvo poljoprivrede, šumarstva i ribarstva – Uprava ribarstva"]
+          "quotes": ["Otvoreni natječaji", "Ministarstvo poljoprivrede, šumarstva i ribarstva – Uprava ribarstva", "Pravilnici i Natječaji"]
         }
       ]
     }

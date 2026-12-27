@@ -224,8 +224,7 @@
       },
       "operator": "Agrárminisztérium",
       "operatorType": "PUBLIC",
-      "whatItOffers": "A kormányzati halászati oldal a MAHOP Plusz programot, a pályázati felhívásokat, a híreket és a közleményeket gyűjti össze. A programhoz az ETHAA nyújt forrást.",
-      "whoCanUseIt": "A feltételeket az adott pályázati felhívás határozza meg.",
+      "whatItOffers": "A kormányzati halászati oldal a MAHOP Plusz programot, a pályázati felhívásokat, a híreket és a közleményeket gyűjti össze. Az ETHAA a források kezeléséhez technikai segítséget is nyújthat.",
       "howToAccess": "Nyissa meg az oldalt, és válassza a MAHOP Plusz pályázati felhívásokat.",
       "accessUrl": "https://halaszat.kormany.hu/magyar-halgazdalkodasi-operativ-program-plusz-2021-2027",
       "languages": ["hu"],
@@ -246,14 +245,20 @@
             "Az Európai Tengerügyi, Halászati és Akvakultúra-alap (ETHAA)",
             "Magyar Halgazdálkodási Operatív Program Plusz (MAHOP Plusz)",
             "Az Agrárminisztérium a MAHOP Plusz-3.1.1-24-2024-00001 azonosítószámú",
-            "MAHOP Plusz pályázati felhívások"
+            "MAHOP Plusz pályázati felhívások",
+            "az alap technikai segítséget nyújthat a források hatékony kezeléséhez és felhasználásához"
           ]
         },
         {
           "url": "https://halaszat.kormany.hu/magyar-halgazdalkodasi-operativ-program-plusz-2021-2027",
           "title": "Magyar Halgazdálkodási Operatív Program Plusz 2021-2027, halaszat.kormany.hu",
           "consultedOn": "2026-12-27",
-          "quotes": ["Magyar Halgazdálkodási Operatív Program Plusz 2021-2027", "MAHOP Plusz pályázati felhívások"]
+          "quotes": [
+            "Magyar Halgazdálkodási Operatív Program Plusz 2021-2027",
+            "MAHOP Plusz pályázati felhívások",
+            "MAHOP Plusz - Hírek, események",
+            "MAHOP Plusz közlemények"
+          ]
         }
       ]
     }

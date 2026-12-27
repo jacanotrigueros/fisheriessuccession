@@ -216,7 +216,6 @@
       "operator": "Ministerstvo zemědělství",
       "operatorType": "PUBLIC",
       "whatItOffers": "Stránka ministerstva shrnuje Operační program Rybářství, jeho aktivity, harmonogram výzev a formuláře. Program čerpá z fondu ENRAF a je zaměřen na sladkovodní akvakulturu.",
-      "whoCanUseIt": "Podmínky určuje příslušná výzva.",
       "howToAccess": "Na stránce otevřete aktivity a harmonogram výzev.",
       "accessUrl": "https://mze.gov.cz/public/portal/mze/dotace/operacni-program-rybarstvi-na-obdobi-2021-2027",
       "languages": ["cs"],
@@ -236,7 +235,9 @@
           "quotes": [
             "Operační program Rybářství je nástrojem čerpání prostředků z Evropského námořního, rybářského a akvakulturního fondu (ENRAF)",
             "zaměřen na odvětví sladkovodní akvakultury",
-            "Harmonogram výzev"
+            "Harmonogram výzev",
+            "Aktivity (Podpory pro žadatele)",
+            "Formuláře a dokumenty ke stažení"
           ]
         }
       ]
