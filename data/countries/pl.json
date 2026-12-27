@@ -40,6 +40,13 @@
         "model": "claude-sonnet-5-6",
         "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-training-pl-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
       }
     ]
   },
@@ -223,6 +230,65 @@
           }
         }
       ]
+    },
+    {
+      "id": "pl-szkola-morska-gdynia-szyper",
+      "generatorId": "claude-training-pl-2026-12-26",
+      "name": "Szkolenia na dyplomy szypra rybołówstwa morskiego w Szkole Morskiej w Gdyni",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Szkoła Morska w Gdyni Sp. z o.o.",
+      "operatorType": "PRIVATE",
+      "whatItOffers": "Trzy szkolenia: na dyplom szypra klasy 2, szypra klasy 1 i szypra żeglugi nieograniczonej rybołówstwa morskiego. Według strony kursu klasy 2 program trwa około 3 miesięcy i przygotowuje do egzaminu państwowego.",
+      "whoCanUseIt": "To nie są kursy wejścia do zawodu: początek drogi opisuje świadectwo młodszego rybaka i rybaka. Dyplom szypra klasy 2 wymaga m.in. przeszkoleń z pierwszej pomocy medycznej i radaru, świadectwa ratownika i operatora łączności oraz jednej z dróg przewidzianych w rozporządzeniu, np. świadectwa starszego rybaka, 12 miesięcy dodatkowej praktyki na statkach rybackich o długości powyżej 15 m, szkolenia oficera wachtowego i egzaminu. Do klasy 1 prowadzi m.in. dyplom klasy 2 i 12 miesięcy praktyki jako kapitan albo 18 miesięcy jako oficer. Do żeglugi nieograniczonej prowadzi m.in. dyplom klasy 1 i 12 miesięcy praktyki oficerskiej na statkach powyżej 24 m. Pełną listę dróg zawierają przepisy.",
+      "howToAccess": "Wybierz kurs i użyj «Zapisz się». Terminy podane w dniu odczytu: 08.03.2027 (żegluga nieograniczona), 15.03.2027 (klasa 2) i 19.04.2027 (klasa 1). Przed zapisem potwierdź w szkole termin, warunki przyjęcia i uznanie szkolenia przez administrację morską.",
+      "accessUrl": "https://dziekanat.morska.edu.pl/kategoria/kwalifikacje-zawodowe-w-rybolowstwie-morskim",
+      "sources": [
+        {
+          "url": "https://dziekanat.morska.edu.pl/kategoria/kwalifikacje-zawodowe-w-rybolowstwie-morskim",
+          "title": "Kwalifikacje w rybołówstwie morskim | Szkoła Morska w Gdyni",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Szkolenie na Dyplom Szypra Żeglugi Nieograniczonej Rybołówstwa Morskiego",
+            "Szkolenie na Dyplom Szypra Klasy II Rybołówstwa Morskiego",
+            "Szkolenie na Dyplom Szypra Klasy I Rybołówstwa Morskiego",
+            "Zapisz się",
+            "08.03.2027",
+            "15.03.2027",
+            "19.04.2027"
+          ]
+        },
+        {
+          "url": "https://dziekanat.morska.edu.pl/kurs/szkolenie-na-dyplom-szypra-klasy-ii-rybolowstwa-morskiego",
+          "title": "Szkolenie na Dyplom Szypra Klasy II Rybołówstwa Morskiego",
+          "consultedOn": "2026-12-26",
+          "quotes": ["trwa około 3 miesięcy", "wymaganej na egzaminie państwowym"]
+        },
+        {
+          "url": "https://www.morska.edu.pl/",
+          "title": "Szkoła Morska w Gdyni Sp. z o.o.",
+          "consultedOn": "2026-12-26",
+          "quotes": ["niepubliczna szkoła policealna oraz ośrodek szkoleniowy morski i offshore"]
+        },
+        {
+          "url": "https://eli.gov.pl/api/acts/DU/2023/1383/text.html",
+          "title": "Rozporządzenie w sprawie wyszkolenia i kwalifikacji członków załóg statków morskich (Dz.U. 2023 poz. 1383)",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "wymagane jest posiadanie świadectw przeszkoleń w zakresie udzielania pierwszej pomocy medycznej, wykorzystania radaru i ARPA na poziomie operacyjnym, świadectwa ratownika i co najmniej świadectwa operatora łączności bliskiego zasięgu",
+            "posiadanie świadectwa starszego rybaka rybołówstwa morskiego, 12-miesięcznej dodatkowej praktyki pływania na statkach rybackich o długości powyżej 15 m w dziale pokładowym",
+            "posiadanie dyplomu szypra klasy 2 rybołówstwa morskiego, 12-miesięcznej dodatkowej praktyki pływania na stanowisku kapitana",
+            "18-miesięcznej praktyki pływania na statkach rybackich o długości powyżej 15 m na stanowisku oficera",
+            "dyplomu szypra klasy 1 rybołówstwa morskiego, 12-miesięcznej dodatkowej praktyki pływania na statkach rybackich o długości powyżej 24 m na stanowisku oficerskim"
+          ]
+        }
+      ],
+      "notes": "Dyplom szypra to kwalifikacja załogi, a nie licencja połowowa ani kwota. Dotyczy rybołówstwa morskiego, nie śródlądowego ani akwakultury.",
+      "metaTitle": "Szyper rybołówstwa morskiego: kursy w Gdyni",
+      "metaDescription": "Kursy na dyplomy szypra rybołówstwa morskiego w Gdyni oraz wymagane przepisami przeszkolenia, praktyka pływania i egzamin."
     }
   ],
   "news": [],
