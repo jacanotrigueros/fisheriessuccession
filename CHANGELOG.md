@@ -5,7 +5,7 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 
 ## Unreleased
 
-- Run the territory check from the source watch, on changed territories each Monday and by hand.
+- Run the territory check from the source watch, on changed territories each Monday and by hand, split by country into parallel jobs.
 
 ## 1.21.0 — 2026-12-26
 
