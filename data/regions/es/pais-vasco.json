@@ -4,7 +4,7 @@
   "country": "ES",
   "region": "pais-vasco",
   "officialName": "País Vasco",
-  "published": "2026-12-26",
+  "published": "2026-12-27",
   "summary": "El Gobierno Vasco tiene una ayuda a jóvenes pescadores y pescadoras para la primera adquisición de un buque y otra para la formación a bordo, que piden los armadores; las dos convocatorias de 2026 están cerradas. También se aplican los recursos estatales y europeos de esta página.",
   "coverage": {
     "status": "PARTIAL",
@@ -149,7 +149,7 @@
         {
           "url": "https://www.euskadi.eus/ayuda_subvencion/fempa-formacion-en-el-sector-pesquero-2026/web01-tramite/es/",
           "title": "Ayudas a la formación en el sector pesquero 2026 - Gobierno Vasco",
-          "consultedOn": "2026-12-26",
+          "consultedOn": "2026-12-27",
           "quotes": [
             "Cerrado el plazo de presentación de solicitudes (12/03/2026-02/11/2026)",
             "las personas armadoras de buques pesqueros de lista tercera que se encuentren embarcadas y sean pescadores o pescadoras profesionales",
@@ -160,12 +160,9 @@
             "en función del momento en que el expediente esté completo, sin utilizar la técnica concursal",
             "siempre que exista saldo disponible de crédito",
             "en el plazo máximo de seis meses desde la presentación completa",
-            "las personas interesadas podrán entender desestimadas sus solicitudes"
-          ],
-          "verification": {
-            "checkedOn": "2026-12-26",
-            "method": "BROWSER"
-          }
+            "las personas interesadas podrán entender desestimadas sus solicitudes",
+            "Ayudas a la formación en el sector pesquero 2026 [FEMPA 2026]"
+          ]
         },
         {
           "url": "https://www.euskadi.eus/bopv2/datos/2026/06/2602555a.shtml",
@@ -227,6 +224,13 @@
       "notPublished": [
         {
           "question": "ACCESS_COST",
+          "sourceUrl": "https://www.euskadi.eus/ayuda_subvencion/fempa-formacion-en-el-sector-pesquero-2026/web01-tramite/es/"
+        }
+      ],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "FEMPA",
           "sourceUrl": "https://www.euskadi.eus/ayuda_subvencion/fempa-formacion-en-el-sector-pesquero-2026/web01-tramite/es/"
         }
       ]

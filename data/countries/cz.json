@@ -3,7 +3,7 @@
   "schemaId": "country-snapshot",
   "country": "CZ",
   "officialName": "Česko",
-  "published": "2026-12-26",
+  "published": "2026-12-27",
   "summary": "Co o povolení výkonu rybářského práva, rybníkářství a podpoře akvakultury uvádějí české úřední zdroje.",
   "coverage": {
     "status": "PARTIAL",
@@ -142,11 +142,26 @@
             "Podpora není určena pro obce, svazky obcí a kraje.",
             "Použitá míra podpory: 50 %"
           ]
+        },
+        {
+          "url": "https://mze.gov.cz/public/portal/mze/dotace/operacni-program-rybarstvi-na-obdobi-2021-2027",
+          "title": "Operační program Rybářství na období 2021–2027",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Operační program Rybářství je nástrojem čerpání prostředků z Evropského námořního, rybářského a akvakulturního fondu (ENRAF) v programovém období 2021–2027"
+          ]
         }
       ],
       "instrumentType": "GRANT",
       "purposes": ["INVESTMENT"],
-      "targetProfiles": ["NEW_ENTRANT"]
+      "targetProfiles": ["NEW_ENTRANT"],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "Evropského námořního, rybářského a akvakulturního fondu (ENRAF)",
+          "sourceUrl": "https://mze.gov.cz/public/portal/mze/dotace/operacni-program-rybarstvi-na-obdobi-2021-2027"
+        }
+      ]
     },
     {
       "id": "cz-stredni-rybarska-skola-vodnany",
