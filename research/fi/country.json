@@ -5,7 +5,7 @@
     "country": "FI"
   },
   "language": "fi",
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-27",
   "context": [
     "Kaupallinen meri- ja sisävesikalastus sekä vesiviljely; aluksen omistus, rekisteröinti, lisenssi, kalastusoikeudet ja luvat tutkitaan erikseen.",
     "Maakunnat ja suuralueet ovat maantieteellisiä hakuyksiköitä, eivät kalastusviranomaisten toimialueita. Ahvenanmaan itsehallinnon ja ruotsinkielisten lähteiden menettelyt tarkistetaan erikseen."
@@ -48,6 +48,11 @@
       "id": "fi-national-inland",
       "query": "kaupallinen sisävesikalastus kalastusoikeus lupa koulutus neuvonta",
       "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    },
+    {
+      "id": "fi-kiintio-siirto",
+      "query": "Suomi kalastuslaki kaupallinen kalastaja kiintiön siirto Finlex",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
     }
   ],
   "leads": [
@@ -223,6 +228,28 @@
       "foundBy": "fi-national-inland",
       "checkedOn": "2026-12-26",
       "resourceId": "fi-kalatalouden-perustutkinto-livia"
+    },
+    {
+      "id": "fi-kalastuslaki-kaupallinen-kalastaja-lahde",
+      "name": "Kalastuslaki: kaupalliseksi kalastajaksi rekisteröityminen",
+      "url": "https://www.finlex.fi/fi/lainsaadanto/2015/379",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Säädös luettiin Finlexistä selaimessa.",
+      "foundBy": "fi-kiintio-siirto",
+      "checkedOn": "2026-12-27",
+      "resourceId": "fi-kalastuslaki-kaupallinen-kalastaja"
+    },
+    {
+      "id": "fi-siirrettavan-kayttooikeuden-siirto-lahde",
+      "name": "Siirrettävien käyttöoikeuksien siirtäminen kalastuksessa",
+      "url": "https://www.finlex.fi/fi/lainsaadanto/2016/1048",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "reason": "Säädös luettiin Finlexistä selaimessa.",
+      "foundBy": "fi-kiintio-siirto",
+      "checkedOn": "2026-12-27",
+      "resourceId": "fi-siirrettavan-kayttooikeuden-siirto"
     }
   ],
   "expectedInstruments": [
@@ -281,6 +308,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Koulutushaku: Ammattiopisto Livian kalatalouden perustutkinto lisättiin Opintopolun sivun perusteella."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Lisättiin kalastuslain rekisteröitymissäännökset ja siirrettävän käyttöoikeuden siirto."
     }
   ]
 }
