@@ -3304,6 +3304,19 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "ma-hal.hu",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://ma-hal.hu/",
+      "readOn": "2026-12-28",
+      "finding": "No legal notice or terms page is linked on the site; its footer carries only the general line \"Minden jog fenntartva\". Records quote briefly, with attribution and a link.",
+      "route": "Short attributed quotes and a link; withdraw on request.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
