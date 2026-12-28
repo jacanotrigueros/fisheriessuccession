@@ -3,7 +3,7 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
-## Unreleased
+## 1.22.0 — 2026-12-28
 
 - Read the PDF that a viewer page embeds, as legislation.mt does.
 - Run the territory check from the source watch, on changed territories each Monday and by hand, split by country into parallel jobs.
