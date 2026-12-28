@@ -6,7 +6,7 @@
     "region": "utrecht"
   },
   "language": "nl",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": [
     "Voor Utrecht is nog niet vastgesteld of er een afzonderlijke regeling voor overdracht van beroepsvisserij of aquacultuur bestaat."
   ],
@@ -56,6 +56,37 @@
       "date": "2026-12-05",
       "by": "RESEARCHER",
       "summary": "De toegelaten procedures staan in de landelijke editie bij RVO en de NVWA. Voor deze provincie is geen afzonderlijk record toegelaten."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "27.12.2026: voor Utrecht gezocht naar overname van vaartuig en visrechten, vergunningen, aquacultuur en steun aan nieuwe ondernemers. Geen provinciale regeling gevonden; dat betekent niet dat er niets bestaat."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "nl-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "Op 27.12.2026 gezocht: „Utrecht provincie beroepsvisserij visrechten overdracht bedrijfsovername binnenvisserij Vecht Loosdrecht”. Gezien: RVO-pagina's over visrecht en binnenvisserij, een artikel van binnenlandsbestuur.nl en bestemmingsplanstukken. Geen eigen regeling van Utrecht voor overname van een vissersvaartuig en visrechten gevonden. Grotendeels alleen zoekresultaten beoordeeld; dit bewijst niet dat er niets bestaat. Landelijke procedures horen bij de landelijke brief.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "nl-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "Op 27.12.2026 gezocht: „Utrecht provincie beroepsvisserij visrechten overdracht bedrijfsovername binnenvisserij Vecht Loosdrecht”. Gezien: RVO-pagina's over visrecht en binnenvisserij, een artikel van binnenlandsbestuur.nl en bestemmingsplanstukken. Geen eigen regeling van Utrecht voor overdracht van een beroepsvisvergunning gevonden. Grotendeels alleen zoekresultaten beoordeeld; dit bewijst niet dat er niets bestaat. Landelijke procedures horen bij de landelijke brief.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "nl-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "Op 27.12.2026 gezocht: „provincie Utrecht viskwekerij aquacultuur overname subsidie nieuwe ondernemers opleiding visserij”. In de resultaten geen eigen procedure of begeleiding van Utrecht voor de overdracht van een aquacultuurbedrijf en vergunningen gezien. Alleen zoekresultaten of de hierboven genoemde stukken beoordeeld; dit bewijst niet dat er niets bestaat. De procedures van RVO en NVWA horen bij de landelijke brief.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "nl-expected-4",
+      "status": "NOT_FOUND",
+      "reason": "Op 27.12.2026 gezocht: „provincie Utrecht viskwekerij aquacultuur overname subsidie nieuwe ondernemers opleiding visserij” en, landelijk, „Nederland EMFAF 2021-2027 visserijgroep FLAG CLLD lokale actiegroep visserij provincie jonge vissers”. Gezien: landelijke RVO-regelingen en stukken uit andere provincies. Geen subsidie of begeleiding van Utrecht voor nieuwe ondernemers in visserij of aquacultuur gevonden; geen FLAG-groep in de resultaten gezien. Alleen zoekresultaten beoordeeld; dit bewijst niet dat er niets bestaat.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

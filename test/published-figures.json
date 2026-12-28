@@ -30,13 +30,60 @@
   "countries/si.json": ["countryContext|2026-12-15|7570f8699bd5524f"],
   "countries/sk.json": ["countryContext|2026-12-23|9772552725b22eab"],
   "insights/european-aquatic.json": ["headline|2024|2026-12-06|267babb927041b5d", "memberStates|2024|2026-12-06|efb5707c465c2301"],
+  "regions/es/cantabria.json": [
+    "cantabria-primer-barco-jovenes-pescadores|BUDGET_TOTAL|50000|2026-07-16|https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=438171"
+  ],
+  "regions/es/galicia.json": [
+    "galicia-embarque-estudiantes-nautico-pesqueros|AID_PER_BENEFICIARY_MAX|40000|2026-05-26|https://www.xunta.gal/dog/Publicados/2026/20260526/AnuncioG0427-120526-0001_es.html",
+    "galicia-embarque-estudiantes-nautico-pesqueros|BUDGET_TOTAL|350000|2026-05-26|https://www.xunta.gal/dog/Publicados/2026/20260526/AnuncioG0427-120526-0002_es.html"
+  ],
+  "regions/es/pais-vasco.json": [
+    "euskadi-formacion-a-bordo|AID_PER_BENEFICIARY_MAX|40000|2026-06-11|https://www.euskadi.eus/bopv2/datos/2026/06/2602555a.shtml"
+  ],
   "regions/it/emilia-romagna.json": [
     "emilia-romagna-giovani-pescatori|AID_PER_BENEFICIARY_MAX|10000|2025-05-19|https://bur.regione.emilia-romagna.it/area-bollettini/n-132-del-27-05-2025-parte-seconda/pn-feampa-2021-2027-reg-ue-1139-2021-approvazione-avviso-pubblico-di-attuazione-delle-azioni-6-e-7-dellobiettivo-specifico-1-1-azione-6-cod-intervento-111602-operazione-6-azione-7-cod-intervento-111702-operazione-64-azioni-di-sostegno-ai-giovani-pescatori/avviso-pubblico-e-allegati-ban-2025-05-20-1747735149",
     "emilia-romagna-giovani-pescatori|AID_PER_BENEFICIARY_MAX|75000|2025-05-19|https://bur.regione.emilia-romagna.it/area-bollettini/n-132-del-27-05-2025-parte-seconda/pn-feampa-2021-2027-reg-ue-1139-2021-approvazione-avviso-pubblico-di-attuazione-delle-azioni-6-e-7-dellobiettivo-specifico-1-1-azione-6-cod-intervento-111602-operazione-6-azione-7-cod-intervento-111702-operazione-64-azioni-di-sostegno-ai-giovani-pescatori/avviso-pubblico-e-allegati-ban-2025-05-20-1747735149"
+  ],
+  "regions/it/puglia.json": [
+    "puglia-giovani-pescatori|AID_PER_BENEFICIARY_MAX|30000|2026-12-11|https://feamp.regione.puglia.it/documents/4988666/9365242/DET_100_11_12_2026.pdf/76d5672a-a901-ab82-369a-43fdc2c7765b?t=1797880473439",
+    "puglia-giovani-pescatori|AID_PER_BENEFICIARY_MAX|75000|2026-12-11|https://feamp.regione.puglia.it/documents/4988666/9365242/DET_100_11_12_2026.pdf/76d5672a-a901-ab82-369a-43fdc2c7765b?t=1797880473439"
   ],
   "regions/it/veneto.json": [
     "veneto-premio-giovani-acquacoltori|AID_PER_BENEFICIARY_BASE|30000|2025-10-14|https://bandi.regione.veneto.it/Public/Download?idAllegato=35306",
     "veneto-premio-giovani-acquacoltori|BUDGET_TOTAL|300000|2025-10-14|https://bandi.regione.veneto.it/Public/Download?idAllegato=35306",
     "veneto-primo-peschereccio-giovani|BUDGET_TOTAL|150000|2025-10-14|https://bandi.regione.veneto.it/Public/Download?idAllegato=35305"
+  ],
+  "regions/lt/alytaus-rajonas.json": [
+    "alytaus-rajonas-pietvakariu-zvvg-bivp-1|AID_PER_BENEFICIARY_MAX|100247.37|2026-11-12|https://pietvakariu-zrvvg.lt/wp-content/uploads/2026/11/Kvietimo-Nr.-16-kvietimas-teikti-vietos-projektus.pdf",
+    "alytaus-rajonas-pietvakariu-zvvg-bivp-1|BUDGET_TOTAL|300742.11|2026-11-12|https://pietvakariu-zrvvg.lt/wp-content/uploads/2026/11/Kvietimo-Nr.-16-kvietimas-teikti-vietos-projektus.pdf"
+  ],
+  "regions/lt/kazlu-rudos.json": [
+    "kazlu-rudos-pietvakariu-zvvg-bivp-1|AID_PER_BENEFICIARY_MAX|100247.37|2026-11-12|https://pietvakariu-zrvvg.lt/wp-content/uploads/2026/11/Kvietimo-Nr.-16-kvietimas-teikti-vietos-projektus.pdf",
+    "kazlu-rudos-pietvakariu-zvvg-bivp-1|BUDGET_TOTAL|300742.11|2026-11-12|https://pietvakariu-zrvvg.lt/wp-content/uploads/2026/11/Kvietimo-Nr.-16-kvietimas-teikti-vietos-projektus.pdf"
+  ],
+  "regions/lt/lazdiju-rajonas.json": [
+    "lazdiju-rajonas-pietvakariu-zvvg-bivp-1|AID_PER_BENEFICIARY_MAX|100247.37|2026-11-12|https://pietvakariu-zrvvg.lt/wp-content/uploads/2026/11/Kvietimo-Nr.-16-kvietimas-teikti-vietos-projektus.pdf",
+    "lazdiju-rajonas-pietvakariu-zvvg-bivp-1|BUDGET_TOTAL|300742.11|2026-11-12|https://pietvakariu-zrvvg.lt/wp-content/uploads/2026/11/Kvietimo-Nr.-16-kvietimas-teikti-vietos-projektus.pdf"
+  ],
+  "regions/lt/prienu-rajonas.json": [
+    "prienu-rajonas-pietvakariu-zvvg-bivp-1|AID_PER_BENEFICIARY_MAX|100247.37|2026-11-12|https://pietvakariu-zrvvg.lt/wp-content/uploads/2026/11/Kvietimo-Nr.-16-kvietimas-teikti-vietos-projektus.pdf",
+    "prienu-rajonas-pietvakariu-zvvg-bivp-1|BUDGET_TOTAL|300742.11|2026-11-12|https://pietvakariu-zrvvg.lt/wp-content/uploads/2026/11/Kvietimo-Nr.-16-kvietimas-teikti-vietos-projektus.pdf"
+  ],
+  "regions/lv/limbazu.json": [
+    "lv-limbazu-jurkante-piekrastes-uznemumi|BUDGET_TOTAL|954125.81|2026-12-27|https://www.lad.gov.lv/lv/media/17657/download"
+  ],
+  "regions/lv/talsu.json": ["lv-talsu-zkba-piekraste|BUDGET_TOTAL|310000|2026-12-27|https://www.lad.gov.lv/lv/media/17564/download"],
+  "regions/lv/ventspils-novads.json": [
+    "lv-ventspils-novads-zkba-piekraste|BUDGET_TOTAL|310000|2026-12-27|https://www.lad.gov.lv/lv/media/17564/download"
+  ],
+  "regions/lv/ventspils.json": [
+    "lv-ventspils-zkba-piekraste|BUDGET_TOTAL|310000|2026-12-27|https://www.lad.gov.lv/lv/media/17564/download"
+  ],
+  "regions/pt/algarve.json": [
+    "algarve-gal-pesca-sotavento|AID_PER_BENEFICIARY_MAX|200000|2026-12-27|https://backoffice.mar2030.pt/uploads/MAR_2030_2026_3_1a_alteracao_641a277ea3.pdf",
+    "algarve-gal-pesca-sotavento|BUDGET_TOTAL|1031336.85|2026-12-27|https://backoffice.mar2030.pt/uploads/MAR_2030_2026_3_1a_alteracao_641a277ea3.pdf"
+  ],
+  "regions/pt/regiao-autonoma-da-madeira.json": [
+    "pt-madeira-arranque-jovens-pescadores|BUDGET_TOTAL|320000|2026-12-27|https://backoffice.mar2030.pt/uploads/MAR_2030_2026_27_a793d563c2.pdf"
   ]
 }

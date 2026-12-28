@@ -6,7 +6,7 @@
     "region": "licko-senjska"
   },
   "language": "hr",
-  "updatedOn": "2026-12-06",
+  "updatedOn": "2026-12-27",
   "context": ["Za područje Ličko-senjska županija još nije potvrđena posebna mjera za prijenos ribarskog ili akvakulturnog poslovanja."],
   "portals": [],
   "openData": [],
@@ -48,6 +48,37 @@
       "date": "2026-11-30",
       "by": "RESEARCHER",
       "summary": "Pronađena PDF pista; dokument nije otvoren ni pregledan. Županijski instrumenti nisu provjereni."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Očekivani instrumenti provjereni pretragama usmjerenima na županiju i FLAG koji je pokriva; za županiju nije pronađen poseban instrument za ono što je ovdje odgovoreno."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "hr-instrument-1",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Traženo (mladi ribari, plovilo): pročitan članak o natječaju FLAG-a Tramuntana (2025.) za radionice plovila, opremu i alate, ne za prvu kupnju; nije pronađena županijska potpora. Nacionalne mjere i propisi obrađuju se na razini države.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-2",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Traženo (povlastica, plovilo): u rezultatima nije pronađen poseban županijski postupak ili savjetovanje za prijenos povlastice. Nacionalne mjere i propisi obrađuju se na razini države.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-3",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Traženo (pastrva, marikultura, koncesija, prijenos): samo rezultati pretrage; nije pronađen poseban županijski postupak ili usluga za prijenos dozvole ili uzgajališta. Nacionalne mjere i propisi obrađuju se na razini države.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-4",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Županiju pokrivaju FLAG-ovi Tramuntana i Četiri rijeke (Otočac). Pročitane su njihove strategije 2021.–2027. (dijelom): nema posebne mjere za obuku ili ulazak novih ribara; edukacija je samo aktivnost unutar drugih mjera.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

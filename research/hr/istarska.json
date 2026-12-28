@@ -6,7 +6,7 @@
     "region": "istarska"
   },
   "language": "hr",
-  "updatedOn": "2026-12-06",
+  "updatedOn": "2026-12-27",
   "context": ["Za područje Istarska županija još nije potvrđena posebna mjera za prijenos ribarskog ili akvakulturnog poslovanja."],
   "portals": [],
   "openData": [],
@@ -48,6 +48,37 @@
       "date": "2026-11-30",
       "by": "RESEARCHER",
       "summary": "Pronađena PDF pista; dokument nije otvoren ni pregledan. Županijski instrumenti nisu provjereni."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Očekivani instrumenti provjereni pretragama usmjerenima na županiju i FLAG koji je pokriva; za županiju nije pronađen poseban instrument za ono što je ovdje odgovoreno."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "hr-instrument-1",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Traženo (mladi ribari, prva kupnja plovila): u rezultatima nije pronađena županijska potpora (stranica Pinna nobilis iz razdoblja 2014.–2020. imala je takvu podmjeru, što je proteklo razdoblje). Nacionalne mjere i propisi obrađuju se na razini države.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-2",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Traženo (prijenos povlastice): u rezultatima (istra-istria.hr, propisi) nije pronađen poseban županijski postupak ili savjetovanje. Nacionalne mjere i propisi obrađuju se na razini države.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-3",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Traženo (uzgajalište, Lim, koncesija, prijenos): samo rezultati pretrage; nije pronađen županijski postupak za prijenos dozvole ili uzgajališta. Nacionalne mjere i propisi obrađuju se na razini države.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-4",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Istru pokrivaju FLAG-ovi Alba, Istarska batana, Istarski švoj i Pinna nobilis. Pročitana strategija FLAG-a Istarski švoj nema posebne mjere za obuku ili ulazak novih ribara; kod Pinna nobilis pročitana je samo strategija 2014.–2020. Strategije Albe i Istarske batane nisu pročitane.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

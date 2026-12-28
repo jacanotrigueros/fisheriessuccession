@@ -6,7 +6,7 @@
     "region": "cantabria"
   },
   "language": "es",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-26",
   "context": [
     "La división territorial de Cantabria sirve para investigar recursos específicos y no supone que exista una ayuda o un permiso transferible.",
     "Los permisos de buque, las autorizaciones acuícolas y la propiedad del negocio son cuestiones diferentes: no se presume la transferencia automática de ninguno."
@@ -52,6 +52,17 @@
       "reason": "Norma leída en el texto consolidado del BOE, cuyas condiciones permiten citar y enlazar.",
       "foundBy": "es-cantabria-pesca",
       "checkedOn": "2026-12-22"
+    },
+    {
+      "id": "es-cantabria-primer-barco-2026",
+      "name": "Ayudas para la compra del primer barco por jóvenes pescadores",
+      "url": "https://www.cantabria.es/detalle/-/journal_content/56_INSTANCE_DETALLE/16401/35349495",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "reason": "Página del Gobierno de Cantabria y extracto del BOC de 2026 leídos en navegador; ningún aviso leído prohíbe citar ni enlazar.",
+      "foundBy": "es-cantabria-fempa",
+      "checkedOn": "2026-12-26",
+      "resourceId": "cantabria-primer-barco-jovenes-pescadores"
     }
   ],
   "log": [
@@ -69,6 +80,11 @@
       "date": "2026-12-04",
       "by": "CLAUDE (Claude Code)",
       "summary": "Admitida la ficha cantabria-cambio-titular-acuicultura tras leer la página y las condiciones de uso."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Admitida la ayuda al primer barco tras leer la página del Gobierno de Cantabria, el extracto de la convocatoria de 2026 en el BOC y el aviso legal del BOC."
     }
   ]
 }

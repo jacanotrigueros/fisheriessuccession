@@ -3,11 +3,11 @@
   "schemaId": "country-snapshot",
   "country": "EE",
   "officialName": "Eesti",
-  "published": "2026-12-22",
+  "published": "2026-12-27",
   "summary": "Siit leiad ametlikest allikatest pärinevat teavet ajaloolise püügiõiguse võõrandamise, kalalaevade registri, kutselise kalapüügi lubade ja vesiviljeluse tegevusloa kohta.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "22. detsembril 2026 loeti kalapüügiseadust ning Põllumajandus- ja Toiduameti lehti kalalaevade registri, püügilubade ja vesiviljeluse kohta. Toetused, koolitus, nõustamine ja keskkonnalubade üleandmine ei ole veel dokumenteeritud.",
+    "note": "22. detsembril 2026 loeti kalapüügiseadust ning Põllumajandus- ja Toiduameti lehti kalalaevade registri, püügilubade ja vesiviljeluse kohta. 26. detsembril 2026 lisati rannakaluri kutse. Toetused, muu koolitus, nõustamine ja keskkonnalubade üleandmine ei ole veel dokumenteeritud.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
@@ -24,6 +24,18 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://pta.agri.ee/ettevotjale-tootjale-ja-turustajale/loomakasvatus/vesiviljelus"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://kalurikutse.ee/"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://kalurikutse.ee/materjalid/taotlemise-eeltingimused/"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.pria.ee/toetused/vesiviljeluse-investeeringutoetus-taastuvenergia"
       }
     ]
   },
@@ -36,6 +48,20 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-22",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-ee-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
       }
     ]
@@ -167,12 +193,163 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ee-rannakaluri-kutse",
+      "generatorId": "claude-ee-2026-12-26",
+      "name": "Rannakaluri kutse (tase 4) ja täienduskoolitus",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Eesti Kalurite Liit",
+      "operatorType": "UNKNOWN",
+      "whatItOffers": "Reguleeritud rannakaluri kutse, mis annab õiguse tegutseda kutselise kalurina. Kutseandja lehe järgi korraldab täienduskoolitusi Hiiumaa gümnaasium ja rakenduslik kolledž (HIIG+).",
+      "whoCanUseIt": "Taotlejal peab olema varasem rannapüügi kogemus ja ta peab kutseeksami päeval olema vähemalt 18-aastane.",
+      "howToAccess": "Varasema rannapüügi kogemuse saamiseks tuleb käia püügil kaasas kaluriga, kellel on Eestis antud rannakaluri kutse ja kes on kantud kalapüügiloale. Lehe lugemise päeval teatas kutseandja, et kuni 2026. aasta lõpuni taotlemise dokumente vastu ei võeta; vaata lehelt uut vooru.",
+      "accessUrl": "https://kalurikutse.ee/",
+      "sources": [
+        {
+          "url": "https://kalurikutse.ee/",
+          "title": "Kutsetunnistus rannakalurile - Eesti Kalurite Liit",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Rannakaluri kutse(tunnistus) annab õiguse tegutseda kutselise kalurina, sest rannakaluri kutse on Eestis reguleeritud.",
+            "KUNI 2026. AASTA LÕPUNI KUTSE TAOTLEMISE DOKUMENTIDE VASTUVÕTTU EI TOIMU.",
+            "Hiiumaa gümnaasium ja rakenduslik kolledž (HIIG+)",
+            "Rannakalur, tase 4"
+          ]
+        },
+        {
+          "url": "https://kalurikutse.ee/materjalid/taotlemise-eeltingimused/",
+          "title": "Rannakaluri kutse taotlemise eeltingimused - Eesti Kalurite Liit",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Ilma varasema rannapüügi kogemuseta rannakaluri kutset taotleda ei saa.",
+            "Varasema rannapüügi kogemuse omandamiseks on vaja käia püügil kaasas kaluri(te)ga, kellel on Eestis antud rannakaluri kutse(tunnistus) ja kes on kantud kalapüügiloale.",
+            "Kutse taotleja peab olema kutseeksami päeval vähemalt 18-aastane."
+          ]
+        },
+        {
+          "url": "https://pta.agri.ee/ettevotjale-tootjale-ja-turustajale/kutseline-kalapuuk/puugiload-ja-voimalused",
+          "title": "Püügiload ja -võimalused | Põllumajandus- ja Toiduamet",
+          "consultedOn": "2026-12-26",
+          "quotes": ["Kaluri kalapüügiloale kantud kaluri kutsekvalifikatsioon peab olema vähemalt \"Rannakalur, tase 4\"."]
+        },
+        {
+          "url": "https://www.riigiteataja.ee/akt/112052026037",
+          "title": "Kalapüügiseadus, § 60",
+          "consultedOn": "2026-12-22",
+          "quotes": [
+            "Ajaloolist püügiõigust on lubatud võõrandada isikule, kellele tohib anda kalapüügiluba.",
+            "Käesoleva paragrahvi lõikes 1 nimetatud võõrandamise tehing peab olema notariaalselt tõestatud."
+          ]
+        }
+      ],
+      "notes": "Rannakaluri kutse ei asenda kaluri kalapüügiluba. Ajaloolise püügiõiguse võõrandamine on eraldi toiming.",
+      "metaTitle": "Rannakaluri kutse ja koolitus Eestis",
+      "metaDescription": "Rannakaluri kutse eeltingimused: varasem rannapüügi kogemus kutselise kaluri kõrval ja vähemalt 18 aasta vanus."
+    },
+    {
+      "generatorId": "claude-regions-2026-12-27",
+      "id": "ee-vesiviljeluse-investeeringutoetus-taastuvenergia",
+      "name": "Vesiviljeluse investeeringutoetus (taastuvenergia) 2025",
+      "metaTitle": "Vesiviljeluse investeeringutoetus (taastuvenergia)",
+      "metaDescription": "PRIA toetus vesiviljeluse taastuvenergia investeeringuteks, EMKVF-i rahaga. Taotluste vastuvõtt lõppes 12. mail 2026.",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Põllumajanduse Registrite ja Informatsiooni Amet (PRIA)",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Toetus taastuva energiaallika kasutuselevõtu investeeringuteks vesiviljeluses; ühikuhinnaga toetatakse päikeseenergia tootmisseadmega seotud kulusid.",
+      "howToAccess": "Taotluste vastuvõtt lõppes 12. mail 2026. Uue vooru kohta vaadake PRIA lehte.",
+      "accessUrl": "https://www.pria.ee/toetused/vesiviljeluse-investeeringutoetus-taastuvenergia",
+      "languages": ["et"],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "Euroopa Merendus- , Kalandus- ja Vesiviljelusfondist",
+          "sourceUrl": "https://www.pria.ee/toetused/vesiviljeluse-investeeringutoetus-taastuvenergia"
+        }
+      ],
+      "calls": [
+        {
+          "id": "2025",
+          "name": "Taotlusvoor 2025",
+          "state": "CLOSED",
+          "opens": "2025-05-07",
+          "closes": "2026-05-12",
+          "sourceUrl": "https://www.pria.ee/toetused/vesiviljeluse-investeeringutoetus-taastuvenergia",
+          "consultedOn": "2026-12-27"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.pria.ee/toetused/vesiviljeluse-investeeringutoetus-taastuvenergia",
+          "title": "Vesiviljeluse investeeringutoetus (taastuvenergia) 2025, PRIA",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Toetuse eesmärk on toetada investeeringuid taastuva energiaallika kasutuselevõtuks.",
+            "Ühikuhinnaga toetatakse päikeseenergia tootmisseadme kasutuselevõtmisega seotud kulusid.",
+            "mida rahastatakse 70% ulatuses Euroopa Merendus- , Kalandus- ja Vesiviljelusfondist",
+            "Toetustaotlusi saab esitada alates 7. maist 2025.",
+            "Taotluste vastuvõtt lõppes 12. mail 2026.",
+            "füüsilisest isikust ettevõtja või äriühing, kelle põhitegevusala on vesiviljelustoodete tootmine",
+            "kalandusturu korraldamise seaduse § 12 alusel tunnustatud vesiviljelussektori tootjaorganisatsioon",
+            "äriühingust taotleja on mikro-, väikese või keskmise suurusega ettevõtja"
+          ]
+        }
+      ],
+      "whoCanUseIt": "Toetust sai taotleda füüsilisest isikust ettevõtja või äriühing, kelle põhitegevusala on vesiviljelustoodete tootmine, samuti kalandusturu korraldamise seaduse § 12 alusel tunnustatud vesiviljelussektori tootjaorganisatsioon. Äriühingust taotleja pidi olema mikro-, väike- või keskmise suurusega ettevõtja."
+    },
+    {
+      "generatorId": "claude-regions-2026-12-27",
+      "kind": "ADVICE",
+      "status": "ACTIVE",
+      "operatorType": "UNKNOWN",
+      "calls": [],
+      "id": "ee-kalanduse-teabekeskus",
+      "name": "Kalanduse teabekeskus",
+      "metaTitle": "Eesti: kalanduse teabekeskus",
+      "metaDescription": "Kalanduse teabekeskus jagab kalapüügi ja vesiviljeluse ettevõtjatele teavet ja nõuandeid ning korraldab koolitusi.",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Kalanduse teabekeskus",
+      "whatItOffers": "Teabekeskus kogub ja analüüsib valdkondlikke andmeid, korraldab koolitusi ja uuringuid ning levitab teavet, nõuandeid ja häid tavasid.",
+      "whoCanUseIt": "Kalapüügi, vesiviljeluse ning vee-elusressursside väärindamise valdkonnas tegutsevad ettevõtjad.",
+      "howToAccess": "Avage teabekeskuse leht.",
+      "accessUrl": "https://www.kalateave.ee/et/ktk/teabekeskusest",
+      "languages": ["et"],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "Euroopa Merendus-, Kalandus-, ja Vesiviljelusfondi",
+          "sourceUrl": "https://www.kalateave.ee/et/ktk/teabekeskusest"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.kalateave.ee/et/ktk/teabekeskusest",
+          "title": "Kalanduse teabekeskus",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "kalapüügi, vesiviljeluse ning vee-elusressursside väärindamise valdkonnas tegutsevate ettevõtjate teadmiste taseme tõstmisse",
+            "kogutakse ja analüüsitakse valdkondlikke andmeid, korraldatakse ja koordineeritakse valdkondliku majandustegevusega seotud koolitusi, uuringuid ja katseprojekte",
+            "levitatakse valdkondlikku teavet, nõuandeid ja häid tavasid",
+            "Euroopa Merendus-, Kalandus-, ja Vesiviljelusfondi rakenduskava 2021–2027"
+          ]
+        }
+      ]
     }
   ],
   "news": [],
   "limitations": [
     "Kalapüügiloa või keskkonnaloa üleminek uuele omanikule ei ole dokumenteeritud.",
-    "Koolitus ja nõustamine kutselise kalapüügi ja vesiviljeluse alal ei ole veel dokumenteeritud.",
+    "Vesiviljeluse koolitus ja nõustamine ning kalapüügi nõustamine ei ole veel dokumenteeritud.",
     "Avatud toetust esimese kalalaeva soetamiseks ei ole dokumenteeritud. Muid toetusi ei ole kontrollitud."
   ],
   "metaTitle": "Eesti: võta üle kalalaev või vesiviljelusettevõte",

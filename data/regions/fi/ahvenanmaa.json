@@ -4,12 +4,25 @@
   "country": "FI",
   "region": "ahvenanmaa",
   "officialName": "Ahvenanmaa",
-  "published": "2026-12-05",
-  "summary": "Tällä sivulla näkyvät valtakunnalliset palvelut eivät lähteidensä mukaan koske Ahvenanmaata. Ahvenanmaan omia lähteitä ei ole vielä luettu.",
+  "published": "2026-12-27",
+  "summary": "Ahvenanmaan omista lähteistä tällä sivulla on kalataloustuki, neuvonnan järjestäjät, kalastusaluksen omistajanvaihdoksen rekisteröinti ja kalanviljelyn ympäristöluvan siirtoa koskeva sääntö.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Ahvenanmaan omien lähteiden tarkistus tätä hakemistoa varten on vielä kesken.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "27. joulukuuta 2026 luettiin Stöd.ax-sivuston kalataloussivuja, EHFVF-ohjelman toteutusperiaatteet sekä Ålex-kokoelman säädöksiä aluksen rekisteröinnistä ja ympäristöluvista. Kalastusyrityksen yhtiöosuuksien siirtoa ja vesialueen käyttöoikeuksia ei ole selvitetty.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.stod.ax/fiskeri"
+      },
+      {
+        "method": "KNOWN_SOURCE",
+        "detail": "https://www.stod.ax/sites/default/files/attachments/page/St%C3%B6dprinciper%20EHFVF%20november%202026.pdf"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.regeringen.ax/alandsk-lagstiftning/alex"
+      }
+    ]
   },
   "metadata": {
     "language": "fi",
@@ -20,10 +33,237 @@
         "tool": "OTHER",
         "model": "Territorial catalogue",
         "promptVersion": "1.0.0"
+      },
+      {
+        "id": "claude-fi-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "2.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "id": "fi-ahvenanmaa-ehfvf-uudet-yrittajat",
+      "generatorId": "claude-fi-2026-12-27",
+      "name": "Ahvenanmaan EHFVF-tuki yrityksille ja uusille kalastajille",
+      "metaTitle": "Ahvenanmaa: EHFVF-tuki aloittavalle kalastajalle",
+      "metaDescription": "Ahvenanmaan maakunnan hallituksen EHFVF-tuki kalastuksen ja vesiviljelyn yrityksille: ehdot uusille yrittäjille, tukitaso ja hakutapa.",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Ålands landskapsregering",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Euroopan meri-, kalatalous- ja vesiviljelyrahaston (EHFVF) tukea ammattikalastuksen tuotantoon liittyviin investointeihin, mukaan lukien investoinnit uusille kalastajille, sekä tukea vesiviljelyyn. Ammattikalastuksen investointihankkeissa tuki on enintään 40 prosenttia tukikelpoisista kustannuksista ja enintään 600 000 euroa, ja prosenttiosuutta voidaan nostaa sivulla mainituin ehdoin. Asetuksen 17, 18 tai 19 artiklan mukaisessa tuessa ammattikalastajille tuki on enintään 40 prosenttia.",
+      "whoCanUseIt": "Ammattikalastuksessa tuensaajan on oltava ammattikalastajarekisterissä, omistettava kalastusalusrekisteriin merkitty vene ja täytettävä ammattikalastajan kriteerit. Uudessa toiminnassa kriteerien täyttymisen edellytykset arvioidaan hakijan laatiman kehittämissuunnitelman perusteella. Vesiviljelyssä ja kalanjalostuksessa yrittäjän on harjoitettava toimintaa kokoaikaisena tai pääasiallisena työnä. Hakijan toiminnalla on oltava kiinteä toimipaikka Ahvenanmaalla; poikkeuksena ovat tutkimuslaitosten ja vastaavien asiantuntijatahojen toteuttamat tutkimus- ja kehittämishankkeet. Elinkeinonharjoittajan on osoitettava, että sillä on edellytykset kannattavaan toimintaan, ja sen on täytettävä elinkeino-oikeutta koskevan maakuntalain (1996:47) ehdot. Kalastus- ja vesiviljelytuotteiden jalostukseen tukea voidaan myöntää vain pienille ja keskisuurille yrityksille. Jos hakija on yhtiö, vähintään puolten osakkaista pitäisi täyttää ammattikalastajan vaatimukset.",
+      "howToAccess": "Haku tehdään sähköisesti Hyrrä-palvelussa. Tukea voi hakea jatkuvasti tai määräaikaisissa hauissa, jotka maakunnan hallitus ilmoittaa erikseen. Kustannukset ovat tukikelpoisia vasta, kun hakemus on jätetty.",
+      "accessUrl": "https://www.stod.ax/fiskeri/hallbart-fiske/investeringar-fiske",
+      "languages": ["sv"],
+      "calls": [],
+      "notes": "Sivu ei kerro, että jokin määräaikainen haku olisi juuri nyt auki. Tuki ei ole vain nuorille. Maakunnan hallitus päättää tuesta.",
+      "sources": [
+        {
+          "url": "https://www.stod.ax/fiskeri/hallbart-fiske/investeringar-fiske",
+          "title": "Investeringar i fiske, Stöd.ax",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "investeringar för nya fiskare och åtgärder för att förbättra energieffektiviteten inom fisket.",
+            "För investeringsprojekt inom yrkesfisket är stödbeloppet högst 40 procent av investeringens stödberättigade kostnader.",
+            "För stöd till yrkesfiskare enligt artikel 17, 18 eller 19 i EHFVF-förordningen är stödet högst 40 procent."
+          ],
+          "locator": "Stödnivåer och villkor",
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://www.stod.ax/sites/default/files/attachments/page/St%C3%B6dprinciper%20EHFVF%20november%202026.pdf",
+          "title": "Principer för genomförande av EHFVF:s program 2021-2027 (reviderat 25.11.2026), Ålands landskapsregering",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Stöd kan sökas kontinuerligt eller genom ett tidsbundet ansökningsförfarande.",
+            "Stöd till enskilda näringsidkare eller företag inom yrkesfisket kan beviljas endast om stödtagaren finns registrerad i yrkesfiskarregistret, har en båt registrerad i fiskefartygsregistret",
+            "Vid nyetablering eller utveckling av verksamheten bedöms förutsättningarna att uppnå kriterierna för egentlig yrkesfiskare på basen av en utvecklingsplan",
+            "För investeringsprojekt inom yrkesfisket är stödbeloppet högst 40 procent av investeringens stödberättigade kostnader, dock högst 600 000 euro.",
+            "Sökandens verksamhet ska ha fast driftsställe på Åland, dock med undantag av forsknings- och utvecklingsprojekt som genomförs av forskningsinstans eller motsvarande sakkunniga aktörer.",
+            "Om sökanden är en näringsidkare ska denne ha förutsättningar för lönsam verksamhet, vilket åligger sökanden att påvisa.",
+            "Näringsidkare ska uppfylla villkoren enligt gällande landskapslag (1996:47) om rätt att utöva näring.",
+            "Stöd för beredning av fiskeri- och vattenbruksprodukter kan endast beviljas till små och medelstora företag.",
+            "Om sökanden är ett bolag bör minst hälften av delägarna uppfylla kraven för yrkesfiskare."
+          ],
+          "locator": "s. 2-5 (PDF), luvut 3, 4 ja 5",
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://www.stod.ax/fiskeri",
+          "title": "Fiskeri, Stöd.ax",
+          "consultedOn": "2026-12-27",
+          "quotes": ["Observera att kostnader är stödberättigade först efter att ansökan skickats in via Hyrrä."],
+          "locator": "Så här ansöker du om EHFVF-stöd",
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fi-ahvenanmaa-kalatalousneuvonta",
+      "generatorId": "claude-fi-2026-12-27",
+      "name": "Kalastuksen ja kalanviljelyn neuvonta Ahvenanmaalla",
+      "metaTitle": "Ahvenanmaa: kalastuksen ja kalanviljelyn neuvonta",
+      "metaDescription": "Ahvenanmaan maakunnan hallituksen tukisivuston mukaan Ålands fiskare ja Ålands fiskodlarförening hoitavat kalatalouden neuvontaa.",
+      "kind": "ADVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Ålands fiskare ja Ålands fiskodlarförening",
+      "operatorType": "UNKNOWN",
+      "whatItOffers": "Maakunnan hallituksen kalataloustukien sivu ohjaa neuvontaa tarvitsevat näille kahdelle yhdistykselle.",
+      "howToAccess": "Ota yhteyttä Ålands fiskare -järjestöön tai Ålands fiskodlarförening -yhdistykseen.",
+      "accessUrl": "https://www.stod.ax/fiskeri",
+      "languages": ["sv"],
+      "calls": [],
+      "notes": "Lähde ei kerro neuvonnan sisältöä, hintaa eikä koulutustarjontaa, eikä erottele sisävesikalastusta.",
+      "sources": [
+        {
+          "url": "https://www.stod.ax/fiskeri",
+          "title": "Fiskeri, Stöd.ax",
+          "consultedOn": "2026-12-27",
+          "quotes": ["Ålands fiskare och Ålands fiskodlarförening har hand om rådgivning."],
+          "locator": "För rådgivning",
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fi-ahvenanmaa-kalastusaluksen-omistajanvaihdos",
+      "generatorId": "claude-fi-2026-12-27",
+      "name": "Kalastusaluksen omistajanvaihdos Ahvenanmaan kalastusalusrekisterissä",
+      "metaTitle": "Ahvenanmaa: kalastusaluksen omistajanvaihdos",
+      "metaDescription": "Ahvenanmaalla aluksen omistussuhteiden muutoksesta haetaan maakunnan hallitukselta, ja rekisteriote toimii samalla kalastuslisenssinä.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Ålands landskapsregering",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Säännöt siitä, miten kalastus- tai vesiviljelyalus kirjataan Ahvenanmaan kalastusalusrekisteriin ja mitä omistajanvaihdoksessa tehdään. Hakemus on jätettävä myös, kun aluksen omistussuhteet tai kalastuskapasiteetti muuttuvat. Kalastusaluksen rekisteriote toimii samalla kalastuslisenssinä, eikä alusta saa käyttää ansiokalastukseen ennen kuin ote ja lisenssi on annettu. Rekisteröinti edellyttää vapaata rekisteritilaa.",
+      "whoCanUseIt": "Aluksen omistaja, joka aikoo käyttää alusta ansiokalastukseen tai vesiviljelyyn. Kalastajarekisteri on erillinen: siihen merkitään maakunnassa pysyvästi asuvat ansiokalastajat.",
+      "howToAccess": "Jätä maakunnan hallitukselle hakemus lomakkeella ja liitä siihen oikeaksi todistettu jäljennös asiakirjasta, joka osoittaa omistusoikeuden siirtymisen. Katsastettavasta aluksesta on liitettävä myös jäljennökset katsastusasiakirjoista.",
+      "accessUrl": "https://www.regeringen.ax/naringsliv-foretagande/fiskerinaring/registrering-rapportering",
+      "languages": ["sv"],
+      "calls": [],
+      "notes": "Aluksen ostaminen ei yksin anna oikeutta kalastaa: rekisteriote ja lisenssi on saatava ensin. Lähteet eivät kerro, että myyjän lisenssi siirtyisi ostajalle. Omistaja, joka poistattaa aluksen rekisteristä omasta pyynnöstään, voi pitää rekisteritilan. Sitä on pyydettävä kirjallisesti samalla, kun aluksen poistamista rekisteristä pyydetään, ja lupa on voimassa enintään vuoden sen myöntämisestä. Ålex-kokoelman tekstissä voi oman ilmoituksensa mukaan olla virheitä; virallinen teksti julkaistaan Ålands författningssamling -kokoelmassa.",
+      "sources": [
+        {
+          "url": "https://www.regeringen.ax/alandsk-lagstiftning/alex/201550",
+          "title": "Landskapsförordning (2015:50) om register för fiskerinäringen, Ålex",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Den som äger ett fartyg som avses användas för fiske i förtjänstsyfte eller vattenbruk, ska ansöka om registrering av fartyget hos landskapsregeringen.",
+            "Till ansökan ska fogas en till riktigheten styrkt kopia av en handling som visar övergången av äganderätten",
+            "Ansökan ska även inlämnas vid ändring av ett fartygs fiskekapacitet eller ägoförhållanden.",
+            "För fiskefartyg fungerar registerutdraget samtidigt som fiskelicens.",
+            "Ett fartyg får inte användas för fiske i förtjänstsyfte förrän registerutdraget och fiskelicensen utfärdats.",
+            "Om ett fiskefartyg avregistreras på ägarens begäran, har ägaren rätt att hålla kvar det avregistrerade fartygets registerutrymme",
+            "Personer som är stadigvarande bosatta i landskapet och som bedriver fiske i förtjänstsyfte ska antecknas i fiskarregistret.",
+            "samt, i fråga om fartyg som ska besiktigas, även kopior av besiktningsinstrumenten.",
+            "En skriftlig begäran om kvarhållande av registerutrymmet ska lämnas in samtidigt som begäran om avregistrering av fartyget lämnas in.",
+            "Tillståndet för att hålla kvar registerutrymmet gäller för ett högst år efter att tillståndet beviljats."
+          ],
+          "locator": "2 kap. 5, 6, 8 ja 10 §; 3 kap. 12 §",
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://www.regeringen.ax/naringsliv-foretagande/fiskerinaring/registrering-rapportering",
+          "title": "Registrering och rapportering, Ålands landskapsregering",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "En förutsättning för att fartyget eller båten skall bli registrerad är att det finns fritt registerutrymme att tillgå."
+          ],
+          "locator": "Fiskefartygsregistret",
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fi-ahvenanmaa-ymparistoluvan-siirto",
+      "generatorId": "claude-fi-2026-12-27",
+      "name": "Kalanviljelyn ympäristöluvan siirto Ahvenanmaalla",
+      "metaTitle": "Ahvenanmaa: kalanviljelyn ympäristöluvan siirto",
+      "metaDescription": "Ahvenanmaalla ympäristölupa siirtyy vain toiminnan, kiinteistön tai laitoksen mukana, ja hankkija ilmoittaa siirrosta valvontaviranomaiselle.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Ålands miljö- och hälsoskyddsmyndighet",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Ahvenanmaan ympäristönsuojelulain sääntö luvan siirrosta: lupaa ei voi siirtää muuten kuin yhdessä sen toiminnan, kiinteistön tai laitoksen kanssa, jota lupa koskee. Kalanviljelyssä ravinteiden johtaminen suoraan pintaveteen on luvanvaraista, kun tuotanto on 20 tonnia kalaa vuodessa; vähintään 1 tonnin kalanviljely vuodessa vaatii ympäristöarvioinnin (miljögranskning).",
+      "whoCanUseIt": "Luvanvaraisen kalanviljelyn luovuttaja ja hankkija.",
+      "howToAccess": "Hankkija ilmoittaa siirrosta Ålands miljö- och hälsoskyddsmyndighetille, joka on sekä lupa- että valvontaviranomainen. Viranomainen voi pyynnöstä tutkia, täyttyvätkö toiminnanharjoittajaa koskevat edellytykset.",
+      "accessUrl": "https://www.regeringen.ax/alandsk-lagstiftning/alex/2008124",
+      "languages": ["sv"],
+      "calls": [],
+      "notes": "Siirtosääntö koskee lupaa (tillstånd). Lähteet eivät kerro, mitä ympäristöarviointipäätökselle tapahtuu omistajan vaihtuessa, eivätkä käsittele vesialueen käyttöoikeutta. Lupa voidaan peruuttaa, jos se siirretään toiminnanharjoittajalle, joka ei tutkinnan perusteella täytä edellytyksiä. Laitoksen ostaminen ei siten yksin varmista toiminnan jatkumista.",
+      "sources": [
+        {
+          "url": "https://www.regeringen.ax/alandsk-lagstiftning/alex/2008124",
+          "title": "Landskapslag (2008:124) om miljöskydd, Ålex",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Tillstånd kan inte överlåtas annat än tillsammans med den verksamhet, den fastighet eller den anläggning som tillståndet avser. Överlåtelsen ska anmälas till tillsynsmyndigheten av förvärvaren.",
+            "Prövningsmyndighet för tillstånd och miljögranskning enligt denna lag är Ålands miljö- och hälsoskyddsmyndighet.",
+            "Tillsynsmyndighet enligt denna lag är Ålands miljö- och hälsoskyddsmyndighet.",
+            "c) tillståndet överlåts till verksamhetsutövare som efter prövning inte bedöms uppfylla förutsättningarna avseende verksamhetsutövaren eller"
+          ],
+          "locator": "9, 20, 23 ja 27 §",
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://www.regeringen.ax/alandsk-lagstiftning/alex/2008130",
+          "title": "Landskapsförordning (2008:130) om miljöskydd, bilaga 1, Ålex",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Tillförsel av övergödande ämnen direkt i ytvatten från fiskodling med en produktion om 20 ton fisk per år. T",
+            "Fiskodling med en produktion av minst 1 ton fisk per år. G",
+            "T att tillståndsplikt gäller samt med",
+            "G att miljögranskningsplikt gäller."
+          ],
+          "locator": "Bilaga 1, 2 Primärnäringar",
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ]
+    }
+  ],
   "news": [],
-  "limitations": ["Valtakunnalliset palvelut, jotka näkyvät tällä sivulla, eivät lähteidensä mukaan koske Ahvenanmaata."]
+  "limitations": [
+    "Valtakunnallisten palvelujen ja säädösten ei pidä olettaa koskevan Ahvenanmaata.",
+    "Kalastusyrityksen yhtiöosuuksien siirtoa, vesilupia ja vesialueen käyttöoikeutta ei ole dokumentoitu."
+  ]
 }

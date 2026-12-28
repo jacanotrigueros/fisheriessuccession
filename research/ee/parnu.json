@@ -6,7 +6,7 @@
     "region": "parnu"
   },
   "language": "et",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-27",
   "context": ["Maakond on geograafiline otsinguüksus. Asutuse pädevus tuleb kontrollida allikatest."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,37 @@
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Geograafiline struktuur ja otsingupäringud ette valmistatud. Maakonna allikaid pole loetud."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Pärnu maakonna kohta otsiti oodatud instrumente; NOT_FOUND märgitud punktides maakondlikku allikat ei leitud."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "ee-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026 otsiti (Pärnu maakond; märksõnad: omaniku vahetus, püügiluba, tegevusluba, üleandmine). Otsingutulemustes ei leitud selle maakonna kohta loa või omaniku vahetuse reeglit ega vormi. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ee-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026 otsiti (Pärnu maakond; märksõnad: toetus, alustaja, noor kalur, taotlusvoor). Otsingutulemustes ei leitud selle maakonna kohta toetust alustavale või noorele kalurile ega vesiviljelejale. Kalanduspiirkonna tegevusrühm: Pärnumaa kalanduspiirkond (Liivi Lahe Kalanduskogu). Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ee-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026 otsiti (Pärnu maakond; märksõnad: koolitus, kutseõpe, kalakasvatus). Otsingutulemustes ei leitud selle maakonna kohta kutseõpet ega koolitust. Kalanduspiirkonna tegevusrühm: Pärnumaa kalanduspiirkond (Liivi Lahe Kalanduskogu). Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ee-expected-4",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026 otsiti (Pärnu maakond; märksõnad: nõustamine, põlvkondade vahetus, võrgustik). Otsingutulemustes ei leitud selle maakonna kohta põlvkondade vahetuse nõustamist ega võrgustikku. Kalanduspiirkonna tegevusrühm: Pärnumaa kalanduspiirkond (Liivi Lahe Kalanduskogu). Selle kehtivaid taotlusvoore ega koolitusi ei loetud. Maakonna kohta vaadati otsingutulemusi; neis esinenud üleriigilisi PTA ja Riigi Teataja dokumente ei loetud.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

@@ -6,7 +6,7 @@
     "region": "grande-lisboa"
   },
   "language": "pt",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": ["A pesquisa relativa a Grande Lisboa ainda não comprova a existência de apoio ou procedimento regional de sucessão."],
   "portals": [],
   "openData": [],
@@ -37,6 +37,17 @@
       "reason": "Versão em vigor, alterada em 02/09/2026; âmbito da Capitania de Lisboa e limites do estuário, não a NUTS Grande Lisboa. Verificar critérios para novos licenciados e mapear a abrangência antes de admitir; evitar duplicação no hub e noutras regiões.",
       "foundBy": "pt-grande-lisboa-capture",
       "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "pt-grande-lisboa-for-mar-formacao",
+      "name": "Formação para a pesca do For-Mar",
+      "url": "https://for-mar.pt/courses.html",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Página de cursos do For-Mar e lista de contactos (https://for-mar.pt/dynamiccontent/contacts.html) lidas no navegador. A lista indica centros em Lisboa.",
+      "foundBy": "pt-grande-lisboa-entry",
+      "checkedOn": "2026-12-27",
+      "resourceId": "pt-for-mar-formacao-pescas"
     }
   ],
   "log": [
@@ -54,6 +65,42 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "As pistas do levantamento regional ficam por confirmar; nenhuma ficha própria foi admitida."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Pesquisados os instrumentos esperados; sem resultado regional para aquisição e transmissões. Há avisos de grupos de ação local com formação ou capacitação, assinalados para verificação."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Formação respondida com a oferta de formação para a pesca do For-Mar."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "pt-instrument-1",
+      "status": "NOT_FOUND",
+      "reason": "Pesquisa a 27/12/2026 (Grande Lisboa). Pesquisas com o nome da região e das suas localidades sobre primeira aquisição de embarcação e jovem pescador; não encontrei apoio ou procedimento próprio da região. Lidos o aviso MAR2030-2025-25 do GAL A2S (Cascais, Mafra, Sintra; encerrado em 19/12/2025) e a Portaria n.º 330/2026/1 do Tejo (tem critérios de licenciamento, mas na leitura feita não trata de transmissão de licenças). Os restantes resultados foram vistos só como títulos. Os procedimentos nacionais ficam na ficha do país.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pt-instrument-2",
+      "status": "NOT_FOUND",
+      "reason": "Pesquisa a 27/12/2026 (Grande Lisboa). Pesquisas com o nome da região e das suas localidades sobre transmissão de licença e direitos de pesca; não encontrei regra ou aconselhamento próprio da região. Lidos o aviso MAR2030-2025-25 do GAL A2S (Cascais, Mafra, Sintra; encerrado em 19/12/2025) e a Portaria n.º 330/2026/1 do Tejo (tem critérios de licenciamento, mas na leitura feita não trata de transmissão de licenças). Os restantes resultados foram vistos só como títulos. Os procedimentos nacionais ficam na ficha do país.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pt-instrument-3",
+      "status": "NOT_FOUND",
+      "reason": "Pesquisa a 27/12/2026 (Grande Lisboa). Pesquisas com o nome da região e das suas localidades sobre transmissão de estabelecimento e título aquícola; não encontrei procedimento ou serviço próprio da região. Lidos o aviso MAR2030-2025-25 do GAL A2S (Cascais, Mafra, Sintra; encerrado em 19/12/2025) e a Portaria n.º 330/2026/1 do Tejo (tem critérios de licenciamento, mas na leitura feita não trata de transmissão de licenças). Os restantes resultados foram vistos só como títulos. Os procedimentos nacionais ficam na ficha do país.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pt-instrument-4",
+      "status": "FOUND",
+      "leadId": "pt-grande-lisboa-for-mar-formacao",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

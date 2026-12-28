@@ -1,6 +1,6 @@
 {
   "name": "fisheriessuccession",
-  "version": "1.21.0",
+  "version": "1.22.0",
   "description": "Source-linked editions of public resources for people taking over a working fishing vessel.",
   "type": "module",
   "private": true,
@@ -17,7 +17,9 @@
     "check:sources": "node src/check-sources.ts",
     "check:links": "node src/check-links.ts",
     "check:territory": "node src/check-territory.ts",
+    "check:territories": "node scripts/check-territories.ts",
     "watch:sources": "node scripts/watch-sources.ts",
+    "radar:calls": "node scripts/radar-calls.ts",
     "check:browsers": "node scripts/check-browsers.ts",
     "measure": "node scripts/measure.ts",
     "measure:recency": "node scripts/measure-recency.ts",

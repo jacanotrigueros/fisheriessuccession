@@ -4,26 +4,165 @@
   "country": "IT",
   "region": "puglia",
   "officialName": "Puglia",
-  "published": "2026-12-05",
-  "summary": "Per la pesca professionale e l’acquacoltura in Puglia, consulta le risorse nazionali ed europee elencate in questa pagina.",
+  "published": "2026-12-27",
+  "summary": "In Puglia è aperto l’avviso FEAMPA 2026 per giovani pescatori: primo acquisto di un peschereccio usato oppure premio giovani. Valgono anche le risorse nazionali ed europee di questa pagina.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Questo elenco non documenta risorse specifiche del territorio.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Letto l’avviso FEAMPA 2026 per giovani pescatori nel testo pubblicato sul Bollettino Ufficiale. Trasferimenti di licenze, subentro in acquacoltura e formazione non sono documentati.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://feamp.regione.puglia.it/documents/4988666/9365242/DET_100_11_12_2026.pdf/76d5672a-a901-ab82-369a-43fdc2c7765b?t=1797880473439"
+      }
+    ]
   },
   "metadata": {
     "language": "it",
     "sourcePolicy": "PUBLIC_SOURCES_ONLY",
     "generatedBy": [
       {
-        "id": "catalogue",
-        "tool": "OTHER",
-        "model": "Territorial catalogue",
-        "promptVersion": "1.0.0"
+        "id": "claude-2026-12",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "2.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "1.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "generatorId": "claude-2026-12",
+      "status": "ACTIVE",
+      "operatorType": "PUBLIC",
+      "id": "puglia-giovani-pescatori",
+      "name": "FEAMPA Puglia, giovani pescatori: primo acquisto di un peschereccio o premio giovani",
+      "kind": "FINANCIAL_SUPPORT",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Regione Puglia, Sezione Attuazione della Politica Europea per gli Affari Marittimi, la Pesca e l’Acquacoltura",
+      "metaTitle": "Puglia: bando giovani pescatori 2026",
+      "metaDescription": "Avviso FEAMPA 2026 in Puglia per giovani pescatori: primo acquisto di un peschereccio usato oppure premio di avvio. Domande via PEC.",
+      "whatItOffers": "Due sostegni alternativi e non cumulabili. Per il primo acquisto, anche in proprietà parziale (almeno il 33%), di un peschereccio usato: il 40% della spesa ammessa, fino a 75.000 euro; sono ammessi anche indagini preliminari e spese generali, non riparazioni, manutenzione o ammodernamento. In alternativa, un premio di avvio per la prima impresa di pesca, fino a 30.000 euro. L’acquisto del peschereccio non è di per sé una licenza di pesca: va verificata a parte.",
+      "whoCanUseIt": "Per il peschereccio: persone tra 18 e 40 anni, con almeno 5 anni di lavoro come pescatore o un’adeguata formazione, che non siano e non siano state proprietarie di imbarcazioni da pesca; anche soggetti giuridici interamente posseduti da persone con questi requisiti. Il peschereccio usato non può superare i 12 metri né essere abilitato agli attrezzi trainati, e deve risultare registrato da almeno 3 e al massimo 30 anni civili e, per la pesca in mare, appartenere a un segmento di flotta in equilibrio rispetto alle possibilità di pesca (per le acque interne valgono regole proprie). Per il premio: giovani tra 18 e 40 anni che svolgono pesca professionale, con tre vie di accesso distinte: (a) hanno già avviato per la prima volta un’impresa di pesca individuale, da meno di 12 mesi; (b) si costituiscono per la prima volta in forma associata. Nelle società di persone oltre il 50% deve essere di soggetti di non più di 40 anni e il giovane legale rappresentante deve avere, per patti sociali, statuto o atto costitutivo, la responsabilità di tutti gli atti di amministrazione ordinaria e straordinaria, in modo che gli altri soci non possano inficiarne le decisioni. Nelle società di capitali il giovane deve detenere la maggioranza delle quote (oltre il 50%) ed essere amministratore o legale rappresentante, oppure l’atto costitutivo deve attribuirgli diritti particolari su amministrazione e utili, in base ai quali sia amministratore o legale rappresentante con tutti i poteri di amministrazione ordinaria e straordinaria, senza intervento di altri soci nella gestione per tutto il periodo dell’intervento; (c) si impegnano ad avviare un’impresa individuale entro 6 mesi dall’ammissibilità a finanziamento. Interventi in Puglia, in mare o in acque interne.",
+      "howToAccess": "Domanda sui modelli allegati all’avviso, firmata, con la documentazione richiesta, inviata solo via PEC a attuazionefeampfeampa@pec.rupar.puglia.it entro il sessantesimo giorno dalla pubblicazione nel Bollettino Ufficiale (n. 101 del 21-12-2026).",
+      "contactPoints": [
+        {
+          "channel": "EMAIL",
+          "label": "Regione Puglia, Sezione Attuazione della Politica Europea per gli Affari Marittimi, la Pesca e l’Acquacoltura (PEC)",
+          "value": "attuazionefeampfeampa@pec.rupar.puglia.it",
+          "sourceUrl": "https://feamp.regione.puglia.it/documents/4988666/9365242/DET_100_11_12_2026.pdf/76d5672a-a901-ab82-369a-43fdc2c7765b?t=1797880473439"
+        }
+      ],
+      "accessUrl": "https://feamp.regione.puglia.it/documents/4988666/9365242/DET_100_11_12_2026.pdf/76d5672a-a901-ab82-369a-43fdc2c7765b?t=1797880473439",
+      "instrumentType": "GRANT",
+      "purposes": ["FIRST_ESTABLISHMENT"],
+      "targetProfiles": ["NEW_ENTRANT"],
+      "languages": ["it"],
+      "calls": [
+        {
+          "id": "2026",
+          "name": "Avviso pubblico annualità 2026",
+          "state": "OPEN",
+          "opens": "2026-12-21",
+          "sourceUrl": "https://feamp.regione.puglia.it/documents/4988666/9365242/DET_100_11_12_2026.pdf/76d5672a-a901-ab82-369a-43fdc2c7765b?t=1797880473439",
+          "consultedOn": "2026-12-27",
+          "amounts": [
+            {
+              "measure": "AID_PER_BENEFICIARY_MAX",
+              "label": "Primo acquisto di un peschereccio: sostegno massimo (40% della spesa ammessa)",
+              "value": 75000,
+              "unit": "EUR",
+              "asOf": "2026-12-11",
+              "sourceUrl": "https://feamp.regione.puglia.it/documents/4988666/9365242/DET_100_11_12_2026.pdf/76d5672a-a901-ab82-369a-43fdc2c7765b?t=1797880473439"
+            },
+            {
+              "measure": "AID_PER_BENEFICIARY_MAX",
+              "label": "Premio giovani: valore massimo",
+              "value": 30000,
+              "unit": "EUR",
+              "asOf": "2026-12-11",
+              "sourceUrl": "https://feamp.regione.puglia.it/documents/4988666/9365242/DET_100_11_12_2026.pdf/76d5672a-a901-ab82-369a-43fdc2c7765b?t=1797880473439"
+            }
+          ],
+          "terms": "Risorse: 600.000,00 euro per il primo acquisto e 300.000,00 euro per il premio giovani. Il termine è il sessantesimo giorno dalla pubblicazione dell’avviso nel Bollettino Ufficiale del 21-12-2026; se coincide con un festivo passa al giorno lavorativo successivo. L’atto non indica la data: chiedere conferma dell’ultimo giorno alla Sezione."
+        }
+      ],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf-first-vessel-acquisition",
+          "named": "FEAMPA",
+          "sourceUrl": "https://feamp.regione.puglia.it/documents/4988666/9365242/DET_100_11_12_2026.pdf/76d5672a-a901-ab82-369a-43fdc2c7765b?t=1797880473439"
+        },
+        {
+          "resourceId": "eu-emfaf",
+          "named": "FEAMPA",
+          "sourceUrl": "https://feamp.regione.puglia.it/documents/4988666/9365242/DET_100_11_12_2026.pdf/76d5672a-a901-ab82-369a-43fdc2c7765b?t=1797880473439"
+        }
+      ],
+      "lastEvidenceDate": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://feamp.regione.puglia.it/documents/4988666/9365242/DET_100_11_12_2026.pdf/76d5672a-a901-ab82-369a-43fdc2c7765b?t=1797880473439",
+          "title": "Determinazione dirigenziale e Avviso pubblico 2026, giovani pescatori - BURP n. 101 del 21-12-2026",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Bollettino Ufficiale della Regione Puglia - n. 101 del 21-12-2026",
+            "sono finalizzate a sostenere il ricambio generazionale nel settore della pesca",
+            "Domanda FEAMPA 2021/2027 - PRIORITÀ 1",
+            "L’operazione sostiene investimenti per il primo acquisto di un peschereccio, o della sua proprietà parziale.",
+            "in misura non inferiore al 33%",
+            "acquisto o proprietà parziale di un primo peschereccio usato, con lunghezza fuoritutto non superiore a 12 metri, non abilitato ad utilizzare attrezzi trainati;",
+            "per almeno 3 anni civili precedenti",
+            "per un massimo di 30 anni civili precedenti",
+            "indagini/analisi preliminari all'acquisto del peschereccio;",
+            "spese generali solo se collegate al progetto",
+            "interventi di riparazione e/o manutenzione ordinaria e/o ammodernamento;",
+            "non abbiano superato i 40 anni di età;",
+            "età compresa tra i 18 ed i 40 anni;",
+            "esperienza lavorativa di almeno cinque (5) anni come pescatore",
+            "non risultino essere o essere stati proprietari di imbarcazione da pesca;",
+            "interamente posseduti da una o più persone fisiche",
+            "da meno di 12 mesi dalla data di presentazione dell’istanza",
+            "si costituiscono per la prima volta in forma associata",
+            "si impegnano ad avviare una nuova impresa di pesca in forma individuale",
+            "Pertanto, se si opta per la richiesta di erogazione del premio non può essere richiesto contestualmente anche il contributo riferito al primo acquisto di un peschereccio.",
+            "Gli interventi dovranno essere realizzati sul territorio regionale.",
+            "entro il sessantesimo giorno dalla pubblicazione del presente Avviso pubblico sul Bollettino Ufficiale della Regione Puglia.",
+            "lo stesso è fissato al giorno lavorativo successivo.",
+            "Le domande di sostegno dovranno essere inviate a mezzo PEC",
+            "attuazionefeampfeampa@pec.rupar.puglia.it",
+            "Premio primo acquisto di peschereccio euro 600.000,00;",
+            "Premio giovani euro 300.000,00;",
+            "un sostegno pari al 40% della spesa ammessa il quale non potrà, in ogni caso, essere superiore ad euro 75.000,00;",
+            "un premio di un valore massimo pari ad euro 30.000,00.",
+            "ha dimostrato un equilibrio rispetto alle possibilità di pesca di cui dispone tale segmento;",
+            "non si applicano le disposizioni di cui alla lettera a);",
+            "in misura superiore al 50% da soggetti con età anagrafica non superiore a 40 anni",
+            "il giovane insediato deve detenere la maggioranza delle quote sociali (superiore al 50%)",
+            "nei 6 mesi successivi all’ammissibilità a finanziamento",
+            "hanno avviato una nuova impresa di pesca in forma individuale",
+            "Il giovane legale rappresentante deve possedere la responsabilità per l’esecuzione di tutti gli atti di ordinaria e straordinaria amministrazione",
+            "in modo tale che le sue decisioni non possano essere inficiate dagli ulteriori soci",
+            "rivestire il ruolo di amministratore/legale rappresentante oppure",
+            "al giovane pescatore vengano affidati particolari diritti riguardanti l’amministrazione della società e la distribuzione degli utili",
+            "senza che altri soci possano intervenire nella gestione per tutto il periodo dell’intervento"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ]
+    }
+  ],
   "news": [],
-  "limitations": []
+  "limitations": ["L’atto fissa il termine al sessantesimo giorno dalla pubblicazione e non ne indica la data."]
 }

@@ -3,6 +3,20 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
+## 1.22.0 — 2026-12-28
+
+- Add 108 records across the European layer and member states: aid, training, rules, official portals, advice and succession services.
+- Name the European fisheries fund on the national and regional aid whose source names it.
+- Answer the expected instruments of hundreds of regions, including where nothing was found.
+- Block two sites while permission to reuse their pages is pending.
+- Read official registers for new calls.
+- Read the PDF that a viewer page embeds, as legislation.mt does.
+- Run the territory check from the source watch, on changed territories each Monday and by hand, split by country into parallel jobs.
+- List unanswered instruments as pending in the weekly territory check, and require them in pull requests.
+- Never let another copy of a text clear a dead link, and retry once on 502, 503 and 504.
+- Record how to read the pages the check cannot.
+- Give the source and territory checks the same second reading as the weekly watch.
+
 ## 1.21.0 — 2026-12-26
 
 - Quote the whole limit on the emilia-romagna aid.

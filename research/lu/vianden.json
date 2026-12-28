@@ -6,7 +6,7 @@
     "region": "vianden"
   },
   "language": "fr",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-27",
   "context": ["Le canton est une unité géographique de recherche. La compétence de l’autorité se vérifie dans les sources."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,31 @@
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Structure géographique et requêtes préparées. Aucune source propre à ce canton n’a été lue."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "27.12.2026 : recherches sur le canton de Vianden (changement d’exploitant, règlement d’exécution de l’aide, pêche professionnelle). Aucune source propre au canton n’a été trouvée ; cela ne prouve pas qu’il n’en existe pas."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "lu-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "Recherche du 27.12.2026 : « Vianden pisciculture aquaculture autorisation changement d'exploitant aide financière ». Résultats : des textes étrangers et des enquêtes publiques. Aucune règle sur le changement d’exploitant aquacole propre au canton de Vianden n’a été repérée. Résultats de recherche seulement consultés pour ce point, sauf mention contraire. La règle nationale relève de la fiche pays.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "lu-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "Recherche du 27.12.2026 : « Vianden pisciculture aquaculture autorisation changement d'exploitant aide financière » et, pour l’ensemble du pays, « Luxembourg-Ville canton aquaculture pisciculture règlement grand-ducal exécution aide loi 2 août 2023 aquaculture ». Aucun règlement d’exécution de l’aide à l’aquaculture ni modalité de demande propre au canton de Vianden n’a été repéré dans les résultats ; le projet du dossier 62331, ouvert, ne concerne pas l’aquaculture. La question reste à examiner au niveau national.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "lu-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "Recherche du 27.12.2026 : « Vianden Our pêche professionnelle lac de retenue droit de pêche Berufsfischerei Vianden ». Résultats : guichet.public.lu (permis de pêche) et visitluxembourg.com (pêche de loisir au barrage de Vianden). Aucun droit de pêche professionnelle ni règle de transmission propre au canton de Vianden n’a été repéré. Résultats de recherche seulement, pages non lues. Cela ne signifie pas qu’un tel droit n’existe pas.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

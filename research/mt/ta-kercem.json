@@ -6,7 +6,7 @@
     "region": "ta-kercem"
   },
   "language": "mt",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-27",
   "context": ["It-territorju huwa unità ġeografika tat-tiftix. Il-kompetenza tal-awtorità tiġi ċċekkjata fis-sorsi."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,31 @@
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Tħejjiet l-istruttura ġeografika u l-mistoqsijiet tat-tiftix. Is-sorsi ta’ dan it-territorju ma nqrawx."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Tfittxew l-istrumenti mistennija għal Ta' Kerċem: ma dehret ebda miżura speċifika għal-lokalità fir-riżultati tat-tfittxija; il-paġni ma nqrawx."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "mt-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "Fis-27/12/2026 saru żewġ tfittxijiet fil-web dwar Ta' Kerċem: «Ta' Kerċem Għawdex sajjieda liċenzja tas-sajd wirt wara l-mewt» u «Ta' Kerċem Għawdex għajnuna sajjieda żgħażagħ parir suċċessjoni EMFAF». Riżultati tal-ewwel: minuti tal-Kunsill Lokali (kercemlc.gov.mt), avviżi ta' transport.gov.mt u liġi nazzjonali fuq parlament.mt. Tat-tieni: skemi għall-għaqdiet f'Għawdex (gozo.gov.mt) u skemi għaż-żgħażagħ (edukazzjoni.gov.mt, Erasmus+), li mit-titli tagħhom mhumiex dwar is-sajd. Fit-titli ma deher ebda regola ta' Ta' Kerċem dwar il-liċenzja tas-sajd wara l-mewt tad-detentur. Inqraw biss it-titli u l-indirizzi tar-riżultati; ebda paġna ma nfetħet.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "mt-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "Fis-27/12/2026 saru żewġ tfittxijiet fil-web dwar Ta' Kerċem: «Ta' Kerċem Għawdex sajjieda liċenzja tas-sajd wirt wara l-mewt» u «Ta' Kerċem Għawdex għajnuna sajjieda żgħażagħ parir suċċessjoni EMFAF». Riżultati tal-ewwel: minuti tal-Kunsill Lokali (kercemlc.gov.mt), avviżi ta' transport.gov.mt u liġi nazzjonali fuq parlament.mt. Tat-tieni: skemi għall-għaqdiet f'Għawdex (gozo.gov.mt) u skemi għaż-żgħażagħ (edukazzjoni.gov.mt, Erasmus+), li mit-titli tagħhom mhumiex dwar is-sajd. Fit-titli ma deher ebda sejħa jew għajnuna speċifika għal Ta' Kerċem għall-ewwel bastiment jew għal sajjieda żgħażagħ. Inqraw biss it-titli u l-indirizzi tar-riżultati; ebda paġna ma nfetħet.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "mt-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "Fis-27/12/2026 saru żewġ tfittxijiet fil-web dwar Ta' Kerċem: «Ta' Kerċem Għawdex sajjieda liċenzja tas-sajd wirt wara l-mewt» u «Ta' Kerċem Għawdex għajnuna sajjieda żgħażagħ parir suċċessjoni EMFAF». Riżultati tal-ewwel: minuti tal-Kunsill Lokali (kercemlc.gov.mt), avviżi ta' transport.gov.mt u liġi nazzjonali fuq parlament.mt. Tat-tieni: skemi għall-għaqdiet f'Għawdex (gozo.gov.mt) u skemi għaż-żgħażagħ (edukazzjoni.gov.mt, Erasmus+), li mit-titli tagħhom mhumiex dwar is-sajd. Fit-titli ma deher ebda servizz ta' parir jew netwerk ta' Ta' Kerċem dwar it-teħid jew il-għoti ta' attività tas-sajd. Inqraw biss it-titli u l-indirizzi tar-riżultati; ebda paġna ma nfetħet.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

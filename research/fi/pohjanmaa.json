@@ -6,7 +6,7 @@
     "region": "pohjanmaa"
   },
   "language": "fi",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": ["Alue on maantieteellinen hakuyksikkö. Viranomaisen toimivalta ja ammatillinen käyttö on tarkistettava lähteistä."],
   "portals": [],
   "openData": [],
@@ -54,6 +54,37 @@
       "date": "2026-11-30",
       "by": "RESEARCHER",
       "summary": "Täydentävä aluehaku ja paikallisen kalaleader-sivun avaus; ei hyväksyttyä resurssia tai täydellistä instrumenttikattavuutta."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Pohjanmaa: maakuntakohtaiset haut tehtiin 27.12.2026; odotettujen välineiden tulokset kirjattiin."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "fi-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "Haettu 27.12.2026: ”Pohjanmaa kaupallinen kalastus kalastusaluksen omistajanvaihdos…” sekä ruotsiksi Aktion Österbotten / yrkesfiskare, generationsväxling, fiskefartyg. Hakutuloksissa oli yleisiä omistajanvaihdos-, hanke- ja valtakunnallisia sivuja. Pohjanmaan omaa aluksen tai kalastusyrityksen luovutuksen menettelyä tai palvelua ei näkynyt. Aktion Österbottenin Leader-esite luettiin: se mainitsee sukupolvenvaihdokset vain yrityksille yleisesti, ei kalastukselle. Valtakunnalliset tietueet eivät ole tämän maakunnan omia välineitä.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fi-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "Haettu 27.12.2026: ”Pohjanmaa vesiviljely kalankasvatuslaitos sukupolvenvaihdos ympäristölupa siirto…”. Hakutuloksissa oli kalankasvatuksen lupapäätöksiä, valvontasuunnitelma ja tilastoja, mutta ei Pohjanmaan omaa laitoksen siirtoa koskevaa ohjetta tai neuvontapalvelua. Tulokset arvioitiin pääosin otsikoiden perusteella, sivuja ei luettu tältä osin.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fi-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "Haettu 27.12.2026: ”…aloittava kalastaja tuki Kalaleader” ja ”Aktion Österbotten fiskeriaktionsgrupp … nybörjare stöd”. Luettiin Aktion Österbottenin Leader-esite (maaseutu.fi): rahoitustaulukossa on Fiske-Leader ja viitteenä Pohjanmaan kalaleader-strategia 2021–2027, mutta aloittaville kalastajille suunnattua hakua, ehtoja tai päivämääriä esite ei kuvaa. Muuta maakunnallista rahoitusta uusille yrittäjille ei näkynyt hakutuloksissa.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fi-expected-4",
+      "status": "NOT_FOUND",
+      "reason": "Haettu 27.12.2026: ”…koulutus”, ”…sisävesikalastus neuvonta” ja ”…utbildning Österbotten”. Pohjanmaan omaa ammattikalastuksen koulutusta tai neuvontapalvelua ei näkynyt hakutuloksissa. Luettu Aktion Österbottenin esite mainitsee vain yleisen, ei kalastuskohtaisen koulutuksen.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

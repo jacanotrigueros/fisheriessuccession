@@ -6,7 +6,7 @@
     "region": "tal-pieta"
   },
   "language": "mt",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-27",
   "context": ["It-territorju huwa unità ġeografika tat-tiftix. Il-kompetenza tal-awtorità tiġi ċċekkjata fis-sorsi."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,31 @@
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Tħejjiet l-istruttura ġeografika u l-mistoqsijiet tat-tiftix. Is-sorsi ta’ dan it-territorju ma nqrawx."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Tfittxew l-istrumenti mistennija għal Tal-Pietà: ma dehret ebda miżura speċifika għal-lokalità fir-riżultati tat-tfittxija; il-paġni ma nqrawx."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "mt-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "Fis-27/12/2026 saru żewġ tfittxijiet fil-web dwar Tal-Pietà: «Tal-Pietà Malta sajjieda liċenzja tas-sajd wirt wara l-mewt» u «Tal-Pietà Kunsill Lokali għajnuna sajjieda żgħażagħ parir suċċessjoni sajd». Riżultati tal-ewwel: liġijiet nazzjonali (parlament.mt, faolex, un.org), avviżi ta' transport.gov.mt u dokumenti tad-Dipartiment tas-Sajd (dfa.gov.mt, qualityofservice.gov.mt). Tat-tieni: biss minuti tal-Kunsill Lokali (pietalc.gov.mt). Fit-titli ma deher ebda regola ta' Tal-Pietà dwar il-liċenzja tas-sajd wara l-mewt tad-detentur. Inqraw biss it-titli u l-indirizzi tar-riżultati; ebda paġna ma nfetħet.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "mt-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "Fis-27/12/2026 saru żewġ tfittxijiet fil-web dwar Tal-Pietà: «Tal-Pietà Malta sajjieda liċenzja tas-sajd wirt wara l-mewt» u «Tal-Pietà Kunsill Lokali għajnuna sajjieda żgħażagħ parir suċċessjoni sajd». Riżultati tal-ewwel: liġijiet nazzjonali (parlament.mt, faolex, un.org), avviżi ta' transport.gov.mt u dokumenti tad-Dipartiment tas-Sajd (dfa.gov.mt, qualityofservice.gov.mt). Tat-tieni: biss minuti tal-Kunsill Lokali (pietalc.gov.mt). Fit-titli ma deher ebda sejħa jew għajnuna speċifika għal Tal-Pietà għall-ewwel bastiment jew għal sajjieda żgħażagħ. Inqraw biss it-titli u l-indirizzi tar-riżultati; ebda paġna ma nfetħet.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "mt-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "Fis-27/12/2026 saru żewġ tfittxijiet fil-web dwar Tal-Pietà: «Tal-Pietà Malta sajjieda liċenzja tas-sajd wirt wara l-mewt» u «Tal-Pietà Kunsill Lokali għajnuna sajjieda żgħażagħ parir suċċessjoni sajd». Riżultati tal-ewwel: liġijiet nazzjonali (parlament.mt, faolex, un.org), avviżi ta' transport.gov.mt u dokumenti tad-Dipartiment tas-Sajd (dfa.gov.mt, qualityofservice.gov.mt). Tat-tieni: biss minuti tal-Kunsill Lokali (pietalc.gov.mt). Fit-titli ma deher ebda servizz ta' parir jew netwerk ta' Tal-Pietà dwar it-teħid jew il-għoti ta' attività tas-sajd. Inqraw biss it-titli u l-indirizzi tar-riżultati; ebda paġna ma nfetħet.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

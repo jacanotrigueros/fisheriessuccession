@@ -4,12 +4,17 @@
   "country": "CZ",
   "region": "jihomoravsky",
   "officialName": "Jihomoravský kraj",
-  "published": "2026-12-23",
-  "summary": "Zdroje specifické pro území Jihomoravský kraj zatím nebyly čteny. Podívejte se na informace pro celé Česko.",
+  "published": "2026-12-27",
+  "summary": "Mendelova univerzita v Brně nabízí bakalářský program Rybářství.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Pro toto území zatím neproběhl výzkum.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Pro tento záznam byla přečtena jedna stránka univerzity; ostatní zdroje kraje nebyly úplně prošetřeny.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://mendelu.cz/studijni-programy/zootechnika-rybarstvi/"
+      }
+    ]
   },
   "metadata": {
     "language": "cs",
@@ -20,10 +25,57 @@
         "tool": "OTHER",
         "model": "Territorial catalogue",
         "promptVersion": "1.0.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27b",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "2.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "id": "jihomoravsky-mendelu-rybarstvi",
+      "name": "Bakalářský studijní program Rybářství (Mendelova univerzita v Brně)",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Mendelova univerzita v Brně, Agronomická fakulta",
+      "operatorType": "UNKNOWN",
+      "whatItOffers": "Tříleté prezenční bakalářské studium v Brně o chovu ryb, jejich výživě a veterinární problematice. Začátek studia: 20. září 2027.",
+      "whoCanUseIt": "Uchazeči o bakalářské studium; kritériem přijetí je průměrný prospěch na střední škole.",
+      "howToAccess": "E-přihláška univerzity; uvedený termín je 1. 4. 2027.",
+      "accessUrl": "https://mendelu.cz/studijni-programy/zootechnika-rybarstvi/",
+      "languages": ["cs"],
+      "calls": [],
+      "notes": "Studium nedává oprávnění k podnikání ani rybářské právo.",
+      "sources": [
+        {
+          "url": "https://mendelu.cz/studijni-programy/zootechnika-rybarstvi/",
+          "title": "Rybářství - MENDELU",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Chceš se stát odborníkem na chov ryb, pracovat pro rybářský svaz nebo pro některé z českých a moravských rybníkářství?",
+            "V rámci studia získáš znalosti o chovu ryb, jejich výživě a veterinární problematice.",
+            "Průměrný prospěch za posledního 2,5 roku studia na SŠ",
+            "Začátek studia:",
+            "20. září 2027",
+            "1. 4. 2027",
+            "Mendelova univerzita v Brně"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ],
+      "generatorId": "claude-regions-2026-12-27b"
+    }
+  ],
   "news": [],
   "limitations": []
 }

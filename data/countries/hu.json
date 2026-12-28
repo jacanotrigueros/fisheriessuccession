@@ -3,11 +3,11 @@
   "schemaId": "country-snapshot",
   "country": "HU",
   "officialName": "Magyarország",
-  "published": "2026-12-23",
+  "published": "2026-12-27",
   "summary": "Mit mondanak a magyar hivatalos források a halgazdálkodási jog haszonbérletéről, a halászati engedélyről és az akvakultúra támogatásáról.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "2026. december 23-án a halgazdálkodásról szóló törvényt a Nemzeti Jogszabálytárban és a pályázati portál MAHOP Plusz listáját olvastuk. A végrehajtási rendeletek, az öröklés, a képzés és a tanácsadás nem került vizsgálatra.",
+    "note": "2026. december 23-án a halgazdálkodásról szóló törvényt a Nemzeti Jogszabálytárban és a pályázati portál MAHOP Plusz listáját olvastuk. A végrehajtási rendeleteket, az öröklést és a tanácsadást nem vizsgáltuk. 2026. december 26-án felvettük a MATE haltenyésztő mérnöki mesterképzését. A többi képzési lehetőséget nem térképeztük fel.",
     "methods": [
       {
         "method": "KNOWN_SOURCE",
@@ -16,6 +16,10 @@
       {
         "method": "KNOWN_SOURCE",
         "detail": "https://www.palyazat.gov.hu/palyazatok/palyazatkereso?program=824f0b53-bfe4-4e38-bd7d-e1c362fd1453&operativProgram=002d40cb-4d47-4048-b95b-a0a58e5a6fee"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://nevelestudomany.uni-mate.hu/hu/web/akvakult%C3%BAra-%C3%A9s-k%C3%B6rnyezetbiztons%C3%A1gi-int%C3%A9zet/halteny%C3%A9szt%C5%91-m%C3%A9rn%C3%B6ki"
       }
     ]
   },
@@ -28,6 +32,20 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-23",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-training-hu-ro-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
       }
     ]
@@ -102,7 +120,7 @@
     },
     {
       "id": "hu-mahop-akvakultura-beruhazas",
-      "generatorId": "claude-hu",
+      "generatorId": "claude-regions-2026-12-27",
       "name": "MAHOP Plusz-2.1.1-25: akvakultúra-beruházás támogatása",
       "metaTitle": "Magyarország: akvakultúra-beruházási támogatás",
       "metaDescription": "A MAHOP Plusz-2.1.1-25 felhívás vissza nem térítendő támogatást ír ki akvakultúra-beruházásra; a feltételeket az adatlap tartalmazza.",
@@ -134,11 +152,115 @@
             "2027.08.31.",
             "Vissza nem térítendő támogatás (VNT)"
           ]
+        },
+        {
+          "url": "https://halaszat.kormany.hu/download/f/96/73000/MAHOPPlusz_ErtTerv.pdf",
+          "title": "Magyar Halgazdálkodási Operatív Program Plusz Értékelési Terv",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "A Magyar Halgazdálkodási Operatív Program Plusz az Európai Tengerügyi, Halászati és Akvakultúra-Alapból (ETHAA) kerül finanszírozásra"
+          ]
         }
       ],
       "instrumentType": "GRANT",
       "purposes": ["INVESTMENT"],
-      "targetProfiles": ["NEW_ENTRANT"]
+      "targetProfiles": ["NEW_ENTRANT"],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "Európai Tengerügyi, Halászati és Akvakultúra-Alapból (ETHAA)",
+          "sourceUrl": "https://halaszat.kormany.hu/download/f/96/73000/MAHOPPlusz_ErtTerv.pdf"
+        }
+      ]
+    },
+    {
+      "id": "hu-haltenyeszto-mernoki-mesterkepzes-mate",
+      "generatorId": "claude-training-hu-ro-2026-12-26",
+      "name": "Haltenyésztő mérnöki mesterképzés (MATE)",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Magyar Agrár- és Élettudományi Egyetem (MATE)",
+      "operatorType": "PRIVATE",
+      "whatItOffers": "Háromféléves haltenyésztő mérnöki mesterképzés Gödöllőn, magyar nyelven, állami ösztöndíjas és önköltséges formában.",
+      "whoCanUseIt": "Mesterképzés; a felvételi feltételeket az egyetem oldalán kell ellenőrizni.",
+      "howToAccess": "Ellenőrizze az egyetem oldalán a meghirdetési félévet, a díjat és a felvételi feltételeket.",
+      "accessUrl": "https://nevelestudomany.uni-mate.hu/hu/web/akvakult%C3%BAra-%C3%A9s-k%C3%B6rnyezetbiztons%C3%A1gi-int%C3%A9zet/halteny%C3%A9szt%C5%91-m%C3%A9rn%C3%B6ki",
+      "sources": [
+        {
+          "url": "https://nevelestudomany.uni-mate.hu/hu/web/akvakult%C3%BAra-%C3%A9s-k%C3%B6rnyezetbiztons%C3%A1gi-int%C3%A9zet/halteny%C3%A9szt%C5%91-m%C3%A9rn%C3%B6ki",
+          "title": "Haltenyésztő mérnöki - Akvakultúra és Környezetbiztonsági Intézet - MATE",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Haltenyésztő mérnöki mesterképzési szak (magyar nyelven)",
+            "Gödöllő mesterképzés (MA/MSc)",
+            "Képzési idő: 3 félév",
+            "A képzés állami ösztöndíjas és önköltséges finanszírozási formában is indul."
+          ]
+        },
+        {
+          "url": "https://nevelestudomany.uni-mate.hu/hu/web/mate/kuratorium",
+          "title": "Kuratórium - Magyar Agrár- és Élettudományi Egyetem - MATE",
+          "consultedOn": "2026-12-26",
+          "quotes": ["közhasznú magán felsőoktatási intézményként folytatja működését."]
+        }
+      ],
+      "notes": "Egyetemi mesterképzés; halászati szakmunkás-képzést ez az oldal nem ír le.",
+      "metaTitle": "Haltenyésztő mérnök képzés Magyarországon",
+      "metaDescription": "A MATE gödöllői haltenyésztő mérnöki mesterképzése magyar nyelven, nappali és levelező munkarendben, akvakultúra szakterületen."
+    },
+    {
+      "id": "hu-portal-mahop-plusz",
+      "generatorId": "claude-regions-2026-12-27",
+      "name": "Magyar Halgazdálkodási Operatív Program Plusz",
+      "metaTitle": "Magyarország: a MAHOP Plusz halászati portálja",
+      "metaDescription": "A halaszat.kormany.hu a MAHOP Plusz pályázati felhívásait, híreit és közleményeit gyűjti össze.",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Agrárminisztérium",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "A kormányzati halászati oldal a MAHOP Plusz programot, a pályázati felhívásokat, a híreket és a közleményeket gyűjti össze. Az ETHAA a források kezeléséhez technikai segítséget is nyújthat.",
+      "howToAccess": "Nyissa meg az oldalt, és válassza a MAHOP Plusz pályázati felhívásokat.",
+      "accessUrl": "https://halaszat.kormany.hu/magyar-halgazdalkodasi-operativ-program-plusz-2021-2027",
+      "languages": ["hu"],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "ETHAA",
+          "sourceUrl": "https://halaszat.kormany.hu/mahop-plusz-3-1-1-2024"
+        }
+      ],
+      "calls": [],
+      "sources": [
+        {
+          "url": "https://halaszat.kormany.hu/mahop-plusz-3-1-1-2024",
+          "title": "MAHOP Plusz Technikai Segítségnyújtás projekt, halaszat.kormany.hu",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Az Európai Tengerügyi, Halászati és Akvakultúra-alap (ETHAA)",
+            "Magyar Halgazdálkodási Operatív Program Plusz (MAHOP Plusz)",
+            "Az Agrárminisztérium a MAHOP Plusz-3.1.1-24-2024-00001 azonosítószámú",
+            "MAHOP Plusz pályázati felhívások",
+            "az alap technikai segítséget nyújthat a források hatékony kezeléséhez és felhasználásához"
+          ]
+        },
+        {
+          "url": "https://halaszat.kormany.hu/magyar-halgazdalkodasi-operativ-program-plusz-2021-2027",
+          "title": "Magyar Halgazdálkodási Operatív Program Plusz 2021-2027, halaszat.kormany.hu",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Magyar Halgazdálkodási Operatív Program Plusz 2021-2027",
+            "MAHOP Plusz pályázati felhívások",
+            "MAHOP Plusz - Hírek, események",
+            "MAHOP Plusz közlemények"
+          ]
+        }
+      ]
     }
   ],
   "news": [],

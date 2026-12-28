@@ -6,7 +6,7 @@
     "region": "basilicata"
   },
   "language": "it",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": [
     "La ricerca su Basilicata non stabilisce ancora quali uffici abbiano competenza nella pesca professionale e nell'acquacoltura.",
     "Il territorio è un riferimento geografico; i diritti di pesca e le concessioni vanno verificati nella fonte originale."
@@ -57,6 +57,37 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "Nessuna risorsa di questo territorio ammessa nella ricerca del 5 dicembre."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Ricerca su primo peschereccio, subentro e formazione; il premio ai giovani acquacoltori è annotato tra le piste trovate."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "it-first-vessel",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026: «Basilicata FEAMPA 2021-2027 giovani pescatori primo peschereccio bando 2026». I risultati mostravano il programma operativo regionale, presentazioni FEAMPA della Basilicata sull'acquacoltura (letta quella del premio ai giovani acquacoltori, che non riguarda pescherecci) e bandi di altre regioni. Nessun bando lucano per il primo peschereccio visto.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-vessel-transfer",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026: «Basilicata subentro concessione acquacoltura voltura licenza di pesca professionale Regione Basilicata». I risultati mostravano una legge regionale del 2024 (solo titolo), bandi FEAMP e FEAMPA lucani e pagine di Friuli-Venezia Giulia, Lazio ed Emilia-Romagna; nessuna procedura lucana di cambio titolare della licenza vista. Solo risultati di ricerca.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-aquaculture-succession",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026: «Basilicata subentro concessione acquacoltura voltura licenza di pesca professionale Regione Basilicata». Visti bandi e presentazioni FEAMPA sull'acquacoltura e pagine di altre regioni; nessuna regola della Basilicata su subentro o voltura di impianti o concessioni. Solo risultati di ricerca per queste regole.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-entry-guidance",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026: «Basilicata pesca professionale acquacoltura corso di formazione consulenza giovani operatori». I risultati mostravano il premio ai giovani imprenditori in acquacoltura (non è un corso né una consulenza), guide e avvisi FEAMP, formazione per cassintegrati non riferita alla pesca nel titolo e pagine di altre regioni. Nessun corso o sportello lucano per nuovi pescatori visto.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

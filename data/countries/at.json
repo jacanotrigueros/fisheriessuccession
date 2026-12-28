@@ -3,11 +3,11 @@
   "schemaId": "country-snapshot",
   "country": "AT",
   "officialName": "Österreich",
-  "published": "2026-12-26",
+  "published": "2026-12-27",
   "summary": "Hier finden Sie, was das Wasserrecht bei der Übernahme eines Betriebs verlangt, die Fach- und Meisterausbildung in der Fischereiwirtschaft und eine Förderung für Fischteiche in Oberösterreich.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Am 5. Dezember 2026 wurden die Regel des Wasserrechtsgesetzes 1959 zu Wasserbenutzungsrechten, die Ausbildungsseiten des Bundesamts für Wasserwirtschaft und die Förderseite des Landes Oberösterreich geprüft. Förderungen der übrigen Länder und Fischereirechte sind hier nicht dokumentiert. Am 26. Dezember 2026 wurden die Seiten des Ministeriums zum EMFAF und zur Teichwirtschaft gelesen. Beratungsangebote der Länder und Kammern sind nicht dokumentiert.",
+    "note": "Am 5. Dezember 2026 wurden die Regel des Wasserrechtsgesetzes 1959 zu Wasserbenutzungsrechten, die Ausbildungsseiten des Bundesamts für Wasserwirtschaft und die Förderseite des Landes Oberösterreich geprüft. Förderungen der übrigen Länder und Fischereirechte sind hier nicht dokumentiert. Am 26. Dezember 2026 wurden die Seiten des Ministeriums zum EMFAF und zur Teichwirtschaft gelesen. Beratungsangebote der Länder und Kammern sind nicht dokumentiert. Am 27. Dezember 2026 wurde die Stichtagsübersicht des Ministeriums zum EMFAF gelesen.",
     "methods": [
       {
         "method": "OFFICIAL_GAZETTE",
@@ -20,6 +20,10 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://www.land-oberoesterreich.gv.at/14496.htm"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.bmluk.gv.at/themen/landwirtschaft/eu-fischereipolitik/emfaf-2021-2027/foerderinfo/uebersicht-stichtage.html"
       }
     ]
   },
@@ -39,6 +43,13 @@
         "tool": "CLAUDE",
         "model": "claude-sonnet-5-6",
         "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
       }
     ]
@@ -185,6 +196,13 @@
             "method": "BROWSER"
           }
         }
+      ],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "Europäische Meeres-, Fischerei- und Aquakulturfonds (EMFAF)",
+          "sourceUrl": "https://www.bmluk.gv.at/themen/landwirtschaft/eu-fischereipolitik/emfaf-2021-2027.html"
+        }
       ]
     },
     {
@@ -218,12 +236,68 @@
           }
         }
       ]
+    },
+    {
+      "id": "at-emfaf-aquakultur-m4",
+      "generatorId": "claude-regions-2026-12-27",
+      "name": "EMFAF-Förderung Aquakultur (M4) in den Bundesländern",
+      "metaTitle": "Österreich: EMFAF-Förderung Aquakultur je Bundesland",
+      "metaDescription": "EMFAF Aquakultur (M4): wer förderungswerbend sein kann. Der Stichtag 30. September 2026 ist vorbei; welche Stichtage das Ministerium nennt.",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Bundesministerium für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Das österreichische EMFAF-Programm hat eine Fördermaßnahme für Aquakultur (M4). Die Übersicht des Ministeriums nennt für jedes Bundesland die Stichtage und verlinkt die Landesstelle. Für Burgenland und Wien nennt sie derzeit keinen Stichtag; für die übrigen Länder war der 30. September 2026 genannt.",
+      "whoCanUseIt": "Natürliche oder juristische Personen, eingetragene Personengesellschaften und deren Zusammenschlüsse mit Niederlassung in Österreich; die Beteiligung von Gebietskörperschaften darf 25 % nicht übersteigen. Eine Voraussetzung nur für Neueinsteiger nennt die Übersicht nicht. Die Antragstellenden müssen im jeweiligen Bereich in Österreich tätig sein und ein Vorhaben verfolgen, das den Zielsetzungen des Programms entspricht.",
+      "howToAccess": "Das Programm sieht eine laufende Antragstellung vor. Der Stichtag vom 30. September 2026 ist abgelaufen; einen neuen Auswahlstichtag nennt die Übersicht nicht. Bei der Einreichstelle des Bundeslandes anfragen, die in der Übersicht verlinkt ist.",
+      "accessUrl": "https://www.bmluk.gv.at/themen/landwirtschaft/eu-fischereipolitik/emfaf-2021-2027/foerderinfo/uebersicht-stichtage.html",
+      "instrumentType": "GRANT",
+      "purposes": ["INVESTMENT"],
+      "targetProfiles": ["GENERAL"],
+      "languages": ["de"],
+      "calls": [
+        {
+          "id": "2026-09",
+          "name": "Stichtag 30. September 2026 (ohne Burgenland und Wien)",
+          "state": "CLOSED",
+          "closes": "2026-09-30",
+          "sourceUrl": "https://www.bmluk.gv.at/themen/landwirtschaft/eu-fischereipolitik/emfaf-2021-2027/foerderinfo/uebersicht-stichtage.html",
+          "consultedOn": "2026-12-27"
+        }
+      ],
+      "notes": "Alle Anträge, die bis zu einem Stichtag einlangen, kommen in ein Auswahlverfahren. Die Übersicht trägt den Stand August 2026.",
+      "sources": [
+        {
+          "url": "https://www.bmluk.gv.at/themen/landwirtschaft/eu-fischereipolitik/emfaf-2021-2027/foerderinfo/uebersicht-stichtage.html",
+          "title": "Übersicht Stichtage EMFAF-Programm Österreich 2021–2027",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "In den Fördermaßnahmen des österreichischen EMFAF-Programms 2021–2027 ist eine laufende Antragstellung vorgesehen.",
+            "2.1 (M4 Aquakultur)",
+            "derzeit kein Stichtag",
+            "30. September 2026",
+            "Stand August 2026",
+            "Natürliche oder juristische Personen, im Firmenbuch eingetragene Personengesellschaften sowie deren Zusammenschlüsse, sofern die Beteiligung von Gebietskörperschaften 25 % nicht übersteigt.",
+            "wenn sie eine Niederlassung in Österreich haben und in den jeweiligen Bereichen im Inland tätig sind sowie ein Vorhaben entsprechend den Zielsetzungen des Programms verfolgen"
+          ]
+        }
+      ],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "EMFAF",
+          "sourceUrl": "https://www.bmluk.gv.at/themen/landwirtschaft/eu-fischereipolitik/emfaf-2021-2027/foerderinfo/uebersicht-stichtage.html"
+        }
+      ]
     }
   ],
   "news": [],
   "limitations": [
     "Welche Bewilligungen ein Aquakulturbetrieb bei einer Übernahme neu beantragen muss, geht aus der Regel des Wasserrechtsgesetzes zu Wasserbenutzungsrechten nicht allgemein hervor.",
-    "Förderungen der übrigen Bundesländer sind in diesem Verzeichnis nicht dokumentiert."
+    "Die Förderbedingungen der einzelnen Bundesländer sind nur teilweise dokumentiert."
   ],
   "metaTitle": "Österreich: Wasserrecht, Ausbildung und Fischteichförderung",
   "metaDescription": "Was bei der Übernahme eines Betriebs mit Wasserrechten anzuzeigen ist, wo man Fischereiwirtschaft lernt und wie Oberösterreich Fischteiche fördert.",

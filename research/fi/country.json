@@ -5,7 +5,7 @@
     "country": "FI"
   },
   "language": "fi",
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-27",
   "context": [
     "Kaupallinen meri- ja sisävesikalastus sekä vesiviljely; aluksen omistus, rekisteröinti, lisenssi, kalastusoikeudet ja luvat tutkitaan erikseen.",
     "Maakunnat ja suuralueet ovat maantieteellisiä hakuyksiköitä, eivät kalastusviranomaisten toimialueita. Ahvenanmaan itsehallinnon ja ruotsinkielisten lähteiden menettelyt tarkistetaan erikseen."
@@ -48,6 +48,11 @@
       "id": "fi-national-inland",
       "query": "kaupallinen sisävesikalastus kalastusoikeus lupa koulutus neuvonta",
       "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    },
+    {
+      "id": "fi-kiintio-siirto",
+      "query": "Suomi kalastuslaki kaupallinen kalastaja kiintiön siirto Finlex",
+      "kinds": ["POLICY", "SUCCESSION_SERVICE"]
     }
   ],
   "leads": [
@@ -139,10 +144,11 @@
       "name": "Ympäristönsuojelulaki 527/2014, 170 §",
       "url": "https://www.finlex.fi/fi/lainsaadanto/2014/527",
       "kind": "POLICY",
-      "status": "TO_CHECK",
-      "reason": "Ajantasaisen lain hakutulos osoittaa toiminnanharjoittajan vaihtumisesta ilmoittamisen säännöksen. Ei osoita vesiluvan tai muiden lupien automaattista siirtymistä; soveltamisala, 2026 viranomainen ja oikeudet tarkistettava.",
+      "status": "ADMITTED",
+      "reason": "Finlexin ajantasainen 170 § luettu selaimessa 27.12.2026. Kirjattu vain ilmoitusvelvollisuus; se ei osoita muiden lupien siirtymistä.",
       "foundBy": "fi-national-aquaculture",
-      "checkedOn": "2026-11-30"
+      "checkedOn": "2026-12-27",
+      "resourceId": "fi-toiminnanharjoittajan-vaihtuminen"
     },
     {
       "id": "fi-fisheries-act",
@@ -212,6 +218,39 @@
       "status": "TO_CHECK",
       "reason": "Tutkinnon perusteet; lähdettä ja sen käyttöehtoja ei ole vielä luettu.",
       "checkedOn": "2026-12-26"
+    },
+    {
+      "id": "fi-kalatalouden-perustutkinto-livia-lahde",
+      "name": "Kalatalouden perustutkinto (Ammattiopisto Livia)",
+      "url": "https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041684",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Opintopolun toteutussivu luettiin selaimessa.",
+      "foundBy": "fi-national-inland",
+      "checkedOn": "2026-12-26",
+      "resourceId": "fi-kalatalouden-perustutkinto-livia"
+    },
+    {
+      "id": "fi-kalastuslaki-kaupallinen-kalastaja-lahde",
+      "name": "Kalastuslaki: kaupalliseksi kalastajaksi rekisteröityminen",
+      "url": "https://www.finlex.fi/fi/lainsaadanto/2015/379",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Säädös luettiin Finlexistä selaimessa.",
+      "foundBy": "fi-kiintio-siirto",
+      "checkedOn": "2026-12-27",
+      "resourceId": "fi-kalastuslaki-kaupallinen-kalastaja"
+    },
+    {
+      "id": "fi-siirrettavan-kayttooikeuden-siirto-lahde",
+      "name": "Siirrettävien käyttöoikeuksien siirtäminen kalastuksessa",
+      "url": "https://www.finlex.fi/fi/lainsaadanto/2016/1048",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "reason": "Säädös luettiin Finlexistä selaimessa.",
+      "foundBy": "fi-kiintio-siirto",
+      "checkedOn": "2026-12-27",
+      "resourceId": "fi-siirrettavan-kayttooikeuden-siirto"
     }
   ],
   "expectedInstruments": [
@@ -265,6 +304,21 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Haettiin koulutusta ja sukupolvenvaihdosneuvontaa. Mitään ei lisätty; se ei tarkoita, ettei tarjontaa ole."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Koulutushaku: Ammattiopisto Livian kalatalouden perustutkinto lisättiin Opintopolun sivun perusteella."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Lisättiin kalastuslain rekisteröitymissäännökset ja siirrettävän käyttöoikeuden siirto."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Ympäristönsuojelulain 170 § luettu ja kirjattu toiminnanharjoittajan vaihtumisen ilmoitusvelvollisuutena."
     }
   ]
 }

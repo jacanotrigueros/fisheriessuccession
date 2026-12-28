@@ -5,7 +5,7 @@
     "country": "HR"
   },
   "language": "hr",
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-27",
   "context": [
     "Županije i Grad Zagreb služe kao zemljopisni okvir za istraživanje, ali ne dokazuju nadležnost za dozvole ni postojanje potpore za nasljeđivanje."
   ],
@@ -165,6 +165,17 @@
       "reason": "Službeni tekst u Narodnim novinama.",
       "checkedOn": "2026-12-26",
       "resourceId": "hr-strucno-osposobljavanje-gospodarski-ribolov"
+    },
+    {
+      "id": "lead-hr-portal-eu-ribarstvo",
+      "name": "EU Ribarstvo",
+      "url": "https://euribarstvo.hr/",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Dodan je službeni portal EU Ribarstvo Uprave ribarstva.",
+      "foundBy": "hr-national-1",
+      "checkedOn": "2026-12-27",
+      "resourceId": "hr-portal-eu-ribarstvo"
     }
   ],
   "expectedInstruments": [
@@ -213,6 +224,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Traženo je osposobljavanje. Pravilnik i izmjene iz 2022. pročitani su i pravilnik je uvršten. Savjetovanje i portali nisu pretraživani."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE",
+      "summary": "Dodan je službeni portal EU Ribarstvo Uprave ribarstva."
     }
   ]
 }

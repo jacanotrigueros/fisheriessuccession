@@ -6,7 +6,7 @@
     "region": "ahvenanmaa"
   },
   "language": "fi",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": [
     "Alue on maantieteellinen hakuyksikkö. Viranomaisen toimivalta ja ammatillinen käyttö on tarkistettava lähteistä.",
     "Ahvenanmaan menettelyt selvitetään ruotsiksi; Manner-Suomen lupia ei oleteta sovellettaviksi."
@@ -44,12 +44,13 @@
     {
       "id": "fi-ahvenanmaa-local-network",
       "name": "Ålands landskapsregering – principer för genomförande 2021–2027",
-      "url": "https://www.stod.ax/sites/default/files/attachments/page/Principer%20f%C3%B6r%20genomf%C3%B6rande%202021%20-%202027%20version%201%201.pdf",
+      "url": "https://www.stod.ax/sites/default/files/attachments/page/St%C3%B6dprinciper%20EHFVF%20november%202026.pdf",
       "kind": "FINANCIAL_SUPPORT",
-      "status": "TO_CHECK",
-      "reason": "Ruotsinkielinen PDF-hakutulos kuvaa yrkesfiskarregistret, fiskefartygsregistret ja nyetableringin kehityssuunnitelman. PDF:n sisältöä ei ole visuaalisesti tarkistettu; nykyinen haku, oikeudet ja Ahvenanmaan erillinen toimivalta varmistettava.",
+      "status": "ADMITTED",
+      "reason": "Voimassa oleva versio (reviderat 25.11.2026), sivut 3–5 luettu selaimessa 27.12.2026. Korvaa aiemmin löydetyn version 1.1.",
       "foundBy": "fi-ahvenanmaa-swedish",
-      "checkedOn": "2026-11-30"
+      "checkedOn": "2026-12-27",
+      "resourceId": "fi-ahvenanmaa-ehfvf-uudet-yrittajat"
     },
     {
       "id": "fi-ahvenanmaa-fiskeleader",
@@ -60,6 +61,38 @@
       "reason": "Ruotsinkielinen sivu avattu: neuvonta, koulutus ja oppisopimushankkeet mainittu, ryhmä priorisoi hakemuksen ja maakuntahallitus tarkistaa laillisuuden. Kyse yhteisöhankkeista, ei vahvistettu yritysoston tuki. Vuoden 2026 hakemukset voi erillisen sivun mukaan jättää ympäri vuoden; seuraava käsittely ja sivun käyttöehdot varmistettava.",
       "foundBy": "fi-ahvenanmaa-swedish",
       "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "fi-ahvenanmaa-radgivning",
+      "name": "Fiskeri, Stöd.ax: rådgivning",
+      "url": "https://www.stod.ax/fiskeri",
+      "kind": "ADVICE",
+      "status": "ADMITTED",
+      "reason": "Sivu luettu selaimessa 27.12.2026: nimeää neuvonnasta vastaavat yhdistykset.",
+      "checkedOn": "2026-12-27",
+      "resourceId": "fi-ahvenanmaa-kalatalousneuvonta"
+    },
+    {
+      "id": "fi-ahvenanmaa-alusrekisteri",
+      "name": "Landskapsförordning (2015:50) om register för fiskerinäringen",
+      "url": "https://www.regeringen.ax/alandsk-lagstiftning/alex/201550",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Ålex-teksti ja maakunnan hallituksen rekisteröintisivu luettu selaimessa 27.12.2026.",
+      "foundBy": "fi-ahvenanmaa-vessel",
+      "checkedOn": "2026-12-27",
+      "resourceId": "fi-ahvenanmaa-kalastusaluksen-omistajanvaihdos"
+    },
+    {
+      "id": "fi-ahvenanmaa-luvan-siirto",
+      "name": "Landskapslag (2008:124) om miljöskydd, tillståndets överlåtelse",
+      "url": "https://www.regeringen.ax/alandsk-lagstiftning/alex/2008124",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Ålex-tekstit (laki 2008:124 ja asetus 2008:130, liite 1) luettu selaimessa 27.12.2026.",
+      "foundBy": "fi-ahvenanmaa-aquaculture",
+      "checkedOn": "2026-12-27",
+      "resourceId": "fi-ahvenanmaa-ymparistoluvan-siirto"
     }
   ],
   "log": [
@@ -77,6 +110,42 @@
       "date": "2026-11-30",
       "by": "RESEARCHER",
       "summary": "Avattu ruotsinkieliset Fiskeleaderin hakuohjeet. Ei hyväksyntää: sivun kaikki oikeudet pidätetty, yksilöllinen käyttöoikeus ja selaintarkistus avoinna."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Stöd.ax luettu. Aluksen ja vesiviljelylaitoksen siirto (fi-expected-1 ja -2) jää avoimeksi: regeringen.ax esti selaimen 27.12.2026, eikä muuta virallista siirtoa koskevaa lähdettä luettu."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Aluksen rekisteröintiä ja ympäristöluvan siirtoa koskevat Ålex-säädökset luettu Chrome-selaimessa; fi-expected-1 ja -2 suljettu."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "fi-expected-3",
+      "status": "FOUND",
+      "leadId": "fi-ahvenanmaa-local-network",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fi-expected-4",
+      "status": "FOUND",
+      "leadId": "fi-ahvenanmaa-radgivning",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fi-expected-1",
+      "status": "FOUND",
+      "leadId": "fi-ahvenanmaa-alusrekisteri",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fi-expected-2",
+      "status": "FOUND",
+      "leadId": "fi-ahvenanmaa-luvan-siirto",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

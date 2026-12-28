@@ -4,27 +4,67 @@
   "country": "DE",
   "region": "rheinland-pfalz",
   "officialName": "Rheinland-Pfalz",
-  "published": "2026-12-05",
-  "summary": "Für die gewerbliche Fischerei und Aquakultur in Rheinland-Pfalz gibt es hier die nachgewiesenen Angebote des Bundes und der EU. Eigene Einträge des Landes liegen noch nicht vor.",
+  "published": "2026-12-27",
+  "summary": "Für Rheinland-Pfalz ist die gesetzliche Regel zur Übertragung oder Pacht von Fischereirechten erfasst.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Die Prüfung landeseigener Quellen für dieses Verzeichnis steht noch aus.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Geprüft wurde vor allem das Fischereigesetz. Die übrigen Angebote des Landes sind nur teilweise untersucht.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.lexaris.de/book/version/documentflat/head/1327727"
+      }
+    ]
   },
-  "metaDescription": "Bundesweite und europäische Informationen für die gewerbliche Fischerei und Aquakultur in Rheinland-Pfalz, mit Links zu den amtlichen Quellen.",
+  "metaDescription": "Gesetzliche Regeln zu Fischereirechten in Rheinland-Pfalz sowie Informationen des Bundes und der EU für Fischerei und Aquakultur.",
   "metadata": {
     "language": "de",
     "sourcePolicy": "PUBLIC_SOURCES_ONLY",
     "generatedBy": [
       {
-        "id": "catalogue",
-        "tool": "OTHER",
-        "model": "Territorial catalogue",
-        "promptVersion": "1.0.0"
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "1.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "id": "rheinland-pfalz-fischereirechte-uebertragung",
+      "generatorId": "claude-regions-2026-12-27",
+      "name": "Fischereirechte: Übertragung nach dem Landesfischereigesetz Rheinland-Pfalz",
+      "metaTitle": "Rheinland-Pfalz: Übertragung von Fischereirechten",
+      "metaDescription": "Was das Landesfischereigesetz zur Übertragung von Fischereirechten in Rheinland-Pfalz regelt, mit Wortlaut und Link zum Gesetzestext.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Land Rheinland-Pfalz",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Selbständige Fischereirechte dürfen grundsätzlich nur ungeteilt übertragen werden. Die Übertragung braucht die notarielle Beurkundung. Das gilt auch für Koppelfischereirechte. Ein beschränktes Fischereirecht kann unter Lebenden nur ungeteilt an den Eigentümer des Gewässergrundstücks oder den Inhaber eines nicht beschränkten Rechts daran übertragen werden.",
+      "whoCanUseIt": "Wer in Rheinland-Pfalz ein Fischereirecht übernimmt, erbt oder abgibt. Der Kauf oder das Erbe eines Betriebs überträgt damit keine Genehmigung oder Fangerlaubnis; diese sind gesondert zu prüfen.",
+      "howToAccess": "Den verlinkten Gesetzestext lesen und die aktuell geltende Fassung bei der zuständigen Fischereibehörde bestätigen.",
+      "accessUrl": "https://www.lexaris.de/book/version/documentflat/head/1327727",
+      "languages": ["de"],
+      "sources": [
+        {
+          "url": "https://www.lexaris.de/book/version/documentflat/head/1327727",
+          "title": "Landesfischereigesetz Rheinland-Pfalz (LFischG)",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Selbständige Fischereirechte dürfen nur ungeteilt übertragen werden, es sei denn, die übertragenden und verbleibenden Teile haben die Größe eines Eigenfischereibezirks.",
+            "Die Übertragung bedarf der notariellen Beurkundung.",
+            "Dies gilt auch für Koppelfischereirechte.",
+            "so kann es durch Rechtsgeschäft unter Lebenden nur auf den Eigentümer des belasteten Gewässergrundstücks oder auf den Inhaber eines nicht beschränkten Fischereirechts an demselben Gewässergrundstück und nur ungeteilt übertragen werden."
+          ]
+        }
+      ]
+    }
+  ],
   "news": [],
-  "limitations": []
+  "limitations": ["Das Portal führt auch eine neuere Fassung auf, die nicht gelesen wurde; die geltende Fassung ist zu bestätigen."],
+  "metaTitle": "Rheinland-Pfalz: Fischerei und Nachfolge"
 }

@@ -6,7 +6,7 @@
     "region": "dubrovacko-neretvanska"
   },
   "language": "hr",
-  "updatedOn": "2026-12-06",
+  "updatedOn": "2026-12-27",
   "context": [
     "Za područje Dubrovačko-neretvanska županija još nije potvrđena posebna mjera za prijenos ribarskog ili akvakulturnog poslovanja."
   ],
@@ -51,6 +51,37 @@
       "date": "2026-11-30",
       "by": "RESEARCHER",
       "summary": "Ciljano pretraživanje i pregled službenih stranica; provjera svih instrumenata i prava nije dovršena. Nijedan novi resurs nije prihvaćen."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Očekivani instrumenti provjereni pretragama usmjerenima na županiju i FLAG koji je pokriva; za županiju nije pronađen poseban instrument za ono što je ovdje odgovoreno."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "hr-instrument-1",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Traženo (mladi ribari, prva kupnja plovila): u rezultatima nije pronađena županijska potpora; u rezultatima se pojavljuje objava FLAG-a Malo misto o nacionalnoj mjeri I.4 (samo naslov, stranica nije pročitana). Nacionalne mjere i propisi obrađuju se na razini države.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-2",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Traženo (povlastica, plovilo): u rezultatima nije pronađen poseban županijski postupak ili savjetovanje za prijenos povlastice. Nacionalne mjere i propisi obrađuju se na razini države.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-3",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Traženo (marikultura, koncesija, uzgajalište, prijenos): samo rezultati pretrage; nije pronađen poseban županijski postupak ili usluga za prijenos dozvole ili uzgajališta. Nacionalne mjere i propisi obrađuju se na razini države.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-4",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Županiju pokrivaju FLAG-ovi Južni Jadran, Malo misto i Šabakun. Pročitan dio strategije FLAG-a Šabakun: nema posebne mjere za obuku ili ulazak u ribarstvo. Strategije druga dva nisu pročitane; nije pronađena usluga ili obuka za nove ribare.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

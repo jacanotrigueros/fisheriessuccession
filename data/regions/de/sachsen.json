@@ -4,13 +4,13 @@
   "country": "DE",
   "region": "sachsen",
   "officialName": "Sachsen",
-  "published": "2026-12-05",
-  "summary": "Die sächsische Förderrichtlinie beschreibt Zuschüsse für Investitionen in bestehende und neu zu gründende Aquakulturunternehmen.",
+  "published": "2026-12-27",
+  "summary": "Sachsen: Zuschüsse für Investitionen in Aquakulturunternehmen und gesetzliche Regeln zur Übertragung selbstständiger Fischereirechte.",
   "metaTitle": "Sachsen: Förderung für Aquakulturbetriebe",
   "metaDescription": "Sächsische Förderregeln für Aquakulturinvestitionen, Voraussetzungen für Neueinsteiger und Antrag bei der Sächsischen Aufbaubank.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Geprüft wurde die Förderrichtlinie Aquakultur und Fischerei. Zulassungen und der Übergang bestehender Rechte sind hier nicht dokumentiert.",
+    "note": "Geprüft wurden die Förderrichtlinie Aquakultur und Fischerei und § 9 des Sächsischen Fischereigesetzes. Zulassungen bei einer Betriebsübernahme sind nicht dokumentiert.",
     "methods": [
       {
         "method": "WEB_SEARCH",
@@ -19,6 +19,10 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://www.recht.sachsen.de/vorschrift/20036"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.recht.sachsen.de/vorschrift/9553-Saechsisches-Fischereigesetz"
       }
     ]
   },
@@ -31,6 +35,13 @@
         "tool": "CHATGPT",
         "model": "gpt-6",
         "processedAt": "2026-12-05",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
       }
     ]
@@ -71,7 +82,7 @@
         {
           "url": "https://www.recht.sachsen.de/vorschrift/20036",
           "title": "Förderrichtlinie Aquakultur und Fischerei – FRL AuF/2023",
-          "consultedOn": "2026-12-05",
+          "consultedOn": "2026-12-27",
           "quotes": [
             "produktive Investitionen in der Aquakultur zur Verbesserung der wirtschaftlichen, sozialen und ökologischen Nachhaltigkeit,",
             "Vorhandene oder neu zu gründende Aquakulturunternehmen (Neueinsteiger im Aquakultursektor), Zusammenschlüsse von Aquakulturunternehmen sowie Fachverbände der Fischwirtschaft,",
@@ -82,7 +93,47 @@
             "Der Höchstbetrag der Zuwendung beträgt 500 000 Euro.",
             "Antrags- und Bewilligungsstelle ist die Sächsische Aufbaubank-Förderbank (SAB).",
             "Die Beantragung der Zuwendung erfolgt unter Verwendung der durch die Bewilligungsstelle zur Verfügung gestellten Formulare und Informationen zu den Förderkonditionen.",
-            "Durch die SAB wird im Internet unter www.sab.sachsen.de über die Möglichkeit zur Einreichung von Förderanträgen informiert."
+            "Durch die SAB wird im Internet unter www.sab.sachsen.de über die Möglichkeit zur Einreichung von Förderanträgen informiert.",
+            "gelten die Prioritäten des EMFAF"
+          ]
+        }
+      ],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "EMFAF",
+          "sourceUrl": "https://www.recht.sachsen.de/vorschrift/20036"
+        }
+      ]
+    },
+    {
+      "id": "sachsen-uebertragung-fischereirechte",
+      "generatorId": "claude-regions-2026-12-27",
+      "name": "Übertragung selbstständiger Fischereirechte (Sächsisches Fischereigesetz)",
+      "metaTitle": "Sachsen: Übertragung von Fischereirechten",
+      "metaDescription": "Das Sächsische Fischereigesetz begrenzt die Übertragung selbstständiger Fischereirechte und verlangt dafür eine notarielle Beurkundung.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Freistaat Sachsen",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Paragraf 9 des Sächsischen Fischereigesetzes regelt Übertragung, Vereinigung und Aufhebung selbstständiger Fischereirechte. Grundsätzlich kann ein solches Recht nur ungeteilt und durch Rechtsgeschäft nur an den Eigentümer des belasteten Grundstücks übertragen werden. Erstreckt es sich auf die Gewässerstrecke mehrerer Eigentümer, ist es entsprechend der Lage der Gewässergrundstücke zu teilen und an deren Eigentümer zu veräußern.",
+      "whoCanUseIt": "Wer in Sachsen mit einem selbstständigen Fischereirecht zu tun hat, etwa bei einer Betriebsübergabe. Pachtverträge und Fischereischeine sind hier nicht beschrieben.",
+      "howToAccess": "Den Gesetzestext auf dem amtlichen Rechtsportal REVOSax lesen. Die rechtsgeschäftliche Übertragung bedarf der notariellen Beurkundung.",
+      "accessUrl": "https://www.recht.sachsen.de/vorschrift/9553-Saechsisches-Fischereigesetz",
+      "languages": ["de"],
+      "sources": [
+        {
+          "url": "https://www.recht.sachsen.de/vorschrift/9553-Saechsisches-Fischereigesetz",
+          "title": "Sächsisches Fischereigesetz (SächsFischG), § 9",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Ein selbstständiges Fischereirecht kann nur ungeteilt übertragen werden.",
+            "Die rechtsgeschäftliche Übertragung eines selbstständigen Fischereirechts ist nur an den Eigentümer des mit dem selbstständigen Fischereirecht belasteten Grundstücks zulässig.",
+            "Sie bedarf der notariellen Beurkundung.",
+            "Soweit sich das selbstständige Fischereirecht auf die Gewässerstrecke mehrerer Eigentümer erstreckt, ist es abweichend von Absatz 1 entsprechend der Lage der Gewässergrundstücke zu teilen und an die Eigentümer der Gewässergrundstücke zu veräußern."
           ]
         }
       ]

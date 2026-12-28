@@ -6,7 +6,7 @@
     "region": "covasna"
   },
   "language": "ro",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-27",
   "context": ["Județul este o unitate geografică de căutare. Competența instituției se verifică în surse."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,37 @@
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Au fost pregătite structura geografică și interogările. Nu au fost citite surse pentru acest teritoriu."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "27.12.2026: s-au făcut două căutări pentru județul Covasna; nu s-a găsit un instrument propriu județului pentru cele patru subiecte așteptate. Aceasta nu dovedește că nu există."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "ro-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026, județul Covasna: căutare «Covasna fermă piscicolă păstrăv licență de acvacultură schimbare proprietar consultanță preluare succesiune pescuit». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org), pagini despre firme (termene.ro, listafirme.eu) și documente de la Apahida (Cluj). Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ordin sau formular propriu acestui județ pentru o licență nouă după schimbarea proprietarului.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ro-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026, județul Covasna: căutare «Covasna fermă piscicolă păstrăv licență de acvacultură schimbare proprietar consultanță preluare succesiune pescuit». Au apărut texte legislative naționale (senat.ro, cdep.ro, faolex.fao.org) și pagini despre firme piscicole, fără reguli proprii județului Covasna. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele o regulă județeană privind licența de acvacultură sau înscrierea în ROUA.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ro-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026, județul Covasna: căutare «județul Covasna păstrăvărie acvacultură sprijin tineri începători pescuit finanțare apel 2021-2027». Au apărut programul național PAP (mmediu.ro) și știri naționale despre apeluri (economica.net, capital.ro), ghiduri PAP de pe adrcentru.ro și documente ANOFM Covasna. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un ajutor propriu județului pentru pescari sau fermieri piscicoli începători.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ro-expected-4",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026, județul Covasna: căutări «județul Covasna păstrăvărie acvacultură sprijin tineri începători pescuit finanțare apel 2021-2027» și «Covasna fermă piscicolă păstrăv licență de acvacultură schimbare proprietar consultanță preluare succesiune pescuit». Au apărut legislație națională, pagini despre firme, programul PAP și știri fără legătură în titlu cu preluarea unei ferme. Din aceste rezultate s-au văzut doar titlurile și adresele; paginile nu au fost deschise. Nu s-a găsit în ele un serviciu sau o rețea din județ pentru cine preia sau predă o activitate.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

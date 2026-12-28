@@ -6,7 +6,7 @@
     "region": "swietokrzyskie"
   },
   "language": "pl",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": [
     "Województwo Świętokrzyskie jest jednostką badawczą, a istnienie regionalnego instrumentu sukcesji w rybactwie wymaga weryfikacji."
   ],
@@ -56,6 +56,37 @@
       "date": "2026-12-05",
       "by": "RESEARCHER",
       "summary": "W tym wydaniu nie uwzględniono osobnej instrukcji ani naboru o zasięgu wojewódzkim. Trzy potwierdzone sprawy opisano na stronie krajowej."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Wyszukiwanie oczekiwanych instrumentów dla województwa świętokrzyskie: brak regionalnych znalezisk dla punktów oznaczonych NOT_FOUND."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "pl-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026 wyszukano dla województwa świętokrzyskie (hasła: młody rybak, pierwszy statek, lokalna grupa rybacka, nabór 2026). W wynikach nie znaleziono regionalnego instrumentu dotyczącego pierwszego zakupu statku przez młodego rybaka. Przeczytano ogłoszenie swietokrzyskalgr.eu (nabór FEDR.03.01-IW.21-002/26, planowany 4–21.12.2026 r.): dotyczy m.in. dywersyfikacji, przekwalifikowania i lokalnej przedsiębiorczości; nie opisuje zakupu statku, przeniesienia zezwoleń, przejęcia gospodarstwa ani doradztwa dla rozpoczynających. Poza wskazanymi stronami widziano tylko wyniki wyszukiwania.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pl-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026 wyszukano dla województwa świętokrzyskie (hasła: przeniesienie pozwolenia wodnoprawnego i licencji połowowej). W wynikach nie znaleziono regionalnego instrumentu dotyczącego przeniesienia uprawnień rybackich i zezwoleń. Przeczytano ogłoszenie swietokrzyskalgr.eu (nabór FEDR.03.01-IW.21-002/26, planowany 4–21.12.2026 r.): dotyczy m.in. dywersyfikacji, przekwalifikowania i lokalnej przedsiębiorczości; nie opisuje zakupu statku, przeniesienia zezwoleń, przejęcia gospodarstwa ani doradztwa dla rozpoczynających. Poza wskazanymi stronami widziano tylko wyniki wyszukiwania.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pl-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026 wyszukano dla województwa świętokrzyskie (hasła: przejęcie gospodarstwa rybackiego/stawowego, pozwolenia). W wynikach nie znaleziono regionalnego instrumentu dotyczącego przejęcia gospodarstwa akwakultury i pozwoleń. Przeczytano ogłoszenie swietokrzyskalgr.eu (nabór FEDR.03.01-IW.21-002/26, planowany 4–21.12.2026 r.): dotyczy m.in. dywersyfikacji, przekwalifikowania i lokalnej przedsiębiorczości; nie opisuje zakupu statku, przeniesienia zezwoleń, przejęcia gospodarstwa ani doradztwa dla rozpoczynających. Poza wskazanymi stronami widziano tylko wyniki wyszukiwania.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pl-expected-4",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026 wyszukano dla województwa świętokrzyskie (hasła: szkolenie, doradztwo, kurs rybacki, lokalna grupa rybacka). W wynikach nie znaleziono regionalnego instrumentu dotyczącego doradztwa lub szkoleń dla rozpoczynających działalność. Przeczytano ogłoszenie swietokrzyskalgr.eu (nabór FEDR.03.01-IW.21-002/26, planowany 4–21.12.2026 r.): dotyczy m.in. dywersyfikacji, przekwalifikowania i lokalnej przedsiębiorczości; nie opisuje zakupu statku, przeniesienia zezwoleń, przejęcia gospodarstwa ani doradztwa dla rozpoczynających. Poza wskazanymi stronami widziano tylko wyniki wyszukiwania.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

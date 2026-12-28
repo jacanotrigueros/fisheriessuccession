@@ -6,7 +6,7 @@
     "region": "marche"
   },
   "language": "it",
-  "updatedOn": "2026-12-14",
+  "updatedOn": "2026-12-27",
   "context": [
     "La ricerca su Marche non stabilisce ancora quali uffici abbiano competenza nella pesca professionale e nell'acquacoltura.",
     "Il territorio è un riferimento geografico; i diritti di pesca e le concessioni vanno verificati nella fonte originale."
@@ -62,6 +62,37 @@
       "date": "2026-12-14",
       "by": "CLAUDE",
       "summary": "Pagine ricontrollate: ammissioni e scarti registrati con il motivo."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Strumenti attesi controllati con ricerche mirate sulla regione; quelli per cui è emerso qualcosa restano senza risposta e sono segnalati a parte."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "it-first-vessel",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026. Letto il calendario FEAMPA della Regione Marche (versione 31.12.2025): non elenca il primo acquisto di un peschereccio per giovani (111602). Letti anche due decreti 2026 di sostegno alle imprese: non lo riguardano.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-vessel-transfer",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026. Cercati «licenza di pesca», «cambio armatore», «trasferimento»: nei risultati di ricerca (bandi.regione.marche.it, normativa) nessuna procedura regionale.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-aquaculture-succession",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026. Cercati «subingresso», «voltura» per acquacoltura e mitilicoltura: solo risultati di ricerca; nessuna procedura regionale identificata.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-entry-guidance",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026. Letta la pagina regionale CLLD-GAL Pesca (GALPA Marche): nessun bando di formazione o per nuovi operatori; il calendario FEAMPA letto non ne elenca. Nessun corso identificato nei risultati.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

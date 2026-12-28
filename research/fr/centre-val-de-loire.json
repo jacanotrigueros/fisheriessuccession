@@ -6,7 +6,7 @@
     "region": "centre-val-de-loire"
   },
   "language": "fr",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": [
     "La recherche dans la région Centre-Val de Loire ne prouve pas encore l'existence d'un service régional de transmission d'activité."
   ],
@@ -64,6 +64,37 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "Aucun des dossiers vérifiés pour cette édition n’a donné lieu à une fiche propre à cette région."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Centre-Val de Loire : recherches propres à la région effectuées le 27.12.2026 ; réponses aux dispositifs attendus consignées."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "fr-instrument-1",
+      "status": "NOT_FOUND",
+      "reason": "Recherche du 27.12.2026 : « Centre-Val de Loire pêche professionnelle Loire installation aide FEAMPA ». Aucune aide régionale à l'acquisition d'un premier bateau de pêche n'est apparue ; les aides trouvées concernaient les Pays de la Loire et la Normandie. Seuls les résultats de recherche ont été examinés.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-2",
+      "status": "NOT_FOUND",
+      "reason": "Recherche du 27.12.2026 : « licence domaine public fluvial Centre-Val de Loire ». Apparus : des cahiers des charges de baux de pêche 2023-2027 (dont Indre-et-Loire), non lus ; aucun dispositif de transmission de licences ou de droits de pêche à un repreneur n'a été identifié.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-3",
+      "status": "NOT_FOUND",
+      "reason": "Recherche du 27.12.2026 : « pisciculture reprise transmission autorisation Sologne Brenne ». La fiche « pisciculture » du guide des aides de la Région (centre-valdeloire.fr), déjà notée comme piste, n'a livré aucun contenu à la lecture : son objet reste inconnu. Aucune procédure de reprise ou d'autorisation n'a été identifiée.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-4",
+      "status": "NOT_FOUND",
+      "reason": "Recherche du 27.12.2026 : « formation aquaculture pêche professionnelle Centre-Val de Loire ». Lu le programme régional de l'enseignement agricole 2025-2030 (DRAAF) : il ne mentionne ni pisciculture ni pêche professionnelle. Aucune formation ni accompagnement propre à la région n'est apparu.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

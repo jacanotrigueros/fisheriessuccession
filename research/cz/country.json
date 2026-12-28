@@ -5,7 +5,7 @@
     "country": "CZ"
   },
   "language": "cs",
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-27",
   "context": ["Sportovní rybolov je mimo rozsah."],
   "portals": [
     {
@@ -79,6 +79,48 @@
       "status": "TO_CHECK",
       "reason": "Stránky školy ani podmínky jejich užití zatím nebyly přečteny.",
       "checkedOn": "2026-12-26"
+    },
+    {
+      "id": "cz-stredni-rybarska-skola-vodnany-lahde",
+      "name": "Střední rybářská škola Vodňany: maturitní obor Rybářství",
+      "url": "https://www.srs-vodnany.cz/stredni-skola-maturitni-obor/",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Stránka školy byla přečtena v prohlížeči.",
+      "foundBy": "cz-training",
+      "checkedOn": "2026-12-26",
+      "resourceId": "cz-stredni-rybarska-skola-vodnany"
+    },
+    {
+      "id": "cz-lead-zmena-registrace-akvakultury",
+      "name": "Oznámení o změnách údajů v registraci produkčního podniku akvakultury",
+      "url": "https://portal.gov.cz/sluzby-vs/S11504",
+      "kind": "POLICY",
+      "status": "REJECTED",
+      "reason": "Stránka přečtená v prohlížeči popisuje oznámení změny registrovaných údajů do 7 dnů. O převodu podniku, změně provozovatele ani dědění se nezmiňuje, proto se jako záznam o nástupnictví neuvádí.",
+      "foundBy": "cz-aquaculture",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "id": "lead-cz-portal-op-rybarstvi",
+      "name": "Operační program Rybářství",
+      "url": "https://mze.gov.cz/public/portal/mze/dotace/operacni-program-rybarstvi-na-obdobi-2021-2027",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Doplněna oficiální stránka Operačního programu Rybářství.",
+      "foundBy": "cz-vessel",
+      "checkedOn": "2026-12-27",
+      "resourceId": "cz-portal-op-rybarstvi"
+    },
+    {
+      "id": "cz-registrace-zarizeni-akvakultury-lead",
+      "name": "Schválení nebo registrace zařízení akvakultury (veterinární správa)",
+      "url": "https://portal.gov.cz/sluzby-vs/S11492",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Stránka popisuje veterinární schválení nebo registraci zařízení akvakultury; o převodu ani dědění se nezmiňuje.",
+      "checkedOn": "2026-12-27",
+      "resourceId": "cz-registrace-zarizeni-akvakultury"
     }
   ],
   "expectedInstruments": [
@@ -111,6 +153,26 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Hledáno bylo vzdělávání v rybářství. Nic nebylo přidáno; neznamená to, že nabídka neexistuje."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Vzdělávání: doplněn maturitní obor Rybářství ve Vodňanech."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE",
+      "summary": "Ověřena služba oznámení změn v registraci akvakultury; o nástupnictví nic neuvádí."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE",
+      "summary": "Doplněna oficiální stránka Operačního programu Rybářství."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "27. 12. 2026: přečtena stránka portal.gov.cz o schválení nebo registraci zařízení akvakultury a přidán celostátní záznam."
     }
   ]
 }

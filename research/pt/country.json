@@ -42,6 +42,11 @@
       "id": "pt-national-4",
       "kinds": ["POLICY", "ADVICE"],
       "query": "{region} licença pesca profissional transmissão titular"
+    },
+    {
+      "id": "pt-training",
+      "query": "Portugal formação profissional pesca FOR-MAR",
+      "kinds": ["TRAINING"]
     }
   ],
   "leads": [
@@ -262,6 +267,17 @@
       "status": "TO_CHECK",
       "reason": "O site não respondeu; os cursos não foram lidos.",
       "checkedOn": "2026-12-26"
+    },
+    {
+      "id": "pt-for-mar-formacao-pescas-lahde",
+      "name": "FOR-MAR: formação profissional das pescas e do mar",
+      "url": "https://for-mar.pt/courses.html",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Página lida no navegador.",
+      "foundBy": "pt-training",
+      "checkedOn": "2026-12-26",
+      "resourceId": "pt-for-mar-formacao-pescas"
     }
   ],
   "expectedInstruments": [
@@ -320,6 +336,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Procurada a formação. A página de formação da DGRM foi incluída como portal oficial. O site do For-Mar não respondeu a 26 de dezembro de 2026. A consultoria não foi encontrada."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Formação: acrescentado o catálogo de cursos do FOR-MAR."
     }
   ]
 }

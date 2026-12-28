@@ -3,7 +3,7 @@
   "schemaId": "country-snapshot",
   "country": "SI",
   "officialName": "Slovenija",
-  "published": "2026-12-26",
+  "published": "2026-12-27",
   "summary": "Tukaj najdete pravila o prenosu vodnega dovoljenja ob prevzemu ali dedovanju, informacije o javnem razpisu za naložbe v akvakulturo in o izpitu za gospodarski ribolov.",
   "coverage": {
     "status": "PARTIAL",
@@ -36,17 +36,24 @@
         "model": "claude-sonnet-5-6",
         "processedAt": "2026-12-26",
         "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "1.1.0"
       }
     ]
   },
   "resources": [
     {
       "id": "si-prenos-vodnega-dovoljenja",
-      "generatorId": "claude-si",
+      "generatorId": "claude-regions-2026-12-27",
       "name": "Prenos vodnega dovoljenja ob prevzemu ali dedovanju",
       "metaTitle": "Slovenija: prenos vodnega dovoljenja ob prevzemu",
       "metaDescription": "Kdaj se vodno dovoljenje prenese na novega lastnika ali dediča, kakšen je rok po smrti imetnika, kateri dokumenti so potrebni in koliko stane.",
-      "kind": "POLICY",
+      "kind": "SUCCESSION_SERVICE",
       "status": "ACTIVE",
       "scope": {
         "level": "NATIONAL"
@@ -66,7 +73,7 @@
           "sourceUrl": "https://www.gov.si/zbirke/storitve/prenos-vodne-pravice/"
         }
       ],
-      "notes": "Stran velja za vodna dovoljenja na splošno in ribogojstva posebej ne omenja. Vodno dovoljenje ni dovoljenje za opravljanje ribogojske dejavnosti.",
+      "notes": "Stran opisuje prenos vodnega dovoljenja na splošno. Ribogojstva posebej ne omenja in ne pojasnjuje, katera druga dovoljenja so potrebna za opravljanje ribogojske dejavnosti.",
       "sources": [
         {
           "url": "https://www.gov.si/zbirke/storitve/prenos-vodne-pravice/",
@@ -120,12 +127,13 @@
         {
           "url": "https://www.gov.si/zbirke/javne-objave/prvi-javni-razpis-za-aktivnost-konkurencna-in-trajnostna-akvakultura-nalozbe-male-vrednosti-iz-p-espra-2021-2027",
           "title": "Prvi javni razpis za aktivnost ''Konkurenčna in trajnostna akvakultura - naložbe male vrednosti'' iz P ESPRA 2021-2027 | GOV.SI",
-          "consultedOn": "2026-12-15",
+          "consultedOn": "2026-12-27",
           "quotes": [
             "naložbe v opremo za izvajanje in posodobitev dejavnosti akvakulture.",
             "poteka od 22. aprila 2025 do porabe sredstev oz. objave o zaprtju javnega razpisa.",
             "Višina razpisanih nepovratnih sredstev znaša 575.000 evrov.",
-            "30. 8. 2029 do 23.59"
+            "30. 8. 2029 do 23.59",
+            "naložbe male vrednosti'' iz P ESPRA 2021-2027"
           ]
         },
         {
@@ -135,6 +143,13 @@
           "quotes": [
             "so pravne ali fizične osebe ali samostojni podjetniki posamezniki, ki imajo ob vložitvi vloge v Republiki Sloveniji registrirano dejavnost gojenja vodnih organizmov."
           ]
+        }
+      ],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "P ESPRA 2021-2027",
+          "sourceUrl": "https://www.gov.si/zbirke/javne-objave/prvi-javni-razpis-za-aktivnost-konkurencna-in-trajnostna-akvakultura-nalozbe-male-vrednosti-iz-p-espra-2021-2027"
         }
       ]
     },

@@ -6,7 +6,7 @@
     "region": "wielkopolskie"
   },
   "language": "pl",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": [
     "Województwo Wielkopolskie jest jednostką badawczą, a istnienie regionalnego instrumentu sukcesji w rybactwie wymaga weryfikacji."
   ],
@@ -39,6 +39,16 @@
       "reason": "Wykaz obwodów z 17.10.2026 wskazany w załączniku, którego nie odczytano. Sprawdzić konkursy, zasięg RZGW i prawa; nie kopiować danych użytkowników.",
       "foundBy": "pl-wielkopolskie-rights",
       "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "pl-wielkopolskie-sierakow-technik-rybactwa",
+      "name": "Technik rybactwa śródlądowego – Zespół Szkół w Sierakowie",
+      "url": "https://cwrkdiz.poznan.pl/wp-content/uploads/2025/07/Informator2025_powiat_miedzychodzki.pdf",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Informator CWRKDiZ na rok 2025/2026 przeczytany w przeglądarce: technik rybactwa śródlądowego w Sierakowie.",
+      "checkedOn": "2026-12-27",
+      "resourceId": "wielkopolskie-sierakow-technik-rybactwa"
     }
   ],
   "log": [
@@ -56,6 +66,42 @@
       "date": "2026-12-05",
       "by": "RESEARCHER",
       "summary": "W tym wydaniu nie uwzględniono osobnej instrukcji ani naboru o zasięgu wojewódzkim. Trzy potwierdzone sprawy opisano na stronie krajowej."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Wyszukiwanie oczekiwanych instrumentów dla województwa wielkopolskie: brak regionalnych znalezisk dla punktów oznaczonych NOT_FOUND. Znalezisko dotyczące szkoleń przekazano osobno do sprawdzenia."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "27.12.2026: przeczytano informator CWRKDiZ dla powiatu międzychodzkiego i dodano kształcenie w Sierakowie; strona zs.sierakow.pl odmówiła dostępu (403)."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "pl-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026 wyszukano dla województwa wielkopolskie (hasła: młody rybak, pierwszy statek, lokalna grupa rybacka, nabór 2026). W wynikach nie znaleziono regionalnego instrumentu dotyczącego pierwszego zakupu statku przez młodego rybaka. Obszar obejmują m.in. LGR 7 Ryb i Nadnotecka Grupa Rybacka; strony ich naborów na samorzad.gov.pl nie dały się odczytać (robots.txt), widziano tylko wyniki wyszukiwania. Poza wskazanymi stronami widziano tylko wyniki wyszukiwania.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pl-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026 wyszukano dla województwa wielkopolskie (hasła: przeniesienie pozwolenia wodnoprawnego i licencji połowowej). W wynikach nie znaleziono regionalnego instrumentu dotyczącego przeniesienia uprawnień rybackich i zezwoleń. Obszar obejmują m.in. LGR 7 Ryb i Nadnotecka Grupa Rybacka; strony ich naborów na samorzad.gov.pl nie dały się odczytać (robots.txt), widziano tylko wyniki wyszukiwania. Poza wskazanymi stronami widziano tylko wyniki wyszukiwania.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pl-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026 wyszukano dla województwa wielkopolskie (hasła: przejęcie gospodarstwa rybackiego/stawowego, pozwolenia). W wynikach nie znaleziono regionalnego instrumentu dotyczącego przejęcia gospodarstwa akwakultury i pozwoleń. Obszar obejmują m.in. LGR 7 Ryb i Nadnotecka Grupa Rybacka; strony ich naborów na samorzad.gov.pl nie dały się odczytać (robots.txt), widziano tylko wyniki wyszukiwania. Poza wskazanymi stronami widziano tylko wyniki wyszukiwania.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pl-expected-4",
+      "status": "FOUND",
+      "leadId": "pl-wielkopolskie-sierakow-technik-rybactwa",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

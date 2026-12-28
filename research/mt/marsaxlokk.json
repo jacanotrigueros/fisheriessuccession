@@ -6,7 +6,7 @@
     "region": "marsaxlokk"
   },
   "language": "mt",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-27",
   "context": ["It-territorju huwa unità ġeografika tat-tiftix. Il-kompetenza tal-awtorità tiġi ċċekkjata fis-sorsi."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,36 @@
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Tħejjiet l-istruttura ġeografika u l-mistoqsijiet tat-tiftix. Is-sorsi ta’ dan it-territorju ma nqrawx."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Saru tfittxijiet għal Marsaxlokk; ma nstab xejn speċifiku dwar il-wirt tal-liċenzja u l-għajnuna għal min jibda. Il-mistoqsija dwar il-parir għadha miftuħa (uffiċċju tad-DFA li għandu jiġi vverifikat)."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "27/12/2026: inqrat il-paġna tad-DFA dwar l-uffiċċju ta’ Marsaxlokk: isemmi trasferimenti ta’ bastimenti, mhux parir dwar is-suċċessjoni."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "mt-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "Fit-2026-12-27 saru t-tfittxijiet «Marsaxlokk sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni kooperattiva» u «Marsaxlokk fishermen succession young fishers cooperative advice first vessel grant licence inheritance». Dehru, fost l-oħrajn, minuti ta’ marsaxlokklc.gov.mt, teżijiet u studji dwar is-sajd u artikli nazzjonali. Inqrat ukoll il-paġna dfa.gov.mt/en/?p=5105 (uffiċċju tad-DFA f’Marsaxlokk, inkluż trasferiment ta’ bastimenti; xejn dwar wirt tal-liċenzja jew għajnuna għall-ewwel bastiment). Il-minuti ma nqrawx. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal Marsaxlokk dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "mt-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "Fit-2026-12-27 saru t-tfittxijiet «Marsaxlokk sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni kooperattiva» u «Marsaxlokk fishermen succession young fishers cooperative advice first vessel grant licence inheritance». Dehru, fost l-oħrajn, minuti ta’ marsaxlokklc.gov.mt, teżijiet u studji dwar is-sajd u artikli nazzjonali. Inqrat ukoll il-paġna dfa.gov.mt/en/?p=5105 (uffiċċju tad-DFA f’Marsaxlokk, inkluż trasferiment ta’ bastimenti; xejn dwar wirt tal-liċenzja jew għajnuna għall-ewwel bastiment). Il-minuti ma nqrawx. Fir-riżultati ma dehret l-ebda sejħa speċifika għal Marsaxlokk, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "mt-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "27/12/2026: tfittxija għal Marsaxlokk u qari ta’ https://dfa.gov.mt/en/?p=5105. Il-paġna ssemmi uffiċċju tad-DFA fil-port ta’ Marsaxlokk li joffri servizzi bħat-trasferiment ta’ bastimenti, ir-reġistrazzjoni tal-irkaptu u l-ġbir tal-liċenzji. Ma ssemmi ebda parir dwar is-suċċessjoni, wirt jew netwerk għal min jieħu f’idejh attività, għalhekk ma tgħoddx bħala dan is-servizz.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

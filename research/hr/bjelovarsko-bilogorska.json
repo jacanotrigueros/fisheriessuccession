@@ -6,7 +6,7 @@
     "region": "bjelovarsko-bilogorska"
   },
   "language": "hr",
-  "updatedOn": "2026-12-06",
+  "updatedOn": "2026-12-27",
   "context": [
     "Za područje Bjelovarsko-bilogorska županija još nije potvrđena posebna mjera za prijenos ribarskog ili akvakulturnog poslovanja."
   ],
@@ -40,6 +40,37 @@
       "date": "2026-11-30",
       "by": "RESEARCHER",
       "summary": "Ciljano pretraživanje nije dovelo do pregledane posebne lokalne mjere za profesionalnu sukcesiju; to ne dokazuje da mjera ne postoji. Potrebna daljnja provjera županijskih izvora."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Očekivani instrumenti provjereni pretragama usmjerenima na županiju i FLAG koji je pokriva; za županiju nije pronađen poseban instrument za ono što je ovdje odgovoreno."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "hr-instrument-1",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Traženo (povlastica, mladi ribari, potpora, plovilo) za Bjelovarsko-bilogorsku županiju; pročitan županijski javni poziv za poljoprivredu 2026. (bbz.hr), koji ne obuhvaća ribarstvo ni akvakulturu. Nije pronađena županijska potpora za prvu kupnju ribarskog plovila. Nacionalne mjere i propisi obrađuju se na razini države.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-2",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Traženo (prijenos povlastice, gospodarski ribolov) za Bjelovarsko-bilogorsku županiju: u rezultatima (propisi, županijske stranice) nije pronađen poseban županijski postupak ili savjetovanje za prijenos povlastice i ribolovnih prava. Nacionalne mjere i propisi obrađuju se na razini države.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-3",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Traženo (akvakultura, uzgajalište, ribnjak, prijenos dozvole) za Bjelovarsko-bilogorsku županiju: u rezultatima nije pronađen poseban županijski postupak ili usluga za prijenos dozvole ili uzgajališta. Pregledani su uglavnom samo rezultati pretrage. Nacionalne mjere i propisi obrađuju se na razini države.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-4",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Na popisu FLAG-ova 2021.–2027. (flagmreza.hr, pročitan putem alata; općine dijelom sažete) nisam našao FLAG koji navodi mjesta ove županije. U rezultatima nije pronađena županijska obuka ili savjetovanje za ulazak u ribarstvo ili akvakulturu.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

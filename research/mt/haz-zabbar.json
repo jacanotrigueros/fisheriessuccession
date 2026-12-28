@@ -6,7 +6,7 @@
     "region": "haz-zabbar"
   },
   "language": "mt",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-27",
   "context": ["It-territorju huwa unità ġeografika tat-tiftix. Il-kompetenza tal-awtorità tiġi ċċekkjata fis-sorsi."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,31 @@
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Tħejjiet l-istruttura ġeografika u l-mistoqsijiet tat-tiftix. Is-sorsi ta’ dan it-territorju ma nqrawx."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "27/12/2026: saru tfittxijiet għal Ħaż-Żabbar dwar il-wirt tal-liċenzja, l-għajnuna għal min jibda u l-parir dwar is-suċċessjoni. Ma nstab xejn speċifiku għal din il-lokalità."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "mt-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "27/12/2026: tfittxija fuq il-web bit-termini «Ħaż-Żabbar liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru aħbarijiet ta’ pulizija.gov.mt, parlament.mt, um.edu.mt, dfa.gov.mt, food.gov.mt, gov.mt u faolex. Rajt it-titoli u l-indirizzi biss, mhux il-kontenut ta’ dawn il-paġni; fosthom ma deher l-ebda titlu dwar wirt ta’ liċenzja tas-sajd speċifiku għal Ħaż-Żabbar.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "mt-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "27/12/2026: tfittxija bit-termini «Ħaż-Żabbar liċenzja tas-sajd wirt wara mewt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru aħbarijiet ta’ pulizija.gov.mt, parlament.mt, um.edu.mt, dfa.gov.mt, food.gov.mt, gov.mt u faolex. Ma deher l-ebda titlu ta’ sejħa għall-ewwel bastiment jew għal sajjieda żgħażagħ speċifika għal Ħaż-Żabbar. Inqraw żewġ artikli nazzjonali li ħarġu fi tfittxijiet oħra tal-istess ġurnata (maltadaily.mt u maltabusinessweekly.com, 2024): it-tieni jsemmi konsultazzjonijiet futuri dwar appoġġ għaż-żgħażagħ, mingħajr skema miftuħa. Mir-riżultati ta’ din it-tfittxija, lil hinn minn dawn iż-żewġ artikli, rajt it-titoli u l-indirizzi biss.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "mt-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "27/12/2026: tfittxija bit-termini «Ħaż-Żabbar sajjieda parir suċċessjoni netwerk kooperattiva tas-sajd». Fir-riżultati dehru theshiftnews.com, baġit u aġendi ta’ zabbarlc.gov.mt, paġni Ewropej dwar kooperattivi u netwerks tas-sajd u dfa.gov.mt. Ma deher l-ebda titlu ta’ servizz ta’ parir jew netwerk dwar is-suċċessjoni speċifiku għal Ħaż-Żabbar. Rajt it-titoli u l-indirizzi biss; dawn il-paġni ma nqrawx.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

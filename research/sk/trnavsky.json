@@ -6,7 +6,7 @@
     "region": "trnavsky"
   },
   "language": "sk",
-  "updatedOn": "2026-12-23",
+  "updatedOn": "2026-12-27",
   "context": ["Samosprávne kraje sú jednotkami výskumu; pravidlá určuje celoštátny zákon."],
   "portals": [],
   "openData": [],
@@ -32,12 +32,54 @@
       "kinds": ["TRAINING", "ADVICE"]
     }
   ],
-  "leads": [],
+  "leads": [
+    {
+      "id": "sk-svps-registracia-chovu-ryb",
+      "name": "Veterinárna registrácia a schválenie chovu rýb pri zmene prevádzkovateľa",
+      "url": "https://svps.sk/zvierata/chov-ryb/",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Stránka ŠVPS prečítaná v prehliadači 27. 12. 2026 (aktualizovaná 25. 5. 2026). Celoštátny záznam, zapísaný raz.",
+      "foundBy": "sk-trnavsky-aquaculture",
+      "checkedOn": "2026-12-27",
+      "resourceId": "sk-veterinarna-registracia-akvakultury"
+    }
+  ],
   "log": [
     {
       "date": "2026-12-23",
       "by": "CLAUDE",
       "summary": "Pripravená geografická štruktúra a dopyty. Miestny zdroj nebol čítaný."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Hľadané očakávané nástroje pre Trnavský kraj: krajské pravidlo o dedení ani výzva pre nových chovateľov sa nenašli. Veterinárna registrácia sa rieši celoštátne (RVPS), zapísaná na preverenie."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Veterinárna registrácia priradená k celoštátnemu záznamu."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "sk-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "Vyhľadávanie 27. 12. 2026 (dedenie rybárskeho práva, zmena vlastníka chovu rýb; Trnavský kraj): osobitné krajské pravidlo ani postup pri smrti držiteľa sme nenašli. Videli sme len názvy výsledkov (napr. slov-lex.sk, zakonypreludi.sk, faolex.fao.org); text zákona o rybárstve sme pri tomto hľadaní nečítali. Celoštátne pravidlá patria do súboru krajiny.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "sk-expected-2",
+      "status": "FOUND",
+      "leadId": "sk-svps-registracia-chovu-ryb",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "sk-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "Vyhľadávanie 27. 12. 2026 (podpora začínajúcich chovateľov rýb, akvakultúra, výzva; Trnavský kraj): krajskú výzvu pre nových chovateľov sme nenašli. Čítali sme celoštátnu výzvu PRH-MPRV-004-2025-DV-ENRAF (pripúšťa aj žiadateľov bez podnikateľskej histórie, na začínajúcich sa necieli) a harmonogram DV PRH (bez výzvy pre začínajúcich); ostatné výsledky len podľa názvov. MAS pre rybárstvo sme v nich nenašli.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

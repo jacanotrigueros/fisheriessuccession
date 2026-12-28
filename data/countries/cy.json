@@ -3,7 +3,7 @@
   "schemaId": "country-snapshot",
   "country": "CY",
   "officialName": "Κύπρος",
-  "published": "2026-12-22",
+  "published": "2026-12-27",
   "summary": "Τι προβλέπουν τα επίσημα κείμενα για τη μεταβίβαση άδειας παράκτιας αλιείας και άδειας υδατοκαλλιέργειας στην Κύπρο.",
   "coverage": {
     "status": "PARTIAL",
@@ -28,6 +28,10 @@
       {
         "method": "KNOWN_SOURCE",
         "detail": "https://www.gov.cy/moa-dfmr/documents/diadikasia-exasfalisis-adeias-idrysis-kai-leitoyrgias-ichthyotrofeioy-gia-monades-ydatokalliergeias-oi-opoies-drastiriopoioyntai-sti-xira-chersaies-egkatastaseis-2/"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.gov.cy/moa-dfmr-emfaf/en/documents/projects/calls-of-proposals/moa-dfmr-emfaf-closed/schedia-chorigion/"
       }
     ]
   },
@@ -40,6 +44,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-22",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
       }
     ]
@@ -162,6 +173,114 @@
             "Άδεια Απόρριψης Αποβλήτων από το Τμήμα Περιβάλλοντος",
             "Άδεια Ίδρυσης και Λειτουργίας Ιχθυοτροφείου από το ΤΑΘΕ",
             "Κτηνιατρική Άδεια Επιχείρησης Παραγωγής Προϊόντων Υδατοκαλλιέργειας από τις Κτηνιατρικές Υπηρεσίες."
+          ]
+        }
+      ]
+    },
+    {
+      "generatorId": "claude-regions-2026-12-27",
+      "id": "cy-emfaf-ependyseis-ydatokalliergeia",
+      "name": "Δράση 2.1.1 – Σχέδιο χορηγιών για επενδύσεις στην υδατοκαλλιέργεια",
+      "metaTitle": "Επενδύσεις στην υδατοκαλλιέργεια (ΤΘΑΥ 2.1.1)",
+      "metaDescription": "Χορηγίες ΤΘΑΥ για μονάδες υδατοκαλλιέργειας. Η 1η πρόσκληση, του 2024, βρίσκεται στις κλειστές.",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Τμήμα Αλιείας και Θαλασσίων Ερευνών",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Στήριξη παραγωγικών επενδύσεων σε υφιστάμενες ή νέες μονάδες υδατοκαλλιέργειας. Η πρόσκληση είχε προϋπολογισμό €2.600.000 και ποσοστό χρηματοδότησης 60% για πολύ μικρές, μικρές και μεσαίες επιχειρήσεις.",
+      "whoCanUseIt": "Φυσικά ή νομικά πρόσωπα, ενώσεις, συνεταιρισμοί ή άλλοι οργανισμοί που ασκούν ή σκοπεύουν να ασκήσουν υδατοκαλλιέργεια εσωτερικών υδάτων ή θαλάσσια υδατοκαλλιέργεια, με τους όρους του Σχεδίου και του Οδηγού.",
+      "howToAccess": "Η 1η πρόσκληση έχει κλείσει. Οι αιτήσεις υποβάλλονταν ηλεκτρονικά από τις 31 Οκτωβρίου 2024 έως τις 31 Οκτωβρίου 2025. Για τυχόν νέα πρόσκληση, απευθυνθείτε στο Τμήμα Αλιείας και Θαλασσίων Ερευνών.",
+      "accessUrl": "https://www.gov.cy/moa-dfmr-emfaf/en/documents/projects/calls-of-proposals/moa-dfmr-emfaf-closed/schedia-chorigion/moa-dfmr-emfaf-drasi-211-ayxisi-tis-paragogis-kai-eksygchronismos-ton-monadon/",
+      "languages": ["en", "el"],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "European Maritime, Fisheries and Aquaculture Fund",
+          "sourceUrl": "https://www.gov.cy/moa-dfmr-emfaf/en/documents/projects/calls-of-proposals/moa-dfmr-emfaf-closed/schedia-chorigion/moa-dfmr-emfaf-drasi-211-ayxisi-tis-paragogis-kai-eksygchronismos-ton-monadon/"
+        }
+      ],
+      "calls": [
+        {
+          "id": "1",
+          "name": "1η Πρόσκληση",
+          "state": "CLOSED",
+          "opens": "2024-10-31",
+          "sourceUrl": "https://www.gov.cy/moa-dfmr-emfaf/documents/erga-schedia/prokiryxeis/moa-dfmr-emfaf-kleistes/schedia-chorigion/moa-dfmr-emfaf-drasi-211-ayxisi-tis-paragogis-kai-eksygchronismos-ton-monadon/",
+          "consultedOn": "2026-12-27",
+          "closes": "2025-10-31"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.gov.cy/moa-dfmr-emfaf/en/documents/projects/calls-of-proposals/moa-dfmr-emfaf-closed/schedia-chorigion/moa-dfmr-emfaf-drasi-211-ayxisi-tis-paragogis-kai-eksygchronismos-ton-monadon/",
+          "title": "Grant Scheme for Investments in the Aquaculture Sector, gov.cy",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Beneficiaries of the Scheme are natural or legal persons, associations, cooperatives or other organisations engaged, or intending to engage, in inland water aquaculture or marine aquaculture.",
+            "establishment of new aquaculture facilities",
+            "The total budget of the Call amounts to €2,600,000.",
+            "70% is financed by the European Maritime, Fisheries and Aquaculture Fund (EMFAF)",
+            "The funding rate is 60% (public expenditure) for micro, small and medium-sized enterprises",
+            "Applications may be submitted electronically from Thursday, 31 October 2024",
+            "increasing the production of existing aquaculture facilities"
+          ]
+        },
+        {
+          "url": "https://www.gov.cy/moa-dfmr-emfaf/en/documents/projects/calls-of-proposals/moa-dfmr-emfaf-closed/schedia-chorigion/",
+          "title": "Closed – Grant Schemes, gov.cy",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "ACTION 2.1.1 – Increasing Production and Modernising Aquaculture Facilities “Grant Scheme for Investments in the Aquaculture Sector”"
+          ]
+        },
+        {
+          "url": "https://www.gov.cy/moa-dfmr-emfaf/documents/erga-schedia/prokiryxeis/moa-dfmr-emfaf-kleistes/schedia-chorigion/moa-dfmr-emfaf-drasi-211-ayxisi-tis-paragogis-kai-eksygchronismos-ton-monadon/",
+          "title": "ΔΡΑΣΗ 2.1.1 – Σχέδιο Χορηγιών για επενδύσεις στην υδατοκαλλιέργεια, gov.cy",
+          "consultedOn": "2026-12-27",
+          "quotes": ["από την Πέμπτη 31 Οκτωβρίου 2024 μέχρι την Παρασκευή 31 Οκτωβρίου 2025"]
+        }
+      ]
+    },
+    {
+      "id": "cy-portali-programma-thalassas",
+      "generatorId": "claude-regions-2026-12-27",
+      "name": "Πρόγραμμα Θάλασσας, Αλιείας και Υδατοκαλλιέργειας",
+      "metaTitle": "Κύπρος: πύλη του Προγράμματος Θάλασσας και Αλιείας",
+      "metaDescription": "Επίσημη πύλη του κυπριακού προγράμματος θάλασσας, αλιείας και υδατοκαλλιέργειας, με τις προσκλήσεις υποβολής προτάσεων.",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Τμήμα Αλιείας και Θαλασσίων Ερευνών",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Η επίσημη πύλη του προγράμματος συγκεντρώνει τις προσκλήσεις υποβολής προτάσεων, τα νέα και το ενημερωτικό υλικό. Η ευρωπαϊκή συμμετοχή προέρχεται από το ΕΤΘΑΥ.",
+      "howToAccess": "Ανοίξτε την πύλη και διαλέξτε τις προσκλήσεις υποβολής προτάσεων.",
+      "accessUrl": "https://www.gov.cy/moa-dfmr-emfaf/",
+      "languages": ["el"],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "ΕΤΘΑΥ",
+          "sourceUrl": "https://www.gov.cy/moa-dfmr-emfaf/"
+        }
+      ],
+      "calls": [],
+      "sources": [
+        {
+          "url": "https://www.gov.cy/moa-dfmr-emfaf/",
+          "title": "Πρόγραμμα Θάλασσας, Αλιείας και Υδατοκαλλιέργειας, gov.cy",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Πρόγραμμα Θάλασσας, Αλιείας και Υδατοκαλλιέργειας 2021-2027",
+            "Ευρωπαϊκή Ένωση (ΕΤΘΑΥ)",
+            "Προσκλήσεις Υποβολής Προτάσεων",
+            "Δείτε όλες τις ειδήσεις",
+            "Πολυμέσα & Χρήσιμα Έγγραφα",
+            "Τμήμα Αλιείας και Θαλασσίων Ερευνών"
           ]
         }
       ]

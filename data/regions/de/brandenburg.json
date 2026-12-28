@@ -4,15 +4,19 @@
   "country": "DE",
   "region": "brandenburg",
   "officialName": "Brandenburg",
-  "published": "2026-12-23",
+  "published": "2026-12-27",
   "summary": "In Brandenburg ist die Ausbildung zur Fischwirtin oder zum Fischwirt in der Aquakultur und Binnenfischerei dokumentiert. Die Angebote des Bundes und der EU gelten hier ebenfalls.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Geprüft wurde die Seite des Landesamts zur Ausbildung Fischwirt/-in. Förderungen für den Einstieg und Verfahren der Übergabe sind nicht dokumentiert.",
+    "note": "Geprüft wurde die Seite des Landesamts zur Ausbildung Fischwirt/-in. Förderungen für den Einstieg und Verfahren der Übergabe sind nicht dokumentiert. Ergänzt wurde die gesetzliche Regel zu Fischereirechten.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://lelf.brandenburg.de/lelf/de/landwirtschaft/berufliche-bildung/berufsausbildung/fischwirtin/"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://bravors.brandenburg.de/gesetze/bbgfischg"
       }
     ]
   },
@@ -26,6 +30,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.5",
         "processedAt": "2026-12-23",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
       }
     ]
@@ -63,6 +74,39 @@
             "checkedOn": "2026-12-23",
             "method": "FETCH"
           }
+        }
+      ]
+    },
+    {
+      "id": "brandenburg-fischereirechte-uebertragung",
+      "generatorId": "claude-regions-2026-12-27",
+      "name": "Fischereirechte: Übertragung nach dem Fischereigesetz für das Land Brandenburg",
+      "metaTitle": "Brandenburg: Übertragung von Fischereirechten",
+      "metaDescription": "Was das Brandenburgische Fischereigesetz zur Übertragung von Fischereirechten in Brandenburg regelt, mit Wortlaut und Link zum Gesetzestext.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Land Brandenburg",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Selbständige Fischereirechte sind grundsätzlich nur ungeteilt und mit allen Nebenrechten und Verpflichtungen übertragbar. Übertragungsverträge brauchen die notarielle Beurkundung und die Genehmigung der Fischereibehörde. Der Eigentümer des belasteten Gewässers hat ein Vorkaufsrecht, an staatlichen Gewässern geht das des Landes vor; es erlischt, wenn es nicht innerhalb von drei Monaten ausgeübt wird. Koppelfischereirechte können durch Vertrag nur auf natürliche Personen, die die gesetzlichen Voraussetzungen erfüllen, oder auf das Land Brandenburg übertragen werden.",
+      "whoCanUseIt": "Wer in Brandenburg ein Fischereirecht übernimmt, erbt oder abgibt. Der Kauf oder das Erbe eines Betriebs überträgt damit keine Genehmigung oder Fangerlaubnis; diese sind gesondert zu prüfen.",
+      "howToAccess": "Den verlinkten Gesetzestext lesen und die aktuell geltende Fassung bei der zuständigen Fischereibehörde bestätigen.",
+      "accessUrl": "https://bravors.brandenburg.de/gesetze/bbgfischg",
+      "languages": ["de"],
+      "sources": [
+        {
+          "url": "https://bravors.brandenburg.de/gesetze/bbgfischg",
+          "title": "Fischereigesetz für das Land Brandenburg (BbgFischG)",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Selbständige Fischereirechte sind nur ungeteilt und mit allen Nebenrechten und Verpflichtungen übertragbar, es sei denn, die Übertragung erfolgt an den Eigentümer des belasteten Gewässergrundstücks.",
+            "Übertragungsverträge bedürfen der notariellen Beurkundung und der Genehmigung durch die Fischereibehörde.",
+            "Auf selbständige Fischereirechte besteht ein Vorkaufsrecht für den Eigentümer des belasteten Gewässers. Auf selbständige Fischereirechte an staatlichen Gewässern besteht ein vorrangiges Vorkaufsrecht des Landes Brandenburg.",
+            "Das Vorkaufsrecht erlischt, wenn es nicht innerhalb von drei Monaten",
+            "Koppelfischereirechte können durch Vertrag nur auf natürliche Personen, welche die Voraussetzungen des § 17 Abs. 2 Nr. 1 bis 3 erfüllen, oder auf das Land Brandenburg übertragen werden."
+          ]
         }
       ]
     }

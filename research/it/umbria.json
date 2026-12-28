@@ -6,7 +6,7 @@
     "region": "umbria"
   },
   "language": "it",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": [
     "La ricerca su Umbria non stabilisce ancora quali uffici abbiano competenza nella pesca professionale e nell'acquacoltura.",
     "Il territorio è un riferimento geografico; i diritti di pesca e le concessioni vanno verificati nella fonte originale."
@@ -67,6 +67,37 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "Nessuna risorsa di questo territorio ammessa nella ricerca del 5 dicembre."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Strumenti attesi controllati con ricerche mirate sulla regione; quelli per cui è emerso qualcosa restano senza risposta e sono segnalati a parte."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "it-first-vessel",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026. Cercato «FEAMPA primo acquisto imbarcazione Trasimeno»: solo risultati di ricerca; nessun bando umbro attuale per la prima acquisizione identificato.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-vessel-transfer",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026. Cercati «licenza di pesca professionale subentro trasferimento»: la pagina regionale su pesca professionale e acquacoltura non è stata letta (accesso automatico non riuscito); nei soli risultati nessuna procedura di trasferimento.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-aquaculture-succession",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026. Letto il documento regionale sulle autorizzazioni degli impianti di acquacoltura (rilascio, rinnovo, ampliamento): non menziona voltura, subentro o trasferimento.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-entry-guidance",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026. Letto il piano regionale pesca e acquacoltura 2009-2014, che prevedeva formazione e premi ai giovani: è relativo a un periodo concluso. Nessun corso o servizio attuale identificato nei risultati.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

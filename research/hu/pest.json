@@ -6,7 +6,7 @@
     "region": "pest"
   },
   "language": "hu",
-  "updatedOn": "2026-12-23",
+  "updatedOn": "2026-12-27",
   "context": ["A vármegyék és a főváros a kutatási egységek; a szabályokat országos törvény határozza meg."],
   "portals": [],
   "openData": [],
@@ -32,12 +32,53 @@
       "kinds": ["TRAINING", "ADVICE"]
     }
   ],
-  "leads": [],
+  "leads": [
+    {
+      "id": "hu-pest-mate-tovabbkepzes",
+      "name": "Halászati-halgazdálkodási szakirányú továbbképzés (MATE)",
+      "url": "https://uni-mate.hu/k%C3%A9pz%C3%A9s/-/content-viewer/hal%C3%A1szati-halgazd%C3%A1lkod%C3%A1si-szakir%C3%A1ny%C3%BA-tov%C3%A1bbk%C3%A9pz%C3%A9s/20123",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Az egyetem oldala meghirdeti a képzést Gödöllőn.",
+      "checkedOn": "2026-12-27",
+      "resourceId": "pest-halaszati-halgazdalkodasi-tovabbkepzes-mate"
+    }
+  ],
   "log": [
     {
       "date": "2026-12-23",
       "by": "CLAUDE",
       "summary": "A területi szerkezet és a keresőkérdések előkészítve. Helyi forrást nem olvastunk."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Keresés az öröklés és a telepátvétel témájában (Pest); a képzésre talált jelölt külön ellenőrzésre vár."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "2026.12.27.: elolvastuk a MATE halászati-halgazdálkodási szakirányú továbbképzésének oldalát (Gödöllő)."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "hu-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27-én kerestünk (WebSearch): „Pest vármegye halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási haszonbérlet öröklés”. A találatok: országos jogszabályok és egy Pest vármegyei halászati tilalmat visszavonó határozat. A haszonbérlet vagy engedély jogosultjának halálára vonatkozó, Pest területéhez kötött szabályt vagy útmutatót nem azonosítottunk. Csak a találati listát néztük, az oldalakat ehhez a régióhoz nem olvastuk.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hu-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27-én kerestünk (WebSearch): „Pest vármegye halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási haszonbérlet öröklés”. A találatok: országos jogszabályok és egy Pest vármegyei halászati tilalmat visszavonó határozat. Haltermelő telep átvételére (vízjogi engedély, regisztráció átruházása) szóló, Pest területéhez kötött eljárási útmutatót nem azonosítottunk; az országos szabályokat az országos kutatás kezeli. Csak a találati listát néztük, az oldalakat nem olvastuk.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hu-expected-3",
+      "status": "FOUND",
+      "leadId": "hu-pest-mate-tovabbkepzes",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

@@ -1243,8 +1243,8 @@ test("support pages link to every language version", () => {
 test("funding guidance connects the reader to EU rules where no local grant is documented", () => {
   const page = (file: string) => pages.find((candidate) => candidate.file === path.join(...file.split("/")))?.html ?? "";
   const link = /<a href="\/resources\/eu-emfaf-first-vessel-acquisition\/"[^>]*>\s*Buscar ayudas\s*<\/a>/u;
-  assert.match(page("es/regiones/cantabria/index.html"), link);
-  assert.match(page("es/regiones/cantabria/index.html"), /Marco de la UE · Sin convocatorias locales documentadas/u);
+  assert.match(page("es/regiones/illes-balears/index.html"), link);
+  assert.match(page("es/regiones/illes-balears/index.html"), /Marco de la UE · Sin convocatorias locales documentadas/u);
   assert.doesNotMatch(page("es/regiones/galicia/index.html"), link, "Galicia documents a grant of its own, so the search lists it");
   const without = published.filter(
     ({ data }) => data.schemaId === "regional-snapshot" && data.country === "ES" && data.resources.length === 0,

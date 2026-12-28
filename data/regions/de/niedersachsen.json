@@ -4,13 +4,13 @@
   "country": "DE",
   "region": "niedersachsen",
   "officialName": "Niedersachsen",
-  "published": "2026-12-06",
+  "published": "2026-12-27",
   "summary": "Die Förderdatenbank nennt einen Zuschuss zur Ausbildung in der Binnenfischerei in Niedersachsen.",
   "metaTitle": "Niedersachsen: Ausbildungsförderung in der Binnenfischerei",
   "metaDescription": "Förderung der Ausbildung zur Fischwirtin oder zum Fischwirt in Niedersachsen. Antrag per Post bei der Landwirtschaftskammer.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Geprüft wurde der Eintrag zur Förderung der Binnenfischerei und Aquakultur: Ausbildungsförderung und Zuschuss für den ersten Erwerb eines Fischereifahrzeugs. Die Aquakulturzulassung ist hier nicht dokumentiert.",
+    "note": "Geprüft wurden die Förderung der Binnenfischerei und Aquakultur sowie die Regel des Fischereigesetzes für selbstständige Fischereirechte im Erbfall. Die Aquakulturzulassung ist nicht dokumentiert.",
     "methods": [
       {
         "method": "WEB_SEARCH",
@@ -19,6 +19,10 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Niedersachsen/foerderung-der-binnenfischerei-und-aquakultur.html"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://voris.wolterskluwer-online.de/browse/document/55a09733-9b3f-312e-9d2a-1100c2ade51a"
       }
     ]
   },
@@ -31,6 +35,13 @@
         "tool": "CHATGPT",
         "model": "gpt-6",
         "processedAt": "2026-12-05",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
       }
     ]
@@ -71,12 +82,13 @@
         {
           "url": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Niedersachsen/foerderung-der-binnenfischerei-und-aquakultur.html",
           "title": "Förderung der Binnenfischerei und Aquakultur",
-          "consultedOn": "2026-12-06",
+          "consultedOn": "2026-12-27",
           "quotes": [
             "Förderberechtigte: Kommune, Öffentliche Einrichtung, Unternehmen, Verband/Vereinigung",
             "Berufsausbildung zur Fischwirtin/zum Fischwirt",
             "Stellen Sie Ihren Antrag bitte postalisch bei der Landwirtschaftskammer Niedersachsen.",
-            "Richtlinie über die Gewährung von Zuwendungen zur Förderung der Binnenfischerei und Aquakultur in Niedersachsen vom: 02.09.2025"
+            "Richtlinie über die Gewährung von Zuwendungen zur Förderung der Binnenfischerei und Aquakultur in Niedersachsen vom: 02.09.2025",
+            "mit Mitteln des Europäischen Meeres-, Fischerei- und Aquakulturfonds (EMFAF)"
           ]
         }
       ],
@@ -84,6 +96,13 @@
       "legalBasis": [
         {
           "title": "Richtlinie über die Gewährung von Zuwendungen zur Förderung der Binnenfischerei und Aquakultur in Niedersachsen",
+          "sourceUrl": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Niedersachsen/foerderung-der-binnenfischerei-und-aquakultur.html"
+        }
+      ],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "Europäischen Meeres-, Fischerei- und Aquakulturfonds (EMFAF)",
           "sourceUrl": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Niedersachsen/foerderung-der-binnenfischerei-und-aquakultur.html"
         }
       ]
@@ -146,6 +165,41 @@
           "resourceId": "eu-emfaf-first-vessel-acquisition",
           "named": "EMFAF",
           "sourceUrl": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Niedersachsen/foerderung-der-binnenfischerei-und-aquakultur.html"
+        },
+        {
+          "resourceId": "eu-emfaf",
+          "named": "Europäischen Meeres-, Fischerei- und Aquakulturfonds (EMFAF)",
+          "sourceUrl": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Niedersachsen/foerderung-der-binnenfischerei-und-aquakultur.html"
+        }
+      ]
+    },
+    {
+      "id": "niedersachsen-fischereirechte-erbfall",
+      "generatorId": "claude-regions-2026-12-27",
+      "name": "Selbstständige Fischereirechte beim Tod des Berechtigten (Nds. FischG)",
+      "metaTitle": "Niedersachsen: Fischereirechte im Erbfall",
+      "metaDescription": "Das Niedersächsische Fischereigesetz regelt, auf wen ein selbstständiges Fischereirecht beim Tod des Berechtigten übergeht.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Land Niedersachsen",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Ein selbstständiges Fischereirecht, das nicht dem Eigentümer eines Grundstücks zusteht, geht beim Tod des Berechtigten auf dessen Erben über. Mehrere Erben können vereinbaren, dass es einem von ihnen allein zusteht.",
+      "whoCanUseIt": "Wer in Niedersachsen ein solches selbstständiges Fischereirecht erbt oder seine Nachfolge regelt. Verkauf, Pacht und Fischereischein sind hier nicht beschrieben.",
+      "howToAccess": "Den Gesetzestext in NI-VORIS, dem niedersächsischen Vorschrifteninformationssystem, lesen.",
+      "accessUrl": "https://voris.wolterskluwer-online.de/browse/source/csh-da-filter%21a52e918e-8a02-41f8-8b62-1c4b6a92ff6a--WKDE_LTR_0000003520%23ea87c3d919bc321992e80918365e8fe9",
+      "languages": ["de"],
+      "sources": [
+        {
+          "url": "https://voris.wolterskluwer-online.de/browse/source/csh-da-filter%21a52e918e-8a02-41f8-8b62-1c4b6a92ff6a--WKDE_LTR_0000003520%23ea87c3d919bc321992e80918365e8fe9",
+          "title": "Niedersächsisches Fischereigesetz (Nds. FischG), selbstständige Fischereirechte",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Ein selbstständiges Fischereirecht, das nicht dem jeweiligen Eigentümer eines Grundstücks zusteht, geht beim Tod des Berechtigten auf dessen Erben oder, falls Berechtigter eine juristische Person ist, bei deren Auflösung auf ihre Rechtsnachfolger über;",
+            "geht es auf mehrere Erben des Berechtigten über, so können diese vereinbaren, dass das Recht einem von ihnen allein zusteht."
+          ]
         }
       ]
     }

@@ -2,12 +2,12 @@
   "schemaId": "country-snapshot",
   "schemaVersion": "1.0.0",
   "country": "FR",
-  "published": "2026-12-05",
+  "published": "2026-12-27",
   "officialName": "France",
   "summary": "Deux formulaires officiels pour demander un permis de mise en exploitation d’un navire de pêche maritime ou réserver une capacité en métropole.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Les deux fiches du portail Service Public Entreprendre ont été lues le 5 décembre 2026. La page de l’aide aquacole de Nouvelle-Aquitaine n’a pas pu être lue lors de la vérification. La recherche reste incomplète pour la pêche professionnelle en eau douce, l’aquaculture et les autres démarches régionales.",
+    "note": "Les deux fiches du portail Service Public Entreprendre ont été lues le 5 décembre 2026. La page de l’aide aquacole de Nouvelle-Aquitaine n’a pas pu être lue lors de la vérification. La recherche reste incomplète pour la pêche professionnelle en eau douce, l’aquaculture et les autres démarches régionales. Le 26 décembre 2026, le guide officiel pour entrer dans la profession de marin a été ajouté ; les diplômes propres à la pêche ne sont pas encore documentés.",
     "methods": [
       {
         "method": "WEB_SEARCH",
@@ -20,6 +20,14 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://entreprendre.service-public.gouv.fr/vosdroits/R45885"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://mes-services.mer.gouv.fr/j-entre-dans-la-profession-de-marin-a17.html"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://entreprendre.service-public.gouv.fr/vosdroits/R49075"
       }
     ]
   },
@@ -32,6 +40,20 @@
         "tool": "CHATGPT",
         "model": "GPT-6",
         "processedAt": "2026-12-05",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-training-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
       }
     ]
@@ -106,6 +128,66 @@
         }
       ],
       "generatorId": "chatgpt-fr-2026"
+    },
+    {
+      "id": "fr-devenir-marin-formation",
+      "generatorId": "claude-training-2026-12-26",
+      "name": "J’entre dans la profession de marin : formation et titre",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Administration maritime (Espace Numérique Maritime)",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Guide officiel des étapes pour entrer dans la profession de marin, de la demande d’identification à la formation et à la délivrance du titre professionnel. Il concerne les gens de mer en général, pas seulement la pêche.",
+      "whoCanUseIt": "La profession de marin est réglementée : l’accès est soumis à des conditions, dont un certificat médical d’aptitude.",
+      "howToAccess": "Demandez d’abord un numéro national d’identification provisoire, puis obtenez le certificat médical d’aptitude. Choisissez une formation et transmettez à l’établissement une copie du certificat et les autres justificatifs demandés. À l’issue de la formation, si vous remplissez les conditions requises, vous pouvez demander la délivrance de votre titre professionnel.",
+      "accessUrl": "https://mes-services.mer.gouv.fr/j-entre-dans-la-profession-de-marin-a17.html",
+      "sources": [
+        {
+          "url": "https://mes-services.mer.gouv.fr/j-entre-dans-la-profession-de-marin-a17.html",
+          "title": "J’entre dans la profession de marin | L’Espace Numérique Maritime",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "L’accès à la profession réglementée de marin",
+            "Je dois obtenir un certificat médical d’aptitude.",
+            "Je recherche une formation.",
+            "Je transmets une copie de mon certificat médical d’aptitude à l’établissement de formation",
+            "A la fin de ma formation, et si je remplis les conditions nécessaires, je peux demander la délivrance de mon titre professionnel.",
+            "Pour demander un numéro national d’identification provisoire, je complète le document qui peut être obtenu auprès de ma DDTM/DML ou DM."
+          ]
+        }
+      ],
+      "notes": "La page ne décrit pas les diplômes propres à la pêche.",
+      "metaTitle": "Devenir marin en France : formation et titre",
+      "metaDescription": "Les étapes officielles pour devenir marin : certificat médical d’aptitude, formation, puis demande du titre professionnel."
+    },
+    {
+      "generatorId": "claude-regions-2026-12-27",
+      "id": "fr-demande-transfert-eligibilite-aep",
+      "name": "Demande de transfert d'éligibilité d'une autorisation de pêche (Cerfa 14853)",
+      "metaTitle": "Transfert d'éligibilité d'une autorisation de pêche",
+      "metaDescription": "Formulaire national Cerfa 14853 pour demander le transfert d'éligibilité d'une autorisation de pêche.",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministère chargé de l'agriculture",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Le portail Service Public Entreprendre met à disposition le formulaire Cerfa 14853*03 de demande de transfert d'éligibilité d'une autorisation de pêche. La fiche indique une vérification au 25 octobre 2017.",
+      "howToAccess": "Ouvrir la fiche, remplir le formulaire et vérifier auprès de l'administration maritime qu'il s'agit de la version en vigueur. Déposer la demande ne garantit pas le transfert.",
+      "accessUrl": "https://entreprendre.service-public.gouv.fr/vosdroits/R49075",
+      "languages": ["fr"],
+      "sources": [
+        {
+          "url": "https://entreprendre.service-public.gouv.fr/vosdroits/R49075",
+          "title": "Demande de transfert d'éligibilité d'une autorisation de pêche, Service Public Entreprendre",
+          "consultedOn": "2026-12-27",
+          "quotes": ["Demande de transfert d'éligibilité d'une autorisation de pêche", "Cerfa 14853*03", "Vérifié le 25 octobre 2017"]
+        }
+      ]
     }
   ],
   "news": [],

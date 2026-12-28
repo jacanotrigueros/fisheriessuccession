@@ -4,12 +4,17 @@
   "country": "PT",
   "region": "algarve",
   "officialName": "Algarve",
-  "published": "2026-12-05",
-  "summary": "Este diretório não documenta recursos próprios de pesca profissional ou aquicultura no Algarve. Consulte os recursos nacionais e europeus nesta página.",
+  "published": "2026-12-27",
+  "summary": "No Algarve, o GAL Pesca do Sotavento tem um aviso Mar 2030 para projetos em comunidades de pesca e de aquicultura, com candidaturas até 29/12/2026. Os recursos nacionais e europeus desta página também se aplicam.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Este diretório não concluiu a investigação de recursos próprios da região.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Foi lido o aviso do GAL Pesca Sotavento Algarve. O aviso do GAL do Barlavento não foi lido. Não foi documentado nenhum apoio ou procedimento próprio da região para a primeira aquisição de embarcação ou para a transmissão de licenças e estabelecimentos.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://mar2030.pt/ (avisos abertos do Continente)"
+      }
+    ]
   },
   "metadata": {
     "language": "pt",
@@ -20,10 +25,113 @@
         "tool": "OTHER",
         "model": "Territorial catalogue",
         "promptVersion": "1.0.0"
+      },
+      {
+        "id": "claude-gal-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "2.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "generatorId": "claude-gal-2026-12-27",
+      "id": "algarve-gal-pesca-sotavento",
+      "name": "Execução da EDL do GAL Costeiro do Sotavento do Algarve MAR 2030",
+      "metaTitle": "Sotavento do Algarve: apoio do GAL Pesca (Mar 2030)",
+      "metaDescription": "Aviso MAR2030-2026-3 para comunidades de pesca e aquicultura do Sotavento do Algarve, com candidaturas até 29/12/2026.",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "GAL Pesca Sotavento Algarve e Autoridade de Gestão do MAR 2030",
+      "operatorType": "MIXED",
+      "whatItOffers": "Subvenção a projetos que executem a estratégia de desenvolvimento local das comunidades de pesca e aquicultura do Sotavento, entre eles empreendedorismo e emprego e formação profissional. A taxa de apoio é de 50 % das despesas elegíveis e pode chegar a 100 % nos casos que o aviso indica, como operações relacionadas com a pequena pesca costeira. O apoio está limitado a 200.000,00 euros, ou 500.000,00 euros em operações de entidades públicas que não gerem lucro. Não é um apoio específico à primeira aquisição de embarcação.",
+      "whoCanUseIt": "Qualquer entidade, singular ou coletiva, do setor público, cooperativo, social ou privado, com ou sem fins lucrativos. As operações têm de incidir no território de intervenção do GAL, em freguesias dos concelhos de Alcoutim, Castro Marim, Faro, Loulé, Olhão, Tavira e Vila Real de Santo António.",
+      "howToAccess": "As candidaturas são individuais. O período indicado no aviso vai de 26/01/2026 (09:00h) a 29/12/2026 (18:00h). O aviso dá como contacto o GAL Pesca Sotavento Algarve.",
+      "accessUrl": "https://backoffice.mar2030.pt/uploads/MAR_2030_2026_3_1a_alteracao_641a277ea3.pdf",
+      "instrumentType": "GRANT",
+      "purposes": ["INVESTMENT", "OTHER"],
+      "languages": ["pt"],
+      "contactPoints": [
+        {
+          "channel": "PHONE",
+          "label": "GAL Pesca Sotavento Algarve",
+          "value": "289 700 171",
+          "sourceUrl": "https://backoffice.mar2030.pt/uploads/MAR_2030_2026_3_1a_alteracao_641a277ea3.pdf"
+        },
+        {
+          "channel": "EMAIL",
+          "label": "GAL Pesca Sotavento Algarve",
+          "value": "geral@galsotavento.com",
+          "sourceUrl": "https://backoffice.mar2030.pt/uploads/MAR_2030_2026_3_1a_alteracao_641a277ea3.pdf"
+        }
+      ],
+      "calls": [
+        {
+          "id": "2026",
+          "name": "Aviso MAR2030-2026-3, 1.ª republicação",
+          "state": "OPEN",
+          "opens": "2026-01-26",
+          "closes": "2026-12-29",
+          "sourceUrl": "https://backoffice.mar2030.pt/uploads/MAR_2030_2026_3_1a_alteracao_641a277ea3.pdf",
+          "consultedOn": "2026-12-27",
+          "amounts": [
+            {
+              "measure": "BUDGET_TOTAL",
+              "label": "Dotação FEAMPA do aviso",
+              "value": 1031336.85,
+              "unit": "EUR",
+              "asOf": "2026-12-27",
+              "sourceUrl": "https://backoffice.mar2030.pt/uploads/MAR_2030_2026_3_1a_alteracao_641a277ea3.pdf"
+            },
+            {
+              "measure": "AID_PER_BENEFICIARY_MAX",
+              "label": "Limite do apoio fora dos casos de entidades públicas sem lucro",
+              "value": 200000,
+              "unit": "EUR",
+              "asOf": "2026-12-27",
+              "sourceUrl": "https://backoffice.mar2030.pt/uploads/MAR_2030_2026_3_1a_alteracao_641a277ea3.pdf"
+            }
+          ],
+          "terms": "Taxa de 50 % das despesas elegíveis, até 100 % nos casos previstos no aviso. Operações até 24 meses."
+        }
+      ],
+      "notes": "O apoio não transmite licenças nem direitos de pesca. A republicação de 24/09/2026 reforçou a dotação.",
+      "sources": [
+        {
+          "url": "https://backoffice.mar2030.pt/uploads/MAR_2030_2026_3_1a_alteracao_641a277ea3.pdf",
+          "title": "Aviso MAR2030-2026-3, 1.ª republicação, GAL Costeiro do Sotavento do Algarve",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Execução da EDL do GAL Costeiro do Sotavento do Algarve MAR 2030",
+            "1ª. Republicação – 24/09/2026",
+            "Qualquer entidade, singular ou coletiva, do setor público, cooperativo, social ou privado, com ou sem fins lucrativos.",
+            "26/01/2026 (09:00h) a 29/12/2026 (18:00h)",
+            "Promover o desenvolvimento sustentável das comunidades da pesca e de aquicultura",
+            "Empreendedorismo, emprego e desenvolvimento económico",
+            "8502 - Formação para melhorar as competências e desenvolver o capital humano",
+            "1.031.336,85 €",
+            "é 50% das despesas elegíveis",
+            "Que se relacionem com a pequena pesca costeira",
+            "200.000,00 euros nos restantes casos.",
+            "500.000,00 euros, nos casos em que, simultaneamente, as operações são promovidas por entidades públicas e não são geradoras de lucro.",
+            "Até 24 meses",
+            "GAL Pesca Sotavento Algarve 289 700 171",
+            "geral@galsotavento.com",
+            "c) 100 % em operações:"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ]
+    }
+  ],
   "news": [],
   "limitations": [
     "Os residentes de Aljezur e Vila do Bispo podem consultar a ficha da licença de pesca à linha apeada na página do Alentejo. O parque natural abrange as duas regiões."

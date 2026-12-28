@@ -4,12 +4,21 @@
   "country": "PT",
   "region": "regiao-autonoma-da-madeira",
   "officialName": "Região Autónoma da Madeira",
-  "published": "2026-12-05",
-  "summary": "Este diretório não documenta recursos próprios de pesca profissional ou aquicultura na Região Autónoma da Madeira. Consulte os recursos nacionais e europeus nesta página.",
+  "published": "2026-12-27",
+  "summary": "Na Madeira, este diretório documenta cursos de formação de pescador e um aviso Mar 2030 para o arranque de jovens pescadores, cujo prazo de candidaturas terminou em 18/11/2026.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Este diretório não concluiu a investigação de recursos próprios da região.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Foram documentados os cursos do IPTL e o aviso regional para jovens pescadores. A investigação dos restantes recursos próprios da região não está concluída.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://iptl.pt/formacao_maritima/marinheiro-pescador/"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://mar2030.pt/ (avisos da Madeira)"
+      }
+    ]
   },
   "metadata": {
     "language": "pt",
@@ -20,10 +29,189 @@
         "tool": "OTHER",
         "model": "Territorial catalogue",
         "promptVersion": "1.0.0"
+      },
+      {
+        "id": "claude-training-madeira-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-arranque-madeira-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "2.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "id": "pt-madeira-iptl-cursos-pescador",
+      "generatorId": "claude-training-madeira-2026-12-26",
+      "name": "Cursos de Pescador e Marinheiro Pescador (IPTL, Madeira)",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "IPTL - Instituto Profissional de Transportes e Logística da Madeira",
+      "operatorType": "PRIVATE",
+      "whatItOffers": "O curso de Pescador (200 horas) prepara para a captura, o manuseamento e o acondicionamento do pescado e para a manutenção de embarcações e artes de pesca. O curso de Marinheiro Pescador (400 horas) abrange também o serviço de convés e de quartos de navegação. Ambos incluem formação em segurança marítima. Segundo o IPTL, a conclusão com aproveitamento permite requerer a emissão da cédula de inscrição marítima.",
+      "whoCanUseIt": "O IPTL indica, para os dois cursos, a escolaridade mínima correspondente à data de nascimento e idade superior a 16 anos, com autorização do pai, da mãe ou do tutor, além de certificado de aptidão física e psíquica para a profissão marítima. Entre as vias nacionais de acesso à categoria de marinheiro estão a idade mínima de 18 anos e um curso homologado de formação inicial ao nível de apoio para a marinhagem ou de nível 4 ou 5 para a marinhagem ao nível de apoio. O marinheiro praticante também pode aceder à categoria de marinheiro se, após obter aquela categoria, cumprir pelo menos 6 meses de embarque e possuir um curso de formação inicial ao nível de apoio para a marinhagem. Para marinheiro praticante, a norma prevê a idade superior a 16 anos e um curso de preparação ao nível de apoio para a marinhagem. Outra via exige certificado de segurança básica e pelo menos 6 meses de embarque como não marítimo em embarcações de pesca. Confirme com o IPTL e a DGRM a que categoria dá acesso cada curso.",
+      "howToAccess": "Na página de formação inicial do IPTL, escolha «Pescador» ou «Marinheiro Pescador» e preencha o formulário de pré-inscrição do respetivo curso. Confirme com o instituto as datas, o local e as condições de inscrição. As páginas consultadas não indicam datas de início.",
+      "accessUrl": "https://iptl.pt/formacao-maritima/category/formacao-inicial/",
+      "sources": [
+        {
+          "url": "https://iptl.pt/formacao_maritima/marinheiro-pescador/",
+          "title": "Marinheiro Pescador - IPTL",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Maior de 16 anos (e mediante apresentação de documento comprovativo de autorização dos pai, mãe ou do tutor);",
+            "Escolaridade miníma à data de nascimento",
+            "Certificado comprovativo de aptidão física e psíquica para o exercício da profissão marítima.",
+            "Carga Total: 400 H",
+            "Pré-Inscrição",
+            "O marinheiro-pescador pode exercer as funções inerentes ao serviço de convés, designadamente o de quartos",
+            "A conclusão com aproveitamento do Curso de Marinheiro Pescador confere o direito a requerer, junto dos orgãos competentes a emissão da cédula de inscrição marítima."
+          ]
+        },
+        {
+          "url": "https://iptl.pt/formacao_maritima/pescador/",
+          "title": "Pescador - IPTL",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Maior de 16 anos",
+            "Carga Total: 200 H",
+            "O pescador pode exercer as funções inerentes à captura, à manipulação, à estiva e ao acondicionamento do pescado",
+            "A conclusão com aproveitamento do Curso de Pescador confere o direito a requerer, junto dos orgãos competentes a emissão da cédula de inscrição marítima."
+          ]
+        },
+        {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2020-947232686",
+          "title": "Portaria n.º 235/2020, versão consolidada | DR",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "O indivíduo com idade igual ou superior a 18 anos, habilitado com um curso de formação inicial ao nível de apoio para a marinhagem ou que seja detentor de um curso de nível 4 ou 5 para a marinhagem ao nível de apoio homologados;",
+            "b) O marinheiro praticante que, após a obtenção desta categoria, satisfaça, cumulativamente, as seguintes condições:",
+            "i) Tenha efetuado um tempo de embarque não inferior a 6 meses;",
+            "ii) Esteja habilitado com um curso de formação inicial ao nível de apoio para a marinhagem;",
+            "a) Maior de 16 anos;",
+            "b) Habilitado com um curso de preparação ao nível de apoio para a marinhagem.",
+            "desde que comprove ter efetuado embarques como não marítimo a bordo de embarcações de pesca por um período não inferior a 6 meses.",
+            "A categoria de marinheiro praticante tem uma duração limitada de três anos",
+            "finda a qual o Documento Único de Marítimo (DMar) é automaticamente cancelado",
+            "devendo o marítimo detentor desta categoria promover a sua qualificação a uma das categorias de marinheiro ou marinheiro maquinista.",
+            "O limite estabelecido no número anterior é de 5 anos para o marítimo detentor da categoria de marinheiro praticante que exerça, exclusivamente, funções a bordo de embarcações de pesca."
+          ]
+        },
+        {
+          "url": "https://iptl.pt/formacao-maritima/category/formacao-inicial/",
+          "title": "Formação inicial - IPTL",
+          "consultedOn": "2026-12-26",
+          "quotes": ["Marinheiro Pescador", "Formação inicial"]
+        },
+        {
+          "url": "https://iptl.pt/sobre-o-iptl/",
+          "title": "Sobre o IPTL",
+          "consultedOn": "2026-12-26",
+          "quotes": ["instituição de natureza privada, prosseguindo fins de interesse público"]
+        }
+      ],
+      "notes": "A categoria de marinheiro praticante tem uma duração máxima de 3 anos, ou de 5 anos para quem exerça funções exclusivamente a bordo de embarcações de pesca. No fim do prazo aplicável, o Documento Único de Marítimo (DMar) é automaticamente cancelado. O marítimo deve promover a sua qualificação como marinheiro ou marinheiro maquinista. A cédula de inscrição marítima e o curso não são uma licença de pesca nem uma quota.",
+      "metaTitle": "Ser pescador na Madeira: cursos do IPTL",
+      "metaDescription": "Cursos de Pescador e de Marinheiro Pescador no IPTL, no Funchal: condições de acesso, carga horária, aptidão médica e pré-inscrição."
+    },
+    {
+      "generatorId": "claude-arranque-madeira-2026-12-27",
+      "id": "pt-madeira-arranque-jovens-pescadores",
+      "name": "Apoio ao arranque da atividade de jovens pescadores (Madeira, Mar 2030)",
+      "metaTitle": "Madeira: apoio à primeira embarcação de jovens",
+      "metaDescription": "Aviso MAR2030-2026-27 para a primeira embarcação de jovens pescadores na Madeira. O prazo terminou em 18/11/2026.",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Coordenador Regional do Mar 2030 - Região Autónoma da Madeira",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Apoio a jovens pescadores para a primeira aquisição de uma embarcação de pesca, ou do direito de controlo sobre ela através de propriedade parcial de pelo menos 33% ou de participações sociais equivalentes na empresa proprietária; a operação pode incluir a criação da própria empresa. O apoio público vai até 40% das despesas elegíveis. O prazo deste aviso terminou.",
+      "whoCanUseIt": "Pessoas singulares com 40 anos ou menos à data da candidatura, titulares de cédula marítima válida, que exerçam a profissão de pescador há pelo menos cinco anos ou detenham qualificação adequada, e que nunca tenham sido proprietárias ou comproprietárias de uma embarcação de pesca. Podem também candidatar-se sociedades comerciais totalmente detidas por uma ou mais pessoas que cumpram estas condições. O aviso fixa ainda condições para a embarcação, entre elas comprimento fora a fora não superior a 24 m.",
+      "howToAccess": "O período de candidaturas do aviso foi de 18/09/2026 a 18/11/2026. Para saber se haverá novo aviso, o contacto indicado é o Programa MAR 2030 na Madeira.",
+      "accessUrl": "https://backoffice.mar2030.pt/uploads/MAR_2030_2026_27_a793d563c2.pdf",
+      "instrumentType": "GRANT",
+      "purposes": ["INVESTMENT"],
+      "languages": ["pt"],
+      "contactPoints": [
+        {
+          "channel": "PHONE",
+          "label": "Programa MAR 2030",
+          "value": "291 203 250",
+          "sourceUrl": "https://backoffice.mar2030.pt/uploads/MAR_2030_2026_27_a793d563c2.pdf"
+        },
+        {
+          "channel": "EMAIL",
+          "label": "Programa MAR 2030",
+          "value": "drp@madeira.gov.pt",
+          "sourceUrl": "https://backoffice.mar2030.pt/uploads/MAR_2030_2026_27_a793d563c2.pdf"
+        }
+      ],
+      "calls": [
+        {
+          "id": "2026",
+          "name": "Aviso MAR2030-2026-27",
+          "state": "CLOSED",
+          "opens": "2026-09-18",
+          "closes": "2026-11-18",
+          "sourceUrl": "https://backoffice.mar2030.pt/uploads/MAR_2030_2026_27_a793d563c2.pdf",
+          "consultedOn": "2026-12-27",
+          "amounts": [
+            {
+              "measure": "BUDGET_TOTAL",
+              "label": "Dotação FEAMPA do aviso",
+              "value": 320000,
+              "unit": "EUR",
+              "asOf": "2026-12-27",
+              "sourceUrl": "https://backoffice.mar2030.pt/uploads/MAR_2030_2026_27_a793d563c2.pdf"
+            }
+          ],
+          "terms": "Apoio público até 40% das despesas elegíveis. Ficam excluídas embarcações que tenham sido objeto de transação comercial nos 12 meses anteriores à candidatura."
+        }
+      ],
+      "notes": "A compra da embarcação não transmite, só por si, a licença de pesca.",
+      "sources": [
+        {
+          "url": "https://backoffice.mar2030.pt/uploads/MAR_2030_2026_27_a793d563c2.pdf",
+          "title": "Aviso MAR2030-2026-27, Apoio ao arranque da atividade de jovens pescadores",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Apoio ao arranque da atividade de jovens pescadores",
+            "em pelo menos 33% do mesmo",
+            "podendo a operação igualmente incluir a criação da própria empresa",
+            "Jovens pescadores enquanto pessoa com idade igual ou inferior a 40 anos à qual se reconhecem competências para exercer a atividade da pesca profissional a bordo de uma embarcação de pesca registada num porto regional.",
+            "De 18/09/2026 a 18/11/2026",
+            "Dotação Global 320 000 €",
+            "que é de até 40% das despesas elegíveis",
+            "De comprimento fora a fora não superior a 24 m;",
+            "Não são elegíveis as operações que envolvam embarcações que tenham sido objeto de transação comercial nos 12 meses anteriores à data de apresentação da candidatura.",
+            "Coordenador Regional do Mar 2030 - Região Autónoma da Madeira",
+            "Telefone: + 351 291 203 250",
+            "drp@madeira.gov.pt",
+            "a aquisição do direito de controlo dessa embarcação através da sua propriedade parcial",
+            "Sejam titulares de uma cédula marítima válida;",
+            "Exerçam a profissão de pescador, há pelo menos cinco anos, ou detenham qualificação adequada",
+            "Nunca tenham sido proprietários ou comproprietários de uma embarcação de pesca.",
+            "Sociedades comerciais totalmente detidas por uma ou mais pessoas singulares que preencham as condições estabelecidas na alínea anterior."
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ]
+    }
+  ],
   "news": [],
   "limitations": []
 }

@@ -5,7 +5,7 @@
     "country": "RO"
   },
   "language": "ro",
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-27",
   "context": [
     "Țineți separat proprietatea navei, licența de pescuit, permisul individual și cotele.",
     "Legea 176/2024 abrogă prevederile privind pescuitul din OUG 23/2008; acvacultura are legea ei."
@@ -43,6 +43,16 @@
       "id": "ro-inland",
       "query": "România pescuit comercial ape interioare permis curs consultanță",
       "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    },
+    {
+      "id": "ro-training",
+      "query": "România piscicultură acvacultură formare",
+      "kinds": ["TRAINING"]
+    },
+    {
+      "id": "ro-training-cfpdr",
+      "query": "CFPDR curs pescar în ape interioare și de coastă",
+      "kinds": ["TRAINING"]
     }
   ],
   "leads": [
@@ -99,6 +109,38 @@
       "reason": "Pagina oficială a programului, citită în navigator.",
       "checkedOn": "2026-12-26",
       "resourceId": "ro-program-acvacultura-pescuit"
+    },
+    {
+      "id": "ro-licenta-piscicultura-acvacultura-galati-lahde",
+      "name": "Licență în Piscicultură și Acvacultură (Universitatea „Dunărea de Jos” din Galați)",
+      "url": "https://sia.ugal.ro/educatie-2/programe-de-licenta/piscicultura-si-acvacultura",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Pagina a fost citită în browser.",
+      "foundBy": "ro-training",
+      "checkedOn": "2026-12-26",
+      "resourceId": "ro-licenta-piscicultura-acvacultura-galati"
+    },
+    {
+      "id": "ro-cfpdr-curs-pescar-pista",
+      "name": "Curs de pescar în ape interioare și de coastă (CFPDR)",
+      "url": "https://www.cfpdr.eu/curs/pescar-in-ape-interioare-si-de-coasta/",
+      "kind": "TRAINING",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Capitolele 9 și 10 din termenii CFPDR interzic reproducerea integrală sau parțială a informațiilor fără acordul scris prealabil.",
+      "foundBy": "ro-training-cfpdr",
+      "checkedOn": "2026-12-26"
+    },
+    {
+      "id": "ro-lead-pap-211-apel-4",
+      "name": "PAP 2021-2027, Acțiunea 2.1.1 – Investiții în acvacultură",
+      "url": "https://www.ampeste.ro/pap-2021-2027/apeluri/2-1-1-apel-4",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "reason": "Pagină citită în browser; nu s-a găsit o rezervare a reutilizării.",
+      "foundBy": "ro-vessel",
+      "checkedOn": "2026-12-27",
+      "resourceId": "ro-pap-investitii-acvacultura"
     }
   ],
   "expectedInstruments": [
@@ -152,6 +194,21 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "26.12.2026: o căutare pentru consultanță nu a găsit un serviciu oficial actual; aceasta nu dovedește că nu există."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Formare: am adăugat licența în piscicultură și acvacultură de la Galați."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Formare: cursul CFPDR nu se publică; termenii site-ului rezervă reproducerea."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE",
+      "summary": "Adăugat apelul nr. 4 pentru investiții în acvacultură, deschis până la 31 ianuarie 2027."
     }
   ]
 }

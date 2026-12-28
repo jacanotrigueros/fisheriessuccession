@@ -6,7 +6,7 @@
     "region": "l-iklin"
   },
   "language": "mt",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-27",
   "context": ["It-territorju huwa unità ġeografika tat-tiftix. Il-kompetenza tal-awtorità tiġi ċċekkjata fis-sorsi."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,31 @@
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Tħejjiet l-istruttura ġeografika u l-mistoqsijiet tat-tiftix. Is-sorsi ta’ dan it-territorju ma nqrawx."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Saru tfittxijiet għal L-Iklin dwar il-wirt tal-liċenzja, l-għajnuna għal min jibda u l-parir dwar is-suċċessjoni; ma nstab xejn speċifiku għal-lokalità."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "mt-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "Fit-2026-12-27 saru t-tfittxijiet «L-Iklin sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Iklin fishermen young fishers first vessel grant fishing licence succession advice Malta». Dehru dokument wieħed ta’ iklinlc.gov.mt (seduta tal-2022), dokumenti nazzjonali u tal-UE dwar is-sajd u artikli nazzjonali. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda regola jew paġna speċifika għal L-Iklin dwar il-liċenzja tas-sajd wara l-mewt tad-detentur.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "mt-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "Fit-2026-12-27 saru t-tfittxijiet «L-Iklin sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Iklin fishermen young fishers first vessel grant fishing licence succession advice Malta». Dehru dokument wieħed ta’ iklinlc.gov.mt (seduta tal-2022), dokumenti nazzjonali u tal-UE dwar is-sajd u artikli nazzjonali. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda sejħa speċifika għal L-Iklin, miftuħa jew magħluqa, għall-ewwel bastiment jew għal sajjieda żgħażagħ.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "mt-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "Fit-2026-12-27 saru t-tfittxijiet «L-Iklin sajjieda liċenzja tas-sajd wirt għajnuna sajjieda żgħażagħ parir suċċessjoni» u «Iklin fishermen young fishers first vessel grant fishing licence succession advice Malta». Dehru dokument wieħed ta’ iklinlc.gov.mt (seduta tal-2022), dokumenti nazzjonali u tal-UE dwar is-sajd u artikli nazzjonali. Intwerew it-titli u l-links; il-paġni ma nqrawx. Fir-riżultati ma dehret l-ebda paġna ta’ servizz ta’ parir jew netwerk speċifiku għal L-Iklin għal min jieħu f’idejh jew jgħaddi attività tas-sajd.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

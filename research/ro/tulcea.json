@@ -6,7 +6,7 @@
     "region": "tulcea"
   },
   "language": "ro",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-27",
   "context": ["Județul este o unitate geografică de căutare. Competența instituției se verifică în surse."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,37 @@
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Au fost pregătite structura geografică și interogările. Nu au fost citite surse pentru acest teritoriu."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "27.12.2026: trei căutări pentru județul Tulcea; citite două articole agerpres.ro și un comunicat ARBDD. Nu s-a găsit un instrument pentru cele patru subiecte așteptate. Aceasta nu dovedește că nu există."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "ro-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026, județul Tulcea: căutare «Tulcea Delta Dunării pescar comercial autorizație navă schimbare proprietar licență fermă piscicolă consultanță preluare». Au apărut legislație, articole despre autorizațiile pescarilor din Deltă (adevarul.ro, digi24.ro, doar titluri) și un comunicat ARBDD, citit: privește nominalizarea punctelor de debarcare și a centrelor de primă vânzare pentru 2025. Nu s-a găsit un ordin sau formular pentru o licență nouă după schimbarea proprietarului.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ro-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026, județul Tulcea: căutare «Tulcea Delta Dunării pescar comercial autorizație navă schimbare proprietar licență fermă piscicolă consultanță preluare». Au apărut legislație națională și un reportaj agerpres.ro despre declinul pisciculturii din Deltă (doar titlu). Nu s-a găsit în cele văzute o regulă a județului sau a Deltei privind licența de acvacultură sau ROUA.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ro-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026, județul Tulcea: căutări «tulcea finanțări europene puncte de debarcare adăposturi pescărești 2026 pescari tineri sprijin ITI Delta Dunării» și «FLAG Delta Dunării Tulcea măsură pescari tineri afacere nouă apel strategie pescărească». Citite: agerpres.ro 2023 despre FLAG Delta Dunării și agerpres.ro 28.01.2026 despre apeluri PAP pentru puncte de debarcare și adăposturi (autorități publice și IMM-uri). Niciunul dintre articole nu menționează un ajutor pentru pescari sau fermieri începători. Ghidurile și strategiile FLAG nu au fost citite.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ro-expected-4",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026, județul Tulcea: căutări «tulcea finanțări europene puncte de debarcare adăposturi pescărești 2026 pescari tineri sprijin ITI Delta Dunării», «Tulcea Delta Dunării pescar comercial autorizație navă schimbare proprietar licență fermă piscicolă consultanță preluare» și «FLAG Delta Dunării Tulcea măsură pescari tineri afacere nouă apel strategie pescărească». Au apărut anunțuri ANOFM Tulcea (proiectul STEA, consiliere profesională, doar titlu) și articole despre ITI Delta Dunării; articolele agerpres.ro citite nu descriu consultanță la preluarea unei activități. Nu s-a găsit o rețea pentru cine preia sau predă.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

@@ -6,7 +6,7 @@
     "region": "adazu"
   },
   "language": "lv",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-27",
   "context": ["Teritorija ir ģeogrāfiska meklēšanas vienība. Iestādes kompetenci pārbauda avotos."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,36 @@
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Sagatavota ģeogrāfiskā struktūra un meklēšanas vaicājumi. Šīs teritorijas avoti nav lasīti."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "2026-12-27: meklēta kvotu nodošana, atbalsts iesācējiem un konsultācijas pārņemšanā. Neatbildētie jautājumi nodoti atsevišķai pārbaudei."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "2026-12-27: atlikušais sagaidāmais instruments pārbaudīts pārlūkā."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "lv-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27 meklēts: „Ādažu novads zveja tiesību noma nodošana atbalsts jaunajiem zvejniekiem zivsaimniecības rīcības grupa projektu konkurss”. Rezultātos redzami adazunovads.lv, lad.gov.lv un zm.gov.lv dokumenti un likumi.lv akts; Ādažu novadam paredzēta kvotu nodošanas kārtība rezultātu nosaukumos un saitēs nav pamanīta. Apskatīti tikai meklēšanas rezultāti, lapas nav lasītas.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "lv-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27 meklēts „Ādažu novads zivsaimniecība akvakultūra konsultācijas uzņēmuma pārņemšana jaunie uzņēmēji 2026” un par biedrību „Jūras Zeme”. Izlasītas juraszeme.lv lapas un visitsaulkrasti.lv uzsaukuma paziņojums (Carnikavas pagasts, automātisks kopsavilkums): norādīti kontakti informācijai, bet konsultācijas vai tīkls pārņēmējiem vai nodevējiem nav minēts. Stratēģijas dokuments nav lasīts.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "lv-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27 pārlūkā izlasīta biedrības „Jūras Zeme” 4. kārtas rezultātu lapa (https://juraszeme.lv/blog/2026/09/11/mums-ir-rezultati-juras-zeme-izvertejusi-4-projektu-karta-iesniegtos-projektus/): EJZAF rīcības ietver zilās ekonomikas uzņēmējdarbību un piekrastes zvejniecību Saulkrastos un Carnikavas pagastā, bet lapā nav rīcības, kas būtu paredzēta pirmajam zvejas kuģim vai jauniem zvejniekiem vai uzņēmējiem. Vispārīgs uzņēmējdarbības atbalsts netiek uzskatīts par atbalstu iesācējiem.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

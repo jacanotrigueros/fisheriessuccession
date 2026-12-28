@@ -5,7 +5,7 @@
     "country": "GR"
   },
   "language": "el",
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-27",
   "context": [
     "Οι περιφέρειες αποτελούν γεωγραφικά σημεία έρευνας και δεν τεκμηριώνουν από μόνες τους αρμοδιότητες ή διαθέσιμες ενισχύσεις."
   ],
@@ -42,6 +42,11 @@
       "id": "gr-national-4",
       "kinds": ["POLICY", "ADVICE"],
       "query": "{region} επαγγελματική αλιεία αδειοδότηση αλλαγή δικαιούχου"
+    },
+    {
+      "id": "gr-training",
+      "query": "Ελλάδα σπουδές αλιείας υδατοκαλλιεργειών",
+      "kinds": ["TRAINING"]
     }
   ],
   "leads": [
@@ -152,6 +157,39 @@
       "reason": "Ελέγχθηκε η σελίδα του Μίτος: αίτηση κληρονόμων, κατάθεση και επαγγελματικά αλιευτικά πλοία. Το περιεχόμενο του Μίτος διατίθεται με άδεια CC-BY-SA.",
       "checkedOn": "2026-12-05",
       "resourceId": "gr-metavivasi-ploiou-thanatos"
+    },
+    {
+      "id": "gr-tmima-alieias-ydatokalliergeion-patron-lahde",
+      "name": "Τμήμα Αλιείας και Υδατοκαλλιεργειών (Πανεπιστήμιο Πατρών)",
+      "url": "https://asfa.upatras.gr/ti-tha-spoudaso/",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Η σελίδα διαβάστηκε σε πρόγραμμα περιήγησης.",
+      "foundBy": "gr-training",
+      "checkedOn": "2026-12-26",
+      "resourceId": "gr-tmima-alieias-ydatokalliergeion-patron"
+    },
+    {
+      "id": "gr-alieftikos-kodikas-iztochnik",
+      "name": "Αλιευτικός Κώδικας (ν.δ. 420/1970)",
+      "url": "https://alieia.hcg.gr/NOMOTHESIA/nd420-1970.pdf",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Το αρχείο διαβάστηκε σε πρόγραμμα περιήγησης και η εγγραφή βασίζεται στο κείμενό του.",
+      "foundBy": "gr-national-1",
+      "checkedOn": "2026-12-27",
+      "resourceId": "gr-alieftikos-kodikas"
+    },
+    {
+      "id": "gr-lead-drasi-112",
+      "name": "ΠΑΛΥΘ 2021-2027, Δράση 1.1.2 – Επενδύσεις στα αλιευτικά σκάφη",
+      "url": "https://mitos.gov.gr/index.php/%CE%94%CE%94:%CE%9F%CE%B9%CE%BA%CE%BF%CE%BD%CE%BF%CE%BC%CE%B9%CE%BA%CE%AE_%CE%B5%CE%BD%CE%AF%CF%83%CF%87%CF%85%CF%83%CE%B7_%CF%83%CF%84%CE%BF_%CF%80%CE%BB%CE%B1%CE%AF%CF%83%CE%B9%CE%BF_%CF%84%CE%B7%CF%82_%CE%94%CF%81%CE%AC%CF%83%CE%B7%CF%82_1.1.2._%C2%AB%CE%95%CF%80%CE%B5%CE%BD%CE%B4%CF%8D%CF%83%CE%B5%CE%B9%CF%82_%CF%83%CF%84%CE%B1_%CE%B1%CE%BB%CE%B9%CE%B5%CF%85%CF%84%CE%B9%CE%BA%CE%AC_%CF%83%CE%BA%CE%AC%CF%86%CE%B7_%CF%87%CF%89%CF%81%CE%AF%CF%82_%CE%BD%CE%B1_%CE%B1%CF%85%CE%BE%CE%AC%CE%BD%CE%B5%CF%84%CE%B1%CE%B9_%CE%B7_%CE%B1%CE%BB%CE%B9%CE%B5%CF%85%CF%84%CE%B9%CE%BA%CE%AE_%CF%84%CE%BF%CF%85%CF%82_%CE%B9%CE%BA%CE%B1%CE%BD%CF%8C%CF%84%CE%B7%CF%84%CE%B1%C2%BB",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "reason": "Σελίδα του mitos.gov.gr (CC-BY-SA) που διαβάστηκε σε πρόγραμμα περιήγησης.",
+      "foundBy": "gr-national-1",
+      "checkedOn": "2026-12-27",
+      "resourceId": "gr-palyth-ependyseis-alieytika-skafi"
     }
   ],
   "expectedInstruments": [
@@ -200,6 +238,21 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Αναζητήθηκε κατάρτιση. Δεν προστέθηκε τίποτα· αυτό δεν σημαίνει ότι δεν υπάρχει προσφορά."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Κατάρτιση: προστέθηκε το Τμήμα Αλιείας και Υδατοκαλλιεργειών του Πανεπιστημίου Πατρών."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Προστέθηκε ο Αλιευτικός Κώδικας. Ο ν. 4282/2014 δεν διαβάστηκε από επίσημη πηγή (το αρχείο στην ΕΕΤΑΑ δεν βρέθηκε). Ο ιστότοπος alieia.gr του ΠΑΛΥΘ δεν άνοιξε, οπότε οι ενισχύσεις δεν ελέγχθηκαν."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE",
+      "summary": "Προστέθηκε η Δράση 1.1.2 για επενδύσεις στα αλιευτικά σκάφη, χωρίς προθεσμία στη σελίδα."
     }
   ]
 }

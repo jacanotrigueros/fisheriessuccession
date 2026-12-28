@@ -1,0 +1,228 @@
+{
+  "routes": [
+    {
+      "host": "boc.cantabria.es",
+      "method": "BROWSER",
+      "reason": "No usable answer from the workflow runner; the cause is not established.",
+      "evidence": "Workflow run of 2026-12-27, HTTP ---: no response: fetch failed (UND_ERR_CONNECT_TIMEOUT) (also on first attempt: fetch failed (UND_ERR_CONNEC",
+      "reviewedOn": "2026-12-27",
+      "expiresOn": "2027-03-27"
+    },
+    {
+      "host": "data.legilux.public.lu",
+      "method": "BROWSER",
+      "reason": "The text is drawn by a script; a plain request reads an empty page.",
+      "evidence": "Workflow run of 2026-12-27, HTTP 200: the page has almost no readable text (9 characters); it is probably rendered by JavaScript",
+      "reviewedOn": "2026-12-27",
+      "expiresOn": "2027-03-27"
+    },
+    {
+      "host": "diariodarepublica.pt",
+      "method": "BROWSER",
+      "reason": "The text is drawn by a script; a plain request reads an empty page.",
+      "evidence": "Workflow run of 2026-12-27, HTTP 200: the page has almost no readable text (0 characters); it is probably rendered by JavaScript",
+      "reviewedOn": "2026-12-27",
+      "expiresOn": "2027-03-27"
+    },
+    {
+      "host": "e-sbirka.gov.cz",
+      "method": "BROWSER",
+      "reason": "The text is drawn by a script; a plain request reads an empty page.",
+      "evidence": "Workflow run of 2026-12-27, HTTP 200: the page has almost no readable text (8 characters); it is probably rendered by JavaScript",
+      "reviewedOn": "2026-12-27",
+      "expiresOn": "2027-03-27"
+    },
+    {
+      "host": "e-seimas.lrs.lt",
+      "method": "PERSON",
+      "reason": "The host refuses automated requests; no route tries to get around it.",
+      "evidence": "Workflow run of 2026-12-27, HTTP 403: HTTP 403: host refused an automated request",
+      "reviewedOn": "2026-12-27",
+      "expiresOn": "2027-03-27"
+    },
+    {
+      "host": "eli.gov.pl",
+      "method": "BROWSER",
+      "reason": "No usable answer from the workflow runner; the cause is not established.",
+      "evidence": "Workflow run of 2026-12-27, HTTP ---: no response: fetch failed (UND_ERR_CONNECT_TIMEOUT) (also on first attempt: fetch failed (UND_ERR_CONNEC",
+      "reviewedOn": "2026-12-27",
+      "expiresOn": "2027-03-27"
+    },
+    {
+      "host": "eur-lex.europa.eu",
+      "method": "PERSON",
+      "reason": "The host refuses automated requests; no route tries to get around it.",
+      "evidence": "Workflow run of 2026-12-27, HTTP 202: HTTP 202: no readable source response",
+      "reviewedOn": "2026-12-27",
+      "expiresOn": "2027-03-27"
+    },
+    {
+      "host": "iara.government.bg",
+      "method": "BROWSER",
+      "reason": "No usable answer from the workflow runner; the cause is not established.",
+      "evidence": "Workflow run of 2026-12-27, HTTP ---: no response: fetch failed (UND_ERR_CONNECT_TIMEOUT) (also on first attempt: fetch failed (UND_ERR_CONNEC",
+      "reviewedOn": "2026-12-27",
+      "expiresOn": "2027-03-27"
+    },
+    {
+      "host": "legislatie.just.ro",
+      "method": "BROWSER",
+      "reason": "No usable answer from the workflow runner; the cause is not established.",
+      "evidence": "Workflow run of 2026-12-27, HTTP 520: HTTP 520: server error",
+      "reviewedOn": "2026-12-27",
+      "expiresOn": "2027-03-27"
+    },
+    {
+      "host": "miprincipado.asturias.es",
+      "method": "BROWSER",
+      "reason": "No usable answer from the workflow runner; the cause is not established.",
+      "evidence": "Workflow run of 2026-12-27, HTTP ---: no response: fetch failed (UND_ERR_CONNECT_TIMEOUT) (also on first attempt: fetch failed (UND_ERR_CONNEC",
+      "reviewedOn": "2026-12-27",
+      "expiresOn": "2027-03-27"
+    },
+    {
+      "host": "mst.dk",
+      "method": "BROWSER",
+      "reason": "No usable answer from the workflow runner; the cause is not established.",
+      "evidence": "Workflow run of 2026-12-27, HTTP ---: no response: fetch failed (UND_ERR_CONNECT_TIMEOUT) (also on first attempt: fetch failed (UND_ERR_CONNEC",
+      "reviewedOn": "2026-12-27",
+      "expiresOn": "2027-03-27"
+    },
+    {
+      "host": "opintopolku.fi",
+      "method": "BROWSER",
+      "reason": "The text is drawn by a script; a plain request reads an empty page.",
+      "evidence": "Workflow run of 2026-12-27, HTTP 200: the page has almost no readable text (11 characters); it is probably rendered by JavaScript",
+      "reviewedOn": "2026-12-27",
+      "expiresOn": "2027-03-27"
+    },
+    {
+      "host": "recht.nrw.de",
+      "method": "BROWSER",
+      "reason": "No usable answer from the workflow runner; the cause is not established.",
+      "evidence": "Workflow run of 2026-12-27, HTTP ---: no response: fetch failed (UND_ERR_CONNECT_TIMEOUT) (also on first attempt: fetch failed (UND_ERR_CONNEC",
+      "reviewedOn": "2026-12-27",
+      "expiresOn": "2027-03-27"
+    },
+    {
+      "host": "rybactwo.gov.pl",
+      "method": "BROWSER",
+      "reason": "No usable answer from the workflow runner; the cause is not established.",
+      "evidence": "Workflow run of 2026-12-27, HTTP ---: no response: fetch failed (UND_ERR_CONNECT_TIMEOUT) (also on first attempt: fetch failed (UND_ERR_CONNEC",
+      "reviewedOn": "2026-12-27",
+      "expiresOn": "2027-03-27"
+    },
+    {
+      "host": "sia.ugal.ro",
+      "method": "BROWSER",
+      "reason": "No usable answer from the workflow runner; the cause is not established.",
+      "evidence": "Workflow run of 2026-12-27, HTTP ---: no response: fetch failed (EAI_AGAIN) (also on first attempt: fetch failed (UND_ERR_CONNECT_TIMEOUT))",
+      "reviewedOn": "2026-12-27",
+      "expiresOn": "2027-03-27"
+    },
+    {
+      "host": "www.ampeste.ro",
+      "method": "BROWSER",
+      "reason": "No usable answer from the workflow runner; the cause is not established.",
+      "evidence": "Workflow run of 2026-12-27, HTTP ---: no response: fetch failed (ETIMEDOUT) (also on first attempt: fetch failed (ETIMEDOUT))",
+      "reviewedOn": "2026-12-27",
+      "expiresOn": "2027-03-27"
+    },
+    {
+      "host": "www.anpa.ro",
+      "method": "BROWSER",
+      "reason": "No usable answer from the workflow runner; the cause is not established.",
+      "evidence": "Workflow run of 2026-12-27, HTTP ---: no response: fetch failed (ETIMEDOUT) (also on first attempt: fetch failed (ETIMEDOUT))",
+      "reviewedOn": "2026-12-27",
+      "expiresOn": "2027-03-27"
+    },
+    {
+      "host": "www.bretagne.bzh",
+      "method": "PERSON",
+      "reason": "The host refuses automated requests; no route tries to get around it.",
+      "evidence": "Workflow run of 2026-12-27, HTTP 403: HTTP 403: host refused an automated request",
+      "reviewedOn": "2026-12-27",
+      "expiresOn": "2027-03-27"
+    },
+    {
+      "host": "www.gesetze-im-internet.de",
+      "method": "BROWSER",
+      "reason": "No usable answer from the workflow runner; the cause is not established.",
+      "evidence": "Workflow run of 2026-12-27, HTTP ---: no response: fetch failed (UND_ERR_CONNECT_TIMEOUT) (also on first attempt: fetch failed (UND_ERR_CONNEC",
+      "reviewedOn": "2026-12-27",
+      "expiresOn": "2027-03-27"
+    },
+    {
+      "host": "www.gov.cy",
+      "method": "PERSON",
+      "reason": "The host refuses automated requests; no route tries to get around it.",
+      "evidence": "Workflow run of 2026-12-27, HTTP 403: HTTP 403: host refused an automated request",
+      "reviewedOn": "2026-12-27",
+      "expiresOn": "2027-03-27"
+    },
+    {
+      "host": "www.gov.ie",
+      "method": "PERSON",
+      "reason": "The host refuses automated requests; no route tries to get around it.",
+      "evidence": "Workflow run of 2026-12-27, HTTP 403: HTTP 403: host refused an automated request",
+      "reviewedOn": "2026-12-27",
+      "expiresOn": "2027-03-27"
+    },
+    {
+      "host": "www.gov.pl",
+      "method": "BROWSER",
+      "reason": "No usable answer from the workflow runner; the cause is not established.",
+      "evidence": "Workflow run of 2026-12-27, HTTP ---: no response: fetch failed (ETIMEDOUT) (also on first attempt: fetch failed (ETIMEDOUT))",
+      "reviewedOn": "2026-12-27",
+      "expiresOn": "2027-03-27"
+    },
+    {
+      "host": "www.mpsr.sk",
+      "method": "PERSON",
+      "reason": "The host refuses automated requests; no route tries to get around it.",
+      "evidence": "Workflow run of 2026-12-27, HTTP 403: HTTP 403: host refused an automated request",
+      "reviewedOn": "2026-12-27",
+      "expiresOn": "2027-03-27"
+    },
+    {
+      "host": "www.palyazat.gov.hu",
+      "method": "BROWSER",
+      "reason": "No usable answer from the workflow runner; the cause is not established.",
+      "evidence": "Workflow run of 2026-12-27, HTTP ---: no response: fetch failed (ECONNREFUSED) (also on first attempt: fetch failed (ECONNREFUSED))",
+      "reviewedOn": "2026-12-27",
+      "expiresOn": "2027-03-27"
+    },
+    {
+      "host": "www.retsinformation.dk",
+      "method": "PERSON",
+      "reason": "The host refuses automated requests; no route tries to get around it.",
+      "evidence": "Workflow run of 2026-12-27, HTTP 200: host answered with a bot challenge (www.retsinformation.dk) instead of the page",
+      "reviewedOn": "2026-12-27",
+      "expiresOn": "2027-03-27"
+    },
+    {
+      "host": "www.riigiteataja.ee",
+      "method": "BROWSER",
+      "reason": "The text is drawn by a script; a plain request reads an empty page.",
+      "evidence": "Workflow run of 2026-12-27, HTTP 200: the page has almost no readable text (27 characters); it is probably rendered by JavaScript",
+      "reviewedOn": "2026-12-27",
+      "expiresOn": "2027-03-27"
+    },
+    {
+      "host": "www.thuenen.de",
+      "method": "BROWSER",
+      "reason": "No usable answer from the workflow runner; the cause is not established.",
+      "evidence": "Workflow run of 2026-12-27, HTTP ---: no response: fetch failed (ECONNRESET) (also on first attempt: fetch failed (redirect count exceeded))",
+      "reviewedOn": "2026-12-27",
+      "expiresOn": "2027-03-27"
+    },
+    {
+      "host": "www.vlaio.be",
+      "method": "PERSON",
+      "reason": "The host refuses automated requests; no route tries to get around it.",
+      "evidence": "Workflow run of 2026-12-27, HTTP 403: HTTP 403: host refused an automated request",
+      "reviewedOn": "2026-12-27",
+      "expiresOn": "2027-03-27"
+    }
+  ]
+}

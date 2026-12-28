@@ -6,7 +6,7 @@
     "region": "ghajnsielem"
   },
   "language": "mt",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-27",
   "context": ["It-territorju huwa unità ġeografika tat-tiftix. Il-kompetenza tal-awtorità tiġi ċċekkjata fis-sorsi."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,31 @@
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Tħejjiet l-istruttura ġeografika u l-mistoqsijiet tat-tiftix. Is-sorsi ta’ dan it-territorju ma nqrawx."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "27/12/2026: saru tfittxijiet għal Għajnsielem dwar il-wirt tal-liċenzja, l-għajnuna għal min jibda u l-parir dwar is-suċċessjoni. Ma nstab xejn speċifiku għal din il-lokalità."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "mt-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "27/12/2026: tfittxija fuq il-web bit-termini «Għajnsielem Mġarr Għawdex liċenzja tas-sajd wirt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru paġni ta’ transport.gov.mt u ghajnsielemlc.gov.mt, aħbarijiet dwar il-port tal-Imġarr, gov.mt, dfa.gov.mt u kultura.gov.mt (dgħajjes tradizzjonali). Rajt it-titoli u l-indirizzi biss, mhux il-kontenut ta’ dawn il-paġni; fosthom ma deher l-ebda titlu dwar wirt ta’ liċenzja tas-sajd speċifiku għal Għajnsielem.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "mt-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "27/12/2026: tfittxija bit-termini «Għajnsielem Mġarr Għawdex liċenzja tas-sajd wirt, għajnuna sajjieda żgħażagħ ewwel bastiment». Fir-riżultati dehru paġni ta’ transport.gov.mt u ghajnsielemlc.gov.mt, aħbarijiet dwar il-port tal-Imġarr, gov.mt, dfa.gov.mt u kultura.gov.mt (dgħajjes tradizzjonali). Ma deher l-ebda titlu ta’ sejħa għall-ewwel bastiment jew għal sajjieda żgħażagħ speċifika għal Għajnsielem. Inqraw żewġ artikli nazzjonali li ħarġu fi tfittxija oħra tal-istess ġurnata (maltadaily.mt u maltabusinessweekly.com, 2024): it-tieni jsemmi konsultazzjonijiet futuri dwar appoġġ għaż-żgħażagħ, mingħajr skema miftuħa. Mir-riżultati ta’ din it-tfittxija, lil hinn minn dawn iż-żewġ artikli, rajt it-titoli u l-indirizzi biss.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "mt-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "27/12/2026: tfittxija bit-termini «Għajnsielem sajjieda Għawdex parir suċċessjoni netwerk kooperattiva tas-sajd». Fir-riżultati dehru theshiftnews.com, parlament.mt, um.edu.mt, fao.org u innovationandgreening-gozo.gov.mt. Ma deher l-ebda titlu ta’ servizz ta’ parir jew netwerk dwar is-suċċessjoni speċifiku għal Għajnsielem. Rajt it-titoli u l-indirizzi biss; dawn il-paġni ma nqrawx.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

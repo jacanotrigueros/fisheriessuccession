@@ -3,13 +3,13 @@
   "schemaId": "country-snapshot",
   "country": "DE",
   "officialName": "Deutschland",
-  "published": "2026-12-26",
+  "published": "2026-12-27",
   "summary": "Hier finden Sie die bundesweite Regelung zum Übergang wasserrechtlicher Erlaubnisse und Bewilligungen und die Anlaufstelle für den Wandel der Küstenfischerei. Vier Länder haben eigene Einträge zur Förderung.",
   "metaTitle": "Deutschland: Wasserrecht, Fischerei und Aquakultur",
   "metaDescription": "Wann Wasserrechte bei einer Übernahme übergehen und welche Förderangebote es für Fischerei und Aquakultur in vier Bundesländern gibt.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Am 5. Dezember 2026 wurde § 8 des Wasserhaushaltsgesetzes geprüft. Zulassungen für Aquakulturbetriebe, Fischereilizenzen und Flottenrechte sind hier nicht dokumentiert. Am 26. Dezember 2026 wurde die Förderseite des Bundes im Portal Fischerei gelesen.",
+    "note": "Am 5. Dezember 2026 wurde § 8 des Wasserhaushaltsgesetzes geprüft. Zulassungen für Aquakulturbetriebe, Fischereilizenzen und Flottenrechte sind hier nicht dokumentiert. Am 26. Dezember 2026 wurde die Förderseite des Bundes im Portal Fischerei gelesen. Am 26. Dezember 2026 wurden die Fischereilehrgänge der Seefahrtschule Cuxhaven ergänzt. Am 27. Dezember 2026 wurde die bundesweite Fischwirtausbildungsverordnung aufgenommen.",
     "methods": [
       {
         "method": "WEB_SEARCH",
@@ -18,6 +18,10 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://www.gesetze-im-internet.de/whg_2009/__8.html"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://seefahrtschule.de/2020/03/31/bkue/"
       }
     ]
   },
@@ -37,6 +41,20 @@
         "tool": "CLAUDE",
         "model": "claude-sonnet-5-6",
         "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-training-de-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
       }
     ]
@@ -147,12 +165,167 @@
             "method": "BROWSER"
           }
         }
+      ],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "Europäischen Meeres-, Fischerei- und Aquakulturfonds",
+          "sourceUrl": "https://www.portal-fischerei.de/bund/fischereifoerderung"
+        }
+      ]
+    },
+    {
+      "id": "de-seefahrtschule-cuxhaven-fischerei",
+      "generatorId": "claude-training-de-2026-12-26",
+      "name": "Patentlehrgänge Fischerei an der Seefahrtschule Cuxhaven",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Staatl. Seefahrtschule Cuxhaven",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Lehrgänge für den nautischen Dienst in der Fischerei: BKü (Küstenfischerei, 10 Wochen), BK bzw. BKW (kleine Hochseefischerei, 2 Semester, verkürzt 1 Semester) und BG bzw. BGW (große Hochseefischerei, 4 Semester, verkürzt 2 Semester).",
+      "whoCanUseIt": "Für BKü und den regulären BKW-Lehrgang: Ausbildung zum Schiffsmechaniker, Matrosen oder Fischwirt (Schwerpunkt Kleine Hochsee- und Küstenfischerei) und 12 Monate Decksdienst in der Seefischerei. Den verkürzten BKW-Lehrgang nennt die Kursseite für die genannte Fischwirtausbildung mit dem Befähigungszeugnis BKü. Für BGW nennt die Schule einen mittleren Bildungsabschluss. Das Antragsformular sieht unter anderem 24 Monate Fahrzeit in der Hochseefischerei oder die genannte Berufsausbildung mit Berufsschulabschluss und 12 Monate Decksdienst in der Seefischerei vor. Für die Verkürzung auf 2 Semester nennt das Formular das Befähigungszeugnis BK oder BKW. Die Schule prüft die Unterlagen und entscheidet über die Zulassung. Bewerber aus dem nicht-deutschsprachigen Ausland müssen Deutschkenntnisse nachweisen.",
+      "howToAccess": "Für BKü und BKW den PDF-Antrag ausfüllen und per Post oder E-Mail an info@seefahrtschule.niedersachsen.de senden; für BGW ist auch eine Online-Anmeldung möglich. Für BKü und BKW ist unter anderem die Seediensttauglichkeit nachzuweisen. Nächste Termine laut Schule: BKü vom 11.01.2027 bis Ostern 2027, BK am 19.08.2027, BG am 03.02.2027 und 19.08.2027; BKü und BK vorbehaltlich ausreichender Teilnehmerzahl.",
+      "accessUrl": "https://seefahrtschule.de/aufnahmeantraege/",
+      "sources": [
+        {
+          "url": "https://seefahrtschule.de/2020/03/31/bkue/",
+          "title": "BKü – seefahrtschule.de",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "der erfolgreiche Abschluss der Ausbildung zum Schiffsmechaniker, zum Matrosen oder zum Fischwirt im Schwerpunkt Kleine Hochsee- und Küstenfischerei und eine Seefahrtzeit von 12 Monaten im Decksdienst auf Fahrzeugen der Seefischerei.",
+            "Dauer der Ausbildung: 10 Wochen"
+          ]
+        },
+        {
+          "url": "https://seefahrtschule.de/2020/03/31/bk/",
+          "title": "BK – seefahrtschule.de",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Dauer der Ausbildung: 2 Semester",
+            "Vorlage des Befähigungszeugnisses BKü verringert sich die Lehrgangszeit auf",
+            "Bei einer erfolgreich abgeschlossenen Berufsausbildung zur Fischwirtin oder zum Fischwirt"
+          ]
+        },
+        {
+          "url": "https://seefahrtschule.de/2020/03/31/bg/",
+          "title": "BG – seefahrtschule.de",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "der mittlere Bildungsabschluss, der auch im Rahmen von Buchstabe b) erreicht werden kann",
+            "Dauer der Ausbildung: 4 Semester",
+            "eine Seefahrtzeit im Decksdienst von 48 Monaten",
+            "einschließlich des erfolgreichen Berufsschulabschlusses",
+            "bei Netzmachern von 24 Monaten",
+            "davon mindestens 18 Monate auf Fahrzeugen der Hochseefischerei"
+          ]
+        },
+        {
+          "url": "https://seefahrtschule.de/category/lehrgangstermine/fischerei/",
+          "title": "Lehrgänge Fischerei – seefahrtschule.de",
+          "consultedOn": "2026-12-26",
+          "quotes": ["11.01.2027 bis Ostern 2027", "(vorbehaltlich ausreichender Teilnehmerzahl)", "19.08.2027", "03.02.2027"]
+        },
+        {
+          "url": "https://seefahrtschule.de/aufnahmeantraege/",
+          "title": "Anmeldung – seefahrtschule.de",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Die pdf- Dateien können Sie herunterladen, am PC ausfüllen und per Post oder Mail an unser Büro senden:",
+            "info(at)seefahrtschule.niedersachsen.de"
+          ]
+        },
+        {
+          "url": "https://seefahrtschule.de/impressum/",
+          "title": "Impressum – seefahrtschule.de",
+          "consultedOn": "2026-12-26",
+          "quotes": ["Staatl. Seefahrtschule Cuxhaven"]
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/see-bv/__33.html",
+          "title": "§ 33 See-BV - Einzelnorm",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Für den nautischen Schiffsdienst auf Fischereifahrzeugen von weniger als 24 Metern Länge in der Küstenfischerei wird auf Antrag das Befähigungszeugnis erteilt über die Befähigung zum Kapitän BKü."
+          ]
+        },
+        {
+          "url": "https://seefahrtschule.de/wp-content/uploads/2025/01/Aufnahmeantrag_BK-BKue.pdf",
+          "title": "Aufnahmeantrag Fachschule Nautik BKW/BKü",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Nautisches Befähigungszeugnis BKW, 2 Semester",
+            "Nautisches Befähigungszeugnis BKW verkürzt, 1 Semester",
+            "Vorlage eines nautischen Befähigungszeugnisses BKü",
+            "Nachweis über Seediensttauglichkeit in Kopie",
+            "Nachweis über ausreichende Deutschkenntnisse liegt bei",
+            "Die Zulassung zum Lehrgang ist abhängig von der Überprüfung Ihrer Papiere."
+          ]
+        },
+        {
+          "url": "https://seefahrtschule.de/wp-content/uploads/2025/01/Aufnahmeantrag_BG.pdf",
+          "title": "Aufnahmeantrag Fachschule Nautik BGW",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Nautisches Befähigungszeugnis BGW verkürzt, 2 Semester",
+            "Bewerber mit 24 Monaten Fahrzeit in der Hochseefischerei",
+            "Bescheinigungen über 12 Monate abgeleistete Fahrzeit im Decksdienst in der Seefischerei"
+          ]
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/see-bv/__34.html",
+          "title": "§ 34 See-BV - Einzelnorm",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Für den Erwerb des Zeugnisses über die Befähigung zum Kapitän BG hat der Bewerber eine Seefahrtzeit von 24 Monaten in der Dienststellung als Nautischer Wachoffizier in der Großen Hochseefischerei nachzuweisen.",
+            "Für den Erwerb des Zeugnisses über die Befähigung zum Kapitän BK hat der Bewerber eine Seefahrtzeit von 24 Monaten in der Dienststellung als Nautischer Wachoffizier in der Kleinen Hochseefischerei nachzuweisen.",
+            "eine Seefahrtzeit im Decksdienst von mindestens 24 Monaten auf Fahrzeugen der Hochseefischerei"
+          ]
+        }
+      ],
+      "notes": "Der Abschluss eines Lehrgangs allein macht nicht zum Kapitän BK oder BG: Dafür sind zusätzlich 24 Monate als Nautischer Wachoffizier in der jeweiligen Hochseefischerei nachzuweisen. Kapitän BKü gilt für Fischereifahrzeuge unter 24 Metern Länge in der Küstenfischerei und wird auf Antrag erteilt. Die BG-Kursseite nennt 48 Monate Decksdienst, bei Netzmachern 24 Monate, davon mindestens 18 Monate in der Hochseefischerei. Das Antragsformular nennt dagegen 24 Monate Hochseefischerei. § 34 Abs. 1 See-BV regelt den Erwerb des BGW-Zeugnisses. Klären Sie die Zulassung vorab mit der Schule. Der Lehrgang ist keine Fanglizenz.",
+      "metaTitle": "Kapitän in der Seefischerei werden: Lehrgänge in Cuxhaven",
+      "metaDescription": "Lehrgänge BKü, BKW und BGW der Seefahrtschule Cuxhaven: Zulassung, Dauer, nächste Termine, Anmeldung und weitere Schritte zum Kapitän."
+    },
+    {
+      "id": "de-fischwirt-ausbildungsverordnung",
+      "generatorId": "claude-regions-2026-12-27",
+      "name": "Ausbildung zum Fischwirt und zur Fischwirtin (FischwAusbV)",
+      "metaTitle": "Deutschland: Ausbildung zum Fischwirt",
+      "metaDescription": "Die Fischwirtausbildungsverordnung regelt den anerkannten Ausbildungsberuf mit den Fachrichtungen Binnen- und Küstenfischerei.",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Bundesrepublik Deutschland",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Die Verordnung erkennt den Beruf Fischwirt und Fischwirtin staatlich an. Die Ausbildung dauert drei Jahre und hat die Fachrichtungen Aquakultur und Binnenfischerei oder Küstenfischerei und Kleine Hochseefischerei.",
+      "whoCanUseIt": "Wer eine Berufsausbildung in der Fischerei oder Aquakultur sucht. Ausbildungsplätze und Termine regelt die Verordnung nicht.",
+      "howToAccess": "Die Verordnung auf Gesetze im Internet lesen und sich bei einem Ausbildungsbetrieb oder der zuständigen Stelle des Landes informieren.",
+      "accessUrl": "https://www.gesetze-im-internet.de/fischwausbv/BJNR031200016.html",
+      "languages": ["de"],
+      "sources": [
+        {
+          "url": "https://www.gesetze-im-internet.de/fischwausbv/BJNR031200016.html",
+          "title": "Verordnung über die Berufsausbildung zum Fischwirt und zur Fischwirtin (FischwAusbV)",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Der Ausbildungsberuf des Fischwirtes und der Fischwirtin wird nach § 4 Absatz 1 des Berufsbildungsgesetzes staatlich anerkannt.",
+            "Die Berufsausbildung dauert drei Jahre.",
+            "Aquakultur und Binnenfischerei oder",
+            "Küstenfischerei und Kleine Hochseefischerei,"
+          ]
+        }
       ]
     }
   ],
   "news": [],
   "limitations": [
-    "Welche Behörde im Einzelfall über Erlaubnisse oder Zulassungen entscheidet, geht aus der geprüften Vorschrift nicht hervor."
+    "Welche Behörde im Einzelfall über Erlaubnisse oder Zulassungen entscheidet, geht aus der geprüften Vorschrift nicht hervor.",
+    "Dokumentiert sind die bundesweite Fischwirtausbildungsverordnung und die Fischereilehrgänge der Seefahrtschule Cuxhaven. Weitere Ausbildungsangebote sind nicht systematisch erfasst."
   ],
   "countryContext": {
     "consultedOn": "2026-12-05",

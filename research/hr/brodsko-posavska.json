@@ -6,7 +6,7 @@
     "region": "brodsko-posavska"
   },
   "language": "hr",
-  "updatedOn": "2026-12-06",
+  "updatedOn": "2026-12-27",
   "context": [
     "Za područje Brodsko-posavska županija još nije potvrđena posebna mjera za prijenos ribarskog ili akvakulturnog poslovanja.",
     "Nacionalni Pravilnik NN 14/2022 navodi gospodarske zone S2-A, S2-B, S2-C; vidjeti nacionalnu pistu hr-inland-zones. Potvrditi važeće granice i dostupnost povlastica; ne duplicirati nacionalni propis."
@@ -41,6 +41,37 @@
       "date": "2026-11-30",
       "by": "RESEARCHER",
       "summary": "Ciljano pretraživanje nije dovelo do pregledane posebne lokalne mjere za profesionalnu sukcesiju; to ne dokazuje da mjera ne postoji. Potrebna daljnja provjera županijskih izvora."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Očekivani instrumenti provjereni pretragama usmjerenima na županiju i FLAG koji je pokriva; za županiju nije pronađen poseban instrument za ono što je ovdje odgovoreno."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "hr-instrument-1",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Traženo (ribarstvo, potpora, natječaj): pregledani rezultati s bpz.hr (dokumenti koje sam otvorio nisu bili čitljivi) i strategija FLAG-a Savski vez; nije pronađena županijska potpora za prvu kupnju ribarskog plovila. Nacionalne mjere i propisi obrađuju se na razini države.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-2",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Traženo (prijenos povlastice, slatkovodni gospodarski ribolov): u rezultatima nije pronađen poseban županijski postupak ili savjetovanje za prijenos povlastice. Nacionalne mjere i propisi obrađuju se na razini države.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-3",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Traženo (akvakultura, ribnjaci, prijenos dozvole): strategija FLAG-a Savski vez spominje mogućnost novih ribnjaka i razvoj novih subjekata, ali ne opisuje prijenos dozvole ili uzgajališta. Nacionalne mjere i propisi obrađuju se na razini države.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hr-instrument-4",
+      "status": "NOT_FOUND",
+      "reason": "Pretraga 27. prosinca 2026. Županiju pokriva FLAG Savski vez; pročitana je njegova strategija 2021.–2027.: edukacija je samo aktivnost unutar mjere M 1.1, bez posebne mjere ili usluge za ulazak u ribarstvo ili akvakulturu.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

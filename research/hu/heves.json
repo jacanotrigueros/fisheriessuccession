@@ -6,7 +6,7 @@
     "region": "heves"
   },
   "language": "hu",
-  "updatedOn": "2026-12-23",
+  "updatedOn": "2026-12-27",
   "context": ["A vármegyék és a főváros a kutatási egységek; a szabályokat országos törvény határozza meg."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,31 @@
       "date": "2026-12-23",
       "by": "CLAUDE",
       "summary": "A területi szerkezet és a keresőkérdések előkészítve. Helyi forrást nem olvastunk."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Keresés az öröklés, a telepátvétel és a képzés témájában (Heves); helyi forrást nem vettünk fel."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "hu-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27-én kerestünk (WebSearch): „Heves vármegye halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási haszonbérlet öröklés”. A találatok: Heves vármegyei környezetvédelmi dokumentumok halastavakról (pl. Kisköre) és országos jogszabályok. A haszonbérlet vagy engedély jogosultjának halálára vonatkozó, Heves területéhez kötött szabályt vagy útmutatót nem azonosítottunk. Csak a találati listát néztük, az oldalakat ehhez a régióhoz nem olvastuk.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hu-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27-én kerestünk (WebSearch): „Heves vármegye halastó haltermelő telep átvétel vízjogi engedély halgazdálkodási haszonbérlet öröklés”. A találatok: Heves vármegyei környezetvédelmi dokumentumok halastavakról (pl. Kisköre) és országos jogszabályok. Haltermelő telep átvételére (vízjogi engedély, regisztráció átruházása) szóló, Heves területéhez kötött eljárási útmutatót nem azonosítottunk; az országos szabályokat az országos kutatás kezeli. Csak a találati listát néztük, az oldalakat nem olvastuk.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "hu-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "2026-12-27-én kerestünk (WebSearch): „Heves vármegye halgazdálkodási szakképzés haltenyésztő halász tanfolyam Eger 2026”. A találatok: kormányhivatali képzési hírek; halász vagy haltenyésztő képzés nem, csak halőrvizsga-felhívások (ezek a halőri feladatra, nem haltermelésre vonatkoznak). Heves területén halgazdálkodási szakképzést nem azonosítottunk; ez nem jelenti, hogy nincs.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

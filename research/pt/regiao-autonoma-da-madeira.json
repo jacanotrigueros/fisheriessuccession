@@ -6,7 +6,7 @@
     "region": "regiao-autonoma-da-madeira"
   },
   "language": "pt",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": [
     "A pesquisa relativa a Região Autónoma da Madeira ainda não comprova a existência de apoio ou procedimento regional de sucessão."
   ],
@@ -27,18 +27,24 @@
       "id": "pt-regiao-autonoma-da-madeira-entry",
       "kinds": ["TRAINING", "FINANCIAL_SUPPORT"],
       "query": "Região Autónoma da Madeira apoio entrada jovem pescador formação aquicultura"
+    },
+    {
+      "id": "pt-madeira-training",
+      "query": "IPTL Madeira curso marinheiro pescador",
+      "kinds": ["TRAINING"]
     }
   ],
   "leads": [
     {
       "id": "pt-madeira-mar2030-2026-27",
       "name": "Apoio ao arranque da atividade de jovens pescadores — MAR2030-2026-27",
-      "url": "https://mar2030.madeira.gov.pt/images/docs/avisos/MAR2030_2026-27_Arranque_aos_Jovens_pescadores.pdf",
+      "url": "https://backoffice.mar2030.pt/uploads/MAR_2030_2026_27_a793d563c2.pdf",
       "kind": "FINANCIAL_SUPPORT",
-      "status": "TO_CHECK",
-      "reason": "Aviso regional publicado em 18/09/2026; prazo original até 18/11/2026 às 18h. Dotação FEAMPA 320.000 euros; apoio público até 40% das despesas elegíveis, distinto da taxa de cofinanciamento. Jovens até 40 anos, primeira aquisição total ou parcial a partir de 33%, embarcação registada em porto regional. Páginas 1 e 3 inspecionadas visualmente. A listagem ainda aparece em Avisos Abertos; não concluir abertura sem confirmação de prorrogação. Direitos do subdomínio por verificar.",
+      "status": "ADMITTED",
+      "reason": "Aviso lido no navegador no sítio do Mar 2030, cujos termos autorizam a reprodução com indicação da fonte. O prazo, até 18/11/2026, terminou.",
       "foundBy": "pt-regiao-autonoma-da-madeira-entry",
-      "checkedOn": "2026-11-30"
+      "checkedOn": "2026-12-27",
+      "resourceId": "pt-madeira-arranque-jovens-pescadores"
     },
     {
       "id": "pt-madeira-mar2030-2026-28",
@@ -49,6 +55,17 @@
       "reason": "A listagem oficial distingue esta compensação de custos da medida para jovens pescadores. Não documenta apoio de primeira instalação ou transmissão; rejeitada por falta de pertinência.",
       "foundBy": "pt-regiao-autonoma-da-madeira-entry",
       "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "pt-madeira-iptl-cursos-pescador-pista",
+      "name": "Cursos de Pescador e Marinheiro Pescador (IPTL, Madeira)",
+      "url": "https://iptl.pt/formacao_maritima/marinheiro-pescador/",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Páginas do IPTL e portaria lidas no navegador.",
+      "foundBy": "pt-madeira-training",
+      "checkedOn": "2026-12-26",
+      "resourceId": "pt-madeira-iptl-cursos-pescador"
     }
   ],
   "log": [
@@ -66,6 +83,47 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "As pistas do levantamento regional ficam por confirmar; nenhuma ficha própria foi admitida."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Formação: acrescentados os cursos de pescador do IPTL."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Pesquisada a transmissão de licença de pesca; sem resultado regional. O arranque para jovens pescadores e o regime regional de aquicultura ficaram assinalados para verificação."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Admitido o aviso regional para jovens pescadores (fechado em 18/11/2026) e respondidas a formação e a transmissão aquícola."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "pt-instrument-1",
+      "status": "FOUND",
+      "leadId": "pt-madeira-mar2030-2026-27",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pt-instrument-2",
+      "status": "NOT_FOUND",
+      "reason": "Pesquisa a 27/12/2026: «Madeira licença de pesca embarcação transmissão novo armador regime pesca profissional decreto legislativo regional» e uma pesquisa sobre transmissão de títulos e licenças na Direção Regional de Pescas. Lido o Decreto Regulamentar Regional n.º 2/2026/M (orgânica da DRP: licencia pesca e aquicultura, sem regra de transmissão na leitura feita). Nos restantes resultados, vistos só como títulos, não identifiquei regra regional de transmissão de licença ou direitos de pesca.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pt-instrument-3",
+      "status": "NOT_FOUND",
+      "reason": "Lido a 27/12/2026 o Decreto Legislativo Regional n.º 5/2023/M (https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2023-205855985): adapta à Madeira o Decreto-Lei n.º 40/2017 e indica as entidades coordenadoras, sem regra própria de transmissão de estabelecimentos ou títulos. Os casos omissos seguem o regime nacional.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "pt-instrument-4",
+      "status": "FOUND",
+      "leadId": "pt-madeira-iptl-cursos-pescador-pista",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

@@ -3,11 +3,11 @@
   "schemaId": "country-snapshot",
   "country": "FI",
   "officialName": "Suomi",
-  "published": "2026-12-14",
+  "published": "2026-12-27",
   "summary": "Täältä löydät, miten aloittava kalastaja saa tukea ja neuvoja, miten rekisteröidyt kaupalliseksi kalastajaksi, miten kalastusalus rekisteröidään, milloin yksityiselle vesialueelle voi saada kaupallisen kalastuksen luvan ja miten vesiviljelijä ilmoittautuu rekisteriin.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "5. joulukuuta 2026 luettiin neljä Suomi.fi-palvelukuvausta ja 14. joulukuuta 2026 merijakalatalous.fi-sivuston sivut aloittavan kalastajan tuista, kalastuksen investoinneista ja kalaleader-ryhmistä. Koulutusta ja alusten tai lupien siirtoa uudelle omistajalle ei ole vielä dokumentoitu.",
+    "note": "5. joulukuuta 2026 luettiin neljä Suomi.fi-palvelukuvausta ja 14. joulukuuta 2026 merijakalatalous.fi-sivuston sivut aloittavan kalastajan tuista, kalastuksen investoinneista ja kalaleader-ryhmistä. 26. joulukuuta 2026 lisättiin yksi kalatalousalan tutkintokoulutus Opintopolusta; muuta koulutustarjontaa ei ole kartoitettu kattavasti. 27. joulukuuta 2026 lisättiin Finlexistä kalastuslain rekisteröitymissäännökset ja siirrettävän kiintiökäyttöoikeuden siirto. Alusten ja alueellisten lupien siirtoa uudelle omistajalle ei ole vielä dokumentoitu. 27. joulukuuta 2026 lisättiin myös ympäristönsuojelulain ilmoitus toiminnanharjoittajan vaihtumisesta.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
@@ -24,6 +24,14 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://merijakalatalous.fi/kalaleader/kalaleader-ryhmat/"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041684"
+      },
+      {
+        "method": "KNOWN_SOURCE",
+        "detail": "https://www.finlex.fi/fi/lainsaadanto/2014/527"
       }
     ]
   },
@@ -44,6 +52,20 @@
         "model": "Claude Sonnet 5.5",
         "processedAt": "2026-12-14",
         "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-fi-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "2.1.0"
       }
     ]
   },
@@ -361,11 +383,161 @@
           }
         }
       ]
+    },
+    {
+      "id": "fi-kalatalouden-perustutkinto-livia",
+      "generatorId": "claude-2026-12-26",
+      "name": "Kalatalouden perustutkinto (Ammattiopisto Livia)",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ammattiopisto Livia",
+      "operatorType": "UNKNOWN",
+      "whatItOffers": "Toisen asteen ammatillinen tutkinto kalatalouden työtehtäviin, laajuus 180 osaamispistettä. Opintopolun sivulla mainitaan muun muassa kalastaja ja kalanviljelijä. Opetus järjestetään suomeksi päiväopetuksena lähiopetuksessa, eikä koulutukseen liity maksua.",
+      "whoCanUseIt": "Julkaistu pohjakoulutus: peruskoulu tai perusopetuksen yksilöllistetty tai rajattu oppimäärä.",
+      "howToAccess": "Sivun mukaan yhteishaku alkaa 16.2.2027 ja päättyy 16.3.2027 klo 15.00, koulutus alkaa syksyllä 2027 ja opiskelupaikkoja on 15. Sivun lukemisen päivänä haku ei ollut vielä alkanut.",
+      "accessUrl": "https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041684",
+      "sources": [
+        {
+          "url": "https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041684",
+          "title": "Kalatalouden perustutkinto 2027 - Opintopolku",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Kalatalouden perustutkinto on toisen asteen tutkinto, joka tarjoaa ammatillisen pätevyyden kalatalouden erilaisissa työtehtävissä toimimiseen.",
+            "180 osaamispistettä",
+            "Maksullisuus Ei maksua",
+            "Suunniteltu kesto 3 vuotta",
+            "Ammattiopisto Livia",
+            "kalanviljelijä kalanjalostaja kalastaja",
+            "Päiväopetus",
+            "Lähiopetus",
+            "Haku alkaa: 16.2.2027 klo 08:00",
+            "Haku päättyy: 16.3.2027 klo 15:00",
+            "Koulutus alkaa: Syksy 2027",
+            "Pohjakoulutus: Peruskoulu",
+            "Perusopetuksen yksilöllistetty/rajattu oppimäärä",
+            "Opiskelupaikkoja: 15"
+          ]
+        }
+      ],
+      "notes": "Hakemisto ei julkaise yhteyshenkilöiden henkilötietoja.",
+      "metaTitle": "Kalatalouden perustutkinto Suomessa: Livia",
+      "metaDescription": "Ammattiopisto Livian kalatalouden perustutkinto: toisen asteen ammatillinen pätevyys kalatalouden työtehtäviin, lähiopetuksena."
+    },
+    {
+      "id": "fi-kalastuslaki-kaupallinen-kalastaja",
+      "generatorId": "claude-2026-12-26",
+      "name": "Kalastuslaki: kaupalliseksi kalastajaksi rekisteröityminen",
+      "metaTitle": "Kalastuslaki ja kaupallinen kalastaja",
+      "metaDescription": "Kalastuslaki määrää, kuka voi rekisteröityä kaupalliseksi kalastajaksi ja miten kaupalliset kalastajat jaetaan ryhmiin.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Suomen eduskunta",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Kalastuslain säännökset kaupallisen kalastajan rekisteröitymisestä ja kaupallisten kalastajien jakamisesta ryhmiin.",
+      "whoCanUseIt": "Luonnollinen henkilö tai oikeushenkilö, jonka asuin- tai kotipaikka on EU- tai ETA-valtiossa ja joka kalastaa Suomen alueella tai talousvyöhykkeellä taikka muilla laissa tarkoitetuilla vesillä.",
+      "howToAccess": "Rekisteröitymisen edellytyksistä ja kaupallisten kalastajien ryhmistä säädetään kalastuslaissa.",
+      "accessUrl": "https://www.finlex.fi/fi/lainsaadanto/2015/379",
+      "languages": ["fi"],
+      "calls": [],
+      "notes": "Rekisteröinti on voimassa enintään kolme vuotta kerrallaan.",
+      "sources": [
+        {
+          "url": "https://www.finlex.fi/fi/lainsaadanto/2015/379",
+          "title": "Kalastuslaki 379/2015, Finlex",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Kaupalliseksi kalastajaksi voi rekisteröityä luonnollinen henkilö tai oikeushenkilö, jonka asuinpaikka tai kotipaikka sijaitsee Euroopan unioniin tai Euroopan talousalueeseen kuuluvan valtion alueella ja joka kalastaa Suomen alueella tai talousvyöhykkeellä taikka niillä vesillä, joissa Euroopan unionin yhteistä kalastuspolitiikkaa koskevan lainsäädännön perusteella saa kalastaa.",
+            "Kaupalliset kalastajat jaetaan ryhmiin I ja II.",
+            "Kaupallisen kalastajan rekisteröinti on voimassa enintään kolme vuotta kerrallaan."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fi-siirrettavan-kayttooikeuden-siirto",
+      "generatorId": "claude-2026-12-26",
+      "name": "Siirrettävien käyttöoikeuksien siirtäminen kalastuksessa",
+      "metaTitle": "Kalastuskiintiöosuuden siirto toiselle kalastajalle",
+      "metaDescription": "Siirrettävän käyttöoikeuden voi siirtää laissa säädetyin ehdoin toiselle kaupalliselle kalastajalle; siirto merkitään rekisteriin.",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Elinvoimakeskus",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Lain mukainen menettely, jolla siirrettävä käyttöoikeus siirretään kokonaan tai osittain toiselle kaupalliselle kalastajalle.",
+      "whoCanUseIt": "Siirrettävän käyttöoikeuden haltija tai tämän kuolin- tai konkurssipesä. Saajan on oltava kaupallinen kalastaja, joka omistaa merialueen kaupalliseen kalastukseen rekisteröidyn kalastusaluksen. Saajan kotipaikka ei saa olla Ahvenanmaalla.",
+      "howToAccess": "Siirtäjä ja siirron saaja hakevat yhdessä siirron merkitsemistä rekisteriin. Siirto tulee voimaan, kun elinvoimakeskus on merkinnyt sen rekisteriin.",
+      "accessUrl": "https://www.finlex.fi/fi/lainsaadanto/2016/1048",
+      "languages": ["fi"],
+      "calls": [],
+      "notes": "Siirron saajan käyttöoikeudet eivät saa ylittää laissa säädettyä enimmäismäärää. Lohen ja silakan kalastukseen oikeuttavien käyttöoikeuksien siirtoa koskee lisäksi erityisrajoituksia.",
+      "sources": [
+        {
+          "url": "https://www.finlex.fi/fi/lainsaadanto/2016/1048",
+          "title": "Laki Euroopan unionin yhteisen kalastuspolitiikan kansallisesta täytäntöönpanosta 1048/2016, Finlex",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Siirrettävän käyttöoikeuden haltijalla on oikeus siirtää siirrettävä käyttöoikeus kokonaan tai osittain kaupalliselle kalastajalle, joka omistaa merialueen kaupalliseen kalastukseen rekisteröidyn kalastusaluksen.",
+            "Siirrettävää käyttöoikeutta ei saa kuitenkaan siirtää Ahvenanmaan maakunnan alueella kotipaikkaansa pitävälle kaupalliselle kalastajalle.",
+            "Siirrettävän käyttöoikeuden haltijan kuolin- tai konkurssipesä voi siirtää siirrettävän käyttöoikeuden samoilla edellytyksillä kuin alkuperäinen oikeudenomistaja.",
+            "Siirron saajan käyttöoikeudet eivät saa siirron jälkeen ylittää 14 §:ssä säädettyä siirrettävien käyttöoikeuksien enimmäismäärää.",
+            "Silakan rysäkalastukseen oikeuttavaa siirrettävää käyttöoikeutta ei saa siirtää troolikalastuksessa käytettäväksi siirrettäväksi käyttöoikeudeksi",
+            "eikä lohen kalastukseen oikeuttavaa siirrettävää käyttöoikeutta saa siirtää muulle kuin kalastuslain (379/2015) 88 §:n mukaiselle I ryhmän kaupalliselle kalastajalle",
+            "Siirrettävän käyttöoikeuden siirto tulee voimaan, kun elinvoimakeskus on merkinnyt siirron 30 §:ssä tarkoitettuun rekisteriin.",
+            "Siirtäjän ja siirron saajan on haettava siirron merkitsemistä yhdessä."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fi-toiminnanharjoittajan-vaihtuminen",
+      "generatorId": "claude-fi-2026-12-27",
+      "name": "Ilmoitus ympäristönsuojelulain mukaisen toiminnanharjoittajan vaihtumisesta",
+      "metaTitle": "Kalankasvatuslaitoksen siirto: ilmoitus viranomaiselle",
+      "metaDescription": "Kun luvan-, ilmoituksenvaraisen tai rekisteröitävän toiminnan harjoittaja vaihtuu, uuden harjoittajan on ilmoitettava siitä valvontaviranomaiselle.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Lupa- ja valvontavirasto ja kunnan ympäristönsuojeluviranomainen",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Ympäristönsuojelulain ilmoitusvelvollisuus, joka koskee myös vesiviljelylaitosta silloin, kun sen toiminta on lain mukaan luvanvaraista, ilmoituksenvaraista tai rekisteröitävää.",
+      "whoCanUseIt": "Luvanvaraisen, ilmoituksenvaraisen tai rekisteröitävän toiminnan uusi harjoittaja.",
+      "howToAccess": "Ilmoita vaihtumisesta valvontaviranomaiselle. Luvanvaraisessa toiminnassa ilmoitus tehdään Lupa- ja valvontavirastolle, jos se myöntää ympäristöluvan, ja muutoin kunnan ympäristönsuojeluviranomaiselle.",
+      "accessUrl": "https://www.finlex.fi/fi/lainsaadanto/2014/527",
+      "languages": ["fi"],
+      "calls": [],
+      "notes": "Säännös on ilmoitusvelvollisuus. Se ei yksin osoita, että vesilupa, vesialueen käyttöoikeus tai muu lupa siirtyisi uudelle harjoittajalle. Soveltumista Ahvenanmaalle ei ole tässä tarkistettu.",
+      "sources": [
+        {
+          "url": "https://www.finlex.fi/fi/lainsaadanto/2014/527",
+          "title": "Ympäristönsuojelulaki 527/2014, Finlex",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Luvanvaraisen, ilmoituksenvaraisen ja rekisteröitävän toiminnan harjoittajan vaihtuessa uuden toiminnanharjoittajan on ilmoitettava vaihtumisesta valvontaviranomaiselle.",
+            "Luvanvaraista toimintaa koskeva ilmoitus on tehtävä Lupa- ja valvontavirastolle, jos ympäristöluvan myöntää Lupa- ja valvontavirasto, ja muutoin kunnan ympäristönsuojeluviranomaiselle."
+          ],
+          "locator": "170 §",
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ]
     }
   ],
   "news": [],
   "limitations": [
-    "Nämä palvelut eivät lähteidensä mukaan koske Ahvenanmaata. Ahvenanmaan omia lähteitä ei ole vielä luettu.",
+    "Valtakunnallisten palvelujen ja säädösten ei pidä olettaa koskevan Ahvenanmaata. Ahvenanmaan omista lähteistä on luettu vain osa.",
     "Kalastusaluksen tai kalastusluvan siirrosta uudelle omistajalle ei ole vielä dokumentoitu omaa palvelua."
   ],
   "metaTitle": "Suomi: kalastajan, aluksen ja vesiviljelyn rekisterit",

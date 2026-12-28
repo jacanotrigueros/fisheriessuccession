@@ -5,7 +5,7 @@
     "country": "EE"
   },
   "language": "et",
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-27",
   "context": [
     "Hoia lahus kalalaeva omanik, registrisse kandmise õigus, püügiluba ja ajalooline püügiõigus.",
     "Vesiviljelusel on oma load; veeluba annab Keskkonnaamet, tegevusloa Põllumajandus- ja Toiduamet."
@@ -89,6 +89,39 @@
       "foundBy": "ee-aquaculture",
       "checkedOn": "2026-12-22",
       "resourceId": "ee-vesiviljeluse-tegevusluba"
+    },
+    {
+      "id": "ee-rannakaluri-kutse-allikas",
+      "name": "Rannakaluri kutse (tase 4) ja täienduskoolitus",
+      "url": "https://kalurikutse.ee/",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Kutseandja lehed loeti veebilehitsejas.",
+      "foundBy": "ee-inland",
+      "checkedOn": "2026-12-26",
+      "resourceId": "ee-rannakaluri-kutse"
+    },
+    {
+      "id": "ee-lead-vesiviljelus-taastuvenergia",
+      "name": "Vesiviljeluse investeeringutoetus (taastuvenergia) 2025",
+      "url": "https://www.pria.ee/toetused/vesiviljeluse-investeeringutoetus-taastuvenergia",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "reason": "Leht loetud brauseris; taaskasutamise piirangut ei leitud.",
+      "foundBy": "ee-vessel",
+      "checkedOn": "2026-12-27",
+      "resourceId": "ee-vesiviljeluse-investeeringutoetus-taastuvenergia"
+    },
+    {
+      "id": "lead-ee-kalanduse-teabekeskus",
+      "name": "Kalanduse teabekeskus",
+      "url": "https://www.kalateave.ee/et/ktk/teabekeskusest",
+      "kind": "ADVICE",
+      "status": "ADMITTED",
+      "reason": "Lisati kalanduse teabekeskus kui nõustamise kontaktpunkt.",
+      "foundBy": "ee-vessel",
+      "checkedOn": "2026-12-27",
+      "resourceId": "ee-kalanduse-teabekeskus"
     }
   ],
   "expectedInstruments": [
@@ -132,6 +165,21 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Otsiti koolitust ja nõustamist. Midagi ei lisatud; see ei tähenda, et pakkumisi pole."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Koolitushaku tulemus: rannakaluri kutse ja selle eeltingimused lisati kutseandja lehtede põhjal."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE",
+      "summary": "Lisatud PRIA vesiviljeluse taastuvenergia toetus koos suletud taotlusvooruga."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE",
+      "summary": "Lisati kalanduse teabekeskus kui nõustamise kontaktpunkt."
     }
   ]
 }

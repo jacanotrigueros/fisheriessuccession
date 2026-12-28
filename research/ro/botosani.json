@@ -6,7 +6,7 @@
     "region": "botosani"
   },
   "language": "ro",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-27",
   "context": ["Județul este o unitate geografică de căutare. Competența instituției se verifică în surse."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,42 @@
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Au fost pregătite structura geografică și interogările. Nu au fost citite surse pentru acest teritoriu."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Căutat la 27.12.2026 pentru județul Botoșani: licențe după schimbarea proprietarului, ordinul de acvacultură, sprijin pentru începători și consultanță la succesiune. Sprijinul pentru începători rămâne fără răspuns: există un FLAG în teritoriu, semnalat spre verificare."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "27.12.2026: sprijinul pentru începători a fost verificat în browser pentru acest județ."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "ro-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "La 27.12.2026 am căutat „județul Botoșani pescuit comercial licență nouă schimbare proprietar cote; ordin licență de acvacultură ROUA”. Rezultatele arată acte și proiecte de acte naționale (faolex.fao.org, senat.ro, cdep.ro, legeaz.net) sau pagini fără legătură; nu am găsit un ordin ori formular propriu pentru județul Botoșani privind noua licență sau cotele după schimbarea proprietarului. Am văzut doar rezultatele căutării, nu am citit actele.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ro-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "La 27.12.2026 am căutat „județul Botoșani fermă piscicolă preluare licență de acvacultură schimbare titular consultanță” și „județul Botoșani pescuit comercial licență nouă schimbare proprietar cote; ordin licență de acvacultură ROUA”. Am văzut: presă locală despre ferme piscicole și anunțuri TED; rezultate cu acte naționale. Nu am găsit un ordin sau o procedură proprie pentru județul Botoșani privind ROUA ori licența de acvacultură. Ordinul național nu a fost identificat sau citit în această căutare; paginile din rezultate nu au fost deschise.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ro-expected-4",
+      "status": "NOT_FOUND",
+      "reason": "La 27.12.2026 am căutat „județul Botoșani fermă piscicolă preluare licență de acvacultură schimbare titular consultanță” și „județul Botoșani acvacultură pescuit sprijin fermieri noi apel finanțare”. Am citit un comunicat despre pregătirea strategiei FLAG Iazurile Moldovei (2025), fără consultanță la preluare. Nu am găsit o consultanță sau o rețea în județul Botoșani pentru cine preia sau predă o fermă ori o navă. Aceasta nu dovedește că nu există.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ro-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026: citit în browser comunicatul din 02.06.2025 despre pregătirea strategiei zonei pescărești Iazurile Moldovei (stiri.botosani.ro). Privește elaborarea strategiei (02.06.2025-31.07.2025), nu un apel de sprijin pentru pescari sau acvacultori începători. Titluri de apeluri din 2019-2020 apar ca articole similare și nu au fost citite.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

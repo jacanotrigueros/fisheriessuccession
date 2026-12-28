@@ -3,11 +3,11 @@
   "schemaVersion": "1.0.0",
   "country": "NL",
   "officialName": "Nederland",
-  "published": "2026-12-23",
+  "published": "2026-12-27",
   "summary": "Bekijk bij RVO hoe u een vissersvaartuig registreert, een vismachtiging aanvraagt of visrechten overdraagt. De NVWA beschrijft welke stappen u zet bij de start of overname van een aquacultuurbedrijf.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Op 5 december 2026 zijn de gepubliceerde procedures van RVO en de NVWA geraadpleegd. Provinciale vergunningen, omgevingsvergunningen en openstelling van subsidies zijn voor dit overzicht niet vastgesteld. Op 22 december 2026 zijn ook de Visserijwet 1963 en pagina’s van Ondernemersplein en de ILT gelezen. Op 23 december 2026 is ook het Besluit registratie vissersvaartuigen 1998 gelezen.",
+    "note": "Op 5 december 2026 zijn de gepubliceerde procedures van RVO en de NVWA geraadpleegd. Provinciale vergunningen, omgevingsvergunningen en openstelling van subsidies zijn voor dit overzicht niet vastgesteld. Op 22 december 2026 zijn ook de Visserijwet 1963 en pagina’s van Ondernemersplein en de ILT gelezen. Op 23 december 2026 is ook het Besluit registratie vissersvaartuigen 1998 gelezen. Op 26 december 2026 is één visserijopleiding (Firda, Urk) toegevoegd; ander opleidingsaanbod is niet volledig in kaart gebracht.",
     "methods": [
       {
         "method": "WEB_SEARCH",
@@ -24,6 +24,14 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://wetten.overheid.nl/"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.firda.nl/jongeren/mbo-opleidingen/maritiem-officier-kleine-schepen-nautisch-visserij"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.rvo.nl/subsidies-financiering/innovatieve-projecten-aquacultuur"
       }
     ]
   },
@@ -43,6 +51,20 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-22",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-training-2026-12-26",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
       }
     ]
@@ -590,6 +612,134 @@
             "kan de huurder de Kamer verzoeken de lopende overeenkomst te verlengen",
             "De Kamer wijst het verzoek in ieder geval af indien de verhuurder de overeenkomst niet wil voortzetten",
             "Dit verzoek wordt ten minste een half jaar vóór het einde van de lopende overeenkomst gedaan."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nl-mbo-maritiem-officier-visserij-urk",
+      "generatorId": "claude-training-2026-12-26",
+      "name": "Maritiem officier kleine schepen nautisch, visserij (Firda, Urk)",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Firda",
+      "operatorType": "UNKNOWN",
+      "whatItOffers": "Mbo-opleiding op niveau 3 (BOL) van 3 jaar in Urk tot maritiem officier op kleine schepen, gericht op de visserij.",
+      "whoCanUseIt": "Je hebt een vmbo-diploma (kaderberoepsgerichte, gemengde of theoretische leerweg), een overgangsbewijs naar 4 havo of een mbo-diploma niveau 2 nodig.",
+      "howToAccess": "Meld je aan via de opleidingspagina van Firda. Voor deze voltijdopleiding (BOL) betaal je lesgeld als je op 1 augustus van het schooljaar 18 jaar of ouder bent.",
+      "accessUrl": "https://www.firda.nl/jongeren/mbo-opleidingen/maritiem-officier-kleine-schepen-nautisch-visserij",
+      "sources": [
+        {
+          "url": "https://www.firda.nl/jongeren/mbo-opleidingen/maritiem-officier-kleine-schepen-nautisch-visserij",
+          "title": "Maritiem officier kleine schepen nautisch, visserij / Firda",
+          "consultedOn": "2026-12-26",
+          "quotes": [
+            "Als maritiem officier vervul je een nautische rol aan boord van een schip.",
+            "Duur 3 jaar",
+            "Niveau Niveau 3",
+            "Leerweg BOL",
+            "Locatie Urk, Lange Riet",
+            "diploma vmbo kaderberoepsgerichte, gemengde of theoretische leerweg",
+            "overgangsbewijs naar 4 havo",
+            "mbo-diploma niveau 2",
+            "Ben je op 1 augustus 18 jaar en volg je een voltijd mbo-opleiding?",
+            "Als je op 1 augustus jonger dan 18 jaar bent, betaal je geen lesgeld."
+          ]
+        }
+      ],
+      "notes": "Andere visserijopleidingen in Nederland zijn niet volledig in kaart gebracht.",
+      "metaTitle": "Visserijopleiding in Urk: maritiem officier",
+      "metaDescription": "De mbo-opleiding maritiem officier kleine schepen, visserij, bij Firda in Urk: niveau 3, drie jaar, met toelatingseisen."
+    },
+    {
+      "generatorId": "claude-regions-2026-12-27",
+      "id": "nl-innovatieve-projecten-aquacultuur",
+      "name": "Subsidie voor innovatieve projecten in de aquacultuur",
+      "metaTitle": "Innovatieve projecten aquacultuur (RVO)",
+      "metaDescription": "RVO-subsidie met EMFAF-geld voor innovatie in de aquacultuur. De aanvraagperiode van 2026 is gesloten.",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Rijksdienst voor Ondernemend Nederland (RVO)",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Subsidie voor innovatieve projecten in de aquacultuur, deels uit het EMFAF. De pagina noemt 2026 de laatste keer dat deze subsidie uit het EMFAF te krijgen is. Met de subsidie krijgt u geen vergunning.",
+      "whoCanUseIt": "Een onderneming, vereniging, coöperatie, stichting of kennisinstelling, of een samenwerkingsverband van minstens twee van deze organisaties. Privaatrechtelijke rechtspersonen die door provincies, gemeenten of waterschappen zijn opgericht, zijn uitgesloten. Bij het project moet een kennisinstelling betrokken zijn.",
+      "howToAccess": "De aanvraagperiode liep van 31 juli tot en met 29 oktober 2026 en is gesloten. Controleer op de pagina of er iets nieuws is aangekondigd.",
+      "accessUrl": "https://www.rvo.nl/subsidies-financiering/innovatieve-projecten-aquacultuur",
+      "languages": ["nl"],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "European Maritime Fisheries and Aquaculture Fund (EMFAF)",
+          "sourceUrl": "https://www.rvo.nl/subsidies-financiering/innovatieve-projecten-aquacultuur"
+        }
+      ],
+      "calls": [
+        {
+          "id": "2026",
+          "name": "Aanvraagperiode 2026",
+          "state": "CLOSED",
+          "opens": "2026-07-31",
+          "closes": "2026-10-29",
+          "sourceUrl": "https://www.rvo.nl/subsidies-financiering/innovatieve-projecten-aquacultuur",
+          "consultedOn": "2026-12-27"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.rvo.nl/subsidies-financiering/innovatieve-projecten-aquacultuur",
+          "title": "Innovatieve projecten in de aquacultuur, RVO.nl",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Gesloten voor aanvragen",
+            "De inhoud van deze pagina is gecontroleerd op 29 oktober 2026",
+            "Hiervan komt 70% uit het European Maritime Fisheries and Aquaculture Fund (EMFAF).",
+            "U krijgt maximaal € 500.000 per project.",
+            "Dit is de laatste keer dat u deze subsidie kunt krijgen uit het EMFAF.",
+            "vrijdag 31 juli 2026",
+            "donderdag 29 oktober 2026",
+            "U heeft een onderneming, vereniging, coöperatie, stichting of kennisinstelling.",
+            "U mag het project ook uitvoeren in een samenwerkingsverband met minimaal 2 van deze organisaties.",
+            "Privaatrechtelijke rechtspersonen die zijn opgericht door provincies, gemeenten of waterschappen kunnen geen subsidie krijgen.",
+            "U betrekt een kennisinstelling bij uw project.",
+            "Met deze subsidie krijgt u geen vergunning"
+          ]
+        }
+      ]
+    },
+    {
+      "generatorId": "claude-regions-2026-12-27",
+      "kind": "ADVICE",
+      "status": "ACTIVE",
+      "operatorType": "PUBLIC",
+      "calls": [],
+      "id": "nl-rvo-contact-visserij-aquacultuur",
+      "name": "Contact over visserij en aquacultuur",
+      "metaTitle": "Nederland: vragen over visserij en aquacultuur",
+      "metaDescription": "RVO heeft contactpunten voor vragen over registratie, vergunning of subsidie voor de visserij.",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Rijksdienst voor Ondernemend Nederland",
+      "whatItOffers": "Afdelingen van RVO beantwoorden vragen over registratie, vergunningen, ontheffingen en over Europese en nationale subsidies.",
+      "howToAccess": "Open de pagina en kies het contactpunt dat bij uw vraag past.",
+      "accessUrl": "https://www.rvo.nl/onderwerpen/contact-visserij-aquacultuur",
+      "languages": ["nl"],
+      "sources": [
+        {
+          "url": "https://www.rvo.nl/onderwerpen/contact-visserij-aquacultuur",
+          "title": "Contact over visserij en aquacultuur, RVO",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Heeft u vragen over uw registratie, vergunning of subsidie voor de visserij?",
+            "We hebben verschillende afdelingen die hiervoor werken.",
+            "Heeft u vragen over vergunningen, ontheffingen of uw registratie?",
+            "Heeft u vragen over Europese en nationale subsidies?"
           ]
         }
       ]

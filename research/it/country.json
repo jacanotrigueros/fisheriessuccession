@@ -136,6 +136,17 @@
       "reason": "Testo in Gazzetta Ufficiale.",
       "checkedOn": "2026-12-26",
       "resourceId": "it-programma-triennale-pesca-2025-2027"
+    },
+    {
+      "id": "it-esami-titoli-professionali-pesca-lahde",
+      "name": "Esami per i titoli professionali marittimi della pesca",
+      "url": "https://www.guardiacostiera.gov.it/portale/esami-per-titoli-professionali-marittimi",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Pagina letta nel browser.",
+      "foundBy": "it-regional-permits",
+      "checkedOn": "2026-12-26",
+      "resourceId": "it-esami-titoli-professionali-pesca"
     }
   ],
   "expectedInstruments": [
@@ -199,6 +210,11 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Cercata la politica nazionale. Il Programma nazionale triennale 2025-2027 è stato inserito. Consulenza e formazione non sono state trovate in questa ricerca."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Formazione: aggiunti gli esami per i titoli professionali della pesca della Guardia Costiera."
     }
   ]
 }

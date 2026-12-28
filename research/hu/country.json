@@ -5,7 +5,7 @@
     "country": "HU"
   },
   "language": "hu",
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-27",
   "context": ["A horgászat és a rekreációs halászat nem tartozik a vizsgálat körébe."],
   "portals": [
     {
@@ -70,6 +70,28 @@
       "foundBy": "hu-vessel",
       "checkedOn": "2026-12-23",
       "resourceId": "hu-mahop-akvakultura-beruhazas"
+    },
+    {
+      "id": "hu-haltenyeszto-mernoki-mesterkepzes-mate-lahde",
+      "name": "Haltenyésztő mérnöki mesterképzés (MATE)",
+      "url": "https://nevelestudomany.uni-mate.hu/hu/web/akvakult%C3%BAra-%C3%A9s-k%C3%B6rnyezetbiztons%C3%A1gi-int%C3%A9zet/halteny%C3%A9szt%C5%91-m%C3%A9rn%C3%B6ki",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Az oldalt böngészőben olvastuk.",
+      "foundBy": "hu-training",
+      "checkedOn": "2026-12-26",
+      "resourceId": "hu-haltenyeszto-mernoki-mesterkepzes-mate"
+    },
+    {
+      "id": "lead-hu-portal-mahop-plusz",
+      "name": "Magyar Halgazdálkodási Operatív Program Plusz",
+      "url": "https://halaszat.kormany.hu/magyar-halgazdalkodasi-operativ-program-plusz-2021-2027",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Felkerült a MAHOP Plusz hivatalos halászati oldala.",
+      "foundBy": "hu-vessel",
+      "checkedOn": "2026-12-27",
+      "resourceId": "hu-portal-mahop-plusz"
     }
   ],
   "expectedInstruments": [
@@ -102,6 +124,16 @@
       "date": "2026-12-26",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Halászati és akvakultúra-képzést kerestünk. Semmi nem került be; ez nem jelenti, hogy nincs kínálat."
+    },
+    {
+      "date": "2026-12-26",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Képzés: felvettük a MATE haltenyésztő mérnöki mesterképzését."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE",
+      "summary": "Felkerült a MAHOP Plusz hivatalos halászati oldala."
     }
   ]
 }

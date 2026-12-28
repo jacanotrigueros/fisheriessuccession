@@ -6,7 +6,7 @@
     "region": "valle-d-aosta"
   },
   "language": "it",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": [
     "La ricerca su Valle d’Aosta / Vallée d’Aoste non stabilisce ancora quali uffici abbiano competenza nella pesca professionale e nell'acquacoltura.",
     "Il territorio è un riferimento geografico; i diritti di pesca e le concessioni vanno verificati nella fonte originale."
@@ -41,6 +41,37 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "Nessuna risorsa di questo territorio ammessa nella ricerca del 5 dicembre."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Strumenti attesi controllati con ricerche mirate sulla regione; quelli per cui è emerso qualcosa restano senza risposta e sono segnalati a parte."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "it-first-vessel",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026. Cercati «FEAMPA», «acquisto imbarcazione da pesca»: solo risultati di ricerca; nessun bando valdostano identificato.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-vessel-transfer",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026. Cercato «licenza di pesca professionale trasferimento»: letto il calendario ittico 2026, che regola la pesca ricreativa e non menziona la pesca professionale né trasferimenti.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-aquaculture-succession",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026. Cercati «troticoltura concessione voltura»: solo risultati di ricerca; nessuna procedura di subentro identificata.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-entry-guidance",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026. Cercati corsi per pesca professionale e acquacoltura: nei risultati nessun servizio identificato; della delibera FSE+ (Avviso Occupabilità 2026/2028), che cita l'acquacoltura, è stata letta solo la prima parte.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

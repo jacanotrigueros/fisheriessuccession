@@ -2,6 +2,47 @@
   "purpose": "Readings of source reuse terms. Restricted sources are kept in the research brief until the documented permission allows publication.",
   "sources": [
     {
+      "host": "feamp.regione.puglia.it",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633~art5",
+      "readOn": "2026-12-27",
+      "quote": "Le disposizioni di questa legge non si applicano ai testi degli atti ufficiali dello stato e delle Amministrazioni pubbliche, sia italiane che straniere.",
+      "finding": "Covers only the text of official acts served by this host, such as a determination and its annexed notice as printed in the regional gazette. The Region's legal notes reserve its other site contents, so no web page of this host is quoted.",
+      "route": "Short quotes from the published official act, with a link to it.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "pietvakariu-zrvvg.lt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://pietvakariu-zrvvg.lt/strategija-2021-2027-metu/",
+      "readOn": "2026-12-27",
+      "finding": "No legal notice or terms page is linked on the site; its footer carries only the general line \"© Visos teisės saugomos 2023 m.\". Records quote briefly, with attribution and a link.",
+      "route": "Short attributed quotes and a link; withdraw on request.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "regione.puglia.it",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://feamp.regione.puglia.it/it/web/guest/note-legali",
+      "readOn": "2026-12-27",
+      "quote": "Essi possono essere utilizzati previa autorizzazione di Regione Puglia.",
+      "finding": "The legal notes, which cover regione.puglia.it and the portals of the regional ecosystem, say site contents are protected and may be used only with the Region's authorisation.",
+      "route": "Ask the Region for permission to quote and link its web pages; meanwhile cite only official acts published in the regional gazette.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
       "host": "sede.transportes.gob.es",
       "ground": "TERMS",
       "termsUrl": "https://sede.transportes.gob.es/aviso-legal",
@@ -2326,6 +2367,938 @@
       "readOn": "2026-12-26",
       "finding": "The legal notice names the publisher, host and maintainer and states no rule on reusing or reproducing the site's texts.",
       "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "opintopolku.fi",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://opintopolku.fi/konfo/fi/sivu/tietosuojaselosteet-ja-evasteet",
+      "readOn": "2026-12-26",
+      "finding": "The course page and the footer pages read carry no copyright or reuse notice; the footer links only privacy and accessibility statements. The National Agency for Education maintains the portal and education providers maintain their course data.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "kalurikutse.ee",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://kalurikutse.ee/",
+      "readOn": "2026-12-26",
+      "finding": "No copyright or reuse notice on the pages read, the profession home page and the application requirements.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "firda.nl",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.firda.nl/jongeren/mbo-opleidingen/maritiem-officier-kleine-schepen-nautisch-visserij",
+      "readOn": "2026-12-26",
+      "finding": "The course page footer carries only a general copyright line and no notice saying which uses need permission.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "guardiacostiera.gov.it",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.guardiacostiera.gov.it/portale/esami-per-titoli-professionali-marittimi",
+      "readOn": "2026-12-26",
+      "finding": "The exam page read carries no legal notice on reuse; the only related link is the privacy notice.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "vdab.be",
+      "ground": "TERMS",
+      "termsUrl": "https://www.vdab.be/disclaimer",
+      "readOn": "2026-12-26",
+      "quote": "Je mag informatie op onze website kopiëren, afdrukken en gebruiken voor informatieve doeleinden.",
+      "finding": "The disclaimer allows copying, printing and using the information for informative purposes; some names and logos are protected marks.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "srs-vodnany.cz",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.srs-vodnany.cz/stredni-skola-maturitni-obor/",
+      "readOn": "2026-12-26",
+      "finding": "The school page read carries only a copyright line in the footer and no notice restricting reuse, quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "silutespmc.lt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.silutespmc.lt/padaliniai/zuvininkystes-sektorinis-praktinio-mokymo-centras",
+      "readOn": "2026-12-26",
+      "finding": "The centre page read carries only a copyright line in the footer and no notice restricting reuse, quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "nevelestudomany.uni-mate.hu",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://nevelestudomany.uni-mate.hu/hu/web/akvakult%C3%BAra-%C3%A9s-k%C3%B6rnyezetbiztons%C3%A1gi-int%C3%A9zet/halteny%C3%A9szt%C5%91-m%C3%A9rn%C3%B6ki",
+      "readOn": "2026-12-26",
+      "finding": "The programme page read carries only a copyright line in the footer and no notice restricting reuse, quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "sia.ugal.ro",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://sia.ugal.ro/educatie-2/programe-de-licenta/piscicultura-si-acvacultura",
+      "readOn": "2026-12-26",
+      "finding": "The programme page read carries only a copyright line in the footer and no notice restricting reuse, quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "for-mar.pt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://for-mar.pt/courses.html",
+      "readOn": "2026-12-26",
+      "finding": "The pages read carry only a copyright line in the footer and a privacy policy link, with no notice restricting reuse, quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "asfa.upatras.gr",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://asfa.upatras.gr/ti-tha-spoudaso/",
+      "readOn": "2026-12-26",
+      "finding": "The page read says nothing on quoting or linking; the footer reserves all rights in general words only and links a privacy policy.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "kustens.se",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://kustens.se/kursprogram/sakerhetskurs-for-fiskare/",
+      "readOn": "2026-12-26",
+      "finding": "The course page read carries no copyright or reuse notice and no terms link.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "seefahrtschule.de",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://seefahrtschule.de/impressum/",
+      "readOn": "2026-12-26",
+      "finding": "The legal notice page and footer carry a copyright line and no restriction on quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the school, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "eucnordvest.dk",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://eucnordvest.dk/maritime/north-sea-college/erhvervsfisker/",
+      "readOn": "2026-12-26",
+      "finding": "The programme page and footer read carry no copyright or reuse notice and no terms link.",
+      "route": "A notice that reserves the site's texts, or a request from the school, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "blivfisker.nu",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://blivfisker.nu/om-north-sea-college/tilmelding/",
+      "readOn": "2026-12-26",
+      "finding": "The enrolment page and footer carry a copyright line and no restriction on quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the school, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "martec.dk",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://martec.dk/uddannelser/fiskeskipper-af-3-grad/",
+      "readOn": "2026-12-26",
+      "finding": "The course pages and footer carry a copyright line and no restriction on quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the school, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "emazores.pt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.emazores.pt/",
+      "readOn": "2026-12-26",
+      "finding": "Pages and footers carry a general copyright line and no restriction on quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the school, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "iptl.pt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://iptl.pt/formacao_maritima/marinheiro-pescador/",
+      "readOn": "2026-12-26",
+      "finding": "Course pages and footer carry a general copyright line and no restriction on quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the institute, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "dziekanat.morska.edu.pl",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://dziekanat.morska.edu.pl/kategoria/kwalifikacje-zawodowe-w-rybolowstwie-morskim",
+      "readOn": "2026-12-26",
+      "finding": "Course pages and footer carry a copyright sign and no restriction on quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the school, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "morska.edu.pl",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.morska.edu.pl/",
+      "readOn": "2026-12-26",
+      "finding": "Course pages and footer carry a copyright sign and no restriction on quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the school, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "cfpdr.eu",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://www.cfpdr.eu/termeni-si-conditii/",
+      "readOn": "2026-12-26",
+      "finding": "Chapters 9 and 10 expressly prohibit full or partial reproduction of website information, including non-commercial use, without prior written permission.",
+      "route": "Request written permission from the provider before publishing.",
+      "uses": {
+        "quote": "NOT_PERMITTED",
+        "link": "UNKNOWN",
+        "extract": "NOT_PERMITTED"
+      }
+    },
+    {
+      "host": "vilniustech.lt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://vilniustech.lt/privatumo-politika/",
+      "readOn": "2026-12-27",
+      "finding": "The training pages, their footer and the privacy policy showed no restriction on quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the university, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "lja.lv",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.lja.lv/privatuma-politika-2/",
+      "readOn": "2026-12-27",
+      "finding": "The pages carry a copyright sign, and the footer and privacy policy showed no restriction on quoting or linking.",
+      "route": "A notice that reserves the site's texts, or a request from the administration, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "aixola.cetmar.org",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://aixola.cetmar.org/aviso-legal/",
+      "readOn": "2026-12-27",
+      "finding": "The legal notice reserves all rights and prohibits reproduction, distribution and transformation of the contents without consent.",
+      "route": "Written permission from A Aixola would let its pages be cited.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "finlex.fi",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://www.finlex.fi/fi/lainsaadanto/1961/404",
+      "readOn": "2026-12-27",
+      "quote": "Tekijänoikeutta ei ole: 1) lakeihin ja asetuksiin;",
+      "finding": "Finlex publishes legislation, which section 9 of the Finnish Copyright Act places outside copyright.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "boc.cantabria.es",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      },
+      "ground": "UNRESERVED",
+      "finding": "The legal notice says reproduction of the gazette's contents belongs to a directorate general, without saying which uses need authorisation, and that access to the electronic edition is free and public. Records quote briefly and link the announcement.",
+      "readOn": "2026-12-26",
+      "termsUrl": "https://boc.cantabria.es/boces/mostrarHipervinculo.do?idLink=148",
+      "route": "A notice that requires authorisation to quote or link, or a request from the operator, would keep the host out."
+    },
+    {
+      "host": "alieia.hcg.gr",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://opi.gr/vivliothiki/nomos-2121-1993/",
+      "readOn": "2026-12-27",
+      "finding": "The host displays an all-rights-reserved notice. Article 2(5) of Greek Law 2121/1993 (read at termsUrl) excludes official legislative texts from protection, and only the text of a statute is cited.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      },
+      "quote": "Η προστασία του παρόντος νόμου δεν εκτείνεται σε επίσημα κείμενα"
+    },
+    {
+      "host": "iisda.government.bg",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://lex.bg/bg/laws/ldoc/2133094401",
+      "readOn": "2026-12-27",
+      "finding": "The legal notice (https://iisda.government.bg/legal_information) requires prior written consent for protected material and distinguishes public information. This record uses only the statutory text, which Article 4 of the Bulgarian Copyright and Neighbouring Rights Act (read at termsUrl) places outside copyright.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      },
+      "quote": "нормативни и индивидуални актове на държавни органи за управление, актовете на съдилищата, както и официалните им преводи"
+    },
+    {
+      "host": "voris.wolterskluwer-online.de",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "readOn": "2026-12-27",
+      "quote": "Gesetze, Verordnungen, amtliche Erlasse und Bekanntmachungen sowie Entscheidungen und amtlich verfaßte Leitsätze zu Entscheidungen genießen keinen urheberrechtlichen Schutz.",
+      "finding": "The Lower Saxony law portal reserves text and data mining only (section 44b of the Copyright Act); the statutes it publishes are outside protection under section 5.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "regione.veneto.it",
+      "ground": "TERMS",
+      "termsUrl": "https://www.regione.veneto.it/web/guest/note-legali",
+      "readOn": "2026-12-27",
+      "quote": "Il sito istituzionale non ha finalità commerciali: non è pertanto consentito un uso dei contenuti e/o dei materiali a scopo commerciale, ma solo a fine didattico/informativo.",
+      "finding": "The legal notes allow informational, non-commercial use within the rights attached to each content; the record quotes an act of the regional government.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "transport.gov.mt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.transport.gov.mt/disclaimer-2866",
+      "readOn": "2026-12-27",
+      "finding": "The disclaimer covers accuracy and liability; it states no reuse condition and reserves no use. The footer carries a © year only.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "var.gouv.fr",
+      "ground": "TERMS",
+      "termsUrl": "https://www.var.gouv.fr/",
+      "readOn": "2026-12-27",
+      "quote": "Sauf mention contraire, tous les contenus de ce site sont sous licence etalab-2.0",
+      "finding": "The footer of the prefecture's site places its content under the Licence Ouverte (etalab-2.0) unless stated otherwise.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "dirm.mediterranee.developpement-durable.gouv.fr",
+      "ground": "TERMS",
+      "termsUrl": "https://www.dirm.mediterranee.developpement-durable.gouv.fr/",
+      "readOn": "2026-12-27",
+      "quote": "Sauf mention contraire, tous les contenus de ce site sont sous licence etalab-2.0",
+      "finding": "The footer of the directorate's site places its content under the Licence Ouverte (etalab-2.0) unless stated otherwise.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "pria.ee",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.pria.ee/toetused/vesiviljeluse-investeeringutoetus-taastuvenergia",
+      "readOn": "2026-12-27",
+      "finding": "The grant page and its footer were read; no terms page and no reservation of reuse were found.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "peartas.gov.gr",
+      "ground": "UNRESERVED",
+      "readOn": "2026-12-27",
+      "finding": "The pages carry a copyright line; no terms page and no express reservation of reuse was found. Only dates of a call are quoted, with a link.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      },
+      "termsUrl": "https://peartas.gov.gr/index.php/2024-12-08-12-33-41/deltia-typou/deltio-typou-gia-to-programma-ependyseis-sta-alieutika-skaphe-choris-auxese-tes-alieutikes-tous-ikanotetas"
+    },
+    {
+      "host": "aquacultuurvlaanderen.be",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.aquacultuurvlaanderen.be/nl/infoloket-aquacultuur",
+      "readOn": "2026-12-27",
+      "finding": "The footer links a privacy and cookie policy only; no terms on reuse were found.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "kalateave.ee",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.kalateave.ee/et/",
+      "readOn": "2026-12-27",
+      "finding": "The page and its footer state no terms and no reservation of reuse.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "llkc.lv",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://llkc.lv/",
+      "readOn": "2026-12-27",
+      "finding": "Only a general rights-reserved line and privacy and cookie policies: a general reservation, not a ban on quoting.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "gesetze-bayern.de",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "readOn": "2026-12-05",
+      "quote": "Gesetze, Verordnungen, amtliche Erlasse und Bekanntmachungen sowie Entscheidungen und amtlich verfaßte Leitsätze zu Entscheidungen genießen keinen urheberrechtlichen Schutz.",
+      "finding": "The Bavarian law database is cited here only for the wording of German Land fishery laws, which section 5 of the Copyright Act places outside protection; the host's own terms were not read, and nothing else on it is covered by this reading.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "bravors.brandenburg.de",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "readOn": "2026-12-05",
+      "quote": "Gesetze, Verordnungen, amtliche Erlasse und Bekanntmachungen sowie Entscheidungen und amtlich verfaßte Leitsätze zu Entscheidungen genießen keinen urheberrechtlichen Schutz.",
+      "finding": "The Brandenburg law database is cited here only for the wording of German Land fishery laws, which section 5 of the Copyright Act places outside protection; the host's own terms were not read, and nothing else on it is covered by this reading.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "lexaris.de",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "readOn": "2026-12-05",
+      "quote": "Gesetze, Verordnungen, amtliche Erlasse und Bekanntmachungen sowie Entscheidungen und amtlich verfaßte Leitsätze zu Entscheidungen genießen keinen urheberrechtlichen Schutz.",
+      "finding": "The Lexaris law portal is cited here only for the wording of German Land fishery laws, which section 5 of the Copyright Act places outside protection; the host's own terms were not read, and nothing else on it is covered by this reading.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "rp-kassel.hessen.de",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "readOn": "2026-12-05",
+      "quote": "Gesetze, Verordnungen, amtliche Erlasse und Bekanntmachungen sowie Entscheidungen und amtlich verfaßte Leitsätze zu Entscheidungen genießen keinen urheberrechtlichen Schutz.",
+      "finding": "The Kassel regional council is cited here only for the wording of German Land fishery laws, which section 5 of the Copyright Act places outside protection; the host's own terms were not read, and nothing else on it is covered by this reading.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "lallf.de",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "readOn": "2026-12-05",
+      "quote": "Gesetze, Verordnungen, amtliche Erlasse und Bekanntmachungen sowie Entscheidungen und amtlich verfaßte Leitsätze zu Entscheidungen genießen keinen urheberrechtlichen Schutz.",
+      "finding": "The Mecklenburg-Vorpommern fisheries office is cited here only for the wording of German Land fishery laws, which section 5 of the Copyright Act places outside protection; the host's own terms were not read, and nothing else on it is covered by this reading.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "faolex.fao.org",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "readOn": "2026-12-05",
+      "quote": "Gesetze, Verordnungen, amtliche Erlasse und Bekanntmachungen sowie Entscheidungen und amtlich verfaßte Leitsätze zu Entscheidungen genießen keinen urheberrechtlichen Schutz.",
+      "finding": "The FAOLEX database of FAO is cited here only for the wording of legislation: German Land fishery laws, which section 5 of the German Copyright Act places outside protection (quoted here), and Walloon decrees, which article XI.172(2) of the Belgian Code of Economic Law places outside copyright (read at https://www.wipo.int/wipolex/en/legislation/details/19264). The host's own terms were not read, and nothing else on it is covered by this reading.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "rp.baden-wuerttemberg.de",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://rp.baden-wuerttemberg.de/themen/impressum/",
+      "readOn": "2026-12-27",
+      "finding": "The imprint of the regional councils carries liability notices only and reserves nothing about quoting or linking.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      },
+      "quote": "Die Informationen, die Sie auf dieser Website vorfinden, wurden nach bestem Wissen und Gewissen sorgfältig zusammengestellt und geprüft."
+    },
+    {
+      "host": "lksh.de",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.lksh.de/impressum",
+      "readOn": "2026-12-27",
+      "finding": "The imprint of the Schleswig-Holstein chamber of agriculture carries liability and image credits only and reserves nothing about quoting or linking.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      },
+      "quote": "Die Landwirtschaftskammer Schleswig-Holstein übernimmt keinerlei Verantwortung oder Haftung für die Angaben auf dieser Webseite."
+    },
+    {
+      "host": "foerderung.landwirtschaft-bw.de",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://foerderung.landwirtschaft-bw.de/,Lde/Startseite/impressum",
+      "readOn": "2026-12-27",
+      "quote": "Die Seiten dürfen ausschließlich zum privaten Gebrauch ohne jegliche Änderung vervielfältigt werden. Eine Verbreitung von Kopien oder Auszügen ist nur mit schriftlicher Genehmigung zulässig.",
+      "finding": "The Baden-Württemberg agriculture service allows copies for private use only, so no record may quote it.",
+      "uses": {
+        "quote": "NOT_PERMITTED",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "stmelf.bayern.de",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://www.stmelf.bayern.de/service/impressum",
+      "readOn": "2026-12-27",
+      "quote": "Eine Vervielfältigung oder Verwendung urheberrechtlich geschützten Materials dieser Seiten oder Teilen davon in anderen elektronischen oder gedruckten Publikationen und deren Veröffentlichung ist nur mit unserer Einwilligung gestattet.",
+      "finding": "The Bavarian ministry requires consent to publish its protected material; laws and official works are outside protection.",
+      "uses": {
+        "quote": "NOT_PERMITTED",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "svps.sk",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://svps.sk/zvierata/chov-ryb/",
+      "readOn": "2026-12-27",
+      "quote": "Web má informatívny charakter a nie je použiteľný pre právne úkony.",
+      "finding": "The footer of the Slovak State Veterinary and Food Administration states that the site is informative only and reserves nothing about quoting or linking.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "permis-environnement.spw.wallonie.be",
+      "ground": "PUBLIC_DOMAIN_BY_LAW",
+      "termsUrl": "https://www.wipo.int/wipolex/en/legislation/details/19264",
+      "readOn": "2026-12-27",
+      "quote": "Les actes officiels de l'autorité ne donnent pas lieu au droit d'auteur.",
+      "finding": "Article XI.172(2) of the Belgian Code of Economic Law (text updated to 19 December 2014, read on WIPO Lex) places official acts outside copyright. Only the wording of headings of the official list of classed installations is cited from this host; its own terms (on wallonie.be) could not be read, and nothing else on it is covered.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "sosivanka.edupage.org",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://sosivanka.edupage.org/privacy/?eqa=cHJhdm5laW5mb3JtYWNpZT0x",
+      "readOn": "2026-12-27",
+      "finding": "The legal notice allows any use of the site's content only with the operator's prior written consent.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "setu.ie",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://www.setu.ie/about/policies-and-documents/terms-conditions",
+      "readOn": "2026-12-27",
+      "finding": "SETU permits a single copy for personal, non-commercial use and generally welcomes links. Its terms prohibit reuse of editorial content online unless otherwise indicated.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "stod.ax",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.stod.ax/sekretesspolicy",
+      "readOn": "2026-12-27",
+      "finding": "The footer pages and the privacy page read carry no copyright or reuse notice; the privacy page covers cookies only.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "lad.gov.lv",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.lad.gov.lv/lv",
+      "readOn": "2026-12-27",
+      "finding": "The service's pages carry a general all-rights-reserved line in the footer and no notice on quoting or linking was read.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      },
+      "quote": "publicētā satura visas tiesības aizsargātas"
+    },
+    {
+      "host": "eservices.pste.gov.gr",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://eservices.pste.gov.gr/terms/",
+      "readOn": "2026-12-27",
+      "finding": "The terms of use of the region's sites were read; they say nothing that reserves quoting or linking.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "penaxou.gov.gr",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://penaxou.gov.gr/?page_id=5773",
+      "readOn": "2026-12-27",
+      "finding": "Only a copyright line in the footer; no terms of use linked.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "uth.gr",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.uth.gr/en/spoydes/proptychiakes/schools-departments/school-agricultural-sciences/department-ichthyology-and-aquatic-environment",
+      "readOn": "2026-12-27",
+      "finding": "Only a copyright line in the footer; no terms of use linked on the page.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "pin.gov.gr",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://pin.gov.gr/?page_id=821",
+      "readOn": "2026-12-27",
+      "quote": "Απαγορεύεται η αναπαραγωγή, αναδημοσίευση ή διανομή περιεχομένου χωρίς προηγούμενη έγγραφη άδεια.",
+      "finding": "The terms of use forbid reproducing or redistributing content without prior written permission.",
+      "route": "Ask the region for written permission to quote and link.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "uni-mate.hu",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://uni-mate.hu/",
+      "readOn": "2026-12-27",
+      "finding": "A képzési oldal lábléce «© MATE 2026»; a láblécben és a menüben nem láttunk a tartalom felhasználásáról szóló feltételt.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "mek.unideb.hu",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://mek.unideb.hu/technikai-informaciok",
+      "readOn": "2026-12-27",
+      "finding": "A lábléc «Copyright © 2026 Unideb»; a technikai információk oldala nem tartalmaz felhasználási feltételt.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "dalmacija.hr",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.dalmacija.hr/opci-uvjeti-koristenja",
+      "readOn": "2026-12-27",
+      "finding": "General copyright words and «Sva prava pridržana»; no ban on quoting or linking.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      },
+      "quote": "Svi sadržaji objavljeni na ovim internetskim stranicama zaštićeni su autorskim pravom i mogu se koristiti samo pod uvjetima propisanim Zakonom."
+    },
+    {
+      "host": "www.dalmacija.hr",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.dalmacija.hr/opci-uvjeti-koristenja",
+      "readOn": "2026-12-27",
+      "finding": "General copyright words and «Sva prava pridržana»; no ban on quoting or linking.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      },
+      "quote": "Svi sadržaji objavljeni na ovim internetskim stranicama zaštićeni su autorskim pravom i mogu se koristiti samo pod uvjetima propisanim Zakonom."
+    },
+    {
+      "host": "portal.gov.cz",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://portal.gov.cz/sluzby-vs/S11492",
+      "readOn": "2026-12-27",
+      "finding": "Footer names the Digital and Information Agency and Act 106/1999 on free access to information; no ban on quoting or linking seen.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      },
+      "quote": "Informace jsou poskytovány v souladu se zákonem č. 106/1999 Sb., o svobodném přístupu k informacím."
+    },
+    {
+      "host": "mendelu.cz",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://mendelu.cz/mapa-stranek/",
+      "readOn": "2026-12-27",
+      "finding": "The programme page footer carries no reuse condition; only accessibility, personal data and cookie links.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "vl.emu.ee",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://vl.emu.ee/kalakasvatajatele-ja-vahikasvatajatele",
+      "readOn": "2026-12-27",
+      "finding": "The page and its footer carry no reuse condition or copyright reservation.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "zut.edu.pl",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.zut.edu.pl/polityka-plikow-cookie.html",
+      "readOn": "2026-12-27",
+      "finding": "The privacy, cookie and third-party materials page carries no condition on reusing or linking the university's own texts.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "rekrutacja.uwm.edu.pl",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://rekrutacja.uwm.edu.pl/",
+      "readOn": "2026-12-27",
+      "finding": "The footer carries only a general all-rights-reserved line.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      },
+      "quote": "Wszelkie prawa zastrzeżone / All rights reserved"
+    },
+    {
+      "host": "cwrkdiz.poznan.pl",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://cwrkdiz.poznan.pl/",
+      "readOn": "2026-12-27",
+      "finding": "The footer carries a copyright sign and no restriction on quoting or linking.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "regeringen.ax",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.regeringen.ax/om-webbplatsen",
+      "readOn": "2026-12-27",
+      "finding": "The page about the website and the start page footer links read carry no copyright or reuse notice.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "beierholm.dk",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.beierholm.dk/forbehold",
+      "readOn": "2026-12-27",
+      "finding": "The disclaimer page covers the general nature of the information and liability; it reserves no rights over the texts. No copyright notice was seen in the footer of the page read.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "irishstatutebook.ie",
+      "ground": "TERMS",
+      "termsUrl": "https://www.irishstatutebook.ie/eli/open-data.html",
+      "readOn": "2026-12-27",
+      "quote": "Re-use of the data on this web site is subject to the OIREACHTAS (OPEN DATA) PSI LICENCE",
+      "finding": "The site's Open Data page puts re-use of its data under the Oireachtas (Open Data) PSI Licence, which it says incorporates Creative Commons Attribution 4.0. Records quote with attribution and a link.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "anetel.com",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://www.anetel.com/page.php?id=7&lng=GR",
+      "readOn": "2026-12-27",
+      "finding": "The terms allow personal, non-commercial use only and require prior written permission to republish website content.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "rbb-vr.de",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://rbb-vr.de/impressum/",
+      "readOn": "2026-12-28",
+      "finding": "The legal notice allows copies for private and own use only and requires written approval to distribute copies or extracts. A request sent on 2026-12-27 has no recorded answer.",
       "uses": {
         "quote": "UNKNOWN",
         "link": "UNKNOWN",

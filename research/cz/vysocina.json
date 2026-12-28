@@ -6,7 +6,7 @@
     "region": "vysocina"
   },
   "language": "cs",
-  "updatedOn": "2026-12-23",
+  "updatedOn": "2026-12-27",
   "context": ["Kraje jsou zkoumanými jednotkami; pravidla jsou dána celostátním zákonem."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,31 @@
       "date": "2026-12-23",
       "by": "CLAUDE",
       "summary": "Připravena geografická struktura a dotazy. Žádný místní zdroj nebyl čten."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "27.12.2026: hledáno dědění, veterinární registrace a vzdělávání rybníkářů pro území Kraj Vysočina. Zdroj specifický pro toto území nebyl nalezen; to neznamená, že neexistuje."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "cz-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026 hledáno: „Kraj Vysočina rybníkář dědění rybníka povolení rybářského práva registrace chovu ryb veterinární správa Vysočina“. Ve výsledcích (portal.gov.cz, mze.gov.cz, sbirkapp.gov.cz a další) nebylo nalezeno pravidlo pro dědění či převod povolení specifické pro území Kraj Vysočina. Stránky k dědění nebyly otevřeny, posouzeny jen výsledky hledání. Celostátní pravidla se posuzují v národním zadání.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "cz-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026 hledáno: „Kraj Vysočina rybníkář dědění rybníka povolení rybářského práva registrace chovu ryb veterinární správa Vysočina“. Výsledky nepřinesly zvláštní postup registrace chovu ryb ani jejího převodu pro území Kraj Vysočina; objevily se nanejvýš celostátní služby na portal.gov.cz. Posouzeny jen výsledky hledání, stránky veterinární správy nebyly čteny.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "cz-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026 hledáno: „Kraj Vysočina rybářství odborné vzdělávání rybníkářů kurz střední škola obor rybář“. Ve výsledcích (nsp.cz, narodnikvalifikace.cz, edu.cz a další) nebyla nalezena odborná nabídka pro rybníkáře na území Kraj Vysočina. Přečtena brožura středních škol Kraje Vysočina na extranet.kr-vysocina.cz: obor Rybář ani Rybářství v ní uveden není (brožura nepokrývá kurzy mimo tyto školy). Nejde o úplný soupis škol a kurzů.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

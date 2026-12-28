@@ -6,7 +6,7 @@
     "region": "iasi"
   },
   "language": "ro",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-27",
   "context": ["Județul este o unitate geografică de căutare. Competența instituției se verifică în surse."],
   "portals": [],
   "openData": [],
@@ -38,6 +38,37 @@
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Au fost pregătite structura geografică și interogările. Nu au fost citite surse pentru acest teritoriu."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "27.12.2026: două căutări pentru județul Iași și un articol bzi.ro citit; nu s-a găsit un instrument propriu județului. Aceasta nu dovedește că nu există."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "ro-expected-1",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026, județul Iași: căutare «Iași fermă piscicolă iaz licență de acvacultură schimbare proprietar consultanță piscicultori preluare succesiune Moldova». Au apărut legislație națională (senat.ro), articole bzi.ro și euronews.ro și documente din Republica Moldova, care nu se aplică aici. Pentru acest subiect s-au văzut doar titlurile. Nu s-a găsit un ordin sau formular propriu județului pentru o licență nouă.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ro-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026, județul Iași: căutare «Iași fermă piscicolă iaz licență de acvacultură schimbare proprietar consultanță piscicultori preluare succesiune Moldova». Au apărut un articol bzi.ro despre chiria plătită de piscicultori și legislație națională sau moldovenească. S-au văzut doar titlurile. Nu s-a găsit o regulă județeană privind licența de acvacultură sau ROUA.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ro-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026, județul Iași: căutare «județul Iași piscicultură acvacultură sprijin tineri începători pescuit finanțare apel 2021-2027 iazuri». Citit articolul bzi.ro din 29.05.2023 despre o reducere de acciză la motorină pentru acvacultură în 2023–2025: schema era națională, pentru întreprinderi deja active, nu pentru începători. Celelalte rezultate (PAP, știri naționale): doar titluri. Nu s-a găsit un ajutor județean pentru începători.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "ro-expected-4",
+      "status": "NOT_FOUND",
+      "reason": "27.12.2026, județul Iași: căutări «județul Iași piscicultură acvacultură sprijin tineri începători pescuit finanțare apel 2021-2027 iazuri» și «Iași fermă piscicolă iaz licență de acvacultură schimbare proprietar consultanță piscicultori preluare succesiune Moldova». Au apărut programul PAP, articole bzi.ro, un proiect pe keep.eu despre piscicultură ecologică și legislație. Nu s-a găsit în titluri un serviciu sau o rețea din județ pentru cine preia sau predă o fermă.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

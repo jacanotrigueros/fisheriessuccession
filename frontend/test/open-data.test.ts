@@ -125,6 +125,7 @@ test("every exported field and source says what the corpus says", () => {
         url: source.url,
         title: source.title,
         consultedOn: source.consultedOn,
+        ...(source.locator && { locator: source.locator }),
         ...(source.verification && { checkedOn: source.verification.checkedOn, checkMethod: source.verification.method }),
       })),
       `${record.id}: the sources differ from the corpus`,
