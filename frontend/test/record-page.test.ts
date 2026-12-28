@@ -152,3 +152,11 @@ test("no code from the schema reaches a reader", () => {
     }
   }
 });
+
+test("the French capacity form is a direct PDF action linked to its quoted source", () => {
+  const page = readFileSync(path.join(DIST, "fr/ressources/fr-reservation-capacite-permis-exploitation/index.html"), "utf8");
+  assert.ok(page.includes('href="https://www.formulaires.service-public.gouv.fr/gf/cerfa_15730.do"'));
+  assert.ok(page.includes("Formulaire de réservation de capacité"));
+  assert.ok(page.includes(" (PDF)"));
+  assert.ok(page.includes('href="#source-1"'));
+});

@@ -2,7 +2,7 @@
   "schemaId": "country-snapshot",
   "schemaVersion": "1.0.0",
   "country": "FR",
-  "published": "2026-12-27",
+  "published": "2026-12-28",
   "officialName": "France",
   "summary": "Deux formulaires officiels pour demander un permis de mise en exploitation d’un navire de pêche maritime ou réserver une capacité en métropole.",
   "coverage": {
@@ -127,7 +127,17 @@
           ]
         }
       ],
-      "generatorId": "chatgpt-fr-2026"
+      "generatorId": "chatgpt-fr-2026",
+      "officialActions": [
+        {
+          "label": "Formulaire de réservation de capacité",
+          "url": "https://www.formulaires.service-public.gouv.fr/gf/cerfa_15730.do",
+          "sourceUrl": "https://entreprendre.service-public.gouv.fr/vosdroits/R45885",
+          "sourceQuote": "Remplir le formulaire",
+          "verifiedOn": "2026-12-28",
+          "format": "PDF"
+        }
+      ]
     },
     {
       "id": "fr-devenir-marin-formation",
@@ -184,8 +194,23 @@
         {
           "url": "https://entreprendre.service-public.gouv.fr/vosdroits/R49075",
           "title": "Demande de transfert d'éligibilité d'une autorisation de pêche, Service Public Entreprendre",
-          "consultedOn": "2026-12-27",
-          "quotes": ["Demande de transfert d'éligibilité d'une autorisation de pêche", "Cerfa 14853*03", "Vérifié le 25 octobre 2017"]
+          "consultedOn": "2026-12-28",
+          "quotes": [
+            "Demande de transfert d'éligibilité d'une autorisation de pêche",
+            "Cerfa 14853*03",
+            "Vérifié le 25 octobre 2017",
+            "Remplir le formulaire"
+          ]
+        }
+      ],
+      "officialActions": [
+        {
+          "label": "Formulaire de transfert d’éligibilité",
+          "url": "https://www.formulaires.service-public.gouv.fr/gf/cerfa_14853.do",
+          "sourceUrl": "https://entreprendre.service-public.gouv.fr/vosdroits/R49075",
+          "sourceQuote": "Remplir le formulaire",
+          "verifiedOn": "2026-12-28",
+          "format": "PDF"
         }
       ]
     }
