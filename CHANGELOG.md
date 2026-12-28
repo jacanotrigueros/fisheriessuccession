@@ -6,6 +6,7 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 ## Unreleased
 
 - Add an offline report of built-page links, metadata, sitemap coverage and territorial records, and a repeatable multilingual search sample.
+- Describe a privacy review for aggregate interaction counts without enabling collection.
 
 ## 1.22.0 — 2026-12-28
 
