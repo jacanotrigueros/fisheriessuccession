@@ -80,6 +80,23 @@ test("ordinary terms find documented quota transfers and vessel withdrawal", asy
   }
 });
 
+test("French vessel searches find relevant aid and the vessel operation permit", async () => {
+  for (const [query, expected] of [
+    ["reprendre un navire", ["bretagne-installation-jeunes-pecheurs", "corse-feampa-installation-pecheurs"]],
+    ["permis de pêche professionnel", ["fr-demande-permis-mise-en-exploitation"]],
+  ] as const) {
+    const result = await engine.query(query, {}, []);
+    const top = await Promise.all(result.results.slice(0, 3).map((hit: Hit) => hit.data()));
+    assert.ok(
+      top.some((item: Fragment) => expected.some((id) => item.raw_url.endsWith(`/${id}/`))),
+      query,
+    );
+  }
+  const scoped = await engine.query("reprendre un navire", { territory: ["FR/corse"] }, []);
+  const urls = await Promise.all(scoped.results.map((hit: Hit) => hit.data()));
+  assert.ok(urls.every((item: Fragment) => !item.raw_url.includes("bretagne-installation-jeunes-pecheurs")));
+});
+
 test("Portuguese fish farming searches can find the inland aquaculture title", async () => {
   const result = await engine.query("piscicultura Portugal", {}, []);
   const top = await Promise.all(result.results.slice(0, 3).map((hit: Hit) => hit.data()));

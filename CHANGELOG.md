@@ -13,6 +13,7 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 
 - Link complementary records where an existing practical guide groups them for the same purpose and territory.
 - Add the documented French eligibility-transfer form to the vessel guide.
+- Recognise French everyday terms for acquiring and operating a fishing vessel.
 
 - Show documented application periods and their reading dates on resource cards.
 - Put practical needs before territory selection and sector figures on country and region pages.
