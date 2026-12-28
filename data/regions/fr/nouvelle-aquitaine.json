@@ -4,15 +4,19 @@
   "country": "FR",
   "region": "nouvelle-aquitaine",
   "officialName": "Nouvelle-Aquitaine",
-  "published": "2026-12-23",
-  "summary": "En Nouvelle-Aquitaine, le FEAMPA et la Région soutiennent la création et la reprise d’entreprises conchylicoles. Les ressources nationales et européennes présentées sur cette page s’appliquent aussi.",
+  "published": "2026-12-28",
+  "summary": "En Nouvelle-Aquitaine, le FEAMPA et la Région soutiennent la création et la reprise d’entreprises conchylicoles, et l’acquisition d’un premier navire de pêche. Les ressources nationales et européennes présentées sur cette page s’appliquent aussi.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "La fiche régionale de l’aide à l’installation en conchyliculture a été vérifiée. La pêche en mer, la pisciculture et l’algoculture n’ont pas été documentées.",
+    "note": "Les fiches de l’aide à l’installation en conchyliculture et de l’aide au premier navire de pêche ont été vérifiées. La pisciculture et l’algoculture n’ont pas été documentées.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://les-aides.nouvelle-aquitaine.fr/economie-et-emploi/feampa-installation-en-conchyliculture"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.europe-en-nouvelle-aquitaine.eu/sites/default/files/2025-08/OS1.1.2_NAQ_2025_08_01.pdf"
       }
     ]
   },
@@ -25,6 +29,13 @@
         "tool": "CLAUDE",
         "model": "claude-opus-5-6",
         "processedAt": "2026-12-23",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-2026-12-28",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-28",
         "promptVersion": "1.1.0"
       }
     ]
@@ -87,6 +98,71 @@
           ],
           "verification": {
             "checkedOn": "2026-12-23",
+            "method": "BROWSER"
+          }
+        }
+      ]
+    },
+    {
+      "generatorId": "claude-2026-12-28",
+      "status": "ACTIVE",
+      "operatorType": "PUBLIC",
+      "id": "nouvelle-aquitaine-feampa-premier-navire",
+      "name": "FEAMPA - Installation des jeunes pêcheurs",
+      "kind": "FINANCIAL_SUPPORT",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Région Nouvelle-Aquitaine",
+      "metaTitle": "Nouvelle-Aquitaine : aide au premier navire de pêche",
+      "metaDescription": "Aide FEAMPA en Nouvelle-Aquitaine pour un premier navire de pêche : conditions, taux de 40 % et dépôt jusqu’au 31/12/2027.",
+      "whatItOffers": "Aide à la première acquisition d’un navire de pêche professionnelle, maritime ou en eau douce, en totalité ou pour au moins 33 %. Taux d’aide de 40 %. L’aide publique est d’au moins 5 000 € et plafonnée à 160 000 € pour un navire de 3 à 15 ans, ou à 120 000 € pour un navire de plus de 15 ans et jusqu’à 30 ans. Le montage de dossier est éligible dans la limite de 1 500 € HT de dépenses.",
+      "whoCanUseIt": "Personne physique de 40 ans ou moins à la date de la demande, ayant travaillé au moins cinq ans comme pêcheur ou ayant acquis une qualification adéquate ; plusieurs personnes remplissant chacune ces conditions ; ou entité juridique détenue intégralement par de telles personnes. En cas de propriété partielle, au moins 33 % du navire ou des parts, avec des droits de contrôle sur le navire.",
+      "howToAccess": "Les dossiers sont traités au fil de l’eau ; la fin de dépôt indiquée est le 31 décembre 2027. Une opération matériellement achevée ou totalement mise en œuvre avant le dépôt de la demande est inéligible.",
+      "accessUrl": "https://www.europe-en-nouvelle-aquitaine.eu/sites/default/files/2025-08/OS1.1.2_NAQ_2025_08_01.pdf",
+      "instrumentType": "GRANT",
+      "purposes": ["FIRST_ESTABLISHMENT"],
+      "targetProfiles": ["NEW_ENTRANT"],
+      "languages": ["fr"],
+      "calls": [
+        {
+          "id": "2027",
+          "name": "Dépôt jusqu’au 31 décembre 2027",
+          "state": "OPEN",
+          "closes": "2027-12-31",
+          "sourceUrl": "https://www.europe-en-nouvelle-aquitaine.eu/sites/default/files/2025-08/OS1.1.2_NAQ_2025_08_01.pdf",
+          "consultedOn": "2026-12-28"
+        }
+      ],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf-first-vessel-acquisition",
+          "named": "FEAMPA",
+          "sourceUrl": "https://www.europe-en-nouvelle-aquitaine.eu/sites/default/files/2025-08/OS1.1.2_NAQ_2025_08_01.pdf"
+        }
+      ],
+      "notes": "Le navire doit être équipé pour la pêche et mesurer au plus 24 mètres. En pêche maritime : segment de flotte en équilibre, et inscription au fichier de la flotte de l’Union depuis au moins 3 années civiles (petite pêche côtière) ou 5 années civiles (autre navire), et au plus 30 années civiles. En eau douce : entrée en service depuis au moins 3 et au plus 30 années civiles. Le navire aidé ne peut pas être transféré ni changer de pavillon hors de l’Union pendant au moins 5 ans après le paiement final. Version de la fiche : 1er août 2025.",
+      "sources": [
+        {
+          "url": "https://www.europe-en-nouvelle-aquitaine.eu/sites/default/files/2025-08/OS1.1.2_NAQ_2025_08_01.pdf",
+          "title": "Fiche OS FEAMPA Nouvelle-Aquitaine, OS 1.1.2",
+          "consultedOn": "2026-12-28",
+          "quotes": [
+            "Fiche OS FEAMPA Nouvelle-Aquitaine",
+            "est âgée de 40 ans ou moins à la date de présentation de la demande de soutien",
+            "a travaillé au moins cinq ans en tant que pêcheur ou a acquis une qualification adéquate",
+            "Des entités juridiques détenues intégralement par une ou plusieurs personnes physiques",
+            "(au moins 33%)",
+            "présente une longueur hors tout ne dépassant pas 24 mètres",
+            "120 000€ pour les navires > 15 et 30 ans",
+            "160 000€ pour les navires entre 3 et 15 ans",
+            "Plancher : 5 000€",
+            "le montage de dossiers (plafond de dépenses de 1 500€HT)",
+            "Fin de dépôt des dossiers : 31 décembre 2027",
+            "Toute opération matériellement achevée ou totalement mise en œuvre avant le dépôt de la demande"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-28",
             "method": "BROWSER"
           }
         }

@@ -3448,6 +3448,19 @@
         "link": "PERMITTED",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "europe-en-nouvelle-aquitaine.eu",
+      "ground": "TERMS",
+      "termsUrl": "https://www.europe-en-nouvelle-aquitaine.eu/fr/mentions-legales.html",
+      "readOn": "2026-12-28",
+      "quote": "Toute reproduction, intégrale ou partielle, des textes publiés dans le site n’est pas soumise à une autorisation préalable",
+      "finding": "Partial reproduction of texts and deep links need no prior agreement; both must carry the mention « Région Nouvelle-Aquitaine ». Images, texts marked «Usage réservé» and database extraction are excluded.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "NOT_PERMITTED"
+      }
     }
   ]
 }
