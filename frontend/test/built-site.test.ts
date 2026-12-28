@@ -1099,6 +1099,13 @@ test("available practical needs precede undocumented needs", () => {
   assert.ok(checked > 0, "the check needs a page with available and undocumented needs");
 });
 
+test("the French vessel guide points to the documented eligibility-transfer form", () => {
+  const page = pages.find(({ file }) => file === path.join("fr", "navire-de-peche-permis-et-capacite", "index.html"));
+  assert.ok(page, "the French vessel guide was not built");
+  assert.match(page.html, /fr-demande-transfert-eligibilite-aep/u);
+  assert.match(page.html, /administration maritime/u);
+});
+
 test("practical needs retain descriptive icons from the shared resource vocabulary", () => {
   const home = pages.find(({ file }) => file === "index.html")?.html ?? "";
   assert.ok(home, "Europe home page was not built");

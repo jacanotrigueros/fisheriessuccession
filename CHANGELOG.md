@@ -12,6 +12,7 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 - Find the documented temporary quota transfer and permanent vessel withdrawal under everyday search terms.
 
 - Link complementary records where an existing practical guide groups them for the same purpose and territory.
+- Add the documented French eligibility-transfer form to the vessel guide.
 
 - Show documented application periods and their reading dates on resource cards.
 - Put practical needs before territory selection and sector figures on country and region pages.
