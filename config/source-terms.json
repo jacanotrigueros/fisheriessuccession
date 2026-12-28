@@ -3304,6 +3304,32 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "zuv.lrv.lt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://zuv.lrv.lt/lt/",
+      "readOn": "2026-12-28",
+      "finding": "The home page, the services pages and the site map link no legal notice or terms of reuse; the footer carries contacts and cookie settings only. Records quote briefly, with attribution and a link.",
+      "route": "Short attributed quotes and a link; withdraw on request.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "dfa.gov.mt",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://www.gov.mt/en/Pages/Terms-of-use.aspx",
+      "readOn": "2026-12-28",
+      "finding": "The footer of the Department's pages links the Government of Malta terms of use, which reserve all rights, allow copies for personal reference only and forbid acquiring or copying content by automated or similar manual means.",
+      "route": "Do not quote or publish from this host without permission.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
