@@ -217,17 +217,16 @@ const territoriesTitle = hubEntry?.membersTitle ?? text.installTerritoriesTitle;
 
 /** Only Spain has pages for handing an activity over so far. */
 const guide = isCountry ? guideFor(country) : undefined;
-const handover = guide !== undefined;
 
 /** The strip names the sections it leads to. Coverage closes the page and is not one of its answers. */
 /** The strip names the sections in the order the page shows them (see the sequence in the body). */
 const territoriesEntry =
   children.length > 0 || groupings.length > 0 ? [{ id: "territories", label: guide?.words.regionsNav ?? territoriesTitle }] : [];
-const needsEntry = isCountry ? [{ id: "needs", label: text.navNeeds }] : [];
+const needsEntry = !isEurope && !inheritedFirst ? [{ id: "needs", label: text.navNeeds }] : [];
 const sections = [
-  ...(handover
-    ? [...needsEntry, { id: "handover", label: guide!.words.navLabel }, ...territoriesEntry]
-    : [...territoriesEntry, ...needsEntry]),
+  ...needsEntry,
+  ...territoriesEntry,
+  ...(guide ? [{ id: "handover", label: guide.words.navLabel }] : []),
   ...(showOwn
     ? [
         {
@@ -237,7 +236,7 @@ const sections = [
       ]
     : []),
   ...inheritedSection,
-  ...(!isCountry && !isEurope ? [{ id: "needs", label: text.navNeeds }] : []),
+  ...(inheritedFirst ? [{ id: "needs", label: text.navNeeds }] : []),
   ...(isEurope
     ? [{ id: "aquatic-context", label: language === "es" ? "Pesca y acuicultura en cifras" : "Fishing and aquaculture in figures" }]
     : []),
@@ -424,26 +423,6 @@ const reportQuery = new URLSearchParams({ type: "missing", territory: name, from
         </p>
       )}
     </div>
-    {keyFigures && (
-      <div class="mt-8 max-w-3xl" data-key-figures>
-        <p class="font-bold">{keyFigures.title}</p>
-        <p class="mt-1">{figuresText.ageOfWorkers}</p>
-        <ul class="mt-2 grid gap-3 sm:grid-cols-2">
-          {keyFigures.figures.map(({ value, label, europe }) => (
-            <li class="card p-4">
-              <strong class="block text-3xl text-brand tabular-nums">{value}</strong>
-              <span class="mt-1 block">{label}</span>
-              {europe && <span class="mt-1 block text-muted">{europe}</span>}
-            </li>
-          ))}
-        </ul>
-        <p class="mt-2">
-          <a class="inline-flex min-h-(--spacing-target) items-center underline" href="#country-context">
-            {figuresText.seeChart}
-          </a>
-        </p>
-      </div>
-    )}
     {!isEurope && !isCountry && !inheritedFirst && (
       <div class="mt-8 rounded-lg bg-page p-5">
         <ul class="grid gap-4 sm:grid-cols-2" aria-label={text.statsLabel}>
@@ -464,16 +443,9 @@ const reportQuery = new URLSearchParams({ type: "missing", territory: name, from
   {/* A strip pointing at the sections earns its place from three on. */}
   {sections.length >= 3 && <PageIndex sections={sections} language={language} />}
 
-  {/*
-    One sequence for every page, the same in every country:
-    territories, what you need (a country), own resources, those of wider layers nearest first, what you need
-    (a territory), then Europe's countries. A section with nothing to show is left out and
-    the others keep their place, so a country reads territories → needs → national → EU, a
-    territory reads own → wider layers → needs, and Europe reads its resources → countries.
-    A country with pages on handing over puts what you need and those pages before its territories: it is what
-    somebody taking over came for, and on a phone a long list of regions buries it.
-  */}
-  {(handover ? ["needs", "handover", "territories"] : ["territories", "needs"]).map((part) =>
+  {/* Practical needs come before territory choice and handover pages. Where the territory has no
+      records of its own, show inherited resources first so the reader reaches the available answers. */}
+  {["needs", "territories", "handover"].map((part) =>
     part === "territories"
       ? (children.length > 0 || groupings.length > 0) && (
           <section class="band wrap border-t border-line py-12" aria-labelledby="territories">
@@ -538,7 +510,8 @@ const reportQuery = new URLSearchParams({ type: "missing", territory: name, from
           </section>
         )
       : part === "needs"
-        ? isCountry && (
+        ? !isEurope &&
+          !inheritedFirst && (
             <section class="band border-t border-line" aria-labelledby="needs">
               <div class="wrap py-12">
                 <Fold>
@@ -656,7 +629,7 @@ const reportQuery = new URLSearchParams({ type: "missing", territory: name, from
 
   {inheritedCount > 0 && <InheritedResources {...inheritedProps} />}
 
-  {!isCountry && !isEurope && (
+  {inheritedFirst && (
     <section class="band border-t border-line" aria-labelledby="needs">
       <div class="wrap py-12">
         <Fold>
@@ -694,6 +667,27 @@ const reportQuery = new URLSearchParams({ type: "missing", territory: name, from
         </div>
       </section>
     </>
+  )}
+
+  {keyFigures && (
+    <div class="wrap my-8" data-key-figures>
+      <p class="font-bold">{keyFigures.title}</p>
+      <p class="mt-1">{figuresText.ageOfWorkers}</p>
+      <ul class="mt-2 grid gap-3 sm:grid-cols-2">
+        {keyFigures.figures.map(({ value, label, europe }) => (
+          <li class="card p-4">
+            <strong class="block text-3xl text-brand tabular-nums">{value}</strong>
+            <span class="mt-1 block">{label}</span>
+            {europe && <span class="mt-1 block text-muted">{europe}</span>}
+          </li>
+        ))}
+      </ul>
+      <p class="mt-2">
+        <a class="inline-flex min-h-(--spacing-target) items-center underline" href="#country-context">
+          {figuresText.seeChart}
+        </a>
+      </p>
+    </div>
   )}
 
   {context && <CountryFigures context={context} language={language} locale={locale} name={name} />}

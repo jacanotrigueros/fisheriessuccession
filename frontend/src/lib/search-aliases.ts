@@ -6,6 +6,10 @@
 const FISH_FARM = ["piscifactoría", "granja de peces"];
 
 export const SEARCH_ALIASES: Readonly<Record<string, readonly string[]>> = {
+  "es-licencia-comunitaria-pesca": ["licencia de pesca profesional", "licencia de pesca marítima profesional"],
+  "es-transmision-temporal-posibilidades": ["transferencia temporal de derechos de pesca entre barcos"],
+  "es-paralizacion-definitiva-ayuda": ["cese de actividad de pesca por retirada definitiva de barco"],
+  "pt-transmissao-taa-aguas-interiores": ["piscicultura Portugal transmissão do título em águas interiores"],
   "andalucia-traspaso-cultivos-marinos": FISH_FARM,
   "cantabria-cambio-titular-acuicultura": FISH_FARM,
   "cataluna-cambio-titular-cultivos-acuicolas": FISH_FARM,

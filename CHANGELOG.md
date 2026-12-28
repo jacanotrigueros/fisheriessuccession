@@ -3,6 +3,21 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
+## Unreleased
+
+- Show available practical needs before needs with no documented resources.
+
+- A fish-farm purchase search also finds the documented aquaculture procedures, without discarding more specific qualifiers.
+- Keep recreational-only fishing searches out of the professional directory and recognise the everyday name of the vessel licence.
+- Find the documented temporary quota transfer and permanent vessel withdrawal under everyday search terms.
+
+- Link complementary records where an existing practical guide groups them for the same purpose and territory.
+
+- Show documented application periods and their reading dates on resource cards.
+- Put practical needs before territory selection and sector figures on country and region pages.
+
+- Show a documented opening date in static call summaries so a future call does not remain labelled upcoming after that date.
+
 ## 1.22.0 — 2026-12-28
 
 - Add 108 records across the European layer and member states: aid, training, rules, official portals, advice and succession services.

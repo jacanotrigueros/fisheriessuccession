@@ -48,7 +48,7 @@ const topics = [
     status: advice > 0 ? counted(advice, text.record, language) : text.noResourcesDocumented,
     href: advice > 0 ? hrefForKind("ADVICE") : undefined,
   },
-];
+].toSorted((a, b) => Number(Boolean(b.href)) - Number(Boolean(a.href)));
 
 /** Everything that is context rather than an answer, counted by kind and in the order the data gives. */
 const last = (kind: Resource["kind"]) => (kind === "OTHER" ? 1 : 0);
@@ -74,7 +74,8 @@ const others = [
     <li class:list={["card relative flex min-h-full items-start gap-3", compact ? "p-4" : "p-5", goal.href && "card-link"]}>
       <span
         class:list={[
-          "inline-flex shrink-0 items-center justify-center rounded-xl border border-accent-line bg-brand-tint text-brand",
+          "inline-flex shrink-0 items-center justify-center rounded-xl border",
+          goal.href ? "border-accent-line bg-brand-tint text-brand" : "border-line bg-page text-muted",
           compact ? "size-12" : "size-14",
         ]}
       >
