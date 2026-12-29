@@ -175,7 +175,6 @@ test("the Spanish vessel operator-change page links to the electronic start and 
   assert.ok(page.includes('href="#source-1"'));
 });
 
-
 test("the German fishing-school admission PDF is available as an official action", () => {
   const page = readFileSync(path.join(DIST, "de/angebote/de-seefahrtschule-cuxhaven-fischerei/index.html"), "utf8");
   assert.ok(page.includes('href="https://seefahrtschule.de/wp-content/uploads/2025/01/Aufnahmeantrag_BK-BKue.pdf"'));
