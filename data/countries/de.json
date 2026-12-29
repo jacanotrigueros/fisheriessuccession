@@ -3,7 +3,7 @@
   "schemaId": "country-snapshot",
   "country": "DE",
   "officialName": "Deutschland",
-  "published": "2026-12-27",
+  "published": "2026-12-29",
   "summary": "Hier finden Sie die bundesweite Regelung zum Übergang wasserrechtlicher Erlaubnisse und Bewilligungen und die Anlaufstelle für den Wandel der Küstenfischerei. Vier Länder haben eigene Einträge zur Förderung.",
   "metaTitle": "Deutschland: Wasserrecht, Fischerei und Aquakultur",
   "metaDescription": "Wann Wasserrechte bei einer Übernahme übergehen und welche Förderangebote es für Fischerei und Aquakultur in vier Bundesländern gibt.",
@@ -189,6 +189,15 @@
       "whoCanUseIt": "Für BKü und den regulären BKW-Lehrgang: Ausbildung zum Schiffsmechaniker, Matrosen oder Fischwirt (Schwerpunkt Kleine Hochsee- und Küstenfischerei) und 12 Monate Decksdienst in der Seefischerei. Den verkürzten BKW-Lehrgang nennt die Kursseite für die genannte Fischwirtausbildung mit dem Befähigungszeugnis BKü. Für BGW nennt die Schule einen mittleren Bildungsabschluss. Das Antragsformular sieht unter anderem 24 Monate Fahrzeit in der Hochseefischerei oder die genannte Berufsausbildung mit Berufsschulabschluss und 12 Monate Decksdienst in der Seefischerei vor. Für die Verkürzung auf 2 Semester nennt das Formular das Befähigungszeugnis BK oder BKW. Die Schule prüft die Unterlagen und entscheidet über die Zulassung. Bewerber aus dem nicht-deutschsprachigen Ausland müssen Deutschkenntnisse nachweisen.",
       "howToAccess": "Für BKü und BKW den PDF-Antrag ausfüllen und per Post oder E-Mail an info@seefahrtschule.niedersachsen.de senden; für BGW ist auch eine Online-Anmeldung möglich. Für BKü und BKW ist unter anderem die Seediensttauglichkeit nachzuweisen. Nächste Termine laut Schule: BKü vom 11.01.2027 bis Ostern 2027, BK am 19.08.2027, BG am 03.02.2027 und 19.08.2027; BKü und BK vorbehaltlich ausreichender Teilnehmerzahl.",
       "accessUrl": "https://seefahrtschule.de/aufnahmeantraege/",
+      "officialActions": [
+        {
+          "label": "Anmeldeformular für BKW/BKü (PDF)",
+          "url": "https://seefahrtschule.de/wp-content/uploads/2025/01/Aufnahmeantrag_BK-BKue.pdf",
+          "sourceUrl": "https://seefahrtschule.de/wp-content/uploads/2025/01/Aufnahmeantrag_BK-BKue.pdf",
+          "sourceQuote": "Nautisches Befähigungszeugnis BKW, 2 Semester",
+          "verifiedOn": "2026-12-29"
+        }
+      ],
       "sources": [
         {
           "url": "https://seefahrtschule.de/2020/03/31/bkue/",
