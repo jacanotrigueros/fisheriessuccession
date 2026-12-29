@@ -1,6 +1,6 @@
 import { chromium } from "playwright";
 import assert from "node:assert/strict";
-const cases = [["/fr/ressources/fr-reservation-capacite-permis-exploitation/","https://www.formulaires.service-public.gouv.fr/gf/cerfa_15730.do"],["/fr/ressources/fr-demande-transfert-eligibilite-aep/","https://www.formulaires.service-public.gouv.fr/gf/cerfa_14853.do"],["/fr/ressources/fr-demande-permis-mise-en-exploitation/","https://www.formulaires.service-public.gouv.fr/gf/cerfa_15595.do"]];
+const cases = [["/fr/ressources/fr-reservation-capacite-permis-exploitation/","https://www.formulaires.service-public.gouv.fr/gf/cerfa_15730.do"],["/fr/ressources/fr-demande-transfert-eligibilite-aep/","https://www.formulaires.service-public.gouv.fr/gf/cerfa_14853.do"],["/fr/ressources/fr-demande-permis-mise-en-exploitation/","https://www.formulaires.service-public.gouv.fr/gf/cerfa_15595.do"],["/es/recursos/es-cambio-armador-buque/","https://sede.mapa.gob.es/portal/site/seMAPA/portlet_bus?id_procedimiento=873&identificador_paso=PREINICIO&sub_organo=28"]];
 const browser = await chromium.launch();
 try {
   for (const viewport of [{ width: 360, height: 740 }, { width: 1280, height: 900 }]) {

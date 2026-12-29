@@ -167,3 +167,10 @@ test("the French vessel operating-permit form links directly to the official PDF
   assert.ok(page.includes("Formulaire de demande de permis"));
   assert.ok(page.includes('href="#source-1"'));
 });
+
+test("the Spanish vessel operator-change page links to the electronic start and its source", () => {
+  const page = readFileSync(path.join(DIST, "es/recursos/es-cambio-armador-buque/index.html"), "utf8");
+  assert.ok(page.includes("portlet_bus?id_procedimiento=873&amp;identificador_paso=PREINICIO&amp;sub_organo=28"));
+  assert.ok(page.includes("Acceder al inicio electrónico del trámite"));
+  assert.ok(page.includes('href="#source-1"'));
+});
