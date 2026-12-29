@@ -5,6 +5,8 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 
 ## Unreleased
 
+- Recognise English terms for the documented family fishing-licence transfer in Malta.
+
 - Show available practical needs before needs with no documented resources.
 
 - A fish-farm purchase search also finds the documented aquaculture procedures, without discarding more specific qualifiers.

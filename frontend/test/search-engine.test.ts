@@ -22,6 +22,15 @@ const engine = await createEngine({ bundles: new URL("pagefind/", dist).href, la
 type Fragment = { raw_url: string; meta: Record<string, string>; filters: { documentaryLayer: string[] } };
 type Hit = { data(): Promise<Fragment> };
 
+test("an English Malta licence query finds the documented family-transfer rule", async () => {
+  const result = await engine.query("transfer fishing licence malta", {}, []);
+  const top = await Promise.all(result.results.slice(0, 3).map((hit: Hit) => hit.data()));
+  assert.ok(top.some((item: Fragment) => item.raw_url.endsWith("/mt-licenzja-sajd-trasferiment-familja/")));
+  const french = await engine.query("permis de pêche professionnel france", {}, []);
+  const frenchTop = await Promise.all(french.results.slice(0, 3).map((hit: Hit) => hit.data()));
+  assert.ok(frenchTop.every((item: Fragment) => !item.raw_url.endsWith("/mt-licenzja-sajd-trasferiment-familja/")));
+});
+
 test("a no-text territory selection puts native and inherited scopes in order of proximity", async () => {
   const { results } = await engine.query("", { territory: ["ES/galicia"] }, ["territory"]);
   const fragments = (await Promise.all(results.map((hit: Hit) => hit.data()))) as Fragment[];
