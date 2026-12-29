@@ -2,7 +2,7 @@
   "schemaId": "country-snapshot",
   "schemaVersion": "1.0.0",
   "country": "FR",
-  "published": "2026-12-28",
+  "published": "2026-12-29",
   "officialName": "France",
   "summary": "Deux formulaires officiels pour demander un permis de mise en exploitation d’un navire de pêche maritime ou réserver une capacité en métropole.",
   "coverage": {
@@ -92,7 +92,17 @@
           ]
         }
       ],
-      "generatorId": "chatgpt-fr-2026"
+      "generatorId": "chatgpt-fr-2026",
+      "officialActions": [
+        {
+          "label": "Formulaire de demande de permis",
+          "url": "https://www.formulaires.service-public.gouv.fr/gf/cerfa_15595.do",
+          "sourceUrl": "https://entreprendre.service-public.gouv.fr/vosdroits/R46003",
+          "sourceQuote": "Remplir le formulaire",
+          "verifiedOn": "2026-12-29",
+          "format": "PDF"
+        }
+      ]
     },
     {
       "id": "fr-reservation-capacite-permis-exploitation",

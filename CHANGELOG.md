@@ -6,6 +6,7 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 ## Unreleased
 
 - Show verified direct official actions alongside their cited source and reading date, with link-only permissions checked separately.
+- Link directly to the official French vessel operating-permit form from its existing record.
 
 ## 1.22.0 — 2026-12-28
 
