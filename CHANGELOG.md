@@ -5,6 +5,8 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 
 ## Unreleased
 
+- Keep withheld search expectations visible as misses, backed by the research trail.
+
 - Keep joined Search Console reports in the ignored private directory instead of printing private rows.
 
 - Add an offline report of built-page links, metadata, sitemap coverage and territorial records, and a repeatable multilingual search sample.
