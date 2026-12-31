@@ -86,7 +86,7 @@ export const italyGuide: Guide = {
     askAfter: ", tra le",
     askLink: "risorse nazionali",
     notCovered:
-      "Non trattiamo prezzi, imposte o acquirenti, né le condizioni che cambiano per ogni barca o pescato. La pesca nelle acque interne e le regole regionali non sono incluse: se mancano, non significa che non esistano.",
+      "Non trattiamo prezzi, imposte o acquirenti, né le condizioni che cambiano per ogni barca o pescato. La pesca nelle acque interne non è inclusa e le regole regionali compaiono solo per alcune regioni: se mancano, non significa che non esistano.",
     openLine: "Apri una domanda per leggere la scheda e le fonti originali.",
     pendingSummary: "Regioni senza informazioni in questa pagina",
     pendingNote: "La loro assenza non significa che non abbiano regole.",
