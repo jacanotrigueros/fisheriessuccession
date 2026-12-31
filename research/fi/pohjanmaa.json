@@ -42,6 +42,45 @@
       "reason": "Sivu avattu: rannikko Kristiinankaupungista Kokkolaan; yleishyödyllinen kehitys ja investoinnit kalastukseen ja vesiviljelyyn. Ei koko maakunnan kattavuutta eikä yritysoston tukea vahvistettu. Käyttöehdot ja oikea selainlukeminen avoinna.",
       "foundBy": "fi-pohjanmaa-support",
       "checkedOn": "2026-11-30"
+    },
+    {
+      "checkedOn": "2026-12-05",
+      "id": "fi-register-vessel",
+      "kind": "OFFICIAL_PORTAL",
+      "name": "Kaupalliseen kalastukseen käytettävän aluksen rekisteröinti",
+      "reason": "Suomi.fi-palvelukuvaus tarkistettu: rekisteröintivelvollisuus, alusluokat, lomake ja rekisteristä poistaminen. Palvelukuvaukset ovat CC0-lisenssillä.",
+      "resourceId": "fi-kalastusaluksen-rekisterointi",
+      "status": "ADMITTED",
+      "url": "https://www.suomi.fi/palvelut/kaupalliseen-kalastukseen-kaytettavan-aluksen-rekisterointi-elinvoimakeskus/1b1bae14-579e-4131-a0c3-040d5f62a44c"
+    },
+    {
+      "checkedOn": "2026-12-27",
+      "id": "fi-environment-operator",
+      "kind": "POLICY",
+      "name": "Ympäristönsuojelulaki 527/2014, 170 §",
+      "reason": "Finlexin ajantasainen 170 § luettu selaimessa 27.12.2026. Kirjattu vain ilmoitusvelvollisuus; se ei osoita muiden lupien siirtymistä.",
+      "resourceId": "fi-toiminnanharjoittajan-vaihtuminen",
+      "status": "ADMITTED",
+      "url": "https://www.finlex.fi/fi/lainsaadanto/2014/527"
+    },
+    {
+      "checkedOn": "2026-12-14",
+      "id": "fi-first-vessel",
+      "kind": "FINANCIAL_SUPPORT",
+      "name": "Kaupallinen kalastus – EMKVR",
+      "resourceId": "fi-ensialuksen-hankinnan-tuki",
+      "status": "ADMITTED",
+      "url": "https://merijakalatalous.fi/emkvr/tuen-hakeminen/mihin-voin-saada-tukea/kaupallinen-kalastus/"
+    },
+    {
+      "checkedOn": "2026-12-05",
+      "id": "fi-inland-permit",
+      "kind": "POLICY",
+      "name": "Alueellinen lupa kaupallisen kalastuksen harjoittamiseen",
+      "reason": "Suomi.fi-palvelukuvaus tarkistettu: luvan enimmäiskesto, myöntämisen edellytys ja hakutapa. Palvelukuvaukset ovat CC0-lisenssillä.",
+      "resourceId": "fi-alueellinen-kaupallisen-kalastuksen-lupa",
+      "status": "ADMITTED",
+      "url": "https://www.suomi.fi/palvelut/alueellinen-lupa-kaupallisen-kalastuksen-harjoittamiseen-elinvoimakeskus/5d69a9bd-ddd4-4c8f-8f83-000deb172b6b"
     }
   ],
   "log": [
@@ -64,27 +103,27 @@
   "instrumentChecks": [
     {
       "expectedId": "fi-expected-1",
-      "status": "NOT_FOUND",
-      "reason": "Haettu 27.12.2026: ”Pohjanmaa kaupallinen kalastus kalastusaluksen omistajanvaihdos…” sekä ruotsiksi Aktion Österbotten / yrkesfiskare, generationsväxling, fiskefartyg. Hakutuloksissa oli yleisiä omistajanvaihdos-, hanke- ja valtakunnallisia sivuja. Pohjanmaan omaa aluksen tai kalastusyrityksen luovutuksen menettelyä tai palvelua ei näkynyt. Aktion Österbottenin Leader-esite luettiin: se mainitsee sukupolvenvaihdokset vain yrityksille yleisesti, ei kalastukselle. Valtakunnalliset tietueet eivät ole tämän maakunnan omia välineitä.",
-      "checkedOn": "2026-12-27"
+      "status": "FOUND",
+      "checkedOn": "2026-12-27",
+      "leadId": "fi-register-vessel"
     },
     {
       "expectedId": "fi-expected-2",
-      "status": "NOT_FOUND",
-      "reason": "Haettu 27.12.2026: ”Pohjanmaa vesiviljely kalankasvatuslaitos sukupolvenvaihdos ympäristölupa siirto…”. Hakutuloksissa oli kalankasvatuksen lupapäätöksiä, valvontasuunnitelma ja tilastoja, mutta ei Pohjanmaan omaa laitoksen siirtoa koskevaa ohjetta tai neuvontapalvelua. Tulokset arvioitiin pääosin otsikoiden perusteella, sivuja ei luettu tältä osin.",
-      "checkedOn": "2026-12-27"
+      "status": "FOUND",
+      "checkedOn": "2026-12-27",
+      "leadId": "fi-environment-operator"
     },
     {
       "expectedId": "fi-expected-3",
-      "status": "NOT_FOUND",
-      "reason": "Haettu 27.12.2026: ”…aloittava kalastaja tuki Kalaleader” ja ”Aktion Österbotten fiskeriaktionsgrupp … nybörjare stöd”. Luettiin Aktion Österbottenin Leader-esite (maaseutu.fi): rahoitustaulukossa on Fiske-Leader ja viitteenä Pohjanmaan kalaleader-strategia 2021–2027, mutta aloittaville kalastajille suunnattua hakua, ehtoja tai päivämääriä esite ei kuvaa. Muuta maakunnallista rahoitusta uusille yrittäjille ei näkynyt hakutuloksissa.",
-      "checkedOn": "2026-12-27"
+      "status": "FOUND",
+      "checkedOn": "2026-12-27",
+      "leadId": "fi-first-vessel"
     },
     {
       "expectedId": "fi-expected-4",
-      "status": "NOT_FOUND",
-      "reason": "Haettu 27.12.2026: ”…koulutus”, ”…sisävesikalastus neuvonta” ja ”…utbildning Österbotten”. Pohjanmaan omaa ammattikalastuksen koulutusta tai neuvontapalvelua ei näkynyt hakutuloksissa. Luettu Aktion Österbottenin esite mainitsee vain yleisen, ei kalastuskohtaisen koulutuksen.",
-      "checkedOn": "2026-12-27"
+      "status": "FOUND",
+      "checkedOn": "2026-12-27",
+      "leadId": "fi-inland-permit"
     }
   ]
 }

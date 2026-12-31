@@ -3,11 +3,11 @@
   "schemaId": "country-snapshot",
   "country": "HU",
   "officialName": "Magyarország",
-  "published": "2026-12-27",
+  "published": "2026-12-28",
   "summary": "Mit mondanak a magyar hivatalos források a halgazdálkodási jog haszonbérletéről, a halászati engedélyről és az akvakultúra támogatásáról.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "2026. december 23-án a halgazdálkodásról szóló törvényt a Nemzeti Jogszabálytárban és a pályázati portál MAHOP Plusz listáját olvastuk. A végrehajtási rendeleteket, az öröklést és a tanácsadást nem vizsgáltuk. 2026. december 26-án felvettük a MATE haltenyésztő mérnöki mesterképzését. A többi képzési lehetőséget nem térképeztük fel.",
+    "note": "2026. december 23-án a halgazdálkodásról szóló törvényt a Nemzeti Jogszabálytárban és a pályázati portál MAHOP Plusz listáját olvastuk. A végrehajtási rendeleteket, az öröklést és az átadáshoz kapcsolódó tanácsadást nem vizsgáltuk. 2026. december 26-án felvettük a MATE haltenyésztő mérnöki mesterképzését. A többi képzési lehetőséget nem térképeztük fel. 2026. december 28-án felvettük a MA-HAL ingyenes pályázati tanácsadását.",
     "methods": [
       {
         "method": "KNOWN_SOURCE",
@@ -20,6 +20,10 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://nevelestudomany.uni-mate.hu/hu/web/akvakult%C3%BAra-%C3%A9s-k%C3%B6rnyezetbiztons%C3%A1gi-int%C3%A9zet/halteny%C3%A9szt%C5%91-m%C3%A9rn%C3%B6ki"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://ma-hal.hu/category/termeloknek/"
       }
     ]
   },
@@ -46,6 +50,13 @@
         "tool": "CLAUDE",
         "model": "claude-sonnet-5-6",
         "processedAt": "2026-12-27",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-advice-2026-12-28",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-28",
         "promptVersion": "1.1.0"
       }
     ]
@@ -259,6 +270,45 @@
             "MAHOP Plusz - Hírek, események",
             "MAHOP Plusz közlemények"
           ]
+        }
+      ]
+    },
+    {
+      "id": "hu-ma-hal-palyazati-tanacsadas",
+      "generatorId": "claude-advice-2026-12-28",
+      "name": "MA-HAL pályázati tanácsadás haltermelőknek",
+      "metaTitle": "Ingyenes pályázati tanácsadás magyar haltermelőknek",
+      "metaDescription": "A MA-HAL ingyenes tanácsadója a MAHOP Plusz pályázatokban segít a magyarországi haltermelőknek.",
+      "kind": "ADVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Magyar Akvakultúra és Halászati Szakmaközi Szervezet (MA-HAL)",
+      "operatorType": "NONPROFIT",
+      "whatItOffers": "A szervezet ingyenes tanácsadói szolgáltatása a MAHOP Plusz programban való eligazodásban és a pályázati feladatokban segít: a lehetőségek felkutatásától a kérelmek és beszámolók kérdéseiig.",
+      "whoCanUseIt": "A leírás szerint minden magyarországi haltermelő.",
+      "howToAccess": "A szervezet oldalán, a Termelőknek menü Pályázati tanácsadás pontjában található a tanácsadó elérhetősége.",
+      "accessUrl": "https://ma-hal.hu/category/termeloknek/",
+      "targetProfiles": ["GENERAL"],
+      "languages": ["hu"],
+      "calls": [],
+      "notes": "A szolgáltatás pályázati tanácsadás; a gazdaság átadásáról vagy átvételéről a leírás nem szól.",
+      "sources": [
+        {
+          "url": "https://ma-hal.hu/category/termeloknek/",
+          "title": "Termelőknek - Pályázati tanácsadás - MA-HAL",
+          "consultedOn": "2026-12-28",
+          "quotes": [
+            "Emiatt a MA-HAL egy új, ingyenes tanácsadói szolgáltatást indított, melynek célja, hogy minden magyarországi haltermelőnek segítséget nyújtson a MAHOP Plusz programban való eligazodásban",
+            "Pályázati lehetőségek felkutatásában",
+            "Támogatási kérelem, előleg kérelem, kifizetési kérelem, beszámoló",
+            "A TANÁCSADÓ ELÉRHETŐSÉGE"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-28",
+            "method": "BROWSER"
+          }
         }
       ]
     }

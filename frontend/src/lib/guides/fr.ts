@@ -15,6 +15,11 @@ export const frGuide = build("FR", "fr", [
           ["La fiche explique-t-elle la reprise d’un navire ?", "fr-demande-permis-mise-en-exploitation", "notes"],
           ["Comment réserver une capacité de pêche ?", "fr-reservation-capacite-permis-exploitation"],
           ["À qui envoyer la demande de réservation ?", "fr-reservation-capacite-permis-exploitation", "howToAccess"],
+          [
+            "Quel formulaire permet de demander un transfert d’éligibilité d’une autorisation de pêche ?",
+            "fr-demande-transfert-eligibilite-aep",
+          ],
+          ["Que vérifier avant de déposer la demande ?", "fr-demande-transfert-eligibilite-aep", "howToAccess"],
         ],
       },
     ],

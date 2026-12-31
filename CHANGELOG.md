@@ -3,6 +3,28 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
+## 1.23.0 — 2026-12-31
+
+- Report a source as unchecked, not failed, when its PDF partly extracts as unreadable characters.
+- Show the source reading date beside each call in practical guides.
+- Recognise English terms for the documented family fishing-licence transfer in Malta.
+- Show available practical needs before needs with no documented resources.
+- A fish-farm purchase search also finds the documented aquaculture procedures, without discarding more specific qualifiers.
+- Keep recreational-only fishing searches out of the professional directory and recognise the everyday name of the vessel licence.
+- Find the documented temporary quota transfer and permanent vessel withdrawal under everyday search terms.
+- Link complementary records where an existing practical guide groups them for the same purpose and territory.
+- Add the documented French eligibility-transfer form to the vessel guide.
+- Recognise French everyday terms for acquiring and operating a fishing vessel.
+- Show documented application periods and their reading dates on resource cards.
+- Put practical needs before territory selection and sector figures on country and region pages.
+- Show a documented opening date in static call summaries so a future call does not remain labelled upcoming after that date.
+- Show verified direct official actions alongside their cited source and reading date, with link-only permissions checked separately.
+- Link to the electronic start of the Spanish vessel operator-change procedure.
+- Link to the existing Cuxhaven fishing school admission form.
+- Keep withheld search expectations visible as misses, backed by the research trail.
+- Keep joined Search Console reports in the ignored private directory instead of printing private rows.
+- Add an offline report of built-page links, metadata, sitemap coverage and territorial records, and a repeatable multilingual search sample.
+
 ## 1.22.0 — 2026-12-28
 
 - Add 108 records across the European layer and member states: aid, training, rules, official portals, advice and succession services.
@@ -298,3 +320,8 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 
 - Publish fifteen verified records: the EU framework, Spain and seven of its communities.
 - Let readers search, browse by territory and report a change.
+
+### Changed
+
+- Lithuania, France and Italy: regional questions answered.
+- Quotes corrected in País Vasco, Galicia, Veneto, West Pomerania and Wallonia after the live check.

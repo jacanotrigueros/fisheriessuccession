@@ -5,7 +5,7 @@
     "country": "HU"
   },
   "language": "hu",
-  "updatedOn": "2026-12-27",
+  "updatedOn": "2026-12-28",
   "context": ["A horgászat és a rekreációs halászat nem tartozik a vizsgálat körébe."],
   "portals": [
     {
@@ -35,6 +35,11 @@
       "id": "hu-training",
       "query": "Magyarország halászat képzés tanácsadás",
       "kinds": ["TRAINING", "ADVICE"]
+    },
+    {
+      "id": "hu-advice-grants",
+      "query": "MA-HAL pályázati tanácsadás haltermelőknek",
+      "kinds": ["ADVICE"]
     }
   ],
   "leads": [
@@ -92,6 +97,17 @@
       "foundBy": "hu-vessel",
       "checkedOn": "2026-12-27",
       "resourceId": "hu-portal-mahop-plusz"
+    },
+    {
+      "id": "lead-hu-ma-hal-palyazati-tanacsadas",
+      "name": "MA-HAL pályázati tanácsadás haltermelőknek",
+      "url": "https://ma-hal.hu/category/termeloknek/",
+      "kind": "ADVICE",
+      "status": "ADMITTED",
+      "reason": "A szervezet saját oldala böngészőben olvasva 2026-12-28-án; jogi nyilatkozat nincs, a láblécben csak a jogfenntartás szerepel.",
+      "foundBy": "hu-advice-grants",
+      "checkedOn": "2026-12-28",
+      "resourceId": "hu-ma-hal-palyazati-tanacsadas"
     }
   ],
   "expectedInstruments": [
@@ -134,6 +150,11 @@
       "date": "2026-12-27",
       "by": "CLAUDE",
       "summary": "Felkerült a MAHOP Plusz hivatalos halászati oldala."
+    },
+    {
+      "date": "2026-12-28",
+      "by": "CLAUDE",
+      "summary": "Felkerült a MA-HAL ingyenes pályázati tanácsadása haltermelőknek."
     }
   ]
 }

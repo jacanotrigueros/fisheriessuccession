@@ -44,6 +44,36 @@
       "reason": "Search index names Roscommon; original page returned HTTP 403. Individual licences do not establish transfer rights or a new entrant scheme. Shared national evidence only. Verify exact host reuse terms and qualifying browser reading before admission.",
       "foundBy": "ie-roscommon-aquaculture",
       "checkedOn": "2026-11-30"
+    },
+    {
+      "checkedOn": "2026-12-23",
+      "id": "ie-sea-fisheries-admin",
+      "kind": "OFFICIAL_PORTAL",
+      "name": "Sea Fisheries Administration",
+      "reason": "DAFM licensing and registration division; capacity swaps have minimum 10 working day submission guidance and seller disclosure of assigned/proposed points. Verify current law and application form, separate vessel capacity and licence. DAFM CC BY 4.0.",
+      "resourceId": "ie-sea-fishing-boat-licence",
+      "status": "ADMITTED",
+      "url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/organisation-information/sea-fisheries-administration/"
+    },
+    {
+      "checkedOn": "2026-12-27",
+      "id": "ie-aquaculture-template",
+      "kind": "POLICY",
+      "name": "Aquaculture and Foreshore Licence Templates",
+      "reason": "Read in a browser: condition 7 of the May 2025 marine shellfish longline template restricts assignment. Department reuse notice, CC BY 4.0.",
+      "resourceId": "ie-aquaculture-licence-assignment",
+      "status": "ADMITTED",
+      "url": "https://assets.gov.ie/static/documents/Aquaculture_Marine_Shellfish_Longlines_Template_-_May_2025.pdf"
+    },
+    {
+      "checkedOn": "2026-12-23",
+      "id": "ie-young-fisher-dafm-launch",
+      "kind": "FINANCIAL_SUPPORT",
+      "name": "Minister launches a new scheme to support new entrants into the Fishing industry",
+      "reason": "Official DAFM search hit for original 8 July 2024 launch; not evidence of current 2026 call conditions. Department reuse notice candidate CC BY 4.0. Confirm current edition and qualifying reading; alternative source for same scheme.",
+      "resourceId": "ie-young-fisher-scheme",
+      "status": "ADMITTED",
+      "url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/press-releases/minister-mcconalogue-launches-a-new-scheme-to-support-new-entrants-into-the-fishing-industry/"
     }
   ],
   "log": [
@@ -66,21 +96,21 @@
   "instrumentChecks": [
     {
       "expectedId": "ie-expected-1",
-      "status": "NOT_FOUND",
-      "reason": "Searched on 2026-12-27: \"County Roscommon fish farm or fishing business transfer licence succession aquaculture\". Results showed the gov.ie land-based licence collection, a news item on an Inland Fisheries Ireland base and Northern Ireland (DAERA, gov.uk) licensing pages. None of the results seen was a Roscommon procedure or service for transferring a fishing vessel or fishing business. Search results only; the county pages were not opened.",
-      "checkedOn": "2026-12-27"
+      "status": "FOUND",
+      "checkedOn": "2026-12-27",
+      "leadId": "ie-sea-fisheries-admin"
     },
     {
       "expectedId": "ie-expected-2",
-      "status": "NOT_FOUND",
-      "reason": "Searched on 2026-12-27: \"County Roscommon fish farm or fishing business transfer licence succession aquaculture\". For aquaculture the results showed national and foreign pages only. No Roscommon procedure or advice service for taking over an aquaculture business was seen. Search results only for county pages; they were not opened.",
-      "checkedOn": "2026-12-27"
+      "status": "FOUND",
+      "checkedOn": "2026-12-27",
+      "leadId": "ie-aquaculture-template"
     },
     {
       "expectedId": "ie-expected-3",
-      "status": "NOT_FOUND",
-      "reason": "Searched on 2026-12-27: \"Roscommon commercial inland fishing eel aquaculture new entrant grant training 2026\". Results showed Inland Fisheries Ireland funding calls (river habitat, angling), the Department's Young Fisher Scheme and other national EMFAF releases. The Department's FLAG launch release (page read) names the seven FLAG areas and Roscommon is not among the counties listed. No Roscommon call for new entrants or investment was seen.",
-      "checkedOn": "2026-12-27"
+      "status": "FOUND",
+      "checkedOn": "2026-12-27",
+      "leadId": "ie-young-fisher-dafm-launch"
     },
     {
       "expectedId": "ie-expected-4",

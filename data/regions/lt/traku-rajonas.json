@@ -4,12 +4,17 @@
   "country": "LT",
   "region": "traku-rajonas",
   "officialName": "Trakų rajono savivaldybė",
-  "published": "2026-12-22",
-  "summary": "Šios teritorijos šaltiniai dar neskaityti (Trakų rajono savivaldybė). Žiūrėkite Lietuvos šalies informaciją.",
+  "published": "2026-12-27",
+  "summary": "Trakų rajono savivaldybė: įrašyta ŽRVVG „Vilkauda“ parama (BIVP-1). Perskaityti kvietimai jau baigti. Galioja ir nacionaliniai bei Europos ištekliai.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Šioje teritorijoje paieška neatlikta.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Perskaityta ŽRVVG „Vilkauda“ verslo priemonė ir jos kvietimai. Veiklos perėmimo konsultacijų šiai teritorijai nedokumentuota.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://vilkauda.lt/"
+      }
+    ]
   },
   "metadata": {
     "language": "lt",
@@ -20,10 +25,105 @@
         "tool": "OTHER",
         "model": "Territorial catalogue",
         "promptVersion": "1.0.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "2.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "generatorId": "claude-regions-2026-12-27",
+      "status": "ACTIVE",
+      "operatorType": "NONPROFIT",
+      "id": "traku-rajonas-vilkauda-bivp-1",
+      "name": "ŽRVVG „Vilkauda“: Žuvininkystės verslo plėtra (BIVP-1)",
+      "kind": "FINANCIAL_SUPPORT",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Žuvininkystės regiono vietos veiklos grupė „Vilkauda“",
+      "metaDescription": "Trakų rajono savivaldybė: ŽRVVG „Vilkauda“ parama (BIVP-1), kvietimas 2026-06-01–2026-07-30, baigtas.",
+      "whatItOffers": "„Vilkaudos“ priemonė BIVP-1 – žuvininkystės verslo plėtra: produktyvios investicijos į akvakultūrą, akvakultūros ūkių modernizavimas, veiklos įvairinimas ir kita su žuvininkyste susijusi veikla. Strategija numato iki 200 000,00 Eur paramą ir privataus žuvininkystės verslo projektui iki 50 % arba, verslui plėtoti ar pradėti skirtam inovatyviam projektui, iki 75 % finansavimą. Perskaitytas kvietimas Nr. 8 jau baigtas. Fizinio asmens projektas laikomas privataus žuvininkystės verslo projektu, kai paraiškos pateikimo dieną arba projekto įgyvendinimo metu jis veikia pagal verslo liudijimą arba individualios veiklos pažymą. Su inovatyvaus projekto veiksmais ir rezultatais visuomenei turi būti suteikta galimybė susipažinti. Iki 50 % finansavimo atveju įsipareigojama po projekto įgyvendinimo gauti grynųjų pajamų. Norėdamas gauti iki 75 % finansavimą, pareiškėjas turi įrodyti projekto inovatyvumą vietos lygiu.",
+      "whoCanUseIt": "Labai mažos, mažos ir vidutinės įmonės, įregistravusios ir vykdančios žuvininkystės veiklą ŽVVG teritorijoje, ir fiziniai asmenys, ne jaunesni nei 18 metų amžiaus, įregistravę ir vykdantys arba planuojantys vykdyti žuvininkystės veiklą joje. Teritorija apima Elektrėnų, Molėtų, Šalčininkų, Trakų ir Vilniaus rajono savivaldybes. Projektas įgyvendinamas ŽVVG teritorijoje, juo kuriamos darbo vietos.",
+      "howToAccess": "Sekite grupės kvietimų grafiką ir kvietimų puslapius; paraiškos teikiamos per ŽŪMIS.",
+      "accessUrl": "https://vilkauda.lt/kvietimas-nr-8-2/",
+      "instrumentType": "GRANT",
+      "purposes": ["INVESTMENT"],
+      "languages": ["lt"],
+      "calls": [
+        {
+          "id": "2026-8",
+          "name": "Kvietimas Nr. 8 (BIVP-1)",
+          "state": "CLOSED",
+          "opens": "2026-06-01",
+          "closes": "2026-07-30",
+          "sourceUrl": "https://vilkauda.lt/kvietimas-nr-8-2/",
+          "consultedOn": "2026-12-27"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://vilkauda.lt/kvietimas-nr-8-2/",
+          "title": "Kvietimas Nr. 8",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "priemonę „Žuvininkystės verslo plėtra“ Nr. BIVP-1",
+            "Produktyvios investicijos į akvakultūrą;",
+            "Akvakultūros ūkių modernizavimas;",
+            "įregistravę ir vykdantys arba planuojantys vykdyti žuvininkystės veiklą ŽVVG teritorijoje.",
+            "nuo 2026 m. birželio 1 d. 00:00 val. iki 2026 m. liepos 30 d. 23:59 val",
+            "vilkauda@gmail.com",
+            "+370-677-58815"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://vilkauda.lt/wp-content/uploads/2024/07/2023-2029-vps.pdf",
+          "title": "„Vilkaudos“ 2023–2029 m. vietos plėtros strategija",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Fiziniai asmenys yra ne jaunesni nei 18 metų amžiaus",
+            "teritorija (toliau – ŽVVG) apima Elektrėnų sav., Molėtų r. sav., Šalčininkų r. sav., Trakų r. sav. ir Vilniaus r. sav. teritorijas",
+            "Projektu kuriamos darbo vietos",
+            "Iki 200 000,00",
+            "iki 50 proc. tinkamų finansuoti išlaidų",
+            "iki 75 proc. tinkamų finansuoti išlaidų",
+            "inovatyvus vietos lygiu",
+            "Juridiniai asmenys: labai mažos, mažos, vidutinės įmonės, įregistravusios ir vykdančios žuvininkystės veiklą ŽVVG teritorijoje.",
+            "Projektas įgyvendinamas ŽVVG teritorijoje.",
+            "Fizinių asmenų privataus žuvininkystės verslo pobūdžio vietos projektais laikomi vietos projektai, kurie yra teikiami fizinių asmenų, vietos projekto paraiškos pateikimo dieną arba vietos projekto įgyvendinimo metu veikiančių pagal verslo liudijimą arba individualios veiklos pažymą",
+            "Visuomenei turi būti suteikiama galimybė susipažinti su vietos projekto veiksmais ir rezultatais."
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ],
+      "contactPoints": [
+        {
+          "channel": "EMAIL",
+          "label": "Žuvininkystės regiono vietos veiklos grupė „Vilkauda“",
+          "value": "vilkauda@gmail.com",
+          "sourceUrl": "https://vilkauda.lt/kvietimas-nr-8-2/"
+        },
+        {
+          "channel": "PHONE",
+          "label": "Žuvininkystės regiono vietos veiklos grupė „Vilkauda“",
+          "value": "+370-677-58815",
+          "sourceUrl": "https://vilkauda.lt/kvietimas-nr-8-2/"
+        }
+      ]
+    }
+  ],
   "news": [],
   "limitations": []
 }

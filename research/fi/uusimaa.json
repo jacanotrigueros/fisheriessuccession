@@ -42,6 +42,45 @@
       "reason": "Paikallinen sivu avattu: hankkeiden käsittely 1.12.2026, hakemus viimeistään viikkoa ennen (tämän kierroksen jättöaika ohitettu); yleishyödylliset hankkeet, ei näyttöä yritysoston tuesta. Uusimaan paikalliset rajat tarkistettava. Käyttöehdot ja oikea selainlukeminen avoinna.",
       "foundBy": "fi-uusimaa-support",
       "checkedOn": "2026-11-30"
+    },
+    {
+      "checkedOn": "2026-12-05",
+      "id": "fi-register-vessel",
+      "kind": "OFFICIAL_PORTAL",
+      "name": "Kaupalliseen kalastukseen käytettävän aluksen rekisteröinti",
+      "reason": "Suomi.fi-palvelukuvaus tarkistettu: rekisteröintivelvollisuus, alusluokat, lomake ja rekisteristä poistaminen. Palvelukuvaukset ovat CC0-lisenssillä.",
+      "resourceId": "fi-kalastusaluksen-rekisterointi",
+      "status": "ADMITTED",
+      "url": "https://www.suomi.fi/palvelut/kaupalliseen-kalastukseen-kaytettavan-aluksen-rekisterointi-elinvoimakeskus/1b1bae14-579e-4131-a0c3-040d5f62a44c"
+    },
+    {
+      "checkedOn": "2026-12-27",
+      "id": "fi-environment-operator",
+      "kind": "POLICY",
+      "name": "Ympäristönsuojelulaki 527/2014, 170 §",
+      "reason": "Finlexin ajantasainen 170 § luettu selaimessa 27.12.2026. Kirjattu vain ilmoitusvelvollisuus; se ei osoita muiden lupien siirtymistä.",
+      "resourceId": "fi-toiminnanharjoittajan-vaihtuminen",
+      "status": "ADMITTED",
+      "url": "https://www.finlex.fi/fi/lainsaadanto/2014/527"
+    },
+    {
+      "checkedOn": "2026-12-14",
+      "id": "fi-first-vessel",
+      "kind": "FINANCIAL_SUPPORT",
+      "name": "Kaupallinen kalastus – EMKVR",
+      "resourceId": "fi-ensialuksen-hankinnan-tuki",
+      "status": "ADMITTED",
+      "url": "https://merijakalatalous.fi/emkvr/tuen-hakeminen/mihin-voin-saada-tukea/kaupallinen-kalastus/"
+    },
+    {
+      "checkedOn": "2026-12-05",
+      "id": "fi-inland-permit",
+      "kind": "POLICY",
+      "name": "Alueellinen lupa kaupallisen kalastuksen harjoittamiseen",
+      "reason": "Suomi.fi-palvelukuvaus tarkistettu: luvan enimmäiskesto, myöntämisen edellytys ja hakutapa. Palvelukuvaukset ovat CC0-lisenssillä.",
+      "resourceId": "fi-alueellinen-kaupallisen-kalastuksen-lupa",
+      "status": "ADMITTED",
+      "url": "https://www.suomi.fi/palvelut/alueellinen-lupa-kaupallisen-kalastuksen-harjoittamiseen-elinvoimakeskus/5d69a9bd-ddd4-4c8f-8f83-000deb172b6b"
     }
   ],
   "log": [
@@ -64,27 +103,27 @@
   "instrumentChecks": [
     {
       "expectedId": "fi-expected-1",
-      "status": "NOT_FOUND",
-      "reason": "Haettu 27.12.2026: ”Uusimaa … alus sukupolvenvaihdos”. Tuloksissa oli ELY-keskuksen maatilan sukupolvenvaihdos- ja maaseuturahoitussivuja sekä yritysneuvontaa, mutta ei Uudenmaan omaa kalastusaluksen tai kalastusyrityksen luovutuksen menettelyä tai palvelua. Vain hakutulokset tarkasteltiin.",
-      "checkedOn": "2026-12-27"
+      "status": "FOUND",
+      "checkedOn": "2026-12-27",
+      "leadId": "fi-register-vessel"
     },
     {
       "expectedId": "fi-expected-2",
-      "status": "NOT_FOUND",
-      "reason": "Haettu 27.12.2026: ”Uusimaa vesiviljely kalankasvatus yritys sukupolvenvaihdos ympäristölupa siirto”. Tuloksissa oli lupapäätöksiä, lausuntoja ja valtakunnallisia julkaisuja, ei vesiviljelylaitoksen siirtoa koskevaa Uudenmaan ohjetta tai neuvontaa. Vain hakutulokset tarkasteltiin.",
-      "checkedOn": "2026-12-27"
+      "status": "FOUND",
+      "checkedOn": "2026-12-27",
+      "leadId": "fi-environment-operator"
     },
     {
       "expectedId": "fi-expected-3",
-      "status": "NOT_FOUND",
-      "reason": "Haettu 27.12.2026: ”Etelärannikon kalaleader … aloittava kaupallinen kalastaja” ja ”…aloittava kalastaja tuki”. Tuloksissa oli yleisiä starttiraha- ja maaseuturahoitussivuja sekä etelärannikon kalastuselämyshanke, mutta ei uusille kaupallisen kalastuksen tai vesiviljelyn yrittäjille suunnattua Uudenmaan hakua. Vain hakutulokset tarkasteltiin.",
-      "checkedOn": "2026-12-27"
+      "status": "FOUND",
+      "checkedOn": "2026-12-27",
+      "leadId": "fi-first-vessel"
     },
     {
       "expectedId": "fi-expected-4",
-      "status": "NOT_FOUND",
-      "reason": "Haettu 27.12.2026: ”…koulutus” ja ”…sisävesikalastus lupa neuvonta”. Uudenmaan omaa ammattikalastuksen koulutusta tai neuvontaa ei näkynyt hakutuloksissa; sivuja ei luettu.",
-      "checkedOn": "2026-12-27"
+      "status": "FOUND",
+      "checkedOn": "2026-12-27",
+      "leadId": "fi-inland-permit"
     }
   ]
 }
