@@ -2688,14 +2688,13 @@
     },
     {
       "host": "aixola.cetmar.org",
-      "ground": "NO_PERMISSION",
+      "ground": "PERMISSION_GRANTED",
       "termsUrl": "https://aixola.cetmar.org/aviso-legal/",
-      "readOn": "2026-12-27",
-      "finding": "The legal notice reserves all rights and prohibits reproduction, distribution and transformation of the contents without consent.",
-      "route": "Written permission from A Aixola would let its pages be cited.",
+      "readOn": "2026-12-31",
+      "finding": "The legal notice reserves all rights. CETMAR, which runs the centre, answered that it has no objection to including the public information about the centre and its training on the terms asked, naming the source and linking.",
       "uses": {
-        "quote": "UNKNOWN",
-        "link": "UNKNOWN",
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
         "extract": "UNKNOWN"
       }
     },
