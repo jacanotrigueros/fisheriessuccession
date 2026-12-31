@@ -4,12 +4,17 @@
   "country": "FR",
   "region": "normandie",
   "officialName": "Normandie",
-  "published": "2026-12-05",
-  "summary": "Cette édition ne documente pas de démarche locale de pêche professionnelle ou d’aquaculture en Normandie. Consultez les ressources nationales et européennes présentées sur cette page.",
+  "published": "2026-12-27",
+  "summary": "Cette édition documente le schéma des cultures marines du Calvados.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Cette édition ne présente aucune fiche validée pour les démarches propres à cette région.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "La fiche porte sur le Calvados. Les autres départements et les démarches de pêche ne sont pas documentés.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://www.calvados.gouv.fr/actions-de-letat/mer-littoral-et-securite-maritime/conchyliculture/schema-des-structures-des-exploitations-de-cultures-marines/schema-des-structures-des-exploitations-de-cultures-marines-du-calvados"
+      }
+    ]
   },
   "metadata": {
     "language": "fr",
@@ -20,10 +25,55 @@
         "tool": "OTHER",
         "model": "Territorial catalogue",
         "promptVersion": "1.0.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "1.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "generatorId": "claude-regions-2026-12-27",
+      "id": "normandie-calvados-schema-cultures-marines",
+      "name": "Calvados : schéma des structures des cultures marines",
+      "metaTitle": "Calvados : cultures marines",
+      "metaDescription": "L’arrêté préfectoral qui fixe les règles d’exploitation des cultures marines dans le Calvados.",
+      "kind": "POLICY",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Préfecture du Calvados",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "La préfecture publie le schéma en vigueur, l’arrêté du 12 décembre 2016, avec ses annexes sur les bassins de production, les espèces et les techniques. Il s’ajoute aux règles du code rural et de la pêche maritime. La page lue ne décrit pas la procédure de reprise d’une concession.",
+      "whoCanUseIt": "Exploitants et candidats en cultures marines dans le département du Calvados seulement.",
+      "howToAccess": "Télécharger l’arrêté et ses annexes, puis demander à la direction départementale des territoires et de la mer la démarche applicable à une reprise.",
+      "accessUrl": "https://www.calvados.gouv.fr/actions-de-letat/mer-littoral-et-securite-maritime/conchyliculture/schema-des-structures-des-exploitations-de-cultures-marines/schema-des-structures-des-exploitations-de-cultures-marines-du-calvados",
+      "languages": ["fr"],
+      "sources": [
+        {
+          "url": "https://www.calvados.gouv.fr/actions-de-letat/mer-littoral-et-securite-maritime/conchyliculture/schema-des-structures-des-exploitations-de-cultures-marines/schema-des-structures-des-exploitations-de-cultures-marines-du-calvados",
+          "title": "Schéma des structures des exploitations de cultures marines du Calvados",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Ce document est arrêté par le préfet du département et précise les règles spécifiques qui s'appliquent en termes d'exploitation de cultures marines, en complément des règles imposées par le livre IX du code rural et de la pêche maritime.",
+            "Le schéma des structures des exploitations de cultures marines en vigueur dans le département du Calvados est l'arrêté préfectoral du 12 décembre 2016 :",
+            "définition des bassins de production et règles applicables",
+            "espèces et techniques potentielles"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ]
+    }
+  ],
   "news": [],
-  "limitations": []
+  "limitations": [],
+  "metaTitle": "Normandie : pêche et aquaculture"
 }

@@ -6,9 +6,15 @@
     "region": "varenos-rajonas"
   },
   "language": "lt",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-27",
   "context": ["Teritorija yra geografinis paieškos vienetas. Institucijos kompetencija tikrinama šaltiniuose."],
-  "portals": [],
+  "portals": [
+    {
+      "name": "NMA žuvininkystės vietos veiklos grupių žemėlapis",
+      "url": "https://paramazuvininkystei.lt/parama/zuvininkystes-vietos-veiklos-grupiu-zemelapis/",
+      "what": "Grupių sąrašas ir teritorijos."
+    }
+  ],
   "openData": [],
   "queries": [
     {
@@ -32,12 +38,50 @@
       "kinds": ["POLICY", "TRAINING", "ADVICE"]
     }
   ],
-  "leads": [],
+  "leads": [
+    {
+      "id": "lt-vidaus-vandenu-zvejybos-kvotos-perleidimas-saltinis",
+      "name": "Žvejybos kvotos perleidimas vidaus vandenyse",
+      "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.104591/asr",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Šalies įrašas, galiojantis ir šioje savivaldybėje.",
+      "foundBy": "lt-varenos-rajonas-inland",
+      "checkedOn": "2026-12-27",
+      "resourceId": "lt-vidaus-vandenu-zvejybos-kvotos-perleidimas"
+    }
+  ],
   "log": [
     {
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Parengta geografinė struktūra ir paieškos užklausos. Šios teritorijos šaltiniai neskaityti."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Patikrinta, ar savivaldybę apima žuvininkystės vietos veiklos grupė: neapima. Vietos priemonių neįrašyta."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "lt-expected-1",
+      "status": "FOUND",
+      "leadId": "lt-vidaus-vandenu-zvejybos-kvotos-perleidimas-saltinis",
+      "reason": "Šalies įraše pateiktos Žuvininkystės įstatymo nuostatos, kada galima perleisti žvejybos kvotą vidaus vandenyse; jos galioja visoje Lietuvoje. Atskiras žemės ūkio ministro tvarkos aprašas neperskaitytas: e-seimas.lrs.lt parodė žmogaus patikrinimą, kuris nebuvo atliekamas.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "lt-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "Perskaityti NMA žuvininkystės vietos veiklos grupių sąrašas ir grupių teritorijų aprašymai: ši savivaldybė nepatenka į nė vienos iš dešimties 2023–2027 m. grupių teritoriją, todėl vietos kvietimų jai nėra. NMA kvietimų puslapyje (paramazuvininkystei.lt/parama/kvietimai, atnaujinta 2026-06-21) matyti tik 2027 m. planuojamos nacionalinės priemonės, tarp jų nėra pirmojo laivo ar jaunųjų žvejų kvietimo.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "lt-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "Perskaitytas NMA žuvininkystės vietos veiklos grupių sąrašas; šios savivaldybės neapima nė viena grupė. Perimantiems ar perleidžiantiems žvejybos ar akvakultūros veiklą skirtų konsultacijų tarnybos ar tinklo nerasta. Paramos pareiškėjų konsultacijos apie paraiškas nėra veiklos perėmimo konsultacijos.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

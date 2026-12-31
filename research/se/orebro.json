@@ -32,7 +32,38 @@
       "kinds": ["POLICY", "TRAINING", "ADVICE"]
     }
   ],
-  "leads": [],
+  "leads": [
+    {
+      "checkedOn": "2026-12-27",
+      "id": "lead-se-andring-av-fiskelicens-ny-agare",
+      "kind": "SUCCESSION_SERVICE",
+      "name": "Ansökan om förändring av fiskelicens när fartyget får ny ägare",
+      "reason": "Myndighetens sida lästes i webbläsaren.",
+      "resourceId": "se-andring-av-fiskelicens-ny-agare",
+      "status": "ADMITTED",
+      "url": "https://www.havochvatten.se/fiske-och-handel/licenser-och-fisketillstand/fiskelicens-for-yrkesfiskare.html"
+    },
+    {
+      "checkedOn": "2026-12-15",
+      "id": "se-startstod-vattenbruk-kalla",
+      "kind": "FINANCIAL_SUPPORT",
+      "name": "Startstöd för vattenbruk",
+      "reason": "Sidan lästes i webbläsare och posten bygger på dess ordalydelse.",
+      "resourceId": "se-startstod-vattenbruk",
+      "status": "ADMITTED",
+      "url": "https://jordbruksverket.se/stod/fiske-och-vattenbruk/hallbara-vattenbruk/startstod"
+    },
+    {
+      "checkedOn": "2026-12-26",
+      "id": "se-sakerhetskurs-for-fiskare-kustens-lahde",
+      "kind": "TRAINING",
+      "name": "Säkerhetskurs för fiskare (Kustens)",
+      "reason": "Sidan lästes i webbläsaren.",
+      "resourceId": "se-sakerhetskurs-for-fiskare-kustens",
+      "status": "ADMITTED",
+      "url": "https://kustens.se/kursprogram/sakerhetskurs-for-fiskare/"
+    }
+  ],
   "log": [
     {
       "date": "2026-12-15",
@@ -48,21 +79,21 @@
   "instrumentChecks": [
     {
       "expectedId": "se-expected-1",
-      "status": "NOT_FOUND",
-      "reason": "2026-12-27: sökningar «Örebro län yrkesfiske Hjälmaren Vänern generationsskifte startstöd rådgivning Leader fiske 2026» / «Örebro län utbildning yrkesfiskare vattenbruk fiskodling tillstånd ny ägare länsstyrelsen Örebro». Träffar bl.a. från lansstyrelsen.se, havochvatten.se och arboga.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte byte av ägare eller licensinnehavare. Ingen länsspecifik regel eller blankett för överlåtelse sågs; de nationella reglerna finns i den nationella kartläggningen.",
-      "checkedOn": "2026-12-27"
+      "status": "FOUND",
+      "checkedOn": "2026-12-27",
+      "leadId": "lead-se-andring-av-fiskelicens-ny-agare"
     },
     {
       "expectedId": "se-expected-2",
-      "status": "NOT_FOUND",
-      "reason": "2026-12-27: sökningar «Örebro län yrkesfiske Hjälmaren Vänern generationsskifte startstöd rådgivning Leader fiske 2026» / «Örebro län utbildning yrkesfiskare vattenbruk fiskodling tillstånd ny ägare länsstyrelsen Örebro». Träffar bl.a. från lansstyrelsen.se, havochvatten.se och arboga.se; av dem sågs titlar och adresser. Länsstyrelsens sida om fiskerinäringen lästes: den nämner inte stöd riktat till nya yrkesfiskare. Det enda startstödet där är det nationella för vattenbruk hos Jordbruksverket, som redan finns i den nationella kartläggningen. Inget länseget eller Leader-baserat startstöd för fiske eller vattenbruk sågs.",
-      "checkedOn": "2026-12-27"
+      "status": "FOUND",
+      "checkedOn": "2026-12-27",
+      "leadId": "se-startstod-vattenbruk-kalla"
     },
     {
       "expectedId": "se-expected-3",
-      "status": "NOT_FOUND",
-      "reason": "2026-12-27: sökningar «Örebro län yrkesfiske Hjälmaren Vänern generationsskifte startstöd rådgivning Leader fiske 2026» / «Örebro län utbildning yrkesfiskare vattenbruk fiskodling tillstånd ny ägare länsstyrelsen Örebro». Träffar bl.a. från lansstyrelsen.se, havochvatten.se och arboga.se; av dem sågs titlar och adresser. Länsstyrelsens fiskerinäringssida lästes och anger ingen utbildning i länet. Ingen yrkesutbildning i yrkesfiske eller vattenbruk med plats i länet sågs.",
-      "checkedOn": "2026-12-27"
+      "status": "FOUND",
+      "checkedOn": "2026-12-27",
+      "leadId": "se-sakerhetskurs-for-fiskare-kustens-lahde"
     },
     {
       "expectedId": "se-expected-4",

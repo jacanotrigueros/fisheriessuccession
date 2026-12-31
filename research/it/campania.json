@@ -6,7 +6,7 @@
     "region": "campania"
   },
   "language": "it",
-  "updatedOn": "2026-12-14",
+  "updatedOn": "2026-12-27",
   "context": [
     "La ricerca su Campania non stabilisce ancora quali uffici abbiano competenza nella pesca professionale e nell'acquacoltura.",
     "Il territorio è un riferimento geografico; i diritti di pesca e le concessioni vanno verificati nella fonte originale."
@@ -62,6 +62,42 @@
       "date": "2026-12-14",
       "by": "CLAUDE",
       "summary": "Pagine ricontrollate: ammissioni e scarti registrati con il motivo."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Ricerca su primo peschereccio, subentro e formazione; i corsi Pesca InForma sono segnalati come candidati e non sono stati risposti."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Cercati corsi e consulenza per l’ingresso; nessuna offerta identificata."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "it-aquaculture-succession",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026: «Regione Campania subentro concessione acquacoltura voltura autorizzazione impianto pesca licenza trasferimento». Le procedure di subingresso nei risultati erano di altre regioni; per la Campania solo l'atlante ISPRA e una norma del 2014 non aperta. Nessuna regola campana di subentro in impianti di acquacoltura vista.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-entry-guidance",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026 su corsi per pescatori professionali e nuovi operatori in Campania: nessun corso o servizio di ingresso identificato nei risultati.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-first-vessel",
+      "status": "NOT_FOUND",
+      "reason": "Ricerche del 27 dicembre 2026: «Campania FEAMPA 2021-2027 giovani pescatori primo peschereccio avviso 2026» e «Campania \"giovani pescatori\" FEAMPA avviso Regione Campania primo acquisto imbarcazione graduatoria 2026». Letta la FAQ FEAMPA Campania sull'obiettivo 1.1, che non parla di primo acquisto né di giovani. Gli altri risultati erano bandi di altre regioni. Nessun avviso campano per il primo peschereccio visto.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-vessel-transfer",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026: «Regione Campania subentro concessione acquacoltura voltura autorizzazione impianto pesca licenza trasferimento». I risultati mostravano soprattutto atti dell'Emilia-Romagna e del Friuli-Venezia Giulia, l'atlante ISPRA delle zone per l'acquacoltura in Campania e una norma regionale del 2014 non aperta; nessuna procedura campana di cambio titolare della licenza vista.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

@@ -4,12 +4,17 @@
   "country": "LT",
   "region": "raseiniu-rajonas",
   "officialName": "Raseinių rajono savivaldybė",
-  "published": "2026-12-22",
-  "summary": "Šios teritorijos šaltiniai dar neskaityti (Raseinių rajono savivaldybė). Žiūrėkite Lietuvos šalies informaciją.",
+  "published": "2026-12-27",
+  "summary": "Raseinių rajono savivaldybė: įrašyta Vidurio Lietuvos ŽVVG parama (BIVP-1). Perskaityti kvietimai jau baigti. Galioja ir nacionaliniai bei Europos ištekliai.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Šioje teritorijoje paieška neatlikta.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Perskaityta Vidurio Lietuvos ŽVVG verslo priemonė ir jos kvietimai. Veiklos perėmimo konsultacijų šiai teritorijai nedokumentuota.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://vlzvvg.lt/"
+      }
+    ]
   },
   "metadata": {
     "language": "lt",
@@ -20,10 +25,130 @@
         "tool": "OTHER",
         "model": "Territorial catalogue",
         "promptVersion": "1.0.0"
+      },
+      {
+        "id": "claude-regions-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "2.1.0"
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "generatorId": "claude-regions-2026-12-27",
+      "status": "ACTIVE",
+      "operatorType": "NONPROFIT",
+      "id": "raseiniu-rajonas-vidurio-lietuvos-zvvg-bivp-1",
+      "name": "Vidurio Lietuvos ŽVVG: Žuvininkystės verslo plėtra ir įvairinimas (BIVP-1)",
+      "kind": "FINANCIAL_SUPPORT",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Vidurio Lietuvos žuvininkystės vietos veiklos grupė",
+      "metaDescription": "Raseinių rajono savivaldybė: Vidurio Lietuvos ŽVVG parama (BIVP-1), kvietimas 2025-10-14–2025-11-18, baigtas.",
+      "whatItOffers": "Vidurio Lietuvos ŽVVG priemonė BIVP-1 – žuvininkystės verslo plėtra ir įvairinimas, be kita ko, investicijos į akvakultūrą. Strategija numato iki 100000,00 Eur paramą ir privataus žuvininkystės verslo projektui iki 50 % arba, verslui plėtoti ar pradėti skirtam vietos lygiu inovatyviam projektui, iki 75 % finansavimą. Perskaityti du kvietimai jau baigti. Fizinio asmens projektas laikomas privataus žuvininkystės verslo projektu, kai paraiškos pateikimo dieną arba projekto įgyvendinimo metu jis veikia pagal verslo liudijimą arba individualios veiklos pažymą. Su inovatyvaus projekto veiksmais ir rezultatais visuomenei turi būti suteikta galimybė susipažinti. Iki 50 % finansavimo atveju įsipareigojama po projekto įgyvendinimo gauti grynųjų pajamų. Norėdamas gauti iki 75 % finansavimą, pareiškėjas turi įrodyti projekto inovatyvumą vietos lygiu.",
+      "whoCanUseIt": "Labai mažos, mažos ir vidutinės įmonės, įregistravusios ir vykdančios žuvininkystės veiklą ŽVVG teritorijoje, arba fiziniai asmenys, ne jaunesni nei 18 metų amžiaus. Kvietimų sąlygomis projektu sukuriama viena darbo vieta, o projektas įgyvendinamas ŽVVG teritorijoje. Teritorija apima Jonavos, Kaišiadorių, Kauno, Kėdainių, Raseinių ir Širvintų rajonų savivaldybes.",
+      "howToAccess": "Sekite grupės kvietimų grafiką ir kvietimų puslapius; paraiškos teikiamos per ŽŪMIS.",
+      "accessUrl": "https://vlzvvg.lt/?page_id=495",
+      "instrumentType": "GRANT",
+      "purposes": ["INVESTMENT"],
+      "languages": ["lt"],
+      "calls": [
+        {
+          "id": "2025-1",
+          "name": "Kvietimas Nr. 1 (BIVP-1)",
+          "state": "CLOSED",
+          "opens": "2025-04-04",
+          "closes": "2025-05-08",
+          "sourceUrl": "https://vlzvvg.lt/?page_id=336",
+          "consultedOn": "2026-12-27"
+        },
+        {
+          "id": "2025-4",
+          "name": "Kvietimas Nr. 4 (BIVP-1)",
+          "state": "CLOSED",
+          "opens": "2025-10-14",
+          "closes": "2025-11-18",
+          "sourceUrl": "https://vlzvvg.lt/?page_id=495",
+          "consultedOn": "2026-12-27"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://vlzvvg.lt/?page_id=336",
+          "title": "Kvietimas Nr. 1",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "priemonę „Žuvininkystės verslo plėtra ir įvairinimas“ Nr. BIVP-1",
+            "arba fiziniai asmenys, kurie yra ne jaunesni nei 18 metų amžiaus.",
+            "nuo 2025 m. balandžio 4 d. iki 2025 m. gegužės 8 d"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://vlzvvg.lt/?page_id=495",
+          "title": "Kvietimas Nr. 4",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "priemonę „Žuvininkystės verslo plėtra ir įvairinimas“ Nr. BIVP-1",
+            "arba fiziniai asmenys, kurie yra ne jaunesni nei 18 metų amžiaus.",
+            "nuo 2025 m. spalio 14 d. iki 2025 m. lapkričio 18 d",
+            "viduriozvvg@gmail.com",
+            "+370 640 22485"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://vlzvvg.lt/wp-content/uploads/2024/07/Vidurio-Lietuvos-ZVVG-2023-2029-m.-vietos-pletros-strategija.pdf",
+          "title": "Vidurio Lietuvos ŽVVG 2023–2029 m. vietos plėtros strategija",
+          "consultedOn": "2026-12-27",
+          "quotes": ["Projektu kuriamos darbo vietos", "Iki 100000,00", "iki 50 proc.", "iki 75 proc.", "inovatyvus vietos lygiu"],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://vlzvvg.lt/wp-content/uploads/2025/10/FSA-BIVP-1-4-1.pdf",
+          "title": "Kvietimo Nr. 4 finansavimo sąlygų aprašas",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "juridiniai asmenys: labai mažos, mažos, vidutinės įmonės, įregistravę ir vykdantys žuvininkystės veiklą ŽVVG teritorijoje;",
+            "projektu sukuriama viena darbo vieta;",
+            "projektas įgyvendinamas ŽVVG teritorijoje.",
+            "Fizinių asmenų privataus žuvininkystės verslo pobūdžio vietos projektais laikomi vietos projektai, kurie yra teikiami fizinių asmenų, vietos projekto paraiškos pateikimo dieną arba vietos projekto įgyvendinimo metu veikiančių pagal verslo liudijimą arba individualios veiklos pažymą",
+            "Visuomenei turi būti suteikiama galimybė susipažinti su vietos projekto veiksmais ir rezultatais."
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ],
+      "contactPoints": [
+        {
+          "channel": "EMAIL",
+          "label": "Vidurio Lietuvos žuvininkystės vietos veiklos grupė",
+          "value": "viduriozvvg@gmail.com",
+          "sourceUrl": "https://vlzvvg.lt/?page_id=495"
+        },
+        {
+          "channel": "PHONE",
+          "label": "Vidurio Lietuvos žuvininkystės vietos veiklos grupė",
+          "value": "+370 640 22485",
+          "sourceUrl": "https://vlzvvg.lt/?page_id=495"
+        }
+      ]
+    }
+  ],
   "news": [],
   "limitations": []
 }
