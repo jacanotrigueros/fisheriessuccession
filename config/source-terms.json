@@ -3473,6 +3473,19 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "legifrance.gouv.fr",
+      "ground": "TERMS",
+      "termsUrl": "https://www.legifrance.gouv.fr/contenu/pied-de-page/open-data-et-api",
+      "readOn": "2026-12-31",
+      "quote": "Les données de Légifrance sont mises à disposition pour une réutilisation gratuite",
+      "finding": "Légifrance makes its legal data available for free reuse, and its API under the Licence Ouverte 2.0.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "NOT_PERMITTED"
+      }
     }
   ]
 }

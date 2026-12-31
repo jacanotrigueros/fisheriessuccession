@@ -163,7 +163,7 @@
       "operator": "Regione Emilia-Romagna",
       "operatorType": "PUBLIC",
       "whatItOffers": "La concessione demaniale è il titolo per occupare aree e specchi acquei. L’acquisto dell’impianto non la trasferisce: chi compra opere o impianti non può subentrare senza l’autorizzazione. In caso di morte del concessionario gli eredi subentrano nel godimento della concessione, ma devono chiederne la conferma entro sei mesi, pena la decadenza. Per il subingresso le direttive regionali richiedono una concessione non scaduta, con almeno due anni di durata restante.",
-      "whoCanUseIt": "Chi intende subentrare in una concessione demaniale per la pesca o l’acquacoltura in Emilia-Romagna, e gli eredi del concessionario. Chi subentra per scelta del concessionario presenta le autocertificazioni richieste e si obbliga in solido con lui per gli oneri pregressi.",
+      "whoCanUseIt": "Chi intende subentrare in una concessione demaniale per la pesca o l’acquacoltura in Emilia-Romagna, e gli eredi del concessionario. Chi subentra per scelta del concessionario presenta le autocertificazioni richieste e si obbliga in solido con lui per gli oneri pregressi. Il subingresso parziale è ammesso solo per specchi acquei o loro porzioni affidati a terzi ai sensi dell’art. 18 delle direttive regionali per almeno cinque anni ininterrotti.",
       "howToAccess": "Per la sostituzione volontaria, il concessionario chiede l’autorizzazione alla Regione, rinuncia al godimento e indica il subentrante; chi subentra presenta insieme la domanda con il modello D4 del SID e gli allegati. Gli eredi chiedono la conferma entro sei mesi.",
       "accessUrl": "https://agricoltura.regione.emilia-romagna.it/pesca/acquacoltura/demanio-marittimo",
       "languages": ["it"],
@@ -204,7 +204,9 @@
             "deve presentare domanda di subingresso al Servizio",
             "avvalendosi del modello D4 del SID",
             "dichiarazione con la quale il subentrante si obbliga solidalmente con il precedente concessionario per gli oneri pregressi eventualmente maturati",
-            "Ai fini del subingresso la concessione non deve essere scaduta e la durata restante della concessione deve essere almeno di due anni."
+            "Ai fini del subingresso la concessione non deve essere scaduta e la durata restante della concessione deve essere almeno di due anni.",
+            "che abbia avuto luogo per un periodo ininterrotto di almeno 5 anni.",
+            "affidamento a terzi ai sensi dell’art. 18 delle"
           ],
           "verification": {
             "checkedOn": "2026-12-27",

@@ -4,7 +4,7 @@
   "country": "FR",
   "region": "martinique",
   "officialName": "Martinique",
-  "published": "2026-12-27",
+  "published": "2026-12-31",
   "summary": "Cette édition documente la demande de concession en aquaculture marine en Martinique.",
   "coverage": {
     "status": "PARTIAL",
@@ -50,7 +50,7 @@
       "operator": "Direction de la Mer de la Martinique",
       "operatorType": "PUBLIC",
       "whatItOffers": "Une présentation de la Direction de la Mer décrit la concession aquacole sur le domaine public maritime : dépôt de la demande, enquêtes, avis de la commission des cultures marines et décision du préfet. La concession est accordée à titre personnel, pour 35 ans au plus : elle ne passe pas à un repreneur avec l’exploitation. La partie sur les aides renvoie à un ancien programme européen (FEAMP) et ne signale aucune aide ouverte aujourd’hui.",
-      "whoCanUseIt": "Personnes physiques ou morales qui demandent une concession en Martinique. La présentation de la Direction de la Mer cite la nationalité française ou d’un pays de l’Union européenne, une formation (bac « cultures marines » ou équivalent, avec des dérogations possibles) et les cultures marines comme activité principale, soit plus de 50 % des revenus et du temps de travail. Elle ne détaille pas les conditions propres aux sociétés : les demander à la Direction de la Mer avant une reprise.",
+      "whoCanUseIt": "Pour les personnes physiques, le code admet les ressortissants français, de l’Union européenne ou de l’Espace économique européen, ainsi que les autres ressortissants disposant d’un titre de séjour autorisant à travailler en France pendant au moins cinq ans à compter de l’installation. Des conditions de capacité professionnelle s’appliquent, avec des dérogations possibles. En cas d’association avec une activité de pêche, les cultures marines doivent représenter au moins 50 % des revenus professionnels et du temps de travail, sauf exceptions prévues par le code pour l’outre-mer, notamment pendant les quatre premières années d’installation. Pour une personne morale de droit privé, la majorité du capital doit être détenue par des personnes physiques remplissant les conditions de capacité professionnelle et au moins la moitié des dirigeants doivent les remplir et assurer tout ou partie de la conduite effective de l’exploitation. En pisciculture marine exercée à titre principal, seules les personnes assurant la conduite effective de l’exploitation doivent remplir ces conditions de capacité.",
       "howToAccess": "Déposer une demande de concession auprès de la Direction de la Mer et lui demander les règles en vigueur avant toute reprise.",
       "accessUrl": "https://www.dm.martinique.developpement-durable.gouv.fr/IMG/pdf/installation_en_aquaculture_-_direction_de_la_mer.pdf",
       "languages": ["fr"],
@@ -75,6 +75,35 @@
           ],
           "verification": {
             "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006071367/LEGISCTA000029978311/",
+          "title": "Code rural et de la pêche maritime, articles R923-14 à R923-22 – Légifrance",
+          "consultedOn": "2026-12-31",
+          "quotes": [
+            "ou, pour les ressortissants d'autres pays, justifier d'un titre de séjour les autorisant à travailler sur le territoire français pendant une période minimum de cinq ans à compter de la date d'installation.",
+            "Une personne morale de droit privé ne peut demander l'octroi d'une concession que si la majorité de son capital social est détenue par des personnes physiques satisfaisant aux conditions de capacité professionnelle",
+            "Ces derniers doivent assurer en tout ou partie la conduite effective de l'exploitation.",
+            "seuls doivent satisfaire aux conditions de capacité professionnelle mentionnée à l'article R. 923-15 la ou les personnes qui assurent la conduite effective de l'exploitation."
+          ],
+          "verification": {
+            "checkedOn": "2026-12-31",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006071367/LEGISCTA000029978628/",
+          "title": "Code rural et de la pêche maritime, article R951-13 – Légifrance",
+          "consultedOn": "2026-12-31",
+          "quotes": [
+            "Article R951-13",
+            "au moins 50 % de leurs revenus professionnels et qui occupe au moins 50 % de leur temps de travail.",
+            "n'est pas applicable pendant les quatre premières années d'installation"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-31",
             "method": "BROWSER"
           }
         }

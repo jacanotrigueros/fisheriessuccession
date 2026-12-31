@@ -117,7 +117,7 @@
       "metaTitle": "Nouvelle-Aquitaine : aide au premier navire de pêche",
       "metaDescription": "Aide FEAMPA en Nouvelle-Aquitaine pour un premier navire de pêche : conditions, taux de 40 % et dépôt jusqu’au 31/12/2027.",
       "whatItOffers": "Aide à la première acquisition d’un navire de pêche professionnelle, maritime ou en eau douce, en totalité ou pour au moins 33 %. Taux d’aide de 40 %. L’aide publique est d’au moins 5 000 € et plafonnée à 160 000 € pour un navire de 3 à 15 ans, ou à 120 000 € pour un navire de plus de 15 ans et jusqu’à 30 ans. Le montage de dossier est éligible dans la limite de 1 500 € HT de dépenses.",
-      "whoCanUseIt": "Personne physique de 40 ans ou moins à la date de la demande, ayant travaillé au moins cinq ans comme pêcheur ou ayant acquis une qualification adéquate ; plusieurs personnes remplissant chacune ces conditions ; ou entité juridique détenue intégralement par de telles personnes. En cas de propriété partielle, au moins 33 % du navire ou des parts, avec des droits de contrôle sur le navire.",
+      "whoCanUseIt": "Personne physique de 40 ans ou moins à la date de la demande, ayant travaillé au moins cinq ans comme pêcheur ou ayant acquis une qualification adéquate ; plusieurs personnes remplissant chacune ces conditions ; ou entité juridique détenue intégralement par de telles personnes. En cas de propriété partielle, au moins 33 % du navire ou des parts, avec des droits de contrôle sur le navire. Le bénéficiaire ne doit pas avoir commis d’infraction au sens de l’article 11 du règlement FEAMPA.",
       "howToAccess": "Les dossiers sont traités au fil de l’eau ; la fin de dépôt indiquée est le 31 décembre 2027. Une opération matériellement achevée ou totalement mise en œuvre avant le dépôt de la demande est inéligible.",
       "accessUrl": "https://www.europe-en-nouvelle-aquitaine.eu/sites/default/files/2025-08/OS1.1.2_NAQ_2025_08_01.pdf",
       "instrumentType": "GRANT",
@@ -141,7 +141,7 @@
           "sourceUrl": "https://www.europe-en-nouvelle-aquitaine.eu/sites/default/files/2025-08/OS1.1.2_NAQ_2025_08_01.pdf"
         }
       ],
-      "notes": "Le navire doit être équipé pour la pêche et mesurer au plus 24 mètres. En pêche maritime : segment de flotte en équilibre, et inscription au fichier de la flotte de l’Union depuis au moins 3 années civiles (petite pêche côtière) ou 5 années civiles (autre navire), et au plus 30 années civiles. En eau douce : entrée en service depuis au moins 3 et au plus 30 années civiles. Le navire aidé ne peut pas être transféré ni changer de pavillon hors de l’Union pendant au moins 5 ans après le paiement final. Version de la fiche : 1er août 2025.",
+      "notes": "Le navire doit être équipé pour la pêche et mesurer au plus 24 mètres. En pêche maritime : segment de flotte en équilibre, et inscription au fichier de la flotte de l’Union depuis au moins 3 années civiles (petite pêche côtière) ou 5 années civiles (autre navire), et au plus 30 années civiles. En eau douce : entrée en service depuis au moins 3 et au plus 30 années civiles. Le navire aidé ne peut pas être transféré ni changer de pavillon hors de l’Union pendant au moins 5 ans après le paiement final. Version de la fiche : 1er août 2025. L’aide ne peut être accordée plus d’une fois pour le même objet au cours de la période de programmation.",
       "sources": [
         {
           "url": "https://www.europe-en-nouvelle-aquitaine.eu/sites/default/files/2025-08/OS1.1.2_NAQ_2025_08_01.pdf",
@@ -159,7 +159,9 @@
             "Plancher : 5 000€",
             "le montage de dossiers (plafond de dépenses de 1 500€HT)",
             "Fin de dépôt des dossiers : 31 décembre 2027",
-            "Toute opération matériellement achevée ou totalement mise en œuvre avant le dépôt de la demande"
+            "Toute opération matériellement achevée ou totalement mise en œuvre avant le dépôt de la demande",
+            "Le bénéficiaire ne doit pas avoir commis d’infraction(s) au sens de l’article 11 du règlement FEAMPA.",
+            "L’aide n’est pas octroyée plus d’une fois pour le même objet au cours de la période de programmation."
           ],
           "verification": {
             "checkedOn": "2026-12-28",
