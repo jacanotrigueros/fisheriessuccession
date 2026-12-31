@@ -6,7 +6,7 @@
     "region": "pohjois-karjala"
   },
   "language": "fi",
-  "updatedOn": "2026-12-27",
+  "updatedOn": "2026-12-31",
   "context": ["Alue on maantieteellinen hakuyksikkö. Viranomaisen toimivalta ja ammatillinen käyttö on tarkistettava lähteistä."],
   "portals": [],
   "openData": [],
@@ -81,6 +81,17 @@
       "resourceId": "fi-alueellinen-kaupallisen-kalastuksen-lupa",
       "status": "ADMITTED",
       "url": "https://www.suomi.fi/palvelut/alueellinen-lupa-kaupallisen-kalastuksen-harjoittamiseen-elinvoimakeskus/5d69a9bd-ddd4-4c8f-8f83-000deb172b6b"
+    },
+    {
+      "id": "lead-fi-pohjois-karjala-mestari-kisalli",
+      "name": "Mestari-kisälli 2025–2027 (Pohjois-Karjala)",
+      "url": "https://maaseutuverkosto.fi/projects/ita-suomen-mestari-kisalli-2025-2027/",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "resourceId": "fi-pohjois-karjala-mestari-kisalli",
+      "reason": "Hankesivu ja hakuilmoitus luettu selaimella; sivustoilla on vain yleinen tekijänoikeusmerkintä.",
+      "foundBy": "fi-pohjois-karjala-vessel",
+      "checkedOn": "2026-12-31"
     }
   ],
   "log": [
@@ -98,6 +109,11 @@
       "date": "2026-12-27",
       "by": "CLAUDE (Claude Code)",
       "summary": "Pohjois-Karjala: maakuntakohtaiset haut tehtiin 27.12.2026; odotettujen välineiden tulokset kirjattiin."
+    },
+    {
+      "date": "2026-12-31",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Lisätty Itä-Suomen mestari–kisälli-hanke."
     }
   ],
   "instrumentChecks": [

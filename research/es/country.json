@@ -5,7 +5,7 @@
     "country": "ES"
   },
   "language": "es",
-  "updatedOn": "2026-12-23",
+  "updatedOn": "2026-12-31",
   "context": [
     "Los títulos profesionales para trabajar a bordo los regula el Estado; los trámites sobre el barco y su permiso de explotación y las ayudas a la primera compra son autonómicos.",
     "La propiedad del barco, el permiso de explotación, el traslado de un permiso a otro barco, los derechos de flota y las ayudas con plazo son cosas distintas: nunca se supone que la transmisión de una arrastre a las demás.",
@@ -386,6 +386,17 @@
       "reason": "Norma leída en el texto consolidado del BOE, cuyas condiciones permiten citar y enlazar. El 23 de diciembre se releyeron los artículos 32 y 33: hay asignaciones por barco y por grupos de barcos.",
       "foundBy": "es-titulos-pesca",
       "checkedOn": "2026-12-23"
+    },
+    {
+      "id": "lead-es-formacion-maritima-ism",
+      "name": "Cursos de formación marítima del Instituto Social de la Marina",
+      "url": "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/TrabajadoresMar/29482/2427/50361/50362",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "resourceId": "es-formacion-maritima-ism",
+      "reason": "Páginas de la Seguridad Social leídas en navegador; su aviso legal permite reutilizar la información citando la fuente.",
+      "foundBy": "es-titulos-pesca",
+      "checkedOn": "2026-12-31"
     }
   ],
   "log": [
@@ -418,6 +429,11 @@
       "date": "2026-12-15",
       "by": "CLAUDE (Claude Code)",
       "summary": "Admitidos el cambio de propietario y el cambio de armador de un barco, leídos en navegador; corregido el número de comunidades con fichas."
+    },
+    {
+      "date": "2026-12-31",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Admitida la formación marítima del Instituto Social de la Marina, con la ficha del curso de marinero pescador."
     }
   ]
 }

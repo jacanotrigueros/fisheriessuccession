@@ -3,7 +3,7 @@
   "schemaVersion": "1.0.0",
   "country": "ES",
   "officialName": "España",
-  "published": "2026-12-29",
+  "published": "2026-12-31",
   "summary": "Recursos sobre cómo hacerse cargo de un barco de pesca o una explotación de acuicultura en España, cambiar su titularidad, consultar las cuotas de pesca y encontrar ayudas, permisos y formación.",
   "coverage": {
     "status": "PARTIAL",
@@ -114,6 +114,13 @@
         "model": "claude-sonnet-5-6",
         "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-2026-12-31",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-31",
+        "promptVersion": "2.1.0"
       }
     ]
   },
@@ -149,6 +156,122 @@
       "notes": "Se leyó el texto consolidado del BOE, que es informativo.",
       "metaTitle": "Títulos para trabajar en la pesca profesional en España",
       "metaDescription": "Qué títulos hacen falta para trabajar en un barco de pesca español: marinero pescador, patrón, capitán de pesca o mecánico."
+    },
+    {
+      "id": "es-formacion-maritima-ism",
+      "generatorId": "claude-2026-12-31",
+      "name": "Cursos de formación marítima del Instituto Social de la Marina",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Instituto Social de la Marina",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Cursos de formación profesional marítima y sanitaria, gratuitos para sus beneficiarios, según un plan anual. Son presenciales, salvo la formación sanitaria específica inicial y avanzada, que también se imparte en modalidad semipresencial, con una fase en línea y prácticas presenciales. Quien supera un curso recibe el diploma que lo acredita. La ficha del curso de marinero pescador (C10) indica 25 horas lectivas. Las horas y las plazas del plan de 2027 son orientativas. Si el centro está en una localidad distinta de la de tu residencia y terminas el curso, o no puedes empezarlo o acabarlo por causa justificada, el ISM asume transporte y manutención desde 30 km, y además alojamiento desde 50 km. El transporte debe ser colectivo y en clase turista (se admiten otros gastos justificados si te convocan con cinco días o menos). La orden establece topes de 300 euros dentro de la península, incluida Ceuta a estos efectos, 375 desde o hacia Melilla o Baleares y 480 desde o hacia Canarias. Fija una manutención de 14,10 euros por día completo, o 28,21 si tienes derecho a alojamiento, y un alojamiento de hasta 48,92 euros por día, con factura que acredite el uso individual de la habitación. El último día corresponden 14,10 euros de manutención si el curso termina después de las 14:00, o 28,21 si tienes derecho a alojamiento y justificas que no puedes regresar ese día. Si tienes derecho a alojamiento y te ves obligado a pernoctar la víspera del curso, te corresponden 14,10 euros de manutención por ese día. El alojamiento del último día solo se reembolsa de forma excepcional, con autorización de la dirección provincial y acreditando que no puedes regresar ese día. Los importes se actualizan según la variación del IPREM. No se reembolsan los servicios que presta directamente el ISM. El reembolso se pide en los 15 días siguientes al final del curso, con los justificantes correspondientes.",
+      "whoCanUseIt": "Trabajadores españoles o nacionales de la Unión Europea o del Espacio Económico Europeo que residan en España, y extranjeros con permiso de trabajo y residencia en vigor, afiliados y en alta o situación asimilada en el Régimen Especial del Mar al presentar la solicitud. También quienes, sin pertenecer al grupo anterior, sean entonces demandantes de una ocupación del sector marítimo pesquero. Cada curso tiene requisitos propios. Para el de marinero pescador, al solicitarlo hace falta una declaración responsable de no padecer una enfermedad que impida la formación, un certificado médico que lo acredite o el certificado de aptitud para el embarque; cuando haya preselección y mientras dure el curso se exige alguno de los dos certificados en vigor. Para acceder gratis a un curso obligatorio hay que acreditar que no se tiene en vigor el título o certificado que habilita, o que caduca dentro de los siete meses siguientes a la solicitud. Para un curso no obligatorio, no haberlo realizado antes.",
+      "howToAccess": "Se solicita cada curso concreto, con fechas y lugar fijados previamente por el ISM, con el modelo oficial, en una dirección provincial o local del Instituto Social de la Marina, en la Sede Electrónica de la Seguridad Social o en los lugares del artículo 16.4 de la Ley 39/2015. Puedes mantener activas hasta cinco solicitudes. Si no te seleccionan, la solicitud decae y puedes presentar otra para una nueva edición. La dirección provincial que corresponde a tu domicilio resuelve y notifica en un máximo de tres meses; si no lo hace, la solicitud se entiende estimada, lo que no asegura plaza. Las plazas se asignan por este orden: quienes están en alta o situación asimilada en el Régimen Especial del Mar; quienes pertenecen al ámbito de la dirección provincial que organiza el curso; en cursos cuyo certificado caduca, quienes lo solicitan al menos seis meses antes de la caducidad; y quienes presentan un certificado de empresa que se compromete a mantenerles o darles acceso a un puesto que implique el alta en el Régimen Especial del Mar y exija obtener antes el diploma o certificado. Dentro de cada grupo, y para el resto, cuenta la antigüedad de la solicitud.",
+      "accessUrl": "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/TrabajadoresMar/29482/2427/50361/50362",
+      "sources": [
+        {
+          "url": "https://campusism.seg-social.es/course/view.php?id=5",
+          "title": "Preguntas sobre la formación que imparte el Instituto Social de la Marina",
+          "consultedOn": "2026-12-31",
+          "quotes": [
+            "El Instituto Social de la Marina impartirá los cursos de formación con carácter gratuito para sus beneficiarios",
+            "Los cursos de formación profesional marítima y sanitaria que imparte el ISM son presenciales.",
+            "también se imparten en modalidad semipresencial",
+            "en el plazo de 15 días naturales, contados a partir del siguiente al de la finalización académica del curso"
+          ]
+        },
+        {
+          "url": "https://www.seg-social.es/descarga/es/20260326_Guia_Formacion",
+          "title": "Guía de formación del Instituto Social de la Marina",
+          "consultedOn": "2026-12-31",
+          "quotes": [
+            "con fechas y lugar de celebración fijados previamente por el ISM",
+            "máximo de CINCO SOLICITUDES",
+            "30 KM o más",
+            "50 KM o más",
+            "habitación es de uso individual"
+          ]
+        },
+        {
+          "url": "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/TrabajadoresMar/29482/2427/50361/50362",
+          "title": "Seguridad Social: información general del Plan de Formación del ISM",
+          "consultedOn": "2026-12-31",
+          "quotes": [
+            "que estén afiliados y en situación de alta o asimilada al alta, incluidos los trabajadores fijos discontinuos, en el Régimen Especial de la Seguridad Social de los Trabajadores del Mar",
+            "que en el momento de presentar la solicitud sean demandantes de una ocupación del sector marítimo pesquero.",
+            "Modificación del Plan de Formación 2027",
+            "consignados para cada uno de los cursos incluidos en el Plan de Formación 2027 son orientativos"
+          ]
+        },
+        {
+          "url": "https://www.seg-social.es/descarga/es/20241004-C10",
+          "title": "Ficha del curso Marinero Pescador (C10)",
+          "consultedOn": "2026-12-31",
+          "quotes": [
+            "MARINERO PESCADOR (C10)",
+            "25 horas lectivas.",
+            "Declaración responsable de no padecer enfermedad física o psíquica que le impida desarrollar la formación solicitada",
+            "En el momento de ser preseleccionado/a para la realización del curso, si fuera el caso, y durante toda la realización del mismo",
+            "Certificado médico de aptitud para el embarque marítimo en vigor."
+          ]
+        },
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-7512",
+          "title": "BOE: Real Decreto 292/2018, formación profesional marítima y sanitaria del ISM",
+          "consultedOn": "2026-12-31",
+          "quotes": [
+            "Podrán ser beneficiarios de la formación impartida por el ISM los trabajadores de nacionalidad española o nacionales de un estado miembro de la Unión Europea o del Espacio Económico Europeo que residan en España y los extranjeros que cuenten con permiso de trabajo y residencia en vigor",
+            "En cualesquiera de los lugares previstos en el artículo 16.4 de la Ley 39/2015",
+            "tendrá que acreditar que carece de un certificado o título en vigor que le habilite para el desempeño del citado puesto o actividad",
+            "siempre que la fecha de vencimiento del mismo se encuentre dentro de los siete meses siguientes a la fecha de solicitud",
+            "será necesario que no haya realizado dichos cursos con anterioridad",
+            "Última actualización publicada el 10/07/2024",
+            "los alumnos que hayan superado un curso recibirán el diploma que lo acredita",
+            "que corresponda al domicilio de residencia del solicitante",
+            "en un plazo máximo de tres meses a contar desde la fecha de registro de la solicitud",
+            "la solicitud decaerá y el interesado podrá presentar",
+            "supondrá la estimación de la solicitud por silencio administrativo positivo",
+            "Beneficiarios en alta, o en situación asimilada, en el Régimen Especial de la Seguridad Social de los Trabajadores del Mar.",
+            "Beneficiarios que pertenezcan al ámbito competencial en materia de formación marítima y sanitaria de la dirección provincial que organiza el curso.",
+            "con una antelación mínima de seis meses sobre la fecha de caducidad del certificado",
+            "Beneficiarios que presenten un certificado de empresa",
+            "que dé lugar a su alta en el Régimen Especial de la Seguridad Social de los Trabajadores del Mar",
+            "siempre que la localidad de residencia del alumno sea distinta a la localidad en la que se ubique el centro de formación",
+            "igual o superior a 30 kilómetros",
+            "igual o superior a 50 kilómetros",
+            "en un plazo igual o inferior a cinco días sobre la fecha de inicio",
+            "en el plazo de quince días contados a partir del siguiente al de la finalización académica del curso"
+          ]
+        },
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-9031",
+          "title": "BOE: Orden TMS/693/2018, gastos de los alumnos de la formación del ISM",
+          "consultedOn": "2026-12-31",
+          "quotes": [
+            "en transporte colectivo y en clase turista",
+            "300,00 euros (trescientos euros) si el desplazamiento tiene lugar dentro de la península",
+            "375,00 euros (trescientos setenta y cinco euros)",
+            "480,00 euros (cuatrocientos ochenta euros)",
+            "14,10 euros por cada día completo de asistencia al curso",
+            "28,21 euros por cada día completo de asistencia al curso",
+            "hasta un límite máximo de 48,92 euros por día",
+            "después de las 14:00 horas",
+            "la imposibilidad de efectuar el viaje de vuelta a su domicilio el día de finalización del curso",
+            "se actualizarán anualmente",
+            "incluyéndose Ceuta a estos efectos",
+            "Indicador Público de Renta de Efectos Múltiples (IPREM)",
+            "se vean obligados a pernoctar el día anterior al inicio del curso",
+            "siempre que lo autorice la dirección provincial del Instituto Social de la Marina"
+          ]
+        }
+      ],
+      "notes": "La página de preguntas frecuentes del ISM todavía habla de una validez de las solicitudes que no figura en la guía vigente; esta ficha sigue la guía de formación del ISM y el texto consolidado del real decreto. Las páginas del ISM consultadas no indican fecha de última actualización. La existencia del plan no indica que haya un curso con plazas en una fecha concreta.",
+      "metaTitle": "Formación marítima del ISM en España: cómo solicitarla",
+      "metaDescription": "Cursos presenciales del Instituto Social de la Marina para trabajadores del mar: quién puede apuntarse y cómo se solicita."
     },
     {
       "id": "es-licencia-comunitaria-pesca",
