@@ -4,7 +4,7 @@
   "country": "ES",
   "region": "pais-vasco",
   "officialName": "País Vasco",
-  "published": "2026-12-27",
+  "published": "2026-12-31",
   "summary": "El Gobierno Vasco tiene una ayuda a jóvenes pescadores y pescadoras para la primera adquisición de un buque y otra para la formación a bordo, que piden los armadores; las dos convocatorias de 2026 están cerradas. También se aplican los recursos estatales y europeos de esta página.",
   "coverage": {
     "status": "PARTIAL",
@@ -61,7 +61,7 @@
       "operatorType": "PUBLIC",
       "metaTitle": "Euskadi: ayuda para el primer buque de pesca",
       "metaDescription": "Ayuda del Gobierno Vasco a jóvenes para la primera adquisición de un buque de pesca. El plazo de 2026 terminó el 2 de noviembre.",
-      "whatItOffers": "Ayuda para la primera adquisición de un buque de pesca, total o parcial, con una ayuda pública del 40 % según las bases de 2026. El plazo de la convocatoria de 2026 está cerrado: la página de la ayuda lo da por terminado el 2 de noviembre de 2026.",
+      "whatItOffers": "Ayuda para la primera adquisición de un buque de pesca, total o parcial, con una ayuda pública del 40 % según las bases de 2026. El plazo de la convocatoria de 2026 está cerrado: la página de la ayuda lo daba por terminado el 2 de noviembre de 2026 y el 31 de diciembre la marcaba como histórica.",
       "whoCanUseIt": "Personas de no más de 40 años que hayan trabajado al menos cinco años como pescadoras o tengan una cualificación adecuada. En la compra parcial hace falta al menos el 33 % del buque o de sus acciones. El buque no puede superar los 24 metros de eslora total.",
       "accessUrl": "https://www.euskadi.eus/ayuda_subvencion/fempa-jovenes-pescadores-y-pescadoras-2026/web01-tramite/es/",
       "instrumentType": "GRANT",
@@ -91,12 +91,12 @@
         }
       ],
       "lastEvidenceDate": "2026-06-11",
-      "notes": "Fuente: Gobierno Vasco, euskadi.eus. La convocatoria se aprobó por Orden de 26 de mayo de 2026. La orden fijaba el final del plazo en el 31 de octubre, que fue sábado; la página de la ayuda indica el 2 de noviembre.",
+      "notes": "Fuente: Gobierno Vasco, euskadi.eus. La convocatoria se aprobó por Orden de 26 de mayo de 2026. La orden fijaba el final del plazo en el 31 de octubre, que fue sábado; la página de la ayuda indicaba el 2 de noviembre.",
       "sources": [
         {
           "url": "https://www.euskadi.eus/ayuda_subvencion/fempa-jovenes-pescadores-y-pescadoras-2026/web01-tramite/es/",
           "title": "Ayuda inicial a jóvenes pescadores y pescadoras 2026 - Gobierno Vasco",
-          "consultedOn": "2026-12-23",
+          "consultedOn": "2026-12-31",
           "quotes": [
             "Se prevén ayudas para la primera adquisición de un buque de pesca, o a la adquisición parcial, como excepción a lo dispuesto en el artículo 13.c), del Reglamento FEMPA.",
             "No tener más de 40 años en la fecha de presentación de la solicitud de ayuda.",
@@ -104,10 +104,10 @@
             "al menos el 33 % del buque o de las acciones del buque.",
             "No debe tener más de 24 metros de eslora total.",
             "ORDEN de 26 de mayo de 2026, de la consejera de Alimentación, Desarrollo Rural, Agricultura y Pesca",
-            "Cerrado el plazo de presentación de solicitudes (11/03/2026-02/11/2026)"
+            "Histórico (31/12/2026)"
           ],
           "verification": {
-            "checkedOn": "2026-12-23",
+            "checkedOn": "2026-12-31",
             "method": "BROWSER"
           }
         },
@@ -153,7 +153,7 @@
           "closes": "2026-11-02",
           "sourceUrl": "https://www.euskadi.eus/ayuda_subvencion/fempa-formacion-en-el-sector-pesquero-2026/web01-tramite/es/",
           "consultedOn": "2026-12-26",
-          "terms": "Las bases fijaban el final del plazo en el 31 de octubre de 2026, que fue sábado; la página de la ayuda indica el 2 de noviembre.",
+          "terms": "Las bases fijaban el final del plazo en el 31 de octubre de 2026, que fue sábado; la página de la ayuda indicaba el 2 de noviembre.",
           "termsSources": ["https://www.euskadi.eus/bopv2/datos/2026/06/2602555a.shtml"]
         }
       ],
@@ -161,9 +161,9 @@
         {
           "url": "https://www.euskadi.eus/ayuda_subvencion/fempa-formacion-en-el-sector-pesquero-2026/web01-tramite/es/",
           "title": "Ayudas a la formación en el sector pesquero 2026 - Gobierno Vasco",
-          "consultedOn": "2026-12-27",
+          "consultedOn": "2026-12-31",
           "quotes": [
-            "Cerrado el plazo de presentación de solicitudes (12/03/2026-02/11/2026)",
+            "Histórico (31/12/2026)",
             "las personas armadoras de buques pesqueros de lista tercera que se encuentren embarcadas y sean pescadores o pescadoras profesionales",
             "siempre que no hayan recibido una ayuda superior a 40.000 euros",
             "para cubrir el Salario mínimo interprofesional de la persona trabajadora en prácticas y los gastos de Seguridad Social.",
@@ -174,7 +174,11 @@
             "en el plazo máximo de seis meses desde la presentación completa",
             "las personas interesadas podrán entender desestimadas sus solicitudes",
             "Ayudas a la formación en el sector pesquero 2026 [FEMPA 2026]"
-          ]
+          ],
+          "verification": {
+            "checkedOn": "2026-12-31",
+            "method": "BROWSER"
+          }
         },
         {
           "url": "https://www.euskadi.eus/bopv2/datos/2026/06/2602555a.shtml",

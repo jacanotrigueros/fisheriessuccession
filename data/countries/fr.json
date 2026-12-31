@@ -55,6 +55,13 @@
         "model": "claude-sonnet-5-6",
         "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-lpm-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "Claude Sonnet 5.6",
+        "processedAt": "2026-12-27",
+        "promptVersion": "2.1.0"
       }
     ]
   },
@@ -186,6 +193,55 @@
           "title": "Demande de transfert d'éligibilité d'une autorisation de pêche, Service Public Entreprendre",
           "consultedOn": "2026-12-27",
           "quotes": ["Demande de transfert d'éligibilité d'une autorisation de pêche", "Cerfa 14853*03", "Vérifié le 25 octobre 2017"]
+        }
+      ]
+    },
+    {
+      "id": "fr-lycees-professionnels-maritimes",
+      "generatorId": "claude-lpm-2026-12-27",
+      "name": "Lycées professionnels maritimes et formations maritimes agréées",
+      "metaTitle": "Se former à la mer : les lycées maritimes",
+      "metaDescription": "Les 12 lycées professionnels maritimes et les formations maritimes agréées, dont outre-mer, à la rentrée 2026.",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministère chargé de la Mer et de la Pêche",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Les 12 lycées professionnels maritimes proposent des formations du CAP au BTS maritime : Boulogne/Le Portel, Fécamp, Cherbourg, Saint-Malo, Paimpol, Le Guilvinec, Étel, Nantes, La Rochelle, Ciboure, Sète et Bastia. D'autres établissements agréés, notamment outre-mer, assurent des formations maritimes initiales. Il s'agit de formations aux métiers maritimes en général, pas d'un accompagnement à la reprise d'un navire ou d'une entreprise.",
+      "whoCanUseIt": "Élèves et étudiants qui préparent un diplôme maritime. Le document lu ne fixe pas les conditions d'admission.",
+      "howToAccess": "Choisissez un établissement et vérifiez auprès de lui les diplômes ouverts, les conditions et les dates d'inscription.",
+      "accessUrl": "https://www.ecologie.gouv.fr/sites/default/files/documents/01092026_DP.Rentree_classe_maritimes_2026.pdf",
+      "languages": ["fr"],
+      "sources": [
+        {
+          "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/01092026_DP.Rentree_classe_maritimes_2026.pdf",
+          "title": "Les formations maritimes font leur rentrée, septembre 2026",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "Répartis sur les grandes façades maritimes françaises, les 12 lycées professionnels maritimes (LPM)",
+            "proposent des formations du CAP au BTS maritime",
+            "Cherbourg - Daniel Rigolet",
+            "Fécamp - Anita Conti",
+            "Boulogne/Le Portel",
+            "Saint-Malo - Florence Arthaud",
+            "Paimpol - Pierre Loti",
+            "Le Guilvinec",
+            "Étel - Jacques de Thézac",
+            "Nantes - Jacques Cassard",
+            "La Rochelle - LREMA",
+            "Sète - Paul Bousquet",
+            "Bastia - Jacques Faggianelli",
+            "des établissements (par exemple dans des lycées publics ou privés, en outre-mer notamment) sont agréés pour assurer des formations professionnelles maritimes initiales.",
+            "présents notamment en Guadeloupe, Martinique, Guyane, à La Réunion, à Mayotte",
+            "depuis la rentrée scolaire 2024, un CAP maritime à Matiti, en Guyane",
+            "un baccalauréat professionnel polyvalent en Polynésie française et en Guadeloupe."
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
         }
       ]
     }

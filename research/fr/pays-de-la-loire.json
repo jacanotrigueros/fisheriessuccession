@@ -6,7 +6,7 @@
     "region": "pays-de-la-loire"
   },
   "language": "fr",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": [
     "La recherche dans la région Pays de la Loire ne prouve pas encore l'existence d'un service régional de transmission d'activité."
   ],
@@ -48,6 +48,49 @@
       "status": "TO_CHECK",
       "reason": "Piste départementale; ouverture directe échouée (502). Vérifier exclusivement la procédure de pêche professionnelle et les droits du site.",
       "foundBy": "fr-pays-de-la-loire-capture"
+    },
+    {
+      "id": "fr-pays-de-la-loire-formation-maritime",
+      "name": "Formations maritimes (rentrée 2026)",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/01092026_DP.Rentree_classe_maritimes_2026.pdf",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Le document du ministère lu au navigateur situe un lycée professionnel maritime à Nantes.",
+      "foundBy": "fr-pays-de-la-loire-entry",
+      "checkedOn": "2026-12-27",
+      "resourceId": "fr-lycees-professionnels-maritimes"
+    },
+    {
+      "id": "fr-lead-pays-de-la-loire-loire-atlantique-schema-cultures-marines",
+      "name": "Loire-Atlantique : reprise et attribution des concessions de cultures marines",
+      "url": "https://www.loire-atlantique.gouv.fr/contenu/telechargement/46357/304240/file/Sch%C3%A9ma+des+structures+et+ses+annexes.pdf",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Page ou document officiel lu dans un navigateur.",
+      "foundBy": "fr-pays-de-la-loire-capture",
+      "checkedOn": "2026-12-27",
+      "resourceId": "pays-de-la-loire-loire-atlantique-schema-cultures-marines"
+    },
+    {
+      "id": "fr-pays-de-la-loire-transfert-aep",
+      "name": "Demande de transfert d'éligibilité d'une autorisation de pêche (Cerfa 14853)",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/R49075",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Fiche nationale : démarche de transfert d’éligibilité applicable aux navires de la région.",
+      "foundBy": "fr-pays-de-la-loire-capture",
+      "checkedOn": "2026-12-27",
+      "resourceId": "fr-demande-transfert-eligibilite-aep"
+    },
+    {
+      "id": "fr-pdl-domo-feampa",
+      "name": "Document de mise en œuvre du FEAMPA en Pays de la Loire (OS 1.1)",
+      "url": "https://www.paysdelaloire.fr/sites/default/files/2023-09/DOMO%20FEAMPA%20vdef_0.pdf",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Les mentions légales de la Région interdisent la reproduction sans autorisation.",
+      "foundBy": "fr-pays-de-la-loire-entry",
+      "checkedOn": "2026-12-27"
     }
   ],
   "log": [
@@ -65,6 +108,53 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "Aucun des dossiers vérifiés pour cette édition n’a donné lieu à une fiche propre à cette région."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Formation : répondu avec les établissements de formation maritime cités par le ministère pour la rentrée 2026."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Autorisation et reprise en cultures marines : source départementale ou régionale lue et fiche ajoutée."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Transmission de droits de pêche : la fiche nationale sur le transfert d’éligibilité à une autorisation de pêche répond à ce point ; aucune règle propre à la région n’est affirmée."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Document régional et mentions légales lus ; non publiable. Une version plus récente n’a pas pu être ouverte."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "fr-instrument-1",
+      "status": "NOT_PUBLISHABLE",
+      "leadId": "fr-pdl-domo-feampa",
+      "reason": "Le document régional (version 2, septembre 2023) prévoit une aide au premier navire d’occasion avant 40 ans, mais les mentions légales interdisent la reproduction.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-2",
+      "status": "FOUND",
+      "leadId": "fr-pays-de-la-loire-transfert-aep",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-3",
+      "status": "FOUND",
+      "leadId": "fr-lead-pays-de-la-loire-loire-atlantique-schema-cultures-marines",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-4",
+      "status": "FOUND",
+      "leadId": "fr-pays-de-la-loire-formation-maritime",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

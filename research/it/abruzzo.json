@@ -6,7 +6,7 @@
     "region": "abruzzo"
   },
   "language": "it",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": [
     "La ricerca su Abruzzo non stabilisce ancora quali uffici abbiano competenza nella pesca professionale e nell'acquacoltura.",
     "Il territorio è un riferimento geografico; i diritti di pesca e le concessioni vanno verificati nella fonte originale."
@@ -67,6 +67,42 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "Nessuna risorsa di questo territorio ammessa nella ricerca del 5 dicembre."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Ricerca su primo peschereccio, subentro e formazione; la formazione del GAL Pesca è segnalata come candidata e non è stata risposta."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Cercati corsi e consulenza per l’ingresso; nessuna offerta identificata."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "it-aquaculture-succession",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026: «Abruzzo trasferimento licenza di pesca peschereccio voltura acquacoltura concessione subentro Regione Abruzzo». I risultati su pesca.regione.abruzzo.it e trasparenza.regione.abruzzo.it riguardavano avvisi e graduatorie (tra cui l'avviso acquacoltura 2025); dai titoli nessuna regola regionale di subentro o voltura. Solo risultati di ricerca, documenti non aperti.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-entry-guidance",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026 su corsi per pescatori e acquacoltori in Abruzzo: nei risultati solo atti di concessione, calendari dei bandi e avvisi, nessun corso o servizio di ingresso.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-first-vessel",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026: «Abruzzo FEAMPA 2021-2027 giovani pescatori primo acquisto peschereccio bando 2026». Letto il calendario bandi e avvisi FEAMPA Abruzzo di giugno 2026 (pesca.regione.abruzzo.it): tra gli avvisi elencati non compare un bando per giovani pescatori o per il primo peschereccio. Gli altri risultati non sono stati aperti.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "it-vessel-transfer",
+      "status": "NOT_FOUND",
+      "reason": "Ricerca del 27 dicembre 2026: «Abruzzo trasferimento licenza di pesca peschereccio voltura acquacoltura concessione subentro Regione Abruzzo». I risultati mostravano atti su graduatorie e contributi FEAMPA, leggi e bollettini regionali; dai titoli nessuna procedura abruzzese di cambio titolare o di licenza. Solo risultati di ricerca, documenti non aperti.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

@@ -3,11 +3,11 @@
   "schemaId": "country-snapshot",
   "country": "PL",
   "officialName": "Polska",
-  "published": "2026-12-27",
+  "published": "2026-12-31",
   "summary": "Sprawdź, jak przejąć umowę użytkowania obwodu rybackiego, zmienić dane statku w rejestrze, wystąpić o licencję połowową i jakie są wymagania do świadectwa rybaka morskiego.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "5 grudnia 2026 r. sprawdzono przepisy o przejęciu umowy użytkowania obwodu rybackiego oraz strony inspektoratu o zmianie wpisu statku i wydaniu licencji połowowej, a 26 grudnia 2026 r. przepisy o świadectwach rybaka morskiego. Pozostałe zezwolenia, warunki naborów, szkolenia śródlądowe i przejęcia gospodarstw akwakultury wymagają dalszego sprawdzenia.",
+    "note": "5 grudnia 2026 r. sprawdzono przepisy o przejęciu umowy użytkowania obwodu rybackiego oraz strony inspektoratu o zmianie wpisu statku i wydaniu licencji połowowej, a 26 grudnia 2026 r. przepisy o świadectwach rybaka morskiego. Pozostałe zezwolenia, warunki naborów, szkolenia śródlądowe i przejęcia gospodarstw akwakultury wymagają dalszego sprawdzenia. 31 grudnia 2026 r. dodano pomoc doradców ODR we wniosku z działania 1.8.",
     "methods": [
       {
         "method": "OFFICIAL_GAZETTE",
@@ -20,6 +20,10 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://www.gov.pl/web/girm/licencje-polowowe"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://rybactwo.gov.pl/aktualnosci/wnioskodawco-pomoc-w-wypelnieniu-i-zlozeniu-wniosku-o-dofinansowanie-uzyskasz-takze-w-osrodkach-dora/"
       }
     ]
   },
@@ -46,6 +50,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-advice-2026-12-31",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-31",
         "promptVersion": "1.1.0"
       }
     ]
@@ -362,6 +373,47 @@
           "title": "Ustawa o zmianie ustawy o rybołówstwie morskim, Dz.U. 2026 poz. 1755",
           "consultedOn": "2026-12-27",
           "quotes": ["Warszawa, dnia 21 grudnia 2026 r.", "po upływie 14 dni od dnia ogłoszenia, z wyjątkiem:"]
+        }
+      ]
+    },
+    {
+      "id": "pl-odr-pomoc-we-wniosku-o-zaprzestanie-polowow",
+      "generatorId": "claude-advice-2026-12-31",
+      "name": "Pomoc doradców ODR we wniosku o tymczasowe zaprzestanie połowów",
+      "metaTitle": "Polska: pomoc ODR we wniosku z programu dla rybactwa",
+      "metaDescription": "Przeszkoleni doradcy z trzech ośrodków doradztwa rolniczego pomagają wypełnić wniosek o pomoc za tymczasowe zaprzestanie połowów.",
+      "kind": "ADVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ośrodki Doradztwa Rolniczego: pomorski, warmińsko-mazurski i zachodniopomorski",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Pomoc w wypełnieniu i złożeniu wniosku o dofinansowanie z działania 1.8 „Tymczasowe zaprzestanie działalności połowowej” programu Fundusze Europejskie dla Rybactwa.",
+      "whoCanUseIt": "Wnioskodawcy działania 1.8. Przeszkoleni doradcy pracują w trzech ośrodkach: pomorskim, warmińsko-mazurskim i zachodniopomorskim.",
+      "howToAccess": "Na stronie z komunikatem pobierz listę doradców z ODR i skontaktuj się z jednym z nich.",
+      "accessUrl": "https://rybactwo.gov.pl/aktualnosci/wnioskodawco-pomoc-w-wypelnieniu-i-zlozeniu-wniosku-o-dofinansowanie-uzyskasz-takze-w-osrodkach-dora/",
+      "languages": ["pl"],
+      "calls": [],
+      "notes": "Komunikat dotyczy wniosków o pomoc; nie mówi o przejęciu działalności rybackiej ani o kosztach usługi.",
+      "sources": [
+        {
+          "url": "https://rybactwo.gov.pl/aktualnosci/wnioskodawco-pomoc-w-wypelnieniu-i-zlozeniu-wniosku-o-dofinansowanie-uzyskasz-takze-w-osrodkach-dora/",
+          "title": "Fundusze Europejskie dla Rybactwa - gdzie znaleźć pomoc w wypełnieniu i złożeniu wniosku",
+          "consultedOn": "2026-12-31",
+          "quotes": [
+            "działania 1.8 Tymczasowe zaprzestanie działalności połowowej",
+            "Poniżej lista przeszkolonych doradców z Ośrodków Doradztwa Rolniczego, z którymi można kontaktować się w sprawie wypełniania wniosków o dofinansowanie",
+            "pomoc w wypełnieniu i złożeniu wniosku o dofinansowanie",
+            "Pomorskiego ODR",
+            "Warmińsko-Mazurskiego ODR",
+            "Zachodniopomorskiego ODR",
+            "Lista doradców z ODR"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-31",
+            "method": "BROWSER"
+          }
         }
       ]
     }

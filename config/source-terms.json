@@ -3303,6 +3303,227 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "zuv.lrv.lt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://zuv.lrv.lt/lt/",
+      "readOn": "2026-12-28",
+      "finding": "The home page, the services pages and the site map link no legal notice or terms of reuse; the footer carries contacts and cookie settings only. Records quote briefly, with attribution and a link.",
+      "route": "Short attributed quotes and a link; withdraw on request.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "dfa.gov.mt",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://www.gov.mt/en/Pages/Terms-of-use.aspx",
+      "readOn": "2026-12-28",
+      "finding": "The Department links to the Government of Malta terms of use. All intellectual property rights are reserved. Printing copies and downloading extracts are permitted for personal reference. Linking is permitted subject to conditions. No permission for republication was identified.",
+      "route": "Do not quote or publish from this host without permission.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "ma-hal.hu",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://ma-hal.hu/",
+      "readOn": "2026-12-28",
+      "finding": "No legal notice or terms page is linked on the site; its footer carries only the general line \"Minden jog fenntartva\". Records quote briefly, with attribution and a link.",
+      "route": "Short attributed quotes and a link; withdraw on request.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "klaipedosgrupe.lt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://klaipedosgrupe.lt/kvietimai/",
+      "readOn": "2026-12-27",
+      "finding": "No legal notice or terms page is linked on the site; its footer carries only \"Copyright © 2026\" and a privacy policy link. Records quote briefly, with attribution and a link.",
+      "route": "Short attributed quotes and a link; withdraw on request.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "vidmares.lt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://vidmares.lt/kvietimai-vykstantys/",
+      "readOn": "2026-12-27",
+      "finding": "No legal notice or terms page is linked on the site; its footer carries only the general line \"© 2018 Asociacija “Vidmarės” Visos teisės saugomos.\". Records quote briefly, with attribution and a link.",
+      "route": "Short attributed quotes and a link; withdraw on request.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "irvvg.lt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.irvvg.lt/Ignalinos-rajono-uvininkyst-s-pl-tros-strategija-2023-2029-m/",
+      "readOn": "2026-12-27",
+      "finding": "No legal notice or terms page is linked on the site; the pages read carry no rights line. Records quote briefly, with attribution and a link.",
+      "route": "Short attributed quotes and a link; withdraw on request.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "zuvejukrastas.lt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.zuvejukrastas.lt/kvietimai",
+      "readOn": "2026-12-27",
+      "finding": "No legal notice or terms page is linked on the site; its footer carries only \"© „Žuvėjų kraštas“, 2018-2026\" and a privacy policy link. Records quote briefly, with attribution and a link.",
+      "route": "Short attributed quotes and a link; withdraw on request.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "sventosioszrvvg.lt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.sventosioszrvvg.lt/kvietimas-teikti-vietos-projektus-nr-8-2/",
+      "readOn": "2026-12-27",
+      "finding": "No legal notice or terms page is linked on the site; its footer carries only the general copyright line of the association for 2026. Records quote briefly, with attribution and a link.",
+      "route": "Short attributed quotes and a link; withdraw on request.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "vlzvvg.lt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://vlzvvg.lt/?page_id=495",
+      "readOn": "2026-12-27",
+      "finding": "No legal notice or terms page is linked on the site; its footer carries only \"Copyright 2023\". Records quote briefly, with attribution and a link.",
+      "route": "Short attributed quotes and a link; withdraw on request.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "zarasuzrvvg.lt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://zarasuzrvvg.lt/iv-kvietimas/",
+      "readOn": "2026-12-27",
+      "finding": "No legal notice or terms page is linked on the site; its footer carries only the general copyright line of the group for 2026. Records quote briefly, with attribution and a link.",
+      "route": "Short attributed quotes and a link; withdraw on request.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "vilkauda.lt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://vilkauda.lt/kvietimas-nr-8-2/",
+      "readOn": "2026-12-27",
+      "finding": "No legal notice or terms page is linked on the site; its footer carries only the general line \"© 2021 VILKAUDA. Visos teisės saugomos\" and a privacy policy link. Records quote briefly, with attribution and a link.",
+      "route": "Short attributed quotes and a link; withdraw on request.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "ecologie.gouv.fr",
+      "ground": "TERMS",
+      "termsUrl": "https://www.ecologie.gouv.fr/mentions-legales",
+      "readOn": "2026-12-27",
+      "quote": "les contenus de ce site sont proposés sous licence ouverte Etalab 2.0.",
+      "finding": "The ministry site publishes its contents under the Licence Ouverte 2.0 unless a third party's intellectual property is stated; source and update date are to be named.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "dm.martinique.developpement-durable.gouv.fr",
+      "ground": "TERMS",
+      "termsUrl": "https://www.dm.martinique.developpement-durable.gouv.fr/",
+      "readOn": "2026-12-27",
+      "quote": "Sauf mention contraire, tous les contenus de ce site sont sous licence etalab-2.0",
+      "finding": "Pied de page lu sur le site : réutilisation sous licence etalab-2.0, sauf mention contraire.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "calvados.gouv.fr",
+      "ground": "TERMS",
+      "termsUrl": "https://www.calvados.gouv.fr/actions-de-letat/mer-littoral-et-securite-maritime/conchyliculture/schema-des-structures-des-exploitations-de-cultures-marines/schema-des-structures-des-exploitations-de-cultures-marines-du-calvados",
+      "readOn": "2026-12-27",
+      "quote": "Sauf mention contraire, tous les contenus de ce site sont sous licence etalab-2.0",
+      "finding": "Pied de page lu sur le site : réutilisation sous licence etalab-2.0, sauf mention contraire.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "ille-et-vilaine.gouv.fr",
+      "ground": "TERMS",
+      "termsUrl": "https://www.ille-et-vilaine.gouv.fr/Actions-de-l-Etat/Mer-littoral-et-securite-maritime/Peche-maritime-et-aquaculture-marine/Adoption-du-schema-des-structures-des-exploitations-de-cultures-marines-d-Ille-et-Vilaine",
+      "readOn": "2026-12-27",
+      "quote": "Sauf mention contraire, tous les contenus de ce site sont sous licence etalab-2.0",
+      "finding": "Pied de page lu sur le site : réutilisation sous licence etalab-2.0, sauf mention contraire.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "europe-en-nouvelle-aquitaine.eu",
+      "ground": "TERMS",
+      "termsUrl": "https://www.europe-en-nouvelle-aquitaine.eu/fr/mentions-legales.html",
+      "readOn": "2026-12-28",
+      "quote": "Toute reproduction, intégrale ou partielle, des textes publiés dans le site n’est pas soumise à une autorisation préalable",
+      "finding": "Partial reproduction of texts and deep links need no prior agreement; both must carry the mention « Région Nouvelle-Aquitaine ». Images, texts marked «Usage réservé» and database extraction are excluded.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "NOT_PERMITTED"
+      }
+    },
+    {
+      "host": "legifrance.gouv.fr",
+      "ground": "TERMS",
+      "termsUrl": "https://www.legifrance.gouv.fr/contenu/pied-de-page/open-data-et-api",
+      "readOn": "2026-12-31",
+      "quote": "Les données de Légifrance sont mises à disposition pour une réutilisation gratuite",
+      "finding": "Légifrance makes its legal data available for free reuse, and its API under the Licence Ouverte 2.0.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "NOT_PERMITTED"
+      }
     }
   ]
 }

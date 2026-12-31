@@ -39,6 +39,26 @@
       "reason": "Waterschap Rivierenland geeft modelhuurcontracten uit aan geregistreerde beroepsvissers die voldoen aan de voorwaarden voor beroepsvistuigen; maximale looptijd zes jaar. Aalvisrecht voor beroepsvisserij. Controleer actuele versie, watergebied (niet provinciebreed), beschikbaarheid en aanvraag.",
       "foundBy": "nl-gelderland-rights",
       "checkedOn": "2026-11-30"
+    },
+    {
+      "checkedOn": "2026-12-23",
+      "id": "nl-besluit-registratie-vissersvaartuigen",
+      "kind": "POLICY",
+      "name": "Besluit registratie vissersvaartuigen 1998, artikel 7",
+      "reason": "Geraadpleegd op 23 december 2026: veranderingen in de registratiegegevens worden binnen zes weken gemeld.",
+      "resourceId": "nl-registratie-vissersvaartuig",
+      "status": "ADMITTED",
+      "url": "https://wetten.overheid.nl/BWBR0009353/2018-01-01/0"
+    },
+    {
+      "checkedOn": "2026-12-05",
+      "id": "nl-nvwa-business-transfer",
+      "kind": "SUCCESSION_SERVICE",
+      "name": "NVWA-erkenningen, registraties en vergunningen bij een bedrijfsovername",
+      "reason": "Officiële procedure geraadpleegd op 5 december 2026. De geraadpleegde hergebruikvoorwaarden staan citeren met bronvermelding toe.",
+      "resourceId": "nl-nvwa-bedrijfsovername-erkenningen",
+      "status": "ADMITTED",
+      "url": "https://www.nvwa.nl/onderwerpen/zaken-regelen/erkenningen-registraties-en-vergunningen/een-wijziging-doorgeven"
     }
   ],
   "log": [
@@ -66,9 +86,9 @@
   "instrumentChecks": [
     {
       "expectedId": "nl-expected-1",
-      "status": "NOT_FOUND",
-      "reason": "Op 27.12.2026 gezocht: „Gelderland beroepsvisser binnenvisserij rivieren vergunning overdracht bedrijfsovername provincie Gelderland visserij”. Gezien: RVO-pagina's over binnenvisserij en visrecht, een pagina over een visserijbedrijf op de Gelderse rivieren en data.overheid.nl. Geen eigen regeling van Gelderland voor overname van een vissersvaartuig en visrechten gevonden. Grotendeels alleen zoekresultaten beoordeeld; dit bewijst niet dat er niets bestaat. Landelijke procedures horen bij de landelijke brief.",
-      "checkedOn": "2026-12-27"
+      "status": "FOUND",
+      "checkedOn": "2026-12-27",
+      "leadId": "nl-besluit-registratie-vissersvaartuigen"
     },
     {
       "expectedId": "nl-expected-2",
@@ -78,9 +98,9 @@
     },
     {
       "expectedId": "nl-expected-3",
-      "status": "NOT_FOUND",
-      "reason": "Op 27.12.2026 gezocht: „Gelderland viskwekerij aquacultuur overname subsidie starters opleiding visserij 2026”. In de resultaten geen eigen procedure of begeleiding van Gelderland voor de overdracht van een aquacultuurbedrijf en vergunningen gezien. Alleen zoekresultaten of de hierboven genoemde stukken beoordeeld; dit bewijst niet dat er niets bestaat. De procedures van RVO en NVWA horen bij de landelijke brief.",
-      "checkedOn": "2026-12-27"
+      "status": "FOUND",
+      "checkedOn": "2026-12-27",
+      "leadId": "nl-nvwa-business-transfer"
     },
     {
       "expectedId": "nl-expected-4",

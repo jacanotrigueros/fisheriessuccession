@@ -6,7 +6,7 @@
     "region": "occitanie"
   },
   "language": "fr",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": ["La recherche dans la région Occitanie ne prouve pas encore l'existence d'un service régional de transmission d'activité."],
   "portals": [],
   "openData": [],
@@ -33,10 +33,31 @@
       "name": "FEAMPA - M1 – Aide à la première acquisition d'un navire de pêche d'occasion (OS 1.1.2)",
       "url": "https://www.europe-en-occitanie.eu/FEAMPA-Aide-a-la-premiere-acquisition-d-un-navire-de-peche-d-occasion",
       "kind": "FINANCIAL_SUPPORT",
-      "status": "TO_CHECK",
-      "reason": "Mesure régionale avec engagement d'exploitation dans un port d'Occitanie pendant cinq ans. Vérifier fiche mesure, calendrier et crédits. Mentions légales interdisent l'utilisation hors reproduction et consultation individuelles et privées sans autorisation écrite.",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Aucune permission de réutilisation trouvée sur le site.",
       "foundBy": "fr-occitanie-entry",
-      "checkedOn": "2026-11-30"
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "id": "fr-occitanie-formation-maritime",
+      "name": "Formations maritimes (rentrée 2026)",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/01092026_DP.Rentree_classe_maritimes_2026.pdf",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Le document du ministère lu au navigateur situe un lycée professionnel maritime à Sète.",
+      "foundBy": "fr-occitanie-entry",
+      "checkedOn": "2026-12-27",
+      "resourceId": "fr-lycees-professionnels-maritimes"
+    },
+    {
+      "id": "fr-occitanie-guide-crcm",
+      "name": "Guide pratique du porteur de projet en conchyliculture (CRCM)",
+      "url": "https://www.huitresdemediterranee.fr/wp-content/uploads/2024/02/A4-Guide-Installation_2.pdf",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Les mentions légales du comité régional interdisent la reproduction et les liens sans accord préalable.",
+      "foundBy": "fr-occitanie-capture",
+      "checkedOn": "2026-12-27"
     }
   ],
   "log": [
@@ -54,6 +75,54 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "Aucun des dossiers vérifiés pour cette édition n’a donné lieu à une fiche propre à cette région."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Recherche régionale du 27.12.2026 ; les pistes trouvées pour les autres instruments restent à vérifier et ne sont pas marquées absentes."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Formation : répondu avec les établissements de formation maritime cités par le ministère pour la rentrée 2026."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Guide conchylicole lu (couverture et conditions du site) ; non publiable. Le schéma de l’Hérault trouvé en ligne n’est qu’un projet."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Fiche M1 lue ; non publiable."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "fr-instrument-1",
+      "status": "NOT_PUBLISHABLE",
+      "leadId": "fr-occitanie-m1",
+      "reason": "La fiche régionale d’aide au premier navire d’occasion existe, mais le site ne donne pas de permission de réutilisation.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-2",
+      "status": "NOT_FOUND",
+      "reason": "Recherche du 27.12.2026 : « Occitanie CRPMEM licence petits métiers prud'homie transfert navire armateur ». Seuls les titres des résultats ont été vus (DIRM Méditerranée, recueils préfectoraux) ; la page préfectorale sur le contrat de filière pêche n'a pas pu être lue. Aucune règle régionale de transmission identifiée.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-3",
+      "status": "NOT_PUBLISHABLE",
+      "leadId": "fr-occitanie-guide-crcm",
+      "reason": "Le comité régional de conchyliculture de Méditerranée publie un guide d’installation, mais ses mentions légales interdisent la reproduction et les liens sans accord.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-4",
+      "status": "FOUND",
+      "leadId": "fr-occitanie-formation-maritime",
+      "checkedOn": "2026-12-27"
     }
   ]
 }
