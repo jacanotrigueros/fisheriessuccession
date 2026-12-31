@@ -6,9 +6,15 @@
     "region": "ignalinos-rajonas"
   },
   "language": "lt",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-27",
   "context": ["Teritorija yra geografinis paieškos vienetas. Institucijos kompetencija tikrinama šaltiniuose."],
-  "portals": [],
+  "portals": [
+    {
+      "name": "Ignalinos rajono vietos veiklos grupė",
+      "url": "https://www.irvvg.lt/Ignalinos-rajono-uvininkyst-s-pl-tros-strategija-2023-2029-m/",
+      "what": "Žuvininkystės vietos veiklos grupės strategija ir kvietimai."
+    }
+  ],
   "openData": [],
   "queries": [
     {
@@ -32,12 +38,61 @@
       "kinds": ["POLICY", "TRAINING", "ADVICE"]
     }
   ],
-  "leads": [],
+  "leads": [
+    {
+      "id": "ignalinos-rajonas-ignalinos-zvvg-bivp-1-lead",
+      "name": "Ignalinos rajono VVG: Mėlynojo turizmo paslaugų kūrimas ir plėtra (BIVP-1)",
+      "url": "https://www.irvvg.lt/Ignalinos-rajono-uvininkyst-s-pl-tros-strategija-2023-2029-m/Kvietim-grafikai/",
+      "kind": "FINANCIAL_SUPPORT",
+      "status": "ADMITTED",
+      "resourceId": "ignalinos-rajonas-ignalinos-zvvg-bivp-1",
+      "reason": "Grupės kvietimai ir strategija perskaityti naršyklėje.",
+      "foundBy": "lt-ignalinos-rajonas-support",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "id": "lt-vidaus-vandenu-zvejybos-kvotos-perleidimas-saltinis",
+      "name": "Žvejybos kvotos perleidimas vidaus vandenyse",
+      "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.104591/asr",
+      "kind": "POLICY",
+      "status": "ADMITTED",
+      "reason": "Šalies įrašas, galiojantis ir šioje savivaldybėje.",
+      "foundBy": "lt-ignalinos-rajonas-inland",
+      "checkedOn": "2026-12-27",
+      "resourceId": "lt-vidaus-vandenu-zvejybos-kvotos-perleidimas"
+    }
+  ],
   "log": [
     {
       "date": "2026-12-22",
       "by": "CLAUDE",
       "summary": "Parengta geografinė struktūra ir paieškos užklausos. Šios teritorijos šaltiniai neskaityti."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Naršyklėje perskaityta Ignalinos rajono VVG strategija ir kvietimai; įtraukta parama. Grupės teritorija apima šią savivaldybę."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "lt-expected-1",
+      "status": "FOUND",
+      "leadId": "lt-vidaus-vandenu-zvejybos-kvotos-perleidimas-saltinis",
+      "reason": "Šalies įraše pateiktos Žuvininkystės įstatymo nuostatos, kada galima perleisti žvejybos kvotą vidaus vandenyse; jos galioja visoje Lietuvoje. Atskiras žemės ūkio ministro tvarkos aprašas neperskaitytas: e-seimas.lrs.lt parodė žmogaus patikrinimą, kuris nebuvo atliekamas.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "lt-expected-2",
+      "status": "NOT_FOUND",
+      "reason": "Perskaityti Ignalinos rajono žuvininkystės strategijos puslapis, kvietimo Nr. IGNA-ŽVPS-5 puslapis (baigtas) ir kvietimų grafikai. Verslo priemonė BIVP-1 skirta mėlynojo turizmo paslaugoms, todėl tai nėra parama pradedantiems žvejybos ar akvakultūros veiklą; kitos dvi priemonės yra ne pelno. Ji įrašyta kaip parama turizmo verslui.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "lt-expected-3",
+      "status": "NOT_FOUND",
+      "reason": "Perskaityti Ignalinos rajono VVG strategijos dalys ir kvietimų puslapiai, apimantys šią savivaldybę. Perimantiems ar perleidžiantiems žvejybos ar akvakultūros veiklą skirtų konsultacijų tarnybos ar tinklo nerasta. Paramos pareiškėjų konsultacijos apie paraiškas nėra veiklos perėmimo konsultacijos.",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

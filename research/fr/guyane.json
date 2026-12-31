@@ -6,7 +6,7 @@
     "region": "guyane"
   },
   "language": "fr",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": ["La recherche dans la région Guyane ne prouve pas encore l'existence d'un service régional de transmission d'activité."],
   "portals": [],
   "openData": [],
@@ -37,6 +37,17 @@
       "reason": "Annonce de convention du 12 octobre 2024 entre CTG et Syndicat de Développement pour l'Aquaculture des Savanes pour l'installation et la formation. Vérifier service opérationnel, conditions d'accès et droits; une annonce ne démontre pas un guichet actuel.",
       "foundBy": "fr-guyane-aqua",
       "checkedOn": "2026-11-30"
+    },
+    {
+      "id": "fr-guyane-formation-maritime",
+      "name": "Formations maritimes (rentrée 2026)",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/01092026_DP.Rentree_classe_maritimes_2026.pdf",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Le document du ministère lu au navigateur cite un CAP maritime à Matiti.",
+      "foundBy": "fr-guyane-entry",
+      "checkedOn": "2026-12-27",
+      "resourceId": "fr-lycees-professionnels-maritimes"
     }
   ],
   "log": [
@@ -54,6 +65,42 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "Aucun des dossiers vérifiés pour cette édition n’a donné lieu à une fiche propre à cette région."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Guyane : recherches propres à la région effectuées le 27.12.2026 ; réponses aux dispositifs attendus consignées."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Formation : répondu avec les établissements de formation maritime cités par le ministère pour la rentrée 2026."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "fr-instrument-1",
+      "status": "NOT_FOUND",
+      "reason": "Recherche du 27.12.2026 : « Guyane FEAMPA installation jeune pêcheur premier navire ». Lu l'appel à projets de la CTG pour le renouvellement de la flotte : clos le 30/08/2024, réservé à des demandeurs établis depuis au moins cinq ans ; il ne prévoit pas de catégorie de première installation. Aucune aide à la première acquisition n'a été identifiée.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-2",
+      "status": "NOT_FOUND",
+      "reason": "Recherche du 27.12.2026 : « Guyane pêche licence comité des pêches ». Apparus : le plan pêche de 2018, des documents stratégiques du bassin maritime et des textes ; aucune procédure locale de transmission de licences ou de droits de pêche n'a été identifiée. Seuls les résultats de recherche ont été examinés.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-3",
+      "status": "NOT_FOUND",
+      "reason": "Recherche du 27.12.2026 : « Guyane aquaculture autorisation installation reprise ». Lu un article de la CTG (2024) sur une convention d'accompagnement à l'installation d'exploitants aquacoles : il ne décrit ni autorisation ni reprise d'une exploitation. Aucune procédure locale de reprise n'a été identifiée.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-4",
+      "status": "FOUND",
+      "leadId": "fr-guyane-formation-maritime",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

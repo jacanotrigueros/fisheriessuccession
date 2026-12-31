@@ -57,6 +57,10 @@
     "alytaus-rajonas-pietvakariu-zvvg-bivp-1|AID_PER_BENEFICIARY_MAX|100247.37|2026-11-12|https://pietvakariu-zrvvg.lt/wp-content/uploads/2026/11/Kvietimo-Nr.-16-kvietimas-teikti-vietos-projektus.pdf",
     "alytaus-rajonas-pietvakariu-zvvg-bivp-1|BUDGET_TOTAL|300742.11|2026-11-12|https://pietvakariu-zrvvg.lt/wp-content/uploads/2026/11/Kvietimo-Nr.-16-kvietimas-teikti-vietos-projektus.pdf"
   ],
+  "regions/lt/ignalinos-rajonas.json": [
+    "ignalinos-rajonas-ignalinos-zvvg-bivp-1|AID_PER_BENEFICIARY_MAX|90000|2026-12-15|https://www.irvvg.lt/Ignalinos-rajono-uvininkyst-s-pl-tros-strategija-2023-2029-m/Kvietim-grafikai/",
+    "ignalinos-rajonas-ignalinos-zvvg-bivp-1|BUDGET_TOTAL|97819|2026-12-15|https://www.irvvg.lt/Ignalinos-rajono-uvininkyst-s-pl-tros-strategija-2023-2029-m/Kvietim-grafikai/"
+  ],
   "regions/lt/kazlu-rudos.json": [
     "kazlu-rudos-pietvakariu-zvvg-bivp-1|AID_PER_BENEFICIARY_MAX|100247.37|2026-11-12|https://pietvakariu-zrvvg.lt/wp-content/uploads/2026/11/Kvietimo-Nr.-16-kvietimas-teikti-vietos-projektus.pdf",
     "kazlu-rudos-pietvakariu-zvvg-bivp-1|BUDGET_TOTAL|300742.11|2026-11-12|https://pietvakariu-zrvvg.lt/wp-content/uploads/2026/11/Kvietimo-Nr.-16-kvietimas-teikti-vietos-projektus.pdf"
@@ -68,6 +72,18 @@
   "regions/lt/prienu-rajonas.json": [
     "prienu-rajonas-pietvakariu-zvvg-bivp-1|AID_PER_BENEFICIARY_MAX|100247.37|2026-11-12|https://pietvakariu-zrvvg.lt/wp-content/uploads/2026/11/Kvietimo-Nr.-16-kvietimas-teikti-vietos-projektus.pdf",
     "prienu-rajonas-pietvakariu-zvvg-bivp-1|BUDGET_TOTAL|300742.11|2026-11-12|https://pietvakariu-zrvvg.lt/wp-content/uploads/2026/11/Kvietimo-Nr.-16-kvietimas-teikti-vietos-projektus.pdf"
+  ],
+  "regions/lt/silutes-rajonas.json": [
+    "silutes-rajonas-zuveju-krastas-bivp-1-1|AID_PER_BENEFICIARY_MAX|107000|2024-09-20|https://www.zuvejukrastas.lt/docs/KVIETIMAI%202021-2027%20M./KVIETIMAS%20NR.%201/KVIETIMAS%20NR.%201.pdf",
+    "silutes-rajonas-zuveju-krastas-bivp-1-1|BUDGET_TOTAL|107000|2024-09-20|https://www.zuvejukrastas.lt/docs/KVIETIMAI%202021-2027%20M./KVIETIMAS%20NR.%201/KVIETIMAS%20NR.%201.pdf"
+  ],
+  "regions/lt/visagino.json": [
+    "visagino-zarasu-visagino-zrvvg-bivp-1|AID_PER_BENEFICIARY_MAX|70000|2026-01-20|https://zarasuzrvvg.lt/wp-content/uploads/2025/12/1-priedas.-Kvietimo-forma.pdf",
+    "visagino-zarasu-visagino-zrvvg-bivp-1|BUDGET_TOTAL|140000|2026-01-20|https://zarasuzrvvg.lt/wp-content/uploads/2025/12/1-priedas.-Kvietimo-forma.pdf"
+  ],
+  "regions/lt/zarasu-rajonas.json": [
+    "zarasu-rajonas-zarasu-visagino-zrvvg-bivp-1|AID_PER_BENEFICIARY_MAX|70000|2026-01-20|https://zarasuzrvvg.lt/wp-content/uploads/2025/12/1-priedas.-Kvietimo-forma.pdf",
+    "zarasu-rajonas-zarasu-visagino-zrvvg-bivp-1|BUDGET_TOTAL|140000|2026-01-20|https://zarasuzrvvg.lt/wp-content/uploads/2025/12/1-priedas.-Kvietimo-forma.pdf"
   ],
   "regions/lv/limbazu.json": [
     "lv-limbazu-jurkante-piekrastes-uznemumi|BUDGET_TOTAL|954125.81|2026-12-27|https://www.lad.gov.lv/lv/media/17657/download"

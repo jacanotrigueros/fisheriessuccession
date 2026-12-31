@@ -6,7 +6,7 @@
     "region": "hauts-de-france"
   },
   "language": "fr",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-27",
   "context": [
     "La recherche dans la région Hauts-de-France ne prouve pas encore l'existence d'un service régional de transmission d'activité."
   ],
@@ -38,6 +38,17 @@
       "status": "TO_CHECK",
       "reason": "Lien officiel fourni par FranceAgriMer; ouverture directe refusée (403). Vérifier la mesure de première acquisition et la procédure régionale, ainsi que les droits.",
       "foundBy": "fr-hauts-de-france-entry"
+    },
+    {
+      "id": "fr-hauts-de-france-formation-maritime",
+      "name": "Formations maritimes (rentrée 2026)",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/01092026_DP.Rentree_classe_maritimes_2026.pdf",
+      "kind": "TRAINING",
+      "status": "ADMITTED",
+      "reason": "Le document du ministère lu au navigateur situe un lycée professionnel maritime à Boulogne/Le Portel.",
+      "foundBy": "fr-hauts-de-france-entry",
+      "checkedOn": "2026-12-27",
+      "resourceId": "fr-lycees-professionnels-maritimes"
     }
   ],
   "log": [
@@ -55,6 +66,42 @@
       "date": "2026-12-05",
       "by": "CHATGPT",
       "summary": "Aucun des dossiers vérifiés pour cette édition n’a donné lieu à une fiche propre à cette région."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Hauts-de-France : recherches propres à la région effectuées le 27.12.2026 ; réponses aux dispositifs attendus consignées."
+    },
+    {
+      "date": "2026-12-27",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Formation : répondu avec les établissements de formation maritime cités par le ministère pour la rentrée 2026."
+    }
+  ],
+  "instrumentChecks": [
+    {
+      "expectedId": "fr-instrument-1",
+      "status": "NOT_FOUND",
+      "reason": "Recherche du 27.12.2026 : « Hauts-de-France installation jeune pêcheur premier navire FEAMPA ». La page FEAMPA d'europe-en-hautsdefrance.eu a été lue : elle ne mentionne ni installation de jeunes pêcheurs ni premier navire. Aucune aide régionale à la première acquisition n'est apparue ; les fiches trouvées concernaient d'autres régions.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-2",
+      "status": "NOT_FOUND",
+      "reason": "Recherche du 27.12.2026 : « transmission licence pêche CRPMEM Hauts-de-France ». Aucun dispositif régional de transmission de licences ou de droits de pêche n'est apparu. Le flyer du plan d'actions produits aquatiques 2023-2027 de la Région n'a pas pu être lu (accès automatisé refusé).",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-3",
+      "status": "NOT_FOUND",
+      "reason": "Recherche du 27.12.2026 : « aquaculture conchyliculture reprise concession Hauts-de-France ». Apparus : des documents sur le schéma régional aquacole (SRDAM) et la planification maritime, non lus ; aucune procédure ou aide régionale de reprise d'une exploitation n'a été identifiée.",
+      "checkedOn": "2026-12-27"
+    },
+    {
+      "expectedId": "fr-instrument-4",
+      "status": "FOUND",
+      "leadId": "fr-hauts-de-france-formation-maritime",
+      "checkedOn": "2026-12-27"
     }
   ]
 }

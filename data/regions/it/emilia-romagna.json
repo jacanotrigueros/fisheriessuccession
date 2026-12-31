@@ -4,11 +4,11 @@
   "country": "IT",
   "region": "emilia-romagna",
   "officialName": "Emilia-Romagna",
-  "published": "2026-12-26",
-  "summary": "In Emilia-Romagna il bando FEAMPA 2025 per giovani pescatori, ora chiuso, prevedeva il sostegno al primo acquisto di un peschereccio oppure un premio giovani. Valgono anche le risorse nazionali ed europee di questa pagina.",
+  "published": "2026-12-27",
+  "summary": "In Emilia-Romagna il bando FEAMPA 2025 per giovani pescatori, ora chiuso, prevedeva il sostegno al primo acquisto di un peschereccio oppure un premio giovani. Valgono anche le risorse nazionali ed europee di questa pagina. È documentato anche il subingresso in una concessione demaniale.",
   "coverage": {
     "status": "PARTIAL",
-    "note": "Sono stati letti la scheda del bando FEAMPA 2025 per giovani pescatori e le parti dell’Avviso su soggetti, requisiti e importi. Trasferimenti di licenze e formazione non sono documentati.",
+    "note": "Sono stati letti la scheda del bando FEAMPA 2025 per giovani pescatori, le parti dell’Avviso su soggetti, requisiti e importi e la pagina sulle concessioni demaniali. Trasferimenti di licenze e formazione non sono documentati.",
     "methods": [
       {
         "method": "OFFICIAL_PORTAL",
@@ -17,6 +17,10 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://bur.regione.emilia-romagna.it/area-bollettini/n-132-del-27-05-2025-parte-seconda/pn-feampa-2021-2027-reg-ue-1139-2021-approvazione-avviso-pubblico-di-attuazione-delle-azioni-6-e-7-dellobiettivo-specifico-1-1-azione-6-cod-intervento-111602-operazione-6-azione-7-cod-intervento-111702-operazione-64-azioni-di-sostegno-ai-giovani-pescatori/avviso-pubblico-e-allegati-ban-2025-05-20-1747735149"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://agricoltura.regione.emilia-romagna.it/pesca/acquacoltura/demanio-marittimo"
       }
     ]
   },
@@ -29,6 +33,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-26",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-2026-12-27",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
       }
     ]
@@ -133,6 +144,72 @@
           ],
           "verification": {
             "checkedOn": "2026-12-26",
+            "method": "BROWSER"
+          }
+        }
+      ]
+    },
+    {
+      "generatorId": "claude-2026-12-27",
+      "id": "emilia-romagna-subingresso-concessione-demaniale",
+      "name": "Subingresso in una concessione demaniale per la pesca e l’acquacoltura",
+      "metaTitle": "Emilia-Romagna: subingresso in concessione",
+      "metaDescription": "Subingresso in concessione in Emilia-Romagna: serve l’autorizzazione; gli eredi chiedono la conferma entro sei mesi, pena la decadenza.",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Regione Emilia-Romagna",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "La concessione demaniale è il titolo per occupare aree e specchi acquei. L’acquisto dell’impianto non la trasferisce: chi compra opere o impianti non può subentrare senza l’autorizzazione. In caso di morte del concessionario gli eredi subentrano nel godimento della concessione, ma devono chiederne la conferma entro sei mesi, pena la decadenza. Per il subingresso le direttive regionali richiedono una concessione non scaduta, con almeno due anni di durata restante.",
+      "whoCanUseIt": "Chi intende subentrare in una concessione demaniale per la pesca o l’acquacoltura in Emilia-Romagna, e gli eredi del concessionario. Chi subentra per scelta del concessionario presenta le autocertificazioni richieste e si obbliga in solido con lui per gli oneri pregressi. Il subingresso parziale è ammesso solo per specchi acquei o loro porzioni affidati a terzi ai sensi dell’art. 18 delle direttive regionali per almeno cinque anni ininterrotti.",
+      "howToAccess": "Per la sostituzione volontaria, il concessionario chiede l’autorizzazione alla Regione, rinuncia al godimento e indica il subentrante; chi subentra presenta insieme la domanda con il modello D4 del SID e gli allegati. Gli eredi chiedono la conferma entro sei mesi.",
+      "accessUrl": "https://agricoltura.regione.emilia-romagna.it/pesca/acquacoltura/demanio-marittimo",
+      "languages": ["it"],
+      "sources": [
+        {
+          "url": "https://agricoltura.regione.emilia-romagna.it/pesca/acquacoltura/demanio-marittimo",
+          "title": "Concessioni demaniali, Regione Emilia-Romagna",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "La Concessione demaniale è il titolo giuridico che consente l’occupazione e l’utilizzo esclusivo di aree demaniali, pertinenze demaniali e specchi acquei",
+            "le autorizzazioni demaniali possono avere ad oggetto:",
+            "il subingresso nelle concessioni demaniali esistenti;"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-30;327:1~art46",
+          "title": "Codice della navigazione art. 46 – Normattiva (testo non ufficiale e gratuito)",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "In caso di vendita o di esecuzione forzata, l'acquirente o l'aggiudicatario di opere o impianti costruiti dal concessionario su beni demaniali non può subentrare nella concessione senza l'autorizzazione dell'autorità concedente.",
+            "In caso di morte del concessionario gli eredi subentrano nel godimento della concessione, ma devono chiederne la conferma entro sei mesi, sotto pena di decadenza."
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://bur.regione.emilia-romagna.it/area-bollettini/bollettini-in-lavorazione/gennaio-periodico-parte-seconda-2a-quindicina.2022-01-13.7901332978/modifiche-ed-integrazioni-delle-direttive-per-lesercizio-delle-funzioni-amministrative-in-materia-di-demanio-marittimo-e-di-zone-del-mare-territoriale-ai-sensi-dellart-3-comma-1-della-legge-regionale-31-maggio-2002-n-9/direttive",
+          "title": "Direttive sul demanio marittimo per pesca e acquacoltura, art. 19 – Bollettino Ufficiale della Regione Emilia-Romagna",
+          "consultedOn": "2026-12-27",
+          "quotes": [
+            "deve chiedere l’autorizzazione a farsi sostituire nella concessione, rinunciando al godimento e indicando il subentrante",
+            "deve presentare domanda di subingresso al Servizio",
+            "avvalendosi del modello D4 del SID",
+            "dichiarazione con la quale il subentrante si obbliga solidalmente con il precedente concessionario per gli oneri pregressi eventualmente maturati",
+            "Ai fini del subingresso la concessione non deve essere scaduta e la durata restante della concessione deve essere almeno di due anni.",
+            "che abbia avuto luogo per un periodo ininterrotto di almeno 5 anni.",
+            "affidamento a terzi ai sensi dell’art. 18 delle"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-27",
             "method": "BROWSER"
           }
         }
