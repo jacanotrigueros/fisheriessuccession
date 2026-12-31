@@ -5,6 +5,11 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 
 ## Unreleased
 
+- Show open and upcoming calls, not only closed ones, beside each first-establishment grant on country pages, with a padlock or clock and its date.
+- Link country and region pages to their open calls when a dated one is documented.
+- Shorten country pages: a card is as tall as its own content instead of the tallest card in the list, and on small screens its preview takes two lines. The whole text stays in the page.
+- Say on the home page that each country's count includes the EU-wide resources.
+- State calls in territory summaries as dated windows, and correct those that still described a finished period as open.
 - Add what trainees are paid in the Eastern Finland master and apprentice programme, and the reimbursed costs, managing office and selection order of the Spanish maritime courses.
 - Add the maritime training of the Instituto Social de la Marina in Spain and the master and apprentice programme of Eastern Finland.
 
