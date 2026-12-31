@@ -6,7 +6,7 @@
     "region": "mecklenburg-vorpommern"
   },
   "language": "de",
-  "updatedOn": "2026-12-27",
+  "updatedOn": "2026-12-31",
   "context": [
     "Für Mecklenburg-Vorpommern ist noch nicht nachgewiesen, welche öffentlichen Stellen eine gewerbliche Fischereiübernahme oder Aquakulturzulassung entscheiden."
   ],
@@ -88,6 +88,11 @@
       "date": "2026-12-27",
       "by": "CLAUDE (Claude Code)",
       "summary": "Offene Instrumente geprüft: Gesetzestext zur Übertragung von Fischereirechten im Browser gelesen und aufgenommen; Ergebnisse je Instrument in den Prüfvermerken."
+    },
+    {
+      "date": "2026-12-31",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Die Seite wurde erneut im Browser gelesen und die Mindestausgaben je Vorhaben ergänzt."
     }
   ],
   "instrumentChecks": [

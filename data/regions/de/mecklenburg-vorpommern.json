@@ -4,7 +4,7 @@
   "country": "DE",
   "region": "mecklenburg-vorpommern",
   "officialName": "Mecklenburg-Vorpommern",
-  "published": "2026-12-27",
+  "published": "2026-12-31",
   "summary": "Die Förderdatenbank beschreibt einen Zuschuss für den ersten Kauf eines Binnenfischereifahrzeugs in Mecklenburg-Vorpommern.",
   "metaTitle": "Mecklenburg-Vorpommern: Erstes Binnenfischereifahrzeug",
   "metaDescription": "Förderung für den ersten Kauf eines Binnenfischereifahrzeugs in Mecklenburg-Vorpommern. Voraussetzungen und zuständiges Landesministerium.",
@@ -60,7 +60,7 @@
       },
       "operator": "Ministerium für Klimaschutz, Landwirtschaft, ländliche Räume und Umwelt Mecklenburg-Vorpommern",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Die Förderdatenbank führt einen Zuschuss für den ersten Kauf eines Binnenfischereifahrzeugs auf.",
+      "whatItOffers": "Die Förderdatenbank führt einen Zuschuss für den ersten Kauf eines Binnenfischereifahrzeugs auf. Die förderfähigen Ausgaben je Vorhaben müssen nach der Förderdatenbank normalerweise mindestens 5.000 Euro betragen; die Höhe des Zuschusses hängt vom Vorhaben ab.",
       "whoCanUseIt": "Die Quelle nennt Fischerinnen und Fischer, die bei Antragstellung unter 40 Jahre alt sind und eine Berufsqualifikation haben.",
       "howToAccess": "Der Antrag geht vor Beginn des Vorhabens an das Ministerium für Klimaschutz, Landwirtschaft, ländliche Räume und Umwelt oder an das Landesamt für Landwirtschaft, Lebensmittelsicherheit und Fischerei. Einen festen Antragszeitraum nennt die Förderdatenbank nicht; die Verwaltungsvorschrift gilt bis zum 31. Dezember 2029.",
       "accessUrl": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Mecklenburg-Vorpommern/fischerei-aquakultur-fischwirtschaft-in-mv.html",
@@ -73,7 +73,7 @@
         {
           "url": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Mecklenburg-Vorpommern/fischerei-aquakultur-fischwirtschaft-in-mv.html",
           "title": "Fischerei, Aquakultur und Fischwirtschaft in Mecklenburg-Vorpommern",
-          "consultedOn": "2026-12-06",
+          "consultedOn": "2026-12-31",
           "quotes": [
             "Förderart: Zuschuss",
             "Ansprechpunkt: Ministerium für Klimaschutz, Landwirtschaft, ländliche Räume und Umwelt Mecklenburg-Vorpommern",
@@ -82,8 +82,14 @@
             "über eine Berufsqualifikation",
             "Das Land Mecklenburg-Vorpommern unterstützt Sie mit Mitteln des Europäischen Meeres-, Fischerei- und Aquakulturfonds (EMFAF) bei Vorhaben der Fischerei, Aquakultur und Fischwirtschaft.",
             "Richten Sie Ihren Antrag bitte vor Beginn Ihres Vorhabens an das Ministerium für Klimaschutz, Landwirtschaft, ländliche Räume und Umwelt oder an das Landesamt für Landwirtschaft, Lebensmittelsicherheit und Fischerei.",
-            "Diese Verwaltungsvorschrift tritt am Tag nach der Veröffentlichung in Kraft und am 31. Dezember 2029 außer Kraft."
-          ]
+            "Diese Verwaltungsvorschrift tritt am Tag nach der Veröffentlichung in Kraft und am 31. Dezember 2029 außer Kraft.",
+            "Die zuwendungsfähigen Ausgaben je Vorhaben müssen normalerweise mindestens EUR 5.000 betragen",
+            "Die Höhe des Zuschusses ist abhängig von Ihrem Vorhaben."
+          ],
+          "verification": {
+            "checkedOn": "2026-12-31",
+            "method": "BROWSER"
+          }
         }
       ],
       "implements": [
