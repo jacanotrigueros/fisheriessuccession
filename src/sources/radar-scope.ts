@@ -16,6 +16,7 @@ export const EUROPE: EuropeScope = {
   netherlands: { topic: /visser|aquacult|garnalen/u, signal: /visser|aquacult|garnalen/u },
   germany: { topic: /fischer|aquakultur|fischwirtschaft/u, signal: /fischer|aquakultur|fischwirtschaft/u },
   greece: { subjects: ["αλιέων", "αλιείας", "υδατοκαλλιέργειας"], topic: /αλιε|υδατοκαλλ/u, signal: /^.{0,40}(προσκληση|προκηρυξη)/u },
+  slovakia: { topic: /rybar|rybolov|akvakult/u, signal: /rybar|rybolov|akvakult/u },
   france: {
     keywords: ["pêche maritime", "aquaculture", "conchyliculture"],
     topic: /peche|pecheur|aquacult|conchylicult|piscicult/u,
