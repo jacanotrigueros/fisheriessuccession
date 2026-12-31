@@ -26,6 +26,47 @@ const NEAREST_FIRST = ["REGION", "HUB", "COUNTRY", "EU"];
 const wordsIn = (text) => text.toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? [];
 const foldedWords = (text) => wordsIn(text.normalize("NFD").replace(/\p{M}/gu, ""));
 
+/** A purchase of a fish farm can lead to documented aquaculture transfer procedures. Keep this
+ * expansion deliberately narrow: a place or any other qualifier must remain part of the query. */
+function aquacultureAlternative(term) {
+  const words = foldedWords(term);
+  const allowed = new Set(["comprar", "compra", "adquirir", "una", "un", "la", "piscifactoria", "piscifactorias"]);
+  return words.some((word) => ["comprar", "compra", "adquirir"].includes(word)) &&
+    words.some((word) => ["piscifactoria", "piscifactorias"].includes(word)) &&
+    words.every((word) => allowed.has(word))
+    ? "piscifactoría"
+    : undefined;
+}
+
+/** Recreational-only fishing searches are outside this directory's professional scope. */
+function recreationalOnly(term) {
+  const words = foldedWords(term);
+  const vocabularies = [
+    {
+      activity: ["pesca", "pescar"],
+      leisure: ["recreativa", "recreativo", "recreativas", "recreativos"],
+      professional: ["profesional", "profesionales", "comercial"],
+    },
+    {
+      activity: ["peche"],
+      leisure: ["recreative", "recreatif", "loisir"],
+      professional: ["professionnel", "professionnelle", "professionnels", "professionnelles", "commercial", "commerciale"],
+    },
+    { activity: ["fishing"], leisure: ["recreational"], professional: ["professional", "commercial"] },
+    {
+      activity: ["fischerei", "freizeitfischerei"],
+      leisure: ["freizeit", "freizeitfischerei"],
+      professional: ["berufsfischerei", "beruflich", "gewerblich"],
+    },
+  ];
+  return vocabularies.some(
+    ({ activity, leisure, professional }) =>
+      words.some((word) => activity.includes(word)) &&
+      words.some((word) => leisure.includes(word)) &&
+      !words.some((word) => professional.includes(word)),
+  );
+}
+
 // The index can glue the end of one element to the start of the next, as in "accesoDe".
 const JOINED = /([\p{Ll}\p{N}])(\p{Lu})/gu;
 
@@ -105,6 +146,7 @@ export async function createEngine({ bundles, languages, importModule = (url) =>
 
   /** One query across every bundle of the scope, merged by score the way Pagefind merges its own indexes. */
   function search(term, filters = {}, today = localToday()) {
+    if (recreationalOnly(term)) return Promise.resolve({ results: [], counts: {} });
     const { openCalls, ...indexedFilters } = filters;
     const openOn = openCalls?.includes("OPEN") ? today : undefined;
     const key = JSON.stringify([term, filters, openOn]);
@@ -120,7 +162,7 @@ export async function createEngine({ bundles, languages, importModule = (url) =>
       // the bundles follow each other in the scope's order, the European layer's first — the same order as
       // the list the page carries for readers without JavaScript (lib/catalogue-order.ts).
       const options = term ? { filters: any } : { filters: any, sort: { order: "asc" } };
-      const pending = Promise.all(modules.map((pagefind) => pagefind.search(term || null, options))).then(async (all) => {
+      let pending = Promise.all(modules.map((pagefind) => pagefind.search(term || null, options))).then(async (all) => {
         const results = all.flatMap((one) => one.results);
         const counts = () => sum(all.map((one) => one.filters));
         if (!term && !openOn) return { results, counts: counts() };
@@ -134,6 +176,28 @@ export async function createEngine({ bundles, languages, importModule = (url) =>
           counts: matched.length === results.length ? counts() : countResults(matched),
         };
       });
+      const alternative = aquacultureAlternative(term);
+      if (alternative) {
+        // Keep original matches about fish farms first, add directly relevant procedures, then retain
+        // the other original matches. Recount facets from the deduplicated union, with the same filters.
+        pending = Promise.all([pending, search(alternative, filters, today)]).then(async ([original, additional]) => {
+          const originalData = await Promise.all(original.results.map(async (hit) => ({ hit, data: await hit.data() })));
+          const extraData = await Promise.all(additional.results.map(async (hit) => ({ hit, data: await hit.data() })));
+          const mentionsFarm = ({ data }) =>
+            foldedWords(data.raw_content ?? "").some((word) => ["piscifactoria", "piscifactorias"].includes(word));
+          const ordered = [...originalData.filter(mentionsFarm), ...extraData, ...originalData.filter((entry) => !mentionsFarm(entry))];
+          const unique = new Map();
+          for (const entry of ordered) {
+            const identity = entry.data.raw_url ?? entry.hit.id;
+            if (!unique.has(identity)) unique.set(identity, entry);
+          }
+          const merged = [...unique.values()];
+          return {
+            results: merged.map(({ hit }) => hit),
+            counts: countResults(merged.map(({ data }) => ({ filters: data.filters ?? {} }))),
+          };
+        });
+      }
       // A failed search is not remembered: asking again after a dropped connection has to try again.
       pending.catch(() => cache.delete(key));
       cache.set(key, pending);

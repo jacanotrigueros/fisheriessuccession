@@ -2,6 +2,20 @@
   "purpose": "Readings of source reuse terms. Restricted sources are kept in the research brief until the documented permission allows publication.",
   "sources": [
     {
+      "host": "formulaires.service-public.gouv.fr",
+      "ground": "TERMS",
+      "termsUrl": "https://www.service-public.gouv.fr/P10025",
+      "readOn": "2026-12-28",
+      "quote": "Tout site public ou privé est autorisé à établir, sans autorisation préalable, un lien vers les informations diffusées sur Service Public.",
+      "finding": "The Service Public legal notice permits links to information on the portal. It does not expressly address quotation of the administrative forms served by this subdomain. The forms are linked but not quoted; the source page on Entreprendre is separately cited.",
+      "route": "Link to the official form from its cited information page; check the destination again if the provider changes it.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
       "host": "feamp.regione.puglia.it",
       "ground": "PUBLIC_DOMAIN_BY_LAW",
       "termsUrl": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633~art5",

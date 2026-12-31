@@ -1,0 +1,127 @@
+[
+  {
+    "query": "comprar barco",
+    "expected": ["asturias-ayuda-primer-barco-pesca", "cantabria-primer-barco-jovenes-pescadores"]
+  },
+  {
+    "query": "comprar primer barco",
+    "expected": ["asturias-ayuda-primer-barco-pesca", "cantabria-primer-barco-jovenes-pescadores"]
+  },
+  {
+    "query": "ayudas primer buque",
+    "expected": ["galicia-primera-adquisicion-buque", "cantabria-primer-barco-jovenes-pescadores"]
+  },
+  {
+    "query": "heredar barco",
+    "expected": ["es-cuota-unida-al-barco"]
+  },
+  {
+    "query": "cambio de armador",
+    "expected": ["es-cambio-armador-buque"]
+  },
+  {
+    "query": "cambiar propietario barco",
+    "expected": ["es-cambio-propietario-buque"]
+  },
+  {
+    "query": "licencia de pesca profesional",
+    "expected": ["es-licencia-comunitaria-pesca"]
+  },
+  {
+    "query": "comprar piscifactoría",
+    "expected": ["cataluna-herencia-acuicultura"],
+    "forbidden": ["pt-aquisicao-embarcacoes-pesca"]
+  },
+  {
+    "query": "traspasar piscifactoría",
+    "expected": ["cantabria-cambio-titular-acuicultura", "cataluna-herencia-acuicultura"]
+  },
+  {
+    "query": "concesión de agua",
+    "expected": ["es-transferencia-concesion-aguas"]
+  },
+  {
+    "query": "mejillonera",
+    "expected": ["galicia-transmision-bateas"]
+  },
+  {
+    "query": "acuicultura",
+    "expected": ["cantabria-cambio-titular-acuicultura", "extremadura-autorizacion-acuicultura"]
+  },
+  {
+    "query": "cuotas de pesca",
+    "expected": ["es-gestcuotas", "es-cuota-asignada-por-barco"]
+  },
+  {
+    "query": "reprendre un navire",
+    "expected": ["bretagne-installation-jeunes-pecheurs", "corse-feampa-installation-pecheurs"]
+  },
+  {
+    "query": "première acquisition navire",
+    "expected": ["bretagne-installation-jeunes-pecheurs", "corse-feampa-installation-pecheurs"]
+  },
+  {
+    "query": "installation conchyliculture",
+    "expected": ["nouvelle-aquitaine-feampa-installation-conchyliculture"]
+  },
+  {
+    "query": "Fischereibetrieb übernehmen",
+    "expected": ["bayern-fischereirechte-uebertragung"]
+  },
+  {
+    "query": "first fishing vessel ireland",
+    "expected": ["ie-young-fisher-scheme"]
+  },
+  {
+    "query": "BIM vessel acquisition",
+    "expected": ["ie-young-fisher-scheme"]
+  },
+  {
+    "query": "fishing quota transfer",
+    "expected": ["pt-transferencia-quotas-pescada"]
+  },
+  {
+    "query": "transferencia derechos pesca",
+    "expected": ["es-transmision-temporal-posibilidades"]
+  },
+  {
+    "query": "primera adquisición buque cantabria",
+    "expected": ["cantabria-primer-barco-jovenes-pescadores"]
+  },
+  {
+    "query": "registro buques pesca",
+    "expected": ["es-inscripcion-propiedad-buque", "es-cambio-propietario-buque"]
+  },
+  {
+    "query": "cese actividad pesca",
+    "expected": ["es-paralizacion-definitiva-ayuda"]
+  },
+  {
+    "query": "permis de pêche professionnel",
+    "expected": ["fr-demande-transfert-eligibilite-aep"]
+  },
+  {
+    "query": "transmission entreprise pêche",
+    "expected": ["bretagne-installation-jeunes-pecheurs"]
+  },
+  {
+    "query": "fiskerilicens ejerskifte",
+    "expected": ["dk-fiskerilicens-ejerskifte"]
+  },
+  {
+    "query": "transfer fishing licence malta",
+    "expected": ["mt-licenzja-sajd-trasferiment-familja"]
+  },
+  {
+    "query": "aquaculture authorization germany",
+    "expected": ["de-wasserrechtliche-rechtsnachfolge"]
+  },
+  {
+    "query": "piscicultura portugal",
+    "expected": ["pt-transmissao-taa-aguas-interiores", "pt-acores-transmissao-aquicultura"]
+  },
+  {
+    "query": "licencia pesca recreativa",
+    "expectNoResults": true
+  }
+]

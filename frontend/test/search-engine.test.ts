@@ -22,6 +22,15 @@ const engine = await createEngine({ bundles: new URL("pagefind/", dist).href, la
 type Fragment = { raw_url: string; meta: Record<string, string>; filters: { documentaryLayer: string[] } };
 type Hit = { data(): Promise<Fragment> };
 
+test("an English Malta licence query finds the documented family-transfer rule", async () => {
+  const result = await engine.query("transfer fishing licence malta", {}, []);
+  const top = await Promise.all(result.results.slice(0, 3).map((hit: Hit) => hit.data()));
+  assert.ok(top.some((item: Fragment) => item.raw_url.endsWith("/mt-licenzja-sajd-trasferiment-familja/")));
+  const french = await engine.query("permis de pêche professionnel france", {}, []);
+  const frenchTop = await Promise.all(french.results.slice(0, 3).map((hit: Hit) => hit.data()));
+  assert.ok(frenchTop.every((item: Fragment) => !item.raw_url.endsWith("/mt-licenzja-sajd-trasferiment-familja/")));
+});
+
 test("a no-text territory selection puts native and inherited scopes in order of proximity", async () => {
   const { results } = await engine.query("", { territory: ["ES/galicia"] }, ["territory"]);
   const fragments = (await Promise.all(results.map((hit: Hit) => hit.data()))) as Fragment[];
@@ -48,6 +57,59 @@ test("an unknown word with matches only on untyped initials has no results or fa
     /\/galicia-formacion-nautico-pesquera\/$/u,
     "valid queries must keep Pagefind's matching and ranking",
   );
+});
+
+test("recreational-only fishing searches do not present professional licences as answers", async () => {
+  for (const term of [
+    "licencia pesca recreativa",
+    "pesca recreativa galicia",
+    "permis pêche récréative",
+    "recreational fishing licence",
+    "freizeitfischerei",
+  ]) {
+    assert.deepEqual(await engine.query(term, {}, []), { results: [], counts: {} });
+  }
+  const professional = await engine.query("licencia de pesca profesional", {}, []);
+  const top = await Promise.all(professional.results.slice(0, 3).map((hit: Hit) => hit.data()));
+  assert.ok(top.some((item: Fragment) => item.raw_url.endsWith("/es-licencia-comunitaria-pesca/")));
+  assert.ok((await engine.query("licencia pesca profesional y recreativa", {}, [])).results.length > 0);
+});
+
+test("ordinary terms find documented quota transfers and vessel withdrawal", async () => {
+  for (const [term, record] of [
+    ["transferencia temporal derechos pesca", "es-transmision-temporal-posibilidades"],
+    ["cese definitivo actividad pesca", "es-paralizacion-definitiva-ayuda"],
+  ]) {
+    const result = await engine.query(term, {}, []);
+    const top = await Promise.all(result.results.slice(0, 3).map((hit: Hit) => hit.data()));
+    assert.ok(
+      top.some((item: Fragment) => item.raw_url.endsWith(`/${record}/`)),
+      term,
+    );
+  }
+});
+
+test("French vessel searches find relevant aid and the vessel operation permit", async () => {
+  for (const [query, expected] of [
+    ["reprendre un navire", ["bretagne-installation-jeunes-pecheurs", "corse-feampa-installation-pecheurs"]],
+    ["permis de pêche professionnel", ["fr-demande-permis-mise-en-exploitation"]],
+  ] as const) {
+    const result = await engine.query(query, {}, []);
+    const top = await Promise.all(result.results.slice(0, 3).map((hit: Hit) => hit.data()));
+    assert.ok(
+      top.some((item: Fragment) => expected.some((id) => item.raw_url.endsWith(`/${id}/`))),
+      query,
+    );
+  }
+  const scoped = await engine.query("reprendre un navire", { territory: ["FR/corse"] }, []);
+  const urls = await Promise.all(scoped.results.map((hit: Hit) => hit.data()));
+  assert.ok(urls.every((item: Fragment) => !item.raw_url.includes("bretagne-installation-jeunes-pecheurs")));
+});
+
+test("Portuguese fish farming searches can find the inland aquaculture title", async () => {
+  const result = await engine.query("piscicultura Portugal", {}, []);
+  const top = await Promise.all(result.results.slice(0, 3).map((hit: Hit) => hit.data()));
+  assert.ok(top.some((item: Fragment) => item.raw_url.endsWith("/pt-transmissao-taa-aguas-interiores/")));
 });
 
 test("an unknown word that only shares its first letters with real ones has no results", async () => {
@@ -194,4 +256,31 @@ test("a national search drops the European rule whose source leaves that country
   };
   assert.ok(!(await addresses("LU")).some((url) => url.includes("eu-emfaf-first-vessel-acquisition")));
   assert.ok((await addresses("LV")).some((url) => url.includes("eu-emfaf-first-vessel-acquisition")));
+});
+
+test("a fish-farm purchase surfaces documented farm procedures before unrelated vessel matches", async () => {
+  const hit = (id: string, raw_content: string) => ({
+    id,
+    score: 1,
+    words: [0],
+    data: async () => ({ raw_url: `/${id}/`, raw_content, filters: { kind: ["POLICY"] } }),
+  });
+  const farm = hit("farm", "piscifactoría");
+  const transfer = hit("transfer", "piscifactoría autorización");
+  const boat = hit("boat", "comprar barco");
+  const engine = await createEngine({
+    bundles: "/pagefind/",
+    languages: ["es"],
+    importModule: async () => ({
+      options() {},
+      init() {},
+      filters() {},
+      search: (term: string) => ({ results: term === "piscifactoría" ? [farm, transfer] : [farm, boat], filters: {} }),
+    }),
+  });
+  const query = await engine.query("comprar piscifactoría", {}, []);
+  assert.deepEqual(query.results, [farm, transfer, boat]);
+  assert.equal(query.counts.kind.POLICY, 3, "facets count the deduplicated union");
+  const specific = await engine.query("comprar piscifactoría madrid", {}, []);
+  assert.deepEqual(specific.results, [farm, boat], "a geographic qualifier must not be discarded");
 });
