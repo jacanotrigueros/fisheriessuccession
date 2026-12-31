@@ -3,7 +3,7 @@ import { test } from "node:test";
 
 import { evaluate, fetchWithRetry, type PlannedCheck, runChecks, summarize } from "../src/sources/check.ts";
 import { collectLinkChecks, collectSourceChecks } from "../src/sources/collect.ts";
-import { normalizeHtml } from "../src/sources/document.ts";
+import { normalizeHtml, normalizePlainText } from "../src/sources/document.ts";
 import type { FetchedPage } from "../src/sources/fetch.ts";
 import { renderReport, renderTotals } from "../src/sources/report.ts";
 import {
@@ -219,4 +219,13 @@ test("the page watched for the next call is visited and vouches for nothing", ()
   const watched = collectSourceChecks(snapshots).find(({ url }) => url === nextCallAt);
   assert.deepEqual(watched?.quotes, []);
   assert.ok(collectLinkChecks(snapshots, fakeTerritories()).some(({ url }) => url === nextCallAt));
+});
+
+test("a quote missing from a PDF that partly extracts as glyph numbers is unchecked, not failed", () => {
+  const readable = "Bollettino Ufficiale della Regione. ".repeat(10);
+  const garbled = "\u0102\u016f\u016f\u0102\u0003\u0190\u0102\u0003".repeat(20);
+  const report = evaluate(planned(["not to be found"]), answered({ document: normalizePlainText(readable + garbled) }));
+  assert.equal(report.status, "UNCHECKED");
+  assert.match(report.notes.join(" "), /unreadable characters/u);
+  assert.equal(evaluate(planned(["not to be found"]), answered({ document: normalizePlainText(readable) })).status, "FAIL");
 });

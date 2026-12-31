@@ -13,7 +13,7 @@ import { decodeHTML } from "entities";
  * whitespace collapsed. `raw` keeps the markup, decoded and collapsed, because some evidence lives
  * only in an attribute — the date inside the href of a regulation PDF, a figure in an alt text.
  */
-export type NormalizedDocument = { title: string | null; text: string; raw: string };
+export type NormalizedDocument = { title: string | null; text: string; raw: string; partlyUnreadable?: boolean };
 
 /**
  * Soft hyphens and zero-width characters only tell a browser where it may break a line or join
@@ -42,10 +42,20 @@ export function normalizeHtml(html: string): NormalizedDocument {
   };
 }
 
+/**
+ * A PDF font with no character map extracts as glyph numbers, with control characters where a reader
+ * sees spaces. Text that carries them in this share has passages nobody can compare a quote against.
+ */
+// oxlint-disable-next-line no-control-regex -- control characters are what this looks for
+const CONTROL = /[\u0000-\u0008\u000e-\u001f]/gu;
+const UNREADABLE_SHARE = 0.01;
+
 /** A PDF or a text file: there is no markup, so what a reader sees is all there is. */
 export function normalizePlainText(text: string): NormalizedDocument {
   const collapsed = collapse(text);
-  return { title: null, text: collapsed, raw: collapsed };
+  const controls = collapsed.match(CONTROL)?.length ?? 0;
+  const partlyUnreadable = controls > collapsed.length * UNREADABLE_SHARE;
+  return { title: null, text: collapsed, raw: collapsed, ...(partlyUnreadable && { partlyUnreadable }) };
 }
 
 export type QuoteMatch = { quote: string; foundIn: "text" | "raw" | null };
