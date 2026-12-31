@@ -3,7 +3,7 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
-## Unreleased
+## 1.24.1 — 2026-12-31
 
 - Keep country names and figures whole in the EU comparison table on phones, with the country column in view when it scrolls.
 - Break a page title only when a word is too long for a phone, at a syllable, keep percentages on one line, and give two-line labels and buttons room inside their border.
