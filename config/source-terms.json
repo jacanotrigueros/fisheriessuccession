@@ -3538,6 +3538,32 @@
         "link": "PERMITTED",
         "extract": "NOT_PERMITTED"
       }
+    },
+    {
+      "host": "seg-social.es",
+      "ground": "TERMS",
+      "termsUrl": "https://www.seg-social.es/wps/portal/wss/internet/AvisoLegal",
+      "readOn": "2026-12-31",
+      "quote": "La información disponible en este sitio web, salvo indicación expresa en contrario, es susceptible de reutilización",
+      "finding": "The notice covers www.seg-social.es and its subdomains and permits commercial and non-commercial reuse if the meaning is not distorted and the source and date of last update are cited. The pages read show no update date, so records carry the date they were read.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "campusism.seg-social.es",
+      "ground": "TERMS",
+      "termsUrl": "https://www.seg-social.es/wps/portal/wss/internet/AvisoLegal",
+      "readOn": "2026-12-31",
+      "quote": "La información disponible en este sitio web, salvo indicación expresa en contrario, es susceptible de reutilización",
+      "finding": "The notice covers www.seg-social.es and its subdomains and permits commercial and non-commercial reuse if the meaning is not distorted and the source and date of last update are cited. The pages read show no update date, so records carry the date they were read.",
+      "uses": {
+        "quote": "PERMITTED",
+        "link": "PERMITTED",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

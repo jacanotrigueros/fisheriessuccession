@@ -3,7 +3,7 @@
   "schemaVersion": "1.0.0",
   "country": "ES",
   "officialName": "España",
-  "published": "2026-12-29",
+  "published": "2026-12-31",
   "summary": "Recursos sobre cómo hacerse cargo de un barco de pesca o una explotación de acuicultura en España, cambiar su titularidad, consultar las cuotas de pesca y encontrar ayudas, permisos y formación.",
   "coverage": {
     "status": "PARTIAL",
@@ -149,6 +149,54 @@
       "notes": "Se leyó el texto consolidado del BOE, que es informativo.",
       "metaTitle": "Títulos para trabajar en la pesca profesional en España",
       "metaDescription": "Qué títulos hacen falta para trabajar en un barco de pesca español: marinero pescador, patrón, capitán de pesca o mecánico."
+    },
+    {
+      "id": "es-formacion-maritima-ism",
+      "generatorId": "claude-2",
+      "name": "Cursos de formación marítima del Instituto Social de la Marina",
+      "kind": "TRAINING",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Instituto Social de la Marina",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Cursos presenciales de formación profesional marítima y sanitaria, gratuitos para sus beneficiarios, según un plan anual. Entre ellos está el de marinero pescador, de 25 horas lectivas.",
+      "whoCanUseIt": "Personas afiliadas al Régimen Especial del Mar, en alta o asimiladas, con nacionalidad de la Unión Europea o del Espacio Económico Europeo y residencia en España, o extranjeros con permiso de trabajo y residencia. También quienes, al presentar la solicitud, sean demandantes de una ocupación del sector marítimo pesquero.",
+      "howToAccess": "Presenta una solicitud por cada tipo de curso en una dirección provincial o local del Instituto Social de la Marina, o en la Sede Electrónica de la Seguridad Social con certificado digital. La solicitud vale 24 meses.",
+      "accessUrl": "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/TrabajadoresMar/29482/2427/50361/50362",
+      "sources": [
+        {
+          "url": "https://campusism.seg-social.es/course/view.php?id=5",
+          "title": "Preguntas sobre la formación que imparte el Instituto Social de la Marina",
+          "consultedOn": "2026-12-31",
+          "quotes": [
+            "El Instituto Social de la Marina impartirá los cursos de formación con carácter gratuito para sus beneficiarios",
+            "Los cursos de formación profesional marítima y sanitaria que imparte el ISM son presenciales.",
+            "Los interesados deberán formalizar una solicitud debidamente cumplimentada y firmada para cada tipo de curso",
+            "La solicitud tendrá una validez de 24 meses, a contar desde el día siguiente al de su fecha de presentación."
+          ]
+        },
+        {
+          "url": "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/TrabajadoresMar/29482/2427/50361/50362",
+          "title": "Seguridad Social: información general del Plan de Formación del ISM",
+          "consultedOn": "2026-12-31",
+          "quotes": [
+            "que estén afiliados y en situación de alta o asimilada al alta, incluidos los trabajadores fijos discontinuos, en el Régimen Especial de la Seguridad Social de los Trabajadores del Mar",
+            "que en el momento de presentar la solicitud sean demandantes de una ocupación del sector marítimo pesquero.",
+            "Modificación del Plan de Formación 2027"
+          ]
+        },
+        {
+          "url": "https://www.seg-social.es/descarga/es/20241004-C10",
+          "title": "Ficha del curso Marinero Pescador (C10)",
+          "consultedOn": "2026-12-31",
+          "quotes": ["MARINERO PESCADOR (C10)", "25 horas lectivas."]
+        }
+      ],
+      "notes": "Las páginas leídas no muestran fecha de última actualización; se indica la fecha de consulta. La existencia del plan no indica que haya un curso con plazas en una fecha concreta.",
+      "metaTitle": "Formación marítima del ISM en España: cómo solicitarla",
+      "metaDescription": "Cursos presenciales del Instituto Social de la Marina para trabajadores del mar: quién puede apuntarse y cómo se solicita."
     },
     {
       "id": "es-licencia-comunitaria-pesca",
