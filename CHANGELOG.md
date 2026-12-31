@@ -34,6 +34,14 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 - Link to the electronic start of the Spanish vessel operator-change procedure.
 - Link to the existing Cuxhaven fishing school admission form.
 
+## Unreleased
+
+- Keep withheld search expectations visible as misses, backed by the research trail.
+
+- Keep joined Search Console reports in the ignored private directory instead of printing private rows.
+
+- Add an offline report of built-page links, metadata, sitemap coverage and territorial records, and a repeatable multilingual search sample.
+
 ## 1.22.0 — 2026-12-28
 
 - Add 108 records across the European layer and member states: aid, training, rules, official portals, advice and succession services.
