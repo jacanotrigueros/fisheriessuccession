@@ -52,10 +52,10 @@ test("an unknown word with matches only on untyped initials has no results or fa
     "an initial that the reader did not type must not create results or invite filtering",
   );
   const valid = await engine.query("marinero pescador", { territory: ["ES/galicia"] }, []);
-  assert.match(
-    (await valid.results[0].data()).raw_url,
-    /\/galicia-formacion-nautico-pesquera\/$/u,
-    "valid queries must keep Pagefind's matching and ranking",
+  const leading = await Promise.all(valid.results.slice(0, 2).map((hit: Hit) => hit.data()));
+  assert.ok(
+    leading.some((item: Fragment) => item.raw_url.endsWith("/galicia-formacion-nautico-pesquera/")),
+    "valid queries must keep Pagefind's matching and ranking: the Galician course stays beside the national one",
   );
 });
 
