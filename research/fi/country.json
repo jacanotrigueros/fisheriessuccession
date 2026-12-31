@@ -5,7 +5,7 @@
     "country": "FI"
   },
   "language": "fi",
-  "updatedOn": "2026-12-27",
+  "updatedOn": "2026-12-31",
   "context": [
     "Kaupallinen meri- ja sisävesikalastus sekä vesiviljely; aluksen omistus, rekisteröinti, lisenssi, kalastusoikeudet ja luvat tutkitaan erikseen.",
     "Maakunnat ja suuralueet ovat maantieteellisiä hakuyksiköitä, eivät kalastusviranomaisten toimialueita. Ahvenanmaan itsehallinnon ja ruotsinkielisten lähteiden menettelyt tarkistetaan erikseen."
@@ -251,6 +251,17 @@
       "foundBy": "fi-kiintio-siirto",
       "checkedOn": "2026-12-27",
       "resourceId": "fi-siirrettavan-kayttooikeuden-siirto"
+    },
+    {
+      "id": "lead-fi-ita-suomen-mestari-kisalli",
+      "name": "Itä-Suomen Mestari-kisälli 2025–2027",
+      "url": "https://maaseutuverkosto.fi/projects/ita-suomen-mestari-kisalli-2025-2027/",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "resourceId": "fi-ita-suomen-mestari-kisalli",
+      "reason": "Hankesivu ja hakuilmoitus luettu selaimella; sivustoilla on vain yleinen tekijänoikeusmerkintä.",
+      "foundBy": "fi-national-vessel",
+      "checkedOn": "2026-12-31"
     }
   ],
   "expectedInstruments": [
@@ -319,6 +330,11 @@
       "date": "2026-12-27",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Ympäristönsuojelulain 170 § luettu ja kirjattu toiminnanharjoittajan vaihtumisen ilmoitusvelvollisuutena."
+    },
+    {
+      "date": "2026-12-31",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Lisätty Itä-Suomen mestari–kisälli-hanke."
     }
   ]
 }

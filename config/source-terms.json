@@ -3564,6 +3564,32 @@
         "link": "PERMITTED",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "maaseutuverkosto.fi",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://maaseutuverkosto.fi/projects/ita-suomen-mestari-kisalli-2025-2027/",
+      "readOn": "2026-12-31",
+      "finding": "No terms page is linked; the footer links privacy and accessibility statements and carries only the general line \"© Maaseutuverkosto\". Records quote briefly, with attribution and a link.",
+      "route": "Short attributed quotes and a link; withdraw on request.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "kalanvuoksi.fi",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://kalanvuoksi.fi/mestari-kisalli-haku/",
+      "readOn": "2026-12-31",
+      "finding": "No terms page is linked; the footer carries only the general line \"© Kalaleader\" and a photo credit. Records quote briefly, with attribution and a link.",
+      "route": "Short attributed quotes and a link; withdraw on request.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
