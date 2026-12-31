@@ -133,7 +133,7 @@ Publishes 3 records:
 
 What this file does not cover:
 
-- De gevonden regels gelden voor de Vlaamse zeevisserij en aquacultuur; voor Wallonië en Brussel zijn geen bronnen gelezen.
+- De gevonden regels voor de zeevisserij gelden voor Vlaanderen. Voor Wallonië is alleen de milieuvergunning voor viskwekerijen opgenomen; voor Brussel zijn geen bronnen gelezen.
 - Wat bij overlijden van de eigenaar met de visvergunning gebeurt, is niet nagegaan.
 - Er is geen adviesdienst voor overname gedocumenteerd.
 
@@ -220,8 +220,8 @@ Publishes 7 records:
 What this file does not cover:
 
 - Kalapüügiloa või keskkonnaloa üleminek uuele omanikule ei ole dokumenteeritud.
-- Vesiviljeluse koolitus ja nõustamine ning kalapüügi nõustamine ei ole veel dokumenteeritud.
-- Avatud toetust esimese kalalaeva soetamiseks ei ole dokumenteeritud. Muid toetusi ei ole kontrollitud.
+- Individuaalne nõustamine kalapüügiettevõtte ülevõtmiseks ei ole veel dokumenteeritud.
+- Avatud toetust esimese kalalaeva soetamiseks ei ole dokumenteeritud. Peale vesiviljeluse investeeringutoetuse ei ole muid toetusi kontrollitud.
 
 ### España — country
 
@@ -291,8 +291,8 @@ Still open:
 
 What this file does not cover:
 
-- Les deux fiches portent sur des demandes administratives. Elles ne décrivent pas les règles de transfert des droits de pêche lors de la reprise d’un navire.
-- L’édition ne documente pas encore de démarche pour la pêche professionnelle en eau douce ni pour l’aquaculture en France.
+- Les fiches nationales sur les permis et les autorisations de pêche portent sur des demandes administratives. Elles ne décrivent pas l’ensemble des règles de transfert des droits de pêche lors de la reprise d’un navire.
+- Aucune démarche nationale n’est encore documentée pour la pêche professionnelle en eau douce ni pour l’aquaculture. Des règles sur les cultures marines figurent dans certaines régions.
 
 ### Hrvatska — country
 
@@ -318,7 +318,7 @@ Still open:
 
 What this file does not cover:
 
-- Županijski natječaji za potporu ribarstvu i marikulturi još nisu dokumentirani: njihove stranice ne dopuštaju ponovnu uporabu sadržaja, a natječaji se ne objavljuju u Narodnim novinama.
+- Od županijskih natječaja za potporu ribarstvu i marikulturi dokumentiran je samo onaj Splitsko-dalmatinske županije. Ostali još nisu: njihove stranice ne dopuštaju ponovnu uporabu sadržaja, a natječaji se ne objavljuju u Narodnim novinama.
 - Dozvola za akvakulturu i koncesije na pomorskom dobru još nisu dokumentirane: Zakon o akvakulturi mijenjan je nakon 2017. godine i treba pročitati njegov važeći tekst.
 
 ### Ireland — country
@@ -381,7 +381,7 @@ Publishes 7 records:
 What this file does not cover:
 
 - Zvejas kvotu nodošana un kuģa īpašnieka maiņa nav dokumentētas.
-- Atbalstam pirmā zvejas kuģa iegādei nav dokumentēta atvērta kārta. Citi atbalsta veidi nav pārbaudīti.
+- Atbalstam pirmā zvejas kuģa iegādei nav dokumentēta atvērta kārta. Citi valsts mēroga atbalsta veidi nav pārbaudīti.
 - Akvakultūras atļaujas nodošana un ūdens lietošanas atļaujas nav dokumentētas.
 
 ### Lietuva — country
@@ -573,7 +573,7 @@ Still open:
 What this file does not cover:
 
 - Os procedimentos de licença, aquisição de embarcação e transferência de quotas têm condições próprias.
-- O diretório não reúne os procedimentos regionais de pesca profissional ou aquicultura dos Açores e da Madeira.
+- Nos Açores e na Madeira, o diretório reúne apenas alguns procedimentos, apoios e cursos. Os restantes procedimentos regionais de pesca profissional e aquicultura não estão documentados.
 
 ### România — country
 
@@ -591,7 +591,7 @@ What this file does not cover:
 
 - Condițiile pentru o nouă înregistrare sau licență de acvacultură și concesiunea terenurilor nu sunt documentate.
 - Condițiile pentru o nouă licență și regulile privind cotele la schimbarea proprietarului nu sunt documentate.
-- Ajutoarele pentru prima navă sau pentru tineri pescari nu sunt documentate. Alte ajutoare nu au fost verificate.
+- Ajutoarele pentru prima navă sau pentru tineri pescari nu sunt documentate. Cu excepția sprijinului pentru investiții în acvacultură, alte ajutoare nu au fost verificate.
 - Nu a fost verificat dacă Legea 176/2024 și legea acvaculturii au fost modificate după publicare.
 
 ### Slovenija — country
@@ -704,7 +704,7 @@ Still open:
 
 What this file does not cover:
 
-- Οι ενισχύσεις για αλιείς και υδατοκαλλιεργητές δεν έχουν ακόμη τεκμηριωθεί σε αυτόν τον κατάλογο.
+- Από τις ενισχύσεις έχει τεκμηριωθεί μόνο εκείνη για επενδύσεις σε αλιευτικά σκάφη. Άλλες ενισχύσεις για αλιείς και υδατοκαλλιεργητές δεν έχουν ακόμη τεκμηριωθεί σε αυτόν τον κατάλογο.
 - Στο Μίτος αναφέρεται ότι οι τέσσερις διοικητικές διαδικασίες δεν παρέχονται ψηφιακά. Για τη μεταβίβαση επαγγελματικού αλιευτικού σκάφους, η αίτηση μπορεί να υποβληθεί και ηλεκτρονικά, ανάλογα με την αρμόδια υπηρεσία. Τα δικαιολογητικά αναφέρονται στη σελίδα κάθε διαδικασίας.
 
 ### Κύπρος — country
@@ -6470,7 +6470,7 @@ Against the checklist:
 
 What this file does not cover:
 
-- De gevonden regels gelden voor de Vlaamse zeevisserij en aquacultuur; voor Wallonië en Brussel zijn geen bronnen gelezen.
+- De gevonden regels gelden voor de Vlaamse zeevisserij en aquacultuur.
 - Wat bij overlijden van de eigenaar met de visvergunning gebeurt, is niet nagegaan.
 - Er is geen adviesdienst voor overname gedocumenteerd.
 
