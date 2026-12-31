@@ -4,7 +4,7 @@
   "country": "AT",
   "region": "oberoesterreich",
   "officialName": "Oberösterreich",
-  "published": "2026-12-27",
+  "published": "2026-12-31",
   "summary": "Änderungen eines Fischereirechts zum Fischereibuch anzeigen, dazu der Landeszuschuss für Fischteiche und die EMFAF-Förderung für Aquakultur.",
   "coverage": {
     "status": "PARTIAL",
@@ -58,7 +58,7 @@
       },
       "operator": "Amt der Oberösterreichischen Landesregierung",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Das Land Oberösterreich gewährt einen nicht rückzahlbaren Zuschuss für die Errichtung und Sanierung von Fischteichanlagen und Hälterbecken. Die Instandhaltung wird nicht gefördert.",
+      "whatItOffers": "Das Land Oberösterreich gewährt einen nicht rückzahlbaren Zuschuss für die Errichtung und Sanierung von Fischteichanlagen und Hälterbecken. Die Instandhaltung wird nicht gefördert. Der Zuschuss beträgt 40 Prozent der anerkennungsfähigen Nettokosten bei einer Mindestinvestitionssumme von 1.200 Euro. Er wird als De-minimis-Beihilfe ausbezahlt, höchstens 30.000 Euro in den letzten drei Haushaltsjahren.",
       "whoCanUseIt": "Bewirtschafterinnen und Bewirtschafter land- und forstwirtschaftlicher Betriebe mit Betriebs- und Anlagenstandort in Oberösterreich.",
       "howToAccess": "Den Antrag stellt man nachträglich über das Online-Formular des Landes. Alle notwendigen Bewilligungen müssen vorliegen.",
       "accessUrl": "https://www.land-oberoesterreich.gv.at/14496.htm",
@@ -71,7 +71,7 @@
         {
           "url": "https://www.land-oberoesterreich.gv.at/14496.htm",
           "title": "Bäuerliche Fischproduktion",
-          "consultedOn": "2026-12-05",
+          "consultedOn": "2026-12-31",
           "quotes": [
             "Die Errichtung und Sanierung (keine Instandhaltung) von Fischteichanlagen und Hälterbecken",
             "nicht rückzahlbaren Zuschuss aus Landesmitteln",
@@ -80,8 +80,15 @@
             "Der Antrag ist mittels Online-Formular",
             "Die Antragstellung hat im Nachhinein zu erfolgen",
             "sämtliche notwendigen Bewilligungen müssen vorliegen",
-            "über einen Zeitraum von mindestens fünf Jahren"
-          ]
+            "über einen Zeitraum von mindestens fünf Jahren",
+            "40 % der anerkennungsfähigen und mit Rechnungen bzw. Eigenleistungsaufstellungen belegbaren Nettokosten.",
+            "Mindestinvestitionssumme € 1.200,00",
+            "maximal € 30.000,00 in den letzten 3 Haushaltsjahren"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-31",
+            "method": "BROWSER"
+          }
         }
       ]
     },
