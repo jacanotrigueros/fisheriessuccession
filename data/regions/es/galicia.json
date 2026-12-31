@@ -354,9 +354,9 @@
       "operatorType": "PUBLIC",
       "whatItOffers": "Formación presencial para el sector marítimo-pesquero. El centro publica su oferta de 2027, todavía en programación; los cursos de la Consellería do Mar no tienen coste para el alumnado y las fechas son orientativas.",
       "whoCanUseIt": "Los seis cursos anunciados en septiembre de 2026 estaban dirigidos a personas desempleadas o vinculadas al sector pesquero y no exigían cualificaciones mínimas. Los requisitos de futuras ediciones deben consultarse con el centro.",
-      "howToAccess": "En la página de oferta formativa, abra el enlace de preinscripción del curso que le interese. Para dudas sobre los requisitos, escriba a aixola@cetmar.org o llame al 886 206915.",
+      "howToAccess": "En la página de oferta formativa, abra el enlace «PREINSCRICIÓN ABERTA» del curso que le interese cuando esté disponible. Para dudas sobre los requisitos, escriba a aixola@cetmar.org o llame al 886 206915.",
       "accessUrl": "https://aixola.cetmar.org/oferta-formativa-2027-en-programacion/",
-      "languages": ["es"],
+      "languages": ["gl", "es"],
       "sources": [
         {
           "url": "https://fempa.xunta.gal/es/noticias/la-aixola-arranca-la-programacion-formativa-del-2026-consolidandose-como-centro",
@@ -389,6 +389,7 @@
           "consultedOn": "2026-12-31",
           "quotes": [
             "Todas as formacións son presenciais, e están cofinanciadas cos fondos FEMPA polo que non teñen custe para o alumnado.",
+            "Fai clic na ligazón do curso (Preinscrición ABERTA) para realizar a túa preinscrición (sen compromiso).",
             "As datas e horarios son orientativos e poden sufrir algún cambio.",
             "OFERTA FORMATIVA 2027(EN PROGRAMACIÓN)",
             "Se tes dúbidas sobre os requisitos, non dubides en contactarnos para verificar o teu caso."
