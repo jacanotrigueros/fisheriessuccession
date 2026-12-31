@@ -5,7 +5,7 @@
     "country": "LV"
   },
   "language": "lv",
-  "updatedOn": "2026-12-27",
+  "updatedOn": "2026-12-31",
   "context": [
     "Nošķiriet kuģa īpašumtiesības, licenci, iznomātās zvejas tiesības un kvotas.",
     "Zivju audzēšanai ir pašvaldības atļauja, kas nav zvejas licence."
@@ -176,6 +176,11 @@
       "date": "2026-12-27",
       "by": "CLAUDE",
       "summary": "Pievienotas LLKC zivsaimniecības konsultācijas."
+    },
+    {
+      "date": "2026-12-31",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Zvejas kuģa pirmā iegāde: ierakstā jau norādīts atbalsta apmērs (40 procenti); ieraksts nav mainīts."
     }
   ]
 }
