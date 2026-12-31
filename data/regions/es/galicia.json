@@ -4,7 +4,7 @@
   "country": "ES",
   "region": "galicia",
   "officialName": "Galicia",
-  "published": "2026-12-27",
+  "published": "2026-12-31",
   "summary": "Este directorio recoge, para Galicia, qué pasa con el permiso de explotación cuando un barco cambia de dueño, la transmisión de una batea, el permiso de marisqueo a pie, la ayuda a la primera compra de un barco, la formación náutico-pesquera y la ayuda a armadores que embarcan estudiantes en prácticas. El traslado de un permiso a otro barco y los derechos de flota se deben comprobar por separado.",
   "coverage": {
     "status": "PARTIAL",
@@ -87,6 +87,13 @@
         "tool": "CLAUDE",
         "model": "claude-sonnet-5-6",
         "processedAt": "2026-12-27",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-aixola-2026-12-31",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-31",
         "promptVersion": "1.1.0"
       }
     ]
@@ -336,7 +343,7 @@
     },
     {
       "id": "galicia-aixola-oficios-maritimos",
-      "generatorId": "claude-training-es-ga-2026-12-27",
+      "generatorId": "claude-aixola-2026-12-31",
       "name": "Centro de Formación A Aixola: oficios del sector marítimo-pesquero",
       "kind": "TRAINING",
       "status": "ACTIVE",
@@ -345,10 +352,10 @@
       },
       "operator": "Consellería do Mar; gestiona el Centro Tecnológico del Medio Marino (Cetmar)",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Enseñanza especializada para el sector marítimo-pesquero. La programación de 2026 incluye 12 acciones formativas técnicas, con áreas como redes de pesca, carpintería naval en madera y mecánica naval.",
+      "whatItOffers": "Formación presencial para el sector marítimo-pesquero. El centro publica su oferta de 2027, todavía en programación; los cursos de la Consellería do Mar no tienen coste para el alumnado y las fechas son orientativas.",
       "whoCanUseIt": "Los seis cursos anunciados en septiembre de 2026 estaban dirigidos a personas desempleadas o vinculadas al sector pesquero y no exigían cualificaciones mínimas. Los requisitos de futuras ediciones deben consultarse con el centro.",
-      "howToAccess": "Consulte con A Aixola la programación vigente, los requisitos, las plazas y los plazos de inscripción por teléfono (886 206915) o correo electrónico (aixola@cetmar.org).",
-      "accessUrl": "https://fempa.xunta.gal/es/noticias/la-aixola-arranca-la-programacion-formativa-del-2026-consolidandose-como-centro",
+      "howToAccess": "En la página de oferta formativa, abra el enlace de preinscripción del curso que le interese. Para dudas sobre los requisitos, escriba a aixola@cetmar.org o llame al 886 206915.",
+      "accessUrl": "https://aixola.cetmar.org/oferta-formativa-2027-en-programacion/",
       "languages": ["es"],
       "sources": [
         {
@@ -375,6 +382,21 @@
             "por correo electrónico (aixola@cetmar.org)",
             "por teléfono (886 206915)"
           ]
+        },
+        {
+          "url": "https://aixola.cetmar.org/oferta-formativa-2027-en-programacion/",
+          "title": "Oferta formativa 2027 (en programación) – Centro de Formación A Aixola",
+          "consultedOn": "2026-12-31",
+          "quotes": [
+            "Todas as formacións son presenciais, e están cofinanciadas cos fondos FEMPA polo que non teñen custe para o alumnado.",
+            "As datas e horarios son orientativos e poden sufrir algún cambio.",
+            "OFERTA FORMATIVA 2027(EN PROGRAMACIÓN)",
+            "Se tes dúbidas sobre os requisitos, non dubides en contactarnos para verificar o teu caso."
+          ],
+          "verification": {
+            "checkedOn": "2026-12-31",
+            "method": "BROWSER"
+          }
         }
       ],
       "notes": "Las cifras de la nota se refieren a la programación de 2026, no a la de años posteriores.",
