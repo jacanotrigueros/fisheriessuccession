@@ -5,6 +5,7 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 
 ## Unreleased
 
+- Add what trainees are paid in the Eastern Finland master and apprentice programme, and the reimbursed costs, managing office and selection order of the Spanish maritime courses.
 - Add the maritime training of the Instituto Social de la Marina in Spain and the master and apprentice programme of Eastern Finland.
 
 ## 1.23.0 — 2026-12-31
