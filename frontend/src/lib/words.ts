@@ -32,7 +32,7 @@ const EN = {
   recordPageTitleInPlace: "{place}: {name}",
   tagline: "Succession in fishing and aquaculture",
   heroTitle: "Take over or hand over a fishing or fish farming business",
-  heroLead: "Find verified public resources for taking over fishing activities and aquaculture businesses, at sea and in inland waters.",
+  heroLead: "Find public resources for taking over fishing activities and aquaculture businesses, at sea and in inland waters.",
   lead: "Find official resources on taking over a fishing vessel or a fish farm in Europe: permits, transfers, training and grants.",
   territoryTitle: "{where}: fishing and aquaculture resources",
   notFoundTitle: "Page not found",
