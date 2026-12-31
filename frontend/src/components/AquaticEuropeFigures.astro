@@ -113,10 +113,10 @@ const noValue = (label: string) => `<span aria-hidden="true">—</span><span cla
           : "Press a column heading to sort the table. Austria, Czechia, Hungary, Luxembourg and Slovakia have no sea fishing fleet, so they report neither vessels nor the age of fishers."}
       </p>
       <div class="relative mt-4 overflow-x-auto rounded-lg border border-line" role="region" tabindex="0" aria-labelledby="member-states">
-        <table class="w-full min-w-[40rem] text-control" data-sortable>
-          <thead class="bg-brand-tint">
-            <tr>
-              <th scope="col" class="px-3 py-2 text-left" data-sort="text" aria-sort="ascending">
+        <table class="w-full min-w-[40rem] text-control wrap-normal" data-sortable>
+          <thead>
+            <tr class="bg-brand-tint">
+              <th scope="col" class="sticky left-0 bg-inherit px-3 py-2 text-left" data-sort="text" aria-sort="ascending">
                 {es ? "País" : "Country"}
               </th>
               {columns.map((column) => (
@@ -132,8 +132,8 @@ const noValue = (label: string) => `<span aria-hidden="true">—</span><span cla
               const name = es ? row.nameEs : row.nameEn;
               const old = row.workforce?.atLeast65Percent ?? null;
               return (
-                <tr class="border-t border-line">
-                  <th scope="row" class="px-3 py-2 text-left font-normal" data-value={name}>
+                <tr class="border-t border-line bg-card">
+                  <th scope="row" class="sticky left-0 bg-inherit px-3 py-2 text-left font-normal" data-value={name}>
                     {covered.has(row.country) ? (
                       <a class="inline-flex min-h-(--spacing-target) items-center underline" href={`/${row.country.toLowerCase()}/`}>
                         {name}
@@ -172,8 +172,8 @@ const noValue = (label: string) => `<span aria-hidden="true">—</span><span cla
             })}
           </tbody>
           <tfoot>
-            <tr class="border-t-2 border-line font-bold">
-              <th scope="row" class="px-3 py-2 text-left">
+            <tr class="border-t-2 border-line bg-card font-bold">
+              <th scope="row" class="sticky left-0 bg-inherit px-3 py-2 text-left">
                 {es ? "Unión Europea" : "European Union"}
               </th>
               <td class="px-3 py-2 text-right tabular-nums">{percent(europe.workforce.atLeast65Percent)}</td>
