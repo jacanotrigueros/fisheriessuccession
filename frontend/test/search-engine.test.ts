@@ -53,10 +53,12 @@ test("an unknown word with matches only on untyped initials has no results or fa
   );
   const valid = await engine.query("marinero pescador", { territory: ["ES/galicia"] }, []);
   const leading = await Promise.all(valid.results.slice(0, 2).map((hit: Hit) => hit.data()));
-  assert.ok(
-    leading.some((item: Fragment) => item.raw_url.endsWith("/galicia-formacion-nautico-pesquera/")),
-    "valid queries must keep Pagefind's matching and ranking: the Galician course stays beside the national one",
-  );
+  for (const record of ["/galicia-formacion-nautico-pesquera/", "/es-formacion-maritima-ism/"]) {
+    assert.ok(
+      leading.some((item: Fragment) => item.raw_url.endsWith(record)),
+      `valid queries must keep Pagefind's matching and ranking: ${record} stays in the first two results`,
+    );
+  }
 });
 
 test("recreational-only fishing searches do not present professional licences as answers", async () => {
