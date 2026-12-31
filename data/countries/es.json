@@ -168,9 +168,9 @@
       },
       "operator": "Instituto Social de la Marina",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Cursos presenciales de formación profesional marítima y sanitaria, gratuitos para sus beneficiarios, según un plan anual. La ficha del curso de marinero pescador (C10) indica 25 horas lectivas. Las horas y las plazas del plan de 2027 son orientativas.",
+      "whatItOffers": "Cursos presenciales de formación profesional marítima y sanitaria, gratuitos para sus beneficiarios, según un plan anual. La ficha del curso de marinero pescador (C10) indica 25 horas lectivas. Las horas y las plazas del plan de 2027 son orientativas. El ISM asume además los gastos de desplazamiento, alojamiento y manutención derivados de la acción formativa, con las condiciones de su normativa; el reembolso se pide en los 15 días naturales siguientes al final del curso.",
       "whoCanUseIt": "Trabajadores españoles o nacionales de la Unión Europea o del Espacio Económico Europeo que residan en España, y extranjeros con permiso de trabajo y residencia en vigor, afiliados y en alta o situación asimilada en el Régimen Especial del Mar al presentar la solicitud. También quienes, sin pertenecer al grupo anterior, sean entonces demandantes de una ocupación del sector marítimo pesquero. Cada curso tiene requisitos propios. Para el de marinero pescador, al solicitarlo hace falta una declaración responsable de no padecer una enfermedad que impida la formación, un certificado médico que lo acredite o el certificado de aptitud para el embarque; cuando haya preselección y mientras dure el curso se exige alguno de los dos certificados en vigor. Para acceder gratis a un curso obligatorio hay que acreditar que no se tiene en vigor el título o certificado que habilita, o que caduca dentro de los siete meses siguientes a la solicitud. Para un curso no obligatorio, no haberlo realizado antes.",
-      "howToAccess": "Presenta una solicitud por cada tipo de curso en una dirección provincial o local del Instituto Social de la Marina, en la Sede Electrónica de la Seguridad Social o en los lugares del artículo 16.4 de la Ley 39/2015. Puedes mantener vigentes hasta cinco solicitudes. Cada una vale 24 meses desde el día siguiente a su presentación y no se renueva automáticamente.",
+      "howToAccess": "Presenta una solicitud por cada tipo de curso en una dirección provincial o local del Instituto Social de la Marina, en la Sede Electrónica de la Seguridad Social o en los lugares del artículo 16.4 de la Ley 39/2015. Puedes mantener vigentes hasta cinco solicitudes. Cada una vale 24 meses desde el día siguiente a su presentación y no se renueva automáticamente. Gestiona los cursos la dirección provincial del ISM que corresponde a tu empadronamiento; si vives en una provincia de interior, la que el ISM le asigna. La selección se hace por antigüedad de la solicitud, con prioridad para quien acredite con un certificado de empresa que necesita el curso para mantener o conseguir un puesto.",
       "accessUrl": "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/TrabajadoresMar/29482/2427/50361/50362",
       "sources": [
         {
@@ -183,7 +183,12 @@
             "Los interesados deberán formalizar una solicitud debidamente cumplimentada y firmada para cada tipo de curso",
             "La solicitud tendrá una validez de 24 meses, a contar desde el día siguiente al de su fecha de presentación.",
             "Los solicitantes podrán presentar y mantener activas un máximo de cinco solicitudes.",
-            "No se renuevan automáticamente."
+            "No se renuevan automáticamente.",
+            "gastos derivados de la acción formativa profesional marítima y sanitaria de desplazamiento, alojamiento y manutención",
+            "en el plazo de 15 días naturales, contados a partir del siguiente al de la finalización académica del curso",
+            "Los cursos son gestionados por las direcciones provinciales del ISM donde se encuentre empadronado.",
+            "aplicando el criterio temporal de antigüedad en la presentación de las solicitudes",
+            "tendrán prioridad en la realización de un curso, aquellos que presenten un certificado de empresa"
           ]
         },
         {
