@@ -3461,6 +3461,18 @@
         "link": "PERMITTED",
         "extract": "NOT_PERMITTED"
       }
+    },
+    {
+      "host": "rbb-vr.de",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://rbb-vr.de/impressum/",
+      "readOn": "2026-12-28",
+      "finding": "The legal notice allows copies for private and own use only and requires written approval to distribute copies or extracts. A request sent on 2026-12-27 has no recorded answer.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
