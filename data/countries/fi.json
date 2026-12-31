@@ -533,48 +533,6 @@
           }
         }
       ]
-    },
-    {
-      "id": "fi-ita-suomen-mestari-kisalli",
-      "generatorId": "claude-2",
-      "name": "Itä-Suomen Mestari-kisälli 2025–2027",
-      "kind": "SUCCESSION_SERVICE",
-      "status": "ACTIVE",
-      "scope": {
-        "level": "NATIONAL"
-      },
-      "operator": "SavonLuotsi Leader ry",
-      "operatorType": "NONPROFIT",
-      "whatItOffers": "Itäsuomalainen mestari–kisälli-hanke kaupallisessa kalastuksessa: kisälli työskentelee yhteensä kuuden kuukauden ajan mestarikalastajan mukana. Hankkeen tavoitteisiin kuuluu edistää sukupolven- ja omistajanvaihdoksia.",
-      "whoCanUseIt": "Hanke koskee Itä-Suomea. Se on suunnattu kalastuksesta kiinnostuneille nuorille kisälleiksi ja ammattikalastajille mestareiksi.",
-      "howToAccess": "Hakuaika kisälleille ja mestareille oli 9.2.2026–15.3.2026. Kysy mahdollisista vapaista paikoista Itä-Suomen kalaleaderista.",
-      "accessUrl": "https://kalanvuoksi.fi/mestari-kisalli-haku/",
-      "sources": [
-        {
-          "url": "https://maaseutuverkosto.fi/projects/ita-suomen-mestari-kisalli-2025-2027/",
-          "title": "Maaseutuverkosto: Itä-Suomen Mestari-kisälli 2025-2027",
-          "consultedOn": "2026-12-31",
-          "quotes": [
-            "SavonLuotsi Leader ry",
-            "07.11.2025 - 30.09.2027",
-            "Kisälli osallistuu yhteensä kuuden kuukauden ajan mestari-kalastajan päivittäiseen työhön.",
-            "edistää sukupolven- ja omistajanvaihdoksia kaupallisessa kalastuksessa"
-          ]
-        },
-        {
-          "url": "https://kalanvuoksi.fi/mestari-kisalli-haku/",
-          "title": "Kalanvuoksi: Mestari-kisälli haku",
-          "consultedOn": "2026-12-31",
-          "quotes": [
-            "Itä-Suomen kalatalousyrityksille avautuu ”Mestari-Kisälli” -toiminta.",
-            "tarjota kiinnostuneille nuorille mahdollisuus käytännölliseen koulutukseen ja ammattikalastuksen kokeilemiseen",
-            "9.2.2026-15.3.2026"
-          ]
-        }
-      ],
-      "notes": "Ilmoitettu hakuaika on päättynyt. Hankkeen voimassaolo ei tarkoita, että paikkoja on vapaana.",
-      "metaTitle": "Mestari-kisälli: kaupalliseen kalastukseen Itä-Suomessa",
-      "metaDescription": "Itä-Suomen mestari-kisälli-hanke 2025–2027: oppia kaupallisesta kalastuksesta mestarikalastajan mukana ja tukea jatkajille."
     }
   ],
   "news": [],

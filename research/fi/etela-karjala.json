@@ -6,7 +6,7 @@
     "region": "etela-karjala"
   },
   "language": "fi",
-  "updatedOn": "2026-12-27",
+  "updatedOn": "2026-12-31",
   "context": ["Alue on maantieteellinen hakuyksikkö. Viranomaisen toimivalta ja ammatillinen käyttö on tarkistettava lähteistä."],
   "portals": [],
   "openData": [],
@@ -81,6 +81,17 @@
       "reason": "Suomi.fi-palvelukuvaus tarkistettu: luvan enimmäiskesto, myöntämisen edellytys ja hakutapa. Palvelukuvaukset ovat CC0-lisenssillä.",
       "checkedOn": "2026-12-05",
       "resourceId": "fi-alueellinen-kaupallisen-kalastuksen-lupa"
+    },
+    {
+      "id": "lead-fi-etela-karjala-mestari-kisalli",
+      "name": "Mestari-kisälli 2025–2027 (Etelä-Karjala)",
+      "url": "https://maaseutuverkosto.fi/projects/ita-suomen-mestari-kisalli-2025-2027/",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ADMITTED",
+      "resourceId": "fi-etela-karjala-mestari-kisalli",
+      "reason": "Hankesivu ja hakuilmoitus luettu selaimella; sivustoilla on vain yleinen tekijänoikeusmerkintä.",
+      "foundBy": "fi-etela-karjala-vessel",
+      "checkedOn": "2026-12-31"
     }
   ],
   "log": [
@@ -98,6 +109,11 @@
       "date": "2026-12-27",
       "by": "Claude (claude-sonnet-5-6)",
       "summary": "Odotetut välineet vastattiin valtakunnallisilla lähteillä; alueen omia lähteitä ei luettu tässä."
+    },
+    {
+      "date": "2026-12-31",
+      "by": "CLAUDE (Claude Code)",
+      "summary": "Lisätty Itä-Suomen mestari–kisälli-hanke."
     }
   ],
   "instrumentChecks": [

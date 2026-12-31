@@ -4,12 +4,17 @@
   "country": "FI",
   "region": "etela-karjala",
   "officialName": "Etelä-Karjala",
-  "published": "2026-12-05",
-  "summary": "Täällä ovat kaupallista kalastusta ja vesiviljelyä koskevat valtakunnalliset ja EU:n resurssit, joita sovelletaan myös Etelä-Karjalassa. Maakunnan omia resursseja ei ole vielä dokumentoitu.",
+  "published": "2026-12-31",
+  "summary": "Täällä ovat kaupallista kalastusta ja vesiviljelyä koskevat valtakunnalliset ja EU:n resurssit sekä yksi Etelä-Karjalassa toimiva alueellinen hanke.",
   "coverage": {
-    "status": "NOT_STARTED",
-    "note": "Maakunnan omien lähteiden tarkistus tätä hakemistoa varten on vielä kesken.",
-    "methods": []
+    "status": "PARTIAL",
+    "note": "Yksi alueellinen hanke on dokumentoitu; muita maakunnan omia lähteitä ei ole vielä käyty läpi.",
+    "methods": [
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "Itä-Suomen kalaleaderin sivut (kalanvuoksi.fi) ja Maaseutuverkoston hankesivu."
+      }
+    ]
   },
   "metadata": {
     "language": "fi",
@@ -23,7 +28,62 @@
       }
     ]
   },
-  "resources": [],
+  "resources": [
+    {
+      "id": "fi-etela-karjala-mestari-kisalli",
+      "generatorId": "claude-2",
+      "name": "Mestari-kisälli 2025–2027 (Etelä-Karjala)",
+      "kind": "SUCCESSION_SERVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "SavonLuotsi Leader ry",
+      "operatorType": "NONPROFIT",
+      "whatItOffers": "Itä-Suomen kaupallisen kalastuksen mestari–kisälli-hankkeessa muodostetaan kuusi mestari–kisälli-paria. Parit toimivat yhdessä vuoden ajan, ja kisälli osallistuu mestarikalastajan käytännön työhön yhteensä kuuden kuukauden ajan. Hankkeen tavoitteena on muun muassa edistää sukupolven- ja omistajanvaihdoksia kaupallisessa kalastuksessa.",
+      "whoCanUseIt": "Hanke on Itä-Suomen kalaleaderin alueella, johon kuuluu Etelä-Karjala. Se on suunnattu Itä-Suomen kalatalousyrityksille, kalastuksesta kiinnostuneille nuorille kisälleiksi ja ammattikalastajille mestareiksi.",
+      "howToAccess": "Kisällien ja mestarien hakuaika oli 9.2.2026–15.3.2026. Hakuilmoituksessa on erilliset hakemuslinkit kisälleille ja mestareille. Kysy mahdollisista uusista hakukierroksista Itä-Suomen kalatalousryhmältä hakuilmoituksen Lisätiedot-kohdan yhteystietojen kautta.",
+      "accessUrl": "https://kalanvuoksi.fi/mestari-kisalli-haku/",
+      "sources": [
+        {
+          "url": "https://maaseutuverkosto.fi/projects/ita-suomen-mestari-kisalli-2025-2027/",
+          "title": "Maaseutuverkosto: Itä-Suomen Mestari-kisälli 2025-2027",
+          "consultedOn": "2026-12-31",
+          "quotes": [
+            "SavonLuotsi Leader ry",
+            "07.11.2025 - 30.09.2027",
+            "Kisälli osallistuu yhteensä kuuden kuukauden ajan mestari-kalastajan päivittäiseen työhön.",
+            "edistää sukupolven- ja omistajanvaihdoksia kaupallisessa kalastuksessa",
+            "Itä-Suomen kalaleader"
+          ]
+        },
+        {
+          "url": "https://kalanvuoksi.fi/mestari-kisalli-haku/",
+          "title": "Kalanvuoksi: Mestari-kisälli haku",
+          "consultedOn": "2026-12-31",
+          "quotes": [
+            "Itä-Suomen kalatalousyrityksille avautuu ”Mestari-Kisälli” -toiminta.",
+            "tarjota kiinnostuneille nuorille mahdollisuus käytännölliseen koulutukseen ja ammattikalastuksen kokeilemiseen",
+            "9.2.2026-15.3.2026",
+            "Alueeltamme tullaan valitsemaan kuusi mestari-kisälli paria vuoden kestävään hankkeeseen.",
+            "Linkki kisälli hakemukseen",
+            "Linkki mestari hakemukseen"
+          ]
+        },
+        {
+          "url": "https://kalanvuoksi.fi/tietoa-ryhmasta/",
+          "title": "Kalanvuoksi: Itä-Suomen Kalaleaderin alue",
+          "consultedOn": "2026-12-31",
+          "quotes": [
+            "Itä-Suomen Kalaleaderin alue kattaa Etelä- ja Pohjois-Karjalan (pois lukien Lieksan kaupungin alue) sekä Etelä- ja Pohjois-Savon alueet."
+          ]
+        }
+      ],
+      "notes": "Hanke on käynnissä 30.09.2027 asti. Ilmoitettu hakuaika on päättynyt, eikä hankkeen voimassaolo tarkoita, että paikkoja olisi vapaana.",
+      "metaTitle": "Mestari-kisälli kalastukseen: Etelä-Karjala",
+      "metaDescription": "Mestari-kisälli 2025–2027 Etelä-Karjalassa: oppia kaupallisesta kalastuksesta mestarikalastajan mukana ja tukea jatkajille."
+    }
+  ],
   "news": [],
   "limitations": []
 }
