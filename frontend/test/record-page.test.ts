@@ -152,3 +152,30 @@ test("no code from the schema reaches a reader", () => {
     }
   }
 });
+
+test("the French capacity form is a direct PDF action linked to its quoted source", () => {
+  const page = readFileSync(path.join(DIST, "fr/ressources/fr-reservation-capacite-permis-exploitation/index.html"), "utf8");
+  assert.ok(page.includes('href="https://www.formulaires.service-public.gouv.fr/gf/cerfa_15730.do"'));
+  assert.ok(page.includes("Formulaire de réservation de capacité"));
+  assert.ok(page.includes(" (PDF)"));
+  assert.ok(page.includes('href="#source-1"'));
+});
+
+test("the French operating-permit page keeps the source without promoting the old form", () => {
+  const page = readFileSync(path.join(DIST, "fr/ressources/fr-demande-permis-mise-en-exploitation/index.html"), "utf8");
+  assert.ok(page.includes('href="https://entreprendre.service-public.gouv.fr/vosdroits/R46003"'));
+  assert.ok(!page.includes('href="https://www.formulaires.service-public.gouv.fr/gf/cerfa_15595.do"'));
+});
+
+test("the Spanish vessel operator-change page links to the electronic start and its source", () => {
+  const page = readFileSync(path.join(DIST, "es/recursos/es-cambio-armador-buque/index.html"), "utf8");
+  assert.ok(page.includes("portlet_bus?id_procedimiento=873&amp;identificador_paso=PREINICIO&amp;sub_organo=28"));
+  assert.ok(page.includes("Acceder al inicio electrónico del trámite"));
+  assert.ok(page.includes('href="#source-1"'));
+});
+
+test("the German fishing-school admission PDF is available as an official action", () => {
+  const page = readFileSync(path.join(DIST, "de/angebote/de-seefahrtschule-cuxhaven-fischerei/index.html"), "utf8");
+  assert.ok(page.includes('href="https://seefahrtschule.de/wp-content/uploads/2025/01/Aufnahmeantrag_BK-BKue.pdf"'));
+  assert.ok(page.includes("Anmeldeformular für BKW/BKü (PDF)"));
+});

@@ -3,7 +3,7 @@
   "schemaVersion": "1.0.0",
   "country": "ES",
   "officialName": "España",
-  "published": "2026-12-27",
+  "published": "2026-12-29",
   "summary": "Recursos sobre cómo hacerse cargo de un barco de pesca o una explotación de acuicultura en España, cambiar su titularidad, consultar las cuotas de pesca y encontrar ayudas, permisos y formación.",
   "coverage": {
     "status": "PARTIAL",
@@ -266,9 +266,10 @@
         {
           "url": "https://sede.mapa.gob.es/portal/site/seMAPA/ficha-procedimiento?procedure_suborg_responsable=28&procedure_etiqueta_pdu=null&procedure_id=873&by=type",
           "title": "Sede del MAPA: cambio de armador y actualización de datos del armador o propietario",
-          "consultedOn": "2026-12-23",
+          "consultedOn": "2026-12-29",
           "quotes": [
             "Solicitud de cambio de armador/a de un buque de pesca de lista 3ª",
+            "Inicio del Procedimiento de Forma Electrónica",
             "Que la cesión de uso esté anotada en la hoja de asiento.",
             "con efecto del silencio Caducidad",
             "Formulario de solicitud electrónico",
@@ -288,6 +289,15 @@
           "title": "Ley 5/2023, de pesca sostenible e investigación pesquera",
           "consultedOn": "2026-12-15",
           "quotes": ["En caso de cambio de armador, el nuevo armador deberá comunicarlo al Ministerio de Agricultura, Pesca y Alimentación"]
+        }
+      ],
+      "officialActions": [
+        {
+          "label": "Acceder al inicio electrónico del trámite",
+          "url": "https://sede.mapa.gob.es/portal/site/seMAPA/portlet_bus?id_procedimiento=873&identificador_paso=PREINICIO&sub_organo=28",
+          "sourceUrl": "https://sede.mapa.gob.es/portal/site/seMAPA/ficha-procedimiento?procedure_suborg_responsable=28&procedure_etiqueta_pdu=null&procedure_id=873&by=type",
+          "sourceQuote": "Inicio del Procedimiento de Forma Electrónica",
+          "verifiedOn": "2026-12-29"
         }
       ]
     },

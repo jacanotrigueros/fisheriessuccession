@@ -28,6 +28,12 @@ the diff. `master` receives releases only; work in progress is listed under Unre
 
 - Show a documented opening date in static call summaries so a future call does not remain labelled upcoming after that date.
 
+## Unreleased
+
+- Show verified direct official actions alongside their cited source and reading date, with link-only permissions checked separately.
+- Link to the electronic start of the Spanish vessel operator-change procedure.
+- Link to the existing Cuxhaven fishing school admission form.
+
 ## 1.22.0 — 2026-12-28
 
 - Add 108 records across the European layer and member states: aid, training, rules, official portals, advice and succession services.

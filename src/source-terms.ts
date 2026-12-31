@@ -48,7 +48,12 @@ export function loadSourceTerms(registerPath = SOURCE_TERMS_PATH): SourceTerms {
  */
 /** The shape this reads, named rather than asserted: every place a data file puts an address. */
 type Addressed = {
-  resources?: readonly { accessUrl?: string; sources?: readonly { url?: string }[]; calls?: readonly { sourceUrl?: string }[] }[];
+  resources?: readonly {
+    accessUrl?: string;
+    sources?: readonly { url?: string }[];
+    calls?: readonly { sourceUrl?: string }[];
+    officialActions?: readonly { url?: string }[];
+  }[];
   news?: readonly { sources?: readonly { url?: string }[] }[];
 };
 
@@ -66,6 +71,21 @@ export function addressesIn(snapshot: Addressed): string[] {
     for (const source of item.sources ?? []) add(source.url);
   }
   return urls;
+}
+
+/** Action destinations are linked, not quoted: their evidence is a separate cited source. */
+export function actionAddressesIn(snapshot: Addressed): string[] {
+  return (snapshot.resources ?? []).flatMap((resource) =>
+    (resource.officialActions ?? []).flatMap((action) => (action.url ? [action.url] : [])),
+  );
+}
+
+/** A link-only destination still needs a reading and must not be reserved or refused. */
+export function refusesActionLink(register: SourceTerms, url: string): Reading | null {
+  const reading = readingFor(register, url);
+  if (reading === null) return null;
+  if (reading.ground === "UNRESERVED") return null;
+  return reading.uses.link === "PERMITTED" ? null : reading;
 }
 
 /** A host without its www, which is how a register entry is written and how an address is compared. */
