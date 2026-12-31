@@ -272,13 +272,12 @@
       "operator": "Žuvininkystės tarnyba prie Lietuvos Respublikos žemės ūkio ministerijos",
       "operatorType": "PUBLIC",
       "whatItOffers": "Tarnyba aprašo, kuriuos verslinės ir specialiosios žvejybos jūrų vandenyse leidimus ji išduoda, pagal kokias taisykles ir už kokią rinkliavą, ir skelbia perleidžiamųjų teisių registrą.",
-      "whoCanUseIt": "Žvejybos jūrų vandenyse leidimo norintys ar žvejybos teises perimti ketinantys ūkio subjektai.",
       "howToAccess": "Perskaitykite leidimų puslapį ir jame nurodytas taisykles, o dėl savo atvejo kreipkitės į Žuvininkystės tarnybą jos svetainėje nurodytais kontaktais.",
       "accessUrl": "https://zuv.lrv.lt/lt/paslaugos/licencijos-leidimai/",
-      "targetProfiles": ["GENERAL", "SUCCESSOR"],
+      "targetProfiles": ["GENERAL"],
       "languages": ["lt"],
       "calls": [],
-      "notes": "Laivo ar įmonės įsigijimas savaime nesuteikia leidimo ar žvejybos teisių. Puslapiuose nurodytos senesnės atnaujinimo datos; prieš veikdami patikrinkite galiojančias taisykles.",
+      "notes": "Šiuose puslapiuose nepaaiškinta, kaip laivo ar įmonės įsigijimas paveikia leidimus ar žvejybos teises. Prieš priimdami sprendimą patikrinkite galiojančias taisykles.",
       "sources": [
         {
           "url": "https://zuv.lrv.lt/lt/paslaugos/licencijos-leidimai/",
