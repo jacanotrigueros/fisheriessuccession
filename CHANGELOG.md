@@ -3,7 +3,7 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
-## Unreleased
+## 1.24.0 — 2026-12-31
 
 - Show open and upcoming calls, not only closed ones, beside each first-establishment grant on country pages, with a padlock or clock and its date.
 - Link country and region pages to their open calls when a dated one is documented.
