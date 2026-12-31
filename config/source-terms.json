@@ -3308,6 +3308,57 @@
       }
     },
     {
+      "host": "rbb-vr.de",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://rbb-vr.de/impressum/",
+      "readOn": "2026-12-28",
+      "finding": "The legal notice allows copies for private and own use only and requires written approval to distribute copies or extracts. A request sent on 2026-12-27 has no recorded answer.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "zuv.lrv.lt",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://zuv.lrv.lt/lt/",
+      "readOn": "2026-12-28",
+      "finding": "The home page, the services pages and the site map link no legal notice or terms of reuse; the footer carries contacts and cookie settings only. Records quote briefly, with attribution and a link.",
+      "route": "Short attributed quotes and a link; withdraw on request.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "dfa.gov.mt",
+      "ground": "NO_PERMISSION",
+      "termsUrl": "https://www.gov.mt/en/Pages/Terms-of-use.aspx",
+      "readOn": "2026-12-28",
+      "finding": "The Department links to the Government of Malta terms of use. All intellectual property rights are reserved. Printing copies and downloading extracts are permitted for personal reference. Linking is permitted subject to conditions. No permission for republication was identified.",
+      "route": "Do not quote or publish from this host without permission.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "ma-hal.hu",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://ma-hal.hu/",
+      "readOn": "2026-12-28",
+      "finding": "No legal notice or terms page is linked on the site; its footer carries only the general line \"Minden jog fenntartva\". Records quote briefly, with attribution and a link.",
+      "route": "Short attributed quotes and a link; withdraw on request.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
       "host": "klaipedosgrupe.lt",
       "ground": "UNRESERVED",
       "termsUrl": "https://klaipedosgrupe.lt/kvietimai/",
@@ -3474,18 +3525,6 @@
         "quote": "PERMITTED",
         "link": "PERMITTED",
         "extract": "NOT_PERMITTED"
-      }
-    },
-    {
-      "host": "rbb-vr.de",
-      "ground": "NO_PERMISSION",
-      "termsUrl": "https://rbb-vr.de/impressum/",
-      "readOn": "2026-12-28",
-      "finding": "The legal notice allows copies for private and own use only and requires written approval to distribute copies or extracts. A request sent on 2026-12-27 has no recorded answer.",
-      "uses": {
-        "quote": "UNKNOWN",
-        "link": "UNKNOWN",
-        "extract": "UNKNOWN"
       }
     },
     {

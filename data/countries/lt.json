@@ -3,7 +3,7 @@
   "schemaId": "country-snapshot",
   "country": "LT",
   "officialName": "Lietuva",
-  "published": "2026-12-27",
+  "published": "2026-12-28",
   "summary": "Čia rasite informaciją apie įstatymo nuostatas dėl žūklės laivo ir žvejybos teisių perleidimo bei žuvų nuosavybės akvakultūros ūkyje.",
   "coverage": {
     "status": "PARTIAL",
@@ -16,6 +16,10 @@
       {
         "method": "OFFICIAL_PORTAL",
         "detail": "https://www.silutespmc.lt/padaliniai/zuvininkystes-sektorinis-praktinio-mokymo-centras"
+      },
+      {
+        "method": "OFFICIAL_PORTAL",
+        "detail": "https://zuv.lrv.lt/lt/paslaugos/licencijos-leidimai/"
       }
     ]
   },
@@ -42,6 +46,13 @@
         "tool": "CLAUDE",
         "model": "Claude Sonnet 5.6",
         "processedAt": "2026-12-27",
+        "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-portals-2026-12-28",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-28",
         "promptVersion": "1.1.0"
       }
     ]
@@ -246,6 +257,51 @@
       "notes": "Akademijos programų sąraše nenurodyta, kada vyks šie mokymai ir ar į juos šiuo metu galima registruotis. Sąraše taip pat nepaaiškinta, kokias pareigas galima eiti baigus mokymus.",
       "metaTitle": "Žvejybos laivų denio vadovų kursai",
       "metaDescription": "Jūrininkų mokymo centro programų sąraše yra kursai 24 metrų ir ilgesnių žvejybos laivų denio tarnybos vadovaujantiems specialistams."
+    },
+    {
+      "id": "lt-zuvininkystes-tarnyba",
+      "generatorId": "claude-portals-2026-12-28",
+      "name": "Žuvininkystės tarnybos paslaugos ir perleidžiamųjų teisių registras",
+      "metaTitle": "Žvejybos jūroje leidimai: kas juos išduoda Lietuvoje",
+      "metaDescription": "Žuvininkystės tarnybos puslapiai apie verslinės žvejybos jūrų vandenyse leidimus ir perleidžiamųjų teisių registrą.",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Žuvininkystės tarnyba prie Lietuvos Respublikos žemės ūkio ministerijos",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Tarnyba aprašo, kuriuos verslinės ir specialiosios žvejybos jūrų vandenyse leidimus ji išduoda, pagal kokias taisykles ir už kokią rinkliavą, ir skelbia perleidžiamųjų teisių registrą.",
+      "howToAccess": "Perskaitykite leidimų puslapį ir jame nurodytas taisykles, o dėl savo atvejo kreipkitės į Žuvininkystės tarnybą jos svetainėje nurodytais kontaktais.",
+      "accessUrl": "https://zuv.lrv.lt/lt/paslaugos/licencijos-leidimai/",
+      "targetProfiles": ["GENERAL"],
+      "languages": ["lt"],
+      "calls": [],
+      "notes": "Šiuose puslapiuose nepaaiškinta, kaip laivo ar įmonės įsigijimas paveikia leidimus ar žvejybos teises. Prieš priimdami sprendimą patikrinkite galiojančias taisykles.",
+      "sources": [
+        {
+          "url": "https://zuv.lrv.lt/lt/paslaugos/licencijos-leidimai/",
+          "title": "Licencijos (leidimai) - Žuvininkystės tarnyba",
+          "consultedOn": "2026-12-28",
+          "quotes": [
+            "Žuvininkystės tarnyba prie Lietuvos Respublikos žemės ūkio ministerijos išduoda Verslinės žvejybos jūrų vandenyse leidimus bei Specialiosios žvejybos jūrų vandenyse leidimus."
+          ],
+          "verification": {
+            "checkedOn": "2026-12-28",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://zuv.lrv.lt/lt/perleidziamuju-teisiu-registras/",
+          "title": "Perleidžiamųjų teisių registras - Žuvininkystės tarnyba",
+          "consultedOn": "2026-12-28",
+          "quotes": ["Perleidžiamųjų teisių registras"],
+          "verification": {
+            "checkedOn": "2026-12-28",
+            "method": "BROWSER"
+          }
+        }
+      ]
     }
   ],
   "news": [],
