@@ -6,7 +6,7 @@
     "region": "asturias"
   },
   "language": "es",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-31",
   "context": [
     "La división territorial de Principado de Asturias sirve para investigar recursos específicos y no supone que exista una ayuda o un permiso transferible.",
     "Los permisos de buque, las autorizaciones acuícolas y la propiedad del negocio son cuestiones diferentes: no se presume la transferencia automática de ninguno."
@@ -69,6 +69,11 @@
       "date": "2026-12-04",
       "by": "CLAUDE (Claude Code)",
       "summary": "Admitida la ficha asturias-ayuda-primer-barco-pesca tras leer la página y las condiciones de uso."
+    },
+    {
+      "date": "2026-12-31",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Ayuda para el primer barco: la ficha oficial citada no publica un importe; el registro no cambia."
     }
   ]
 }
