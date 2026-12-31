@@ -1,10 +1,14 @@
 import assert from "node:assert/strict";
-import { readFile } from "node:fs/promises";
+import { readdir, readFile } from "node:fs/promises";
 import { mock, test } from "node:test";
+
+import { decodeHTML } from "entities";
+
 import { LANGUAGES } from "../src/lib/language.ts";
 import { SEARCH_ALIASES } from "../src/lib/search-aliases.ts";
 
 import { applyKey, rankedPeriods } from "../public/apply.js";
+import { effectiveFilters, scopeFromPath, stateFromQuery } from "../public/search-scope.js";
 
 const dist = new URL("../dist/", import.meta.url);
 const fetchNetwork = globalThis.fetch;
@@ -285,4 +289,42 @@ test("a fish-farm purchase surfaces documented farm procedures before unrelated 
   assert.equal(query.counts.kind.POLICY, 3, "facets count the deduplicated union");
   const specific = await engine.query("comprar piscifactoría madrid", {}, []);
   assert.deepEqual(specific.results, [farm, boat], "a geographic qualifier must not be discarded");
+});
+
+/**
+ * Whether the link shows and what its search finds are worked out apart: one from the dates on the page,
+ * the other by the index. They are compared on every day either of them can change, not only today.
+ */
+test("the link to open calls shows exactly on the days its search has a result", async () => {
+  const pages = (await readdir(dist, { recursive: true })).filter((file) => file.endsWith("index.html"));
+  const links = new Map<string, { page: string; calls: { state: string; opens?: string; closes?: string }[] }>();
+  for (const page of pages) {
+    const html = await readFile(new URL(page.replaceAll("\\", "/"), dist), "utf8");
+    const [tag] = /<a\b[^>]*\sdata-open-calls=[^>]*>/u.exec(html) ?? [];
+    if (!tag) continue;
+    const href = decodeHTML(/\shref="([^"]+)"/u.exec(tag)?.[1] ?? "");
+    links.set(href, { page, calls: JSON.parse(decodeHTML(/\sdata-open-calls="([^"]+)"/u.exec(tag)?.[1] ?? "[]")) });
+  }
+  assert.ok(links.size > 0, "no page offers its open calls");
+
+  const shifted = (day: string, by: number): string => new Date(Date.parse(day) + by * 86_400_000).toISOString().slice(0, 10);
+  const wrong: string[] = [];
+  for (const [href, { page, calls }] of links) {
+    const { pathname, search } = new URL(href, "https://example.org");
+    const country = scopeFromPath("/", pathname)?.country ?? null;
+    const { selected } = stateFromQuery(search, country);
+    const filters = effectiveFilters(selected, country, ["EU"]);
+    const days = new Set(
+      calls.flatMap(({ opens, closes }) => [
+        ...(opens ? [shifted(opens, -1), opens] : []),
+        ...(closes ? [closes, shifted(closes, 1)] : []),
+      ]),
+    );
+    for (const day of days) {
+      const shown = calls.some((call) => applyKey(call, "", day) === "openByDates");
+      const { results } = await engine.query("", filters, [], day);
+      if (shown !== results.length > 0) wrong.push(`${page} on ${day}: link ${shown ? "shown" : "hidden"}, ${results.length} results`);
+    }
+  }
+  assert.deepEqual(wrong, []);
 });
