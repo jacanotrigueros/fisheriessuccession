@@ -5,7 +5,7 @@
     "country": "SI"
   },
   "language": "sl",
-  "updatedOn": "2026-12-27",
+  "updatedOn": "2026-12-31",
   "context": [
     "Dne 15. decembra 2026 sta bili prebrani strani GOV.SI o prenosu vodnega dovoljenja in o javnem razpisu ESPRA. Dovoljenja za gospodarski ribolov, koncesije, usposabljanje in regionalne podpore še niso dokumentirani."
   ],
@@ -120,6 +120,11 @@
       "date": "2026-12-27",
       "by": "CLAUDE",
       "summary": "Prenos vodnega dovoljenja je storitev z obrazcem in navodili za vložitev, zato je zdaj razvrščen kot storitev prenosa."
+    },
+    {
+      "date": "2026-12-31",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Naložbe male vrednosti v akvakulturi: stran navaja le skupna razpisana sredstva, ne zneska na upravičenca; zapis ostaja nespremenjen."
     }
   ]
 }
