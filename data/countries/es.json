@@ -161,9 +161,9 @@
       },
       "operator": "Instituto Social de la Marina",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Cursos presenciales de formación profesional marítima y sanitaria, gratuitos para sus beneficiarios, según un plan anual. Entre ellos está el de marinero pescador, de 25 horas lectivas.",
-      "whoCanUseIt": "Personas afiliadas al Régimen Especial del Mar, en alta o asimiladas, con nacionalidad de la Unión Europea o del Espacio Económico Europeo y residencia en España, o extranjeros con permiso de trabajo y residencia. También quienes, al presentar la solicitud, sean demandantes de una ocupación del sector marítimo pesquero.",
-      "howToAccess": "Presenta una solicitud por cada tipo de curso en una dirección provincial o local del Instituto Social de la Marina, o en la Sede Electrónica de la Seguridad Social con certificado digital. La solicitud vale 24 meses.",
+      "whatItOffers": "Cursos presenciales de formación profesional marítima y sanitaria, gratuitos para sus beneficiarios, según un plan anual. La ficha del curso de marinero pescador (C10) indica 25 horas lectivas. Las horas y las plazas del plan de 2027 son orientativas.",
+      "whoCanUseIt": "Trabajadores españoles o nacionales de la Unión Europea o del Espacio Económico Europeo que residan en España, y extranjeros con permiso de trabajo y residencia en vigor, afiliados y en alta o situación asimilada en el Régimen Especial del Mar al presentar la solicitud. También quienes, sin pertenecer al grupo anterior, sean entonces demandantes de una ocupación del sector marítimo pesquero. Cada curso tiene requisitos propios. Para el de marinero pescador, al solicitarlo hace falta una declaración responsable de no padecer una enfermedad que impida la formación, un certificado médico que lo acredite o el certificado de aptitud para el embarque; cuando haya preselección y mientras dure el curso se exige alguno de los dos certificados en vigor.",
+      "howToAccess": "Presenta una solicitud por cada tipo de curso en una dirección provincial o local del Instituto Social de la Marina, en la Sede Electrónica de la Seguridad Social o en los lugares del artículo 16.4 de la Ley 39/2015. Puedes mantener vigentes hasta cinco solicitudes. Cada una vale 24 meses desde el día siguiente a su presentación y no se renueva automáticamente.",
       "accessUrl": "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/TrabajadoresMar/29482/2427/50361/50362",
       "sources": [
         {
@@ -174,7 +174,9 @@
             "El Instituto Social de la Marina impartirá los cursos de formación con carácter gratuito para sus beneficiarios",
             "Los cursos de formación profesional marítima y sanitaria que imparte el ISM son presenciales.",
             "Los interesados deberán formalizar una solicitud debidamente cumplimentada y firmada para cada tipo de curso",
-            "La solicitud tendrá una validez de 24 meses, a contar desde el día siguiente al de su fecha de presentación."
+            "La solicitud tendrá una validez de 24 meses, a contar desde el día siguiente al de su fecha de presentación.",
+            "Los solicitantes podrán presentar y mantener activas un máximo de cinco solicitudes.",
+            "No se renuevan automáticamente."
           ]
         },
         {
@@ -184,14 +186,30 @@
           "quotes": [
             "que estén afiliados y en situación de alta o asimilada al alta, incluidos los trabajadores fijos discontinuos, en el Régimen Especial de la Seguridad Social de los Trabajadores del Mar",
             "que en el momento de presentar la solicitud sean demandantes de una ocupación del sector marítimo pesquero.",
-            "Modificación del Plan de Formación 2027"
+            "Modificación del Plan de Formación 2027",
+            "consignados para cada uno de los cursos incluidos en el Plan de Formación 2027 son orientativos"
           ]
         },
         {
           "url": "https://www.seg-social.es/descarga/es/20241004-C10",
           "title": "Ficha del curso Marinero Pescador (C10)",
           "consultedOn": "2026-12-31",
-          "quotes": ["MARINERO PESCADOR (C10)", "25 horas lectivas."]
+          "quotes": [
+            "MARINERO PESCADOR (C10)",
+            "25 horas lectivas.",
+            "Declaración responsable de no padecer enfermedad física o psíquica que le impida desarrollar la formación solicitada",
+            "En el momento de ser preseleccionado/a para la realización del curso, si fuera el caso, y durante toda la realización del mismo",
+            "Certificado médico de aptitud para el embarque marítimo en vigor."
+          ]
+        },
+        {
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-7512",
+          "title": "BOE: Real Decreto 292/2018, formación profesional marítima y sanitaria del ISM",
+          "consultedOn": "2026-12-31",
+          "quotes": [
+            "Podrán ser beneficiarios de la formación impartida por el ISM los trabajadores de nacionalidad española o nacionales de un estado miembro de la Unión Europea o del Espacio Económico Europeo que residan en España y los extranjeros que cuenten con permiso de trabajo y residencia en vigor",
+            "En cualesquiera de los lugares previstos en el artículo 16.4 de la Ley 39/2015"
+          ]
         }
       ],
       "notes": "Las páginas leídas no muestran fecha de última actualización; se indica la fecha de consulta. La existencia del plan no indica que haya un curso con plazas en una fecha concreta.",
