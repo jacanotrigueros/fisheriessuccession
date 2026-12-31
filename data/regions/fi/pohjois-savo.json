@@ -47,7 +47,7 @@
       },
       "operator": "SavonLuotsi Leader ry",
       "operatorType": "NONPROFIT",
-      "whatItOffers": "Itä-Suomen kaupallisen kalastuksen mestari–kisälli-hankkeessa muodostetaan kuusi mestari–kisälli-paria. Parit toimivat yhdessä vuoden ajan, ja kisälli osallistuu mestarikalastajan käytännön työhön yhteensä kuuden kuukauden ajan. Hankkeen tavoitteena on muun muassa edistää sukupolven- ja omistajanvaihdoksia kaupallisessa kalastuksessa. Työsuhteesta riippuen työajan korvaus maksetaan joko mestarille tai kisällille: hakuilmoituksen mukaan 6 kuukaudelta yhteensä 6000 € paria kohti. Hankekuvauksen mukaan kisälli voi lisäksi suorittaa oppisopimuksella kaupallisen kalastajan ammattitutkinnon tai sen osia.",
+      "whatItOffers": "Itä-Suomen kaupallisen kalastuksen mestari–kisälli-hankkeessa muodostetaan kuusi mestari–kisälli-paria. Parit toimivat yhdessä vuoden ajan, ja kisälli osallistuu mestarikalastajan käytännön työhön yhteensä kuuden kuukauden ajan. Hankkeen tavoitteena on muun muassa edistää sukupolven- ja omistajanvaihdoksia kaupallisessa kalastuksessa. Työsuhteesta riippuen työajan korvaus maksetaan joko mestarille tai kisällille: hakuilmoituksen mukaan 6 kuukaudelta yhteensä 6000 € paria kohti. Hankekuvauksen mukaan kisälli voi lisäksi suorittaa oppisopimuksella kaupallisen kalastajan ammattitutkinnon tai sen osia. Harjoittelujaksot suunnitellaan yksilöllisesti, ja kisälli pitää kirjaa suunnitelman toteutumisesta ja päivittäisistä kokemuksistaan. Jakson päätteeksi annetaan todistus, jossa eritellään toteutunut harjoittelu.",
       "whoCanUseIt": "Hanke on Itä-Suomen kalaleaderin alueella, johon kuuluu Pohjois-Savo. Se on suunnattu Itä-Suomen kalatalousyrityksille, kalastuksesta kiinnostuneille nuorille kisälleiksi ja ammattikalastajille mestareiksi.",
       "howToAccess": "Kisällien ja mestarien hakuaika oli 9.2.2026–15.3.2026. Hakuilmoituksessa on erilliset hakemuslinkit kisälleille ja mestareille. Kysy mahdollisista uusista hakukierroksista Itä-Suomen kalatalousryhmältä hakuilmoituksen Lisätiedot-kohdan yhteystietojen kautta.",
       "accessUrl": "https://kalanvuoksi.fi/mestari-kisalli-haku/",
@@ -77,7 +77,10 @@
             "Linkki kisälli hakemukseen",
             "Linkki mestari hakemukseen",
             "Työsuhteesta riippuen joko mestarille tai kisällille maksetaan korvaus työajasta.",
-            "6kk yht 6000 € parille"
+            "6kk yht 6000 € parille",
+            "Yksilöllisen harjoittelujakson rungon muodostaa harjoittelusuunnitelma",
+            "Harjoittelija pitää kirjaa suunnitelman toteutumisesta",
+            "luovutetaan jakson suorittamisesta todistus"
           ]
         },
         {
