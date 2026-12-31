@@ -90,6 +90,10 @@ export function evaluate(check: PlannedCheck, page: FetchedPage): CheckReport {
       `the page has almost no readable text (${document.text.length} characters); it is probably rendered by JavaScript`,
     );
   }
+  if (missing && document.partlyUnreadable) {
+    notes.push(`${missing} of ${quotes.length} quote(s) not found, but part of the document extracts as unreadable characters`);
+    return { ...base, status: "UNCHECKED", notes, quotes };
+  }
   if (missing) notes.push(`${missing} of ${quotes.length} quote(s) not found on the page`);
   return { ...base, status: missing ? "FAIL" : "PASS", notes, quotes };
 }
