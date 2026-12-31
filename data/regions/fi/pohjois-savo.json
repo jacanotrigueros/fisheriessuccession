@@ -25,13 +25,20 @@
         "tool": "OTHER",
         "model": "Territorial catalogue",
         "promptVersion": "1.0.0"
+      },
+      {
+        "id": "claude-2026-12-31",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-31",
+        "promptVersion": "2.1.0"
       }
     ]
   },
   "resources": [
     {
       "id": "fi-pohjois-savo-mestari-kisalli",
-      "generatorId": "claude-2",
+      "generatorId": "claude-2026-12-31",
       "name": "Mestari-kisälli 2025–2027 (Pohjois-Savo)",
       "kind": "SUCCESSION_SERVICE",
       "status": "ACTIVE",

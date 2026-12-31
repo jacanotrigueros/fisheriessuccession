@@ -114,6 +114,13 @@
         "model": "claude-sonnet-5-6",
         "processedAt": "2026-12-27",
         "promptVersion": "1.1.0"
+      },
+      {
+        "id": "claude-2026-12-31",
+        "tool": "CLAUDE",
+        "model": "claude-sonnet-5-6",
+        "processedAt": "2026-12-31",
+        "promptVersion": "2.1.0"
       }
     ]
   },
@@ -152,7 +159,7 @@
     },
     {
       "id": "es-formacion-maritima-ism",
-      "generatorId": "claude-2",
+      "generatorId": "claude-2026-12-31",
       "name": "Cursos de formación marítima del Instituto Social de la Marina",
       "kind": "TRAINING",
       "status": "ACTIVE",
@@ -162,7 +169,7 @@
       "operator": "Instituto Social de la Marina",
       "operatorType": "PUBLIC",
       "whatItOffers": "Cursos presenciales de formación profesional marítima y sanitaria, gratuitos para sus beneficiarios, según un plan anual. La ficha del curso de marinero pescador (C10) indica 25 horas lectivas. Las horas y las plazas del plan de 2027 son orientativas.",
-      "whoCanUseIt": "Trabajadores españoles o nacionales de la Unión Europea o del Espacio Económico Europeo que residan en España, y extranjeros con permiso de trabajo y residencia en vigor, afiliados y en alta o situación asimilada en el Régimen Especial del Mar al presentar la solicitud. También quienes, sin pertenecer al grupo anterior, sean entonces demandantes de una ocupación del sector marítimo pesquero. Cada curso tiene requisitos propios. Para el de marinero pescador, al solicitarlo hace falta una declaración responsable de no padecer una enfermedad que impida la formación, un certificado médico que lo acredite o el certificado de aptitud para el embarque; cuando haya preselección y mientras dure el curso se exige alguno de los dos certificados en vigor.",
+      "whoCanUseIt": "Trabajadores españoles o nacionales de la Unión Europea o del Espacio Económico Europeo que residan en España, y extranjeros con permiso de trabajo y residencia en vigor, afiliados y en alta o situación asimilada en el Régimen Especial del Mar al presentar la solicitud. También quienes, sin pertenecer al grupo anterior, sean entonces demandantes de una ocupación del sector marítimo pesquero. Cada curso tiene requisitos propios. Para el de marinero pescador, al solicitarlo hace falta una declaración responsable de no padecer una enfermedad que impida la formación, un certificado médico que lo acredite o el certificado de aptitud para el embarque; cuando haya preselección y mientras dure el curso se exige alguno de los dos certificados en vigor. Para acceder gratis a un curso obligatorio hay que acreditar que no se tiene en vigor el título o certificado que habilita, o que caduca dentro de los siete meses siguientes a la solicitud. Para un curso no obligatorio, no haberlo realizado antes.",
       "howToAccess": "Presenta una solicitud por cada tipo de curso en una dirección provincial o local del Instituto Social de la Marina, en la Sede Electrónica de la Seguridad Social o en los lugares del artículo 16.4 de la Ley 39/2015. Puedes mantener vigentes hasta cinco solicitudes. Cada una vale 24 meses desde el día siguiente a su presentación y no se renueva automáticamente.",
       "accessUrl": "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/TrabajadoresMar/29482/2427/50361/50362",
       "sources": [
@@ -208,11 +215,15 @@
           "consultedOn": "2026-12-31",
           "quotes": [
             "Podrán ser beneficiarios de la formación impartida por el ISM los trabajadores de nacionalidad española o nacionales de un estado miembro de la Unión Europea o del Espacio Económico Europeo que residan en España y los extranjeros que cuenten con permiso de trabajo y residencia en vigor",
-            "En cualesquiera de los lugares previstos en el artículo 16.4 de la Ley 39/2015"
+            "En cualesquiera de los lugares previstos en el artículo 16.4 de la Ley 39/2015",
+            "tendrá que acreditar que carece de un certificado o título en vigor que le habilite para el desempeño del citado puesto o actividad",
+            "siempre que la fecha de vencimiento del mismo se encuentre dentro de los siete meses siguientes a la fecha de solicitud",
+            "será necesario que no haya realizado dichos cursos con anterioridad",
+            "Última actualización publicada el 10/07/2024"
           ]
         }
       ],
-      "notes": "Las páginas leídas no muestran fecha de última actualización; se indica la fecha de consulta. La existencia del plan no indica que haya un curso con plazas en una fecha concreta.",
+      "notes": "Las páginas del ISM consultadas no indican fecha de última actualización. El texto consolidado del real decreto publicado en el BOE indica como última actualización publicada el 10/07/2024. La existencia del plan no indica que haya un curso con plazas en una fecha concreta.",
       "metaTitle": "Formación marítima del ISM en España: cómo solicitarla",
       "metaDescription": "Cursos presenciales del Instituto Social de la Marina para trabajadores del mar: quién puede apuntarse y cómo se solicita."
     },
