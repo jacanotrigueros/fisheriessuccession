@@ -161,11 +161,10 @@ test("the French capacity form is a direct PDF action linked to its quoted sourc
   assert.ok(page.includes('href="#source-1"'));
 });
 
-test("the French vessel operating-permit form links directly to the official PDF and its source", () => {
+test("the French operating-permit page keeps the source without promoting the old form", () => {
   const page = readFileSync(path.join(DIST, "fr/ressources/fr-demande-permis-mise-en-exploitation/index.html"), "utf8");
-  assert.ok(page.includes('href="https://www.formulaires.service-public.gouv.fr/gf/cerfa_15595.do"'));
-  assert.ok(page.includes("Formulaire de demande de permis"));
-  assert.ok(page.includes('href="#source-1"'));
+  assert.ok(page.includes('href="https://entreprendre.service-public.gouv.fr/vosdroits/R46003"'));
+  assert.ok(!page.includes('href="https://www.formulaires.service-public.gouv.fr/gf/cerfa_15595.do"'));
 });
 
 test("the Spanish vessel operator-change page links to the electronic start and its source", () => {

@@ -92,17 +92,7 @@
           ]
         }
       ],
-      "generatorId": "chatgpt-fr-2026",
-      "officialActions": [
-        {
-          "label": "Formulaire de demande de permis",
-          "url": "https://www.formulaires.service-public.gouv.fr/gf/cerfa_15595.do",
-          "sourceUrl": "https://entreprendre.service-public.gouv.fr/vosdroits/R46003",
-          "sourceQuote": "Remplir le formulaire",
-          "verifiedOn": "2026-12-29",
-          "format": "PDF"
-        }
-      ]
+      "generatorId": "chatgpt-fr-2026"
     },
     {
       "id": "fr-reservation-capacite-permis-exploitation",
