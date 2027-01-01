@@ -5,7 +5,7 @@
     "country": "SI"
   },
   "language": "sl",
-  "updatedOn": "2026-12-31",
+  "updatedOn": "2027-01-01",
   "context": [
     "Dne 15. decembra 2026 sta bili prebrani strani GOV.SI o prenosu vodnega dovoljenja in o javnem razpisu ESPRA. Dovoljenja za gospodarski ribolov, koncesije, usposabljanje in regionalne podpore še niso dokumentirani."
   ],
@@ -103,17 +103,17 @@
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Iskano je bilo usposabljanje. Uvrščen je izpit po programu usposabljanja za gospodarski ribolov (GOV.SI). Stran SPOT ni uporabljena, ker pogoji uporabe portala niso jasni glede ponovne objave."
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Portal ESPRA (GOV.SI) dodan 26. 12. 2026; svetovalne službe za ribiče v tem krogu niso bile iskane."
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "26. 12. 2026: dodana javna služba svetovanja (stanje neznano)."
     },
     {
@@ -123,8 +123,13 @@
     },
     {
       "date": "2026-12-31",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Naložbe male vrednosti v akvakulturi: stran navaja le skupna razpisana sredstva, ne zneska na upravičenca; zapis ostaja nespremenjen."
+    },
+    {
+      "date": "2027-01-01",
+      "by": "CLAUDE",
+      "summary": "Portal je povezan z evropskim skladom ESPRA, ki ga stran programa sama imenuje."
     }
   ]
 }
