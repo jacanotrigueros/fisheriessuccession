@@ -3,7 +3,7 @@
   "schemaId": "country-snapshot",
   "country": "IE",
   "officialName": "Ireland",
-  "published": "2026-12-27",
+  "published": "2027-01-01",
   "summary": "Find out which licences a fishing boat or an aquaculture site needs in Ireland, what the seller of a boat must tell the buyer about licence points, and what is published on the grant for a first fishing vessel.",
   "coverage": {
     "status": "PARTIAL",
@@ -247,7 +247,7 @@
       "languages": ["en"],
       "instrumentType": "GRANT",
       "whatItOffers": "As launched on 8 July 2024, the scheme pays up to 40% of the cost of a first fishing vessel, or of a share in one. The vessel must be second-hand, equipped for sea fishing and under 24 metres long, with 3 to 30 years on the register if it is under 12 metres and uses no towed gear, and 5 to 30 years otherwise. The Department's page does not say whether applications are open now.",
-      "whoCanUseIt": "People under 40 who have worked in the industry for at least five years or have relevant vocational training. Transfers within the same family up to the second degree are excluded.",
+      "whoCanUseIt": "When the scheme was launched in July 2024, it was for people under 40 who had worked in the industry for at least five years or had relevant vocational training. Transfers within the same family up to the second degree were excluded. A later call can set different conditions: check them with Bord Iascaigh Mhara.",
       "howToAccess": "The scheme is administered by Bord Iascaigh Mhara, which takes the applications.",
       "sources": [
         {

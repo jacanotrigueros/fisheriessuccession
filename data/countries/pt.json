@@ -370,8 +370,8 @@
       },
       "operator": "Autoridade de Gestão do MAR 2030",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Apoio não reembolsável do Mar 2030, em Portugal continental, para a primeira aquisição de uma embarcação de pesca, ou do direito de controlo dessa embarcação através da propriedade de pelo menos 33 % dela ou de participações equivalentes na empresa proprietária. A taxa de apoio público vai até 40 % das despesas elegíveis.",
-      "whoCanUseIt": "Jovens pescadores até 40 anos com cédula marítima válida, cinco anos de profissão ou qualificação adequada, e que nunca tenham sido proprietários ou comproprietários de uma embarcação de pesca; também sociedades detidas totalmente por pessoas nessas condições. A embarcação tem de ter até 24 metros, estar registada num porto do continente, ter estado no ficheiro da frota no máximo durante os 30 anos civis anteriores à candidatura e no mínimo três (pequena pesca costeira) ou cinco (outros tipos), e não ter sido transacionada nos 12 meses anteriores à candidatura.",
+      "whatItOffers": "Apoio não reembolsável do Mar 2030, em Portugal continental, para a primeira aquisição de uma embarcação de pesca, ou do direito de controlo dessa embarcação através da propriedade de pelo menos 33 % dela ou de participações equivalentes na empresa proprietária. A taxa de apoio público vai até 40 % das despesas elegíveis. O investimento elegível máximo na embarcação é calculado por avaliação independente e, numa aquisição parcial, na proporção da parte adquirida.",
+      "whoCanUseIt": "Jovens pescadores até 40 anos com cédula marítima válida, cinco anos de profissão ou qualificação adequada, e que nunca tenham sido proprietários ou comproprietários de uma embarcação de pesca; também sociedades detidas totalmente por pessoas nessas condições. A embarcação tem de ter até 24 metros, estar registada num porto do continente, ter estado no ficheiro da frota no máximo durante os 30 anos civis anteriores à candidatura e no mínimo três (pequena pesca costeira) ou cinco (outros tipos), e não ter sido transacionada nos 12 meses anteriores à candidatura. A embarcação tem ainda de estar licenciada ou licenciável para a pesca, equipada para a pesca profissional e pertencer a um segmento da frota em equilíbrio com as possibilidades de pesca.",
       "howToAccess": "A candidatura é apresentada online no Balcão dos Fundos (balcaofundosue.pt), com o formulário e os documentos listados no anexo A do aviso. O aviso indica candidaturas de 31 de outubro de 2023 a 31 de dezembro de 2027.",
       "accessUrl": "https://backoffice.mar2030.pt/uploads/2023_10_24_Jovens_pescadores_d53104d272.pdf",
       "instrumentType": "GRANT",
@@ -445,7 +445,11 @@
             "no máximo, durante os 30 anos civis anteriores ao ano de apresentação da candidatura",
             "durante os três anos civis anteriores ao ano de apresentação da candidatura, caso se trate de uma embarcação de pequena pesca costeira",
             "durante, pelo menos cinco anos civis, caso se trate de outro tipo de embarcação",
-            "Não são elegíveis as operações que envolvam embarcações que tenham sido objeto de transação comercial nos 12 meses anteriores"
+            "Não são elegíveis as operações que envolvam embarcações que tenham sido objeto de transação comercial nos 12 meses anteriores",
+            "O investimento elegível máximo relativo às despesas previstas na alínea a) do n.º 1 é calculado de acordo com avaliação independente.",
+            "o investimento elegível máximo resulta da aplicação ao montante previsto no número anterior da percentagem dessa aquisição.",
+            "o navio pertencente a um segmento da frota",
+            "Equipada para a atividade de pesca profissional;"
           ],
           "verification": {
             "checkedOn": "2027-01-01",

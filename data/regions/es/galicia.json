@@ -164,8 +164,8 @@
       },
       "operator": "Consellería do Mar, Xunta de Galicia",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Cubre el 40 % del coste de compra del primer barco de pesca. Se concede en concurrencia competitiva.",
-      "whoCanUseIt": "La convocatoria de 2026 pedía estar inscrito en un barco con puerto base en Galicia, no tener más de 40 años, haber trabajado al menos cinco años en la pesca o tener el título exigido para el barco y estar de alta (o en situación asimilada) en la Seguridad Social del mar. En la compra parcial hace falta al menos el 33 % del barco o de sus acciones. El barco no puede superar los 24 metros de eslora, debe llevar inscrito en la flota pesquera al menos tres años civiles si es de pesca costera artesanal (cinco si es de otro tipo) y no más de treinta. El barco debe pertenecer a un segmento de flota en equilibrio con las posibilidades de pesca y, para cobrar la ayuda, estar de alta en el Registro de Buques Pesqueros de Galicia.",
+      "whatItOffers": "Cubre el 40 % de la inversión subvencionable en la compra del primer barco de pesca, que es como máximo el menor valor entre el precio de compra y una tasación pericial. Se concede en concurrencia competitiva.",
+      "whoCanUseIt": "La convocatoria de 2026 pedía estar inscrito en un barco con puerto base en Galicia, no tener más de 40 años, haber trabajado al menos cinco años en la pesca o tener el título exigido para el barco y estar de alta (o en situación asimilada) en la Seguridad Social del mar. En la compra parcial hace falta al menos el 33 % del barco o de sus acciones. El barco no puede superar los 24 metros de eslora, debe llevar inscrito en la flota pesquera al menos tres años civiles si es de pesca costera artesanal (cinco si es de otro tipo) y no más de treinta. El barco debe pertenecer a un segmento de flota en equilibrio con las posibilidades de pesca y, para cobrar la ayuda, estar de alta en el Registro de Buques Pesqueros de Galicia. La convocatoria también pedía ejercer habitualmente la pesca a bordo del barco y, como norma general, no haber iniciado la compra antes de presentar la solicitud. Durante cinco años desde el pago final hay límites para cesar la actividad, trasladarla fuera de Galicia o transferir el barco.",
       "howToAccess": "El plazo de 2026 está cerrado. La solicitud se presenta por medios electrónicos cuando hay una convocatoria abierta.",
       "accessUrl": "https://fempa.xunta.gal/sites/default/files/axudas/AnuncioG0427-111225-0001_es.pdf",
       "instrumentType": "GRANT",
@@ -206,8 +206,16 @@
             "cinco años civiles en el caso de otro tipo de buque",
             "los treinta años civiles anteriores al año de presentación",
             "presente equilibrio con las posibilidades de pesca",
-            "el buque esté inscrito en situación de alta en el Registro de Buques Pesqueros de Galicia"
-          ]
+            "el buque esté inscrito en situación de alta en el Registro de Buques Pesqueros de Galicia",
+            "ejercer de manera habitual la actividad pesquera a bordo del buque",
+            "las actuaciones para las que se solicita ayuda no podrán estar iniciadas antes de la presentación de la solicitud.",
+            "La inversión máxima subvencionable será el menor valor de entre el precio de adquisición del buque y una tasación pericial",
+            "Durante los cinco años siguientes al pago final"
+          ],
+          "verification": {
+            "checkedOn": "2027-01-01",
+            "method": "FETCH"
+          }
         }
       ],
       "metaTitle": "Ayuda para el primer barco de pesca en Galicia (PE119A)",
