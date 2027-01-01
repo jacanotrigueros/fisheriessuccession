@@ -3,7 +3,7 @@
   "schemaVersion": "1.0.0",
   "country": "PT",
   "officialName": "Portugal",
-  "published": "2026-12-27",
+  "published": "2027-01-01",
   "summary": "Consulte como instalar um estabelecimento aquícola, transmitir um título de aquicultura, adquirir uma embarcação de pesca, pedir uma primeira licença ou comunicar a transferência de quotas de pescada. Há também o apoio do Mar 2030 à primeira embarcação de jovens pescadores. O Alentejo tem ainda uma ficha sobre a pesca à linha apeada no Sudoeste Alentejano e Costa Vicentina.",
   "coverage": {
     "status": "PARTIAL",
@@ -371,7 +371,7 @@
       "operator": "Autoridade de Gestão do MAR 2030",
       "operatorType": "PUBLIC",
       "whatItOffers": "Apoio não reembolsável do Mar 2030, em Portugal continental, para a primeira aquisição de uma embarcação de pesca, ou do direito de controlo dessa embarcação através da propriedade de pelo menos 33 % dela ou de participações equivalentes na empresa proprietária. A taxa de apoio público vai até 40 % das despesas elegíveis.",
-      "whoCanUseIt": "Jovens pescadores até 40 anos com cédula marítima válida, cinco anos de profissão ou qualificação adequada, e que nunca tenham sido proprietários ou comproprietários de uma embarcação de pesca; também sociedades detidas totalmente por pessoas nessas condições. A embarcação tem requisitos próprios, entre eles até 24 metros e registo num porto do continente.",
+      "whoCanUseIt": "Jovens pescadores até 40 anos com cédula marítima válida, cinco anos de profissão ou qualificação adequada, e que nunca tenham sido proprietários ou comproprietários de uma embarcação de pesca; também sociedades detidas totalmente por pessoas nessas condições. A embarcação tem de ter até 24 metros, estar registada num porto do continente, ter estado no ficheiro da frota no máximo durante os 30 anos civis anteriores à candidatura e no mínimo três (pequena pesca costeira) ou cinco (outros tipos), e não ter sido transacionada nos 12 meses anteriores à candidatura.",
       "howToAccess": "A candidatura é apresentada online no Balcão dos Fundos (balcaofundosue.pt), com o formulário e os documentos listados no anexo A do aviso. O aviso indica candidaturas de 31 de outubro de 2023 a 31 de dezembro de 2027.",
       "accessUrl": "https://backoffice.mar2030.pt/uploads/2023_10_24_Jovens_pescadores_d53104d272.pdf",
       "instrumentType": "GRANT",
@@ -431,7 +431,7 @@
         {
           "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2023-223573627",
           "title": "Regulamento Específico das Medidas de Apoio do Programa Mar 2030, texto consolidado",
-          "consultedOn": "2026-12-24",
+          "consultedOn": "2027-01-01",
           "quotes": [
             "A taxa de apoio público para as operações apresentadas ao abrigo da presente secção é de até 40 % das despesas elegíveis.",
             "De comprimento fora a fora não superior a 24 m;",
@@ -439,10 +439,16 @@
             "Portaria n.º 186/2023",
             "do FEAMPA, a que se refere o n.º 1 do artigo 3.º do Regulamento (UE) 2021/1139",
             "Registada num porto do continente e licenciada ou licenciável para o exercício da atividade de pesca;",
-            "a aquisição do direito de controlo dessa embarcação através da sua propriedade parcial, em pelo menos 33 % do mesmo"
+            "a aquisição do direito de controlo dessa embarcação através da sua propriedade parcial, em pelo menos 33 % do mesmo",
+            "Não tenham mais de 40 anos de idade à data de apresentação da candidatura;",
+            "Exerçam a profissão de pescador, há pelo menos cinco anos, ou detenham qualificação adequada",
+            "no máximo, durante os 30 anos civis anteriores ao ano de apresentação da candidatura",
+            "durante os três anos civis anteriores ao ano de apresentação da candidatura, caso se trate de uma embarcação de pequena pesca costeira",
+            "durante, pelo menos cinco anos civis, caso se trate de outro tipo de embarcação",
+            "Não são elegíveis as operações que envolvam embarcações que tenham sido objeto de transação comercial nos 12 meses anteriores"
           ],
           "verification": {
-            "checkedOn": "2026-12-24",
+            "checkedOn": "2027-01-01",
             "method": "BROWSER"
           }
         }
