@@ -5,7 +5,7 @@
     "country": "DK"
   },
   "language": "da",
-  "updatedOn": "2026-12-27",
+  "updatedOn": "2027-01-01",
   "context": [
     "Hold fartøjets ejer, fiskerilicensen, kvoteandele, årsmængder og registreringen i Skibsregistret adskilt. Fiskeriet har siden juli 2026 ligget hos Miljøstyrelsen; skibsregistrering hos Søfartsstyrelsen.",
     "Akvakultur kræver egne godkendelser; dyresundhedsgodkendelsen gives af Fødevarestyrelsen."
@@ -53,6 +53,11 @@
       "id": "dk-generationsskifte-raadgivning",
       "query": "generationsskifte fiskeri rådgivning erhvervsfisker overtage fiskefartøj revisor",
       "kinds": ["ADVICE", "NETWORK"]
+    },
+    {
+      "id": "dk-portal-2027",
+      "query": "lfst.dk Hav-, Fiskeri- og Akvakulturfonden 2021-2027 tilskud fiskeri oversigt EHFAF",
+      "kinds": ["OFFICIAL_PORTAL"]
     }
   ],
   "leads": [
@@ -163,6 +168,17 @@
       "foundBy": "dk-generationsskifte-raadgivning",
       "checkedOn": "2026-12-27",
       "resourceId": "dk-beierholm-fiskeri-generationsskifte"
+    },
+    {
+      "id": "lead-dk-portal-ehfaf",
+      "name": "Hav-, Fiskeri- og Akvakulturfonden (LFST)",
+      "url": "https://www.lfst.dk/tilskud/hav-fiskeri-og-akvakulturfonden",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ADMITTED",
+      "reason": "Styrelsens egen indgang til fondens tilskudsordninger.",
+      "foundBy": "dk-portal-2027",
+      "checkedOn": "2027-01-01",
+      "resourceId": "dk-portal-hav-fiskeri-akvakulturfonden"
     }
   ],
   "expectedInstruments": [
@@ -199,18 +215,23 @@
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Søgt efter uddannelse. Bekendtgørelsen om erhvervsfiskeriets grundkursus blev læst og optaget. Rådgivning, portaler og regionale tilbud blev ikke søgt."
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Uddannelse: fiskeskipperuddannelsen på MARTEC blev tilføjet."
     },
     {
       "date": "2026-12-27",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Privat revisorrådgivning om generationsskifte i fiskeriet optaget."
+    },
+    {
+      "date": "2027-01-01",
+      "by": "CLAUDE",
+      "summary": "Tilføjet styrelsens portal for Hav-, Fiskeri- og Akvakulturfonden."
     }
   ]
 }
