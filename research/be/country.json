@@ -5,7 +5,7 @@
     "country": "BE"
   },
   "language": "nl",
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2027-01-01",
   "context": ["Recreatieve visserij valt buiten het onderzoek."],
   "portals": [
     {
@@ -35,6 +35,16 @@
       "id": "be-training",
       "query": "België visserij opleiding advies",
       "kinds": ["TRAINING", "ADVICE"]
+    },
+    {
+      "id": "be-svc-2027-1",
+      "query": "overname visserijbedrijf opvolging begeleiding jonge visser Vlaanderen dienst",
+      "kinds": ["SUCCESSION_SERVICE"]
+    },
+    {
+      "id": "be-svc-2027-2",
+      "query": "Rederscentrale jonge reder starten begeleiding advies visserij",
+      "kinds": ["SUCCESSION_SERVICE", "ADVICE"]
     }
   ],
   "leads": [
@@ -108,18 +118,23 @@
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Gezocht naar opleiding en begeleiding bij overname. Er is niets toegevoegd; dat betekent niet dat er niets bestaat."
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Gezocht werd opleiding en instroom. Het Fonds voor Scheepsjongeren op vlaanderen.be is opgenomen. De pagina Starten als visser van lv.vlaanderen.be mag niet worden hergebruikt. Advies en overnamediensten zijn niet gevonden."
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Opleiding: de veiligheidsopleiding van VDAB voor de zeevisserij toegevoegd."
+    },
+    {
+      "date": "2027-01-01",
+      "by": "CLAUDE",
+      "summary": "Gezocht naar begeleiding bij overname van een visserijbedrijf. In de bekeken zoekresultaten stond geen dienst specifiek voor de visserij; de resultaten over opvolging betroffen familiebedrijven in het algemeen of de landbouw."
     }
   ]
 }
