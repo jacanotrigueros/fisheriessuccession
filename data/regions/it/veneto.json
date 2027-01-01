@@ -4,7 +4,7 @@
   "country": "IT",
   "region": "veneto",
   "officialName": "Veneto",
-  "published": "2026-12-27",
+  "published": "2027-01-01",
   "summary": "In Veneto il bando FEAMPA del 2025 ha offerto un contributo per il primo acquisto di un peschereccio e un premio per i giovani acquacoltori; è scaduto il 29/01/2026. Valgono anche le risorse nazionali ed europee di questa pagina.",
   "coverage": {
     "status": "PARTIAL",
@@ -53,9 +53,9 @@
       },
       "operator": "Regione del Veneto",
       "metaTitle": "Veneto: contributo per il primo peschereccio",
-      "metaDescription": "Bando FEAMPA del Veneto per il primo acquisto di un peschereccio usato: età, requisiti e intensità. Scaduto il 29/01/2026.",
-      "whatItOffers": "Il bando FEAMPA sostiene il primo acquisto di un peschereccio usato, o di una sua quota di almeno il 33%. Il contributo pubblico arriva al massimo al 40% della spesa ammissibile. Il bando del 2025 è scaduto il 29/01/2026.",
-      "whoCanUseIt": "Persone fisiche che alla data della domanda non superino i 40 anni e abbiano lavorato almeno cinque anni come pescatore o abbiano un’adeguata formazione.",
+      "metaDescription": "Veneto, FEAMPA: primo peschereccio usato fino a 12 metri, senza attrezzi trainati. Età e requisiti. Bando scaduto il 29/01/2026.",
+      "whatItOffers": "Il bando FEAMPA sostiene il primo acquisto di un peschereccio usato, o di una sua quota di almeno il 33%. Il contributo pubblico arriva al massimo al 40% della spesa ammissibile. Il peschereccio deve essere attrezzato per la pesca, avere una lunghezza fuori tutto non superiore a 12 metri e non essere abilitato ad attrezzi trainati; deve risultare nel registro della flotta dell’Unione da almeno tre anni civili (piccola pesca costiera) o cinque (altri pescherecci) e da non più di 30, e appartenere a un segmento di flotta in equilibrio. Per le acque interne valgono registri diversi e non si applica il requisito del segmento. Sono escluse le unità di V categoria asservite ad impianti di acquacoltura. Il bando del 2025 è scaduto il 29/01/2026.",
+      "whoCanUseIt": "Persone fisiche che alla data della domanda non superino i 40 anni e abbiano lavorato almeno cinque anni come pescatore o abbiano un’adeguata formazione, oppure soggetti giuridici interamente posseduti da persone che soddisfano ciascuna le stesse condizioni. Serve la sede legale o operativa in Veneto e il beneficiario deve diventare armatore del peschereccio. Serve inoltre l’iscrizione all’Anagrafe del Settore Primario tramite il fascicolo aziendale e, se ci sono dipendenti, l’applicazione del CCNL di riferimento.",
       "accessUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=12523",
       "instrumentType": "GRANT",
       "purposes": ["FIRST_ESTABLISHMENT"],
@@ -124,6 +124,30 @@
           "verification": {
             "checkedOn": "2026-12-14",
             "method": "FETCH"
+          }
+        },
+        {
+          "url": "https://feampa.regione.veneto.it/documents/1563522/6420584/Dgr+n.1272+del+14.10.2025_AllegatoA.pdf/92bb5baf-f2b4-939b-e143-3ac35c557bb2?t=1761146806278",
+          "title": "Regione del Veneto, FEAMPA: DGR n. 1272 del 14 ottobre 2025, Allegato A",
+          "consultedOn": "2027-01-01",
+          "quotes": [
+            "primo acquisto di un peschereccio usato",
+            "anche a soggetti giuridici interamente posseduti da una o più persone fisiche",
+            "ha una lunghezza fuori tutto non superiore a 12 metri e non è abilitato ad utilizzare attrezzi trainati",
+            "per almeno i tre anni civili precedenti l’anno di presentazione",
+            "per almeno cinque anni civili nel caso di un altro tipo di peschereccio",
+            "per al massimo i 30 anni civili precedenti l’anno di presentazione",
+            "ha dimostrato un equilibrio rispetto alle possibilità di pesca",
+            "deve avere sede legale e/o operativa nella Regione Veneto",
+            "è tenuto ad assumere il ruolo di armatore del peschereccio acquistato",
+            "Le disposizioni di cui alla lettera a) non si applicano al caso del primo acquisto di un peschereccio",
+            "escluso l’acquisto di unità iscritte nella V categoria asservite ad impianti di acquacoltura",
+            "Applicazione del CCNL di riferimento nel caso in cui il richiedente utilizzi personale dipendente",
+            "Anagrafe del Settore Primario"
+          ],
+          "verification": {
+            "checkedOn": "2027-01-01",
+            "method": "BROWSER"
           }
         }
       ]
