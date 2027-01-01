@@ -5,7 +5,7 @@
     "country": "IT"
   },
   "language": "it",
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2027-01-01",
   "context": [
     "Il catalogo geografico regionale è un punto di partenza per la ricerca, non una prova di competenza amministrativa nella pesca professionale o nell'acquacoltura.",
     "L'acquisto di un peschereccio, la voltura di una licenza e il trasferimento di un impianto di acquacoltura richiedono verifiche indipendenti presso le autorità competenti."
@@ -43,6 +43,11 @@
       "id": "it-regional-permits",
       "kinds": ["POLICY", "ADVICE"],
       "query": "{region} pesca professionale trasferimento licenza concessione acquacoltura"
+    },
+    {
+      "id": "it-svc-2027-1",
+      "query": "consulenza ricambio generazionale pesca acquacoltura sportello pescatori assistenza tecnica regione 2026",
+      "kinds": ["ADVICE"]
     }
   ],
   "leads": [
@@ -203,18 +208,23 @@
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Ricerca di formazione e consulenza. Una pista regionale resta da verificare; il fatto che non sia stato aggiunto altro non significa che non esista."
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Cercata la politica nazionale. Il Programma nazionale triennale 2025-2027 è stato inserito. Consulenza e formazione non sono state trovate in questa ricerca."
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Formazione: aggiunti gli esami per i titoli professionali della pesca della Guardia Costiera."
+    },
+    {
+      "date": "2027-01-01",
+      "by": "CLAUDE",
+      "summary": "Cercati servizi di consulenza per pescatori. Tra i risultati esaminati sono comparsi avvisi di sostegno regionali, non un servizio di consulenza."
     }
   ]
 }

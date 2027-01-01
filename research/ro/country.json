@@ -5,7 +5,7 @@
     "country": "RO"
   },
   "language": "ro",
-  "updatedOn": "2026-12-27",
+  "updatedOn": "2027-01-01",
   "context": [
     "Țineți separat proprietatea navei, licența de pescuit, permisul individual și cotele.",
     "Legea 176/2024 abrogă prevederile privind pescuitul din OUG 23/2008; acvacultura are legea ei."
@@ -53,6 +53,11 @@
       "id": "ro-training-cfpdr",
       "query": "CFPDR curs pescar în ape interioare și de coastă",
       "kinds": ["TRAINING"]
+    },
+    {
+      "id": "ro-svc-2027-1",
+      "query": "consultanta pescari acvacultura serviciu consultanta ANPA preluare exploatatie piscicola tineri pescari",
+      "kinds": ["SUCCESSION_SERVICE", "ADVICE"]
     }
   ],
   "leads": [
@@ -182,33 +187,38 @@
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "S-a căutat formare pentru pescuitul comercial. Nu s-a găsit o sursă oficială suficient de clară și nu s-a adăugat nimic. Aceasta nu înseamnă că nu există ofertă."
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Adăugat la 26.12.2026 portalul programului FEAMPA (ampeste.ro); serviciile de consultanță nu au fost căutate în această rundă."
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "26.12.2026: o căutare pentru consultanță nu a găsit un serviciu oficial actual; aceasta nu dovedește că nu există."
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Formare: am adăugat licența în piscicultură și acvacultură de la Galați."
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Formare: cursul CFPDR nu se publică; termenii site-ului rezervă reproducerea."
     },
     {
       "date": "2026-12-27",
       "by": "CLAUDE",
       "summary": "Adăugat apelul nr. 4 pentru investiții în acvacultură, deschis până la 31 ianuarie 2027."
+    },
+    {
+      "date": "2027-01-01",
+      "by": "CLAUDE",
+      "summary": "S-au căutat consultanță și ajutor la preluarea unei exploatații piscicole. În rezultatele văzute nu a apărut un astfel de serviciu."
     }
   ]
 }
