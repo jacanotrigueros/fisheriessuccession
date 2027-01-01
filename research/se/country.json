@@ -5,7 +5,7 @@
     "country": "SE"
   },
   "language": "sv",
-  "updatedOn": "2026-12-27",
+  "updatedOn": "2027-01-01",
   "context": [
     "Håll isär fartygets ägare, fiskelicensinnehavaren, fisketillståndet, fiskerättigheterna och de årliga fiskemöjligheterna. Havs- och vattenmyndigheten prövar licens och överlåtelser; Transportstyrelsen för fartygsregistret.",
     "Fiske i insjöar och på enskilt vatten följer egna regler. Ett fiskearrende är ett avtal med fastighetsägaren och ersätter inte myndighetens licens."
@@ -53,6 +53,11 @@
       "id": "se-eel-succession",
       "query": "Sverige ålfisketillstånd generationsväxling överlåtelse",
       "kinds": ["POLICY"]
+    },
+    {
+      "id": "se-svc-2027-1",
+      "query": "rådgivning yrkesfiskare generationsskifte fiskeföretag Havs- och vattenmyndigheten kurs nya fiskare",
+      "kinds": ["SUCCESSION_SERVICE", "ADVICE"]
     }
   ],
   "leads": [
@@ -206,23 +211,28 @@
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Sökt efter utbildning och rådgivning om generationsväxling. Inget lades till; det betyder inte att inget finns."
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Utbildning: säkerhetskursen för fiskare hos Kustens har lagts till."
     },
     {
       "date": "2026-12-27",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Ålfisketillståndens ställning vid generationsskifte lades till utifrån myndighetens sida och delrapport."
     },
     {
       "date": "2026-12-27",
       "by": "CLAUDE",
       "summary": "Lade till myndighetens ansökan om förändring av fiskelicens vid ägarbyte."
+    },
+    {
+      "date": "2027-01-01",
+      "by": "CLAUDE",
+      "summary": "Sökt rådgivning och hjälp vid ägarskifte för yrkesfiskare. Ingen tjänst hittades i de genomgångna resultaten. SFPO:s förstudie om ägarskiftes- och mentorprogram är en utredning, inte en tjänst, och har inte lästs."
     }
   ]
 }

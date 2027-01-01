@@ -5,7 +5,7 @@
     "country": "MT"
   },
   "language": "mt",
-  "updatedOn": "2026-12-27",
+  "updatedOn": "2027-01-01",
   "context": [
     "Iddistingwi s-sjieda tal-bastiment, ir-reġistrazzjoni, il-liċenzja tas-sajd u l-permess tal-irmiġġ.",
     "Il-permess tal-akkwakultura mhuwiex il-permess ambjentali."
@@ -38,6 +38,11 @@
       "id": "mt-inland",
       "query": "Malta sajjieda taħriġ parir suċċessjoni",
       "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    },
+    {
+      "id": "mt-svc-2027-1",
+      "query": "Malta fishers advisory service succession fishing licence young fishermen help department of fisheries cooperative",
+      "kinds": ["SUCCESSION_SERVICE", "ADVICE"]
     }
   ],
   "leads": [
@@ -148,12 +153,12 @@
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Ġie mfittex taħriġ. Żdied id-diploma tal-MCAST dwar it-trobbija tal-ħut. Il-parir u l-għajnuna ma ġewx eżaminati."
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "2026-12-26: instab il-paġna fondi.eu, iżda l-kundizzjonijiet tagħha ma jippermettux l-użu mill-ġdid; ma ġie miżjud ebda portal."
     },
     {
@@ -165,6 +170,11 @@
       "date": "2026-12-27",
       "by": "CLAUDE",
       "summary": "Found EMFAF calls for fishers on fondi.eu. Not published because permission for republication has not been established."
+    },
+    {
+      "date": "2027-01-01",
+      "by": "CLAUDE",
+      "summary": "Ġie mfittex parir u għajnuna għas-suċċessjoni tas-sajjieda. Fir-riżultati eżaminati ma nstabx servizz li jista’ jiġi ppubblikat; il-paġni tad-DFA għadhom jistennew permess."
     }
   ]
 }

@@ -5,7 +5,7 @@
     "country": "LU"
   },
   "language": "fr",
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2027-01-01",
   "context": [
     "Pays sans littoral : ni pêche maritime ni flotte de pêche.",
     "La pêche de loisir est hors champ. Les aides agricoles ne s’appliquent pas à l’aquaculture sauf si le texte la nomme.",
@@ -39,6 +39,11 @@
       "id": "lu-inland",
       "query": "Luxembourg aquaculture formation conseil",
       "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    },
+    {
+      "id": "lu-svc-2027-1",
+      "query": "pêche professionnelle Luxembourg pisciculture conseil formation reprise d'une pisciculture",
+      "kinds": ["SUCCESSION_SERVICE", "ADVICE", "TRAINING"]
     }
   ],
   "leads": [
@@ -104,13 +109,18 @@
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "La formation a été recherchée. Seule une visite de pisciculture a été trouvée, qui n’est pas une formation professionnelle ; rien n’a été ajouté. Cela ne signifie pas qu’aucune offre n’existe."
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "26.12.2026 : une recherche n’a pas trouvé de page officielle luxembourgeoise sur le FEAMPA ; rien n’a été ajouté, ce qui ne prouve pas qu’il n’en existe pas."
+    },
+    {
+      "date": "2027-01-01",
+      "by": "CLAUDE",
+      "summary": "Recherche de conseil, de formation et d’aide à la reprise en pisciculture. Les résultats examinés portaient sur la pêche de loisir ou sur des formations à l’étranger ou générales."
     }
   ]
 }
