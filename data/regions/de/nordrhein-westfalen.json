@@ -4,7 +4,7 @@
   "country": "DE",
   "region": "nordrhein-westfalen",
   "officialName": "Nordrhein-Westfalen",
-  "published": "2026-12-27",
+  "published": "2026-12-31",
   "summary": "In Nordrhein-Westfalen fördert die EMFAF-Richtlinie den Einstieg in die gewerbliche Fischerei und Aquakultur; das Landesfischereigesetz regelt die Übertragung selbständiger Fischereirechte.",
   "metaTitle": "NRW: Förderung für Fischerei und Aquakultur",
   "metaDescription": "Offizielle Förderregeln für den Einstieg in die Fischerei oder Aquakultur in Nordrhein-Westfalen und der Antragsweg über die Landwirtschaftskammer.",
@@ -60,7 +60,7 @@
       },
       "operator": "Ministerium für Landwirtschaft und Verbraucherschutz des Landes Nordrhein-Westfalen",
       "operatorType": "PUBLIC",
-      "whatItOffers": "Die EMFAF-Richtlinie sieht Zuschüsse für bestimmte Vorhaben beim Einstieg in die gewerbliche Fischerei oder Aquakultur vor. Die Anträge durchlaufen eine Auswahl in zwei Stufen.",
+      "whatItOffers": "Die EMFAF-Richtlinie sieht Zuschüsse für bestimmte Vorhaben beim Einstieg in die gewerbliche Fischerei oder Aquakultur vor. Die Anträge durchlaufen eine Auswahl in zwei Stufen. Der Fördersatz liegt in Fischerei und Aquakultur allgemein bei 50 Prozent der zuwendungsfähigen Kosten; für einzelne Maßnahmen gelten abweichende Sätze.",
       "whoCanUseIt": "Personen und Unternehmen, die erstmals in Nordrhein-Westfalen gewerblich fischen oder Aquakultur betreiben wollen. Die Richtlinie verlangt einen konkreten Plan und eine passende Qualifikation.",
       "howToAccess": "Die Antragsunterlagen stehen auf der Website der Landwirtschaftskammer Nordrhein-Westfalen. Ihr Direktor entscheidet als Landesbeauftragter. Für die meisten Vorhaben zum Einstieg verlangt die Richtlinie zusätzliche Unterlagen zur Machbarkeit und zu den Marktchancen.",
       "accessUrl": "https://recht.nrw.de/mblnrw/2023-s1103/",
@@ -82,7 +82,7 @@
         {
           "url": "https://recht.nrw.de/mblnrw/2023-s1103/",
           "title": "MBl. NRW. 2023 S. 1103",
-          "consultedOn": "2026-12-27",
+          "consultedOn": "2026-12-31",
           "quotes": [
             "Neueinsteigerinnen und Neueinsteiger im Sinn dieser Richtlinie sind natürliche oder juristische Personen, die beabsichtigen, sich erstmalig kommerziell in der Fischerei, Aquakultur oder Verarbeitung von Fischerei- und Aquakulturerzeugnissen in Nordrhein-Westfalen zu betätigen.",
             "Die Absichten müssen ausreichend konkret sein und es muss eine passende Qualifikation vorliegen.",
@@ -94,8 +94,14 @@
             "Die benötigten Antragsunterlagen stehen auf der Internetseite der Landwirtschaftskammer Nordrhein-Westfalen (www.landwirtschaftskammer.de) zur Verfügung.",
             "Die Anträge werden einem zweistufigen Auswahlverfahren unterzogen.",
             "Dieser Runderlass tritt am Tag nach der Veröffentlichung in Kraft und mit Ablauf des 31. Dezember 2029 außer Kraft.",
-            "nach der Verordnung über den Europäischen Meeres-, Fischerei- und Aquakulturfonds (EMFAF-Richtlinie NRW)"
-          ]
+            "nach der Verordnung über den Europäischen Meeres-, Fischerei- und Aquakulturfonds (EMFAF-Richtlinie NRW)",
+            "Zuwendungssätze für Fischereiunternehmen und Neueinsteigerinnen oder Neueinsteiger in diesem Bereich nach Nummer 3 Buchstabe a:",
+            "Zuwendungssätze für Aquakulturunternehmen und deren Zusammenschlüsse sowie Neueinsteigerinnen oder Neueinsteiger in diesem Bereich nach Nummer 3 Buchstabe b:"
+          ],
+          "verification": {
+            "checkedOn": "2026-12-31",
+            "method": "BROWSER"
+          }
         }
       ],
       "implements": [

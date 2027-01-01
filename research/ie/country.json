@@ -5,7 +5,7 @@
     "country": "IE"
   },
   "language": "en",
-  "updatedOn": "2026-12-27",
+  "updatedOn": "2027-01-01",
   "context": [
     "Professional sea and inland capture fisheries and aquaculture. Vessel ownership, registration, licensing, capacity, aquaculture and foreshore consents must be checked separately.",
     "The 26 geographic counties are research locations within three NUTS 2 groups, not local authority or fisheries licensing boundaries. National procedures, sea areas, harbour jurisdictions and FLAG territories must be checked independently. Northern Ireland is outside this EU jurisdiction."
@@ -43,6 +43,11 @@
       "id": "ie-national-inland",
       "query": "commercial inland fishing rights transfer professional seafood training advisory services Ireland",
       "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    },
+    {
+      "id": "ie-svc-2027-1",
+      "query": "fishing industry succession advisory service Ireland BIM advisor new entrant fishers vessel transfer",
+      "kinds": ["SUCCESSION_SERVICE"]
     }
   ],
   "leads": [
@@ -328,7 +333,7 @@
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Searched for succession support and training. BIM's pages were read; nothing was added because its terms allow links to the home page only."
     },
     {
@@ -338,8 +343,13 @@
     },
     {
       "date": "2026-12-27",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Recorded the assignment condition of the Department's shellfish longline licence template and the commercial salmon draft net licence, both read in a browser."
+    },
+    {
+      "date": "2027-01-01",
+      "by": "CLAUDE",
+      "summary": "Searched for help with handing over a fishing business. BIM's advisory services page for fisheries lists no succession service; BIM is not cited, as its terms allow links to the home page only."
     }
   ]
 }

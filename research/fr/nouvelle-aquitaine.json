@@ -6,7 +6,7 @@
     "region": "nouvelle-aquitaine"
   },
   "language": "fr",
-  "updatedOn": "2026-12-28",
+  "updatedOn": "2027-01-01",
   "context": [
     "Aide régionale à l’installation en conchyliculture documentée ; aucun service régional de transmission d’activité n’est établi."
   ],
@@ -123,6 +123,11 @@
       "date": "2026-12-28",
       "by": "CLAUDE (claude-sonnet-5-6)",
       "summary": "Fiche OS 1.1.2 (version du 1er août 2025) et mentions légales du site lues dans un navigateur ; aide à la première acquisition d’un navire admise."
+    },
+    {
+      "date": "2027-01-01",
+      "by": "CLAUDE",
+      "summary": "Aide rattachée au FEAMPA, que sa propre source nomme."
     }
   ],
   "instrumentChecks": [

@@ -4,7 +4,7 @@
   "country": "FR",
   "region": "nouvelle-aquitaine",
   "officialName": "Nouvelle-Aquitaine",
-  "published": "2026-12-28",
+  "published": "2027-01-01",
   "summary": "En Nouvelle-Aquitaine, le FEAMPA et la Région soutiennent la création et la reprise d’entreprises conchylicoles, et l’acquisition d’un premier navire de pêche. Les ressources nationales et européennes présentées sur cette page s’appliquent aussi.",
   "coverage": {
     "status": "PARTIAL",
@@ -84,7 +84,7 @@
         {
           "url": "https://les-aides.nouvelle-aquitaine.fr/economie-et-emploi/feampa-installation-en-conchyliculture",
           "title": "FEAMPA - Installation en conchyliculture",
-          "consultedOn": "2026-12-23",
+          "consultedOn": "2027-01-01",
           "quotes": [
             "accompagne les projets de création et reprise d'activité conchylicole",
             "Les entreprises de production conchylicole en cours de création ou reprise d’activité depuis moins d’un an à la date de dépôt de la demande d’aide.",
@@ -94,12 +94,20 @@
             "Montant minimum d'aide : 5 000 €",
             "Montant maximum d'aide : 80 000 €",
             "30 juin 2027",
-            "05 49 38 49 38"
+            "05 49 38 49 38",
+            "Le présent dispositif FEAMPA (Fonds européen pour les affaires maritimes, la pêche et l’aquaculture)"
           ],
           "verification": {
-            "checkedOn": "2026-12-23",
+            "checkedOn": "2027-01-01",
             "method": "BROWSER"
           }
+        }
+      ],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "FEAMPA",
+          "sourceUrl": "https://les-aides.nouvelle-aquitaine.fr/economie-et-emploi/feampa-installation-en-conchyliculture"
         }
       ]
     },

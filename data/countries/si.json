@@ -3,7 +3,7 @@
   "schemaId": "country-snapshot",
   "country": "SI",
   "officialName": "Slovenija",
-  "published": "2026-12-27",
+  "published": "2027-01-01",
   "summary": "Tukaj najdete pravila o prenosu vodnega dovoljenja ob prevzemu ali dedovanju, informacije o javnem razpisu za naložbe v akvakulturo in o izpitu za gospodarski ribolov.",
   "coverage": {
     "status": "PARTIAL",
@@ -119,7 +119,8 @@
           "opens": "2025-04-22",
           "closes": "2029-08-30",
           "sourceUrl": "https://www.gov.si/zbirke/javne-objave/prvi-javni-razpis-za-aktivnost-konkurencna-in-trajnostna-akvakultura-nalozbe-male-vrednosti-iz-p-espra-2021-2027",
-          "consultedOn": "2026-12-15"
+          "consultedOn": "2026-12-15",
+          "closingNote": "Razpis se lahko zapre prej: vloge se sprejemajo do porabe sredstev oziroma objave o zaprtju."
         }
       ],
       "notes": "Sredstva se lahko porabijo pred končnim rokom. Stran ne pravi, da razpis velja za nove vstopnike.",
@@ -223,6 +224,13 @@
             "checkedOn": "2026-12-26",
             "method": "BROWSER"
           }
+        }
+      ],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "ESPRA",
+          "sourceUrl": "https://www.gov.si/teme/financne-podpore-za-sektor-ribistva-akvakulture-in-pomorstva/"
         }
       ]
     },

@@ -3590,6 +3590,32 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "savjetodavna.mps.hr",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://savjetodavna.mps.hr/",
+      "readOn": "2027-01-01",
+      "finding": "Only a copyright line with «Sva prava pridržana»: a general reservation, not a ban on quoting.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
+    },
+    {
+      "host": "lfst.dk",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://www.lfst.dk/tilskud/hav-fiskeri-og-akvakulturfonden",
+      "readOn": "2027-01-01",
+      "finding": "The fund page and its footer link no reuse terms; no notice reserving the texts was found.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }

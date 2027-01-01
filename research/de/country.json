@@ -5,7 +5,7 @@
     "country": "DE"
   },
   "language": "de",
-  "updatedOn": "2026-12-27",
+  "updatedOn": "2027-01-01",
   "context": [
     "Die Bundesländer dienen als geografische Rechercheeinheiten. Zuständigkeiten für Fischereirechte, Flottenförderung und Fischzucht müssen für jedes Instrument gesondert geprüft werden."
   ],
@@ -47,6 +47,11 @@
       "id": "de-training",
       "query": "Seefahrtschule Cuxhaven Fischerei Lehrgang Kapitän BKü",
       "kinds": ["TRAINING"]
+    },
+    {
+      "id": "de-svc-2027-1",
+      "query": "Hofnachfolge Fischerei Betriebsübergabe Fischereibetrieb Beratung Nachfolgebörse Fischer 2026",
+      "kinds": ["SUCCESSION_SERVICE"]
     }
   ],
   "leads": [
@@ -196,28 +201,33 @@
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Gesucht wurde nach Nachfolgedienst und Beratung. Ein Kandidat wurde zur Prüfung vorgemerkt; dass sonst nichts aufgenommen wurde, heißt nicht, dass es nichts gibt."
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Die Seite der IKTF wurde gelesen und als Beratungsangebot aufgenommen."
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Gesucht wurde ein Portal. Die Förderseite des Bundes im Portal Fischerei wurde aufgenommen. Nachfolgedienste wurden nicht gesucht."
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Ausbildung: die Fischereilehrgänge der Seefahrtschule Cuxhaven wurden ergänzt."
     },
     {
       "date": "2026-12-27",
       "by": "CLAUDE",
       "summary": "Die Fischwirtausbildungsverordnung wurde im Original gelesen und aufgenommen."
+    },
+    {
+      "date": "2027-01-01",
+      "by": "CLAUDE",
+      "summary": "Nach Hilfe bei der Übergabe von Fischereibetrieben gesucht. Die durchgesehenen Ergebnisse betrafen landwirtschaftliche Betriebe; ein Angebot für die Fischerei war nicht darunter."
     }
   ]
 }

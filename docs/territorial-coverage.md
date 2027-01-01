@@ -1,20 +1,22 @@
-# Cobertura territorial de la pesca profesional en España
+# Territorial coverage of professional fishing in Spain
 
-La unidad documental es la comunidad o ciudad autónoma. El directorio muestra las 17 comunidades autónomas y las dos ciudades autónomas del INE. Los accesos se ordenan en cuatro grupos geográficos: costa peninsular, archipiélagos, ciudades autónomas y comunidades de interior. Cada grupo sirve para encontrar un territorio. La autoridad y el ámbito de aplicación se documentan por recurso.
+This note is about Spain. The territories of the other member states are in `data/territories.json`.
 
-La Ley 5/2023 distingue la competencia estatal sobre pesca marítima en aguas exteriores de las competencias autonómicas sobre aguas interiores y ordenación del sector. Los caladeros estatales son ámbitos de gestión de la pesca que pueden cruzar límites autonómicos. Si una fuente limita un recurso a un caladero, ese dato va en su ficha.
+The unit of record is the autonomous community or city. The directory shows the 17 autonomous communities and the two autonomous cities listed by INE. The entry points are arranged in four geographic groups: mainland coast, archipelagos, autonomous cities and inland communities. A group only helps to find a territory: the authority and the scope of application are recorded per resource.
 
-Canarias e Illes Balears tienen una página por comunidad. Galicia tiene una página para toda la comunidad: la Consellería do Mar tiene departamentos territoriales y la ficha de formación enlaza centros de varias localidades. Si una futura fuente justifica diferenciar islas o dependencias territoriales, primero se delimitará el ámbito de la ficha.
+Ley 5/2023 separates the State's power over sea fishing in outer waters from the powers of the autonomous communities over inner waters and the organisation of the sector. State fishing grounds are fishery management areas that can cross regional boundaries. Where a source limits a resource to a fishing ground, its record says so.
 
-Cuando una comunidad no tiene recursos propios, su página lo indica y ofrece los de ámbito nacional y europeo. Esas páginas se excluyen del índice de buscadores.
+The Canary Islands and the Balearic Islands have one page per community. Galicia has one page for the whole community: the Consellería do Mar has territorial departments, and the training record links centres in several towns. If a future source justifies separating islands or territorial offices, the scope of the record is defined first.
 
-## Fuentes oficiales
+Where a community has no resources of its own, its page says so and offers the national and European ones. Those pages are left out of search engine indexes.
 
-Consulta documental del 28 de noviembre de 2026.
+## Official sources
 
-- [INE, relación de comunidades y ciudades autónomas](https://www.ine.es/daco/daco42/codmun/cod_ccaa_provincia.htm)
-- [BOE, Ley 5/2023 de pesca sostenible e investigación pesquera](https://www.boe.es/buscar/act.php?id=BOE-A-2023-7052)
-- [Ministerio, pesquerías nacionales y caladeros](https://www.mapa.gob.es/es/pesca/temas/planes-de-gestion-y-recuperacion-de-especies/pesquerias-nacionales)
-- [Xunta de Galicia, organigrama de la Consellería do Mar](https://ficheiros-web.xunta.gal/transparencia/organigrama/mar-organigrama-gal.pdf)
-- [BOE, Ley 6/2013 de pesca marítima, marisqueo y acuicultura en las Illes Balears](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12688)
-- [BOE, Estatuto de Autonomía de Canarias, artículo 131](https://www.boe.es/buscar/act.php?id=BOE-A-2018-15138#a131)
+Documents consulted on 28 November 2026.
+
+- [INE, list of autonomous communities and cities](https://www.ine.es/daco/daco42/codmun/cod_ccaa_provincia.htm)
+- [BOE, Ley 5/2023 on sustainable fishing and fisheries research](https://www.boe.es/buscar/act.php?id=BOE-A-2023-7052)
+- [Ministry, national fisheries and fishing grounds](https://www.mapa.gob.es/es/pesca/temas/planes-de-gestion-y-recuperacion-de-especies/pesquerias-nacionales)
+- [Xunta de Galicia, organisation chart of the Consellería do Mar](https://ficheiros-web.xunta.gal/transparencia/organigrama/mar-organigrama-gal.pdf)
+- [BOE, Ley 6/2013 on sea fishing, shellfish gathering and aquaculture in the Balearic Islands](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12688)
+- [BOE, Statute of Autonomy of the Canary Islands, article 131](https://www.boe.es/buscar/act.php?id=BOE-A-2018-15138#a131)

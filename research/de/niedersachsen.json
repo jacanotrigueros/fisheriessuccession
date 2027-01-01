@@ -6,7 +6,7 @@
     "region": "niedersachsen"
   },
   "language": "de",
-  "updatedOn": "2026-12-27",
+  "updatedOn": "2027-01-01",
   "context": [
     "Für Niedersachsen ist noch nicht nachgewiesen, welche öffentlichen Stellen eine gewerbliche Fischereiübernahme oder Aquakulturzulassung entscheiden."
   ],
@@ -139,6 +139,16 @@
       "date": "2026-12-27",
       "by": "CLAUDE",
       "summary": "Die vier erwarteten Instrumente wurden geprüft; Ergebnisse stehen in den Instrumentenprüfungen."
+    },
+    {
+      "date": "2026-12-31",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Förderung der Ausbildung in der Binnenfischerei: Die Seite der Förderdatenbank verlangte eine Bot-Prüfung; nicht erneut gelesen, der Eintrag bleibt unverändert."
+    },
+    {
+      "date": "2027-01-01",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Die Landesrichtlinie nennt einen eigenen Betrag für den Ausbildungszuschuss (Nr. 5.2.2). Das Impressum des Ministeriums behält die Vervielfältigung seiner Texte vor; der Betrag bleibt deshalb bis zu einer Zustimmung unveröffentlicht."
     }
   ],
   "instrumentChecks": [

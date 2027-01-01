@@ -6,7 +6,7 @@
     "region": "bayern"
   },
   "language": "de",
-  "updatedOn": "2026-12-27",
+  "updatedOn": "2027-01-01",
   "context": [
     "Für Bayern ist noch nicht nachgewiesen, welche öffentlichen Stellen eine gewerbliche Fischereiübernahme oder Aquakulturzulassung entscheiden."
   ],
@@ -33,6 +33,11 @@
       "id": "de-bayern-entry",
       "kinds": ["FINANCIAL_SUPPORT", "TRAINING"],
       "query": "Bayern berufliche Fischerei Ausbildung Jungfischer Förderung"
+    },
+    {
+      "id": "de-by-beratung-2027",
+      "query": "Fachberatung Bezirk Oberbayern, Hinweis aus der Gegenprüfung",
+      "kinds": ["ADVICE"]
     }
   ],
   "leads": [
@@ -87,6 +92,16 @@
       "reason": "Am 27.12.2026 gelesen (Stand April 2026): antragsberechtigt sind auch neu gegründete Betriebe der Erwerbsfischerei und Aquakultur. Das Impressum des Ministeriums erlaubt die Veröffentlichung geschützten Materials nur mit Einwilligung, daher kein Eintrag aus dieser Quelle. Der Eintrag der Förderdatenbank zur EMFAF-Richtlinie nennt weder Gründung noch Übernahme.",
       "foundBy": "de-bayern-entry",
       "checkedOn": "2026-12-27"
+    },
+    {
+      "id": "lead-de-by-fachberatung-oberbayern",
+      "name": "Fachberatung für Fischerei, Bezirk Oberbayern",
+      "url": "https://www.bezirk-oberbayern.de/Umwelt/Fachberatung-f%C3%BCr-Fischerei/Teichwirtschaft/",
+      "kind": "ADVICE",
+      "status": "NOT_PUBLISHABLE",
+      "reason": "Beratung für Fischzüchter vorhanden; laut Impressum ist eine Verwendung in anderen Publikationen nur mit Einwilligung gestattet.",
+      "foundBy": "de-by-beratung-2027",
+      "checkedOn": "2027-01-01"
     }
   ],
   "log": [
@@ -104,6 +119,11 @@
       "date": "2026-12-27",
       "by": "CLAUDE (Claude Code)",
       "summary": "Offene Instrumente geprüft: Gesetzestext zur Übertragung von Fischereirechten im Browser gelesen und aufgenommen; Ergebnisse je Instrument in den Prüfvermerken."
+    },
+    {
+      "date": "2027-01-01",
+      "by": "CLAUDE",
+      "summary": "Die Fischereifachberatung des Bezirks Oberbayern gefunden, ohne Einwilligung nicht veröffentlicht. Das Beraterverzeichnis der LfL ist noch zu lesen."
     }
   ],
   "instrumentChecks": [

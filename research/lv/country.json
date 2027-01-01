@@ -5,7 +5,7 @@
     "country": "LV"
   },
   "language": "lv",
-  "updatedOn": "2026-12-27",
+  "updatedOn": "2027-01-01",
   "context": [
     "Nošķiriet kuģa īpašumtiesības, licenci, iznomātās zvejas tiesības un kvotas.",
     "Zivju audzēšanai ir pašvaldības atļauja, kas nav zvejas licence."
@@ -38,6 +38,11 @@
       "id": "lv-inland",
       "query": "Latvija zveja iekšējos ūdeņos tiesību noma apmācība konsultācija",
       "kinds": ["POLICY", "TRAINING", "ADVICE"]
+    },
+    {
+      "id": "lv-svc-2027-1",
+      "query": "zvejniecibas konsultacijas zvejniekiem uznemuma parnemsana paaudzu maina zivsaimnieciba konsultants",
+      "kinds": ["SUCCESSION_SERVICE", "ADVICE"]
     }
   ],
   "leads": [
@@ -159,23 +164,33 @@
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Meklētas mācības un konsultācijas. Pievienota šķipera kvalifikācija no noteikumiem. LLKC lapa nav izmantota, jo tajā visas tiesības ir paturētas un tā paša uzturētāja cita vietne aizliedz satura izmantošanu."
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "2026-12-26 pievienota ministrijas lapa par zivsaimniecības programmu; konsultāciju dienesti šajā kārtā netika meklēti."
     },
     {
       "date": "2026-12-27",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Added to the skipper qualification record the two training providers listed for the basic course in the maritime administration list."
     },
     {
       "date": "2026-12-27",
       "by": "CLAUDE",
       "summary": "Pievienotas LLKC zivsaimniecības konsultācijas."
+    },
+    {
+      "date": "2026-12-31",
+      "by": "CLAUDE",
+      "summary": "Zvejas kuģa pirmā iegāde: ierakstā jau norādīts atbalsta apmērs (40 procenti); ieraksts nav mainīts."
+    },
+    {
+      "date": "2027-01-01",
+      "by": "CLAUDE",
+      "summary": "Meklēti pakalpojumi zvejniekiem uzņēmuma pārņemšanai un paaudžu maiņai. Pārskatītajos rezultātos zivsaimniecībai paredzēts pakalpojums netika atrasts."
     }
   ]
 }

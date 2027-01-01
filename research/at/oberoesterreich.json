@@ -6,7 +6,7 @@
     "region": "oberoesterreich"
   },
   "language": "de",
-  "updatedOn": "2026-12-27",
+  "updatedOn": "2026-12-31",
   "context": ["Für Oberösterreich ist bislang kein gesondertes geprüftes Verfahren zur Übernahme eines Fischzuchtbetriebes nachgewiesen."],
   "portals": [],
   "openData": [],
@@ -104,6 +104,11 @@
       "date": "2026-12-27",
       "by": "CLAUDE",
       "summary": "Fischereibuch und EMFAF-Maßnahme M 4 im Browser gelesen und aufgenommen; erwartete Instrumente beantwortet."
+    },
+    {
+      "date": "2026-12-31",
+      "by": "Claude (claude-sonnet-5-6)",
+      "summary": "Bäuerliche Fischproduktion: Seite im Browser gelesen; Fördersatz, Mindestinvestition und De-minimis-Grenze ergänzt."
     }
   ],
   "instrumentChecks": [

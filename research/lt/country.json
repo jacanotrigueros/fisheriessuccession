@@ -5,7 +5,7 @@
     "country": "LT"
   },
   "language": "lt",
-  "updatedOn": "2026-12-28",
+  "updatedOn": "2027-01-01",
   "context": [
     "Atskirkite laivo nuosavybę, žvejybos pajėgumą, teisę į žvejybos galimybes, kvotą ir leidimą.",
     "Akvakultūros žuvų nuosavybė nėra leidimas vykdyti veiklą."
@@ -53,6 +53,11 @@
       "id": "lt-official-portal",
       "query": "Žuvininkystės tarnyba verslinė žvejyba leidimai",
       "kinds": ["OFFICIAL_PORTAL"]
+    },
+    {
+      "id": "lt-svc-2027-1",
+      "query": "žvejybos įmonės perdavimas jaunam žvejui konsultacijos žuvininkystės konsultavimo paslauga Lietuvoje",
+      "kinds": ["SUCCESSION_SERVICE", "ADVICE"]
     }
   ],
   "leads": [
@@ -167,23 +172,33 @@
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Ieškota mokymų ir konsultavimo. Nieko nepridėta; tai nereiškia, kad pasiūlos nėra."
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Mokymas: pridėtas akvakultūros ūkio darbuotojo mokymas Šilutės profesinio mokymo centre."
     },
     {
       "date": "2026-12-27",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Added the maritime academy programme for deck officers of fishing vessels of 24 metres and over. The maritime authority exam page showed a bot check and was not read."
     },
     {
       "date": "2026-12-28",
       "by": "CLAUDE",
       "summary": "Pridėtas Žuvininkystės tarnybos oficialus puslapis apie žvejybos jūroje leidimus ir perleidžiamųjų teisių registrą."
+    },
+    {
+      "date": "2027-01-01",
+      "by": "CLAUDE",
+      "summary": "Ieškota konsultavimo ir pagalbos perduodant žvejybos įmonę. Peržiūrėtuose rezultatuose tokios paslaugos nerasta."
+    },
+    {
+      "date": "2027-01-01",
+      "by": "CLAUDE",
+      "summary": "Įrašų citatose Europos jūrų reikalų, žvejybos ir akvakultūros fondas neįvardytas, todėl ryšys su juo nepridėtas."
     }
   ]
 }

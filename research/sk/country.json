@@ -5,7 +5,7 @@
     "country": "SK"
   },
   "language": "sk",
-  "updatedOn": "2026-12-27",
+  "updatedOn": "2027-01-01",
   "context": ["Rekreačný rybolov je mimo rozsahu."],
   "portals": [
     {
@@ -35,6 +35,16 @@
       "id": "sk-training",
       "query": "Slovensko rybárstvo vzdelávanie poradenstvo",
       "kinds": ["TRAINING", "ADVICE"]
+    },
+    {
+      "id": "sk-svc-2027-1",
+      "query": "poradenstvo pre rybárov akvakultúra Slovensko školenie chov rýb poradenská služba",
+      "kinds": ["ADVICE", "TRAINING"]
+    },
+    {
+      "id": "sk-close-2027-1",
+      "query": "príspevok mladý rybár akvakultúra prevzatie rybárskeho podniku program Rybné hospodárstvo",
+      "kinds": ["FINANCIAL_SUPPORT", "SUCCESSION_SERVICE"]
     }
   ],
   "leads": [
@@ -121,17 +131,17 @@
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Hľadalo sa vzdelávanie. Nájdená skúška rybárskeho hospodára sa týka rybárskych revírov; nič nebolo pridané. Neznamená to, že ponuka neexistuje."
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "26. 12. 2026: portál programu už je zverejnený; poradenstvo sa v tomto kole nehľadalo."
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "26. 12. 2026: jedno vyhľadávanie poradenstva nenašlo oficiálnu slovenskú službu; neznamená to, že neexistuje."
     },
     {
@@ -143,6 +153,21 @@
       "date": "2026-12-27",
       "by": "CLAUDE",
       "summary": "Preskúmali sme ponuku odborného vzdelávania školy v Ivanke pri Dunaji. Obsah jej webovej stránky nemožno použiť bez predchádzajúceho písomného súhlasu správcu."
+    },
+    {
+      "date": "2027-01-01",
+      "by": "CLAUDE",
+      "summary": "Hľadalo sa poradenstvo pre rybárov a chovateľov rýb. V prezretých výsledkoch sa nenašla služba, ktorú by bolo možné zverejniť. Stránka EÚ o poradenskom stredisku pre akvakultúru bola nedostupná a treba ju ešte prečítať."
+    },
+    {
+      "date": "2027-01-01",
+      "by": "CLAUDE",
+      "summary": "Prepojenie portálu s fondom ENRAF počká na stránku, ktorá fond výslovne pomenuje; samotný kód výzvy nestačí."
+    },
+    {
+      "date": "2027-01-01",
+      "by": "CLAUDE",
+      "summary": "Hľadala sa podpora a pomoc pri prevzatí rybárskeho podniku. V prezretých výsledkoch sa nenašiel záznam, ktorý by bolo možné zverejniť; stránka eurofondy.gov.sk mala údržbu a treba ju prečítať."
     }
   ]
 }
