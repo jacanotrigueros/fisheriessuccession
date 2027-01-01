@@ -5,7 +5,7 @@
     "country": "ES"
   },
   "language": "es",
-  "updatedOn": "2026-12-31",
+  "updatedOn": "2027-01-01",
   "context": [
     "Los títulos profesionales para trabajar a bordo los regula el Estado; los trámites sobre el barco y su permiso de explotación y las ayudas a la primera compra son autonómicos.",
     "La propiedad del barco, el permiso de explotación, el traslado de un permiso a otro barco, los derechos de flota y las ayudas con plazo son cosas distintas: nunca se supone que la transmisión de una arrastre a las demás.",
@@ -434,6 +434,11 @@
       "date": "2026-12-31",
       "by": "CLAUDE (Claude Code)",
       "summary": "Admitida la formación marítima del Instituto Social de la Marina, con la ficha del curso de marinero pescador."
+    },
+    {
+      "date": "2027-01-01",
+      "by": "CLAUDE",
+      "summary": "Convocatorias de 2027: abiertas en Chrome las páginas de primera adquisición de buque de Asturias, Euskadi y Galicia (PE119A). En el texto leído o buscado la última convocatoria es la de 2026."
     }
   ]
 }

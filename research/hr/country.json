@@ -250,6 +250,11 @@
       "date": "2027-01-01",
       "by": "CLAUDE",
       "summary": "Pretraženo savjetovanje za ribare. Dodan javni savjetnik za ribarstvo iz registra Savjetodavne službe. Opis usluga za ribare nije pronađen."
+    },
+    {
+      "date": "2027-01-01",
+      "by": "CLAUDE",
+      "summary": "Natječaji za 2027.: u Chromeu otvoren natječaj za prvu kupnju plovila (Narodne novine). U pretraženom tekstu nema natječaja za 2027."
     }
   ]
 }
