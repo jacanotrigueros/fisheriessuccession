@@ -4,7 +4,7 @@
   "country": "PT",
   "region": "algarve",
   "officialName": "Algarve",
-  "published": "2026-12-27",
+  "published": "2027-01-01",
   "summary": "No Algarve, o GAL Pesca do Sotavento tem um aviso Mar 2030 para projetos em comunidades de pesca e de aquicultura, com candidaturas até 29/12/2026. Os recursos nacionais e europeus desta página também se aplicam.",
   "coverage": {
     "status": "PARTIAL",
@@ -41,7 +41,7 @@
       "id": "algarve-gal-pesca-sotavento",
       "name": "Execução da EDL do GAL Costeiro do Sotavento do Algarve MAR 2030",
       "metaTitle": "Sotavento do Algarve: apoio do GAL Pesca (Mar 2030)",
-      "metaDescription": "Aviso MAR2030-2026-3 para comunidades de pesca e aquicultura do Sotavento do Algarve, com candidaturas até 29/12/2026.",
+      "metaDescription": "Aviso MAR2030-2026-3 para comunidades de pesca e aquicultura do Sotavento do Algarve. O período de candidaturas terminou em 29/12/2026.",
       "kind": "FINANCIAL_SUPPORT",
       "status": "ACTIVE",
       "scope": {
@@ -51,7 +51,7 @@
       "operatorType": "MIXED",
       "whatItOffers": "Subvenção a projetos que executem a estratégia de desenvolvimento local das comunidades de pesca e aquicultura do Sotavento, entre eles empreendedorismo e emprego e formação profissional. A taxa de apoio é de 50 % das despesas elegíveis e pode chegar a 100 % nos casos que o aviso indica, como operações relacionadas com a pequena pesca costeira. O apoio está limitado a 200.000,00 euros, ou 500.000,00 euros em operações de entidades públicas que não gerem lucro. Não é um apoio específico à primeira aquisição de embarcação.",
       "whoCanUseIt": "Qualquer entidade, singular ou coletiva, do setor público, cooperativo, social ou privado, com ou sem fins lucrativos. As operações têm de incidir no território de intervenção do GAL, em freguesias dos concelhos de Alcoutim, Castro Marim, Faro, Loulé, Olhão, Tavira e Vila Real de Santo António.",
-      "howToAccess": "As candidaturas são individuais. O período indicado no aviso vai de 26/01/2026 (09:00h) a 29/12/2026 (18:00h). O aviso dá como contacto o GAL Pesca Sotavento Algarve.",
+      "howToAccess": "As candidaturas são individuais. O período de candidaturas terminou. O aviso indicava o período de 26/01/2026 (09:00h) a 29/12/2026 (18:00h). O aviso dá como contacto o GAL Pesca Sotavento Algarve.",
       "accessUrl": "https://backoffice.mar2030.pt/uploads/MAR_2030_2026_3_1a_alteracao_641a277ea3.pdf",
       "instrumentType": "GRANT",
       "purposes": ["INVESTMENT", "OTHER"],
@@ -74,11 +74,11 @@
         {
           "id": "2026",
           "name": "Aviso MAR2030-2026-3, 1.ª republicação",
-          "state": "OPEN",
+          "state": "CLOSED",
           "opens": "2026-01-26",
           "closes": "2026-12-29",
           "sourceUrl": "https://backoffice.mar2030.pt/uploads/MAR_2030_2026_3_1a_alteracao_641a277ea3.pdf",
-          "consultedOn": "2026-12-27",
+          "consultedOn": "2027-01-01",
           "amounts": [
             {
               "measure": "BUDGET_TOTAL",
@@ -105,7 +105,7 @@
         {
           "url": "https://backoffice.mar2030.pt/uploads/MAR_2030_2026_3_1a_alteracao_641a277ea3.pdf",
           "title": "Aviso MAR2030-2026-3, 1.ª republicação, GAL Costeiro do Sotavento do Algarve",
-          "consultedOn": "2026-12-27",
+          "consultedOn": "2027-01-01",
           "quotes": [
             "Execução da EDL do GAL Costeiro do Sotavento do Algarve MAR 2030",
             "1ª. Republicação – 24/09/2026",
@@ -125,7 +125,7 @@
             "c) 100 % em operações:"
           ],
           "verification": {
-            "checkedOn": "2026-12-27",
+            "checkedOn": "2027-01-01",
             "method": "BROWSER"
           }
         }
