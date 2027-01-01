@@ -24,7 +24,7 @@ import Breadcrumbs from "./Breadcrumbs.astro";
 import ResourceCard from "./ResourceCard.astro";
 import { offeredRegions, type Resource, type Territory, territoryAt } from "../lib/corpus.ts";
 import { ICON, kindIcon, statusIcon } from "../lib/icons.ts";
-import { callStateLabel, stateLabel } from "../lib/vocabulary.ts";
+import { callStateLabel, noKnownCallLabel, stateLabel } from "../lib/vocabulary.ts";
 import { counted, words } from "../lib/words.ts";
 import { searchPath } from "../../public/search-scope.js";
 
@@ -118,6 +118,7 @@ const strings = {
   remove: text.removeFilter,
   showResults: text.showResults,
   callCheckedOn: text.checkedOn,
+  noKnownCall: noKnownCallLabel("NO_KNOWN_CALL", language),
   calls: {
     open: text.applyOpen,
     openByDates: text.applyOpenByDates,
