@@ -3,7 +3,7 @@
   "schemaId": "country-snapshot",
   "country": "DK",
   "officialName": "Danmark",
-  "published": "2026-12-27",
+  "published": "2027-01-01",
   "summary": "Her finder du oplysninger fra officielle kilder om fiskerilicens ved ejerskifte, overdragelse af kvoter, registrering af ejerskifte, lånekvoter til førstegangsetablerede, tilskud til det første fartøj, godkendelse af akvakulturvirksomheder og uddannelsen til erhvervsfisker.",
   "coverage": {
     "status": "PARTIAL",
@@ -533,6 +533,49 @@
           "locator": "Fiskeri; Services med særlig relevans for fiskeriet",
           "verification": {
             "checkedOn": "2026-12-27",
+            "method": "BROWSER"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dk-portal-hav-fiskeri-akvakulturfonden",
+      "generatorId": "claude-2027-01-01",
+      "name": "Hav-, Fiskeri- og Akvakulturfonden i Danmark",
+      "metaTitle": "Danmark: portal for fiskeritilskud (EHFAF)",
+      "metaDescription": "Styrelsens side om Hav-, Fiskeri- og Akvakulturfonden 2021-2027 samler tilskudsordninger til fiskeri og akvakultur.",
+      "kind": "OFFICIAL_PORTAL",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Styrelsen for Fødevarer, Landbrug og Fiskeri",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Styrelsens indgang til Hav-, Fiskeri- og Akvakulturfonden. I perioden 2021-2027 udmøntes 2,1 mia. kr. som tilskudsordninger til fiskeri, akvakultur og vandmiljø, heraf 1,5 mia. kr. fra Den Europæiske Hav-, Fiskeri- og Akvakulturfond.",
+      "howToAccess": "Åbn siden og gå til tilskudsguiden.",
+      "accessUrl": "https://www.lfst.dk/tilskud/hav-fiskeri-og-akvakulturfonden",
+      "languages": ["da"],
+      "calls": [],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "EHFAF",
+          "sourceUrl": "https://www.lfst.dk/tilskud/hav-fiskeri-og-akvakulturfonden"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.lfst.dk/tilskud/hav-fiskeri-og-akvakulturfonden",
+          "title": "Hav-, Fiskeri- og Akvakulturfonden, LFST",
+          "consultedOn": "2027-01-01",
+          "quotes": [
+            "I perioden 2021 – 2027 udmønter Styrelsen for Fødevarer, Landbrug og Fiskeri 2,1 mia. kr. som tilskudsordninger rettet mod fiskeri, akvakultur og vandmiljøet.",
+            "Heraf kommer 1,5 mia. kr. fra Den Europæiske Hav-, Fiskeri- og Akvakulturfond (EHFAF).",
+            "Søg tilskud til udvikling af dansk fiskeri og akvakultur."
+          ],
+          "locator": "Forside for fonden",
+          "verification": {
+            "checkedOn": "2027-01-01",
             "method": "BROWSER"
           }
         }
