@@ -5,7 +5,7 @@
     "country": "HR"
   },
   "language": "hr",
-  "updatedOn": "2026-12-27",
+  "updatedOn": "2027-01-01",
   "context": [
     "Županije i Grad Zagreb služe kao zemljopisni okvir za istraživanje, ali ne dokazuju nadležnost za dozvole ni postojanje potpore za nasljeđivanje."
   ],
@@ -42,6 +42,11 @@
       "id": "hr-national-4",
       "kinds": ["POLICY", "ADVICE"],
       "query": "{region} ribarstvo akvakultura javni natječaj"
+    },
+    {
+      "id": "hr-advice-2027",
+      "query": "savjetodavna služba savjetnik za ribarstvo akvakulturu savjeti ribarima",
+      "kinds": ["ADVICE"]
     }
   ],
   "leads": [
@@ -176,6 +181,17 @@
       "foundBy": "hr-national-1",
       "checkedOn": "2026-12-27",
       "resourceId": "hr-portal-eu-ribarstvo"
+    },
+    {
+      "id": "lead-hr-savjetodavna-ribarstvo",
+      "name": "Savjetodavna služba, ribarstvo",
+      "url": "https://savjetodavna.mps.hr/savjetnici/tags/ribarstvo/",
+      "kind": "ADVICE",
+      "status": "ADMITTED",
+      "reason": "Javni registar navodi savjetnika za ribarstvo.",
+      "foundBy": "hr-advice-2027",
+      "checkedOn": "2027-01-01",
+      "resourceId": "hr-savjetodavna-ribarstvo"
     }
   ],
   "expectedInstruments": [
@@ -222,13 +238,18 @@
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Traženo je osposobljavanje. Pravilnik i izmjene iz 2022. pročitani su i pravilnik je uvršten. Savjetovanje i portali nisu pretraživani."
     },
     {
       "date": "2026-12-27",
       "by": "CLAUDE",
       "summary": "Dodan je službeni portal EU Ribarstvo Uprave ribarstva."
+    },
+    {
+      "date": "2027-01-01",
+      "by": "CLAUDE",
+      "summary": "Pretraženo savjetovanje za ribare. Dodan javni savjetnik za ribarstvo iz registra Savjetodavne službe. Opis usluga za ribare nije pronađen."
     }
   ]
 }

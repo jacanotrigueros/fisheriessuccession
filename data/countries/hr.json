@@ -3,7 +3,7 @@
   "schemaId": "country-snapshot",
   "country": "HR",
   "officialName": "Hrvatska",
-  "published": "2026-12-27",
+  "published": "2027-01-01",
   "summary": "Ovdje ćeš pronaći potporu za mlade ribare pri prvoj kupnji ribarskog plovila, pravila o prijenosu povlastice za gospodarski ribolov na moru kad se plovilo proda, daruje ili naslijedi te kako se dobiva povlastica za gospodarski ribolov u kopnenim vodama. Tu je i stručno osposobljavanje za gospodarski ribolov na moru.",
   "coverage": {
     "status": "PARTIAL",
@@ -360,6 +360,60 @@
           "title": "EU Ribarstvo, Uprava ribarstva",
           "consultedOn": "2026-12-27",
           "quotes": ["Otvoreni natječaji", "Ministarstvo poljoprivrede, šumarstva i ribarstva – Uprava ribarstva", "Pravilnici i Natječaji"]
+        }
+      ]
+    },
+    {
+      "id": "hr-savjetodavna-ribarstvo",
+      "generatorId": "claude-2027-01-01",
+      "name": "Stručno savjetovanje za ribarstvo (Savjetodavna služba)",
+      "metaTitle": "Hrvatska: javni savjetnik za ribarstvo",
+      "metaDescription": "Registar savjetnika Ministarstva poljoprivrede, šumarstva i ribarstva navodi savjetnika za ribarstvo i morsko ribarstvo.",
+      "kind": "ADVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "NATIONAL"
+      },
+      "operator": "Ministarstvo poljoprivrede, šumarstva i ribarstva, Uprava za stručnu podršku razvoju poljoprivrede",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Javna savjetodavna služba ministarstva. U njezinu registru savjetnika pod oznakom Ribarstvo naveden je savjetnik za ribarstvo i morsko ribarstvo u Dubrovačko-neretvanskoj županiji.",
+      "howToAccess": "Obratite se Upravi na strucna-podrska@mps.hr ili telefonom na +385 (0)1 6106 692.",
+      "accessUrl": "https://savjetodavna.mps.hr/savjetnici/tags/ribarstvo/",
+      "languages": ["hr"],
+      "calls": [],
+      "notes": "Registar ne opisuje koje se usluge pružaju ribarima niti spominje preuzimanje obrta ili plovila.",
+      "notPublished": [
+        {
+          "question": "WHO_CAN_USE",
+          "sourceUrl": "https://savjetodavna.mps.hr/savjetnici/tags/ribarstvo/"
+        },
+        {
+          "question": "ACCESS_COST",
+          "sourceUrl": "https://savjetodavna.mps.hr/savjetnici/tags/ribarstvo/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://savjetodavna.mps.hr/savjetnici/tags/ribarstvo/",
+          "title": "Ribarstvo, Savjetodavna",
+          "consultedOn": "2027-01-01",
+          "quotes": ["Registar savjetnika", "Ribarstvo, Morsko ribarstvo", "Dubrovačko-neretvanska županija"],
+          "locator": "Tag: Ribarstvo",
+          "verification": {
+            "checkedOn": "2027-01-01",
+            "method": "BROWSER"
+          }
+        },
+        {
+          "url": "https://savjetodavna.mps.hr/kontakt/",
+          "title": "Kontakt, Savjetodavna",
+          "consultedOn": "2027-01-01",
+          "quotes": ["Ministarstvo poljoprivrede, šumarstva i ribarstva", "Email: strucna-podrska@mps.hr", "Tel.: ++385 (0)1 6106 692"],
+          "locator": "Kontakt",
+          "verification": {
+            "checkedOn": "2027-01-01",
+            "method": "BROWSER"
+          }
         }
       ]
     }
