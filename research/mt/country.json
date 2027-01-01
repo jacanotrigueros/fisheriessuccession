@@ -43,6 +43,11 @@
       "id": "mt-svc-2027-1",
       "query": "Malta fishers advisory service succession fishing licence young fishermen help department of fisheries cooperative",
       "kinds": ["SUCCESSION_SERVICE", "ADVICE"]
+    },
+    {
+      "id": "mt-portal-2027-1",
+      "query": "Malta EMFAF 2021-2027 programme official portal fisheries fondi.eu calls",
+      "kinds": ["OFFICIAL_PORTAL", "ADVICE"]
     }
   ],
   "leads": [
@@ -180,6 +185,11 @@
       "date": "2027-01-01",
       "by": "CLAUDE",
       "summary": "Il-kwotazzjonijiet tar-rekords ma jsemmux il-fond Ewropew tas-sajd, għalhekk ma ġiet miżjuda ebda rabta."
+    },
+    {
+      "date": "2027-01-01",
+      "by": "CLAUDE",
+      "summary": "Instab portal uffiċjali tal-EMFAF fuq fondi.eu, b’lista ta’ konsulenti għas-sajjieda. Il-kundizzjonijiet tal-użu jirriżervaw id-drittijiet kollha, għalhekk ma ġie ppubblikat xejn; għad trid tintalab permess."
     }
   ]
 }
