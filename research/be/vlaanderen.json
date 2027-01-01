@@ -6,7 +6,7 @@
     "region": "vlaanderen"
   },
   "language": "nl",
-  "updatedOn": "2026-12-27",
+  "updatedOn": "2027-01-01",
   "context": [
     "Zeevisserij en aquacultuur zijn gewestelijke bevoegdheden in de gelezen teksten; de drie gewesten zijn de onderzoekseenheden."
   ],
@@ -38,6 +38,11 @@
       "id": "be-vlaanderen-training",
       "query": "Vlaanderen visserij opleiding advies",
       "kinds": ["TRAINING", "ADVICE"]
+    },
+    {
+      "id": "be-vlg-aquaconsulent-2027",
+      "query": "aquaconsulent Vlaanderen gratis advies startende kwekers",
+      "kinds": ["ADVICE"]
     }
   ],
   "leads": [
@@ -84,6 +89,17 @@
       "foundBy": "be-vlaanderen-vessel",
       "checkedOn": "2026-12-27",
       "resourceId": "be-aquacultuur-omgevingsvergunning"
+    },
+    {
+      "id": "lead-be-aquaconsulent-inagro",
+      "name": "Vlaamse aquaconsulent",
+      "url": "https://www.aquacultuurvlaanderen.be/nl/aquaconsulent",
+      "kind": "ADVICE",
+      "status": "ADMITTED",
+      "reason": "Gratis advies door Inagro, naast het infoloket van het Agentschap.",
+      "foundBy": "be-vlg-aquaconsulent-2027",
+      "checkedOn": "2027-01-01",
+      "resourceId": "be-aquaconsulent-inagro"
     }
   ],
   "log": [
@@ -96,6 +112,11 @@
       "date": "2026-12-27",
       "by": "CLAUDE",
       "summary": "Het infoloket aquacultuur is toegevoegd als aanspreekpunt voor advies."
+    },
+    {
+      "date": "2027-01-01",
+      "by": "CLAUDE",
+      "summary": "De gratis Vlaamse aquaconsulent toegevoegd."
     }
   ],
   "instrumentChecks": [

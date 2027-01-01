@@ -4,7 +4,7 @@
   "country": "BE",
   "region": "vlaanderen",
   "officialName": "Vlaanderen",
-  "published": "2026-12-27",
+  "published": "2027-01-01",
   "summary": "Wat de Vlaamse teksten zeggen over de visvergunning bij verkoop van een vaartuig en over steun voor een eerste vissersvaartuig en aquacultuur in België.",
   "coverage": {
     "status": "PARTIAL",
@@ -206,6 +206,43 @@
             "In het Omgevingsloket",
             "vergunningsplichtige exploitatie van een ingedeelde inrichting of activiteit"
           ]
+        }
+      ]
+    },
+    {
+      "id": "be-aquaconsulent-inagro",
+      "generatorId": "claude-2027-01-01",
+      "name": "Vlaamse aquaconsulent (Inagro)",
+      "metaTitle": "Vlaanderen: gratis advies van de aquaconsulent",
+      "metaDescription": "De Vlaamse aquaconsulent bij Inagro geeft gratis advies aan wie een aquacultuurproject heeft of overweegt.",
+      "kind": "ADVICE",
+      "status": "ACTIVE",
+      "scope": {
+        "level": "REGIONAL"
+      },
+      "operator": "Inagro",
+      "operatorType": "PUBLIC",
+      "whatItOffers": "Ondersteuning en begeleiding bij een aquacultuurproject en antwoorden op praktische vragen over de haalbaarheid van plannen. Het advies is gratis.",
+      "whoCanUseIt": "Ondernemers en wie overweegt er een te worden.",
+      "howToAccess": "Neem contact op met de aquaconsulent via de gegevens op de pagina.",
+      "accessUrl": "https://www.aquacultuurvlaanderen.be/nl/aquaconsulent",
+      "languages": ["nl"],
+      "calls": [],
+      "sources": [
+        {
+          "url": "https://www.aquacultuurvlaanderen.be/nl/aquaconsulent",
+          "title": "Aquaconsulent, Aquacultuur Vlaanderen",
+          "consultedOn": "2027-01-01",
+          "quotes": [
+            "Bent u als (potentiële) ondernemer op zoek naar ondersteuning en begeleiding bij uw project?",
+            "Of heeft u praktische vragen omtrent de haalbaarheid van uw plannen?",
+            "In dat geval neemt u best contact op met de Vlaamse aquaconsulent. Deze staat u bij met gratis advies.",
+            "adviseur aquacultuur, INAGRO"
+          ],
+          "verification": {
+            "checkedOn": "2027-01-01",
+            "method": "BROWSER"
+          }
         }
       ]
     }
