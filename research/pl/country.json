@@ -5,7 +5,7 @@
     "country": "PL"
   },
   "language": "pl",
-  "updatedOn": "2026-12-31",
+  "updatedOn": "2027-01-01",
   "context": [
     "Województwa służą do organizacji badań nad rybołówstwem zawodowym i akwakulturą. Każda kompetencja oraz możliwość przekazania gospodarstwa rybackiego wymaga odrębnego potwierdzenia."
   ],
@@ -319,6 +319,11 @@
       "date": "2026-12-31",
       "by": "CLAUDE",
       "summary": "Dodano pomoc doradców ODR we wniosku o tymczasowe zaprzestanie połowów."
+    },
+    {
+      "date": "2027-01-01",
+      "by": "CLAUDE",
+      "summary": "Cytaty w rekordach nie wymieniają europejskiego funduszu rybackiego, dlatego nie dodano powiązania."
     }
   ]
 }

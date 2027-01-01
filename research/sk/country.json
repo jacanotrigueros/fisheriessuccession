@@ -40,6 +40,11 @@
       "id": "sk-svc-2027-1",
       "query": "poradenstvo pre rybárov akvakultúra Slovensko školenie chov rýb poradenská služba",
       "kinds": ["ADVICE", "TRAINING"]
+    },
+    {
+      "id": "sk-close-2027-1",
+      "query": "príspevok mladý rybár akvakultúra prevzatie rybárskeho podniku program Rybné hospodárstvo",
+      "kinds": ["FINANCIAL_SUPPORT", "SUCCESSION_SERVICE"]
     }
   ],
   "leads": [
@@ -158,6 +163,11 @@
       "date": "2027-01-01",
       "by": "CLAUDE",
       "summary": "Prepojenie portálu s fondom ENRAF počká na stránku, ktorá fond výslovne pomenuje; samotný kód výzvy nestačí."
+    },
+    {
+      "date": "2027-01-01",
+      "by": "CLAUDE",
+      "summary": "Hľadala sa podpora a pomoc pri prevzatí rybárskeho podniku. V prezretých výsledkoch sa nenašiel záznam, ktorý by bolo možné zverejniť; stránka eurofondy.gov.sk mala údržbu a treba ju prečítať."
     }
   ]
 }

@@ -44,6 +44,11 @@
       "id": "lu-svc-2027-1",
       "query": "pêche professionnelle Luxembourg pisciculture conseil formation reprise d'une pisciculture",
       "kinds": ["SUCCESSION_SERVICE", "ADVICE", "TRAINING"]
+    },
+    {
+      "id": "lu-close-2027-1",
+      "query": "Luxembourg FEAMPA programme aquaculture portail officiel 2021-2027",
+      "kinds": ["OFFICIAL_PORTAL"]
     }
   ],
   "leads": [
@@ -121,6 +126,11 @@
       "date": "2027-01-01",
       "by": "CLAUDE",
       "summary": "Recherche de conseil, de formation et d’aide à la reprise en pisciculture. Les résultats examinés portaient sur la pêche de loisir ou sur des formations à l’étranger ou générales."
+    },
+    {
+      "date": "2027-01-01",
+      "by": "CLAUDE",
+      "summary": "Recherche d’un portail officiel du programme pour la pêche et l’aquaculture : aucun portail luxembourgeois parmi les résultats examinés. Les citations des fiches ne nomment pas le fonds européen, aucun lien n’a donc été ajouté."
     }
   ]
 }

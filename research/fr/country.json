@@ -5,7 +5,7 @@
     "country": "FR"
   },
   "language": "fr",
-  "updatedOn": "2026-12-27",
+  "updatedOn": "2027-01-01",
   "context": [
     "Les régions servent de repères géographiques pour la recherche; les compétences sur les licences, les concessions et les aides doivent être vérifiées pour chaque dispositif."
   ],
@@ -42,6 +42,11 @@
       "id": "fr-national-4",
       "kinds": ["POLICY", "ADVICE"],
       "query": "{region} permis de mise en exploitation transfert licence pêche"
+    },
+    {
+      "id": "fr-close-2027-1",
+      "query": "conseil installation jeunes pêcheurs accompagnement reprise navire coopérative maritime 2026",
+      "kinds": ["ADVICE"]
     }
   ],
   "leads": [
@@ -246,6 +251,11 @@
       "date": "2026-12-27",
       "by": "CLAUDE",
       "summary": "Formulaire national de transfert d'éligibilité lu et ajouté, relié à la fiche Méditerranée."
+    },
+    {
+      "date": "2027-01-01",
+      "by": "CLAUDE",
+      "summary": "Recherche de conseil à l’installation des pêcheurs. Les résultats examinés portaient sur des aides ; le document « Financer son installation à la pêche » de la Région Bretagne reste à lire."
     }
   ]
 }
