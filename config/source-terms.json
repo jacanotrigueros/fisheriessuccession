@@ -3590,6 +3590,19 @@
         "link": "UNKNOWN",
         "extract": "UNKNOWN"
       }
+    },
+    {
+      "host": "savjetodavna.mps.hr",
+      "ground": "UNRESERVED",
+      "termsUrl": "https://savjetodavna.mps.hr/",
+      "readOn": "2027-01-01",
+      "finding": "Only a copyright line with «Sva prava pridržana»: a general reservation, not a ban on quoting.",
+      "route": "A notice that reserves the site's texts, or a request from the operator, would keep the host out; the footer's promise to withdraw on request applies.",
+      "uses": {
+        "quote": "UNKNOWN",
+        "link": "UNKNOWN",
+        "extract": "UNKNOWN"
+      }
     }
   ]
 }
