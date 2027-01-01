@@ -4,7 +4,7 @@
   "country": "ES",
   "region": "galicia",
   "officialName": "Galicia",
-  "published": "2026-12-31",
+  "published": "2027-01-01",
   "summary": "Este directorio recoge, para Galicia, qué pasa con el permiso de explotación cuando un barco cambia de dueño, la transmisión de una batea, el permiso de marisqueo a pie, la ayuda a la primera compra de un barco, la formación náutico-pesquera y la ayuda a armadores que embarcan estudiantes en prácticas. El traslado de un permiso a otro barco y los derechos de flota se deben comprobar por separado.",
   "coverage": {
     "status": "PARTIAL",
@@ -165,7 +165,7 @@
       "operator": "Consellería do Mar, Xunta de Galicia",
       "operatorType": "PUBLIC",
       "whatItOffers": "Cubre el 40 % del coste de compra del primer barco de pesca. Se concede en concurrencia competitiva.",
-      "whoCanUseIt": "La convocatoria de 2026 pedía estar inscrito en un barco con puerto base en Galicia, no tener más de 40 años y haber trabajado al menos cinco años en la pesca o tener el título exigido para el barco.",
+      "whoCanUseIt": "La convocatoria de 2026 pedía estar inscrito en un barco con puerto base en Galicia, no tener más de 40 años, haber trabajado al menos cinco años en la pesca o tener el título exigido para el barco y estar de alta (o en situación asimilada) en la Seguridad Social del mar. En la compra parcial hace falta al menos el 33 % del barco o de sus acciones. El barco no puede superar los 24 metros de eslora, debe llevar inscrito en la flota pesquera al menos tres años civiles si es de pesca costera artesanal (cinco si es de otro tipo) y no más de treinta. El barco debe pertenecer a un segmento de flota en equilibrio con las posibilidades de pesca y, para cobrar la ayuda, estar de alta en el Registro de Buques Pesqueros de Galicia.",
       "howToAccess": "El plazo de 2026 está cerrado. La solicitud se presenta por medios electrónicos cuando hay una convocatoria abierta.",
       "accessUrl": "https://fempa.xunta.gal/sites/default/files/axudas/AnuncioG0427-111225-0001_es.pdf",
       "instrumentType": "GRANT",
@@ -178,7 +178,7 @@
           "opens": "2026-01-06",
           "closes": "2026-02-05",
           "sourceUrl": "https://fempa.xunta.gal/sites/default/files/axudas/AnuncioG0427-111225-0001_es.pdf",
-          "consultedOn": "2026-12-04"
+          "consultedOn": "2027-01-01"
         }
       ],
       "notes": "La ayuda no transmite el permiso de explotación del barco, que es un trámite aparte.",
@@ -187,7 +187,7 @@
         {
           "url": "https://fempa.xunta.gal/sites/default/files/axudas/AnuncioG0427-111225-0001_es.pdf",
           "title": "Orden de 10 de diciembre de 2025, ayudas para tripulantes de buques pesqueros (DOG núm. 2)",
-          "consultedOn": "2026-12-04",
+          "consultedOn": "2027-01-01",
           "quotes": [
             "código de procedimiento PE119A",
             "Las ayudas tendrán como finalidad la primera adquisición de un buque de pesca",
@@ -198,7 +198,15 @@
             "Haber trabajado, por lo menos, cinco años como pescadora o tener la titulación",
             "Se entenderá como último día del plazo el correspondiente al mismo ordinal del día de la publicación",
             "las solicitudes se presentarán obligatoriamente por medios electrónicos",
-            "cofinanciadas con el Fondo Europeo Marítimo, de Pesca y de Acuicultura (FEMPA)"
+            "cofinanciadas con el Fondo Europeo Marítimo, de Pesca y de Acuicultura (FEMPA)",
+            "No tenga más de 24 metros de eslora total.",
+            "el 33 % del buque o de las acciones del buque",
+            "en el régimen especial de la Seguridad Social de los trabajadores del mar",
+            "los tres años civiles anteriores al año de presentación de la solicitud",
+            "cinco años civiles en el caso de otro tipo de buque",
+            "los treinta años civiles anteriores al año de presentación",
+            "presente equilibrio con las posibilidades de pesca",
+            "el buque esté inscrito en situación de alta en el Registro de Buques Pesqueros de Galicia"
           ]
         }
       ],
