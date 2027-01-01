@@ -5,7 +5,7 @@
     "country": "PT"
   },
   "language": "pt",
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2027-01-01",
   "context": [
     "As regiões NUTS servem apenas para organizar a pesquisa; as competências da pesca e da aquicultura devem ser comprovadas em cada fonte."
   ],
@@ -47,6 +47,11 @@
       "id": "pt-training",
       "query": "Portugal formação profissional pesca FOR-MAR",
       "kinds": ["TRAINING"]
+    },
+    {
+      "id": "pt-svc-2027-1",
+      "query": "apoio técnico aconselhamento pescadores jovens passagem de embarcação GAL pesca 2026",
+      "kinds": ["ADVICE"]
     }
   ],
   "leads": [
@@ -329,18 +334,23 @@
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Pesquisámos formação, aconselhamento e políticas. Foi admitido o Estatuto do Jovem Pescador, lido no Diário da República; não foi admitida nenhuma ficha própria de formação ou de aconselhamento."
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Procurada a formação. A página de formação da DGRM foi incluída como portal oficial. O site do For-Mar não respondeu a 26 de dezembro de 2026. A consultoria não foi encontrada."
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Formação: acrescentado o catálogo de cursos do FOR-MAR."
+    },
+    {
+      "date": "2027-01-01",
+      "by": "CLAUDE",
+      "summary": "Procurou-se aconselhamento a pescadores. Nos resultados analisados não surgiu um serviço em Portugal."
     }
   ]
 }

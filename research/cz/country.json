@@ -5,7 +5,7 @@
     "country": "CZ"
   },
   "language": "cs",
-  "updatedOn": "2026-12-27",
+  "updatedOn": "2027-01-01",
   "context": ["Sportovní rybolov je mimo rozsah."],
   "portals": [
     {
@@ -35,6 +35,11 @@
       "id": "cz-training",
       "query": "Česko rybářství školení poradenství",
       "kinds": ["TRAINING", "ADVICE"]
+    },
+    {
+      "id": "cz-svc-2027-1",
+      "query": "poradenství pro rybáře akvakultura poradce převzetí rybářského podniku nástupnictví",
+      "kinds": ["SUCCESSION_SERVICE", "ADVICE"]
     }
   ],
   "leads": [
@@ -151,12 +156,12 @@
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Hledáno bylo vzdělávání v rybářství. Nic nebylo přidáno; neznamená to, že nabídka neexistuje."
     },
     {
       "date": "2026-12-26",
-      "by": "Claude (claude-sonnet-5-6)",
+      "by": "CLAUDE",
       "summary": "Vzdělávání: doplněn maturitní obor Rybářství ve Vodňanech."
     },
     {
@@ -173,6 +178,11 @@
       "date": "2026-12-27",
       "by": "CLAUDE (Claude Code)",
       "summary": "27. 12. 2026: přečtena stránka portal.gov.cz o schválení nebo registraci zařízení akvakultury a přidán celostátní záznam."
+    },
+    {
+      "date": "2027-01-01",
+      "by": "CLAUDE",
+      "summary": "Hledáno poradenství a pomoc s převzetím rybářského podniku. V prohlédnutých výsledcích nebyla nalezena služba, kterou by bylo možné zveřejnit. Stránka EU o poradenském středisku pro akvakulturu byla nedostupná a zůstává k přečtení."
     }
   ]
 }

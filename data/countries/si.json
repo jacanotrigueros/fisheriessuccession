@@ -3,7 +3,7 @@
   "schemaId": "country-snapshot",
   "country": "SI",
   "officialName": "Slovenija",
-  "published": "2026-12-27",
+  "published": "2027-01-01",
   "summary": "Tukaj najdete pravila o prenosu vodnega dovoljenja ob prevzemu ali dedovanju, informacije o javnem razpisu za naložbe v akvakulturo in o izpitu za gospodarski ribolov.",
   "coverage": {
     "status": "PARTIAL",
@@ -223,6 +223,13 @@
             "checkedOn": "2026-12-26",
             "method": "BROWSER"
           }
+        }
+      ],
+      "implements": [
+        {
+          "resourceId": "eu-emfaf",
+          "named": "ESPRA",
+          "sourceUrl": "https://www.gov.si/teme/financne-podpore-za-sektor-ribistva-akvakulture-in-pomorstva/"
         }
       ]
     },
