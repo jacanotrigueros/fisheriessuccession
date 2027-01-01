@@ -3,7 +3,7 @@
   "schemaVersion": "1.0.0",
   "country": "NL",
   "officialName": "Nederland",
-  "published": "2026-12-27",
+  "published": "2027-01-01",
   "summary": "Bekijk bij RVO hoe u een vissersvaartuig registreert, een vismachtiging aanvraagt of visrechten overdraagt. De NVWA beschrijft welke stappen u zet bij de start of overname van een aquacultuurbedrijf.",
   "coverage": {
     "status": "PARTIAL",
@@ -214,7 +214,7 @@
       "operator": "Rijksdienst voor Ondernemend Nederland",
       "operatorType": "PUBLIC",
       "whatItOffers": "Met deze aanvraag registreert u zich als beroepsvisser om met beroepsvistuigen te vissen. De registratie geldt twee jaar.",
-      "whoCanUseIt": "De registratie is bedoeld voor wie beroepsvisser wil worden, de afgelopen twee jaar niet beroepsmatig heeft gevist en aan de voorwaarden van RVO voldoet.",
+      "whoCanUseIt": "De registratie is bedoeld voor wie beroepsvisser wil worden, de afgelopen twee jaar niet beroepsmatig heeft gevist en aan de voorwaarden van RVO voldoet. In het bedrijfsplan moet u laten zien dat u binnen 2 jaar minstens € 8.500 bruto per jaar met visserij gaat verdienen.",
       "howToAccess": "Vraag uw registratie aan bij RVO met een assurance-rapport en een bedrijfsplan. Daarmee toont u onder meer aan dat u over minstens 250 hectare viswater beschikt en dat u aan de inkomensvoorwaarde voor visserij zult voldoen.",
       "accessUrl": "https://www.rvo.nl/onderwerpen/registratie-beroepsvisser-binnenwateren/nieuw",
       "targetProfiles": ["NEW_ENTRANT"],
