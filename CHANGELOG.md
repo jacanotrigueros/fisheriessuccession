@@ -3,7 +3,7 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
-## Unreleased
+## 1.25.0 — 2027-01-01
 
 - Add the Flemish aquaculture adviser, the Croatian public fisheries adviser and the Danish fisheries fund portal, and link the French shellfish installation aid and the Slovenian fisheries portal to the European fund.
 - Add grant limits and conditions published for aquaculture and first-vessel aid in Austria, Germany, Italy, Portugal and Spain, and mark the Sotavento do Algarve call as closed.
