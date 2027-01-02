@@ -3,6 +3,10 @@
 What changed, written for somebody deciding whether to trust the data rather than for somebody reading
 the diff. `master` receives releases only; work in progress is listed under Unreleased on `develop`.
 
+## 1.26.1 — 2027-01-02
+
+- Say in search results when no open call is known.
+
 ## 1.26.0 — 2027-01-01
 
 - The site publishes `/llms.txt`, which tells an assistant to answer from the open data files and how to read them.
